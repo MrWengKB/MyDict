@@ -3,7 +3,7 @@
 {"id":"ms_vadei","k":"vadei","pos":["noun"],"alt":["wade"],"ms":[{"def":"Kuih India daripada kacang dal yang digoreng.","src":"manual"}],"en":[{"def":"vada","src":"enwikt"}],"pri":6}
 {"id":"ms_Vaduz","k":"Vaduz","pos":["name"],"ms":[{"def":"Ibu negara Liechtenstein.","src":"manual"}],"en":[{"def":"Vaduz","note":"capital of Liechtenstein","src":"enwikt"}],"pri":5}
 {"id":"ms_vagina","k":"vagina","pos":["noun"],"ms":[{"def":"Organ pembiakan wanita; liang peranakan; faraj.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"vagina","note":"anatomical sense","src":"enwikt"}],"syn":["faraj"],"pri":14}
-{"id":"ms_vaginitis","k":"vaginitis","pos":["noun"],"en":[{"def":"vaginitis","src":"wn"}],"pri":1}
+{"id":"ms_vaginitis","k":"vaginitis","pos":["noun"],"ms":[{"def":"Radang pada faraj.","src":"manual"}],"en":[{"def":"vaginitis","src":"wn"}],"pri":1}
 {"id":"ms_vaksin","k":"vaksin","pos":["noun"],"forms":["pemvaksinan","juruvaksin","memvaksin","antivaksin","bervaksin","divaksin","mengvaksin"],"comp":["vaksinasi","pemvaksinan"],"ms":[{"def":"Suatu cecair yang disuntik ke badan manusia untuk memberi kekebalan terhadap suatu penyakit bawaan mikroorganisma kepada orang yang disuntik.","tag":["imunologi"],"src":"mswikt"}],"en":[{"def":"vaccine","tag":["immunology"],"src":"enwikt"}],"pri":35}
 {"id":"ms_vaksinasi","k":"vaksinasi","pos":["noun"],"ms":[{"def":"Pemberian vaksin.","src":"manual"}],"en":[{"def":"vaccination","note":"inoculation with a vaccine","src":"enwikt"}],"pri":15}
 {"id":"ms_vakum","k":"vakum","pos":["noun","adj"],"ipa":"/vakum/","forms":["memvakum"],"comp":["pam vakum","pembersih vakum","pengering vakum"],"ms":[{"def":"Ruang kosong yang tidak berisi udara.","src":"manual","pos":"noun"},{"def":"Ruang yang gasnya wujud pada tekanan yang rendah.","src":"mswikt","pos":"noun"},{"def":"Rasa kosong.","tag":["kiasan"],"src":"manual","pos":"noun"},{"def":"Alat elektrik yang menyedut habuk.","src":"manual","pos":"noun"},{"def":"Mempunyai tekanan gas yang rendah.","src":"manual","pos":"adj"}],"en":[{"def":"vacuum","note":"Ruang tiada jirim","src":"mswikt"}],"syn":["hampa gas","pembersih hampa gas","pembersih vakum"],"pri":22}
@@ -11,7 +11,7 @@
 {"id":"ms_valensi","k":"valensi","pos":["noun"],"ipa":"[va.lən.si]","ms":[{"def":"Kuasa berpadu suatu atom, jumlah atom hidrogen yang berpadu dengan (dapat menggantikan) satu atom sesuatu unsur.","tag":["kimia"],"src":"mswikt"}],"en":[{"def":"a valency","tag":["chemistry"],"src":"enwikt"}],"pri":25}
 {"id":"ms_valkani","k":"valkani","pos":["noun"],"ms":[{"def":"Vulkan.","tag":["arkaik"],"src":"mswikt"}],"pri":2}
 {"id":"ms_Valletta","k":"Valletta","pos":["name"],"ms":[{"def":"Ibu negara Malta.","src":"manual"}],"en":[{"def":"Valletta","note":"capital of Malta","src":"enwikt"}],"pri":5}
-{"id":"ms_valvulitis","k":"valvulitis","pos":["noun"],"en":[{"def":"valvulitis","src":"wn"}],"pri":1}
+{"id":"ms_valvulitis","k":"valvulitis","pos":["noun"],"ms":[{"def":"Radang pada injap jantung.","src":"manual"}],"en":[{"def":"valvulitis","src":"wn"}],"pri":1}
 {"id":"ms_van","k":"van","pos":["noun"],"ipa":"[vɛn]","ms":[{"def":"Sebuah pengangkutan yang digunakan untuk mengangkut barangan atau penumpang.","src":"mswikt"}],"en":[{"def":"a van","src":"enwikt"}],"pri":14}
 {"id":"ms_vanadium","k":"vanadium","pos":["noun"],"ipa":"[vanadiom]","ms":[{"def":"Sejenis unsur kimia logam peralihan dengan nombor atom 23.","src":"mswikt"}],"en":[{"def":"vanadium (chemical element)","src":"enwikt"}],"pri":14}
 {"id":"ms_vandalisme","k":"vandalisme","pos":["noun"],"ms":[{"def":"Perbuatan merosakkan harta awam.","src":"manual"}],"en":[{"def":"vandalism","note":"needless damage or destruction of property","src":"enwikt"}],"pri":8}
@@ -33,7 +33,7 @@
 {"id":"ms_vaselin","k":"vaselin","pos":["noun"],"ms":[{"def":"Minyak pekat kekuningan daripada petroleum untuk disapu pada kulit.","src":"manual"}],"en":[{"def":"petroleum jelly, Vaseline","src":"manual"}],"pri":7}
 {"id":"ms_vaskulitis","k":"vaskulitis","pos":["noun"],"ms":[{"def":"Radang pada saluran darah.","src":"manual"}],"en":[{"def":"vasculitis","note":"group of diseases featuring inflammation of the wall of blood vessels","src":"enwikt"}],"pri":8}
 {"id":"ms_Vatikan","k":"Vatikan","pos":["name"],"ms":[{"def":"Negara kecil di Rom, pusat Gereja Katolik.","src":"manual"}],"en":[{"def":"Vatican City","note":"state","src":"enwikt"},{"def":"Vatican","note":"state","src":"enwikt"}],"pri":6}
-{"id":"ms_vatikan","k":"vatikan","pos":["noun"],"en":[{"def":"Vatican","src":"manual"}],"pri":1}
+{"id":"ms_vatikan","k":"vatikan","pos":["noun"],"ms":[{"def":"Pusat pemerintahan Gereja Katolik.","src":"manual"}],"en":[{"def":"Vatican","src":"manual"}],"pri":1}
 {"id":"ms_vegan","k":"vegan","pos":["noun"],"ipa":"[ve.ɡən]","ms":[{"def":"Orang yang tidak menggunakan apa-apa hasil haiwan.","src":"manual"}],"en":[{"def":"a vegan","src":"enwikt"}],"pri":6}
 {"id":"ms_veganisme","k":"veganisme","pos":["noun"],"ipa":"[ve.ɡa.niz.ma]","ms":[{"def":"Amalan tidak menggunakan apa-apa hasil haiwan.","src":"manual"}],"en":[{"def":"the practice of veganism","src":"enwikt"}],"pri":6}
 {"id":"ms_vegetarian","k":"vegetarian","pos":["noun"],"ipa":"[vɛ.d͡ʒi.tɛ.ri.jən]","ms":[{"def":"Orang yang tidak makan daging dan ikan.","src":"manual"}],"en":[{"def":"a vegetarian","src":"enwikt"}],"syn":["pemayur"],"pri":16}
@@ -49,13 +49,13 @@
 {"id":"ms_ventilasi","k":"ventilasi","pos":["noun"],"ms":[{"def":"Pengaliran udara.","src":"manual"}],"en":[{"def":"ventilation, airing","src":"wn"}],"pri":2}
 {"id":"ms_ventilator","k":"ventilator","pos":["noun"],"ms":[{"def":"Alat bantuan pernafasan atau pengaliran udara.","src":"manual"}],"en":[{"def":"ventilator","src":"wn"}],"syn":["kipas angin"],"pri":1}
 {"id":"ms_ventrikel","k":"ventrikel","pos":["noun"],"ms":[{"def":"Ruang bawah jantung.","src":"manual"}],"en":[{"def":"ventricle","note":"one of two lower chambers of the heart","src":"enwikt"}],"pri":8}
-{"id":"ms_ventrilokuisme","k":"ventrilokuisme","pos":["noun"],"en":[{"def":"ventriloquism, ventriloquy","src":"wn"}],"pri":1}
+{"id":"ms_ventrilokuisme","k":"ventrilokuisme","pos":["noun"],"ms":[{"def":"Seni bercakap tanpa menggerakkan bibir.","src":"manual"}],"en":[{"def":"ventriloquism, ventriloquy","src":"wn"}],"pri":1}
 {"id":"ms_Venus","k":"Venus","pos":["name"],"ms":[{"def":"Planet Zuhrah.","src":"manual"},{"def":"Dewi cinta dalam mitos Rom.","src":"manual"}],"en":[{"def":"Venus","note":"goddess","src":"enwikt"}],"pri":5}
-{"id":"ms_verba","k":"verba","pos":["noun"],"en":[{"def":"verb","src":"wn","tag":["Indonesian"]}],"syn":["kata kerja"],"pri":1}
-{"id":"ms_verbal","k":"verbal","pos":["adj"],"en":[{"def":"verbal","src":"manual"}],"pri":1}
+{"id":"ms_verba","k":"verba","pos":["noun"],"ms":[{"def":"Kata kerja.","src":"manual"}],"en":[{"def":"verb","src":"wn","tag":["Indonesian"]}],"syn":["kata kerja"],"pri":1}
+{"id":"ms_verbal","k":"verbal","pos":["adj"],"ms":[{"def":"Dengan kata-kata.","src":"manual"}],"en":[{"def":"verbal","src":"manual"}],"pri":1}
 {"id":"ms_Vergil","k":"Vergil","pos":["name"],"ms":[{"def":"Penyair Rom yang mengarang Aeneid.","src":"manual"}],"en":[{"def":"Virgil","note":"Roman writer","src":"enwikt"}],"pri":5}
 {"id":"ms_verifikasi","k":"verifikasi","pos":["noun"],"ipa":"[vɛ.ri.fi.ka.si]","ms":[{"def":"Pengesahan.","src":"manual"}],"en":[{"def":"verification","src":"enwikt"}],"syn":["pengesahan","penentusahan"],"pri":6}
-{"id":"ms_vernakular","k":"vernakular","pos":["adj","noun"],"en":[{"def":"vernacular","src":"manual","pos":"adj"},{"def":"vernacular","src":"manual","pos":"noun"}],"pri":1}
+{"id":"ms_vernakular","k":"vernakular","pos":["adj","noun"],"ms":[{"def":"Menggunakan bahasa ibunda.","src":"manual","pos":"adj"},{"def":"Bahasa ibunda setempat.","src":"manual","pos":"noun"}],"en":[{"def":"vernacular","src":"manual","pos":"adj"},{"def":"vernacular","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_vernier","k":"vernier","pos":["noun"],"ms":[{"def":"Skala kecil pada alat pengukur untuk bacaan yang lebih tepat.","tag":["fizik"],"src":"manual"}],"pri":6}
 {"id":"ms_versatil","k":"versatil","pos":["adj"],"ms":[{"def":"Dapat digunakan untuk pelbagai tujuan.","src":"manual"}],"en":[{"def":"versatile","src":"manual"}],"pri":7}
 {"id":"ms_versi","k":"versi","pos":["noun"],"ms":[{"def":"Terjemahan sesebuah buku.","src":"manual"},{"def":"Bentuk tertentu sesuatu karya atau cerita.","src":"manual"}],"en":[{"def":"version","note":"a specific form or variation of something","src":"enwikt"}],"pri":29}
@@ -82,7 +82,7 @@
 {"id":"ms_video_siar","k":"video siar","pos":["noun"],"ipa":"[vi.di.jo si.ja(r)]","ms":[{"def":"Rancangan video bersiri di internet.","src":"manual"}],"en":[{"def":"a vodcast","tag":["uncommon","official"],"src":"enwikt"}],"syn":["audio siar","siniar"],"pri":8}
 {"id":"ms_Vienna","k":"Vienna","pos":["name"],"ms":[{"def":"Ibu negara Austria.","src":"manual"}],"en":[{"def":"Vienna","note":"capital of Austria","src":"enwikt"}],"pri":5}
 {"id":"ms_Vientiane","k":"Vientiane","pos":["name"],"ms":[{"def":"Ibu negara Laos.","src":"manual"}],"en":[{"def":"Vientiane","note":"capital of Laos","src":"enwikt"}],"pri":5}
-{"id":"ms_Viet_Nam","k":"Viet Nam","pos":["noun"],"en":[{"def":"Vietnam","src":"manual"}],"syn":["Vietnam"],"pri":0}
+{"id":"ms_Viet_Nam","k":"Viet Nam","pos":["noun"],"ms":[{"def":"Negara di timur Asia Tenggara.","src":"manual"}],"en":[{"def":"Vietnam","src":"manual"}],"syn":["Vietnam"],"pri":0}
 {"id":"ms_Vietnam","k":"Vietnam","pos":["name"],"ms":[{"def":"Sebuah negara di Asia Tenggara di timur Indochina.","src":"mswikt"}],"en":[{"def":"Vietnam","note":"country in Southeast Asia","src":"enwikt"}],"pri":14}
 {"id":"ms_Vietnam_Selatan","k":"Vietnam Selatan","pos":["name"],"ms":[{"def":"Negara lama yang bersatu dengan utara pada 1976.","src":"manual"}],"en":[{"def":"South Vietnam","note":"former Asian country","src":"enwikt"}],"pri":6}
 {"id":"ms_Vietnam_Utara","k":"Vietnam Utara","pos":["name"],"ms":[{"def":"Negara komunis lama yang berpusat di Hanoi.","src":"manual"}],"en":[{"def":"North Vietnam","src":"enwikt"}],"pri":6}
@@ -91,10 +91,10 @@
 {"id":"ms_vilayet","k":"vilayet","pos":["noun"],"ms":[{"def":"Wilayah kerajaan Uthmaniyah.","src":"manual"}],"en":[{"def":"vilayet","src":"enwikt"}],"pri":8}
 {"id":"ms_Vilnius","k":"Vilnius","pos":["name"],"ms":[{"def":"Ibu negara Lithuania.","src":"manual"}],"en":[{"def":"Vilnius","note":"capital of Lithuania","src":"enwikt"}],"pri":5}
 {"id":"ms_vilus","k":"vilus","pos":["noun"],"ms":[{"def":"Unjuran halus pada dinding usus.","src":"manual"}],"en":[{"def":"villus","note":"small projection from a membrane","src":"enwikt"}],"pri":8}
-{"id":"ms_vinil","k":"vinil","pos":["noun"],"en":[{"def":"vinyl","src":"wn"}],"pri":1}
-{"id":"ms_viola","k":"viola","pos":["noun"],"en":[{"def":"viola","src":"wn"}],"pri":1}
+{"id":"ms_vinil","k":"vinil","pos":["noun"],"ms":[{"def":"Sejenis plastik.","src":"manual"}],"en":[{"def":"vinyl","src":"wn"}],"pri":1}
+{"id":"ms_viola","k":"viola","pos":["noun"],"ms":[{"def":"Alat muzik gesek yang lebih besar daripada biola.","src":"manual"}],"en":[{"def":"viola","src":"wn"}],"pri":1}
 {"id":"ms_viral","k":"viral","pos":["adj"],"ipa":"/vi.ral/","ms":[{"def":"Keadaan suatu perkara tersebar meluas dalam media sosial.","tag":["media sosial"],"src":"mswikt"},{"def":"Keadaan suatu perkara yang disebarkan melalui mulut ke mulut untuk terbitkan perhatian.","tag":["pengiklanan"],"src":"mswikt"}],"syn":["tular"],"pri":6}
-{"id":"ms_viremia","k":"viremia","pos":["noun"],"en":[{"def":"viraemia","src":"manual"}],"pri":1}
+{"id":"ms_viremia","k":"viremia","pos":["noun"],"ms":[{"def":"Kehadiran virus di dalam darah.","src":"manual"}],"en":[{"def":"viraemia","src":"manual"}],"pri":1}
 {"id":"ms_Virginia_Barat","k":"Virginia Barat","pos":["name"],"ms":[{"def":"Sebuah negeri di Amerika Syarikat.","src":"manual"}],"en":[{"def":"West Virginia","note":"US state","src":"enwikt"}],"pri":6}
 {"id":"ms_Virgo","k":"Virgo","pos":["name"],"ms":[{"def":"Zodiak yang dilambangkan dengan seorang gadis.","src":"manual"}],"en":[{"def":"Virgo","note":"constellation","src":"enwikt"}],"pri":13}
 {"id":"ms_virologi","k":"virologi","pos":["noun"],"ms":[{"def":"Bidang perubatan berkenaan virus.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"virology","src":"enwikt"}],"pri":14}
@@ -107,8 +107,8 @@
 {"id":"ms_viskometer","k":"viskometer","pos":["noun"],"ms":[{"def":"Alat mengukur kelikatan cecair.","src":"manual"}],"en":[{"def":"viscometer","note":"instrument used to measure viscosity","src":"enwikt"}],"pri":8}
 {"id":"ms_visual","k":"visual","pos":["adj"],"ms":[{"def":"Berkaitan dengan penglihatan.","src":"manual"}],"en":[{"def":"visual","src":"manual"}],"pri":14}
 {"id":"ms_visualisasi","k":"visualisasi","pos":["noun"],"ms":[{"def":"Penggambaran sesuatu dalam bentuk yang dapat dilihat.","src":"manual"}],"en":[{"def":"visualization","note":"the act of visualizing, or something visualized","src":"enwikt"}],"pri":8}
-{"id":"ms_vital","k":"vital","pos":["adj"],"en":[{"def":"vital","src":"manual"}],"pri":1}
-{"id":"ms_vitalitas","k":"vitalitas","pos":["noun"],"en":[{"def":"vitality","tag":["Indonesian"],"src":"manual"}],"pri":1}
+{"id":"ms_vital","k":"vital","pos":["adj"],"ms":[{"def":"Sangat penting.","src":"manual"}],"en":[{"def":"vital","src":"manual"}],"pri":1}
+{"id":"ms_vitalitas","k":"vitalitas","pos":["noun"],"ms":[{"def":"Tenaga hidup.","src":"manual"}],"en":[{"def":"vitality","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_vitamin","k":"vitamin","pos":["noun"],"ms":[{"def":"Bahan organik yang sangat penting yang diperlukan oleh badan dengan jumlah yang kecil dan berperanan dalam pertumbuhan normal, pengawalan kesihatan dan pencegahan penyakit.","src":"mswikt"}],"en":[{"def":"vitamin: any of a specific group of organic compounds essential in small quantities for healthy human growth, metabolism, development, and body function; found in minute amounts in plant and animal foods or sometimes produced synthetically; deficiencies of specific vitamins produce specific disorders","src":"enwikt"}],"syn":["zat makanan","multivitamin"],"pri":35}
 {"id":"ms_viviparus","k":"viviparus","pos":["adj"],"ms":[{"def":"Melahirkan anak.","src":"manual"}],"en":[{"def":"viviparous","note":"of an animal","src":"enwikt"}],"pri":9}
 {"id":"ms_vodka","k":"vodka","pos":["noun"],"ms":[{"def":"Minuman keras jernih dari Rusia.","src":"manual"}],"en":[{"def":"vodka","note":"clear distilled alcoholic liquor","src":"enwikt"}],"pri":8}
@@ -125,9 +125,9 @@
 {"id":"ms_voltase","k":"voltase","pos":["noun"],"ms":[{"def":"Kekuatan dorongan arus elektrik.","src":"manual"}],"en":[{"def":"voltage","note":"difference in electrostatic potential","src":"enwikt"}],"pri":8}
 {"id":"ms_voltmeter","k":"voltmeter","pos":["noun"],"ms":[{"def":"Alat mengukur voltan elektrik.","src":"manual"}],"en":[{"def":"voltmeter","note":"instrument for measuring electric potential","src":"enwikt"}],"pri":8}
 {"id":"ms_volume","k":"volume","pos":["noun"],"ms":[{"def":"Kelantangan (bunyi)","src":"mswikt"}],"pri":6}
-{"id":"ms_voodoo","k":"voodoo","pos":["noun"],"en":[{"def":"voodoo, hoodooism, vodoun","src":"wn"}],"pri":1}
-{"id":"ms_voyeurisme","k":"voyeurisme","pos":["noun"],"en":[{"def":"voyeurism","src":"wn"}],"pri":1}
-{"id":"ms_vulkanisme","k":"vulkanisme","pos":["noun"],"en":[{"def":"volcanism","src":"wn"}],"pri":1}
+{"id":"ms_voodoo","k":"voodoo","pos":["noun"],"ms":[{"def":"Kepercayaan sihir di Haiti.","src":"manual"}],"en":[{"def":"voodoo, hoodooism, vodoun","src":"wn"}],"pri":1}
+{"id":"ms_voyeurisme","k":"voyeurisme","pos":["noun"],"ms":[{"def":"Kegemaran mengintai orang.","src":"manual"}],"en":[{"def":"voyeurism","src":"wn"}],"pri":1}
+{"id":"ms_vulkanisme","k":"vulkanisme","pos":["noun"],"ms":[{"def":"Kegiatan gunung berapi.","src":"manual"}],"en":[{"def":"volcanism","src":"wn"}],"pri":1}
 {"id":"ms_vulkanologi","k":"vulkanologi","pos":["noun"],"ms":[{"def":"Kajian tentang gunung berapi.","src":"manual"}],"en":[{"def":"volcanology","note":"study of volcanoes","src":"enwikt"}],"pri":8}
 {"id":"ms_vulva","k":"vulva","pos":["noun"],"ms":[{"def":"Keseluruhan bahagian alat sulit lelaki.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"vulva","note":"collectively the external female sexual organs","src":"enwikt"}],"pri":20}
-{"id":"ms_vulvitis","k":"vulvitis","pos":["noun"],"en":[{"def":"vulvitis","src":"wn"}],"pri":1}
+{"id":"ms_vulvitis","k":"vulvitis","pos":["noun"],"ms":[{"def":"Radang pada vulva.","src":"manual"}],"en":[{"def":"vulvitis","src":"wn"}],"pri":1}

@@ -46,7 +46,7 @@
 {"id":"ms_gajah","k":"gajah","pos":["noun","adj"],"ipa":"/ɡad͡ʒah/","forms":["bergajah","gajah-gajahan","menggajah"],"comp":["badak gajah","gajah mina","gajah laut","gajah menyusu","gajah Afrika","gajah Asia","gajah India","gajah bara","gajah barat","gajah guling","gajah lalang","gajah menung","gajah patah","gajah tunggal","nyamuk gajah"],"ms":[{"def":"Sejenis haiwan serta mamalia besar berekor dan bertaring di bawah keluarga Elephantidae.","src":"mswikt","pos":"noun"},{"def":"Sejenis buah catur yang boleh digerakkan secara pepenjuru.","tag":["catur"],"src":"mswikt","pos":"noun"},{"def":"Orang yang pandai menangkap buaya/gajah.","src":"mswikt"}],"en":[{"def":"an elephant","src":"enwikt","pos":"noun"},{"def":"the bishop piece in chess","tag":["chess"],"src":"enwikt","pos":"noun"},{"def":"giant, huge","tag":["in certain compound nouns"],"src":"enwikt","pos":"adj"}],"ant":["padi"],"ex":[{"ms":"Gajah mempunyai kulit tebal.","en":"Elephants have thick skin.","src":"enwikt"},{"ms":"nyamuk gajah","en":"giant mosquito","src":"enwikt"}],"pri":40}
 {"id":"ms_Gajah_Afrika","k":"Gajah Afrika","pos":["noun"],"ms":[{"def":"Gajah besar yang hidup di Afrika.","src":"manual"}],"en":[{"def":"African elephant, Loxodonta africana","src":"wn"}],"pri":1}
 {"id":"ms_gajah-gajahan","k":"gajah-gajahan","pos":["verb","noun"],"root":"gajah","ms":[{"def":"Penyakit untut.","src":"manual","pos":"noun"}],"en":[{"def":"to play chess; elephantisis","src":"enwikt","pos":"verb"}],"pri":6}
-{"id":"ms_Gajah_India","k":"Gajah India","pos":["noun"],"en":[{"def":"Elephas maximus, Indian elephant","src":"wn"}],"pri":0}
+{"id":"ms_Gajah_India","k":"Gajah India","pos":["noun"],"ms":[{"def":"Gajah Asia yang telinganya kecil.","src":"manual"}],"en":[{"def":"Elephas maximus, Indian elephant","src":"wn"}],"pri":0}
 {"id":"ms_gajah_laut","k":"gajah laut","pos":["noun"],"ms":[{"def":"Anjing laut yang sangat besar.","src":"manual"}],"en":[{"def":"elephant seal, sea elephant","src":"wn"}],"pri":1}
 {"id":"ms_gajah_menyusu","k":"gajah menyusu","pos":["noun"],"ms":[{"def":"Bangunan kecil yang bersambung dengan rumah.","src":"manual"}],"en":[{"def":"lean-to, side room of a house","src":"manual"}],"pri":1}
 {"id":"ms_gajah_mina","k":"gajah mina","pos":["noun"],"ms":[{"def":"Haiwan laut kutub yang bergading panjang.","src":"manual"}],"en":[{"def":"walrus","note":"large Arctic marine mammal","src":"enwikt"}],"pri":8}
@@ -68,7 +68,7 @@
 {"id":"ms_galak","k":"galak","pos":["adj"],"forms":["penggalak","menggalakkan","digalakkan","galakan","penggalakan"],"ms":[{"def":"Garang; suka menyerang.","src":"manual"},{"def":"Rancak atau bersemangat.","src":"manual"}],"en":[{"def":"fierce; wild; aggressive (quick to attack or bite, usually of animals)","src":"enwikt"},{"def":"lively; active; blazing; boisterous (of fire, activity, or behavior)","src":"enwikt"}],"syn":["garang","buas","bengis","rancak","marak","giat"],"ant":["jinak","manja"],"ex":[{"ms":"Anjing jiran saya sangat galak.","en":"My neighbor's dog is very fierce.","src":"enwikt"},{"ms":"Api unggun itu sedang galak menyala.","en":"The campfire is blazing brightly.","src":"enwikt"},{"ms":"Mereka bersembang dan ketawa dengan galak.","en":"They chatted and laughed boisterously.","src":"enwikt"}],"pri":30}
 {"id":"ms_galakan","k":"galakan","pos":["noun"],"root":"galak","ms":[{"def":"Perbuatan galak.","src":"mswikt"}],"en":[{"def":"encouragement","src":"enwikt"}],"syn":["dorongan","semangat","desakan"],"pri":15}
 {"id":"ms_galaksi","k":"galaksi","pos":["noun"],"ms":[{"def":"Kumpulan bintang yang sangat besar.","src":"manual"}],"en":[{"def":"galaxy","tag":["astronomy"],"src":"enwikt"}],"pri":9}
-{"id":"ms_Galaksi_Andromeda","k":"Galaksi Andromeda","pos":["noun"],"en":[{"def":"Andromeda galaxy","src":"wn"}],"pri":0}
+{"id":"ms_Galaksi_Andromeda","k":"Galaksi Andromeda","pos":["noun"],"ms":[{"def":"Galaksi besar yang paling dekat dengan Bima Sakti.","src":"manual"}],"en":[{"def":"Andromeda galaxy","src":"wn"}],"pri":0}
 {"id":"ms_galaksi_tak_nalar","k":"galaksi tak nalar","pos":["noun"],"ms":[{"def":"Galaksi yang tidak mempunyai bentuk tetap.","src":"manual"}],"en":[{"def":"irregular galaxy","note":"galaxy which has no spiral and is not elliptical","src":"enwikt"}],"pri":8}
 {"id":"ms_galaktosa","k":"galaktosa","pos":["noun"],"ms":[{"def":"Sejenis gula ringkas (monosakarida) yang biasanya dijumpai dalam susu dan produk berkaitan.","tag":["karbohidrat"],"src":"mswikt"}],"en":[{"def":"galactose","src":"manual"}],"pri":13}
 {"id":"ms_galang","k":"galang","pos":["noun"],"ms":[{"def":"Kayu yang diletakkan melintang sebagai penyangga.","src":"manual"}],"en":[{"def":"beam","note":"large piece of timber or iron","src":"enwikt"},{"def":"girder","note":"main horizontal support in a building","src":"enwikt"}],"pri":12}
@@ -183,7 +183,7 @@
 {"id":"ms_garis","k":"garis","pos":["noun"],"ipa":"[ˈɡarɪs -es]","forms":["garisan","bergaris","menggaris","menggariskan","penggaris"],"ms":[{"def":"Suatu tanda di permukaan yang bermula dari satu titik ke suatu titik akhir.","src":"mswikt"},{"def":"Tetapan yang tidak sepatutnya dilanggar atau ditembusi; batasan, had.","src":"mswikt"},{"def":"Sempadan kawasan pertahanan (cth. kubu).","tag":["ketenteraan"],"src":"mswikt"}],"en":[{"def":"line, dash, stripe","src":"enwikt"},{"def":"limit","src":"enwikt"}],"pri":56}
 {"id":"ms_garisan","k":"garisan","pos":["noun"],"root":"garis","ms":[{"def":"Kumpulan titik selari atau sebaris yang bersambung.","tag":["geometri"],"src":"mswikt"}],"en":[{"def":"linear","note":"of or relating to lines","src":"enwikt"},{"def":"line","note":"path through two or more points, threadlike mark","src":"enwikt"}],"pri":56}
 {"id":"ms_Garisan_Antartik","k":"Garisan Antartik","pos":["name"],"ms":[{"def":"Garis lintang yang mengelilingi Antartika.","src":"manual"}],"en":[{"def":"Antarctic Circle","note":"geographical line","src":"enwikt"}],"pri":5}
-{"id":"ms_Garisan_Artik","k":"Garisan Artik","pos":["noun"],"en":[{"def":"Arctic Circle","src":"wn"}],"pri":0}
+{"id":"ms_Garisan_Artik","k":"Garisan Artik","pos":["noun"],"ms":[{"def":"Garisan latitud di sekeliling kawasan Kutub Utara.","src":"manual"}],"en":[{"def":"Arctic Circle","src":"wn"}],"pri":0}
 {"id":"ms_garisan_bujur","k":"garisan bujur","ms":[{"def":"Garis khayalan dari utara ke selatan pada peta.","src":"manual"}],"en":[{"def":"longitude","src":"enwikt"}],"syn":["membujur","longitud"],"pri":8,"pos":["noun"]}
 {"id":"ms_Garisan_Jadi","k":"Garisan Jadi","pos":["name"],"ms":[{"def":"Garis lintang 23.5 darjah di selatan Khatulistiwa.","src":"manual"}],"en":[{"def":"Tropic of Capricorn","note":"the parallel south of the equator, marking the boundary of the tropics","src":"enwikt"}],"pri":6}
 {"id":"ms_garisan_kontur","k":"garisan kontur","pos":["noun"],"ms":[{"def":"Garis pada peta yang menunjukkan ketinggian yang sama.","src":"manual"}],"en":[{"def":"contour","note":"line on a map or chart","src":"enwikt"}],"pri":8}
@@ -197,7 +197,7 @@
 {"id":"ms_garis_kasar","k":"garis kasar","pos":["noun"],"ms":[{"def":"Gambaran umum.","src":"manual"}],"en":[{"def":"outline","src":"manual"}],"pri":1}
 {"id":"ms_garis_lintang","k":"garis lintang","pos":["noun"],"ms":[{"def":"Garis khayalan dari timur ke barat pada peta.","src":"manual"}],"en":[{"def":"latitude","note":"imaginary line parallel to the equator","src":"enwikt"}],"pri":8}
 {"id":"ms_garis_lurus","k":"garis lurus","pos":["noun"],"ms":[{"def":"Garis yang tidak bengkok; garis yang tidak beralih arah.","src":"mswikt"}],"en":[{"def":"straight line","note":"Garis tak bengkok","src":"mswikt"}],"pri":8}
-{"id":"ms_Garis_Maginot","k":"Garis Maginot","pos":["noun"],"en":[{"def":"Maginot Line","src":"wn"}],"pri":0}
+{"id":"ms_Garis_Maginot","k":"Garis Maginot","pos":["noun"],"ms":[{"def":"Kubu Perancis di sempadan Jerman sebelum Perang Dunia Kedua.","src":"manual"}],"en":[{"def":"Maginot Line","src":"wn"}],"pri":0}
 {"id":"ms_garis_miring","k":"garis miring","pos":["noun"],"ms":[{"def":"Tanda (/).","src":"manual"}],"en":[{"def":"slash, diagonal, separatrix","src":"wn"}],"pri":1}
 {"id":"ms_garison","k":"garison","pos":["noun"],"ms":[{"def":"Pasukan tentera di sesuatu tempat.","src":"manual"}],"en":[{"def":"garrison","src":"manual"}],"pri":1}
 {"id":"ms_garis_panduan","k":"garis panduan","pos":["noun"],"ms":[{"def":"Panduan untuk melakukan sesuatu.","src":"manual"}],"en":[{"def":"guideline","src":"manual"}],"pri":1}
@@ -542,7 +542,7 @@
 {"id":"ms_geopolitik","k":"geopolitik","pos":["noun"],"root":"politik","ms":[{"def":"Bidang politik berkenaan kajian kesan geografi terhadap keadaan politik suatu tempat.","src":"mswikt"}],"en":[{"def":"geopolitics","src":"wn"}],"pri":7}
 {"id":"ms_George_Town","k":"George Town","pos":["name"],"ms":[{"def":"Ibu negeri Pulau Pinang.","src":"manual"}],"en":[{"def":"George Town, a capital in Penang, Malaysia","src":"enwikt"},{"def":"George Town, a capital in Cayman Islands","src":"enwikt"}],"pri":5}
 {"id":"ms_Georgia","k":"Georgia","pos":["name"],"ms":[{"def":"Sebuah negara di kawasan Kaukasus Eropah.","src":"mswikt"},{"def":"Sebuah negeri di Amerika Syarikat.","src":"mswikt"}],"en":[{"def":"Georgian","note":"pertaining to the country, people or language of Georgia","src":"enwikt"},{"def":"Georgia","note":"country of the Caucasus","src":"enwikt"}],"pri":16}
-{"id":"ms_Georgia,_Amerika_Syarikat","k":"Georgia, Amerika Syarikat","pos":["noun"],"en":[{"def":"Georgia (US state)","src":"manual"}],"syn":["Georgia","Republik Georgia"],"pri":0}
+{"id":"ms_Georgia,_Amerika_Syarikat","k":"Georgia, Amerika Syarikat","pos":["noun"],"ms":[{"def":"Negeri di tenggara Amerika Syarikat.","src":"manual"}],"en":[{"def":"Georgia (US state)","src":"manual"}],"syn":["Georgia","Republik Georgia"],"pri":0}
 {"id":"ms_geosains","k":"geosains","pos":["noun"],"root":"sains","ms":[{"def":"Kumpulan subbidang sains berkenaan Bumi seperti geologi dan petrologi; sains bumi.","tag":["sains"],"src":"mswikt"}],"pri":6}
 {"id":"ms_gepuk","k":"gepuk","pos":["adj"],"ms":[{"def":"Gemuk.","src":"manual"}],"en":[{"def":"fat, plump","src":"manual"}],"pri":1}
 {"id":"ms_gera","k":"gera","pos":["verb"],"ipa":"/ɡəra/","forms":["penggera"],"ms":[{"def":"Kejutkan daripada tidur.","src":"manual"}],"en":[{"def":"to rouse, to wake someone up","src":"enwikt"},{"def":"to surprise or shock someone","src":"enwikt"},{"def":"to draw attention or alert towards something","src":"enwikt"},{"def":"to terrify","src":"enwikt"},{"def":"to remind","tag":["rare"],"src":"enwikt"}],"syn":["kejut","bangunkan","bangkitkan","sergah","menakutkan","mengingatkan"],"pri":8}
@@ -554,7 +554,7 @@
 {"id":"ms_GERAKAN","k":"GERAKAN","pos":["name"],"ms":[{"def":"Parti Gerakan Rakyat Malaysia, sebuah parti politik.","src":"manual"}],"en":[{"def":"acronym of Parti Gerakan Rakyat Malaysia (Malaysian People's Movement Party)","tag":["politics"],"src":"enwikt"}],"pri":28}
 {"id":"ms_gerakan","k":"gerakan","pos":["noun"],"root":"gerak","ms":[{"def":"Segala perbuatan gerak oleh seseorang atau sesuatu.","src":"mswikt"}],"en":[{"def":"movement; motion","src":"enwikt"}],"pri":56}
 {"id":"ms_gerakan_bawah_tanah","k":"gerakan bawah tanah","pos":["noun"],"ms":[{"def":"Gerakan rahsia menentang pemerintah.","src":"manual"}],"en":[{"def":"underground movement","src":"manual"}],"pri":1}
-{"id":"ms_Gerakan_Brown","k":"Gerakan Brown","pos":["noun"],"en":[{"def":"pedesis, Brownian motion, Brownian movement","src":"wn"}],"syn":["Pergerakan Brown"],"pri":0}
+{"id":"ms_Gerakan_Brown","k":"Gerakan Brown","pos":["noun"],"ms":[{"def":"Gerakan rawak zarah halus di dalam cecair atau gas.","src":"manual"}],"en":[{"def":"pedesis, Brownian motion, Brownian movement","src":"wn"}],"syn":["Pergerakan Brown"],"pri":0}
 {"id":"ms_gerakan_harmonik_mudah","k":"gerakan harmonik mudah","pos":["noun"],"ms":[{"def":"Gerakan ulang-alik yang teratur seperti bandul.","src":"manual"}],"en":[{"def":"simple harmonic motion","note":"oscillating motion","src":"enwikt"}],"pri":8}
 {"id":"ms_gerakan_perlahan","k":"gerakan perlahan","pos":["noun"],"ms":[{"def":"Tayangan filem yang diperlahankan.","src":"manual"}],"en":[{"def":"slow motion","note":"film stretched in time","src":"enwikt"}],"pri":8}
 {"id":"ms_gerakarah","k":"gerakarah","pos":["noun"],"ms":[{"def":"Tropisme","tag":["biologi","lama"],"src":"mswikt"}],"pri":6}
@@ -573,12 +573,12 @@
 {"id":"ms_gerbang_laut","k":"gerbang laut","pos":["noun"],"ms":[{"def":"Bentuk muka bumi di laut yang terhasil akibat hakisan dinding gua secara berterusan","src":"mswikt"}],"pri":6}
 {"id":"ms_gerbong","k":"gerbong","pos":["noun"],"ms":[{"def":"Gerabak.","src":"manual"}],"en":[{"def":"coach","note":"rail passenger car","src":"enwikt"}],"syn":["gerabak","lori"],"pri":14}
 {"id":"ms_gereja","k":"gereja","pos":["noun"],"ipa":"/ɡə.re.dʒa/","forms":["Kegerejaan"],"ms":[{"def":"Tempat orang Kristian melakukan upacara agama/sembahyang.","src":"mswikt"},{"def":"Badan keagamaan Kristian.","src":"mswikt"}],"en":[{"def":"church (a house of worship)","tag":["Christianity"],"src":"enwikt"}],"pri":28}
-{"id":"ms_Gereja_Anglikan","k":"Gereja Anglikan","pos":["noun"],"en":[{"def":"Anglican Church, Anglican Communion, Church of England","src":"wn"}],"syn":["Gereja England","Golongan Anglikan","Mazhab Gereja England"],"pri":0}
+{"id":"ms_Gereja_Anglikan","k":"Gereja Anglikan","pos":["noun"],"ms":[{"def":"Gereja yang berasal dari England.","src":"manual"}],"en":[{"def":"Anglican Church, Anglican Communion, Church of England","src":"wn"}],"syn":["Gereja England","Golongan Anglikan","Mazhab Gereja England"],"pri":0}
 {"id":"ms_gereja_besar","k":"gereja besar","pos":["noun"],"ms":[{"def":"Gereja utama biskop.","src":"manual"}],"en":[{"def":"cathedral","src":"enwikt"}],"pri":8}
-{"id":"ms_Gereja_England","k":"Gereja England","pos":["noun"],"en":[{"def":"Church of England","src":"manual"}],"syn":["Gereja Anglikan","Mazhab Gereja England"],"pri":0}
+{"id":"ms_Gereja_England","k":"Gereja England","pos":["noun"],"ms":[{"def":"Gereja rasmi negeri England.","src":"manual"}],"en":[{"def":"Church of England","src":"manual"}],"syn":["Gereja Anglikan","Mazhab Gereja England"],"pri":0}
 {"id":"ms_Gereja_Katolik","k":"Gereja Katolik","pos":["noun","name"],"ms":[{"def":"Gereja Kristian yang diketuai Paus.","src":"manual","pos":"noun"}],"en":[{"def":"Catholic Church","src":"enwikt","pos":"noun"},{"def":"Latin Church","note":"one of the particular churches","src":"enwikt","pos":"name"}],"pri":6}
-{"id":"ms_Gereja_Ortodoks_Timur","k":"Gereja Ortodoks Timur","pos":["noun"],"en":[{"def":"Eastern Church, Eastern Orthodox, Eastern Orthodox Church","src":"wn"}],"pri":0}
-{"id":"ms_Gereja_Presbiterian","k":"Gereja Presbiterian","pos":["noun"],"en":[{"def":"Presbyterian Church","src":"manual"}],"pri":0}
+{"id":"ms_Gereja_Ortodoks_Timur","k":"Gereja Ortodoks Timur","pos":["noun"],"ms":[{"def":"Gereja Kristian di Eropah Timur, Greece dan Rusia.","src":"manual"}],"en":[{"def":"Eastern Church, Eastern Orthodox, Eastern Orthodox Church","src":"wn"}],"pri":0}
+{"id":"ms_Gereja_Presbiterian","k":"Gereja Presbiterian","pos":["noun"],"ms":[{"def":"Gereja Protestan yang diurus oleh orang tua-tua gereja.","src":"manual"}],"en":[{"def":"Presbyterian Church","src":"manual"}],"pri":0}
 {"id":"ms_Gereja_Roman_Katolik","k":"Gereja Roman Katolik","pos":["name"],"ms":[{"def":"Gereja Kristian yang diketuai Paus.","src":"manual"}],"en":[{"def":"Roman Catholic Church","note":"Catholic Church","src":"enwikt"}],"pri":6}
 {"id":"ms_Gereja_Scotland","k":"Gereja Scotland","pos":["name"],"ms":[{"def":"Gereja Protestan utama di Scotland.","src":"manual"}],"en":[{"def":"Church of Scotland","note":"national Presbyterian church of Scotland","src":"enwikt"}],"pri":5}
 {"id":"ms_Gereja_Yesus_Kristus_Orang_Suci_Zaman_Akhir","k":"Gereja Yesus Kristus Orang Suci Zaman Akhir","pos":["name"],"ms":[{"def":"Gereja penganut Mormon.","src":"manual"}],"en":[{"def":"Church of Jesus Christ of Latter-day Saints","note":"major denomination of the Latter Day Saint movement","src":"enwikt"}],"pri":5}
@@ -782,8 +782,8 @@
 {"id":"ms_glykogenesis","k":"glykogenesis","pos":["noun"],"ms":[{"def":"Pembentukan glikogen daripada glukosa.","src":"manual"}],"en":[{"def":"glycogenesis","note":"synthesis of glycogen","src":"enwikt"}],"pri":8}
 {"id":"ms_gmbar","k":"gmbar","pos":["noun"],"ms":[{"def":"Singkatan bagi gambar","tag":["mesej"],"of":"gambar","src":"mswikt"}],"pri":2}
 {"id":"ms_gmbr","k":"gmbr","pos":["noun"],"ms":[{"def":"Singkatan bagi gambar","tag":["mesej"],"of":"gambar","src":"mswikt"}],"pri":2}
-{"id":"ms_Gnostik","k":"Gnostik","pos":["adj","noun"],"en":[{"def":"Gnostic","src":"manual","pos":"adj"},{"def":"Gnostic","src":"manual","pos":"noun"}],"pri":0}
-{"id":"ms_Gnostikisme","k":"Gnostikisme","pos":["noun"],"en":[{"def":"Gnosticism","src":"wn"}],"pri":0}
+{"id":"ms_Gnostik","k":"Gnostik","pos":["adj","noun"],"ms":[{"def":"Berkaitan dengan ajaran gnostikisme.","src":"manual","pos":"adj"},{"def":"Penganut gnostikisme.","src":"manual","pos":"noun"}],"en":[{"def":"Gnostic","src":"manual","pos":"adj"},{"def":"Gnostic","src":"manual","pos":"noun"}],"pri":0}
+{"id":"ms_Gnostikisme","k":"Gnostikisme","pos":["noun"],"ms":[{"def":"Ajaran lama yang mementingkan pengetahuan rahsia.","src":"manual"}],"en":[{"def":"Gnosticism","src":"wn"}],"pri":0}
 {"id":"ms_gnu","k":"gnu","pos":["noun"],"ms":[{"def":"Antelop besar Afrika.","src":"manual"}],"en":[{"def":"gnu","note":"large antelope of the genus Connochaetes","src":"enwikt"}],"pri":8}
 {"id":"ms_go","k":"go","pos":["noun"],"ms":[{"def":"Permainan papan dengan batu hitam dan putih.","src":"manual"}],"en":[{"def":"go","note":"board game","src":"enwikt"}],"pri":8}
 {"id":"ms_Goa","k":"Goa","pos":["name"],"ms":[{"def":"Negeri di barat India yang pernah dijajah Portugal.","src":"manual"}],"en":[{"def":"Goa","note":"state in western India","src":"enwikt"}],"pri":5}
@@ -936,7 +936,7 @@
 {"id":"ms_guideline","k":"guideline","pos":["noun"],"ms":[{"def":"Garis panduan","src":"mswikt"}],"pri":6}
 {"id":"ms_guilder","k":"guilder","pos":["noun"],"ms":[{"def":"Mata wang lama Belanda.","src":"manual"}],"en":[{"def":"guilder","note":"unit of currency","src":"enwikt"}],"pri":9}
 {"id":"ms_Guinea","k":"Guinea","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Guinea","src":"manual"}],"pri":5}
-{"id":"ms_Guinea_Bissau","k":"Guinea Bissau","pos":["noun"],"en":[{"def":"Guinea-Bissau","src":"manual"}],"pri":0}
+{"id":"ms_Guinea_Bissau","k":"Guinea Bissau","pos":["noun"],"ms":[{"def":"Negara kecil di barat Afrika.","src":"manual"}],"en":[{"def":"Guinea-Bissau","src":"manual"}],"pri":0}
 {"id":"ms_Guinea-Bissau","k":"Guinea-Bissau","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"pri":4}
 {"id":"ms_Guinea_Khatulistiwa","k":"Guinea Khatulistiwa","pos":["name"],"ipa":"[ɡini katulisˈtiwa]","ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Equatorial Guinea","src":"enwikt"}],"pri":10}
 {"id":"ms_Gujarati","k":"Gujarati","pos":["name"],"ms":[{"def":"Bahasa atau orang Gujarat di India.","src":"manual"}],"en":[{"def":"Gujarati","note":"language","src":"enwikt"}],"pri":5}
@@ -995,27 +995,27 @@
 {"id":"ms_guntingan","k":"guntingan","pos":["noun"],"root":"gunting","ms":[{"def":"Potongan dengan gunting.","src":"manual"}],"en":[{"def":"clipping","src":"enwikt"}],"pri":9}
 {"id":"ms_guntur","k":"guntur","pos":["noun"],"forms":["mengguntur"],"ms":[{"def":"Guruh.","src":"manual"}],"en":[{"def":"thunder","src":"enwikt"}],"syn":["guruh"],"pri":14}
 {"id":"ms_gunung","k":"gunung","pos":["noun"],"ipa":"/ɡunuŋ/","forms":["pergunungan","bergunung-gunung","bergunung","menggunung","menggunungan"],"comp":["gunung berapi","bergunung-gunung","gunung-ganang","gegunungan","gunung-gemunung"],"ms":[{"def":"Bukit yang besar yang tinggi.","src":"mswikt"}],"en":[{"def":"mountain (large mass of earth and rock)","src":"enwikt"}],"pri":46}
-{"id":"ms_Gunung_Aconcagua","k":"Gunung Aconcagua","pos":["noun"],"en":[{"def":"Aconcagua","src":"wn"}],"syn":["Aconcagua"],"pri":0}
-{"id":"ms_Gunung_Atlas","k":"Gunung Atlas","pos":["noun"],"en":[{"def":"Atlas Mountains","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Aconcagua","k":"Gunung Aconcagua","pos":["noun"],"ms":[{"def":"Gunung tertinggi di Amerika Selatan.","src":"manual"}],"en":[{"def":"Aconcagua","src":"wn"}],"syn":["Aconcagua"],"pri":0}
+{"id":"ms_Gunung_Atlas","k":"Gunung Atlas","pos":["noun"],"ms":[{"def":"Banjaran gunung di barat laut Afrika.","src":"manual"}],"en":[{"def":"Atlas Mountains","src":"wn"}],"pri":0}
 {"id":"ms_gunung_berapi","k":"gunung berapi","pos":["noun"],"ms":[{"def":"Sejenis gunung yang berupaya meletuskan magma (lalu menjadi lava).","src":"mswikt"}],"en":[{"def":"volcano","src":"enwikt"}],"syn":["volkano"],"pri":15}
-{"id":"ms_Gunung_Berapi_Adams","k":"Gunung Berapi Adams","pos":["noun"],"en":[{"def":"Adams, Mount Adams","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Berapi_Kahoolawe","k":"Gunung Berapi Kahoolawe","pos":["noun"],"en":[{"def":"Kahoolawe, Kahoolawe Island","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Berapi_Mauna_Kea","k":"Gunung Berapi Mauna Kea","pos":["noun"],"en":[{"def":"Mauna Kea","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Berapi_Mauna_Loa","k":"Gunung Berapi Mauna Loa","pos":["noun"],"en":[{"def":"Mauna Loa","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Berapi_Shasta","k":"Gunung Berapi Shasta","pos":["noun"],"en":[{"def":"Shasta, Mount Shasta","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Berapi_St._Helens","k":"Gunung Berapi St. Helens","pos":["noun"],"en":[{"def":"Mount Saint Helens, Mount St. Helens, Mt. St. Helens","src":"wn"}],"syn":["Gunung St. Helens"],"pri":0}
+{"id":"ms_Gunung_Berapi_Adams","k":"Gunung Berapi Adams","pos":["noun"],"ms":[{"def":"Gunung berapi di negeri Washington, Amerika.","src":"manual"}],"en":[{"def":"Adams, Mount Adams","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Berapi_Kahoolawe","k":"Gunung Berapi Kahoolawe","pos":["noun"],"ms":[{"def":"Pulau berapi kecil di Hawaii.","src":"manual"}],"en":[{"def":"Kahoolawe, Kahoolawe Island","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Berapi_Mauna_Kea","k":"Gunung Berapi Mauna Kea","pos":["noun"],"ms":[{"def":"Gunung berapi tertinggi di Hawaii.","src":"manual"}],"en":[{"def":"Mauna Kea","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Berapi_Mauna_Loa","k":"Gunung Berapi Mauna Loa","pos":["noun"],"ms":[{"def":"Gunung berapi yang sangat besar di Hawaii.","src":"manual"}],"en":[{"def":"Mauna Loa","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Berapi_Shasta","k":"Gunung Berapi Shasta","pos":["noun"],"ms":[{"def":"Gunung berapi di California.","src":"manual"}],"en":[{"def":"Shasta, Mount Shasta","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Berapi_St._Helens","k":"Gunung Berapi St. Helens","pos":["noun"],"ms":[{"def":"Gunung berapi di negeri Washington, Amerika.","src":"manual"}],"en":[{"def":"Mount Saint Helens, Mount St. Helens, Mt. St. Helens","src":"wn"}],"syn":["Gunung St. Helens"],"pri":0}
 {"id":"ms_Gunung_Datar","k":"Gunung Datar","pos":["name"],"ms":[{"def":"Buruj Mensa di langit selatan.","src":"manual"}],"en":[{"def":"Mensa","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_Gunung_Everest","k":"Gunung Everest","pos":["name"],"ms":[{"def":"Gunung yang tertinggi di dunia.","src":"manual"}],"en":[{"def":"Mount Everest","note":"world’s highest mountain above sea level, located in the Himalayas","src":"enwikt"}],"pri":6}
-{"id":"ms_Gunung_Fuji","k":"Gunung Fuji","pos":["noun"],"en":[{"def":"Mount Fuji","src":"manual"}],"pri":0}
+{"id":"ms_Gunung_Fuji","k":"Gunung Fuji","pos":["noun"],"ms":[{"def":"Gunung tertinggi di Jepun.","src":"manual"}],"en":[{"def":"Mount Fuji","src":"manual"}],"pri":0}
 {"id":"ms_gunung-ganang","k":"gunung-ganang","forms":["bergunung-ganang"],"ms":[{"def":"Banyak gunung.","src":"manual"}],"en":[{"def":"plural form of gunung","src":"enwikt","of":"gunung"}],"pri":12,"pos":["noun"]}
 {"id":"ms_gunung-gemunung","k":"gunung-gemunung","ms":[{"def":"Banyak gunung.","src":"manual"}],"en":[{"def":"mountain range; plural form of gunung","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_Gunung_Kilimanjaro","k":"Gunung Kilimanjaro","pos":["noun"],"en":[{"def":"Kilimanjaro, Mount Kilimanjaro","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Krakatoa","k":"Gunung Krakatoa","pos":["noun"],"en":[{"def":"Krakatao, Krakatau, Krakatoa","src":"wn"}],"syn":["Krakatau","Krakatoa"],"pri":0}
-{"id":"ms_Gunung_Pinatubo","k":"Gunung Pinatubo","pos":["noun"],"en":[{"def":"Pinatubo, Mount Pinatubo","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Rushmore","k":"Gunung Rushmore","pos":["noun"],"en":[{"def":"Rushmore, Mount Rushmore, Mt. Rushmore","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_Sinai","k":"Gunung Sinai","pos":["noun"],"en":[{"def":"Sinai, Mount Sinai","src":"wn"}],"pri":0}
-{"id":"ms_Gunung_St._Helens","k":"Gunung St. Helens","pos":["noun"],"en":[{"def":"Mount Saint Helens, Mount St. Helens, Mt. St. Helens","src":"wn"}],"syn":["Gunung Berapi St. Helens"],"pri":0}
-{"id":"ms_Gunung_Vesuvius","k":"Gunung Vesuvius","pos":["noun"],"en":[{"def":"Vesuvius, Mount Vesuvius, Mt. Vesuvius","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Kilimanjaro","k":"Gunung Kilimanjaro","pos":["noun"],"ms":[{"def":"Gunung tertinggi di Afrika.","src":"manual"}],"en":[{"def":"Kilimanjaro, Mount Kilimanjaro","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Krakatoa","k":"Gunung Krakatoa","pos":["noun"],"ms":[{"def":"Gunung berapi antara Jawa dengan Sumatera.","src":"manual"}],"en":[{"def":"Krakatao, Krakatau, Krakatoa","src":"wn"}],"syn":["Krakatau","Krakatoa"],"pri":0}
+{"id":"ms_Gunung_Pinatubo","k":"Gunung Pinatubo","pos":["noun"],"ms":[{"def":"Gunung berapi di Luzon, Filipina.","src":"manual"}],"en":[{"def":"Pinatubo, Mount Pinatubo","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Rushmore","k":"Gunung Rushmore","pos":["noun"],"ms":[{"def":"Gunung di Amerika yang berukir muka empat presiden.","src":"manual"}],"en":[{"def":"Rushmore, Mount Rushmore, Mt. Rushmore","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_Sinai","k":"Gunung Sinai","pos":["noun"],"ms":[{"def":"Gunung tempat Nabi Musa menerima wahyu.","src":"manual"}],"en":[{"def":"Sinai, Mount Sinai","src":"wn"}],"pri":0}
+{"id":"ms_Gunung_St._Helens","k":"Gunung St. Helens","pos":["noun"],"ms":[{"def":"Gunung berapi di negeri Washington, Amerika.","src":"manual"}],"en":[{"def":"Mount Saint Helens, Mount St. Helens, Mt. St. Helens","src":"wn"}],"syn":["Gunung Berapi St. Helens"],"pri":0}
+{"id":"ms_Gunung_Vesuvius","k":"Gunung Vesuvius","pos":["noun"],"ms":[{"def":"Gunung berapi dekat Naples, Itali.","src":"manual"}],"en":[{"def":"Vesuvius, Mount Vesuvius, Mt. Vesuvius","src":"wn"}],"pri":0}
 {"id":"ms_guram","k":"guram","pos":["adj"],"ms":[{"def":"Suram.","src":"manual"}],"en":[{"def":"gloomy, dim","src":"manual"}],"pri":1}
 {"id":"ms_gurami","k":"gurami","pos":["noun"],"ms":[{"def":"Ikan air tawar yang dimakan; kalui.","src":"manual"}],"en":[{"def":"gourami","note":"fish of the family Osphronemidae","src":"enwikt"}],"pri":8}
 {"id":"ms_gurat_batu","k":"gurat batu","pos":["adj"],"ms":[{"def":"Keras hati.","src":"manual"}],"en":[{"def":"hard-hearted, stubborn (idiom)","src":"manual"}],"pri":1}
@@ -1030,13 +1030,13 @@
 {"id":"ms_guruh","k":"guruh","pos":["noun"],"ipa":"/ɡuruh/","ms":[{"def":"Bunyi kuat di langit selepas kilat.","src":"manual"}],"en":[{"def":"thunder (sound caused by lightning)","src":"enwikt"}],"syn":["guntur","kuruh"],"pri":25}
 {"id":"ms_guru_kencing_berdiri,_murid_kencing_berlari","k":"guru kencing berdiri, murid kencing berlari","pos":["phrase"],"alt":["guru kencing berdiri anak murid kencing berlari","guru kencing berdiri murid kencing berlari"],"ms":[{"def":"Kelakuan buruk ketua akan ditiru dengan lebih buruk oleh pengikutnya.","src":"manual"}],"en":[{"def":"the followers and the lower class imitate the behavior of the leaders and the upper class, especially bad behavior","src":"enwikt"}],"pri":6}
 {"id":"ms_gurun","k":"gurun","pos":["noun"],"forms":["penggurunan"],"ms":[{"def":"Kawasan luas yang kering dan berpasir.","src":"manual"}],"en":[{"def":"desert","src":"enwikt"},{"def":"wasteland","src":"enwikt"}],"syn":["padang pasir","tanah gersang","tanah tandus"],"pri":27}
-{"id":"ms_Gurun_Atacama","k":"Gurun Atacama","pos":["noun"],"en":[{"def":"Atacama Desert","src":"wn"}],"syn":["Atacama Desert"],"pri":0}
-{"id":"ms_Gurun_Gobi","k":"Gurun Gobi","pos":["noun"],"en":[{"def":"Gobi, Gobi Desert","src":"wn"}],"syn":["Gobi","Gobi Desert"],"pri":0}
-{"id":"ms_Gurun_Kalahari","k":"Gurun Kalahari","pos":["noun"],"en":[{"def":"Kalahari, Kalahari Desert","src":"wn"}],"syn":["Kalahari","Kalahari Desert"],"pri":0}
-{"id":"ms_Gurun_Mojave","k":"Gurun Mojave","pos":["noun"],"en":[{"def":"Mohave, Mojave, Mohave Desert","src":"wn"}],"pri":0}
-{"id":"ms_Gurun_Namib","k":"Gurun Namib","pos":["noun"],"en":[{"def":"Namib Desert","src":"wn"}],"syn":["Namib Desert"],"pri":0}
+{"id":"ms_Gurun_Atacama","k":"Gurun Atacama","pos":["noun"],"ms":[{"def":"Gurun yang sangat kering di Chile.","src":"manual"}],"en":[{"def":"Atacama Desert","src":"wn"}],"syn":["Atacama Desert"],"pri":0}
+{"id":"ms_Gurun_Gobi","k":"Gurun Gobi","pos":["noun"],"ms":[{"def":"Gurun di Mongolia dan utara China.","src":"manual"}],"en":[{"def":"Gobi, Gobi Desert","src":"wn"}],"syn":["Gobi","Gobi Desert"],"pri":0}
+{"id":"ms_Gurun_Kalahari","k":"Gurun Kalahari","pos":["noun"],"ms":[{"def":"Gurun di selatan Afrika.","src":"manual"}],"en":[{"def":"Kalahari, Kalahari Desert","src":"wn"}],"syn":["Kalahari","Kalahari Desert"],"pri":0}
+{"id":"ms_Gurun_Mojave","k":"Gurun Mojave","pos":["noun"],"ms":[{"def":"Gurun di California dan sekitarnya.","src":"manual"}],"en":[{"def":"Mohave, Mojave, Mohave Desert","src":"wn"}],"pri":0}
+{"id":"ms_Gurun_Namib","k":"Gurun Namib","pos":["noun"],"ms":[{"def":"Gurun di pantai Namibia.","src":"manual"}],"en":[{"def":"Namib Desert","src":"wn"}],"syn":["Namib Desert"],"pri":0}
 {"id":"ms_Gurun_Sahara","k":"Gurun Sahara","pos":["name"],"ms":[{"def":"Gurun besar di utara Afrika.","src":"manual"}],"en":[{"def":"Sahara","note":"desert","src":"enwikt"}],"pri":6}
-{"id":"ms_Gurun_Taklamakan","k":"Gurun Taklamakan","pos":["noun"],"en":[{"def":"Taklamakan Desert, Taklimakan Desert","src":"wn"}],"syn":["Taklamakan Desert","Taklimakan Desert"],"pri":0}
+{"id":"ms_Gurun_Taklamakan","k":"Gurun Taklamakan","pos":["noun"],"ms":[{"def":"Gurun di barat China.","src":"manual"}],"en":[{"def":"Taklamakan Desert, Taklimakan Desert","src":"wn"}],"syn":["Taklamakan Desert","Taklimakan Desert"],"pri":0}
 {"id":"ms_gus","k":"gus","pos":["adv"],"ms":[{"def":"Sekali gus; serentak.","src":"manual"}],"en":[{"def":"simultaneously","src":"enwikt"}],"pri":12}
 {"id":"ms_gusar","k":"gusar","pos":["adj"],"ms":[{"def":"Bimbang; risau","src":"mswikt"}],"en":[{"def":"angry, annoyed","src":"manual"},{"def":"worried","src":"manual"}],"syn":["berang","marah"],"pri":14}
 {"id":"ms_gusi","k":"gusi","pos":["noun"],"ms":[{"def":"Bahagian daging di sekitar gigi.","src":"mswikt"}],"en":[{"def":"gum","tag":["anatomy"],"src":"enwikt"}],"pri":26}

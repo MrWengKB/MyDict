@@ -58,7 +58,7 @@
 {"id":"ms_fakulti","k":"fakulti","pos":["noun"],"ms":[{"def":"Bahagian dalam universiti.","src":"manual"}],"en":[{"def":"faculty","src":"enwikt"}],"pri":9}
 {"id":"ms_falafel","k":"falafel","pos":["noun"],"ms":[{"def":"Bebola kacang kuda yang digoreng.","src":"manual"}],"en":[{"def":"falafel","note":"Middle Eastern food","src":"enwikt"}],"pri":8}
 {"id":"ms_falak","k":"falak","pos":["noun"],"ms":[{"def":"Langit atau cakerawala.","src":"manual"}],"en":[{"def":"celestial sphere","src":"enwikt"},{"def":"ellipsis of ilmu falak","src":"enwikt"},{"def":"universe; sky; heaven","src":"enwikt"}],"syn":["alam semesta","langit"],"pri":6}
-{"id":"ms_Falange","k":"Falange","pos":["noun"],"en":[{"def":"Falange","src":"manual"}],"pri":0}
+{"id":"ms_Falange","k":"Falange","pos":["noun"],"ms":[{"def":"Parti fasis di Sepanyol dahulu.","src":"manual"}],"en":[{"def":"Falange","src":"manual"}],"pri":0}
 {"id":"ms_falanks","k":"falanks","pos":["noun"],"ms":[{"def":"Tulang jari.","src":"manual"}],"en":[{"def":"phalanx","note":"finger or toe bone","src":"enwikt"}],"pri":8}
 {"id":"ms_falanks_distal","k":"falanks distal","pos":["noun"],"ms":[{"def":"Tulang di hujung jari.","src":"manual"}],"en":[{"def":"distal phalange","note":"bone","src":"enwikt"}],"pri":8}
 {"id":"ms_falkon","k":"falkon","pos":["noun"],"ms":[{"def":"Burung pemangsa yang laju.","src":"manual"}],"en":[{"def":"falcon","note":"bird of the genus Falco","src":"enwikt"}],"syn":["helang"],"pri":8}
@@ -67,7 +67,7 @@
 {"id":"ms_family","k":"family","pos":["noun"],"ms":[{"def":"Keluarga","src":"mswikt"}],"pri":6}
 {"id":"ms_fana","k":"fana","pos":["adj"],"ms":[{"def":"Tidak kekal.","src":"manual"}],"en":[{"def":"transient, mortal, perishable","src":"manual"}],"pri":1}
 {"id":"ms_fanatik","k":"fanatik","pos":["adj"],"forms":["kefanatikan"],"ms":[{"def":"Terlalu taksub.","src":"manual"}],"en":[{"def":"fanatic","src":"enwikt"}],"syn":["cenderung","ekstrem","taksub"],"pri":14}
-{"id":"ms_Fanerozoik","k":"Fanerozoik","pos":["noun"],"en":[{"def":"Phanerozoic, Phanerozoic aeon, Phanerozoic eon","src":"wn"}],"pri":0}
+{"id":"ms_Fanerozoik","k":"Fanerozoik","pos":["noun"],"ms":[{"def":"Zaman bumi dari 540 juta tahun dahulu hingga kini.","src":"manual"}],"en":[{"def":"Phanerozoic, Phanerozoic aeon, Phanerozoic eon","src":"wn"}],"pri":0}
 {"id":"ms_fantasi","k":"fantasi","pos":["noun"],"ipa":"[fan.ta.si]","forms":["berfantasi","memfantasikan"],"ms":[{"def":"Imaginasi yang tidak dibatasi oleh kenyataan, angan-angan, khayalan","src":"mswikt"},{"def":"Ciptaan imaginasi yang tidak terbatas, sama ada dinyatakan atau semata-mata dibayangkan","src":"mswikt"},{"def":"Dipakai untuk perhiasan","src":"mswikt"}],"en":[{"def":"fantasy (imagination)","src":"enwikt"}],"syn":["dongeng"],"pri":16}
 {"id":"ms_fantastik","k":"fantastik","pos":["adj"],"ms":[{"def":"Sangat hebat atau luar biasa.","src":"manual"}],"en":[{"def":"fantastic, antic, grotesque","src":"wn"}],"pri":2}
 {"id":"ms_farad","k":"farad","pos":["noun"],"ms":[{"def":"Unit kemuatan elektrik.","src":"manual"}],"en":[{"def":"farad","note":"unit of capacitance","src":"enwikt"}],"pri":8}
@@ -144,7 +144,7 @@
 {"id":"ms_feral","k":"feral","pos":["adj"],"ms":[{"def":"Hidup liar setelah pernah dijinakkan.","src":"manual"}],"en":[{"def":"feral","note":"wild or untamed","src":"enwikt"}],"pri":8}
 {"id":"ms_feret","k":"feret","pos":["noun"],"ms":[{"def":"Haiwan kecil berbadan panjang untuk memburu arnab.","src":"manual"}],"en":[{"def":"ferret","note":"the mammal Mustela putorius furo","src":"enwikt"}],"pri":8}
 {"id":"ms_feri","k":"feri","pos":["noun"],"ms":[{"def":"Kapal yang membawa orang dan kenderaan menyeberangi air.","src":"manual"}],"en":[{"def":"ferry","src":"enwikt"}],"pri":25}
-{"id":"ms_Feringgi","k":"Feringgi","pos":["noun"],"en":[{"def":"Portuguese (old word)","src":"manual"},{"def":"European","src":"manual"}],"pri":0}
+{"id":"ms_Feringgi","k":"Feringgi","pos":["noun"],"ms":[{"def":"Sebutan lama bagi orang Portugis atau Eropah.","src":"manual"}],"en":[{"def":"Portuguese (old word)","src":"manual"},{"def":"European","src":"manual"}],"pri":0}
 {"id":"ms_fermentasi","k":"fermentasi","pos":["noun"],"ms":[{"def":"Penapaian.","src":"manual"}],"en":[{"def":"ferment, zymosis, fermenting","src":"wn"}],"syn":["penapaian"],"pri":1}
 {"id":"ms_fermium","k":"fermium","pos":["noun"],"ipa":"[fə(r)miom]","ms":[{"def":"Unsur kimia radioaktif, lambangnya Fm.","src":"manual"}],"en":[{"def":"fermium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_feromon","k":"feromon","pos":["noun"],"ms":[{"def":"Bahan kimia haiwan untuk memikat atau memberi isyarat.","src":"manual"}],"en":[{"def":"pheromone","note":"chemical","src":"enwikt"}],"pri":8}
@@ -322,7 +322,7 @@
 {"id":"ms_francaisi","k":"francaisi","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.si]","root":"francais","ms":[{"def":"Orang yang membeli hak francais.","src":"manual"}],"en":[{"def":"a franchisee","src":"enwikt"}],"pri":20}
 {"id":"ms_francaiskan","k":"francaiskan","pos":["verb"],"ipa":"[frɛn.t͡ʃai̯s.kan]","root":"francais","ms":[{"def":"Beri hak francais.","src":"manual"}],"en":[{"def":"to grant a franchise","tag":["transitive"],"src":"enwikt"},{"def":"to enfranchise","tag":["transitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_francaisor","k":"francaisor","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.sə(r)]","root":"francais","ms":[{"def":"Pemberi francais.","src":"manual"}],"en":[{"def":"a franchisor","src":"enwikt"}],"pri":8}
-{"id":"ms_Francis_Bacon","k":"Francis Bacon","pos":["noun"],"en":[{"def":"Bacon, 1st Baron Verulam, Baron Verulam","src":"wn"}],"pri":0}
+{"id":"ms_Francis_Bacon","k":"Francis Bacon","pos":["noun"],"ms":[{"def":"Ahli falsafah dan negarawan Inggeris.","src":"manual"}],"en":[{"def":"Bacon, 1st Baron Verulam, Baron Verulam","src":"wn"}],"pri":0}
 {"id":"ms_Frankfurt","k":"Frankfurt","pos":["name"],"ms":[{"def":"Bandar pusat kewangan di Jerman.","src":"manual"}],"en":[{"def":"Frankfurt","note":"Frankfurt-am-Main","src":"enwikt"}],"pri":5}
 {"id":"ms_fransisasi","k":"fransisasi","pos":["noun"],"ms":[{"def":"Proses menjadikan bersifat Perancis.","src":"manual"}],"en":[{"def":"Frenchification","note":"act or action of Frenchifying, something Frenchified","src":"enwikt"}],"pri":8}
 {"id":"ms_fransium","k":"fransium","pos":["noun"],"ms":[{"def":"Unsur logam radioaktif, lambangnya Fr.","src":"manual"}],"en":[{"def":"francium (chemical element)","src":"enwikt"}],"pri":8}
@@ -340,7 +340,7 @@
 {"id":"ms_fruktosa","k":"fruktosa","pos":["noun"],"ms":[{"def":"Sejenis gula ringkas atau monosakarida dengan formula kimia C₆H₁₂O₆.","tag":["karbohidrat"],"src":"mswikt"}],"en":[{"def":"fructose","src":"manual"}],"pri":16}
 {"id":"ms_ftalat","k":"ftalat","pos":["noun"],"ms":[{"def":"Garam atau ester asid ftalik.","src":"manual"}],"en":[{"def":"phthalate","note":"salt or ester","src":"enwikt"}],"pri":8}
 {"id":"ms_fuh","k":"fuh","pos":["intj"],"ipa":"[ˈfuh]","ms":[{"def":"Kata seru untuk menyatakan rasa lega atau kagum.","src":"manual"}],"en":[{"def":"an exclamation to express astonishment","src":"enwikt"},{"def":"exclamation to express relief from tension: phew, whew","src":"enwikt"}],"ex":[{"ms":"Fuh, laju Aziz kayuh basikal!","en":"Whew, Aziz pedals his bike fast!","src":"enwikt"},{"ms":"Fuh, nasib baik sempat tangkap telefon tercicir nak jatuh.","en":"Phew, got lucky grabbing my dropped phone from hitting the ground in time.","src":"enwikt"}],"pri":27}
-{"id":"ms_Fuji","k":"Fuji","pos":["noun"],"en":[{"def":"Fuji-san, Fujinoyama, Fujiyama","src":"wn"}],"pri":0}
+{"id":"ms_Fuji","k":"Fuji","pos":["noun"],"ms":[{"def":"Gunung tertinggi di Jepun.","src":"manual"}],"en":[{"def":"Fuji-san, Fujinoyama, Fujiyama","src":"wn"}],"pri":0}
 {"id":"ms_fukosa","k":"fukosa","pos":["noun"],"ms":[{"def":"Sejenis karbohidrat yang wujud dalam glikan.","tag":["karbohidrat"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Fulanah","k":"Fulanah","pos":["noun"],"ms":[{"def":"Kata ganti nama perempuan yang tidak dikenali.","src":"manual"}],"en":[{"def":"Jane Doe","note":"any unknown or anonymous female person","src":"enwikt"}],"pri":5}
 {"id":"ms_fulkrum","k":"fulkrum","pos":["noun"],"ms":[{"def":"Titik sokongan tuas.","src":"manual"}],"en":[{"def":"fulcrum","note":"support about which a lever pivots","src":"enwikt"}],"pri":8}

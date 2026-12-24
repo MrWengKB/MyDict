@@ -50,7 +50,7 @@
 {"id":"ms_hafal","k":"hafal","pos":["verb"],"forms":["menghafal","menghafalkan","penghafal"],"ms":[{"def":"Ingat dan dapat menyebut tanpa melihat.","src":"manual"}],"en":[{"def":"to memorise, to learn by heart","src":"enwikt"}],"pri":13}
 {"id":"ms_hafiz","k":"hafiz","pos":["noun"],"ms":[{"def":"Orang yang menghafal keseluruhan al-Quran.","src":"mswikt"}],"pri":6}
 {"id":"ms_hafnium","k":"hafnium","pos":["noun"],"ipa":"[hafniom]","ms":[{"def":"Unsur logam, lambangnya Hf.","src":"manual"}],"en":[{"def":"hafnium","src":"enwikt"}],"pri":8}
-{"id":"ms_Hagai","k":"Hagai","pos":["noun"],"en":[{"def":"Haggai, Book of Haggai","src":"manual"}],"pri":0}
+{"id":"ms_Hagai","k":"Hagai","pos":["noun"],"ms":[{"def":"Kitab dalam Perjanjian Lama.","src":"manual"}],"en":[{"def":"Haggai, Book of Haggai","src":"manual"}],"pri":0}
 {"id":"ms_Hagar","k":"Hagar","pos":["name"],"ms":[{"def":"Isteri Nabi Ibrahim dan ibu Nabi Ismail.","src":"manual"}],"en":[{"def":"Hagar","note":"mother of Ishmael","src":"enwikt"}],"pri":5}
 {"id":"ms_haghok","k":"haghok","pos":["adj"],"ms":[{"def":"Keadaan huru-hara, tidak tenang, kacau, atau kecoh; rusuh, kacau, kecoh","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Jangan buat haghok kat sini, orang tengah sibuk.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_hah","k":"hah","pos":["intj"],"ms":[{"def":"Kata seru kerana terkejut, lega atau bertanya.","src":"manual"}],"en":[{"def":"whew","note":"an expressive sound made indicating the release of one's inner tension","src":"enwikt"}],"pri":8}
@@ -245,7 +245,7 @@
 {"id":"ms_hantu_kubur","k":"hantu kubur","ms":[{"def":"Hantu yang dikatakan tinggal di kubur.","src":"manual"}],"en":[{"def":"graveyard ghost","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_hantu_lapar","k":"hantu lapar","pos":["noun"],"ms":[{"def":"Roh yang kelaparan dalam kepercayaan Buddha.","src":"manual"}],"en":[{"def":"hungry ghost","note":"in Buddhism, a type of supernatural being","src":"enwikt"}],"pri":8}
 {"id":"ms_hantu_raya","k":"hantu raya","pos":["noun"],"ms":[{"def":"Sejenis hantu dengan kuasa yang kuat yang bertindak sebagai pembantu bagi pihak tuannya.","tag":["mitologi","budaya rakyat"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Hanukkah","k":"Hanukkah","pos":["noun"],"en":[{"def":"Channukah, Channukkah, Chanukah","src":"wn"}],"pri":0}
+{"id":"ms_Hanukkah","k":"Hanukkah","pos":["noun"],"ms":[{"def":"Perayaan cahaya orang Yahudi selama lapan hari.","src":"manual"}],"en":[{"def":"Channukah, Channukkah, Chanukah","src":"wn"}],"pri":0}
 {"id":"ms_hanya","k":"hanya","pos":["adv","conj"],"ipa":"/haɲə/","alt":["hnya"],"ms":[{"def":"Melibatkan satu atau suatu benda atau perkara yang dikhususkan.","src":"mswikt","pos":"adv"}],"en":[{"def":"only","src":"enwikt","pos":"conj"}],"syn":["cuma"],"pri":64}
 {"id":"ms_hanya_satu","k":"hanya satu","pos":["adj"],"ms":[{"def":"Satu sahaja.","src":"manual"}],"en":[{"def":"only one","src":"manual"}],"pri":1}
 {"id":"ms_hanye","k":"hanye","pos":["adj"],"ms":[{"def":"Amis","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Hanye ikan itu.","src":"mswikt","s":0}],"pri":5}
@@ -296,26 +296,26 @@
 {"id":"ms_hari","k":"hari","pos":["noun"],"ipa":"/ha.ri/","forms":["harian","seharian","sehari","berhari-hari","sehari-hari","sehari-harian","berhari","berhari-harian"],"comp":["tengah hari","hari ini","hari minggu","hari keputeraan","hari raya","petang hari","malam hari","hari bulan","hari kiamat","belakang hari","gaji hari","hari jadi//hari lahir","tempoh hari","Hari Dua","Hari Empat","Hari Kebangsaan","Hari Lima","Hari Satu","Hari Tiga","Hari Arafah","Hari Buruh//Hari Pekerja","Hari Enam","Hari Kekasih//Hari Valentine","Hari Kemerdekaan","Hari Minggu","Hari Raya Aidilfitri//Hari Raya Puasa"],"ms":[{"def":"Masa dari matahari terbit hingga matahari terbit sekali lagi (masa sekali bumi berpusing pada paksinya, 24 jam).","src":"mswikt"},{"def":"Siang hari: masa dari matahari terbit hingga matahari terbenam.","src":"mswikt"},{"def":"Bahagian dari masa antara matahari terbit hingga matahari terbit sekali lagi.","src":"mswikt"},{"def":"Keadaan cuaca pada sesuatu waktu.","src":"manual"},{"def":"Masa kerja dalam satu hari.","src":"mswikt"},{"def":"Masa yang lalu atau yang akan datang.","src":"mswikt"}],"en":[{"def":"day: A period of time equal or almost equal to a full day-night cycle, being 24 hours long","src":"enwikt"}],"syn":["yaum"],"ex":[{"ms":"Ada tujuh hari dalam seminggu, iaitu hari Ahad (Minggu), Isnin, Selasa, Rabu, Khamis, Jumaat, dan Sabtu.","src":"mswikt","s":0},{"ms":"Hari ini kami bekerja setengah hari.","src":"mswikt","s":1},{"ms":"Kerana hari hujan, dia tidak keluar rumah.","src":"mswikt","s":3},{"ms":"Dia mendapat gaji tiga ringgit sehari.","src":"mswikt","s":4},{"ms":"Dia telah membeli sebuah rumah untuk hari tuanya.","src":"mswikt","s":5}],"pri":79}
 {"id":"ms_hari_Ahad","k":"hari Ahad","ms":[{"def":"Hari pertama dalam minggu.","src":"manual"}],"en":[{"def":"Sunday","src":"enwikt"}],"syn":["minggu","Ahd","hari minggu"],"pri":6,"pos":["name"]}
 {"id":"ms_harian","k":"harian","pos":["adj","adv"],"root":"hari","ms":[{"def":"Berlaku atau diadakan setiap hari.","src":"mswikt","pos":"adj"},{"def":"Setiap hari.","src":"mswikt"}],"en":[{"def":"daily","src":"enwikt","pos":"adv"}],"syn":["sehari-hari"],"pri":37}
-{"id":"ms_Hari_Angkatan_Tentera","k":"Hari Angkatan Tentera","pos":["noun"],"en":[{"def":"Armed Forces Day","src":"manual"}],"pri":0}
-{"id":"ms_Hari_April_Fool","k":"Hari April Fool","pos":["noun"],"en":[{"def":"All Fools' day, April Fools', April Fools' day","src":"wn"}],"pri":0}
+{"id":"ms_Hari_Angkatan_Tentera","k":"Hari Angkatan Tentera","pos":["noun"],"ms":[{"def":"Hari untuk menghormati tentera.","src":"manual"}],"en":[{"def":"Armed Forces Day","src":"manual"}],"pri":0}
+{"id":"ms_Hari_April_Fool","k":"Hari April Fool","pos":["noun"],"ms":[{"def":"Hari bergurau senda pada 1 April.","src":"manual"}],"en":[{"def":"All Fools' day, April Fools', April Fools' day","src":"wn"}],"pri":0}
 {"id":"ms_Hari_Arafah","k":"Hari Arafah","ms":[{"def":"Hari kesembilan Zulhijah ketika jemaah haji berada di Arafah.","src":"manual"}],"en":[{"def":"Day of Arafah","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_hari_Arafah","k":"hari Arafah","pos":["noun"],"ms":[{"def":"Hari wuquf dalam haji pada 9 Zulhijah dalam takwim Islam.","src":"mswikt"}],"pri":4}
 {"id":"ms_haribaan","k":"haribaan","pos":["noun"],"ms":[{"def":"Pangkuan.","src":"manual"},{"def":"Hadapan Tuhan.","src":"manual"}],"en":[{"def":"lap","src":"manual"},{"def":"presence (of God)","src":"manual"}],"syn":["pangkuan"],"pri":1}
 {"id":"ms_Hari_Bapa","k":"Hari Bapa","pos":["noun"],"ms":[{"def":"Hari untuk menghargai bapa.","src":"manual"}],"en":[{"def":"Father's Day","note":"holiday in celebration of fatherhood","src":"enwikt"}],"pri":5}
-{"id":"ms_Hari_Bastille","k":"Hari Bastille","pos":["noun"],"en":[{"def":"14 July, Bastille Day","src":"wn"}],"pri":0}
+{"id":"ms_Hari_Bastille","k":"Hari Bastille","pos":["noun"],"ms":[{"def":"Hari kebangsaan Perancis pada 14 Julai.","src":"manual"}],"en":[{"def":"14 July, Bastille Day","src":"wn"}],"pri":0}
 {"id":"ms_hari_bekerja","k":"hari bekerja","pos":["noun"],"ms":[{"def":"Hari orang bekerja.","src":"manual"}],"en":[{"def":"working day","note":"day of a week in which work is done","src":"enwikt"}],"pri":8}
-{"id":"ms_Hari_Bendera","k":"Hari Bendera","pos":["noun"],"en":[{"def":"Flag Day","src":"manual"}],"syn":["Hari Bendera Argentina"],"pri":0}
-{"id":"ms_Hari_Bendera_Argentina","k":"Hari Bendera Argentina","pos":["noun"],"en":[{"def":"Flag Day (Argentina)","src":"manual"}],"syn":["Hari Bendera"],"pri":0}
+{"id":"ms_Hari_Bendera","k":"Hari Bendera","pos":["noun"],"ms":[{"def":"Hari untuk menghormati bendera negara.","src":"manual"}],"en":[{"def":"Flag Day","src":"manual"}],"syn":["Hari Bendera Argentina"],"pri":0}
+{"id":"ms_Hari_Bendera_Argentina","k":"Hari Bendera Argentina","pos":["noun"],"ms":[{"def":"Hari menghormati bendera Argentina.","src":"manual"}],"en":[{"def":"Flag Day (Argentina)","src":"manual"}],"syn":["Hari Bendera"],"pri":0}
 {"id":"ms_hari_besar","k":"hari besar","ms":[{"def":"Hari perayaan.","src":"manual"}],"en":[{"def":"holiday; festival","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_hari_bulan","k":"hari bulan","pos":["noun"],"ms":[{"def":"Tarikh.","src":"manual"}],"en":[{"def":"date","src":"enwikt"}],"syn":["tarikh","tanggal"],"pri":7}
 {"id":"ms_Hari_Bumi","k":"Hari Bumi","pos":["name"],"ms":[{"def":"Hari peringatan khas yang ditetapkan pada 22 April di peringkat antarabangsa sebagai hari kesedaran menjaga alam sekitar.","src":"mswikt"}],"en":[{"def":"Earth Day","src":"mswikt"}],"pri":4}
 {"id":"ms_Hari_Buruh","k":"Hari Buruh","pos":["name"],"ms":[{"def":"Hari Pekerja; hari memperingati perjuangan dan usaha para buruh atau pekerja, biasanya pada 1 Mei secara global.","src":"mswikt"}],"en":[{"def":"May Day","note":"workers' holiday","src":"enwikt"}],"pri":9}
 {"id":"ms_Hari_Buruh//Hari_Pekerja","k":"Hari Buruh//Hari Pekerja","ms":[{"def":"Hari menghargai pekerja pada 1 Mei.","src":"manual"}],"en":[{"def":"Labor Day","src":"enwikt"}],"pri":4,"pos":["name"]}
-{"id":"ms_Hari_Columbus","k":"Hari Columbus","pos":["noun"],"en":[{"def":"Columbus Day, Discovery Day, October 12","src":"wn"}],"pri":0}
+{"id":"ms_Hari_Columbus","k":"Hari Columbus","pos":["noun"],"ms":[{"def":"Hari memperingati ketibaan Columbus di Amerika.","src":"manual"}],"en":[{"def":"Columbus Day, Discovery Day, October 12","src":"wn"}],"pri":0}
 {"id":"ms_hari_cuti","k":"hari cuti","ms":[{"def":"Hari tidak bekerja atau bersekolah.","src":"manual"}],"en":[{"def":"holiday; day off","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_hari_demi_hari","k":"hari demi hari","pos":["adv"],"ms":[{"def":"Setiap hari berturut-turut.","src":"manual"}],"en":[{"def":"day after day","note":"For an indefinite number of days","src":"enwikt"}],"pri":8}
 {"id":"ms_Hari_Dua","k":"Hari Dua","pos":["name"],"ms":[{"def":"Hari Selasa.","src":"manual"}],"en":[{"def":"Tuesday","tag":["Malacca","Singapore"],"src":"enwikt"}],"syn":["Selasa"],"pri":5}
-{"id":"ms_Hari_Easter","k":"Hari Easter","pos":["noun"],"en":[{"def":"Easter","src":"wn"}],"pri":0}
+{"id":"ms_Hari_Easter","k":"Hari Easter","pos":["noun"],"ms":[{"def":"Hari orang Kristian memperingati kebangkitan Jesus.","src":"manual"}],"en":[{"def":"Easter","src":"wn"}],"pri":0}
 {"id":"ms_Hari_Empat","k":"Hari Empat","ms":[{"def":"Hari Khamis.","src":"manual"}],"en":[{"def":"Thursday","src":"enwikt"}],"pri":5,"pos":["name"]}
 {"id":"ms_Hari_Enam","k":"Hari Enam","ms":[{"def":"Hari Sabtu.","src":"manual"}],"en":[{"def":"Saturday","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_hari_gaji","k":"hari gaji","pos":["noun"],"ms":[{"def":"Hari menerima gaji.","src":"manual"}],"en":[{"def":"payday","src":"wn"}],"pri":1}
@@ -336,7 +336,7 @@
 {"id":"ms_hari_kemerdekaan","k":"hari kemerdekaan","pos":["noun"],"ms":[{"def":"Hari memperingati kemerdekaan negara.","src":"manual"}],"en":[{"def":"independence day","note":"annual celebration","src":"enwikt"}],"pri":8}
 {"id":"ms_hari_keputeraan","k":"hari keputeraan","pos":["noun"],"ipa":"/ha.ri.kə.pu.tə.ra.ʔan/","ms":[{"def":"Hari seseorang ahli kerabat diraja atau nabi diputerakan (dilahirkan).","tag":["bahasa dalam"],"src":"mswikt"}],"en":[{"def":"royalty birthday","src":"enwikt"}],"pri":12}
 {"id":"ms_hari_kerja","k":"hari kerja","pos":["noun"],"ms":[{"def":"Hari orang bekerja.","src":"manual"}],"en":[{"def":"working day","note":"day of a week in which work is done","src":"enwikt"}],"pri":9}
-{"id":"ms_Hari_Kesyukuran","k":"Hari Kesyukuran","pos":["noun"],"en":[{"def":"Thanksgiving, Thanksgiving Day","src":"wn"}],"pri":0}
+{"id":"ms_Hari_Kesyukuran","k":"Hari Kesyukuran","pos":["noun"],"ms":[{"def":"Perayaan bersyukur di Amerika pada bulan November.","src":"manual"}],"en":[{"def":"Thanksgiving, Thanksgiving Day","src":"wn"}],"pri":0}
 {"id":"ms_hari_kiamat","k":"hari kiamat","ms":[{"def":"Hari kebinasaan dunia.","src":"manual"}],"en":[{"def":"judgement day","src":"enwikt"}],"syn":["wahyu"],"pri":7,"pos":["noun"]}
 {"id":"ms_hari_konvo","k":"hari konvo","pos":["noun"],"ms":[{"def":"Hari menerima ijazah.","src":"manual"}],"en":[{"def":"commencement","note":"day degrees are conferred","src":"enwikt"}],"pri":8}
 {"id":"ms_Hari_Kualiti","k":"Hari Kualiti","pos":["name"],"ms":[{"def":"Suatu hari majlis yang dianjurkan oleh syarikat atau pertubuhan untuk menghargai pekerja, kakitangan dsb. yang berprestasi tinggi.","src":"mswikt"}],"pri":4}
@@ -347,7 +347,7 @@
 {"id":"ms_harimau_akar","k":"harimau akar","pos":["noun"],"ipa":"/harimau̯ aka(r)/","ms":[{"def":"Harimau kecil yang pandai memanjat pokok.","src":"manual"}],"en":[{"def":"clouded leopard (medium sized arboreal cat)","src":"enwikt"}],"syn":["harimau dahan"],"pri":8}
 {"id":"ms_harimau_Bali","k":"harimau Bali","pos":["noun"],"ms":[{"def":"Harimau dari Bali yang sudah pupus.","src":"manual"}],"en":[{"def":"Bali tiger","note":"tiger","src":"enwikt"}],"pri":5}
 {"id":"ms_harimau_belang","k":"harimau belang","pos":["noun"],"ipa":"/harimau̯ bəlaŋ/","ms":[{"def":"Haiwan buas besar yang berbelang hitam.","src":"manual"}],"en":[{"def":"tiger (The mammal Panthera tigris)","src":"enwikt"}],"syn":["harimau","harimau dandi","harimau loreng","harimau terung kasau","macan loreng","pak belang"],"pri":8}
-{"id":"ms_Harimau_Benggala","k":"Harimau Benggala","pos":["noun"],"en":[{"def":"Bengal tiger","src":"wn"}],"pri":0}
+{"id":"ms_Harimau_Benggala","k":"Harimau Benggala","pos":["noun"],"ms":[{"def":"Harimau yang hidup di India dan sekitarnya.","src":"manual"}],"en":[{"def":"Bengal tiger","src":"wn"}],"pri":0}
 {"id":"ms_harimau_Benggala","k":"harimau Benggala","ms":[{"def":"Harimau dari India dan Bangladesh.","src":"manual"}],"en":[{"def":"Bengal tiger","src":"enwikt"}],"pri":5,"pos":["noun"]}
 {"id":"ms_harimau_bertempik_tak_memakan_orang","k":"harimau bertempik tak memakan orang","pos":["phrase"],"ms":[{"def":"Orang yang banyak mengugut biasanya tidak bertindak.","src":"manual"}],"en":[{"def":"barking dogs seldom bite","note":"people who make threats rarely carry them out","src":"enwikt"}],"pri":8}
 {"id":"ms_harimau_bintang","k":"harimau bintang","pos":["noun"],"ipa":"/harimau̯ bintaŋ/","ms":[{"def":"Harimau berbintik-bintik hitam.","src":"manual"}],"en":[{"def":"leopard (a large wild cat with a spotted coat, Panthera pardus)","src":"enwikt"}],"syn":["macan tutul"],"pri":8}
@@ -368,11 +368,11 @@
 {"id":"ms_harimau_menangis//daging_harimau_menangis","k":"harimau menangis//daging harimau menangis","ms":[{"def":"Daging dada lembu.","src":"manual"}],"en":[{"def":"brisket","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_harimau_menderam_tak_menangkap","k":"harimau menderam tak menangkap","pos":["phrase"],"ms":[{"def":"Orang yang banyak mengugut biasanya tidak bertindak.","src":"manual"}],"en":[{"def":"barking dogs seldom bite","note":"people who make threats rarely carry them out","src":"enwikt"}],"pri":8}
 {"id":"ms_harimau_mengaum_jarang_menangkap","k":"harimau mengaum jarang menangkap","pos":["phrase"],"ms":[{"def":"Orang yang banyak mengugut biasanya tidak bertindak.","src":"manual"}],"en":[{"def":"barking dogs seldom bite","note":"people who make threats rarely carry them out","src":"enwikt"}],"pri":8}
-{"id":"ms_Harimau_Pembebasan_Tamil_Eelam","k":"Harimau Pembebasan Tamil Eelam","pos":["noun"],"en":[{"def":"LTTE, Tigers, Liberation Tigers of Tamil Eelam","src":"wn"}],"syn":["Pembebasan Harimau Tamil Eelam"],"pri":0}
+{"id":"ms_Harimau_Pembebasan_Tamil_Eelam","k":"Harimau Pembebasan Tamil Eelam","pos":["noun"],"ms":[{"def":"Kumpulan bersenjata Tamil di Sri Lanka dahulu.","src":"manual"}],"en":[{"def":"LTTE, Tigers, Liberation Tigers of Tamil Eelam","src":"wn"}],"syn":["Pembebasan Harimau Tamil Eelam"],"pri":0}
 {"id":"ms_harimau_peturun","k":"harimau peturun","pos":["noun"],"ms":[{"def":"Harimau kumbang yang berbulu hitam.","src":"manual"}],"en":[{"def":"panther (big cat with black fur)","src":"enwikt"}],"syn":["harimau kumbang"],"pri":8}
 {"id":"ms_harimau_telap","k":"harimau telap","ms":[{"def":"Kucing liar Asia berbulu keemasan.","src":"manual"}],"en":[{"def":"Asian golden cat","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_harimau_terung_kasau","k":"harimau terung kasau","pos":["noun"],"ms":[{"def":"Harimau yang belangnya besar.","src":"manual"}],"en":[{"def":"tiger (The mammal Panthera tigris)","src":"enwikt"}],"syn":["harimau","harimau belang","harimau dandi","harimau loreng","macan loreng","pak belang"],"pri":6}
-{"id":"ms_Hari_Memperingati_Kekasih","k":"Hari Memperingati Kekasih","pos":["noun"],"en":[{"def":"Valentine's Day","src":"manual"}],"pri":0}
+{"id":"ms_Hari_Memperingati_Kekasih","k":"Hari Memperingati Kekasih","pos":["noun"],"ms":[{"def":"Hari kekasih pada 14 Februari.","src":"manual"}],"en":[{"def":"Valentine's Day","src":"manual"}],"pri":0}
 {"id":"ms_hari_mendung","k":"hari mendung","ms":[{"def":"Hari yang langitnya gelap.","src":"manual"}],"en":[{"def":"cloudy day","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Hari_Merdeka","k":"Hari Merdeka","pos":["name"],"ms":[{"def":"Hari memperingati kemerdekaan negara.","src":"manual"}],"en":[{"def":"Independence Day","note":"holiday","src":"enwikt"},{"def":"Merdeka Day","note":"independence day of Malaysia","src":"enwikt"}],"pri":6}
 {"id":"ms_hari_Merdeka","k":"hari Merdeka","pos":["noun"],"ipa":"/ha.ri mər.de.ka/","ms":[{"def":"Hari menyambut atau memperingati kemerdekaan negara.","src":"mswikt"}],"pri":4}
@@ -398,12 +398,12 @@
 {"id":"ms_Hari_Raya_Korban","k":"Hari Raya Korban","pos":["name"],"ms":[{"def":"Hari besar Islam yang dirayakan pada 10 Zulhijah.","src":"mswikt"}],"en":[{"def":"synonym of Hari Raya Aidiladha","src":"enwikt","of":"Hari Raya Aidiladha"}],"syn":["Hari Raya Aidiladha","Hari Raya Haji","hari raya besar","lebaran besar"],"pri":8}
 {"id":"ms_Hari_Raya_Puasa","k":"Hari Raya Puasa","pos":["name"],"ms":[{"def":"Hari raya Islam pada bulan Syawal; Hari Raya Aidilfitri.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"synonym of Hari Raya Aidilfitri","tag":["Islam"],"src":"enwikt","of":"Hari Raya Aidilfitri"}],"pri":9}
 {"id":"ms_Haris","k":"Haris","pos":["name"],"ipa":"[ha.res]","alt":["Harith"],"ms":[{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"a male given name","src":"enwikt"}],"pri":4}
-{"id":"ms_Hari_Saint_Patrick","k":"Hari Saint Patrick","pos":["noun"],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari St. Patrick"],"pri":0}
-{"id":"ms_Hari_Santo_Patrick","k":"Hari Santo Patrick","pos":["noun"],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn","tag":["Indonesian"]}],"syn":["Hari St. Patrick","Hari Saint Patrick"],"pri":0}
+{"id":"ms_Hari_Saint_Patrick","k":"Hari Saint Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari St. Patrick"],"pri":0}
+{"id":"ms_Hari_Santo_Patrick","k":"Hari Santo Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn","tag":["Indonesian"]}],"syn":["Hari St. Patrick","Hari Saint Patrick"],"pri":0}
 {"id":"ms_Hari_Santo_Stefanus","k":"Hari Santo Stefanus","pos":["name"],"ms":[{"def":"Hari perayaan Kristian selepas Krismas.","src":"manual"}],"en":[{"def":"St. Stephen's Day","note":"Christian holiday commemorating Saint Stephen","src":"enwikt"}],"pri":5}
 {"id":"ms_Hari_Satu","k":"Hari Satu","pos":["name"],"ms":[{"def":"Hari Isnin.","src":"manual"}],"en":[{"def":"Monday","tag":["Malacca","Singapore"],"src":"enwikt"}],"syn":["Isnin"],"pri":5}
 {"id":"ms_hari_sekolah","k":"hari sekolah","pos":["noun"],"ms":[{"def":"Hari murid pergi ke sekolah.","src":"manual"}],"en":[{"def":"school day","src":"wn"}],"pri":1}
-{"id":"ms_Hari_St._Patrick","k":"Hari St. Patrick","pos":["noun"],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari Saint Patrick"],"pri":0}
+{"id":"ms_Hari_St._Patrick","k":"Hari St. Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari Saint Patrick"],"pri":0}
 {"id":"ms_Hari_Tahun_Baharu","k":"Hari Tahun Baharu","pos":["name"],"ms":[{"def":"Suatu hari perayaan menyambut ketibaan tahun baharu pada 1 Januari dalam takwim Masihi.","src":"mswikt"}],"pri":4}
 {"id":"ms_hari_takkan_siang_sahaja","k":"hari takkan siang sahaja","pos":["phrase"],"ms":[{"def":"Hidup tidak selalu senang; keadaan akan berubah.","src":"manual"}],"en":[{"def":"every cloud has a silver lining","note":"in every bad situation there is an element of good","src":"enwikt"}],"pri":8}
 {"id":"ms_Harith","k":"Harith","pos":["name"],"ipa":"[ha.res]","ms":[{"def":"Nama lelaki, bentuk lain bagi \"Haris\".","src":"manual"}],"en":[{"def":"alternative form of Haris","of":"Haris","src":"enwikt"}],"pri":4}
@@ -554,8 +554,8 @@
 {"id":"ms_hembus_nafas_terakhir","k":"hembus nafas terakhir","pos":["verb"],"ms":[{"def":"Mati, meninggal dunia","tag":["eufemisme"],"src":"mswikt"}],"pri":6}
 {"id":"ms_hemiplegia","k":"hemiplegia","pos":["noun"],"ms":[{"def":"Lumpuh sebelah badan.","src":"manual"}],"en":[{"def":"hemiplegia, unilateral paralysis","src":"wn"}],"pri":1}
 {"id":"ms_hemisfera","k":"hemisfera","pos":["noun"],"root":"sfera","ms":[{"def":"Separuh bahagian Bumi.","tag":["geografi"],"src":"mswikt"},{"def":"Separuh sfera atau bola.","tag":["geometri"],"src":"mswikt"}],"en":[{"def":"hemisphere","note":"half of the Earth","src":"enwikt"}],"pri":23}
-{"id":"ms_Hemisfera_Selatan","k":"Hemisfera Selatan","pos":["noun"],"en":[{"def":"southern hemisphere","src":"wn"}],"pri":0}
-{"id":"ms_Hemisfera_Utara","k":"Hemisfera Utara","pos":["noun"],"en":[{"def":"northern hemisphere","src":"wn"}],"pri":0}
+{"id":"ms_Hemisfera_Selatan","k":"Hemisfera Selatan","pos":["noun"],"ms":[{"def":"Separuh bumi di sebelah selatan Khatulistiwa.","src":"manual"}],"en":[{"def":"southern hemisphere","src":"wn"}],"pri":0}
+{"id":"ms_Hemisfera_Utara","k":"Hemisfera Utara","pos":["noun"],"ms":[{"def":"Separuh bumi di sebelah utara Khatulistiwa.","src":"manual"}],"en":[{"def":"northern hemisphere","src":"wn"}],"pri":0}
 {"id":"ms_hemo-","k":"hemo-","pos":["prefix"],"ms":[{"def":"Awalan berkenaan darah.","src":"mswikt"}],"pri":6}
 {"id":"ms_hemodialisis","k":"hemodialisis","pos":["noun"],"ms":[{"def":"Pencucian darah dengan mesin.","src":"manual"}],"en":[{"def":"haemodialysis, hemodialysis","src":"wn"}],"pri":1}
 {"id":"ms_hemofilia","k":"hemofilia","pos":["noun"],"ms":[{"def":"Penyakit darah sukar beku.","src":"manual"}],"en":[{"def":"haemophilia, hemophilia, bleeder's disease","src":"wn"}],"pri":1}
@@ -715,7 +715,7 @@
 {"id":"ms_hinaan","k":"hinaan","pos":["noun"],"root":"hina","ms":[{"def":"Perbuatan dan gaya menghina.","src":"mswikt"},{"def":"Perkataan-perkataan yang digunakan untuk menghina.","src":"mswikt"}],"en":[{"def":"insult, abuse","src":"manual"}],"syn":["cacian"],"pri":19}
 {"id":"ms_Hinayana","k":"Hinayana","pos":["name"],"ms":[{"def":"Aliran awal agama Buddha.","src":"manual"}],"en":[{"def":"Hinayana","note":"school of Buddhism","src":"enwikt"}],"pri":5}
 {"id":"ms_Hindi","k":"Hindi","pos":["name"],"ms":[{"def":"Bahasa utama di utara India.","src":"manual"}],"en":[{"def":"Hindi","note":"language","src":"enwikt"}],"pri":14}
-{"id":"ms_Hindia_Belanda_Timur","k":"Hindia Belanda Timur","pos":["noun"],"en":[{"def":"Dutch East Indies","src":"manual"}],"syn":["Hindia Timur Belanda"],"pri":0}
+{"id":"ms_Hindia_Belanda_Timur","k":"Hindia Belanda Timur","pos":["noun"],"ms":[{"def":"Indonesia semasa dijajah oleh Belanda.","src":"manual"}],"en":[{"def":"Dutch East Indies","src":"manual"}],"syn":["Hindia Timur Belanda"],"pri":0}
 {"id":"ms_Hindia_Timur_Belanda","k":"Hindia Timur Belanda","pos":["name"],"ms":[{"def":"Nama lama Indonesia di bawah Belanda.","src":"manual"}],"en":[{"def":"Dutch East Indies","note":"a former Dutch colony in modern-day Indonesia","src":"enwikt"}],"pri":6}
 {"id":"ms_Hindu","k":"Hindu","pos":["name"],"ms":[{"def":"Agama utama di India.","src":"manual"}],"en":[{"def":"Hinduism","note":"religion","src":"enwikt"}],"pri":20}
 {"id":"ms_Hinduisme","k":"Hinduisme","pos":["name"],"ms":[{"def":"Agama Hindu.","src":"manual"}],"en":[{"def":"Hinduism","note":"religion","src":"enwikt"}],"pri":14}
@@ -801,9 +801,9 @@
 {"id":"ms_hitung_panjang","k":"hitung panjang","pos":["noun"],"ms":[{"def":"Purata.","src":"manual"}],"en":[{"def":"average","note":"arithmetic mean","src":"enwikt"}],"pri":8}
 {"id":"ms_hiu","k":"hiu","pos":["noun"],"ms":[{"def":"Bentuk lama bagi \"yu\".","src":"manual"}],"en":[{"def":"obsolete form of yu","of":"yu","src":"enwikt"}],"pri":2}
 {"id":"ms_Hizbullah","k":"Hizbullah","pos":["name"],"ms":[{"def":"Parti dan kumpulan bersenjata Syiah di Lubnan.","src":"manual"}],"en":[{"def":"Hezbollah","src":"enwikt"}],"pri":6}
-{"id":"ms_Hizbu_Tahrir_Malaysia","k":"Hizbu Tahrir Malaysia","pos":["noun"],"en":[{"def":"Hizb ut-Tahrir Malaysia","src":"manual"}],"syn":["Hizbut Tahrir Malaysia"],"pri":0}
-{"id":"ms_Hizbut_Tahrir","k":"Hizbut Tahrir","pos":["noun"],"en":[{"def":"Hizb ut-Tahrir","src":"manual"}],"pri":0}
-{"id":"ms_Hizbut_Tahrir_Malaysia","k":"Hizbut Tahrir Malaysia","pos":["noun"],"en":[{"def":"Hizb ut-Tahrir Malaysia","src":"manual"}],"syn":["Hizbu Tahrir Malaysia"],"pri":0}
+{"id":"ms_Hizbu_Tahrir_Malaysia","k":"Hizbu Tahrir Malaysia","pos":["noun"],"ms":[{"def":"Cawangan Hizbut Tahrir di Malaysia.","src":"manual"}],"en":[{"def":"Hizb ut-Tahrir Malaysia","src":"manual"}],"syn":["Hizbut Tahrir Malaysia"],"pri":0}
+{"id":"ms_Hizbut_Tahrir","k":"Hizbut Tahrir","pos":["noun"],"ms":[{"def":"Parti yang mahu menubuhkan khilafah.","src":"manual"}],"en":[{"def":"Hizb ut-Tahrir","src":"manual"}],"pri":0}
+{"id":"ms_Hizbut_Tahrir_Malaysia","k":"Hizbut Tahrir Malaysia","pos":["noun"],"ms":[{"def":"Cawangan Hizbut Tahrir di Malaysia.","src":"manual"}],"en":[{"def":"Hizb ut-Tahrir Malaysia","src":"manual"}],"syn":["Hizbu Tahrir Malaysia"],"pri":0}
 {"id":"ms_hlm","k":"hlm","pos":["noun"],"ms":[{"def":"Singkatan bagi \"halaman\".","src":"manual"}],"en":[{"def":"pp.","note":"pages","src":"enwikt"}],"pri":8}
 {"id":"ms_hlm.","k":"hlm.","pos":["noun"],"ms":[{"def":"Singkatan bagi halaman.","of":"halaman","src":"mswikt"}],"pri":2}
 {"id":"ms_hm","k":"hm","pos":["intj"],"ms":[{"def":"Bunyi ketika berfikir atau ragu-ragu.","src":"manual"}],"en":[{"def":"hmm","note":"indicating thinking or pondering","src":"enwikt"}],"pri":8}
@@ -903,12 +903,12 @@
 {"id":"ms_hukuman_mati","k":"hukuman mati","pos":["noun"],"ms":[{"def":"Sejenis hukuman bagi suatu jenayah yang melibatkan mematikan penjenayah dengan suatu kaedah.","src":"mswikt"}],"en":[{"def":"capital punishment (punishment by death)","src":"enwikt"}],"pri":18}
 {"id":"ms_hukuman_penjara","k":"hukuman penjara","pos":["noun"],"ms":[{"def":"Hukuman dikurung di penjara.","src":"manual"}],"en":[{"def":"imprisonment, prison sentence","src":"manual"}],"syn":["pemenjaraan"],"pri":1}
 {"id":"ms_hukuman_penjara_seumur_hidup","k":"hukuman penjara seumur hidup","pos":["noun"],"ms":[{"def":"Hukuman dipenjara hingga mati atau untuk tempoh sangat lama.","src":"manual"}],"en":[{"def":"life imprisonment","src":"wn"}],"pri":1}
-{"id":"ms_Hukum_Avogadro","k":"Hukum Avogadro","pos":["noun"],"en":[{"def":"Avogadro's hypothesis, Avogadro's law","src":"wn"}],"pri":0}
-{"id":"ms_Hukum_Boyle","k":"Hukum Boyle","pos":["noun"],"en":[{"def":"Boyle's law, Mariotte's law","src":"wn"}],"pri":0}
+{"id":"ms_Hukum_Avogadro","k":"Hukum Avogadro","pos":["noun"],"ms":[{"def":"Hukum tentang bilangan molekul di dalam gas.","src":"manual"}],"en":[{"def":"Avogadro's hypothesis, Avogadro's law","src":"wn"}],"pri":0}
+{"id":"ms_Hukum_Boyle","k":"Hukum Boyle","pos":["noun"],"ms":[{"def":"Hukum tentang tekanan dan isi padu gas.","src":"manual"}],"en":[{"def":"Boyle's law, Mariotte's law","src":"wn"}],"pri":0}
 {"id":"ms_hukum_gantung","k":"hukum gantung","pos":["noun"],"ms":[{"def":"Hukuman mati dengan digantung.","src":"manual"}],"en":[{"def":"death by hanging","src":"manual"}],"syn":["hukuman gantung"],"pri":1}
-{"id":"ms_Hukum_Hooke","k":"Hukum Hooke","pos":["noun"],"en":[{"def":"Hooke's law","src":"wn"}],"pri":0}
-{"id":"ms_Hukum_Murphy","k":"Hukum Murphy","pos":["noun"],"en":[{"def":"Murphy's Law, Sod's Law","src":"wn"}],"pri":0}
-{"id":"ms_Hukum_Ohm","k":"Hukum Ohm","pos":["noun"],"en":[{"def":"Ohm's law","src":"wn"}],"pri":0}
+{"id":"ms_Hukum_Hooke","k":"Hukum Hooke","pos":["noun"],"ms":[{"def":"Hukum tentang regangan spring.","src":"manual"}],"en":[{"def":"Hooke's law","src":"wn"}],"pri":0}
+{"id":"ms_Hukum_Murphy","k":"Hukum Murphy","pos":["noun"],"ms":[{"def":"Gurauan bahawa apa yang boleh silap pasti silap.","src":"manual"}],"en":[{"def":"Murphy's Law, Sod's Law","src":"wn"}],"pri":0}
+{"id":"ms_Hukum_Ohm","k":"Hukum Ohm","pos":["noun"],"ms":[{"def":"Hukum tentang voltan, arus dan rintangan.","src":"manual"}],"en":[{"def":"Ohm's law","src":"wn"}],"pri":0}
 {"id":"ms_hukum_perdata","k":"hukum perdata","pos":["noun"],"ms":[{"def":"Undang-undang sivil.","src":"manual"}],"en":[{"def":"civil law","src":"wn","tag":["Indonesian"]}],"syn":["hukum sipil"],"pri":1}
 {"id":"ms_hukum_pidana","k":"hukum pidana","pos":["noun"],"ms":[{"def":"Undang-undang jenayah.","src":"manual"}],"en":[{"def":"criminal law","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_hukum_sipil","k":"hukum sipil","pos":["noun"],"ms":[{"def":"Undang-undang sivil.","src":"manual"}],"en":[{"def":"civil law","src":"wn","tag":["Indonesian"]}],"syn":["hukum perdata"],"pri":1}
@@ -929,7 +929,7 @@
 {"id":"ms_humor","k":"humor","pos":["noun"],"ms":[{"def":"Kelucuan.","src":"manual"}],"en":[{"def":"humor, humour, wit","src":"wn"}],"pri":13}
 {"id":"ms_humus","k":"humus","pos":["noun"],"ms":[{"def":"Tanah hitam yang subur daripada bahan reput.","src":"manual"}],"en":[{"def":"humus","note":"group of compounds in soil","src":"enwikt"}],"syn":["bunga tanah"],"pri":8}
 {"id":"ms_hun","k":"hun","pos":["noun"],"ms":[{"def":"Ukuran berat lama bersamaan satu perseratus tahil.","src":"manual"}],"en":[{"def":"a unit of weight equal to one hundredth of a tahil","src":"enwikt"}],"pri":18}
-{"id":"ms_Hungari","k":"Hungari","pos":["noun"],"en":[{"def":"Hungary, Magyarorszag, Republic of Hungary","src":"wn"}],"syn":["Hungary","Magyarorszag"],"pri":0}
+{"id":"ms_Hungari","k":"Hungari","pos":["noun"],"ms":[{"def":"Negara di tengah Eropah.","src":"manual"}],"en":[{"def":"Hungary, Magyarorszag, Republic of Hungary","src":"wn"}],"syn":["Hungary","Magyarorszag"],"pri":0}
 {"id":"ms_Hungary","k":"Hungary","pos":["name"],"ms":[{"def":"Sebuah negara di Eropah Tengah.","src":"mswikt"}],"en":[{"def":"Hungary","src":"enwikt"}],"pri":11}
 {"id":"ms_hunus","k":"hunus","pos":["verb"],"ipa":"[hunʊs, -nos, -no̞s]","forms":["menghunus","terhunus","dihunus","dihunuskan","hunuskan","menghunuskan"],"ms":[{"def":"Tarik keris atau pedang dari sarung.","src":"manual"}],"en":[{"def":"to draw off (sword, ring, etc.)","src":"enwikt"}],"pri":6}
 {"id":"ms_hurai","k":"hurai","pos":["verb"],"forms":["huraian","penghuraian"],"ms":[{"def":"Terangkan dengan terperinci.","src":"manual"}],"en":[{"def":"to parse","note":"(computing) to split data into pieces","src":"enwikt"}],"pri":18}
@@ -940,7 +940,7 @@
 {"id":"ms_huruf_benar","k":"huruf benar","pos":["noun"],"ms":[{"def":"Huruf konsonan.","src":"manual"}],"en":[{"def":"consonant","tag":["dated"],"src":"enwikt"}],"syn":["konsonan"],"pri":6}
 {"id":"ms_huruf_besar","k":"huruf besar","pos":["noun"],"ms":[{"def":"Huruf seperti A, B dan C.","src":"manual"}],"en":[{"def":"capital letter","note":"upper-case letter","src":"enwikt"}],"syn":["besar","ibu kota"],"pri":9}
 {"id":"ms_huruf_hidup","k":"huruf hidup","pos":["noun"],"ms":[{"def":"Huruf vokal seperti a, e, i, o dan u.","src":"manual"}],"en":[{"def":"vowel (letter)","src":"enwikt"}],"syn":["vokal"],"pri":9}
-{"id":"ms_Huruf_Ibrani","k":"Huruf Ibrani","pos":["noun"],"en":[{"def":"Hebrew alphabet","src":"manual"}],"syn":["Abjad Ibrani","Aksara Ibrani"],"pri":0}
+{"id":"ms_Huruf_Ibrani","k":"Huruf Ibrani","pos":["noun"],"ms":[{"def":"Huruf untuk menulis bahasa Ibrani.","src":"manual"}],"en":[{"def":"Hebrew alphabet","src":"manual"}],"syn":["Abjad Ibrani","Aksara Ibrani"],"pri":0}
 {"id":"ms_huruf_kamariah","k":"huruf kamariah","pos":["noun"],"ms":[{"def":"Huruf Arab yang bunyi \"al-\" sebelumnya disebut jelas.","src":"manual"}],"en":[{"def":"moon letter","src":"enwikt"}],"pri":8}
 {"id":"ms_huruf_kecil","k":"huruf kecil","pos":["noun"],"ms":[{"def":"Huruf seperti a, b dan c.","src":"manual"}],"en":[{"def":"small letter, lower case","src":"manual"}],"pri":1}
 {"id":"ms_huruf_mati","k":"huruf mati","pos":["noun"],"ms":[{"def":"Huruf konsonan.","src":"manual"}],"en":[{"def":"consonant (letter)","src":"enwikt"}],"syn":["konsonan"],"pri":8}
@@ -948,14 +948,14 @@
 {"id":"ms_huruf_sengau","k":"huruf sengau","pos":["noun"],"ms":[{"def":"Huruf yang bunyinya keluar melalui hidung.","src":"manual"}],"en":[{"def":"nasal, nasal consonant","src":"wn"}],"pri":1}
 {"id":"ms_huruf_syamsiah","k":"huruf syamsiah","pos":["noun"],"ms":[{"def":"Huruf Arab yang bunyi \"al-\" sebelumnya lebur.","src":"manual"}],"en":[{"def":"sun letter","src":"enwikt"}],"pri":8}
 {"id":"ms_huruf_timbul","k":"huruf timbul","ms":[{"def":"Huruf yang menonjol daripada permukaan.","src":"manual"}],"en":[{"def":"embossed lettering; Braille","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_Huruf_Yunani","k":"Huruf Yunani","pos":["noun"],"en":[{"def":"Greek alphabet","src":"wn"}],"pri":0}
+{"id":"ms_Huruf_Yunani","k":"Huruf Yunani","pos":["noun"],"ms":[{"def":"Huruf untuk menulis bahasa Yunani.","src":"manual"}],"en":[{"def":"Greek alphabet","src":"wn"}],"pri":0}
 {"id":"ms_huru_hara","k":"huru hara","pos":["noun"],"ms":[{"def":"Keadaan kacau-bilau.","src":"manual"}],"en":[{"def":"chaos","note":"state of disorder","src":"enwikt"}],"pri":8}
 {"id":"ms_huru-hara","k":"huru-hara","pos":["noun"],"ms":[{"def":"Keadaan kacau-bilau.","src":"manual"}],"en":[{"def":"turmoil, upheaval, convulsion","src":"wn"}],"pri":22}
 {"id":"ms_hurung","k":"hurung","pos":["verb"],"ms":[{"def":"Berkerumun di sekeliling sesuatu.","src":"manual"}],"en":[{"def":"to crowd, swarm or gather around","src":"enwikt"},{"def":"(on surfaces, of insects) to cover all over","src":"enwikt"}],"syn":["kerumun","ramai","memenuhi"],"pri":6}
 {"id":"ms_husband","k":"husband","pos":["noun"],"ms":[{"def":"Laki, suami","src":"mswikt"}],"pri":6}
 {"id":"ms_Husin","k":"Husin","pos":["name"],"ms":[{"def":"Cucu Nabi Muhammad.","src":"manual"},{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"Husayn","src":"enwikt"}],"pri":5}
 {"id":"ms_huski","k":"huski","pos":["noun"],"ipa":"/huski/","ms":[{"def":"Baka anjing penarik kereta salji.","src":"manual"}],"en":[{"def":"husky (Any of several breeds of dogs used as sled dogs)","src":"enwikt"}],"pri":8}
-{"id":"ms_Husky_Siberia","k":"Husky Siberia","pos":["noun"],"en":[{"def":"Siberian husky","src":"wn"}],"pri":0}
+{"id":"ms_Husky_Siberia","k":"Husky Siberia","pos":["noun"],"ms":[{"def":"Anjing dari Siberia yang menarik kereta salji.","src":"manual"}],"en":[{"def":"Siberian husky","src":"wn"}],"pri":0}
 {"id":"ms_husky_Siberia","k":"husky Siberia","pos":["noun"],"ms":[{"def":"Anjing Siberia yang menarik kereta salji.","src":"manual"}],"en":[{"def":"Siberian Husky","note":"Siberian Husky dog","src":"enwikt"}],"pri":5}
 {"id":"ms_Hut","k":"Hut","pos":["name"],"ms":[{"def":"Buruj Ikan.","src":"manual"}],"en":[{"def":"Pisces","note":"constellation","src":"enwikt"}],"pri":6}
 {"id":"ms_hutan","k":"hutan","pos":["noun","adj"],"ipa":"/hutan/","forms":["kehutanan","penghutanan","perhutanan","berhutan","menghutan","dihutankan","menghutankan"],"comp":["hutan hujan","hutan belantara","hutan dara","hutan lipur"],"alt":["utan"],"ms":[{"def":"Kawasan luas yang ditumbuhi pokok liar.","src":"manual","pos":"noun"},{"def":"Pokok-pokok (tumbuh-tumbuhan) yang tidak dipelihara di sesuatu kawasan.","src":"mswikt","pos":"noun"},{"def":"Tidak dipelihara orang, liar.","tag":["kiasan"],"src":"mswikt","pos":"noun"}],"en":[{"def":"forest (dense collection of trees)","src":"enwikt","pos":"noun"},{"def":"untamed, wild","tag":["figuratively"],"src":"enwikt","pos":"adj"}],"syn":["pangan","buas","culas","ganas","liar"],"ant":["jinak"],"ex":[{"ms":"Mereka pergi ke hutan menahan perangkap.","src":"mswikt","s":0},{"ms":"Itu ayam hutan.","src":"mswikt","s":2}],"pri":53}

@@ -127,7 +127,7 @@
 "latakia":{"w":[["Latakia","noun","a seaport on the western coast of Syria",[["Al Ladhiqiyah",""],["Latakia",""]],1]]},
 "latch":{"w":[["latch","noun","spring-loaded doorlock that can only be opened from the outside with a key",[35100,14399],1],["latch","noun","catch for fastening a door or gate",[30231,35100],1]],"g":[30680]},
 "latched":{"g":[5316]},
-"late":{"w":[["late","adj","near the end of a period of time",[18696],0],["late","adj","not arriving until after an expected time",[19397],0],["late","adj","euphemism for \"dead\"",[985,[986,"non-Muslims"],22829],0],["late","adv","later than usual or than expected",[39181,19397,18696],1],["late","adv","to an advanced time",[19397,7858],1],["late","adv","in the recent past",[3182,686,687,3180,3548],1]],"g":[277,1973,39217,37151],"t":[2000,14653,35571,11554]},
+"late":{"w":[["late","adj","near the end of a period of time",[18696],0],["late","adj","not arriving until after an expected time",[19397],0],["late","adj","euphemism for \"dead\"",[985,[986,"non-Muslims"],22829],0],["late","adv","later than usual or than expected",[39181,19397,18696],1],["late","adv","to an advanced time",[19397,7858],1],["late","adv","in the recent past",[3182,686,687,3180,3548],1]],"g":[277,1973,39217,37151,38327],"t":[2000,14653,35571,11554]},
 "lately":{"w":[["lately","adv","in the recent past",[3182,686,687,3180,3548],1]]},
 "latency":{"w":[["latency","noun","",[["kependaman",""]],2]]},
 "lateness":{"g":[15791]},
@@ -476,5 +476,4 @@
 "leonine":{"w":[["leonine","adj","of, pertaining to, or characteristic of a lion",[36315,16830],0]]},
 "leopard":{"w":[["leopard","noun","a large wild cat with a spotted coat, Panthera pardus",[11727,19940],0]],"g":[11728],"t":[11730,18159,11721,11733,19937,11729,11732,11731,5847,9519,11393,12523,13521,33993,37009,37839,18172]},
 "leopard cannot change its spots":{"w":[["a leopard cannot change its spots","phrase","one cannot change one's own nature",[5847,37839,13521,33993,12523,37009,9519,11393],0]]},
-"leopard cat":{"w":[["leopard cat","noun","wild cat",[18159],0]],"g":[11729,11732,18172]},
-"leopoldville":{"w":[["Leopoldville","noun","the capital of the Democratic Republic of the Congo on the Congo river opposite Brazzaville",[["Kinshasa",""],["Leopoldville",""]],1]]}}
+"leopard cat":{"w":[["leopard cat","noun","wild cat",[18159],0]],"g":[11729,11732,18172]}}

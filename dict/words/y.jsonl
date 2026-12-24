@@ -66,7 +66,7 @@
 {"id":"ms_Yesaya","k":"Yesaya","pos":["name"],"ms":[{"def":"Nama seorang nabi dan kitab dalam Alkitab.","src":"manual"}],"en":[{"def":"Isaiah","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_Yesus","k":"Yesus","pos":["name"],"ipa":"[je.sus]","ms":[{"def":"Tokoh utama agama Kristian yang dianggap anak Tuhan oleh penganutnya.","src":"manual"}],"en":[{"def":"Jesus","tag":["Christianity"],"src":"enwikt"}],"syn":["Isa"],"pri":18}
 {"id":"ms_Yesus_Kristus","k":"Yesus Kristus","pos":["name"],"ms":[{"def":"Nabi Isa dalam agama Kristian.","src":"manual"}],"en":[{"def":"Jesus Christ","note":"Jesus of Nazareth","src":"enwikt"}],"pri":5}
-{"id":"ms_yeti","k":"yeti","pos":["noun"],"en":[{"def":"yeti","src":"manual"}],"pri":1}
+{"id":"ms_yeti","k":"yeti","pos":["noun"],"ms":[{"def":"Makhluk seperti beruk yang dikatakan hidup di Himalaya.","src":"manual"}],"en":[{"def":"yeti","src":"manual"}],"pri":1}
 {"id":"ms_yg","k":"yg","pos":["conj"],"ms":[{"def":"Singkatan bagi yang.","tag":["slanga"],"of":"yang","src":"mswikt"}],"en":[{"def":"abbreviation of yang (that; which)","src":"enwikt","of":"yang"}],"pri":43}
 {"id":"ms_yg_kelima_puluh","k":"yg kelima puluh","pos":["adj"],"ms":[{"def":"Yang berada selepas keempat puluh sembilan.","src":"manual"}],"en":[{"def":"fiftieth","note":"the ordinal form of the number fifty","src":"enwikt"}],"pri":8}
 {"id":"ms_yilek","k":"yilek","pos":["adv"],"ms":[{"def":"Tiada, tidak ada","tag":["Malaysia","slanga"],"src":"mswikt"}],"en":[{"def":"there is/are no","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["tiada","tidak ada"],"pri":12}
@@ -74,7 +74,7 @@
 {"id":"ms_Yishun","k":"Yishun","pos":["name"],"ms":[{"def":"Kawasan bandar di utara Singapura.","src":"manual"}],"en":[{"def":"Yishun","src":"enwikt"}],"pri":5}
 {"id":"ms_Yo'el","k":"Yo'el","pos":["name"],"ms":[{"def":"Nama seorang nabi dan kitab dalam Alkitab.","src":"manual"}],"en":[{"def":"Joel","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_yoga","k":"yoga","pos":["noun"],"ms":[{"def":"Senaman dan pernafasan yang berasal dari India.","src":"manual"}],"en":[{"def":"yoga","note":"Hindu discipline","src":"enwikt"}],"pri":8}
-{"id":"ms_yogi","k":"yogi","pos":["noun"],"en":[{"def":"yogi","src":"wn"}],"pri":1}
+{"id":"ms_yogi","k":"yogi","pos":["noun"],"ms":[{"def":"Orang yang mengamalkan yoga.","src":"manual"}],"en":[{"def":"yogi","src":"wn"}],"pri":1}
 {"id":"ms_yogia","k":"yogia","pos":["adj"],"forms":["seyogia"],"ms":[{"def":"Berpatutan, sepadan, sepatutnya, semestinya, selayaknya.","src":"mswikt"}],"ex":[{"ms":"Kalau hendak berkelana, yogianya bekalan makanan dibawa bersama.","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_yogurt","k":"yogurt","pos":["noun"],"ipa":"/joɡut/","ms":[{"def":"Susu pekat masam yang diperam dengan bakteria.","src":"manual"}],"en":[{"def":"yogurt","src":"enwikt"}],"syn":["dadih"],"pri":20}
 {"id":"ms_Yogyakarta","k":"Yogyakarta","pos":["name"],"ms":[{"def":"Kota di Jawa yang terkenal dengan keraton dan batik.","src":"manual"}],"en":[{"def":"Yogyakarta","note":"city in Indonesia","src":"enwikt"}],"pri":5}

@@ -15,7 +15,7 @@
 {"id":"ms_edit","k":"edit","pos":["verb"],"ipa":"[ɛ.dit]","forms":["pengedit","pengeditan","mengedit","diedit"],"ms":[{"def":"Sunting.","src":"manual"}],"en":[{"def":"to edit","src":"enwikt"}],"syn":["sunting"],"pri":8}
 {"id":"ms_editor","k":"editor","pos":["noun"],"ms":[{"def":"Penyunting.","src":"manual"}],"en":[{"def":"editor","note":"person who edits","src":"enwikt"}],"syn":["penyunting","pengarang"],"pri":16}
 {"id":"ms_editorial","k":"editorial","pos":["adj","noun"],"ms":[{"def":"Berkaitan dengan penyuntingan.","src":"manual","pos":"adj"},{"def":"Rencana pengarang akhbar.","src":"manual","pos":"noun"}],"en":[{"def":"editorial","src":"wn","pos":"adj"},{"def":"column, editorial, newspaper column","src":"wn","pos":"noun"}],"syn":["kolum","lidah pengarang","rencana pengarang"],"pri":1}
-{"id":"ms_Edo","k":"Edo","pos":["noun"],"en":[{"def":"Edo","src":"manual"}],"pri":0}
+{"id":"ms_Edo","k":"Edo","pos":["noun"],"ms":[{"def":"Kaum di selatan Nigeria.","src":"manual"},{"def":"Nama lama bagi Tokyo.","src":"manual"}],"en":[{"def":"Edo","src":"manual"}],"pri":0}
 {"id":"ms_ee","k":"ee","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan rasa jijik.","src":"manual"}],"en":[{"def":"ugh","note":"to express disgust","src":"enwikt"}],"pri":17}
 {"id":"ms_ef","k":"ef","pos":["noun"],"ms":[{"def":"Nama huruf F.","src":"manual"}],"en":[{"def":"name of the letter F","src":"enwikt"}],"pri":8}
 {"id":"ms_efek","k":"efek","pos":["noun"],"ms":[{"def":"Kesan.","src":"manual"}],"en":[{"def":"effect","note":"special effect in film","src":"enwikt"}],"pri":8}
@@ -251,16 +251,16 @@
 {"id":"ms_empayar","k":"empayar","pos":["noun"],"forms":["berempayar"],"comp":["Empayar Rom"],"ms":[{"def":"Kawasan politik luas yang di bawah pemerintahan seseorang.","src":"mswikt"},{"def":"Pemerintahan yang mempunyai maharaja sebagai ketua negara.","src":"mswikt"},{"def":"Satu kumpulan syarikat yang berpengaruh ke atas sesuatu bidang kegiatan tertentu.","src":"mswikt"}],"en":[{"def":"empire","src":"enwikt"}],"pri":32}
 {"id":"ms_Empayar_Afrika_Tengah","k":"Empayar Afrika Tengah","pos":["name"],"ms":[{"def":"Nama Republik Afrika Tengah dari tahun 1976 hingga 1979.","src":"manual"}],"en":[{"def":"Central African Empire","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_British","k":"Empayar British","pos":["name"],"ms":[{"def":"Semua tanah jajahan yang pernah diperintah Britain.","src":"manual"}],"en":[{"def":"British Empire","note":"United Kingdom and its colonial empire(s)","src":"enwikt"}],"pri":6}
-{"id":"ms_Empayar_Byzantine","k":"Empayar Byzantine","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
+{"id":"ms_Empayar_Byzantine","k":"Empayar Byzantine","pos":["noun"],"ms":[{"def":"Empayar Rom di timur yang berpusat di Constantinople.","src":"manual"}],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
 {"id":"ms_Empayar_Jerman","k":"Empayar Jerman","pos":["name"],"ms":[{"def":"Negara Jerman dari tahun 1871 hingga 1918.","src":"manual"}],"en":[{"def":"German Empire","note":"Germany between 1871 and 1918","src":"enwikt"}],"pri":5}
-{"id":"ms_Empayar_Parsi","k":"Empayar Parsi","pos":["noun"],"en":[{"def":"Persia, Persian Empire","src":"wn"}],"syn":["Persia","Parsi","Persian Empire"],"pri":0}
+{"id":"ms_Empayar_Parsi","k":"Empayar Parsi","pos":["noun"],"ms":[{"def":"Empayar besar di Iran pada zaman purba.","src":"manual"}],"en":[{"def":"Persia, Persian Empire","src":"wn"}],"syn":["Persia","Parsi","Persian Empire"],"pri":0}
 {"id":"ms_Empayar_Rom","k":"Empayar Rom","pos":["name"],"ms":[{"def":"Empayar besar yang berpusat di Rom.","src":"manual"}],"en":[{"def":"Roman Empire","note":"ancient Latin empire","src":"enwikt"}],"pri":6}
-{"id":"ms_Empayar_Rom_Barat","k":"Empayar Rom Barat","pos":["noun"],"en":[{"def":"Western Empire, Western Roman Empire","src":"wn"}],"syn":["Western Empire","Western Roman Empire"],"pri":0}
-{"id":"ms_Empayar_Rom_Timur","k":"Empayar Rom Timur","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
+{"id":"ms_Empayar_Rom_Barat","k":"Empayar Rom Barat","pos":["noun"],"ms":[{"def":"Bahagian barat Empayar Rom yang jatuh pada 476.","src":"manual"}],"en":[{"def":"Western Empire, Western Roman Empire","src":"wn"}],"syn":["Western Empire","Western Roman Empire"],"pri":0}
+{"id":"ms_Empayar_Rom_Timur","k":"Empayar Rom Timur","pos":["noun"],"ms":[{"def":"Empayar Rom di timur yang berpusat di Constantinople.","src":"manual"}],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
 {"id":"ms_Empayar_Rusia","k":"Empayar Rusia","pos":["name"],"ms":[{"def":"Negara Rusia yang diperintah tsar hingga tahun 1917.","src":"manual"}],"en":[{"def":"Russian Empire","note":"state","src":"enwikt"}],"pri":5}
-{"id":"ms_Empayar_Suci_Rom","k":"Empayar Suci Rom","pos":["noun"],"en":[{"def":"Holy Roman Empire","src":"wn"}],"pri":0}
+{"id":"ms_Empayar_Suci_Rom","k":"Empayar Suci Rom","pos":["noun"],"ms":[{"def":"Empayar di tengah Eropah hingga 1806.","src":"manual"}],"en":[{"def":"Holy Roman Empire","src":"wn"}],"pri":0}
 {"id":"ms_Empayar_Uthmaniyah","k":"Empayar Uthmaniyah","pos":["name"],"ms":[{"def":"Empayar Turki yang berakhir pada tahun 1922.","src":"manual"}],"en":[{"def":"Ottoman Empire","note":"Turkish empire","src":"enwikt"}],"pri":5}
-{"id":"ms_Empayar_Uthmaniyyah","k":"Empayar Uthmaniyyah","pos":["noun"],"en":[{"def":"Ottoman Empire, Turkish Empire","src":"wn"}],"syn":["Ottoman Empire","Turkish Empire"],"pri":0}
+{"id":"ms_Empayar_Uthmaniyyah","k":"Empayar Uthmaniyyah","pos":["noun"],"ms":[{"def":"Empayar Turki yang berakhir pada 1922.","src":"manual"}],"en":[{"def":"Ottoman Empire, Turkish Empire","src":"wn"}],"syn":["Ottoman Empire","Turkish Empire"],"pri":0}
 {"id":"ms_empedal","k":"empedal","pos":["noun"],"alt":["ĕmpĕdal"],"ms":[{"def":"Bentuk lain bagi \"hempedal\".","src":"manual"}],"en":[{"def":"nonstandard form of hempedal","tag":["anatomy"],"src":"enwikt","of":"hempedal"}],"pri":6}
 {"id":"ms_empedu","k":"empedu","pos":["noun"],"ms":[{"def":"Hempedu.","src":"manual"}],"en":[{"def":"gall, bile","src":"wn","tag":["Indonesian"]}],"syn":["hempedu"],"pri":1}
 {"id":"ms_empelas","k":"empelas","pos":["noun"],"ms":[{"def":"Kertas pasir.","src":"manual"},{"def":"Tumbuhan yang daunnya kasar.","src":"manual"}],"en":[{"def":"sandpaper","src":"manual"},{"def":"a plant with rough leaves","src":"manual"}],"pri":1}
@@ -353,7 +353,7 @@
 {"id":"ms_enjin_jejari","k":"enjin jejari","pos":["noun"],"ms":[{"def":"Sejenis enjin dengan silinder dipasang secara membulat dengan satu aci engkol pusat.","src":"mswikt"}],"pri":6}
 {"id":"ms_enjin_pembakaran_dalam","k":"enjin pembakaran dalam","pos":["noun"],"ms":[{"def":"Enjin yang membakar bahan api di dalam silinder.","src":"manual"}],"en":[{"def":"internal combustion engine","note":"a piston or a rotary heat engine","src":"enwikt"}],"pri":8}
 {"id":"ms_enjin_petrol","k":"enjin petrol","pos":["noun"],"ms":[{"def":"Enjin yang menggunakan petrol.","src":"manual"}],"en":[{"def":"gasoline engine, petrol engine","src":"wn"}],"pri":1}
-{"id":"ms_Enjin_Wankel","k":"Enjin Wankel","pos":["noun"],"en":[{"def":"Wankel engine, Wankel rotary engine, epitrochoidal engine","src":"wn"}],"pri":0}
+{"id":"ms_Enjin_Wankel","k":"Enjin Wankel","pos":["noun"],"ms":[{"def":"Enjin yang menggunakan rotor, bukan omboh.","src":"manual"}],"en":[{"def":"Wankel engine, Wankel rotary engine, epitrochoidal engine","src":"wn"}],"pri":0}
 {"id":"ms_enjin_wap","k":"enjin wap","pos":["noun"],"ms":[{"def":"Enjin yang digerakkan oleh wap.","src":"manual"}],"en":[{"def":"steam engine","src":"wn"}],"pri":1}
 {"id":"ms_enklaf","k":"enklaf","pos":["noun"],"ms":[{"def":"Wilayah yang dikelilingi oleh negara lain.","src":"manual"}],"en":[{"def":"enclave","src":"wn"}],"pri":1}
 {"id":"ms_Enos","k":"Enos","pos":["name"],"ms":[{"def":"Cucu Nabi Adam menurut Alkitab.","src":"manual"}],"en":[{"def":"Enos","note":"biblical character","src":"enwikt"}],"pri":5}
@@ -426,8 +426,8 @@
 {"id":"ms_Eropah_Barat","k":"Eropah Barat","pos":["name"],"ms":[{"def":"Negara-negara di barat Eropah.","src":"manual"}],"en":[{"def":"Western Europe","src":"enwikt"}],"pri":5}
 {"id":"ms_Eropah_Tengah","k":"Eropah Tengah","pos":["name"],"ms":[{"def":"Negara-negara di tengah Eropah.","src":"manual"}],"en":[{"def":"Central Europe","note":"geographical region in the center of Europe","src":"enwikt"}],"pri":5}
 {"id":"ms_Eropah_Timur","k":"Eropah Timur","pos":["name"],"ms":[{"def":"Negara-negara di timur Eropah.","src":"manual"}],"en":[{"def":"Eastern Europe","src":"enwikt"}],"pri":5}
-{"id":"ms_Eropah_Utara","k":"Eropah Utara","pos":["noun"],"en":[{"def":"northern Europe","src":"wn"}],"syn":["Eropa Utara"],"pri":0}
-{"id":"ms_Eropa_Utara","k":"Eropa Utara","pos":["noun"],"en":[{"def":"northern Europe","src":"wn","tag":["Indonesian"]}],"syn":["Eropah Utara"],"pri":0}
+{"id":"ms_Eropah_Utara","k":"Eropah Utara","pos":["noun"],"ms":[{"def":"Bahagian utara benua Eropah.","src":"manual"}],"en":[{"def":"northern Europe","src":"wn"}],"syn":["Eropa Utara"],"pri":0}
+{"id":"ms_Eropa_Utara","k":"Eropa Utara","pos":["noun"],"ms":[{"def":"Bahagian utara benua Eropah.","src":"manual"}],"en":[{"def":"northern Europe","src":"wn","tag":["Indonesian"]}],"syn":["Eropah Utara"],"pri":0}
 {"id":"ms_eropium","k":"eropium","pos":["noun"],"ms":[{"def":"Unsur logam nadir bumi, lambangnya Eu.","src":"manual"}],"en":[{"def":"europium","note":"chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_erotik","k":"erotik","pos":["adj"],"ms":[{"def":"Membangkitkan berahi.","src":"manual"}],"en":[{"def":"erotic, titillating","src":"wn"}],"pri":1}
 {"id":"ms_erotika","k":"erotika","pos":["noun"],"ms":[{"def":"Karya yang membangkitkan berahi.","src":"manual"}],"en":[{"def":"smut, erotica, porn","src":"wn"}],"pri":1}
@@ -489,7 +489,7 @@
 {"id":"ms_etil","k":"etil","pos":["noun"],"ms":[{"def":"Bahagian hidrokarbon organik, C₂H₅, yang terbit daripada etana yang hilang satu atom hidrogen","tag":["kimia organik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_etimologi","k":"etimologi","pos":["noun"],"ms":[{"def":"Cabang ilmu linguistik yang mengkaji asal usul dan perkembangan sesuatu kata.","src":"mswikt"}],"en":[{"def":"etymology","note":"Cabang ilmu linguistik yang mengkaji asal usul kata","src":"mswikt"}],"pri":14}
 {"id":"ms_etimologi_rakyat","k":"etimologi rakyat","pos":["noun"],"ms":[{"def":"Penjelasan asal kata yang popular tetapi salah.","src":"manual"}],"en":[{"def":"folk etymology","note":"false etymology","src":"enwikt"}],"pri":8}
-{"id":"ms_Etiopia","k":"Etiopia","pos":["noun"],"en":[{"def":"Ethiopia","src":"manual"}],"pri":0}
+{"id":"ms_Etiopia","k":"Etiopia","pos":["noun"],"ms":[{"def":"Negara di timur Afrika.","src":"manual"}],"en":[{"def":"Ethiopia","src":"manual"}],"pri":0}
 {"id":"ms_etmosfenoid","k":"etmosfenoid","pos":["adj"],"ms":[{"def":"Berkaitan dengan tulang etmoid dan sfenoid.","src":"manual"}],"en":[{"def":"ethmosphenoid","note":"relating to, or joining the ethmoid and sphenoid bones","src":"enwikt"}],"pri":8}
 {"id":"ms_etnik","k":"etnik","pos":["adj"],"ms":[{"def":"Berkenaan kumpulan manusia yang sama keturunan dan budaya.","src":"manual"}],"en":[{"def":"ethnic","note":"of or relating to a group of people","src":"enwikt"}],"pri":31}
 {"id":"ms_etno-","k":"etno-","pos":["prefix"],"ms":[{"def":"Berkenaan kaum atau etnik.","src":"mswikt"}],"pri":6}
@@ -502,7 +502,7 @@
 {"id":"ms_eugenik","k":"eugenik","pos":["noun"],"ms":[{"def":"Fahaman memperbaik baka manusia secara terpilih.","src":"manual"}],"en":[{"def":"eugenics","note":"social philosophy","src":"enwikt"}],"pri":8}
 {"id":"ms_eugenika","k":"eugenika","pos":["noun"],"ms":[{"def":"Fahaman memperbaik baka manusia secara terpilih.","src":"manual"}],"en":[{"def":"eugenics","note":"social philosophy","src":"enwikt"}],"pri":8}
 {"id":"ms_euglena","k":"euglena","pos":["noun"],"ms":[{"def":"Hidupan satu sel yang berwarna hijau.","src":"manual"}],"en":[{"def":"euglena","src":"wn"}],"pri":1}
-{"id":"ms_Eukaris","k":"Eukaris","pos":["noun"],"en":[{"def":"Eucharist, Liturgy, Lord's Supper","src":"wn"}],"syn":["Perjamuan Tuhan"],"pri":0}
+{"id":"ms_Eukaris","k":"Eukaris","pos":["noun"],"ms":[{"def":"Upacara Kristian memakan roti dan meminum wain.","src":"manual"}],"en":[{"def":"Eucharist, Liturgy, Lord's Supper","src":"wn"}],"syn":["Perjamuan Tuhan"],"pri":0}
 {"id":"ms_eulogi","k":"eulogi","pos":["noun"],"ms":[{"def":"Ucapan memuji orang yang telah meninggal.","src":"manual"}],"en":[{"def":"eulogy","src":"manual"}],"pri":1}
 {"id":"ms_Euphrates","k":"Euphrates","pos":["name"],"ms":[{"def":"Sungai besar di Turki, Syria dan Iraq.","src":"manual"}],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
 {"id":"ms_Eurasia","k":"Eurasia","pos":["name"],"ms":[{"def":"Benua Eropah dan Asia.","src":"manual"}],"en":[{"def":"Eurasia","note":"the largest landmass on Earth, consisting of Europe and Asia","src":"enwikt"}],"pri":9}
