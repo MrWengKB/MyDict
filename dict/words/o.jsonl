@@ -58,7 +58,7 @@
 {"id":"ms_ohmmeter","k":"ohmmeter","pos":["noun"],"en":[{"def":"ohmmeter","note":"device for measuing resistance","src":"enwikt"}],"pri":8}
 {"id":"ms_oi","k":"oi","pos":["noun","intj"],"ipa":"/oi̯/","ms":[{"def":"Kata untuk memanggil seseorang individu.","src":"mswikt","pos":"noun"}],"en":[{"def":"alternative form of hoi (hey)","of":"hoi","src":"enwikt","pos":"intj"}],"ex":[{"ms":"Oi, apa kau buat tu?!","en":"Hey, what are you doing there?!","src":"enwikt"}],"pri":26}
 {"id":"ms_ojol","k":"ojol","pos":["noun"],"ms":[{"def":"Getah karet yang membeku","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Ojol getah karet tu.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_OK","k":"OK","pos":["verb"],"en":[{"def":"to OK","note":"computing: to activate the OK button","src":"enwikt"}],"pri":16}
+{"id":"ms_OK","k":"OK","pos":["verb"],"ms":[{"def":"Setuju atau meluluskan.","src":"manual"}],"en":[{"def":"to OK","note":"computing: to activate the OK button","src":"enwikt"}],"pri":16}
 {"id":"ms_okapi","k":"okapi","pos":["noun"],"en":[{"def":"okapi","note":"Okapia johnstoni","src":"enwikt"}],"pri":8}
 {"id":"ms_okarina","k":"okarina","pos":["noun"],"en":[{"def":"ocarina","src":"manual"}],"pri":1}
 {"id":"ms_OKB","k":"OKB","pos":["noun"],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":5}
@@ -74,7 +74,7 @@
 {"id":"ms_oksihidrogen","k":"oksihidrogen","pos":["adj","noun"],"en":[{"def":"oxyhydrogen (using a mixture of hydrogen and oxygen)","tag":["chemistry"],"src":"enwikt","pos":"adj"},{"def":"oxyhydrogen (a mixture of hydrogen and oxygen)","tag":["chemistry"],"src":"enwikt","pos":"noun"}],"pri":8}
 {"id":"ms_oksijan","k":"oksijan","pos":["noun"],"en":[{"def":"obsolete spelling of oksigen","of":"oksigen","src":"enwikt"}],"pri":2}
 {"id":"ms_oksimeter","k":"oksimeter","pos":["noun"],"en":[{"def":"oximeter","note":"device that measures the oxygen saturation of arterial blood","src":"enwikt"}],"pri":8}
-{"id":"ms_OKT","k":"OKT","pos":["noun"],"en":[{"def":"initialism of orang kena tuduh (the accused)","src":"enwikt","of":"orang kena tuduh"}],"pri":11}
+{"id":"ms_OKT","k":"OKT","pos":["noun"],"ms":[{"def":"Orang kena tuduh.","src":"manual"}],"en":[{"def":"initialism of orang kena tuduh (the accused)","src":"enwikt","of":"orang kena tuduh"}],"pri":11}
 {"id":"ms_Okt","k":"Okt","pos":["name"],"ms":[{"def":"Singkatan bagi Oktober.","of":"Oktober","src":"mswikt"}],"en":[{"def":"abbreviation of Oktober (October)","src":"enwikt","of":"Oktober"}],"pri":16}
 {"id":"ms_okta-","k":"okta-","pos":["prefix"],"ms":[{"def":"Lapan; 8.","src":"mswikt"}],"pri":6}
 {"id":"ms_oktaf","k":"oktaf","pos":["noun"],"en":[{"def":"octave","src":"manual"}],"pri":1}
@@ -84,7 +84,7 @@
 {"id":"ms_oktilion","k":"oktilion","pos":["num"],"ms":[{"def":"Nilai bersamaan satu dengan 18 digit sifat (10²³).","src":"mswikt"}],"en":[{"def":"octillion","src":"enwikt"}],"pri":14}
 {"id":"ms_Oktober","k":"Oktober","pos":["name"],"ipa":"[ɔktobə(r)]","alt":["Okt"],"ms":[{"def":"Bulan kesepuluh dalam tahun Masihi yang mengandungi 31 hari, antara September dan November.","src":"mswikt"}],"en":[{"def":"October","src":"enwikt"}],"pri":18}
 {"id":"ms_oktodesilion","k":"oktodesilion","pos":["num"],"ms":[{"def":"Nilai bersamaan satu dengan 18 digit sifat (10⁴³).","src":"mswikt"}],"en":[{"def":"octodecillion (1057)","src":"enwikt"}],"pri":14}
-{"id":"ms_OKU","k":"OKU","pos":["noun","adj"],"en":[{"def":"initialism of Orang Kurang Upaya","src":"enwikt","pos":"noun"},{"def":"retarded","tag":["Malaysia","derogatory"],"src":"enwikt","pos":"adj"}],"syn":["cacat","terencat"],"ex":[{"ms":"orang OKU","en":"person with special needs","src":"enwikt"},{"ms":"kad OKU","en":"ID card for a person with special needs","src":"enwikt"}],"pri":18}
+{"id":"ms_OKU","k":"OKU","pos":["noun","adj"],"ms":[{"def":"Singkatan bagi Orang Kurang Upaya.","src":"manual","pos":"noun"}],"en":[{"def":"initialism of Orang Kurang Upaya","src":"enwikt","pos":"noun"},{"def":"retarded","tag":["Malaysia","derogatory"],"src":"enwikt","pos":"adj"}],"syn":["cacat","terencat"],"ex":[{"ms":"orang OKU","en":"person with special needs","src":"enwikt"},{"ms":"kad OKU","en":"ID card for a person with special needs","src":"enwikt"}],"pri":18}
 {"id":"ms_okupasi","k":"okupasi","pos":["noun"],"en":[{"def":"occupation (of a territory)","src":"manual"}],"syn":["pendudukan"],"pri":1}
 {"id":"ms_-ol","k":"-ol","pos":["suffix"],"ms":[{"def":"Akhiran penanda sebatian alkohol atau fenol.","tag":["kimia organik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_olah","k":"olah","pos":["noun","verb"],"forms":["mengolah","seolah-olah","olahan","pengolahan","berolah","pengolah"],"comp":["olah raga","tingkah olah"],"ms":[{"def":"Cara membuat sesuatu","src":"mswikt","pos":"noun"},{"def":"Perbuatan; perangai","src":"mswikt","pos":"noun"}],"en":[{"def":"manner; way; style (of doing something)","src":"enwikt","pos":"noun"},{"def":"whim; caprice; trick; attitude (often used in negative contexts like being fussy or difficult)","src":"enwikt","pos":"noun"},{"def":"to process; to cultivate; to work on (raw materials, data, or ideas)","tag":["root"],"src":"enwikt","pos":"verb"}],"syn":["cara","gaya","kerenah","ragam"],"ex":[{"ms":"Budak itu banyak olahnya.","en":"That child has many whims (is very fussy).","src":"enwikt"}],"pri":30}
@@ -118,7 +118,7 @@
 {"id":"ms_-ologi","k":"-ologi","pos":["suffix"],"ipa":"[-o.lo.d͡ʒi]","en":[{"def":"-ology","tag":["non-productive"],"src":"enwikt"}],"ex":[{"ms":"psikologi","en":"psychology","src":"enwikt"}],"pri":6}
 {"id":"ms_-oloji","k":"-oloji","pos":["suffix"],"en":[{"def":"obs form of -ologi","src":"enwikt","of":"-ologi"}],"pri":6}
 {"id":"ms_olokan","k":"olokan","pos":["noun"],"en":[{"def":"hoax","note":"anything deliberately intended to deceive or trick","src":"enwikt"}],"pri":8}
-{"id":"ms_olok-olok","k":"olok-olok","pos":["noun"],"en":[{"def":"hoax","note":"anything deliberately intended to deceive or trick","src":"enwikt"}],"pri":15}
+{"id":"ms_olok-olok","k":"olok-olok","pos":["noun"],"ms":[{"def":"Sesuatu yang tidak bersungguh-sungguh; gurauan.","src":"manual"}],"en":[{"def":"hoax","note":"anything deliberately intended to deceive or trick","src":"enwikt"}],"pri":15}
 {"id":"ms_Olungui","k":"Olungui","pos":["noun"],"ms":[{"def":"Sedih","src":"mswikt"}],"pri":4}
 {"id":"ms_omah","k":"omah","pos":["noun"],"forms":["beghomah"],"ms":[{"def":"Bangunan tempat tinggal manusia; rumah","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Kami nak balik ke omah dulu, dah lewat malam ni.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_omak","k":"omak","pos":["noun"],"ms":[{"def":"Ibu, mamak","tag":["Serdang Bedagai","Riau"],"src":"mswikt"}],"pri":6}
@@ -130,7 +130,7 @@
 {"id":"ms_omelan","k":"omelan","pos":["noun"],"en":[{"def":"grumbling, nagging","src":"manual"}],"syn":["sungutan"],"pri":1}
 {"id":"ms_omikron","k":"omikron","pos":["noun"],"en":[{"def":"omicron","note":"Greek letter","src":"enwikt"}],"pri":8}
 {"id":"ms_omnivor","k":"omnivor","pos":["noun"],"ms":[{"def":"Haiwan yang makan tumbuhan dan daging.","src":"manual"}],"en":[{"def":"omnivore","src":"enwikt"}],"ex":[{"ms":"Para manusia ialah omnivor.","en":"Humans are omnivores.","src":"enwikt"}],"pri":31}
-{"id":"ms_omong","k":"omong","pos":["noun"],"en":[{"def":"talk, chatter","src":"manual"}],"pri":13}
+{"id":"ms_omong","k":"omong","pos":["noun"],"ms":[{"def":"Percakapan.","src":"manual"}],"en":[{"def":"talk, chatter","src":"manual"}],"pri":13}
 {"id":"ms_omongan","k":"omongan","pos":["noun"],"en":[{"def":"talk, gossip","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_ompat","k":"ompat","pos":["noun"],"ms":[{"def":"Empat","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
 {"id":"ms_omputeh","k":"omputeh","pos":["noun"],"ms":[{"def":"Orang putih (lazimnya merujuk kepada orang Inggeris).","tag":["slanga"],"src":"mswikt"},{"def":"Bahasa Inggeris","tag":["slanga"],"src":"mswikt"}],"ex":[{"ms":"Bakal tamatkan zaman janda, Sakinah kahwini 'omputeh' Mei depan","src":"mswikt","s":0}],"pri":16}
@@ -164,7 +164,7 @@
 {"id":"ms_opal","k":"opal","pos":["noun"],"en":[{"def":"opal","src":"wn"}],"syn":["baiduri"],"pri":7}
 {"id":"ms_opas_pos","k":"opas pos","pos":["noun"],"en":[{"def":"mailman","note":"post office employee","src":"enwikt"}],"pri":8}
 {"id":"ms_opemenih","k":"opemenih","pos":["pron"],"ms":[{"def":"Apa lagi","src":"mswikt"}],"pri":6}
-{"id":"ms_opera","k":"opera","pos":["noun"],"en":[{"def":"opera","src":"enwikt"}],"pri":15}
+{"id":"ms_opera","k":"opera","pos":["noun"],"ms":[{"def":"Drama yang dinyanyikan.","src":"manual"}],"en":[{"def":"opera","src":"enwikt"}],"pri":15}
 {"id":"ms_operasi","k":"operasi","pos":["noun"],"forms":["beroperasi","dioperasikan","mengoperasikan","pengoperasian"],"comp":["operasi harian","operasi ketenteraan","operasi kilang","operasi pembedahan","operasi penyelamatan","operasi perniagaan"],"ms":[{"def":"Proses menguruskan sesuatu perkara.","src":"mswikt"},{"def":"Cara fungsi sesuatu alat.","src":"mswikt"},{"def":"Pembukaan badan manusia untuk tujuan merawat; pembedahan.","tag":["perubatan"],"src":"mswikt"},{"def":"Gerakan tentera untuk melakukan serangan dll.","tag":["ketenteraan"],"src":"mswikt"},{"def":"Operasi penggabungan berbilang input untuk menghasilkan satu hasil.","tag":["matematik"],"src":"mswikt"}],"en":[{"def":"operation","src":"enwikt"},{"def":"a surgical procedure","tag":["medicine"],"src":"enwikt"},{"def":"a military campaign","tag":["military"],"src":"enwikt"}],"pri":46}
 {"id":"ms_operasi_ketenteraan_khas","k":"operasi ketenteraan khas","pos":["noun"],"en":[{"def":"special military operation","src":"enwikt"}],"pri":8}
 {"id":"ms_operasional","k":"operasional","pos":["adj"],"en":[{"def":"operational","src":"wn"}],"syn":["beroperasi"],"pri":1}
@@ -181,11 +181,11 @@
 {"id":"ms_Oposum","k":"Oposum","pos":["noun"],"en":[{"def":"opossum","src":"manual"}],"pri":0}
 {"id":"ms_Ops","k":"Ops","pos":["name"],"en":[{"def":"Ops","note":"goddess","src":"enwikt"}],"pri":5}
 {"id":"ms_opsyen","k":"opsyen","pos":["noun"],"forms":["opsyenal"],"alt":["opsen","opshen","opsi"],"ms":[{"def":"Hak (kebebasan) untuk memilih; pilihan.","src":"mswikt"}],"en":[{"def":"option","src":"enwikt"}],"ex":[{"ms":"Adake awak sebarang opsyen?","en":"Do you have any options?","src":"enwikt"}],"pri":32}
-{"id":"ms_opsyenal","k":"opsyenal","pos":["adj"],"alt":["opshenal","opsional"],"en":[{"def":"optional","src":"enwikt"}],"ant":["wajib"],"ex":[{"ms":"Penglibatan dalam permainan ini adalah opsyenal.","en":"Involvement in this game is optional.","src":"enwikt"}],"pri":18}
+{"id":"ms_opsyenal","k":"opsyenal","pos":["adj"],"alt":["opshenal","opsional"],"ms":[{"def":"Boleh dipilih dan tidak wajib.","src":"manual"}],"en":[{"def":"optional","src":"enwikt"}],"ant":["wajib"],"ex":[{"ms":"Penglibatan dalam permainan ini adalah opsyenal.","en":"Involvement in this game is optional.","src":"enwikt"}],"pri":18}
 {"id":"ms_optik","k":"optik","pos":["noun","adj"],"ms":[{"def":"Bidang fizik berkenaan cahaya.","tag":["fizik"],"src":"mswikt","pos":"noun"},{"def":"Berkenaan bidang optik.","src":"mswikt","pos":"adj"},{"def":"Berkenaan cahaya.","src":"mswikt","pos":"adj"}],"en":[{"def":"optic, optical (of, or relating to the eye or optical instruments)","src":"enwikt","pos":"adj"},{"def":"optics: the physics of light and vision","src":"enwikt","pos":"noun"}],"pri":37}
 {"id":"ms_optimis","k":"optimis","pos":["adj","noun"],"ipa":"/optimis/","en":[{"def":"optimistic","src":"enwikt","pos":"adj"},{"def":"an optimist","src":"enwikt","pos":"noun"}],"syn":["optimistik"],"ant":["pesimis","pesimistik"],"pri":7}
 {"id":"ms_optimisme","k":"optimisme","pos":["noun"],"en":[{"def":"optimism","src":"wn"}],"pri":1}
-{"id":"ms_optimistik","k":"optimistik","pos":["adj"],"ipa":"/optimistik/","en":[{"def":"optimistic","src":"enwikt"}],"syn":["optimis"],"ant":["pesimis","pesimistik"],"pri":19}
+{"id":"ms_optimistik","k":"optimistik","pos":["adj"],"ipa":"/optimistik/","ms":[{"def":"Penuh harapan akan hasil yang baik.","src":"manual"}],"en":[{"def":"optimistic","src":"enwikt"}],"syn":["optimis"],"ant":["pesimis","pesimistik"],"pri":19}
 {"id":"ms_optimum","k":"optimum","pos":["adj"],"en":[{"def":"optimum, optimal","src":"manual"}],"pri":1}
 {"id":"ms_optometri","k":"optometri","pos":["noun"],"en":[{"def":"optometry","note":"art and science of vision and eye care","src":"enwikt"}],"pri":8}
 {"id":"ms_opus","k":"opus","pos":["noun"],"en":[{"def":"opus","src":"manual"}],"pri":1}
@@ -319,7 +319,7 @@
 {"id":"ms_orang_tawanan","k":"orang tawanan","pos":["noun"],"en":[{"def":"captive","note":"a person who has been captured","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_tebusan","k":"orang tebusan","pos":["noun"],"en":[{"def":"hostage","note":"person given as a pledge or security","src":"enwikt"}],"syn":["tahanan","sandera","tebusan"],"pri":8}
 {"id":"ms_orang_Temiar","k":"orang Temiar","pos":["noun"],"en":[{"def":"Temiar","note":"ethnic group","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_tengah","k":"orang tengah","pos":["noun"],"en":[{"def":"middleman","note":"intermediate dealer between manufacturer and the retailer or customer","src":"enwikt"}],"syn":["pengantara","moderator"],"pri":11}
+{"id":"ms_orang_tengah","k":"orang tengah","pos":["noun"],"ms":[{"def":"Orang yang menjadi perantara.","src":"manual"}],"en":[{"def":"middleman","note":"intermediate dealer between manufacturer and the retailer or customer","src":"enwikt"}],"syn":["pengantara","moderator"],"pri":11}
 {"id":"ms_orang_Thai","k":"orang Thai","pos":["noun"],"en":[{"def":"Thai","note":"person from Thailand or of Thai origin","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Timur","k":"orang Timur","pos":["noun"],"en":[{"def":"Oriental","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_timur","k":"orang timur","pos":["noun"],"en":[{"def":"easterner","src":"manual"}],"pri":1}
@@ -360,7 +360,7 @@
 {"id":"ms_oriks","k":"oriks","pos":["noun"],"en":[{"def":"oryx","note":"antelope","src":"enwikt"}],"pri":8}
 {"id":"ms_Orion","k":"Orion","pos":["name"],"en":[{"def":"Orion","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_orkes","k":"orkes","pos":["noun"],"en":[{"def":"orchestra, band","src":"manual"}],"pri":1}
-{"id":"ms_orkestra","k":"orkestra","pos":["noun"],"en":[{"def":"orchestra","src":"enwikt"}],"pri":14}
+{"id":"ms_orkestra","k":"orkestra","pos":["noun"],"ms":[{"def":"Kumpulan pemuzik yang besar.","src":"manual"}],"en":[{"def":"orchestra","src":"enwikt"}],"pri":14}
 {"id":"ms_orkestra_simfoni","k":"orkestra simfoni","pos":["noun"],"en":[{"def":"symphony orchestra","src":"enwikt"}],"pri":8}
 {"id":"ms_Orkid","k":"Orkid","pos":["noun"],"en":[{"def":"Orchidaceae, family Orchidaceae, orchid family","src":"wn"}],"pri":7}
 {"id":"ms_orkid","k":"orkid","pos":["noun"],"ms":[{"def":"Suatu kelompok tumbuhan bunga dalam keluarga Orchidaceae; anggerik.","src":"mswikt"}],"en":[{"def":"orchid","note":"plant","src":"enwikt"}],"syn":["anggerik"],"pri":24}
@@ -390,7 +390,7 @@
 {"id":"ms_osteopati","k":"osteopati","pos":["noun"],"en":[{"def":"osteopathy","src":"wn"}],"pri":1}
 {"id":"ms_osteoporosis","k":"osteoporosis","pos":["noun"],"en":[{"def":"osteoporosis","src":"wn"}],"pri":1}
 {"id":"ms_osteosit","k":"osteosit","pos":["noun"],"en":[{"def":"osteocyte","note":"mature bone cell","src":"enwikt"}],"pri":8}
-{"id":"ms_otai","k":"otai","pos":["noun"],"en":[{"def":"an oldtimer in a particular field or area","tag":["colloquial","slang"],"src":"enwikt"}],"ex":[{"ms":"otai masjid","en":"masjid oldtimer","src":"enwikt"}],"pri":18}
+{"id":"ms_otai","k":"otai","pos":["noun"],"ms":[{"def":"Orang lama yang berpengalaman dalam sesuatu bidang.","src":"manual"}],"en":[{"def":"an oldtimer in a particular field or area","tag":["colloquial","slang"],"src":"enwikt"}],"ex":[{"ms":"otai masjid","en":"masjid oldtimer","src":"enwikt"}],"pri":18}
 {"id":"ms_otak","k":"otak","pos":["noun"],"forms":["berotak","otak-otak"],"comp":["kepala otak","otak beku","otak cair","otak geliga"],"alt":["hotak","otk","ox","utak"],"ms":[{"def":"Organ di dalam kepala yang berfungsi sebagai pengawal pemikiran dan koordinasi badan.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"brain (organ)","tag":["anatomy"],"src":"enwikt"}],"syn":["benak"],"pri":42}
 {"id":"ms_otak_ayam","k":"otak ayam","pos":["adj"],"en":[{"def":"stupid","src":"wn"}],"pri":1}
 {"id":"ms_otak-otak","k":"otak-otak","pos":["noun"],"ipa":"[ˈot̪äʔ ˌot̪äʔ]","root":"otak","en":[{"def":"plural of otak (brain)","of":"otak","src":"enwikt"},{"def":"otak-otak (snack)","src":"enwikt"}],"pri":6}

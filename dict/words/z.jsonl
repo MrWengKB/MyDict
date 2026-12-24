@@ -1,4 +1,4 @@
-{"id":"ms_Z","k":"Z","pos":["character"],"ipa":"[zɛt̚]","en":[{"def":"letter number 26 of the Malay alphabet","src":"enwikt"}],"pri":13}
+{"id":"ms_Z","k":"Z","pos":["character"],"ipa":"[zɛt̚]","ms":[{"def":"Huruf kedua puluh enam dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 26 of the Malay alphabet","src":"enwikt"}],"pri":13}
 {"id":"ms_z","k":"z","pos":["noun","character"],"ms":[{"def":"Huruf ke-26 dan terakhir abjab Rumi; huruf konsonan selepas Yy","src":"mswikt","pos":"noun"}],"en":[{"def":"letter number 26 of the Malay alphabet","src":"enwikt","pos":"character"}],"ex":[{"ms":"Nama Zainal bermula daripada huruf z.","src":"mswikt","s":0}],"pri":24}
 {"id":"ms_zabad","k":"zabad","pos":["noun"],"ipa":"/zabad/","ms":[{"def":"Sejenis musang.","src":"mswikt"}],"pri":6}
 {"id":"ms_zabah","k":"zabah","pos":["noun"],"en":[{"def":"slaughter, slaughtering","tag":["chiefly","Islam"],"src":"enwikt"}],"syn":["penyembelihan","sembelih"],"pri":7}
@@ -11,8 +11,8 @@
 {"id":"ms_zahir","k":"zahir","pos":["adj"],"ms":[{"def":"Kelihatan di luar, tampak dari luar.","src":"mswikt"},{"def":"Wujud luar yang kelihatan, nyata, atau dapat dilihat oleh pancaindera (lawan daripada batin); lahir, nyata, tampak","tag":["Pekanbaru"],"src":"mswikt"}],"en":[{"def":"outward, visible, external","src":"manual"}],"syn":["lahir","luaran"],"ex":[{"ms":"Kemerdekaan jiwa ragamu di atas kemelaratan terbuhullah jiwa luhur kerana, kebebasan zahir pudar di bawah payong kebesaranMu.","src":"mswikt","s":0},{"ms":"Masa tengok dari zahir elok je, tak tahu lah batinnya.","src":"mswikt","s":1}],"pri":27}
 {"id":"ms_zahirnya","k":"zahirnya","pos":["noun"],"en":[{"def":"facade","note":"deceptive outward appearance","src":"enwikt"}],"pri":8}
 {"id":"ms_zair","k":"zair","pos":["noun"],"ms":[{"def":"Bahan atau bahan cecair yang mengalir dan tidak berpejal; cecair, zat air.","tag":["Siak"],"src":"mswikt"}],"syn":["cecair","zat air"],"ex":[{"ms":"Minyak tu dah berubah jadi zair.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_Zaire","k":"Zaire","pos":["name"],"en":[{"def":"Zaire","src":"enwikt"}],"pri":14}
-{"id":"ms_zaitun","k":"zaitun","pos":["noun"],"en":[{"def":"olive","src":"enwikt"}],"pri":18}
+{"id":"ms_Zaire","k":"Zaire","pos":["name"],"ms":[{"def":"Nama lama Republik Demokratik Congo.","src":"manual"}],"en":[{"def":"Zaire","src":"enwikt"}],"pri":14}
+{"id":"ms_zaitun","k":"zaitun","pos":["noun"],"ms":[{"def":"Buah kecil hijau atau hitam yang diperah minyaknya.","src":"manual"}],"en":[{"def":"olive","src":"enwikt"}],"pri":18}
 {"id":"ms_zakar","k":"zakar","pos":["noun"],"ipa":"/zakar/","ms":[{"def":"Kemaluan lelaki manusia serta sebilangan haiwan yang digunakan sebagai saluran keluar air kencing serta air mani ketika terbit syahwat.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"penis","tag":["anatomy"],"src":"enwikt"}],"syn":["butuh","pelir","palat"],"pri":41}
 {"id":"ms_Zakaria","k":"Zakaria","pos":["name"],"en":[{"def":"Zachary","note":"male given name","src":"enwikt"}],"pri":5}
 {"id":"ms_zakat","k":"zakat","pos":["noun"],"forms":["berzakat","menzakatkan"],"comp":["zakat fitrah","zakat harta"],"ms":[{"def":"Suatu bayaran sebahagian harta diri yang dilakukan sebagai suatu ibadat asas dalam agama Islam apabila syarat-syarat berzakat dipenuhi (bergantung kepada jenis).","tag":["Islam"],"src":"mswikt"},{"def":"Melakukan bayaran zakat.","src":"mswikt"}],"en":[{"def":"zakat","src":"enwikt"}],"pri":34}
@@ -60,7 +60,7 @@
 {"id":"ms_zaman_silam","k":"zaman silam","en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian period","src":"manual"}],"pri":0}
 {"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambia","src":"manual"}],"pri":9}
-{"id":"ms_zamin","k":"zamin","pos":["noun"],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
+{"id":"ms_zamin","k":"zamin","pos":["noun"],"ms":[{"def":"Tanah; negeri.","src":"manual"}],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
 {"id":"ms_zamindar","k":"zamindar","pos":["noun"],"en":[{"def":"zamindar","tag":["historical"],"src":"enwikt"}],"pri":6}
 {"id":"ms_zamrud","k":"zamrud","pos":["noun"],"ipa":"[zamɾud̚]","en":[{"def":"emerald","src":"enwikt"}],"syn":["jumantan","jumanten"],"pri":9}
 {"id":"ms_zan","k":"zan","pos":["noun"],"en":[{"def":"doubt, suspicion","tag":["Islam","very rare or obsolete"],"src":"enwikt"}],"syn":["keraguan","kesangsian","kewas-wasan"],"pri":2}
@@ -154,8 +154,8 @@
 {"id":"ms_Zuhrah","k":"Zuhrah","pos":["name"],"alt":["Zuhrat","Zuhara","Zuharah"],"ms":[{"def":"Planet kedua terdekat dengan Matahari dalam Sistem Suria, antara Utarid dan Bumi.","src":"mswikt"}],"en":[{"def":"Venus","src":"enwikt"}],"pri":14}
 {"id":"ms_Zuhrat","k":"Zuhrat","pos":["name"],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":1}
 {"id":"ms_zuhud","k":"zuhud","pos":["adj","noun"],"forms":["berzuhud","kezuhudan","zuhudkan"],"en":[{"def":"ascetic","src":"enwikt","pos":"adj"},{"def":"ascesis, asceticism","src":"enwikt","pos":"noun"}],"pri":6}
-{"id":"ms_Zuhur","k":"Zuhur","pos":["noun"],"en":[{"def":"the midday Islamic prayer; dhuhr","tag":["Islam"],"src":"enwikt"}],"pri":11}
-{"id":"ms_zuhur","k":"zuhur","pos":["noun"],"ipa":"[zu.ho(r)]","comp":["sembahyang","solat zuhur"],"alt":["zohor","lohor"],"en":[{"def":"midday, noon","tag":["uncommon"],"src":"enwikt"},{"def":"dhuhr (midday Islamic prayer)","tag":["Islam"],"src":"enwikt"}],"syn":["tengah hari"],"pri":16}
+{"id":"ms_Zuhur","k":"Zuhur","pos":["noun"],"ms":[{"def":"Solat pada waktu tengah hari.","src":"manual"}],"en":[{"def":"the midday Islamic prayer; dhuhr","tag":["Islam"],"src":"enwikt"}],"pri":11}
+{"id":"ms_zuhur","k":"zuhur","pos":["noun"],"ipa":"[zu.ho(r)]","comp":["sembahyang","solat zuhur"],"alt":["zohor","lohor"],"ms":[{"def":"Solat atau waktu solat pada tengah hari.","src":"manual"}],"en":[{"def":"midday, noon","tag":["uncommon"],"src":"enwikt"},{"def":"dhuhr (midday Islamic prayer)","tag":["Islam"],"src":"enwikt"}],"syn":["tengah hari"],"pri":16}
 {"id":"ms_zukini","k":"zukini","pos":["noun"],"ipa":"/zuːˈkiːniː/","ms":[{"def":"Salah satu jenis labu, Cucurbita pepo, yang menghasilkan buah yang boleh dimakan","src":"mswikt"}],"en":[{"def":"courgette","note":"a small marrow/squash","src":"enwikt"}],"pri":14}
 {"id":"ms_Zulhijah","k":"Zulhijah","pos":["name"],"ms":[{"def":"Bulan kedua belas dalam tahun Hijrah, antara Zulkaedah dan Muharam.","src":"mswikt"}],"en":[{"def":"Dhul Hijjah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"syn":["bulan haji"],"pri":18}
 {"id":"ms_Zulhijjah","k":"Zulhijjah","pos":["name"],"ms":[{"def":"Ejaan alternatif bagi Zulhijah","src":"mswikt"}],"en":[{"def":"Dhu al-Hijjah, twelfth month of the Islamic calendar","src":"manual"}],"pri":11}

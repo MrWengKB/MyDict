@@ -1,5 +1,5 @@
 {"id":"ms_Y","k":"Y","pos":["intj","character"],"ipa":"[wai̯]","ms":[{"def":"Singkatan bagi ya.","of":"ya","src":"mswikt","pos":"intj"}],"en":[{"def":"letter number 25 of the Malay alphabet","src":"enwikt","pos":"character"}],"pri":17}
-{"id":"ms_y","k":"y","pos":["character"],"en":[{"def":"letter number 25 of the Malay alphabet","src":"enwikt"}],"pri":18}
+{"id":"ms_y","k":"y","pos":["character"],"ms":[{"def":"Huruf kedua puluh lima dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 25 of the Malay alphabet","src":"enwikt"}],"pri":18}
 {"id":"ms_YA","k":"YA","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang Arif.","of":"Yang Arif","src":"mswikt"}],"pri":9}
 {"id":"ms_ya","k":"ya","pos":["noun","intj","particle"],"forms":["mengeyakan"],"alt":["ye"],"ms":[{"def":"Huruf ke-31 abjad Jawi,","src":"mswikt","pos":"noun"},{"def":"Kata untuk menyatakan benar (setuju), memang benar, betul.","src":"mswikt","pos":"intj"},{"def":"Kata untuk menyatakan sanggup (melakukan sesuatu dan lain-lain), baiklah.","src":"mswikt","pos":"intj"},{"def":"Kata untuk menyahut panggilan orang, saya.","src":"mswikt","pos":"intj"},{"def":"Kata untuk memanggil (menarik perhatian dan lain-lain), hai, wahai.","src":"mswikt","pos":"intj"},{"def":"Kata yang digunakan pada hujung ayat sebagai bertanya atau untuk mendapatkan kepastian,... bukan?","src":"mswikt","pos":"particle"},{"def":"Kata tambahan yang merupakan atau menguatkan pertanyaan kepada diri sendiri, agaknya, gerangan, tah.","src":"mswikt","pos":"particle"},{"def":"Kata untuk menguatkan maksud kata sebelumnya.","src":"mswikt","pos":"particle"}],"en":[{"def":"Used to get attention; o, oh","src":"enwikt","pos":"intj"},{"def":"Used to express affirmation; yes","src":"enwikt","pos":"intj"},{"def":"Used to inquire for confirmation; right","src":"enwikt","pos":"particle"}],"syn":["duhai","oh","wahai","hai","ia","haah","bukan","kan","kah","-kah"],"ex":[{"ms":"Ya, saya ada dua orang anak.","src":"mswikt","s":1},{"ms":"Yalah patik membawa Duli yang Dipertuan lari.","src":"mswikt","s":2},{"ms":"Ya pak cik!","src":"mswikt","s":3},{"ms":"Ya Allah, Ya Rabbi, Ya Saidi!","src":"mswikt","s":4},{"ms":"Dia orang kaya ya?","src":"mswikt","s":5},{"ms":"Siapa ya yang berjalan tu?","src":"mswikt","s":6},{"ms":"Besok kita jumpa lagi ya.","src":"mswikt","s":7},{"ms":"Ya, Tuhan!","en":"Oh, God!","src":"enwikt"},{"ms":"Ya, ini Patrick.","en":"Yes, this is Patrick.","src":"enwikt"}],"pri":54}
 {"id":"ms_YAA","k":"YAA","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang Amat Arif.","of":"Yang Amat Arif","src":"mswikt"}],"pri":1}
@@ -52,8 +52,8 @@
 {"id":"ms_yatim","k":"yatim","pos":["noun"],"forms":["keyatiman"],"comp":["anak yatim","yatim piatu"],"ms":[{"def":"Anak yang kematian bapa.","src":"manual"}],"en":[{"def":"orphan; someone who has lost one of his or her parents","src":"enwikt"}],"syn":["anak yatim","anak yatim piatu"],"pri":31}
 {"id":"ms_ya_Tuhan","k":"ya Tuhan","pos":["intj"],"en":[{"def":"good heavens","note":"exclamation of surprise or shock","src":"enwikt"}],"pri":5}
 {"id":"ms_ya_Tuhanku","k":"ya Tuhanku","pos":["intj"],"en":[{"def":"oh my God","note":"excitement or shock","src":"enwikt"}],"pri":5}
-{"id":"ms_yaum","k":"yaum","pos":["noun"],"en":[{"def":"day","tag":["Islam","used in Arabic borrowings"],"src":"enwikt"}],"syn":["hari"],"pri":11}
-{"id":"ms_yayasan","k":"yayasan","pos":["noun"],"en":[{"def":"foundation (organization)","src":"enwikt"}],"syn":["maktab","institusi","kolej"],"pri":16}
+{"id":"ms_yaum","k":"yaum","pos":["noun"],"ms":[{"def":"Hari.","src":"manual"}],"en":[{"def":"day","tag":["Islam","used in Arabic borrowings"],"src":"enwikt"}],"syn":["hari"],"pri":11}
+{"id":"ms_yayasan","k":"yayasan","pos":["noun"],"ms":[{"def":"Badan yang ditubuhkan untuk kebajikan atau pendidikan.","src":"manual"}],"en":[{"def":"foundation (organization)","src":"enwikt"}],"syn":["maktab","institusi","kolej"],"pri":16}
 {"id":"ms_yayi","k":"yayi","pos":["noun"],"ipa":"/jaji/","ms":[{"def":"Adik.","tag":["sastera"],"src":"mswikt"}],"en":[{"def":"younger sibling","tag":["dialectal"],"src":"enwikt"}],"syn":["adik","dik","ading","adinda","dinda","ari"],"pri":12}
 {"id":"ms_YB","k":"YB","pos":["name","noun"],"ms":[{"def":"Inisialisme bagi Yang Berhormat.","of":"Yang Berhormat","src":"mswikt","pos":"name"},{"def":"Wakil rakyat; ahli-ahli politik berjawatan dalam perundangan.","tag":["Malaysia","tidak formal","politik"],"src":"mswikt","pos":"noun"}],"en":[{"def":"initialism of Yang Berhormat","src":"enwikt","of":"Yang Berhormat","pos":"noun"}],"pri":15}
 {"id":"ms_YDPA","k":"YDPA","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang di-Pertuan Agong.","of":"Yang di-Pertuan Agong","src":"mswikt"}],"en":[{"def":"initialism of Yang di-Pertuan Agong","tag":["Malaysia","Malaysian politics"],"src":"enwikt","of":"Yang di-Pertuan Agong"}],"pri":8}
@@ -65,13 +65,13 @@
 {"id":"ms_Yerevan","k":"Yerevan","pos":["name"],"en":[{"def":"Yerevan","note":"the capital and largest city of Armenia","src":"enwikt"}],"pri":5}
 {"id":"ms_Yerusalem","k":"Yerusalem","pos":["name"],"ms":[{"def":"Baitulmuqaddis","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"Jerusalem","tag":["Christianity"],"src":"enwikt"}],"pri":9}
 {"id":"ms_Yesaya","k":"Yesaya","pos":["name"],"en":[{"def":"Isaiah","note":"book of the Bible","src":"enwikt"}],"pri":6}
-{"id":"ms_Yesus","k":"Yesus","pos":["name"],"ipa":"[je.sus]","en":[{"def":"Jesus","tag":["Christianity"],"src":"enwikt"}],"syn":["Isa"],"pri":18}
+{"id":"ms_Yesus","k":"Yesus","pos":["name"],"ipa":"[je.sus]","ms":[{"def":"Tokoh utama agama Kristian yang dianggap anak Tuhan oleh penganutnya.","src":"manual"}],"en":[{"def":"Jesus","tag":["Christianity"],"src":"enwikt"}],"syn":["Isa"],"pri":18}
 {"id":"ms_Yesus_Kristus","k":"Yesus Kristus","pos":["name"],"en":[{"def":"Jesus Christ","note":"Jesus of Nazareth","src":"enwikt"}],"pri":5}
 {"id":"ms_yeti","k":"yeti","pos":["noun"],"en":[{"def":"yeti","src":"manual"}],"pri":1}
 {"id":"ms_yg","k":"yg","pos":["conj"],"ms":[{"def":"Singkatan bagi yang.","tag":["slanga"],"of":"yang","src":"mswikt"}],"en":[{"def":"abbreviation of yang (that; which)","src":"enwikt","of":"yang"}],"pri":43}
 {"id":"ms_yg_kelima_puluh","k":"yg kelima puluh","pos":["adj"],"en":[{"def":"fiftieth","note":"the ordinal form of the number fifty","src":"enwikt"}],"pri":8}
 {"id":"ms_yilek","k":"yilek","pos":["adv"],"ms":[{"def":"Tiada, tidak ada","tag":["Malaysia","slanga"],"src":"mswikt"}],"en":[{"def":"there is/are no","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["tiada","tidak ada"],"pri":12}
-{"id":"ms_yis","k":"yis","pos":["noun"],"en":[{"def":"yeast","note":"fungus","src":"enwikt"}],"syn":["ragi"],"pri":10}
+{"id":"ms_yis","k":"yis","pos":["noun"],"ms":[{"def":"Kulat halus untuk menaikkan adunan roti.","src":"manual"}],"en":[{"def":"yeast","note":"fungus","src":"enwikt"}],"syn":["ragi"],"pri":10}
 {"id":"ms_Yishun","k":"Yishun","pos":["name"],"en":[{"def":"Yishun","src":"enwikt"}],"pri":5}
 {"id":"ms_Yo'el","k":"Yo'el","pos":["name"],"en":[{"def":"Joel","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_yoga","k":"yoga","pos":["noun"],"en":[{"def":"yoga","note":"Hindu discipline","src":"enwikt"}],"pri":8}
@@ -88,8 +88,8 @@
 {"id":"ms_Yosua","k":"Yosua","pos":["name"],"en":[{"def":"Joshua","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_yota-","k":"yota-","pos":["prefix"],"en":[{"def":"yotta-","note":"SI prefix","src":"enwikt"}],"pri":8}
 {"id":"ms_yotabait","k":"yotabait","pos":["noun"],"en":[{"def":"yottabyte","note":"280 or 1024 bytes","src":"enwikt"}],"pri":8}
-{"id":"ms_you","k":"you","pos":["pron"],"en":[{"def":"second-person pronoun","tag":["informal"],"src":"enwikt"}],"ex":[{"ms":"You dah makan?","en":"Have you eaten yet?","src":"enwikt"}],"pri":18}
-{"id":"ms_YouTube","k":"YouTube","pos":["name"],"en":[{"def":"YouTube","note":"a video-sharing website","src":"enwikt"}],"pri":17}
+{"id":"ms_you","k":"you","pos":["pron"],"ms":[{"def":"Bentuk percakapan bagi \"awak\".","src":"manual"}],"en":[{"def":"second-person pronoun","tag":["informal"],"src":"enwikt"}],"ex":[{"ms":"You dah makan?","en":"Have you eaten yet?","src":"enwikt"}],"pri":18}
+{"id":"ms_YouTube","k":"YouTube","pos":["name"],"ms":[{"def":"Laman web perkongsian video.","src":"manual"}],"en":[{"def":"YouTube","note":"a video-sharing website","src":"enwikt"}],"pri":17}
 {"id":"ms_yoyo","k":"yoyo","pos":["noun"],"en":[{"def":"yo-yo","note":"toy","src":"enwikt"}],"pri":8}
 {"id":"ms_Ysuku","k":"Ysuku","pos":["name"],"en":[{"def":"term for Yamaha Y15zr motorcycle","tag":["Malaysia","slang"],"src":"enwikt"}],"pri":4}
 {"id":"ms_YTJT","k":"YTJT","pos":["phrase"],"en":[{"def":"initialism of yang tahu je tahu","tag":["slang","humorous"],"src":"enwikt","of":"yang tahu je tahu"}],"pri":4}

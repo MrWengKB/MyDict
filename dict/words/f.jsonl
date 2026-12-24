@@ -1,5 +1,5 @@
-{"id":"ms_F","k":"F","pos":["character"],"ipa":"[ɛf]","en":[{"def":"letter number 6 of the Malay alphabet","src":"enwikt"}],"pri":11}
-{"id":"ms_f","k":"f","pos":["character"],"en":[{"def":"letter number 6 of the Malay alphabet","src":"enwikt"}],"pri":16}
+{"id":"ms_F","k":"F","pos":["character"],"ipa":"[ɛf]","ms":[{"def":"Huruf keenam dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 6 of the Malay alphabet","src":"enwikt"}],"pri":11}
+{"id":"ms_f","k":"f","pos":["character"],"ms":[{"def":"Huruf keenam dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 6 of the Malay alphabet","src":"enwikt"}],"pri":16}
 {"id":"ms_fabel","k":"fabel","pos":["noun"],"en":[{"def":"fable","src":"manual"}],"pri":1}
 {"id":"ms_fabrik","k":"fabrik","pos":["noun"],"ms":[{"def":"Kain yang dibuat daripada serat, lembut dan sesuai dijadikan pakaian dan alatan rumah.","src":"mswikt"}],"en":[{"def":"fabric: a material made of fibers, a textile or cloth","src":"enwikt"}],"syn":["kain"],"ex":[{"ms":"Fabrik ini hanya sesuai dibasuh dengan sabun basuh khas.","src":"mswikt","s":0}],"pri":25}
 {"id":"ms_fadihat","k":"fadihat","pos":["noun"],"en":[{"def":"shame, disgrace, ignominy","src":"wn"}],"pri":1}
@@ -17,7 +17,7 @@
 {"id":"ms_fahaman","k":"fahaman","pos":["noun"],"root":"faham","ms":[{"def":"Suatu perkara, dasar atau kepercayaan yang dipegang dan dituruti seseorang.","src":"mswikt"}],"en":[{"def":"understanding","src":"manual"},{"def":"belief, ideology, doctrine","src":"manual"}],"pri":35}
 {"id":"ms_faham_ekstremis","k":"faham ekstremis","pos":["noun"],"en":[{"def":"extremism","note":"extreme ideas or actions","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_feminis","k":"faham feminis","pos":["noun"],"en":[{"def":"feminism","note":"the social theory or political movement","src":"enwikt"}],"pri":8}
-{"id":"ms_fahami","k":"fahami","pos":["verb"],"ipa":"/fahami/","root":"faham","forms":["memahami"],"en":[{"def":"to understand","src":"enwikt"},{"def":"to understand the meaning of something","src":"enwikt"},{"def":"to empathize","src":"enwikt"},{"def":"to regard","src":"enwikt"}],"syn":["mengerti","reti","pandang","anggap"],"pri":17}
+{"id":"ms_fahami","k":"fahami","pos":["verb"],"ipa":"/fahami/","root":"faham","forms":["memahami"],"ms":[{"def":"Tahu maksud sesuatu.","src":"manual"}],"en":[{"def":"to understand","src":"enwikt"},{"def":"to understand the meaning of something","src":"enwikt"},{"def":"to empathize","src":"enwikt"},{"def":"to regard","src":"enwikt"}],"syn":["mengerti","reti","pandang","anggap"],"pri":17}
 {"id":"ms_faham_kapitalis","k":"faham kapitalis","pos":["noun"],"en":[{"def":"capitalism","note":"socio-economic system based on private property rights","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kebangsaan","k":"faham kebangsaan","pos":["adj"],"en":[{"def":"nationalist","note":"of or relating to nationalism","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kedaerahan","k":"faham kedaerahan","pos":["noun"],"en":[{"def":"provincialism","note":"quality of being provincial","src":"enwikt"}],"pri":8}
@@ -66,7 +66,7 @@
 {"id":"ms_famili","k":"famili","pos":["noun"],"ipa":"/famili/","ms":[{"def":"Keluarga.","src":"manual"},{"def":"Tingkat pengelasan benda hidup di atas genus.","src":"manual"}],"en":[{"def":"family (father, mother and their sons and daughters)","src":"enwikt"},{"def":"family (group of people related by blood, marriage, law, or custom)","src":"enwikt"},{"def":"family, organism class category ranking below order and above genus","tag":["biology","taxonomy"],"src":"enwikt"}],"syn":["keluarga"],"pri":32}
 {"id":"ms_family","k":"family","pos":["noun"],"ms":[{"def":"Keluarga","src":"mswikt"}],"pri":6}
 {"id":"ms_fana","k":"fana","pos":["adj"],"en":[{"def":"transient, mortal, perishable","src":"manual"}],"pri":1}
-{"id":"ms_fanatik","k":"fanatik","pos":["adj"],"forms":["kefanatikan"],"en":[{"def":"fanatic","src":"enwikt"}],"syn":["cenderung","ekstrem","taksub"],"pri":14}
+{"id":"ms_fanatik","k":"fanatik","pos":["adj"],"forms":["kefanatikan"],"ms":[{"def":"Terlalu taksub.","src":"manual"}],"en":[{"def":"fanatic","src":"enwikt"}],"syn":["cenderung","ekstrem","taksub"],"pri":14}
 {"id":"ms_Fanerozoik","k":"Fanerozoik","pos":["noun"],"en":[{"def":"Phanerozoic, Phanerozoic aeon, Phanerozoic eon","src":"wn"}],"pri":0}
 {"id":"ms_fantasi","k":"fantasi","pos":["noun"],"ipa":"[fan.ta.si]","forms":["berfantasi","memfantasikan"],"ms":[{"def":"Imaginasi yang tidak dibatasi oleh kenyataan, angan-angan, khayalan","src":"mswikt"},{"def":"Ciptaan imaginasi yang tidak terbatas, sama ada dinyatakan atau semata-mata dibayangkan","src":"mswikt"},{"def":"Dipakai untuk perhiasan","src":"mswikt"}],"en":[{"def":"fantasy (imagination)","src":"enwikt"}],"syn":["dongeng"],"pri":16}
 {"id":"ms_fantastik","k":"fantastik","pos":["adj"],"en":[{"def":"fantastic, antic, grotesque","src":"wn"}],"pri":2}
@@ -86,7 +86,7 @@
 {"id":"ms_farisi","k":"farisi","pos":["noun"],"alt":["Farisi"],"en":[{"def":"Pharisee","src":"enwikt"}],"pri":6}
 {"id":"ms_farmakodinamik","k":"farmakodinamik","pos":["noun"],"root":"dinamik","ms":[{"def":"Cabang farmakologi berkenaan kesan sesuatu ubat terhadap sistem-sistem dalam badan.","src":"mswikt"}],"pri":6}
 {"id":"ms_farmakokinetik","k":"farmakokinetik","pos":["noun"],"root":"kinetik","ms":[{"def":"Cabang farmakologi berkenaan kadar sesuatu ubat diperoleh, diproses dan dikumuhkan oleh badan.","src":"mswikt"},{"def":"Perihal atau kadar ubat diproses dalam badan.","src":"mswikt"}],"pri":6}
-{"id":"ms_farmakologi","k":"farmakologi","pos":["noun"],"ipa":"[fa(r).ma.ko.lo.d͡ʒi]","en":[{"def":"pharmacology","src":"enwikt"}],"pri":18}
+{"id":"ms_farmakologi","k":"farmakologi","pos":["noun"],"ipa":"[fa(r).ma.ko.lo.d͡ʒi]","ms":[{"def":"Ilmu tentang ubat dan kesannya.","src":"manual"}],"en":[{"def":"pharmacology","src":"enwikt"}],"pri":18}
 {"id":"ms_farmakopeia","k":"farmakopeia","pos":["noun"],"ipa":"[fa(r).ma.ko.pi.ja]","en":[{"def":"pharmacopoeia","tag":["pharmacology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_farmaseutik","k":"farmaseutik","pos":["noun"],"en":[{"def":"pharmacy","note":"science of medicinal substances","src":"enwikt"}],"pri":8}
 {"id":"ms_farmaseutikal","k":"farmaseutikal","pos":["adj"],"ipa":"[fa(r).ma.su.ti.kəl]","en":[{"def":"pharmaceutical","tag":["medicine","pharmacy","pharmacology"],"src":"enwikt"}],"pri":8}
@@ -115,7 +115,7 @@
 {"id":"ms_Fatimah","k":"Fatimah","pos":["name"],"en":[{"def":"a daughter of the prophet Muhammad, the wife of Ali","tag":["Islam"],"src":"enwikt"},{"def":"a female given name","src":"enwikt"}],"pri":6}
 {"id":"ms_fatom","k":"fatom","pos":["noun"],"en":[{"def":"fathom, fthm","src":"wn"}],"syn":["depa"],"pri":1}
 {"id":"ms_fatometer","k":"fatometer","pos":["noun"],"en":[{"def":"fathometer","note":"depth finder","src":"enwikt"}],"pri":8}
-{"id":"ms_fatwa","k":"fatwa","pos":["noun"],"ipa":"/ˈfat.wa/","en":[{"def":"fatwa (legal opinion issued by a mufti)","tag":["Islam"],"src":"enwikt"}],"pri":14}
+{"id":"ms_fatwa","k":"fatwa","pos":["noun"],"ipa":"/ˈfat.wa/","ms":[{"def":"Keputusan hukum agama oleh mufti.","src":"manual"}],"en":[{"def":"fatwa (legal opinion issued by a mufti)","tag":["Islam"],"src":"enwikt"}],"pri":14}
 {"id":"ms_faul","k":"faul","pos":["noun"],"en":[{"def":"foul","src":"manual"}],"pri":1}
 {"id":"ms_fauna","k":"fauna","pos":["noun"],"ms":[{"def":"Haiwan, binatang","src":"mswikt"}],"en":[{"def":"fauna","note":"animals considered as a group","src":"enwikt"}],"pri":15}
 {"id":"ms_faundri","k":"faundri","pos":["noun"],"en":[{"def":"foundry, metalworks","src":"wn"}],"pri":1}
@@ -130,7 +130,7 @@
 {"id":"ms_feldspar","k":"feldspar","pos":["noun"],"en":[{"def":"feldspar, felspar","src":"wn"}],"pri":1}
 {"id":"ms_felin","k":"felin","pos":["adj"],"en":[{"def":"feline","note":"of or pertaining to cats","src":"enwikt"}],"pri":8}
 {"id":"ms_feloni","k":"feloni","pos":["noun"],"en":[{"def":"felony","src":"wn"}],"pri":1}
-{"id":"ms_feminin","k":"feminin","pos":["adj","noun"],"en":[{"def":"feminine, womanly","src":"wn","pos":"adj"},{"def":"femininity, muliebrity","src":"wn","pos":"noun"}],"pri":11}
+{"id":"ms_feminin","k":"feminin","pos":["adj","noun"],"ms":[{"def":"Bersifat keperempuanan.","src":"manual","pos":"adj"}],"en":[{"def":"feminine, womanly","src":"wn","pos":"adj"},{"def":"femininity, muliebrity","src":"wn","pos":"noun"}],"pri":11}
 {"id":"ms_feminis","k":"feminis","pos":["noun"],"en":[{"def":"a feminist","src":"enwikt"}],"pri":8}
 {"id":"ms_feminisme","k":"feminisme","pos":["noun"],"ipa":"[fɛ.mi.nis.ma]","en":[{"def":"Feminism","src":"enwikt"}],"pri":8}
 {"id":"ms_femto-","k":"femto-","pos":["prefix"],"en":[{"def":"femto-","note":"prefix","src":"enwikt"}],"pri":8}
@@ -207,11 +207,11 @@
 {"id":"ms_fiqah","k":"fiqah","pos":["noun"],"en":[{"def":"fiqh","note":"Jurisprudence in the Islamic law","src":"enwikt"}],"pri":8}
 {"id":"ms_firasat","k":"firasat","pos":["noun"],"ms":[{"def":"Ilmu meramal kelakuan atau perkara yang akan berlaku.","src":"mswikt"},{"def":"Perasaan bahawa sesuatu perkara akan berlaku pada masa hadapan.","src":"mswikt"},{"def":"Tanda-tanda yang digunakan untuk meramal masa depan.","src":"mswikt"}],"en":[{"def":"premonition, intuition","src":"manual"},{"def":"physiognomy","src":"manual"}],"syn":["prarasa"],"pri":14}
 {"id":"ms_firaun","k":"firaun","pos":["noun"],"ms":[{"def":"Ketua tertinggi serta raja empayar Mesir Purba.","src":"mswikt"}],"en":[{"def":"pharoah","src":"enwikt"}],"pri":14}
-{"id":"ms_Firdaus","k":"Firdaus","pos":["name"],"ipa":"[fe(r).da.(w)os]","en":[{"def":"a male given name","src":"enwikt"}],"pri":15}
+{"id":"ms_Firdaus","k":"Firdaus","pos":["name"],"ipa":"[fe(r).da.(w)os]","ms":[{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"a male given name","src":"enwikt"}],"pri":15}
 {"id":"ms_firdaus","k":"firdaus","pos":["noun"],"ipa":"[fe(r).da.(w)os]","ms":[{"def":"Syurga yang paling tinggi.","src":"manual"}],"en":[{"def":"the highest level of heaven","tag":["Islam"],"src":"enwikt"},{"def":"the garden of Eden","src":"enwikt"}],"syn":["syurga"],"pri":24}
 {"id":"ms_firdausi","k":"firdausi","pos":["adj"],"en":[{"def":"heavenly, of paradise","src":"manual"}],"pri":2}
 {"id":"ms_firma","k":"firma","pos":["noun"],"en":[{"def":"firm, business","src":"manual"}],"syn":["dagang"],"pri":8}
-{"id":"ms_firman","k":"firman","pos":["noun"],"en":[{"def":"word","note":"the word of God","src":"enwikt"}],"pri":14}
+{"id":"ms_firman","k":"firman","pos":["noun"],"ms":[{"def":"Kata-kata Tuhan.","src":"manual"}],"en":[{"def":"word","note":"the word of God","src":"enwikt"}],"pri":14}
 {"id":"ms_firus","k":"firus","pos":["noun"],"comp":["biru firus"],"ms":[{"def":"Suatu batuan berwarna biru muda yang digunakan dalam perhiasan.","src":"mswikt"}],"en":[{"def":"turquoise","src":"enwikt"}],"pri":21}
 {"id":"ms_fisiologi","k":"fisiologi","pos":["noun"],"ipa":"/fisioloɡi/","forms":["neurofisiologi"],"ms":[{"def":"Bidang ilmu berkenaan proses dan fungsi aktiviti-aktiviti yang menjamin kelangsungan hayat sesuatu makhluk (seperti pernafasan).","src":"mswikt"}],"en":[{"def":"physiology (branch of biology)","src":"enwikt"}],"syn":["kaji tugas organ"],"pri":27}
 {"id":"ms_fisiologi_lepas_tuai","k":"fisiologi lepas tuai","pos":["noun"],"ms":[{"def":"Kajian saintifik mengenai fisiologi tisu hidup tumbuhan selepas penuaian daripada induk.","tag":["pertanian","botani"],"src":"mswikt"}],"pri":6}
@@ -223,7 +223,7 @@
 {"id":"ms_fitokimia","k":"fitokimia","pos":["noun"],"root":"kimia","ms":[{"def":"Bidang berkenaan sebatian kimia dan sistem kimia dalam tumbuhan.","tag":["botani","kimia"],"src":"mswikt"}],"en":[{"def":"phytochemistry","note":"Bidang berkenaan sebatian kimia tumbuhan","src":"mswikt"}],"pri":7}
 {"id":"ms_fitoterapi","k":"fitoterapi","pos":["noun"],"en":[{"def":"phytotherapy: The use of plant extracts for medical purposes","src":"enwikt"}],"pri":6}
 {"id":"ms_fitri","k":"fitri","pos":["adj"],"en":[{"def":"natural, pure","src":"manual"}],"pri":1}
-{"id":"ms_fius","k":"fius","pos":["noun"],"en":[{"def":"fuse, a device to prevent overloading of a circuit","tag":["electrical engineering"],"src":"enwikt"}],"pri":11}
+{"id":"ms_fius","k":"fius","pos":["noun"],"ms":[{"def":"Alat yang memutuskan litar apabila arus berlebihan.","src":"manual"}],"en":[{"def":"fuse, a device to prevent overloading of a circuit","tag":["electrical engineering"],"src":"enwikt"}],"pri":11}
 {"id":"ms_fiuslaj","k":"fiuslaj","pos":["noun"],"en":[{"def":"fuselage","note":"main body of aerospace vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_fizik","k":"fizik","pos":["noun"],"forms":["biofizik","metafizik","astrofizik","geofizik"],"ms":[{"def":"Cabang sains berkaitan jirim, tenaga dan perkara-perkara yang berikaitan.","tag":["sains"],"src":"mswikt"}],"en":[{"def":"physics","src":"enwikt"}],"syn":["ilmu tabii"],"pri":45}
 {"id":"ms_fizikal","k":"fizikal","pos":["adj"],"ms":[{"def":"Berkenaan kekuatan atau kudrat serta sifat badan manusia atau suatu makhluk.","src":"mswikt"},{"def":"Berkenaan objek atau persekitaran yang nyata (boleh dilihat).","src":"mswikt"},{"def":"Berkenaan alam semula jadi.","src":"mswikt"},{"def":"Berkenaan bidang fizik.","src":"mswikt"}],"en":[{"def":"physical","src":"enwikt"}],"syn":["jasmani","zahir"],"ant":["spiritual","rohani","batin"],"pri":43}
@@ -244,9 +244,9 @@
 {"id":"ms_fluorin","k":"fluorin","pos":["noun"],"ipa":"/fluɔrɪn/","ms":[{"def":"Sejenis unsur kimia serta halogen berupakan gas dengan nombor atom 9.","src":"mswikt"}],"en":[{"def":"fluorine (chemical element)","src":"enwikt"}],"pri":14}
 {"id":"ms_fluorositrat","k":"fluorositrat","pos":["noun"],"en":[{"def":"fluorocitrate","src":"enwikt"}],"pri":8}
 {"id":"ms_flut","k":"flut","pos":["noun"],"en":[{"def":"flute, transverse flute","src":"wn"}],"pri":1}
-{"id":"ms_fly","k":"fly","pos":["verb"],"comp":["kaki fly"],"en":[{"def":"to skip school or class (usually without permission)","tag":["ambitransitive","Malaysia","slang"],"src":"enwikt"}],"syn":["ponteng"],"ex":[{"ms":"Jom fly.","en":"Let's skip (this class).","src":"enwikt"}],"pri":18}
+{"id":"ms_fly","k":"fly","pos":["verb"],"comp":["kaki fly"],"ms":[{"def":"Ponteng sekolah atau asrama.","src":"manual"}],"en":[{"def":"to skip school or class (usually without permission)","tag":["ambitransitive","Malaysia","slang"],"src":"enwikt"}],"syn":["ponteng"],"ex":[{"ms":"Jom fly.","en":"Let's skip (this class).","src":"enwikt"}],"pri":18}
 {"id":"ms_-fobia","k":"-fobia","pos":["suffix"],"ms":[{"def":"Akhiran yang menandakan ketakutan (fobia) terhadap sesuatu perkara.","src":"mswikt"}],"en":[{"def":"-phobia","note":"used to form nouns meaning fear","src":"enwikt"}],"pri":15}
-{"id":"ms_fobia","k":"fobia","pos":["noun"],"en":[{"def":"phobia","note":"irrational or obsessive fear or anxiety","src":"enwikt"}],"syn":["benci","gerun"],"pri":14}
+{"id":"ms_fobia","k":"fobia","pos":["noun"],"ms":[{"def":"Rasa takut yang melampau terhadap sesuatu.","src":"manual"}],"en":[{"def":"phobia","note":"irrational or obsessive fear or anxiety","src":"enwikt"}],"syn":["benci","gerun"],"pri":14}
 {"id":"ms_foder","k":"foder","pos":["noun"],"en":[{"def":"fodder","note":"food for animals","src":"enwikt"}],"pri":8}
 {"id":"ms_fokus","k":"fokus","pos":["noun","verb"],"ms":[{"def":"Peralihan fikiran ke sesuatu; perhatian, tumpuan.","src":"mswikt","pos":"noun"},{"def":"Memberi fokus; memberi perhatian.","src":"mswikt","pos":"verb"}],"en":[{"def":"focus","src":"manual","pos":"noun"},{"def":"to focus","src":"manual","pos":"verb"}],"syn":["memfokuskan","berfokus"],"pri":18}
 {"id":"ms_fomen","k":"fomen","pos":["noun"],"en":[{"def":"foreman","src":"manual"}],"pri":1}
@@ -271,10 +271,10 @@
 {"id":"ms_formalin","k":"formalin","pos":["noun"],"en":[{"def":"formaldehyde, methanal","src":"wn"}],"syn":["metanal"],"pri":1}
 {"id":"ms_formaliti","k":"formaliti","pos":["noun"],"en":[{"def":"formality","src":"manual"}],"pri":1}
 {"id":"ms_formalkan","k":"formalkan","pos":["verb"],"ipa":"[fɔ(r).məl.kan]","root":"formal","en":[{"def":"to make formal","tag":["transitive"],"src":"enwikt"}],"pri":6}
-{"id":"ms_formasi","k":"formasi","pos":["noun"],"en":[{"def":"formation","note":"military: arrangement of moving troops, ships, or aircraft","src":"enwikt"}],"syn":["penubuhan","pembentukan"],"pri":15}
+{"id":"ms_formasi","k":"formasi","pos":["noun"],"ms":[{"def":"Susunan atau bentuk barisan.","src":"manual"}],"en":[{"def":"formation","note":"military: arrangement of moving troops, ships, or aircraft","src":"enwikt"}],"syn":["penubuhan","pembentukan"],"pri":15}
 {"id":"ms_format","k":"format","pos":["noun"],"en":[{"def":"format, formatting, data format","src":"wn"}],"pri":2}
 {"id":"ms_formatif","k":"formatif","pos":["adj"],"en":[{"def":"formative","src":"manual"}],"pri":1}
-{"id":"ms_formula","k":"formula","pos":["noun"],"en":[{"def":"formula","src":"wn"}],"pri":17}
+{"id":"ms_formula","k":"formula","pos":["noun"],"ms":[{"def":"Peraturan matematik atau sains yang dinyatakan dengan simbol.","src":"manual"},{"def":"Resipi campuran bahan.","src":"manual"}],"en":[{"def":"formula","src":"wn"}],"pri":17}
 {"id":"ms_formula_empirik","k":"formula empirik","pos":["noun"],"en":[{"def":"empirical formula","src":"wn"}],"syn":["formula empiris"],"pri":1}
 {"id":"ms_formula_empiris","k":"formula empiris","pos":["noun"],"en":[{"def":"empirical formula","src":"wn"}],"syn":["formula empirik"],"pri":1}
 {"id":"ms_formula_kimia","k":"formula kimia","pos":["noun"],"en":[{"def":"formula, chemical formula","src":"wn"}],"pri":1}
@@ -282,12 +282,12 @@
 {"id":"ms_formulir","k":"formulir","pos":["noun"],"en":[{"def":"form (to fill in)","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_forsep","k":"forsep","pos":["noun"],"en":[{"def":"forceps","tag":["surgery"],"src":"enwikt"}],"pri":8}
 {"id":"ms_forseps","k":"forseps","pos":["noun"],"en":[{"def":"forceps","src":"wn"}],"pri":1}
-{"id":"ms_forum","k":"forum","pos":["noun"],"en":[{"def":"forum","src":"wn"}],"pri":13}
+{"id":"ms_forum","k":"forum","pos":["noun"],"ms":[{"def":"Perbincangan terbuka tentang sesuatu tajuk.","src":"manual"}],"en":[{"def":"forum","src":"wn"}],"pri":13}
 {"id":"ms_fosfat","k":"fosfat","pos":["noun"],"ms":[{"def":"Suatu kumpulan ion negatif (anion) terbitan asid fosforik, terdiri daripada atom fosforus dan oksigen, PO₄³⁻.","src":"mswikt"}],"en":[{"def":"phosphate","src":"manual"}],"pri":7}
 {"id":"ms_fosfat_gula","k":"fosfat gula","pos":["noun"],"en":[{"def":"sugar phosphate","note":"phosphate ester of a sugar","src":"enwikt"}],"pri":8}
 {"id":"ms_fosfinat","k":"fosfinat","pos":["noun"],"en":[{"def":"phosphinate","note":"organic chemistry","src":"enwikt"}],"pri":8}
 {"id":"ms_fosfor","k":"fosfor","pos":["noun"],"en":[{"def":"phosphor","tag":["chemistry"],"src":"enwikt"}],"syn":["fosforus"],"pri":7}
-{"id":"ms_fosforus","k":"fosforus","pos":["noun"],"en":[{"def":"phosphorus (element)","tag":["chemistry"],"src":"enwikt"}],"pri":15}
+{"id":"ms_fosforus","k":"fosforus","pos":["noun"],"ms":[{"def":"Unsur kimia yang mudah terbakar, lambangnya P.","src":"manual"}],"en":[{"def":"phosphorus (element)","tag":["chemistry"],"src":"enwikt"}],"pri":15}
 {"id":"ms_fosil","k":"fosil","pos":["noun"],"forms":["terfosil"],"ms":[{"def":"Bangkai atau tinggalan benda hidup maut yang diawet dan/atau dipelihara secara semula jadi.","src":"mswikt"}],"en":[{"def":"fossil","src":"enwikt"}],"syn":["bahan api"],"pri":26}
 {"id":"ms_fotalgia","k":"fotalgia","pos":["noun"],"en":[{"def":"photalgia, photophobia","src":"wn"}],"syn":["fotofobia"],"pri":1}
 {"id":"ms_foto","k":"foto","pos":["noun"],"forms":["swafoto","jurufoto"],"ms":[{"def":"Gambar yang diambil dengan kamera.","src":"manual"}],"en":[{"def":"photograph","note":"picture","src":"enwikt"}],"syn":["gambar foto"],"pri":23}
