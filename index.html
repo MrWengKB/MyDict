@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <!-- GA-START: Google Analytics (removed from Play AAB and children's Android apps) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJJ4GY9FC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    window['ga-disable-' + (location.hostname.endsWith('mrwengkb.com') ? 'G-LVJJ4GY9FC' : 'G-LTPG53P95H')] = true;
+    gtag('config', 'G-LVJJ4GY9FC');
+  </script>
+  <!-- GA-END -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MyDict — Kamus Bahasa Melayu</title>
+  <meta name="description" content="Kamus Bahasa Melayu percuma: takrif, kata dasar, kata terbitan dan contoh ayat, Melayu–Inggeris dan Inggeris–Melayu. Boleh digunakan di luar talian. Free Malay dictionary.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#f8f6f1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="apple-mobile-web-app-title" content="MyDict">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">MyDict</a>
+    <form id="search" role="search" autocomplete="off">
+      <label class="hide" for="q">Taip perkataan Melayu atau Inggeris</label>
+      <input id="q" type="search" placeholder="Melayu atau Inggeris" autocomplete="off" autocapitalize="none"
+        autocorrect="off" spellcheck="false" enterkeyhint="search" autofocus
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
+      <button type="submit">Cari</button>
+      <ul id="suggest" role="listbox" aria-label="Cadangan" hidden></ul>
+    </form>
+    <div id="modes" role="group" aria-label="Arah carian">
+      <button type="button" data-mode="all" aria-pressed="true">Semua</button>
+      <button type="button" data-mode="mm" aria-pressed="false">MS-MS</button>
+      <button type="button" data-mode="me" aria-pressed="false">MS-EN</button>
+      <button type="button" data-mode="em" aria-pressed="false">EN-MS</button>
+    </div>
+  </header>
+  <main id="page">
+    <div class="home">
+      <h1>Kamus Bahasa Melayu</h1>
+      <p>Takrif, kata dasar, kata terbitan dan contoh ayat dalam bahasa Melayu, dengan terjemahan Inggeris.<br>
+        <span lang="en">A Malay dictionary: Malay definitions first, English second.</span></p>
+      <ul class="try">
+        <li><a href="#baca">baca</a> <span>takrif, kata terbitan dan sinonim</span></li>
+        <li><a href="#membaca">membaca</a> <span>daripada kata berimbuhan ke kata dasar: baca</span></li>
+        <li><a href="#boekoe">boekoe</a> <span>ejaan lama: buku</span></li>
+        <li><a href="#went">went</a> <span>Inggeris → Melayu</span></li>
+        <li><a href="#ma?an">ma?an</a> <span>? untuk satu huruf, * untuk beberapa huruf</span></li>
+      </ul>
+    </div>
+  </main>
+  <footer>
+    <a href="about.html">Tentang kamus ini</a>
+    <button type="button" id="install" hidden>Pasang aplikasi</button>
+    <button type="button" id="offline" hidden>Simpan untuk luar talian</button>
+  </footer>
+  <noscript><p>Carian memerlukan JavaScript.</p></noscript>
+  <script src="js/forms.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
