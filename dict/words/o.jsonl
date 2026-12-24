@@ -168,7 +168,7 @@
 {"id":"ms_operasi","k":"operasi","pos":["noun"],"forms":["beroperasi","dioperasikan","mengoperasikan","pengoperasian"],"comp":["operasi harian","operasi ketenteraan","operasi kilang","operasi pembedahan","operasi penyelamatan","operasi perniagaan"],"ms":[{"def":"Proses menguruskan sesuatu perkara.","src":"mswikt"},{"def":"Cara fungsi sesuatu alat.","src":"mswikt"},{"def":"Pembukaan badan manusia untuk tujuan merawat; pembedahan.","tag":["perubatan"],"src":"mswikt"},{"def":"Gerakan tentera untuk melakukan serangan dll.","tag":["ketenteraan"],"src":"mswikt"},{"def":"Operasi penggabungan berbilang input untuk menghasilkan satu hasil.","tag":["matematik"],"src":"mswikt"}],"en":[{"def":"operation","src":"enwikt"},{"def":"a surgical procedure","tag":["medicine"],"src":"enwikt"},{"def":"a military campaign","tag":["military"],"src":"enwikt"}],"pri":46}
 {"id":"ms_operasi_ketenteraan_khas","k":"operasi ketenteraan khas","pos":["noun"],"ms":[{"def":"Tindakan tentera yang mempunyai tujuan tertentu.","src":"manual"}],"en":[{"def":"special military operation","src":"enwikt"}],"pri":8}
 {"id":"ms_operasional","k":"operasional","pos":["adj"],"en":[{"def":"operational","src":"wn"}],"syn":["beroperasi"],"pri":1}
-{"id":"ms_operator","k":"operator","pos":["noun"],"en":[{"def":"operator","src":"manual"}],"syn":["pengendali"],"pri":2}
+{"id":"ms_operator","k":"operator","pos":["noun"],"ms":[{"def":"Orang yang mengendalikan mesin atau telefon.","src":"manual"}],"en":[{"def":"operator","src":"manual"}],"syn":["pengendali"],"pri":2}
 {"id":"ms_opereta","k":"opereta","pos":["noun"],"en":[{"def":"operetta","src":"manual"}],"pri":1}
 {"id":"ms_opirian","k":"opirian","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
 {"id":"ms_opis","k":"opis","pos":["noun"],"ms":[{"def":"Pejabat","tag":["bahasa basahan"],"src":"mswikt"}],"en":[{"def":"office","note":"room(s) or building used for non-manual work","src":"enwikt"}],"pri":14}
@@ -236,7 +236,7 @@
 {"id":"ms_orang_Dravidia","k":"orang Dravidia","pos":["noun"],"ms":[{"def":"Bangsa asal selatan India.","src":"manual"}],"en":[{"def":"Dravidian","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_dulu-dulu","k":"orang dulu-dulu","ms":[{"def":"Orang zaman dahulu.","src":"manual"}],"en":[{"def":"people of old; ancestors; elders of yesteryear","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_orang_gagap","k":"orang gagap","pos":["noun"],"en":[{"def":"stammerer","src":"manual"}],"pri":1}
-{"id":"ms_orang_gaji","k":"orang gaji","pos":["noun"],"en":[{"def":"maid, domestic servant","src":"manual"}],"pri":2}
+{"id":"ms_orang_gaji","k":"orang gaji","pos":["noun"],"ms":[{"def":"Pembantu rumah.","src":"manual"}],"en":[{"def":"maid, domestic servant","src":"manual"}],"pri":2}
 {"id":"ms_orang_gasar","k":"orang gasar","pos":["noun"],"en":[{"def":"savage, barbarian","src":"manual"}],"pri":1}
 {"id":"ms_orang_gila","k":"orang gila","pos":["noun"],"ms":[{"def":"Orang yang sakit jiwa.","src":"manual"}],"en":[{"def":"lunatic","note":"insane person","src":"enwikt"}],"pri":8}
 {"id":"ms_Orang_Hong_Kong","k":"Orang Hong Kong","pos":["noun"],"ms":[{"def":"Orang yang berasal dari Hong Kong.","src":"manual"}],"en":[{"def":"Hong Kongese","note":"person from Hong Kong","src":"enwikt"}],"pri":5}
@@ -254,7 +254,7 @@
 {"id":"ms_orang_Jepang","k":"orang Jepang","ms":[{"def":"Bangsa yang berasal dari Jepun.","src":"manual"}],"en":[{"def":"Japanese people","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_orang_Jepun","k":"orang Jepun","pos":["noun"],"ms":[{"def":"Bangsa yang berasal dari Jepun.","src":"manual"}],"en":[{"def":"Japanese","note":"person from Japan","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Jerman","k":"orang Jerman","pos":["adj","noun"],"ms":[{"def":"Orang yang berasal dari Jerman.","src":"manual","pos":"noun"}],"en":[{"def":"German","note":"of or relating to the German people","src":"enwikt","pos":"adj"}],"pri":5}
-{"id":"ms_orang_kampung","k":"orang kampung","pos":["noun"],"en":[{"def":"villager","src":"manual"}],"pri":2}
+{"id":"ms_orang_kampung","k":"orang kampung","pos":["noun"],"ms":[{"def":"Orang yang tinggal di kampung.","src":"manual"}],"en":[{"def":"villager","src":"manual"}],"pri":2}
 {"id":"ms_orang_kanan","k":"orang kanan","pos":["noun"],"ms":[{"def":"Orang yang membantu seseorang dalam suatu tugas.","src":"mswikt"}],"en":[{"def":"right hand","note":"trusted assistant","src":"enwikt"}],"pri":14}
 {"id":"ms_orang_Kanton","k":"orang Kanton","pos":["adj","noun"],"ms":[{"def":"Orang Cina yang berasal dari Guangdong.","src":"manual","pos":"noun"}],"en":[{"def":"Cantonese","note":"relating to the Cantonese people","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_orang_kaya","k":"orang kaya","pos":["noun"],"en":[{"def":"rich person","src":"manual"},{"def":"traditional title for a chief","src":"manual"}],"pri":1}
@@ -353,7 +353,7 @@
 {"id":"ms_ori","k":"ori","pos":["adj"],"ipa":"[o.ri]","ms":[{"def":"Bentuk ringkas bagi \"original\".","src":"manual"}],"en":[{"def":"apocopic form of original","src":"enwikt","of":"original"}],"pri":6}
 {"id":"ms_orientalisme","k":"orientalisme","pos":["noun"],"ms":[{"def":"Pandangan Barat tentang dunia Timur.","src":"manual"}],"en":[{"def":"orientalism","note":"the tendency to represent eastern subjects","src":"enwikt"}],"pri":8}
 {"id":"ms_Oriental_Mindoro","k":"Oriental Mindoro","pos":["name"],"ms":[{"def":"Wilayah di timur Pulau Mindoro, Filipina.","src":"manual"}],"en":[{"def":"Oriental Mindoro","note":"province of the Philippines","src":"enwikt"}],"pri":5}
-{"id":"ms_orientasi","k":"orientasi","pos":["noun"],"en":[{"def":"orientation","src":"manual"}],"pri":2}
+{"id":"ms_orientasi","k":"orientasi","pos":["noun"],"ms":[{"def":"Penyesuaian diri dengan tempat baru.","src":"manual"}],"en":[{"def":"orientation","src":"manual"}],"pri":2}
 {"id":"ms_orientasi_seksual","k":"orientasi seksual","pos":["noun"],"ms":[{"def":"Kecenderungan seksual terhadap jantina tertentu.","src":"manual"}],"en":[{"def":"sexual orientation","src":"enwikt"}],"pri":8}
 {"id":"ms_origami","k":"origami","pos":["noun"],"ms":[{"def":"Seni melipat kertas dari Jepun.","src":"mswikt"},{"def":"Hasil lipatan kertas.","src":"mswikt"}],"en":[{"def":"origami","note":"Japanese art of paper folding","src":"enwikt"}],"pri":14}
 {"id":"ms_original","k":"original","pos":["adj"],"ipa":"[ɔ.ri.d͡ʒi.nəl]","alt":["ori"],"ms":[{"def":"Asli.","src":"manual"}],"en":[{"def":"not fake; original","tag":["informal"],"src":"enwikt"}],"syn":["asli","tulen"],"ant":["tiruan"],"pri":7}

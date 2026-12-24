@@ -1,4 +1,4 @@
-{"id":"ms_-r-","k":"-r-","pos":["infix"],"en":[{"def":"alternative form of -er-","of":"-er-","src":"enwikt"}],"pri":2}
+{"id":"ms_-r-","k":"-r-","pos":["infix"],"ms":[{"def":"Bentuk lain bagi \"-er-\".","src":"manual"}],"en":[{"def":"alternative form of -er-","of":"-er-","src":"enwikt"}],"pri":2}
 {"id":"ms_R","k":"R","pos":["character"],"ipa":"[ar]","ms":[{"def":"Huruf ke-18 abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 18 of the Malay alphabet","src":"enwikt"}],"pri":4}
 {"id":"ms_r","k":"r","pos":["character","particle"],"ms":[{"def":"Huruf ke-18 dalam abjad Rumi.","src":"manual","pos":"character"},{"def":"Bentuk lain bagi \"-lah\".","src":"manual","pos":"particle"}],"en":[{"def":"letter number 18 of the Malay alphabet","src":"enwikt","pos":"character"},{"def":"alternative form of -lah","tag":["text messaging","internet slang"],"src":"enwikt","of":"-lah","pos":"particle"}],"pri":6}
 {"id":"ms_ra'ayat","k":"ra'ayat","pos":["noun"],"ipa":"/raʕ.jat/","forms":["kera'ayatan"],"ms":[{"def":"Ejaan usang bagi rakyat","tag":["ejaan sekolah"],"of":"rakyat","src":"mswikt"}],"pri":2}
@@ -66,7 +66,7 @@
 {"id":"ms_raden_mas","k":"raden mas","pos":["noun"],"en":[{"def":"a Javanese noble title","src":"manual"}],"pri":1}
 {"id":"ms_rades","k":"rades","pos":["noun"],"ms":[{"def":"Lobak kecil yang pedas.","src":"manual"}],"en":[{"def":"radish","note":"plant Raphanus sativus var. sativus","src":"enwikt"}],"pri":8}
 {"id":"ms_radian","k":"radian","pos":["noun"],"ms":[{"def":"Unit ukuran sudut.","src":"manual"}],"en":[{"def":"radian","note":"unit","src":"enwikt"}],"pri":8}
-{"id":"ms_radiator","k":"radiator","pos":["noun"],"en":[{"def":"radiator","src":"manual"}],"pri":2}
+{"id":"ms_radiator","k":"radiator","pos":["noun"],"ms":[{"def":"Alat penyejuk enjin atau pemanas bilik.","src":"manual"}],"en":[{"def":"radiator","src":"manual"}],"pri":2}
 {"id":"ms_radikal","k":"radikal","pos":["noun"],"ms":[{"def":"Orang yang mahukan perubahan besar.","src":"manual"}],"en":[{"def":"radical","src":"enwikt"}],"pri":11}
 {"id":"ms_radikel","k":"radikel","pos":["noun"],"en":[{"def":"radicle","src":"wn"}],"pri":1}
 {"id":"ms_radio","k":"radio","pos":["noun"],"forms":["meradiokan"],"ms":[{"def":"Alat untuk menerima siaran suara melalui gelombang.","src":"manual"}],"en":[{"def":"radio","src":"enwikt"}],"pri":34}
@@ -92,7 +92,7 @@
 {"id":"ms_ragam_pasif","k":"ragam pasif","pos":["noun"],"ms":[{"def":"Bentuk ayat yang mengutamakan benda yang dikenai perbuatan.","src":"manual"}],"en":[{"def":"passive voice","note":"grammatical term","src":"enwikt"}],"pri":8}
 {"id":"ms_ragbi","k":"ragbi","pos":["noun"],"comp":["bola ragbi"],"ms":[{"def":"Sukan berpasukan dengan bola bujur yang dibawa atau ditendang.","src":"manual"}],"en":[{"def":"rugby","tag":["sports"],"src":"enwikt"}],"pri":20}
 {"id":"ms_ragi","k":"ragi","pos":["noun"],"ms":[{"def":"Bahan yang menaikkan adunan roti atau memeram tapai.","src":"manual"}],"en":[{"def":"yeast","note":"fungus","src":"enwikt"}],"syn":["yis"],"pri":19}
-{"id":"ms_ragu","k":"ragu","pos":["adj"],"en":[{"def":"doubtful, unsure","src":"manual"}],"syn":["waswas"],"pri":2}
+{"id":"ms_ragu","k":"ragu","pos":["adj"],"ms":[{"def":"Tidak pasti.","src":"manual"}],"en":[{"def":"doubtful, unsure","src":"manual"}],"syn":["waswas"],"pri":2}
 {"id":"ms_ragum","k":"ragum","pos":["noun"],"ms":[{"def":"Alat pengapit pada meja tukang.","src":"manual"}],"en":[{"def":"vise","note":"two-jawed instrument for holding work","src":"enwikt"}],"syn":["penyepit","sengat","sepit"],"pri":8}
 {"id":"ms_ragu-ragu","k":"ragu-ragu","pos":["adj","verb"],"en":[{"def":"doubtful, hesitant","src":"manual","pos":"adj"},{"def":"to hesitate, doubt","src":"manual","pos":"verb"}],"pri":2}
 {"id":"ms_rahang","k":"rahang","pos":["noun"],"ms":[{"def":"Tulang tempat tumbuhnya gigi.","src":"manual"}],"en":[{"def":"jaw","tag":["anatomy"],"src":"enwikt"}],"pri":16}
@@ -145,7 +145,7 @@
 {"id":"ms_rakan_kongsi_lelap","k":"rakan kongsi lelap","pos":["noun"],"ms":[{"def":"Rakan kongsi yang memberi modal tetapi tidak mengurus.","src":"manual"}],"en":[{"def":"sleeping partner","src":"enwikt"}],"pri":8}
 {"id":"ms_rakan_rapat","k":"rakan rapat","pos":["noun"],"ms":[{"def":"Kawan yang sangat mesra.","src":"manual"}],"en":[{"def":"best friend","note":"an especially close and trusted friend","src":"enwikt"}],"pri":8}
 {"id":"ms_rakan_sebaya","k":"rakan sebaya","pos":["noun"],"ms":[{"def":"Rakan atau kenalan yang setara dengan diri daripada aspek seperti umur dan kelas.","src":"mswikt"}],"pri":6}
-{"id":"ms_rakan_sejawat","k":"rakan sejawat","pos":["noun"],"en":[{"def":"colleague","src":"manual"}],"syn":["rakan sekerja"],"pri":2}
+{"id":"ms_rakan_sejawat","k":"rakan sejawat","pos":["noun"],"ms":[{"def":"Rakan yang bekerja dalam bidang yang sama.","src":"manual"}],"en":[{"def":"colleague","src":"manual"}],"syn":["rakan sekerja"],"pri":2}
 {"id":"ms_rakan_sekelas","k":"rakan sekelas","pos":["noun"],"ms":[{"def":"Kawan dalam kelas yang sama.","src":"manual"}],"en":[{"def":"classmate","src":"enwikt"}],"pri":8}
 {"id":"ms_rakan_sekerja","k":"rakan sekerja","pos":["noun"],"ms":[{"def":"Orang yang bekerja di tempat yang sama.","src":"manual"}],"en":[{"def":"colleague","note":"fellow member of a profession","src":"enwikt"}],"syn":["rakan sejawat"],"pri":9}
 {"id":"ms_rakan_seperjuangan","k":"rakan seperjuangan","pos":["noun"],"ms":[{"def":"Kawan yang sama-sama berjuang.","src":"manual"}],"en":[{"def":"comrade","note":"mate, companion, or associate","src":"enwikt"}],"pri":8}
@@ -384,9 +384,9 @@
 {"id":"ms_redam","k":"redam","pos":["adj"],"forms":["peredam"],"en":[{"def":"faint (of sound), dim","src":"manual"}],"pri":1}
 {"id":"ms_redang","k":"redang","pos":["noun"],"ipa":"/re.daŋ/","en":[{"def":"marsh; deep swamp","tag":["archaic"],"src":"enwikt"}],"syn":["paya","rawa"],"pri":2}
 {"id":"ms_redoks","k":"redoks","pos":["noun"],"en":[{"def":"oxidation-reduction, oxidoreduction, redox","src":"wn"}],"syn":["tindak balas redoks"],"pri":1}
-{"id":"ms_reduksi","k":"reduksi","pos":["noun"],"en":[{"def":"reduction","src":"manual"}],"syn":["pengurangan"],"pri":2}
+{"id":"ms_reduksi","k":"reduksi","pos":["noun"],"ms":[{"def":"Pengurangan.","src":"manual"}],"en":[{"def":"reduction","src":"manual"}],"syn":["pengurangan"],"pri":2}
 {"id":"ms_redum","k":"redum","pos":["adj"],"en":[{"def":"cloudy, overcast","src":"manual"}],"pri":1}
-{"id":"ms_redup","k":"redup","pos":["adj"],"en":[{"def":"cloudy, shady, dim","src":"manual"}],"syn":["mendung"],"pri":2}
+{"id":"ms_redup","k":"redup","pos":["adj"],"ms":[{"def":"Tidak panas kerana matahari terlindung.","src":"manual"}],"en":[{"def":"cloudy, shady, dim","src":"manual"}],"syn":["mendung"],"pri":2}
 {"id":"ms_referendum","k":"referendum","pos":["noun"],"ipa":"[rɛ.fə.rɛn.dəm]","ms":[{"def":"Undian rakyat tentang sesuatu perkara penting.","src":"manual"}],"en":[{"def":"a direct popular vote on a proposed law or constitutional amendment; a referendum","tag":["politics"],"src":"enwikt"}],"syn":["pungutan suara"],"pri":14}
 {"id":"ms_refleksi","k":"refleksi","pos":["noun"],"ipa":"/re.flek.si/","ms":[{"def":"Bayangan dalam cermin atau gambaran dalam fikiran.","src":"manual"}],"en":[{"def":"reflection","src":"manual"}],"pri":8}
 {"id":"ms_reflektometer","k":"reflektometer","pos":["noun"],"ms":[{"def":"Alat mengukur pantulan cahaya.","src":"manual"}],"en":[{"def":"reflectometer","note":"measuring instrument","src":"enwikt"}],"pri":8}
@@ -410,7 +410,7 @@
 {"id":"ms_regek","k":"regek","pos":["adj"],"ipa":"/reɡek/","forms":["beregek"],"ms":[{"def":"Bergaya.","src":"manual"}],"en":[{"def":"stylish","src":"enwikt"}],"pri":6}
 {"id":"ms_regen","k":"regen","pos":["noun"],"ms":[{"def":"Pemangku raja.","src":"manual"}],"en":[{"def":"regent","note":"one who rules in place of the monarch","src":"enwikt"}],"syn":["mangkubumi","pemangku raja"],"pri":8}
 {"id":"ms_reges","k":"reges","pos":["adj"],"en":[{"def":"leafless, bare (of a tree)","src":"manual"}],"pri":1}
-{"id":"ms_reggae","k":"reggae","pos":["noun"],"en":[{"def":"alternative spelling of rege","of":"rege","src":"enwikt"}],"syn":["rege"],"pri":2}
+{"id":"ms_reggae","k":"reggae","pos":["noun"],"ms":[{"def":"Ejaan lain bagi \"rege\".","src":"manual"}],"en":[{"def":"alternative spelling of rege","of":"rege","src":"enwikt"}],"syn":["rege"],"pri":2}
 {"id":"ms_regionalisme","k":"regionalisme","pos":["noun"],"ms":[{"def":"Fahaman yang mementingkan rantau sendiri.","src":"manual"}],"en":[{"def":"regionalism","note":"political tendency","src":"enwikt"}],"pri":8}
 {"id":"ms_regresi","k":"regresi","pos":["noun"],"en":[{"def":"regression","src":"manual"}],"pri":2}
 {"id":"ms_regresif","k":"regresif","pos":["adj"],"en":[{"def":"regressive","src":"wn"}],"pri":1}
@@ -420,7 +420,7 @@
 {"id":"ms_rehabilitasi","k":"rehabilitasi","pos":["noun"],"en":[{"def":"rehabilitation","src":"wn"}],"pri":1}
 {"id":"ms_rehat","k":"rehat","pos":["noun","verb"],"forms":["berehat","merehatkan","kerehatan","rehatkan"],"comp":["masa rehat","bilik rehat","kerusi rehat","rumah rehat"],"ms":[{"def":"Masa berhenti daripada bekerja untuk memulihkan tenaga.","src":"manual","pos":"noun"},{"def":"Berhenti sekejap daripada bekerja.","src":"manual","pos":"verb"}],"en":[{"def":"Activity where one relaxes oneself; rest","src":"enwikt","pos":"noun"},{"def":"infinitive of berehat","of":"berehat","src":"enwikt","pos":"verb"}],"syn":["istirahat","aso","jeda"],"ex":[{"ms":"Rehatlah dahulu.","en":"You can rest for now.","src":"enwikt"}],"pri":36}
 {"id":"ms_rehat_hidrasi","k":"rehat hidrasi","pos":["noun"],"ms":[{"def":"Rehat untuk minum ketika perlawanan.","src":"manual"}],"en":[{"def":"hydration break","src":"enwikt"}],"pri":8}
-{"id":"ms_rehatkan","k":"rehatkan","pos":["verb"],"ipa":"[re.hat.kan]","root":"rehat","en":[{"def":"infinitive of merehatkan","of":"merehatkan","src":"enwikt"}],"pri":2}
+{"id":"ms_rehatkan","k":"rehatkan","pos":["verb"],"ipa":"[re.hat.kan]","root":"rehat","ms":[{"def":"Biarkan berehat.","src":"manual"}],"en":[{"def":"infinitive of merehatkan","of":"merehatkan","src":"enwikt"}],"pri":2}
 {"id":"ms_reinkarnasi","k":"reinkarnasi","pos":["noun"],"en":[{"def":"reincarnation","src":"manual"}],"pri":1}
 {"id":"ms_reja","k":"reja","pos":["noun"],"ms":[{"def":"Sisa potongan.","src":"manual"}],"en":[{"def":"scraps, remnants, waste","src":"manual"}],"pri":4}
 {"id":"ms_reja_angkasa","k":"reja angkasa","pos":["noun"],"ms":[{"def":"Sampah buatan manusia di angkasa.","src":"manual"}],"en":[{"def":"space debris","note":"objects in orbit without useful purpose","src":"enwikt"}],"pri":8}
@@ -478,7 +478,7 @@
 {"id":"ms_relevansi","k":"relevansi","pos":["noun"],"en":[{"def":"relevance","src":"manual"}],"pri":1}
 {"id":"ms_religi","k":"religi","pos":["noun"],"en":[{"def":"faith, religion, religious belief","src":"wn","tag":["Indonesian"]}],"syn":["iman"],"pri":1}
 {"id":"ms_relung","k":"relung","pos":["noun"],"forms":["kerelungan","merelung"],"ms":[{"def":"Ruang yang melengkung ke dalam pada dinding.","src":"manual"},{"def":"Ukuran luas tanah sawah.","src":"manual"}],"en":[{"def":"niche; recess; cavity in a wall or structure","tag":["archaeology"],"src":"enwikt"},{"def":"depths; innermost part","tag":["figurative"],"src":"enwikt"}],"syn":["ceruk"],"ex":[{"ms":"Patung itu diletakkan dalam relung dinding kuil.","en":"The statue was placed in a niche in the temple wall.","src":"enwikt"},{"ms":"Kata-kata itu menusuk ke relung hatinya.","en":"Those words pierced into the depths of his heart.","src":"enwikt"}],"pri":25}
-{"id":"ms_rem","k":"rem","pos":["noun"],"en":[{"def":"brake","tag":["Indonesian"],"src":"wn"}],"pri":2}
+{"id":"ms_rem","k":"rem","pos":["noun"],"ms":[{"def":"Brek.","src":"manual"}],"en":[{"def":"brake","tag":["Indonesian"],"src":"wn"}],"pri":2}
 {"id":"ms_remah","k":"remah","pos":["noun"],"en":[{"def":"crumb","src":"manual"}],"pri":1}
 {"id":"ms_remah-remah","k":"remah-remah","pos":["noun"],"en":[{"def":"crumbs","src":"manual"}],"pri":1}
 {"id":"ms_remaja","k":"remaja","pos":["noun"],"forms":["meremajakan","keremajaan","peremajaan"],"ms":[{"def":"Orang muda yang berumur belasan tahun.","src":"manual"}],"en":[{"def":"teenager","src":"enwikt"}],"syn":["masa remaja"],"pri":27}
@@ -529,7 +529,7 @@
 {"id":"ms_renggang_hati","k":"renggang hati","ms":[{"def":"Tidak lagi mesra.","src":"manual"}],"en":[{"def":"emotionally estranged; distant in affection","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_renggang_mata","k":"renggang mata","ms":[{"def":"Jarang lubangnya (tentang jala).","src":"manual"}],"en":[{"def":"wide mesh (of a fishing net)","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_renggang-renggang","k":"renggang-renggang","root":"renggang","ms":[{"def":"Agak jarang.","src":"manual"}],"en":[{"def":"somewhat loose; fairly spaced apart","src":"enwikt"}],"pri":6,"pos":["adj"]}
-{"id":"ms_renggutan","k":"renggutan","pos":["noun"],"en":[{"def":"tug, jerk","src":"manual"}],"syn":["sentapan"],"pri":2}
+{"id":"ms_renggutan","k":"renggutan","pos":["noun"],"ms":[{"def":"Tarikan yang kuat.","src":"manual"}],"en":[{"def":"tug, jerk","src":"manual"}],"syn":["sentapan"],"pri":2}
 {"id":"ms_rengit","k":"rengit","pos":["noun"],"ms":[{"def":"Serangga kecil yang menggigit.","src":"manual"}],"en":[{"def":"gnat; gadfly","src":"enwikt"}],"pri":6}
 {"id":"ms_rengkahan","k":"rengkahan","pos":["noun"],"en":[{"def":"crack, split","src":"manual"}],"syn":["perpecahan","keretakan"],"pri":1}
 {"id":"ms_rengsa","k":"rengsa","pos":["adj"],"en":[{"def":"listless, weary","src":"manual"}],"pri":1}
@@ -828,7 +828,7 @@
 {"id":"ms_riuh","k":"riuh","pos":["adj","verb"],"ipa":"/ri.uh/","forms":["keriuhan","meriuhkan"],"comp":["riuh-rendah"],"ms":[{"def":"Bising kerana banyak suara.","src":"manual","pos":"adj"}],"en":[{"def":"noisy; loud; tumultuous","src":"enwikt","pos":"adj"},{"def":"lively; bustling","src":"enwikt","pos":"adj"},{"def":"to become noisy; to grow tumultuous","src":"enwikt","pos":"verb"}],"syn":["bising","hingar","gempar"],"ant":["senyap","sunyi"],"ex":[{"ms":"Suasana pasar itu sangat riuh.","en":"The atmosphere of the market was very noisy.","src":"enwikt"},{"ms":"Mereka pulang dengan suasana riuh gembira.","en":"They returned in a lively and joyful mood.","src":"enwikt"},{"ms":"Suasana dewan itu riuh apabila artis terkenal muncul.","en":"The hall became noisy when the famous artist appeared.","src":"enwikt"}],"pri":31}
 {"id":"ms_riuh-rendah","k":"riuh-rendah","pos":["adj"],"ms":[{"def":"Sangat bising.","src":"manual"}],"en":[{"def":"noisy, boisterous, uproarious","src":"manual"}],"syn":["hiruk-pikuk"],"pri":9}
 {"id":"ms_riwayat","k":"riwayat","pos":["noun"],"ms":[{"def":"Cerita hidup seseorang atau cerita turun-temurun.","src":"manual"}],"en":[{"def":"legend","src":"enwikt"},{"def":"chronicle","note":"a written account","src":"enwikt"}],"syn":["cerita","kisah","sejarah","babad"],"pri":17}
-{"id":"ms_riwayat_hidup","k":"riwayat hidup","pos":["noun"],"en":[{"def":"biography, life history","src":"manual"}],"pri":2}
+{"id":"ms_riwayat_hidup","k":"riwayat hidup","pos":["noun"],"ms":[{"def":"Kisah hidup seseorang.","src":"manual"}],"en":[{"def":"biography, life history","src":"manual"}],"pri":2}
 {"id":"ms_Riyadh","k":"Riyadh","pos":["name"],"ms":[{"def":"Ibu negara Arab Saudi.","src":"manual"}],"en":[{"def":"Riyadh","note":"capital of Saudi Arabia","src":"enwikt"}],"pri":5}
 {"id":"ms_riyal","k":"riyal","pos":["noun"],"ms":[{"def":"Mata wang Arab Saudi, Qatar dan beberapa negara lain.","src":"manual"}],"en":[{"def":"Straits dollar","tag":["obsolete","Kelantan"],"src":"enwikt"},{"def":"ringgit alternative form of rial","tag":["northern Malay Peninsula"],"src":"enwikt","of":"rial"},{"def":"riyal (The official currency of Oman, Qatar and Saudi Arabia)","src":"enwikt"}],"pri":8}
 {"id":"ms_rizab","k":"rizab","pos":["noun"],"alt":["rezab"],"ms":[{"def":"Wang atau tanah yang disimpan khas.","src":"manual"}],"en":[{"def":"reserve (money kept in a bank for future use)","tag":["finance"],"src":"enwikt"}],"pri":8}
@@ -874,7 +874,7 @@
 {"id":"ms_roman","k":"roman","pos":["noun"],"ms":[{"def":"Cerita panjang dalam bentuk prosa.","src":"manual"}],"en":[{"def":"a novel, story written in long prose","tag":["obsolete"],"src":"enwikt"}],"syn":["novel"],"pri":4}
 {"id":"ms_Romania","k":"Romania","pos":["name"],"ms":[{"def":"Sebuah negara di tenggara Eropah.","src":"mswikt"}],"en":[{"def":"Romania","note":"South-Eastern European country","src":"enwikt"},{"def":"Romanian","note":"of or relating to Romania, its people, or language","src":"enwikt"}],"pri":11}
 {"id":"ms_Romanov","k":"Romanov","pos":["name"],"ms":[{"def":"Keluarga diraja terakhir Rusia.","src":"manual"}],"en":[{"def":"Romanoff","note":"imperial dynasty","src":"enwikt"}],"pri":5}
-{"id":"ms_romantik","k":"romantik","pos":["adj"],"en":[{"def":"romantic","src":"manual"}],"syn":["romantis"],"pri":2}
+{"id":"ms_romantik","k":"romantik","pos":["adj"],"ms":[{"def":"Penuh dengan perasaan cinta.","src":"manual"}],"en":[{"def":"romantic","src":"manual"}],"syn":["romantis"],"pri":2}
 {"id":"ms_romantis","k":"romantis","pos":["adj"],"en":[{"def":"romantic","src":"manual"}],"syn":["romantik"],"pri":1}
 {"id":"ms_romantisisme","k":"romantisisme","pos":["noun"],"ms":[{"def":"Aliran seni yang mengutamakan perasaan dan khayalan.","src":"manual"}],"en":[{"def":"romanticism","note":"romantic quality, spirit or action","src":"enwikt"}],"pri":8}
 {"id":"ms_roma_tumbuhan","k":"roma tumbuhan","pos":["noun"],"ms":[{"def":"Bulu halus pada tumbuhan.","src":"manual"}],"en":[{"def":"vegetable down","src":"enwikt"}],"pri":6}
@@ -1039,7 +1039,7 @@
 {"id":"ms_rumbia","k":"rumbia","pos":["noun"],"ms":[{"def":"Palma yang menghasilkan sagu dan daunnya dibuat atap.","src":"manual"}],"en":[{"def":"sago palm","src":"enwikt"}],"syn":["sagu"],"pri":24}
 {"id":"ms_rumen","k":"rumen","pos":["noun"],"ms":[{"def":"Perut pertama haiwan ruminan.","src":"manual"}],"en":[{"def":"rumen","note":"first stomach of ruminants","src":"enwikt"}],"pri":8}
 {"id":"ms_Rumi","k":"Rumi","pos":["name","adj"],"ipa":"/ruˈmi/","forms":["perumian","merumikan","rumikan"],"ms":[{"def":"Sistem tulisan huruf Latin/Rumawi.","src":"mswikt","pos":"name"}],"en":[{"def":"ellipsis of tulisan Rumi,huruf Rumi","src":"enwikt","pos":"name"},{"def":"of or from Rome","src":"enwikt","pos":"adj"},{"def":"pertaining to either Roman Empire or the split Byzantine Empire","src":"enwikt","pos":"adj"}],"syn":["Rumawi"],"pri":27}
-{"id":"ms_rumikan","k":"rumikan","pos":["verb"],"root":"Rumi","en":[{"def":"bare form of merumikan","of":"merumikan","src":"enwikt"}],"pri":2}
+{"id":"ms_rumikan","k":"rumikan","pos":["verb"],"root":"Rumi","ms":[{"def":"Tukar ke tulisan Rumi.","src":"manual"}],"en":[{"def":"bare form of merumikan","of":"merumikan","src":"enwikt"}],"pri":2}
 {"id":"ms_ruminan","k":"ruminan","pos":["noun"],"ms":[{"def":"Haiwan yang memamah biak.","src":"manual"}],"en":[{"def":"ruminant","note":"artiodactyl ungulate mammal which chews cud","src":"enwikt"}],"pri":14}
 {"id":"ms_rumit","k":"rumit","pos":["adj"],"forms":["kerumitan","merumitkan"],"ms":[{"def":"Tidak mudah, sukar, sulit, susah, kompleks.","src":"mswikt"}],"en":[{"def":"complicated; complex; intricate","src":"enwikt"},{"def":"difficult; hard","src":"enwikt"}],"syn":["sukar","sulit","susah","kompleks","payah"],"ant":["mudah","ringkas","senang"],"ex":[{"ms":"Masalah ini sangat rumit untuk diselesaikan.","en":"This problem is very complicated to solve.","src":"enwikt"},{"ms":"Ia adalah satu prosedur pembedahan yang rumit.","en":"It is a difficult surgical procedure.","src":"enwikt"}],"pri":42}
 {"id":"ms_rumpai","k":"rumpai","pos":["noun"],"ms":[{"def":"Tumbuhan liar yang mengganggu tanaman.","src":"manual"}],"en":[{"def":"weed","note":"unwanted plant","src":"enwikt"}],"syn":["rumput"],"pri":22}
@@ -1077,7 +1077,7 @@
 {"id":"ms_runtut","k":"runtut","pos":["adj"],"en":[{"def":"harmonious, compatible","src":"manual"},{"def":"in sequence","src":"manual"}],"syn":["serasi"],"pri":1}
 {"id":"ms_runut","k":"runut","pos":["noun","verb"],"ipa":"[ru.not]","forms":["runuti","merunut","merunuti","dirunut","dirunuti"],"comp":["mendapat runut","putus runut","songsang runut"],"ms":[{"def":"Kesan jejak.","src":"manual","pos":"noun"}],"en":[{"def":"a track","src":"enwikt","pos":"noun"},{"def":"a footprint","src":"enwikt","pos":"noun"},{"def":"an audio track","src":"enwikt","pos":"noun"},{"def":"to track","tag":["transitive"],"src":"enwikt","pos":"verb"},{"def":"to investigate","tag":["figurative","transitive"],"src":"enwikt","pos":"verb"}],"syn":["jejak","alur","selat","terusan","denai"],"pri":9}
 {"id":"ms_runuti","k":"runuti","pos":["verb"],"ipa":"[ru.no.ti]","root":"runut","ms":[{"def":"Ikuti jejak.","src":"manual"}],"en":[{"def":"synonym of runut","src":"enwikt","of":"runut"}],"pri":6}
-{"id":"ms_runyam","k":"runyam","pos":["adj"],"en":[{"def":"troublesome, messy","src":"manual"}],"pri":2}
+{"id":"ms_runyam","k":"runyam","pos":["adj"],"ms":[{"def":"Kusut dan susah.","src":"manual"}],"en":[{"def":"troublesome, messy","src":"manual"}],"pri":2}
 {"id":"ms_rupa","k":"rupa","pos":["noun"],"forms":["serupa","merupakan","menyerupai","keserupaan","purbarupa","merupai","menyerupakan","berserupa","merupa","diserupai","serupai"],"ms":[{"def":"Bentuk atau keadaan sesuatu yang dapat dilihat.","src":"manual"},{"def":"Wajah.","src":"manual"}],"en":[{"def":"form, appearance","src":"enwikt"}],"pri":52}
 {"id":"ms_rupa_bentuk","k":"rupa bentuk","pos":["noun"],"ms":[{"def":"Bentuk yang kelihatan.","src":"manual"}],"en":[{"def":"shape, form","src":"manual"}],"pri":4}
 {"id":"ms_rupa_boleh_diubah,_tabiat_dibawa_mati","k":"rupa boleh diubah, tabiat dibawa mati","pos":["phrase"],"ms":[{"def":"Tabiat seseorang sukar diubah sepanjang hayat.","src":"manual"}],"en":[{"def":"a leopard cannot change its spots","note":"one cannot change one's own nature","src":"enwikt"}],"pri":8}

@@ -125,7 +125,7 @@
 {"id":"ms_federal","k":"federal","pos":["adj"],"en":[{"def":"federal","src":"wn"}],"pri":1}
 {"id":"ms_federasi","k":"federasi","pos":["noun"],"ms":[{"def":"Gabungan negeri atau persatuan.","src":"manual"}],"en":[{"def":"federation; federacy","tag":["government","politics"],"src":"enwikt"}],"syn":["persekutuan","federesyen"],"pri":9}
 {"id":"ms_federesen","k":"federesen","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"federesyen\".","src":"manual"}],"en":[{"def":"alternative form of federesyen (federation)","tag":["Malaysia"],"src":"enwikt","of":"federesyen"}],"pri":6}
-{"id":"ms_federesyen","k":"federesyen","pos":["noun"],"en":[{"def":"federation","tag":["Malaysia","obsolete"],"src":"enwikt"}],"syn":["persekutuan","federasi"],"pri":2}
+{"id":"ms_federesyen","k":"federesyen","pos":["noun"],"ms":[{"def":"Persekutuan.","src":"manual"}],"en":[{"def":"federation","tag":["Malaysia","obsolete"],"src":"enwikt"}],"syn":["persekutuan","federasi"],"pri":2}
 {"id":"ms_feedback","k":"feedback","pos":["noun"],"ms":[{"def":"Maklum balas","src":"mswikt"}],"pri":6}
 {"id":"ms_feldspar","k":"feldspar","pos":["noun"],"en":[{"def":"feldspar, felspar","src":"wn"}],"pri":1}
 {"id":"ms_felin","k":"felin","pos":["adj"],"ms":[{"def":"Berkaitan dengan kucing.","src":"manual"}],"en":[{"def":"feline","note":"of or pertaining to cats","src":"enwikt"}],"pri":8}

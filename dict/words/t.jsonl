@@ -5,7 +5,7 @@
 {"id":"ms_taakulan","k":"taakulan","pos":["noun"],"en":[{"def":"reasoning","src":"manual"}],"pri":1}
 {"id":"ms_taasub","k":"taasub","pos":["adj","verb"],"forms":["ketaasuban","mentaasubi","pentaasub"],"alt":["taksub"],"ms":[{"def":"Sifat terlalu menuruti atau mendukung sesuatu atau seseorang.","src":"mswikt","pos":"adj"},{"def":"Terlalu menuruti atau mendukung sesuatu atau seseorang.","src":"mswikt","pos":"verb"}],"en":[{"def":"fanatic","src":"enwikt","pos":"adj"}],"syn":["fanatik"],"pri":19}
 {"id":"ms_taat","k":"taat","pos":["adj"],"forms":["ketaatan","mentaati"],"ms":[{"def":"Menurut suruhan atau perintah; tidak mengingkari; patuh.","src":"mswikt"}],"en":[{"def":"obedient, loyal, devout","src":"manual"}],"pri":16}
-{"id":"ms_taat_setia","k":"taat setia","pos":["adj","noun"],"en":[{"def":"loyal","src":"manual","pos":"adj"},{"def":"loyalty, allegiance","src":"manual","pos":"noun"}],"syn":["setia","taat","setiawan","loyal"],"pri":2}
+{"id":"ms_taat_setia","k":"taat setia","pos":["adj","noun"],"ms":[{"def":"Patuh dan setia.","src":"manual","pos":"adj"},{"def":"Kepatuhan dan kesetiaan.","src":"manual","pos":"noun"}],"en":[{"def":"loyal","src":"manual","pos":"adj"},{"def":"loyalty, allegiance","src":"manual","pos":"noun"}],"syn":["setia","taat","setiawan","loyal"],"pri":2}
 {"id":"ms_tab","k":"tab","pos":["noun"],"ms":[{"def":"Bekas besar untuk mandi.","src":"manual"}],"en":[{"def":"tub, bath","src":"manual"}],"pri":7}
 {"id":"ms_tabah","k":"tabah","pos":["adj"],"forms":["ketabahan","bertabah","menabahkan"],"ms":[{"def":"Sabar atau cekal menghadapi cabaran.","src":"mswikt"}],"en":[{"def":"steadfast, resolute, persevering","src":"manual"}],"syn":["cekal"],"pri":15}
 {"id":"ms_tabah_hati","k":"tabah hati","ms":[{"def":"Tidak mudah putus asa.","src":"manual"}],"en":[{"def":"resolute; persevering","src":"enwikt"}],"pri":7,"pos":["adj"]}
@@ -58,7 +58,7 @@
 {"id":"ms_tagan","k":"tagan","pos":["noun"],"ms":[{"def":"Wang taruhan dalam judi.","src":"manual"}],"en":[{"def":"stake (in gambling)","src":"manual"}],"syn":["pertaruhan"],"pri":2}
 {"id":"ms_tagih","k":"tagih","pos":["verb"],"forms":["ketagihan"],"ms":[{"def":"Menuntut supaya janji ditunaikan","src":"mswikt"},{"def":"Menuntut supaya hutang dibayar","src":"mswikt"},{"def":"Berasa ingin benar akan sesuatu","src":"mswikt"}],"pri":12}
 {"id":"ms_tagihan","k":"tagihan","pos":["noun"],"ms":[{"def":"Tuntutan bayaran.","src":"manual"}],"en":[{"def":"invoice","note":"bill","src":"enwikt"}],"pri":8}
-{"id":"ms_-tah","k":"-tah","pos":["particle"],"comp":["apatah","siapatah","apatah lagi","bilatah","manatah"],"en":[{"def":"an interrogative and emphatic particle attached to question words to express wonder, doubt, or a rhetorical question (equivalent to \"on earth\", \"ever\", or \"I wonder\")","tag":["enclitic","literary","archaic"],"src":"enwikt"}],"ex":[{"ms":"Siapatah yang tahu nasib kita?","en":"Who on earth knows our fate?","src":"enwikt"},{"ms":"Apatah daya kita sekarang?","en":"What ever can we do now?","src":"enwikt"}],"pri":2}
+{"id":"ms_-tah","k":"-tah","pos":["particle"],"comp":["apatah","siapatah","apatah lagi","bilatah","manatah"],"ms":[{"def":"Partikel penegas pada kata tanya.","src":"manual"}],"en":[{"def":"an interrogative and emphatic particle attached to question words to express wonder, doubt, or a rhetorical question (equivalent to \"on earth\", \"ever\", or \"I wonder\")","tag":["enclitic","literary","archaic"],"src":"enwikt"}],"ex":[{"ms":"Siapatah yang tahu nasib kita?","en":"Who on earth knows our fate?","src":"enwikt"},{"ms":"Apatah daya kita sekarang?","en":"What ever can we do now?","src":"enwikt"}],"pri":2}
 {"id":"ms_tah","k":"tah","pos":["adj","intj"],"ms":[{"def":"Sebutan singkat untuk entah; tidak tahu menahu","tag":["Pekanbaru"],"src":"mswikt","pos":"adj"}],"en":[{"def":"apheretic form of entah","tag":["colloquial"],"src":"enwikt","of":"entah","pos":"intj"}],"ex":[{"ms":"Tahlah, rasanya die yang melihat.","src":"mswikt","s":0}],"pri":30}
 {"id":"ms_tahallul","k":"tahallul","pos":["noun"],"ms":[{"def":"Perbuatan cukur rambut sebagai penamat ibadah haji atau umrah.","tag":["haji dan umrah"],"src":"mswikt"}],"pri":6}
 {"id":"ms_tahan","k":"tahan","pos":["verb","noun"],"forms":["pertahanan","ketahanan","tahanan","bertahan","penahanan","menahan","tertahan","menahankan"],"ms":[{"def":"Tidak mudah rosak.","src":"manual","pos":"verb"},{"def":"Sanggup menderita atau sanggup menanggung sesuatu.","src":"mswikt","pos":"verb"},{"def":"Boleh cukup, mencukupi, memadai.","src":"mswikt","pos":"verb"},{"def":"Tidak berganjak dari tempatnya, tidak berundur.","src":"mswikt","pos":"verb"},{"def":"Bertahan diri: menjaga diri daripada serangan musuh.","src":"mswikt","pos":"verb"},{"def":"Menyekat daripada bergerak atau lepas.","src":"manual","pos":"verb"},{"def":"Tidak membenarkan masuk, pergi.","src":"mswikt","pos":"verb"},{"def":"Memberi bersokong supaya tidak roboh (runtuh), menopang.","src":"mswikt","pos":"verb"},{"def":"Memasukkan ke dalam penjara, memenjarakan.","src":"mswikt","pos":"verb"},{"def":"Melambai supaya kenderaan berhenti.","src":"manual","pos":"verb"},{"def":"Menjadikan tidak mudah rosak.","src":"manual","pos":"verb"},{"def":"Menggunakan sesuatu untuk menahan.","src":"mswikt","pos":"verb"},{"def":"Menjaga supaya kekal atau supaya tidak berubah.","src":"mswikt","pos":"verb"},{"def":"Melindungi daripada serangan.","src":"manual","pos":"verb"},{"def":"Dapat ditahan, tercegah, terhenti, tersekat.","src":"mswikt","pos":"verb"},{"def":"Tidak berapa lancar (berkenaan sesuatu), terputus-putus, terhenti-henti.","src":"mswikt","pos":"verb"}],"en":[{"def":"to endure, to bear, to withstand, to resist","src":"enwikt","pos":"verb"},{"def":"to be lasting, to be persisting (in)","src":"enwikt","pos":"verb"},{"def":"to be sufficient (for a certain period)","src":"enwikt","pos":"verb"},{"def":"to be firm, to be strong","tag":["of an object"],"src":"enwikt","pos":"verb"},{"def":"to improve, to be on the mend","tag":["of a disease"],"src":"enwikt","pos":"verb"},{"def":"to cast a net (to catch fish), to set a trap (to catch animal, fish, etc.)","src":"enwikt","pos":"verb"},{"def":"a rope installed from the top of a mast to the rear of a boat","tag":["navigation"],"src":"enwikt","pos":"noun"}],"ex":[{"ms":"Kereta ini kalau dijaga dengan baik akan tahan bertahun-tahun.","src":"mswikt","s":0},{"ms":"Siapa yang tahan menanggung seksaan yang sekejam itu?","src":"mswikt","s":1},{"ms":"Beras ini tahan untuk seminggu.","src":"mswikt","s":2},{"ms":"Mempertahankan tanah air dari serangan musuh.","src":"mswikt","s":12},{"ms":"tahan lapar","en":"to endure hunger","src":"enwikt"},{"ms":"tahan sakit","en":"to endure the pain","src":"enwikt"}],"pri":56}
@@ -69,7 +69,7 @@
 {"id":"ms_tahan_api","k":"tahan api","pos":["adj"],"ms":[{"def":"Berupaya menahan api daripada merebak atau mengenai sesuatu secara kekal atau seketika.","src":"mswikt"}],"syn":["kalis api"],"pri":6}
 {"id":"ms_tahang","k":"tahang","pos":["noun"],"ms":[{"def":"Tong kayu besar.","src":"manual"}],"en":[{"def":"tub; cauldron","src":"enwikt"}],"syn":["tong"],"pri":11}
 {"id":"ms_tahan_hati","k":"tahan hati","pos":["adj"],"en":[{"def":"steadfast, resolute","src":"manual"}],"pri":1}
-{"id":"ms_tahan_lama","k":"tahan lama","pos":["adj"],"en":[{"def":"durable, long-lasting","src":"manual"}],"pri":2}
+{"id":"ms_tahan_lama","k":"tahan lama","pos":["adj"],"ms":[{"def":"Tidak cepat rosak.","src":"manual"}],"en":[{"def":"durable, long-lasting","src":"manual"}],"pri":2}
 {"id":"ms_tahan_lapar","k":"tahan lapar","pos":["verb"],"en":[{"def":"to endure hunger","src":"manual"}],"pri":1}
 {"id":"ms_tahan_lasak","k":"tahan lasak","pos":["adj"],"ms":[{"def":"Tidak mudah rosak walaupun selalu digunakan.","src":"manual"}],"en":[{"def":"hard-wearing, robust","src":"manual"}],"pri":5}
 {"id":"ms_tahan_sabar","k":"tahan sabar","pos":["adj"],"en":[{"def":"patient","src":"manual"}],"syn":["sabar"],"pri":1}
@@ -153,7 +153,7 @@
 {"id":"ms_tak_ado","k":"tak ado","pos":["verb"],"comp":["tak ada","tak de"],"ms":[{"def":"Ungkapan penafian yang menunjukkan ketidakadaan sesuatu; tidak ada, tiada","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Minta maaf ya, minyak kat rumah ni memang dah tak ado lagi.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_takaful","k":"takaful","pos":["noun"],"ms":[{"def":"Jenis insurans yang disesuaikan berdasarkan perundangan-perundangan Islam.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_takah","k":"takah","pos":["noun"],"ms":[{"def":"Takuk, terutama untuk memanjat pokok.","src":"manual"}],"en":[{"def":"synonym of takok: notch, especially for climbing trees","src":"enwikt"}],"pri":6}
-{"id":"ms_tak_akan","k":"tak akan","pos":["adv"],"ipa":"[taʔ akan]","alt":["tidak akan","takkan"],"en":[{"def":"alternative form of tidak akan","of":"tidak akan","src":"enwikt"}],"pri":2}
+{"id":"ms_tak_akan","k":"tak akan","pos":["adv"],"ipa":"[taʔ akan]","alt":["tidak akan","takkan"],"ms":[{"def":"Bentuk pendek bagi \"tidak akan\".","src":"manual"}],"en":[{"def":"alternative form of tidak akan","of":"tidak akan","src":"enwikt"}],"pri":2}
 {"id":"ms_takal","k":"takal","pos":["noun"],"ms":[{"def":"Suatu alat terdiri daripada roda kecil dengan tali yang digunakan untuk mengangkut barang.","tag":["kejuruteraan"],"src":"mswikt"}],"en":[{"def":"pulley, tackle","src":"manual"}],"syn":["kapi"],"pri":8}
 {"id":"ms_tak_apa","k":"tak apa","pos":["intj"],"ms":[{"def":"Tidak mengapa.","src":"manual"}],"en":[{"def":"alternative form of tidak apa (it's okay; never mind; no problem)","tag":["colloquial"],"src":"enwikt","of":"tidak apa"}],"ex":[{"ms":"Tak apa, saya boleh buat sendiri.","en":"It's okay, I can do it myself.","src":"enwikt"},{"ms":"Tak apa, perkara kecil sahaja.","en":"Never mind, it is just a small matter.","src":"enwikt"}],"pri":6}
 {"id":"ms_tak_apa-apa","k":"tak apa-apa","ms":[{"def":"Tidak ada masalah.","src":"manual"}],"en":[{"def":"it's nothing; never mind (colloquial)","src":"enwikt"}],"pri":6,"pos":["phrase"]}
@@ -183,7 +183,7 @@
 {"id":"ms_takhta_kerajaan","k":"takhta kerajaan","pos":["noun"],"en":[{"def":"throne","src":"manual"}],"pri":1}
 {"id":"ms_takhta_rawan","k":"takhta rawan","pos":["noun"],"ipa":"/ˈtaxta ˈrawan/ [ˈt̪ax.t̪a ˈra.wan]","ms":[{"def":"Usungan raja.","src":"manual"}],"en":[{"def":"king's palanquin","src":"enwikt"}],"syn":["tandu"],"pri":7}
 {"id":"ms_Takhta_Suci","k":"Takhta Suci","pos":["name"],"ms":[{"def":"Pemerintahan Paus di Vatikan.","src":"manual"}],"en":[{"def":"Holy See","note":"episcopal see of the Catholic Church","src":"enwikt"}],"pri":5}
-{"id":"ms_takik","k":"takik","pos":["noun"],"en":[{"def":"notch","src":"manual"}],"syn":["takuk"],"pri":2}
+{"id":"ms_takik","k":"takik","pos":["noun"],"ms":[{"def":"Potongan kecil pada kayu.","src":"manual"}],"en":[{"def":"notch","src":"manual"}],"syn":["takuk"],"pri":2}
 {"id":"ms_takikardia","k":"takikardia","pos":["noun"],"ms":[{"def":"Denyutan jantung yang terlalu laju.","src":"manual"}],"en":[{"def":"tachycardia","note":"rapid resting heart rate","src":"enwikt"}],"pri":8}
 {"id":"ms_takik_turun","k":"takik turun","pos":["noun"],"ms":[{"def":"Kegiatan turun dari tebing dengan tali.","src":"manual"}],"en":[{"def":"abseil","note":"a descent by abseil","src":"enwikt"}],"pri":8}
 {"id":"ms_takimeter","k":"takimeter","pos":["noun"],"ms":[{"def":"Alat mengukur jarak dalam kerja ukur.","src":"manual"}],"en":[{"def":"tachymeter","note":"surveying instrument","src":"enwikt"}],"pri":8}
@@ -302,7 +302,7 @@
 {"id":"ms_tamam","k":"tamam","pos":["adj"],"en":[{"def":"finished, complete","src":"manual"}],"syn":["sempurna","kamal","kamil"],"pri":2}
 {"id":"ms_taman","k":"taman","pos":["noun"],"forms":["pertamanan"],"ms":[{"def":"Kebun yang ditanami dengan pelbagai bunga-bungaan, kebun bunga.","src":"mswikt"},{"def":"Tempat orang bersiar-siar.","src":"manual"},{"def":"Kawasan perumahan yang terancang (lengkap dengan kedai, sekolah dan kemudahan-kemudahan lain).","src":"mswikt"}],"en":[{"def":"park, garden","src":"enwikt"},{"def":"ellipsis of taman perumahan","tag":["Malaysia"],"src":"enwikt"}],"pri":48}
 {"id":"ms_taman_asuhan_kanak-kanak","k":"taman asuhan kanak-kanak","ms":[{"def":"Tempat menjaga kanak-kanak.","src":"manual"}],"en":[{"def":"nursery; daycare center","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_taman_bimbingan_kanak-kanak","k":"taman bimbingan kanak-kanak","pos":["noun"],"alt":["tabika"],"en":[{"def":"alternative form of tabika","of":"tabika","src":"enwikt"}],"syn":["tadika","taman didikan kanak-kanak","kindergarten"],"pri":2}
+{"id":"ms_taman_bimbingan_kanak-kanak","k":"taman bimbingan kanak-kanak","pos":["noun"],"alt":["tabika"],"ms":[{"def":"Bentuk penuh bagi \"tabika\".","src":"manual"}],"en":[{"def":"alternative form of tabika","of":"tabika","src":"enwikt"}],"syn":["tadika","taman didikan kanak-kanak","kindergarten"],"pri":2}
 {"id":"ms_taman_binatang","k":"taman binatang","ms":[{"def":"Zoo.","src":"manual"}],"en":[{"def":"zoo","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_taman_botani","k":"taman botani","pos":["noun"],"ms":[{"def":"Taman pelbagai jenis tumbuhan untuk dikaji.","src":"manual"}],"en":[{"def":"botanical garden","note":"a place where a variety of plants are grown for scientific reasons","src":"enwikt"}],"syn":["kebun raya"],"pri":8}
 {"id":"ms_taman_didikan_kanak-kanak","k":"taman didikan kanak-kanak","pos":["noun"],"ms":[{"def":"Sekolah untuk kanak-kanak sebelum sekolah rendah.","src":"manual"}],"en":[{"def":"alternative form of tadika","of":"tadika","src":"enwikt"}],"syn":["tabika","taman bimbingan kanak-kanak","kindergarten"],"pri":2}
@@ -378,7 +378,7 @@
 {"id":"ms_tanah_basah","k":"tanah basah","pos":["noun"],"ms":[{"def":"Kawasan yang selalu digenangi air.","src":"manual"}],"en":[{"def":"wetland","src":"enwikt"}],"pri":8}
 {"id":"ms_tanah_besar","k":"tanah besar","pos":["noun"],"ms":[{"def":"Daratan utama, bukan pulau.","src":"manual"}],"en":[{"def":"mainland","note":"the main landmass of a country or continent","src":"enwikt"}],"syn":["benua"],"pri":8}
 {"id":"ms_tanah_besar_China","k":"tanah besar China","pos":["name"],"ms":[{"def":"Negara China tanpa Hong Kong, Makau dan Taiwan.","src":"manual"}],"en":[{"def":"mainland China","src":"enwikt"}],"pri":5}
-{"id":"ms_tanah_datar","k":"tanah datar","pos":["noun"],"en":[{"def":"flat land, plain","src":"manual"}],"pri":2}
+{"id":"ms_tanah_datar","k":"tanah datar","pos":["noun"],"ms":[{"def":"Tanah yang rata.","src":"manual"}],"en":[{"def":"flat land, plain","src":"manual"}],"pri":2}
 {"id":"ms_tanah_gambut","k":"tanah gambut","pos":["noun"],"ms":[{"def":"Tanah yang dicampur dengan tumbuhan yang telah mati atau reput.","src":"mswikt"}],"en":[{"def":"peatland","src":"enwikt"}],"syn":["gambut"],"pri":13}
 {"id":"ms_tanah_genting","k":"tanah genting","pos":["noun"],"ms":[{"def":"Tanah sempit yang menghubungkan dua daratan.","src":"manual"}],"en":[{"def":"isthmus: a narrow strip of land, bordered on both sides by water, and connecting two larger landmasses","tag":["landforms"],"src":"enwikt"}],"syn":["genting tanah","ismus","segenting"],"pri":6}
 {"id":"ms_tanah_goyang","k":"tanah goyang","ms":[{"def":"Gempa bumi.","src":"manual"}],"en":[{"def":"earthquake","src":"enwikt"}],"pri":8,"pos":["noun"]}
@@ -386,7 +386,7 @@
 {"id":"ms_tanah_haram","k":"tanah haram","pos":["noun"],"ms":[{"def":"Kawasan yang diduduki secara haram atau terlarang.","src":"mswikt"},{"def":"Kawasan kota suci dalam Islam (Makkah dan Madinah) yang tidak boleh dimasuki orang bukan Islam.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Tanah_Hijau","k":"Tanah Hijau","pos":["name"],"ms":[{"def":"Pulau Greenland.","src":"manual"}],"en":[{"def":"Greenland","note":"a large self-governing island in North America","src":"enwikt"}],"pri":5}
 {"id":"ms_tanah_hitam","k":"tanah hitam","ms":[{"def":"Tanah gambut.","src":"manual"}],"en":[{"def":"peatland","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_tanah_jajahan","k":"tanah jajahan","pos":["noun"],"en":[{"def":"colony","src":"manual"}],"syn":["koloni"],"pri":2}
+{"id":"ms_tanah_jajahan","k":"tanah jajahan","pos":["noun"],"ms":[{"def":"Negeri yang dikuasai oleh negara lain.","src":"manual"}],"en":[{"def":"colony","src":"manual"}],"syn":["koloni"],"pri":2}
 {"id":"ms_tanah_kubur","k":"tanah kubur","pos":["noun"],"ms":[{"def":"Kawasan kubur; kawasan ditanamnya mayat; perkuburan.","src":"mswikt"}],"pri":6}
 {"id":"ms_tanah_lapang","k":"tanah lapang","pos":["noun"],"en":[{"def":"open field","src":"manual"}],"pri":1}
 {"id":"ms_tanah_lembap","k":"tanah lembap","pos":["noun"],"ms":[{"def":"Kawasan darat dengan tanahnya tepu dengan air secara kekal atau bermusim.","src":"mswikt"}],"pri":6}
@@ -441,7 +441,7 @@
 {"id":"ms_tanda_aras","k":"tanda aras","pos":["noun"],"ms":[{"def":"Ukuran untuk perbandingan.","src":"manual"}],"en":[{"def":"benchmark","note":"standard","src":"enwikt"}],"pri":11}
 {"id":"ms_tanda_baca","k":"tanda baca","pos":["noun"],"ms":[{"def":"Simbol-simbol yang digunakan ketika membina ayat untuk memudahkan pembacaan dan pemahaman ayat.","src":"mswikt"}],"en":[{"def":"punctuation","note":"set of symbols","src":"enwikt"}],"pri":15}
 {"id":"ms_tanda_bahagi","k":"tanda bahagi","ms":[{"def":"Tanda ÷.","src":"manual"}],"en":[{"def":"division sign (÷)","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_tanda_bahaya","k":"tanda bahaya","pos":["noun"],"en":[{"def":"danger sign, alarm","src":"manual"}],"pri":2}
+{"id":"ms_tanda_bahaya","k":"tanda bahaya","pos":["noun"],"ms":[{"def":"Isyarat memberi amaran.","src":"manual"}],"en":[{"def":"danger sign, alarm","src":"manual"}],"pri":2}
 {"id":"ms_tanda_bintang","k":"tanda bintang","pos":["noun"],"ms":[{"def":"Tanda *.","src":"manual"}],"en":[{"def":"asterisk","src":"enwikt"}],"pri":8}
 {"id":"ms_tanda_campur","k":"tanda campur","pos":["noun"],"en":[{"def":"plus sign","src":"manual"}],"pri":1}
 {"id":"ms_tanda_dagang","k":"tanda dagang","pos":["noun"],"ms":[{"def":"Lambang khas barang sesebuah syarikat.","src":"manual"}],"en":[{"def":"trademark","note":"identification of a company's product","src":"enwikt"}],"pri":8}
@@ -531,7 +531,7 @@
 {"id":"ms_tangkas","k":"tangkas","pos":["adj"],"ms":[{"def":"Cepat dan cekap bergerak.","src":"manual"}],"en":[{"def":"agile","note":"having the faculty of quick motion in the limbs","src":"enwikt"},{"def":"nimble","note":"quick and light in movement or action","src":"enwikt"}],"pri":24}
 {"id":"ms_tangki","k":"tangki","pos":["noun"],"ms":[{"def":"Suatu bekas besar tertutup yang digunakan untuk menyimpan atau mengangkut bendalir.","src":"mswikt"}],"en":[{"def":"tank (container)","src":"enwikt"}],"pri":25}
 {"id":"ms_tangkis","k":"tangkis","pos":["verb"],"forms":["menangkis","tangkisan","ditangkis","penangkis","penangkisan"],"comp":["bulu tangkis","bola tangkis"],"ms":[{"def":"Tahan atau tepis serangan.","src":"manual"}],"en":[{"def":"to ward off; fend off; parry (an attack; a blow, an argument, etc.)","src":"enwikt"}],"pri":6}
-{"id":"ms_tangkisan","k":"tangkisan","pos":["noun"],"root":"tangkis","en":[{"def":"parry, rebuttal","src":"manual"}],"pri":2}
+{"id":"ms_tangkisan","k":"tangkisan","pos":["noun"],"root":"tangkis","ms":[{"def":"Perbuatan menangkis.","src":"manual"}],"en":[{"def":"parry, rebuttal","src":"manual"}],"pri":2}
 {"id":"ms_tangkok","k":"tangkok","pos":["verb"],"ms":[{"def":"Tangkap","tag":["Kampar"],"src":"mswikt"}],"ex":[{"ms":"Inyo poi manangkok boluik .","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_tanglung","k":"tanglung","pos":["noun"],"ms":[{"def":"Lampu yang bertutup dengan kertas; lentera kertas.","src":"mswikt"},{"def":"(Brunei) Bahagian alat tenun.","src":"mswikt"}],"en":[{"def":"lantern (a case of transparent material made to protect a flame, or light)","src":"enwikt"}],"syn":["lampu kertas","lentera kertas"],"pri":16}
 {"id":"ms_tanglung_labu","k":"tanglung labu","pos":["noun"],"ms":[{"def":"Labu berukir muka yang diisi lampu.","src":"manual"}],"en":[{"def":"jack-o'-lantern","src":"enwikt"}],"pri":8}
@@ -620,7 +620,7 @@
 {"id":"ms_tarbus","k":"tarbus","pos":["noun"],"ms":[{"def":"Sejenis kopiah, lazimnya berwarna merah yang berasal dari Turki.","src":"mswikt"}],"en":[{"def":"fez (hat)","src":"enwikt"}],"pri":14}
 {"id":"ms_tardigrada","k":"tardigrada","pos":["noun"],"ipa":"/tardiɡrada/","ms":[{"def":"Haiwan seni berkaki lapan yang tahan keadaan melampau.","src":"manual"}],"en":[{"def":"tardigrade","src":"enwikt"}],"ex":[{"ms":"Tardigrada adalah suatu filum haiwan bercirikan badan yang kecil seni, bersegmen serta berkaki lapan.","en":"Tardigrades are phylum of animals characterized by small, segmented bodies and eight legs.","src":"enwikt"}],"pri":20}
 {"id":"ms_tarek","k":"tarek","pos":["verb"],"forms":["tarekan"],"ms":[{"def":"Ejaan usang bagi tarik","tag":["ejaan 1924–1972"],"of":"tarik","src":"mswikt"}],"en":[{"def":"obsolete spelling of tarik","tag":["pre-1972"],"src":"enwikt","of":"tarik"}],"pri":4}
-{"id":"ms_tarekan","k":"tarekan","pos":["noun"],"root":"tarek","en":[{"def":"alternative form of tarikan","tag":["pre-1972 standard"],"src":"enwikt","of":"tarikan"}],"pri":2}
+{"id":"ms_tarekan","k":"tarekan","pos":["noun"],"root":"tarek","ms":[{"def":"Ejaan lama bagi \"tarikan\".","src":"manual"}],"en":[{"def":"alternative form of tarikan","tag":["pre-1972 standard"],"src":"enwikt","of":"tarikan"}],"pri":2}
 {"id":"ms_tarekat","k":"tarekat","pos":["noun"],"ms":[{"def":"Suatu jalan atau kaedah menuju kesempurnaan rohani.","tag":["tasawuf"],"src":"mswikt"},{"def":"Aliran-aliran atau jenis kelompok sufi.","tag":["tasawuf"],"src":"mswikt"}],"pri":6}
 {"id":"ms_tari","k":"tari","pos":["noun"],"forms":["tarikan","tarian","menari","penari","menari-nari","tari-tarian","bertari","ditarikan","menarikan","tari-menari","tertari-tari"],"comp":["tari gambus","tari inai","tari keris","tari kipas","tari payung","tari piring","tari sapu tangan","tari selendang","tari serimpi","tari sewar","tari sikin"],"ms":[{"def":"Gerak badan yang berirama, biasanya diiringi muzik.","src":"manual"}],"en":[{"def":"a dance; a sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction","src":"enwikt"}],"syn":["tarian","dansa"],"pri":38}
 {"id":"ms_tarian","k":"tarian","pos":["noun"],"ipa":"/tarian/","root":"tari","ms":[{"def":"Gaya, kaedah serta perbuatan menari seseorang berdasarkan rentak lagu.","src":"mswikt"}],"en":[{"def":"a dance; synonym of tari","src":"enwikt"}],"syn":["tari"],"pri":41}
@@ -776,7 +776,7 @@
 {"id":"ms_tebal_telinga","k":"tebal telinga","pos":["adj"],"en":[{"def":"thick-skinned, insensitive to criticism","src":"manual"}],"pri":1}
 {"id":"ms_tebang","k":"tebang","pos":["verb"],"ipa":"/təbaŋ/","forms":["menebang","tebangan","bertebang","ditebang","penebang","penebangan"],"ms":[{"def":"Potong pokok sehingga tumbang.","src":"manual"}],"en":[{"def":"to fell; to cut down (of trees)","src":"enwikt"}],"ex":[{"ms":"Tebang pokok","en":"To fell a tree","src":"enwikt"}],"pri":21}
 {"id":"ms_tebangan","k":"tebangan","pos":["noun"],"root":"tebang","en":[{"def":"felling, felled area","src":"manual"}],"pri":1}
-{"id":"ms_tebaran","k":"tebaran","pos":["noun"],"en":[{"def":"spread, distribution","src":"manual"}],"pri":2}
+{"id":"ms_tebaran","k":"tebaran","pos":["noun"],"ms":[{"def":"Taburan.","src":"manual"}],"en":[{"def":"spread, distribution","src":"manual"}],"pri":2}
 {"id":"ms_tebar_layar","k":"tebar layar","pos":["noun"],"en":[{"def":"gable, gable end, gable wall","src":"wn"}],"pri":1}
 {"id":"ms_tebas","k":"tebas","pos":["verb"],"forms":["menebas","ditebas","menebaskan","penebas","tebasan"],"ms":[{"def":"Potong semak atau rumput.","src":"manual"}],"en":[{"def":"to clear (land); to cut down; to slash (small plants, bushes, grass, or undergrowth, usually with a swinging motion using a machete or sickle)","src":"enwikt"}],"syn":["cantas","potong"],"ex":[{"ms":"Pekerja itu sedang menebas semak samun di tepi jalan.","en":"The worker is clearing the undergrowth by the roadside.","src":"enwikt"}],"pri":12}
 {"id":"ms_tebasan","k":"tebasan","pos":["noun"],"root":"tebas","ms":[{"def":"Tumbuhan yang ditebas atau tempatnya.","src":"manual"}],"en":[{"def":"clearing; cut vegetation","src":"enwikt"}],"pri":6}
@@ -1022,7 +1022,7 @@
 {"id":"ms_teman_sejawat","k":"teman sejawat","pos":["noun"],"en":[{"def":"colleague","src":"manual"}],"pri":1}
 {"id":"ms_teman_tidur","k":"teman tidur","pos":["noun"],"en":[{"def":"bedfellow","src":"wn"}],"pri":1}
 {"id":"ms_teman_wanita","k":"teman wanita","pos":["noun"],"ms":[{"def":"Wanita yang memiliki hubungan rapat atau cinta dengan seseorang.","src":"mswikt"}],"en":[{"def":"girlfriend","src":"enwikt"}],"syn":["buah hati","cewek","awek"],"ant":["teman lelaki"],"pri":13}
-{"id":"ms_Temasek","k":"Temasek","pos":["name"],"en":[{"def":"Temasek (“an old recorded name of the settlement on the site of modern Singapore”)","tag":["archaic","sometimes","poetic"],"src":"enwikt"}],"syn":["Singapura"],"pri":2}
+{"id":"ms_Temasek","k":"Temasek","pos":["name"],"ms":[{"def":"Nama lama bagi Singapura.","src":"manual"}],"en":[{"def":"Temasek (“an old recorded name of the settlement on the site of modern Singapore”)","tag":["archaic","sometimes","poetic"],"src":"enwikt"}],"syn":["Singapura"],"pri":2}
 {"id":"ms_temasya","k":"temasya","pos":["noun"],"ms":[{"def":"Keramaian atau perayaan besar.","src":"manual"}],"en":[{"def":"festival, celebration","src":"manual"}],"syn":["perayaan"],"pri":16}
 {"id":"ms_tembadau","k":"tembadau","pos":["noun"],"ipa":"/təmbadau̯/","ms":[{"def":"Lembu liar di hutan.","src":"manual"}],"en":[{"def":"banteng (Bos javanicus)","src":"enwikt"}],"syn":["banting","banteng"],"pri":8}
 {"id":"ms_tembaga","k":"tembaga","pos":["noun"],"ipa":"[təmbaɡə]","ms":[{"def":"Suatu unsur kimia logam berwarna keperangan dengan keupayaan aliran haba dan elektrik yang baik; dengan nombor atom 29.","src":"mswikt"}],"en":[{"def":"copper (chemical element)","src":"enwikt"}],"syn":["kuprum"],"pri":33}
@@ -1036,7 +1036,7 @@
 {"id":"ms_tembakul","k":"tembakul","pos":["noun"],"ms":[{"def":"Belacak, Periophthalmus koelreuteri","src":"mswikt"}],"en":[{"def":"mudskipper, mudspringer","src":"wn"}],"syn":["belodok"],"pri":7}
 {"id":"ms_tembak_yang_beralamat,_tujuan_yang_bermaksud","k":"tembak yang beralamat, tujuan yang bermaksud","pos":["phrase"],"ms":[{"def":"Segala sesuatu yang diucapkan atau dikerjakan, ada tujuan dan maksudnya","src":"mswikt"}],"pri":6}
 {"id":"ms_tembam","k":"tembam","pos":["adj"],"ms":[{"def":"Gemuk dan bulat (tentang pipi).","src":"manual"}],"en":[{"def":"plump, chubby (of the cheeks)","src":"manual"}],"syn":["montok","montel","tembun"],"pri":3}
-{"id":"ms_temberang","k":"temberang","pos":["noun"],"en":[{"def":"humbug, bluff, boasting","src":"manual"},{"def":"stay (of a mast)","src":"manual"}],"pri":2}
+{"id":"ms_temberang","k":"temberang","pos":["noun"],"ms":[{"def":"Cakap besar.","src":"manual"},{"def":"Tali penahan tiang kapal.","src":"manual"}],"en":[{"def":"humbug, bluff, boasting","src":"manual"},{"def":"stay (of a mast)","src":"manual"}],"pri":2}
 {"id":"ms_tembikai","k":"tembikai","pos":["noun"],"ipa":"/təm.bi.kai/","comp":["tembikai susu"],"ms":[{"def":"Sejenis tumbuhan (herba memanjat dan buah) yang isi buahnya berair serta berasa manis; Citrullus vulgaris.","tag":["buah"],"src":"mswikt"}],"en":[{"def":"watermelon (fruit)","src":"enwikt"}],"syn":["semangka"],"ex":[{"ms":"Bagan Tiang merupakan sa-buah daerah kawasan Kerian yang banyak mengeluarkan hasil tembikai tiap2 tahun.","src":"mswikt","s":0}],"pri":35}
 {"id":"ms_tembikai_pahit","k":"tembikai pahit","pos":["noun"],"ms":[{"def":"Peria.","src":"manual"}],"en":[{"def":"bitter melon","note":"fruit of Momordica charantia","src":"enwikt"}],"pri":8}
 {"id":"ms_tembikai_susu","k":"tembikai susu","pos":["noun"],"ms":[{"def":"Tembikai hijau pucat yang manis.","src":"manual"}],"en":[{"def":"honeydew melon","src":"enwikt"}],"pri":8}
@@ -1094,7 +1094,7 @@
 {"id":"ms_tempat_perlindungan_anjing","k":"tempat perlindungan anjing","pos":["noun"],"ms":[{"def":"Tempat menjaga anjing.","src":"manual"}],"en":[{"def":"kennel","note":"facility","src":"enwikt"}],"pri":8}
 {"id":"ms_tempat_perpuluhan","k":"tempat perpuluhan","pos":["noun"],"ms":[{"def":"Kedudukan angka selepas titik perpuluhan.","src":"manual"}],"en":[{"def":"decimal place","note":"position of digit to the right of the decimal point","src":"enwikt"}],"pri":8}
 {"id":"ms_tempat_simpanan","k":"tempat simpanan","pos":["noun"],"en":[{"def":"storage place","src":"manual"}],"pri":1}
-{"id":"ms_tempat_tidur","k":"tempat tidur","pos":["noun"],"en":[{"def":"bed","src":"manual"}],"syn":["ranjang","katil"],"pri":2}
+{"id":"ms_tempat_tidur","k":"tempat tidur","pos":["noun"],"ms":[{"def":"Katil.","src":"manual"}],"en":[{"def":"bed","src":"manual"}],"syn":["ranjang","katil"],"pri":2}
 {"id":"ms_tempat_tinggal","k":"tempat tinggal","pos":["noun"],"ms":[{"def":"Tempat atau bangunan didiami (cth. rumah).","src":"mswikt"}],"pri":6}
 {"id":"ms_tempawan","k":"tempawan","pos":["adj"],"en":[{"def":"wrought, beaten (of gold)","src":"manual"}],"syn":["tempaan"],"pri":1}
 {"id":"ms_tempayak","k":"tempayak","pos":["noun"],"ms":[{"def":"Anak serangga yang seperti ulat.","src":"manual"}],"en":[{"def":"grub","note":"immature insect","src":"enwikt"}],"pri":8}
@@ -1146,7 +1146,7 @@
 {"id":"ms_tenang","k":"tenang","pos":["verb","adj"],"forms":["menenangkan","bertenang","ketenangan","menenang","bertenang-tenang","penenang"],"ms":[{"def":"Bidik, tenung","src":"mswikt","pos":"verb"}],"en":[{"def":"calm, composed, still, collected, imperturbable","src":"enwikt","pos":"adj"}],"syn":["masih","menyenangkan"],"ex":[{"ms":"Pandei tenang pandei le tembak","src":"mswikt","s":0}],"pri":53}
 {"id":"ms_tenang_dan_tenteram","k":"tenang dan tenteram","ms":[{"def":"Aman tanpa gangguan.","src":"manual"}],"en":[{"def":"calm and serene","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_tenar","k":"tenar","pos":["adj"],"forms":["ketenaran"],"ms":[{"def":"Riuh.","src":"manual"},{"def":"Terkenal.","src":"manual"}],"en":[{"def":"rowdy, riotous","src":"enwikt"},{"def":"famous","src":"enwikt"}],"syn":["gaduh","gempar","hingar","huru-hara","rusuh","masyhur","terkenal","ternama"],"pri":6}
-{"id":"ms_tenat","k":"tenat","pos":["adj"],"en":[{"def":"critical, seriously ill","src":"manual"}],"pri":2}
+{"id":"ms_tenat","k":"tenat","pos":["adj"],"ms":[{"def":"Sakit teruk.","src":"manual"}],"en":[{"def":"critical, seriously ill","src":"manual"}],"pri":2}
 {"id":"ms_tenda","k":"tenda","pos":["noun"],"ms":[{"def":"Khemah.","src":"manual"}],"en":[{"def":"tent","note":"portable lodge","src":"enwikt"}],"pri":15}
 {"id":"ms_tendak","k":"tendak","pos":["adj"],"ms":[{"def":"Tidak","src":"mswikt"}],"pri":6}
 {"id":"ms_tendang","k":"tendang","pos":["verb"],"forms":["tendangan","tertendang","menendang","bertendang","bertendang-tendang","bertendang-tendangan","ditendang","ditendang-tendang","ditendangkan","menendangkan","penendang","tendang-menendang","tendangkan"],"comp":["tendang duyung","tendang terajang","tendang tumit"],"ms":[{"def":"Memukul sesuatu dengan kaki; sepak.","src":"mswikt"}],"en":[{"def":"to kick","tag":["transitive"],"src":"enwikt"},{"def":"to strike or hit with the foot or other extremity of the leg","src":"enwikt"},{"def":"to direct to a particular place by a blow with the foot or leg","src":"enwikt"},{"def":"to kick out: To eject, dismiss, expel, or forcefully remove (someone or something)","tag":["figurative"],"src":"enwikt"}],"syn":["depak","sepak","terajang"],"pri":25}
@@ -1313,7 +1313,7 @@
 {"id":"ms_terambang","k":"terambang","pos":["verb"],"root":"ambang","ms":[{"def":"Terapung.","src":"manual"}],"en":[{"def":"floated","src":"enwikt"}],"pri":6}
 {"id":"ms_terambang-ambang","k":"terambang-ambang","pos":["verb"],"root":"ambang","ms":[{"def":"Terapung-apung.","src":"manual"}],"en":[{"def":"floated around","src":"enwikt"}],"pri":7}
 {"id":"ms_terambil","k":"terambil","pos":["verb"],"root":"ambil","ms":[{"def":"Diambil secara tidak sengaja.","src":"manual"}],"en":[{"def":"accidentally taken","src":"enwikt"}],"pri":6}
-{"id":"ms_terampai","k":"terampai","pos":["adj"],"en":[{"def":"hung out, suspended","src":"manual"}],"pri":2}
+{"id":"ms_terampai","k":"terampai","pos":["adj"],"ms":[{"def":"Tersidai.","src":"manual"}],"en":[{"def":"hung out, suspended","src":"manual"}],"pri":2}
 {"id":"ms_terampil","k":"terampil","pos":["adj"],"en":[{"def":"skilled","tag":["Indonesian"],"src":"manual"}],"syn":["handal"],"pri":1}
 {"id":"ms_terancam","k":"terancam","pos":["adj"],"root":"ancam","ms":[{"def":"Dalam keadaan bahaya atau menerima ancaman.","src":"mswikt"},{"def":"Keadaan populasi spesies yang sedang ke arah kepupusan secara ketara.","tag":["ekologi"],"src":"mswikt"}],"en":[{"def":"endangered","src":"enwikt"}],"ex":[{"ms":"spesies terancam","en":"endangered species","src":"enwikt"}],"pri":28}
 {"id":"ms_terancang","k":"terancang","pos":["adj"],"root":"rancang","ms":[{"def":"Dilakukan atau dibuat secara sedar serta bertujuan.","src":"mswikt"}],"en":[{"def":"premeditated","note":"planned, considered or estimated in advance; deliberate","src":"enwikt"}],"pri":28}
@@ -1330,7 +1330,7 @@
 {"id":"ms_terangkat","k":"terangkat","pos":["verb"],"root":"angkat","ms":[{"def":"Dapat atau sudah diangkat.","src":"manual"}],"en":[{"def":"able to be lifted","src":"enwikt"}],"pri":6}
 {"id":"ms_terangkum","k":"terangkum","pos":["adj"],"root":"rangkum","ms":[{"def":"Termasuk di dalam sesuatu.","src":"manual"}],"en":[{"def":"inclusive","src":"enwikt"}],"syn":["inklusif","tercakup"],"pri":8}
 {"id":"ms_terang_lagi_bersuluh","k":"terang lagi bersuluh","pos":["adj"],"ms":[{"def":"Amat jelas atau terbukti.","src":"mswikt"}],"pri":6}
-{"id":"ms_terangsang","k":"terangsang","pos":["adj"],"en":[{"def":"stimulated, aroused, excited","src":"manual"}],"pri":2}
+{"id":"ms_terangsang","k":"terangsang","pos":["adj"],"ms":[{"def":"Berasa dirangsang.","src":"manual"}],"en":[{"def":"stimulated, aroused, excited","src":"manual"}],"pri":2}
 {"id":"ms_terang-terang","k":"terang-terang","pos":["adv"],"root":"terang","en":[{"def":"openly, plainly","src":"manual"}],"pri":1}
 {"id":"ms_terang-terangan","k":"terang-terangan","pos":["noun","adv"],"root":"terang","ms":[{"def":"Secara terbuka.","src":"manual","pos":"adv"}],"en":[{"def":"openly; blatantly","src":"enwikt","pos":"noun"}],"pri":15}
 {"id":"ms_teraniaya","k":"teraniaya","pos":["adj"],"root":"aniaya","en":[{"def":"ill-treated, persecuted","src":"manual"}],"pri":1}
@@ -1433,7 +1433,7 @@
 {"id":"ms_tercabut","k":"tercabut","pos":["verb"],"root":"cabut","ms":[{"def":"Telah dicabut","src":"mswikt"},{"def":"Mampu untuk dicabut","src":"mswikt"}],"en":[{"def":"accidentally pulled out; came off","src":"enwikt"}],"pri":13}
 {"id":"ms_tercacak","k":"tercacak","pos":["adj"],"en":[{"def":"standing upright, planted","src":"manual"}],"pri":1}
 {"id":"ms_tercalar","k":"tercalar","pos":["adj"],"ms":[{"def":"Mempunyai kesan garis pada permukaan.","src":"manual"}],"en":[{"def":"scratched","src":"manual"}],"pri":3}
-{"id":"ms_tercampak","k":"tercampak","pos":["verb"],"root":"campak","en":[{"def":"to be thrown, be flung","src":"manual"}],"pri":2}
+{"id":"ms_tercampak","k":"tercampak","pos":["verb"],"root":"campak","ms":[{"def":"Terlempar.","src":"manual"}],"en":[{"def":"to be thrown, be flung","src":"manual"}],"pri":2}
 {"id":"ms_tercampur","k":"tercampur","pos":["verb"],"root":"campur","ms":[{"def":"Bercampur dengan tidak sengaja.","src":"manual"}],"en":[{"def":"mixed accidentally or already mixed","src":"enwikt"}],"pri":12}
 {"id":"ms_tercantik","k":"tercantik","pos":["adj"],"root":"cantik","ms":[{"def":"Darjah penghabisan bagi cantik","of":"cantik","src":"mswikt"}],"en":[{"def":"superlative of cantik: most beautiful","src":"enwikt"}],"pri":12}
 {"id":"ms_tercantum","k":"tercantum","pos":["verb"],"root":"cantum","en":[{"def":"to be included, be stated","src":"manual"}],"pri":1}
@@ -1445,7 +1445,7 @@
 {"id":"ms_tercelus","k":"tercelus","pos":["verb"],"en":[{"def":"to slip off, slip through","src":"manual"}],"pri":1}
 {"id":"ms_tercemar","k":"tercemar","pos":["adj"],"en":[{"def":"polluted, tarnished","src":"manual"}],"pri":1}
 {"id":"ms_tercemas","k":"tercemas","pos":["verb"],"root":"cemas","ms":[{"def":"Sangat cemas.","src":"manual"}],"en":[{"def":"extremely worried","src":"enwikt"}],"pri":6}
-{"id":"ms_tercengang","k":"tercengang","pos":["adj"],"en":[{"def":"astonished, stunned","src":"manual"}],"pri":2}
+{"id":"ms_tercengang","k":"tercengang","pos":["adj"],"ms":[{"def":"Terpegun kerana hairan.","src":"manual"}],"en":[{"def":"astonished, stunned","src":"manual"}],"pri":2}
 {"id":"ms_tercengang-cengang","k":"tercengang-cengang","pos":["adj"],"en":[{"def":"astonished, bewildered","src":"manual"}],"pri":1}
 {"id":"ms_tercenung","k":"tercenung","pos":["verb"],"en":[{"def":"to be lost in thought","src":"manual"}],"pri":1}
 {"id":"ms_tercepat","k":"tercepat","pos":["adj"],"root":"cepat","ms":[{"def":"Darjah penghabisan bagi cepat","of":"cepat","src":"mswikt"}],"pri":4}
@@ -1530,9 +1530,9 @@
 {"id":"ms_tergemap","k":"tergemap","pos":["adj"],"en":[{"def":"taken aback, startled","src":"manual"}],"pri":1}
 {"id":"ms_tergemuk","k":"tergemuk","pos":["adj"],"root":"gemuk","ms":[{"def":"Darjah penghabisan bagi gemuk","of":"gemuk","src":"mswikt"}],"pri":2}
 {"id":"ms_tergenang","k":"tergenang","pos":["adj"],"root":"genang","ms":[{"def":"Terkumpul dan tidak mengalir.","src":"manual"}],"en":[{"def":"flooded, stagnant (of water)","src":"manual"}],"pri":8}
-{"id":"ms_tergendala","k":"tergendala","pos":["adj"],"en":[{"def":"held up, delayed","src":"manual"}],"pri":2}
+{"id":"ms_tergendala","k":"tergendala","pos":["adj"],"ms":[{"def":"Tidak dapat diteruskan.","src":"manual"}],"en":[{"def":"held up, delayed","src":"manual"}],"pri":2}
 {"id":"ms_tergenyeh","k":"tergenyeh","pos":["verb"],"root":"genyeh","ms":[{"def":"Digenyeh secara tidak sengaja.","src":"manual"}],"en":[{"def":"accidentally rubbed","src":"enwikt"}],"pri":6}
-{"id":"ms_tergerai","k":"tergerai","pos":["adj"],"root":"gerai","en":[{"def":"loose, hanging down (of hair)","src":"manual"}],"pri":2}
+{"id":"ms_tergerai","k":"tergerai","pos":["adj"],"root":"gerai","ms":[{"def":"Terurai (tentang rambut).","src":"manual"}],"en":[{"def":"loose, hanging down (of hair)","src":"manual"}],"pri":2}
 {"id":"ms_tergerak","k":"tergerak","pos":["verb"],"root":"gerak","ms":[{"def":"Terasa ingin melakukan sesuatu.","src":"manual"}],"en":[{"def":"moved (emotionally); prompted","src":"enwikt"}],"pri":7}
 {"id":"ms_tergesa-gesa","k":"tergesa-gesa","pos":["adj"],"ms":[{"def":"Hendak cepat.","src":"manual"}],"en":[{"def":"hasty","note":"acting in haste; being too hurried or quick","src":"enwikt"}],"syn":["terburu-buru"],"pri":18}
 {"id":"ms_tergesel","k":"tergesel","pos":["verb"],"en":[{"def":"to be rubbed, brush against","src":"manual"}],"syn":["tergeser"],"pri":1}
@@ -1560,7 +1560,7 @@
 {"id":"ms_terhalus","k":"terhalus","pos":["verb","adj"],"root":"halus","ms":[{"def":"Paling halus.","src":"manual","pos":"adj"}],"en":[{"def":"the finest; the most delicate","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_terhambat","k":"terhambat","pos":["adj"],"en":[{"def":"hindered, held up","src":"manual"}],"pri":2}
 {"id":"ms_terhambur","k":"terhambur","pos":["adj","verb"],"en":[{"def":"scattered","src":"manual","pos":"adj"},{"def":"to burst out (of words, tears)","src":"manual","pos":"verb"}],"pri":1}
-{"id":"ms_terhampar","k":"terhampar","pos":["adj"],"root":"hampar","en":[{"def":"spread out","src":"manual"}],"pri":2}
+{"id":"ms_terhampar","k":"terhampar","pos":["adj"],"root":"hampar","ms":[{"def":"Terbentang.","src":"manual"}],"en":[{"def":"spread out","src":"manual"}],"pri":2}
 {"id":"ms_terhampir","k":"terhampir","pos":["verb","adj"],"root":"hampir","ms":[{"def":"Paling dekat.","src":"manual","pos":"adj"}],"en":[{"def":"the nearest; the closest","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_terhancur","k":"terhancur","pos":["verb"],"root":"hancur","ms":[{"def":"Musnah.","src":"manual"}],"en":[{"def":"accidentally destroyed; totally crushed","src":"enwikt"}],"pri":6}
 {"id":"ms_terhantuk","k":"terhantuk","pos":["verb"],"ms":[{"def":"Terlanggar benda keras, terutamanya kepala.","src":"manual"}],"en":[{"def":"to bump, knock (against)","src":"manual"}],"pri":14}
@@ -1629,7 +1629,7 @@
 {"id":"ms_teripang","k":"teripang","pos":["noun"],"comp":["teripang bulat","teripang panjang"],"ms":[{"def":"Sejenis haiwan laut yang bentuknya seperti buah mentimun tetapi berkerutu badannya, Holothusia edulis.","src":"mswikt"}],"en":[{"def":"sea cucumber","src":"enwikt"}],"syn":["gamat","timun laut"],"pri":14}
 {"id":"ms_teripang_bulat","k":"teripang bulat","pos":["verb"],"ms":[{"def":"Teripang yang berbentuk bulat seperti bola.","src":"mswikt"}],"pri":6}
 {"id":"ms_teripang_panjang","k":"teripang panjang","pos":["verb"],"ms":[{"def":"Teripang yang berbentuk panjang.","src":"mswikt"}],"pri":6}
-{"id":"ms_teristimewa","k":"teristimewa","pos":["adv","adj"],"root":"istimewa","en":[{"def":"especially","src":"manual","pos":"adv"},{"def":"very special","src":"manual","pos":"adj"}],"pri":2}
+{"id":"ms_teristimewa","k":"teristimewa","pos":["adv","adj"],"root":"istimewa","ms":[{"def":"Lebih-lebih lagi.","src":"manual","pos":"adv"},{"def":"Sangat istimewa.","src":"manual","pos":"adj"}],"en":[{"def":"especially","src":"manual","pos":"adv"},{"def":"very special","src":"manual","pos":"adj"}],"pri":2}
 {"id":"ms_teritip","k":"teritip","pos":["noun"],"ms":[{"def":"Haiwan laut kecil yang melekat pada batu dan kapal.","src":"manual"}],"en":[{"def":"barnacle","tag":["crustacean"],"src":"enwikt"}],"syn":["angsa"],"pri":8}
 {"id":"ms_teriyaki","k":"teriyaki","pos":["noun"],"ms":[{"def":"Masakan Jepun berkuah kicap manis.","src":"manual"}],"en":[{"def":"teriyaki","note":"cooking technique","src":"enwikt"}],"pri":8}
 {"id":"ms_terjadi","k":"terjadi","pos":["verb"],"root":"jadi","ms":[{"def":"Berlaku.","src":"manual"}],"en":[{"def":"to happen; to occur","src":"enwikt"}],"pri":38}
@@ -1645,7 +1645,7 @@
 {"id":"ms_terjatuh","k":"terjatuh","pos":["verb"],"root":"jatuh","ms":[{"def":"Jatuh dengan tidak sengaja.","src":"manual"}],"en":[{"def":"to fall accidentally; fallen","src":"enwikt"}],"pri":30}
 {"id":"ms_terjawab","k":"terjawab","pos":["verb"],"root":"jawab","ms":[{"def":"Sudah atau dapat dijawab.","src":"manual"}],"en":[{"def":"to be able to be answered","src":"enwikt"}],"ex":[{"ms":"soalan tidak terjawab","en":"question that couldn't be answered","src":"enwikt"}],"pri":18}
 {"id":"ms_terjayakan","k":"terjayakan","pos":["verb"],"root":"jaya","ms":[{"def":"Sudah dijayakan.","src":"manual"}],"en":[{"def":"(already be) succeeded","src":"enwikt"}],"pri":6}
-{"id":"ms_terjebak","k":"terjebak","pos":["adj"],"en":[{"def":"trapped, caught","src":"manual"}],"syn":["terjerat","terperangkap"],"pri":2}
+{"id":"ms_terjebak","k":"terjebak","pos":["adj"],"ms":[{"def":"Masuk ke dalam perangkap.","src":"manual"}],"en":[{"def":"trapped, caught","src":"manual"}],"syn":["terjerat","terperangkap"],"pri":2}
 {"id":"ms_terjeblos","k":"terjeblos","pos":["verb"],"en":[{"def":"to dawn, penetrate, sink in","src":"wn","tag":["Indonesian"]},{"def":"to filter, percolate, permeate","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_terjejas","k":"terjejas","pos":["adj"],"ms":[{"def":"Mendapat kesan buruk.","src":"manual"}],"en":[{"def":"affected, impaired","src":"manual"}],"pri":21}
 {"id":"ms_terjelapak","k":"terjelapak","pos":["verb"],"en":[{"def":"to sprawl, fall flat","src":"manual"}],"pri":1}
@@ -1659,7 +1659,7 @@
 {"id":"ms_terjenguk-jenguk","k":"terjenguk-jenguk","pos":["verb"],"root":"jenguk","ms":[{"def":"Menjenguk berulang kali.","src":"manual"}],"en":[{"def":"craning the neck; peering repeatedly","src":"enwikt"}],"pri":6}
 {"id":"ms_terjentik","k":"terjentik","pos":["verb"],"root":"jentik","ms":[{"def":"Dijentik secara tidak sengaja atau tersentuh hati.","src":"manual"}],"en":[{"def":"accidentally flicked; touched (emotionally)","src":"enwikt"}],"pri":6}
 {"id":"ms_terjepit","k":"terjepit","pos":["adj"],"en":[{"def":"pinched, squeezed, in a tight spot","src":"manual"}],"syn":["tersepit"],"pri":1}
-{"id":"ms_terjerat","k":"terjerat","pos":["adj"],"en":[{"def":"snared, trapped","src":"manual"}],"syn":["terperangkap","terjebak"],"pri":2}
+{"id":"ms_terjerat","k":"terjerat","pos":["adj"],"ms":[{"def":"Tertangkap oleh jerat.","src":"manual"}],"en":[{"def":"snared, trapped","src":"manual"}],"syn":["terperangkap","terjebak"],"pri":2}
 {"id":"ms_terjerembat","k":"terjerembat","pos":["verb"],"ms":[{"def":"Terjatuh dengan muka ke bawah.","src":"manual"}],"en":[{"def":"to fall flat on one's face","src":"manual"}],"pri":4}
 {"id":"ms_terjerit","k":"terjerit","pos":["verb"],"root":"jerit","ms":[{"def":"Menjerit secara tiba-tiba.","src":"manual"}],"en":[{"def":"accidentally screamed; cried out suddenly","src":"enwikt"}],"pri":6}
 {"id":"ms_terjerit-jerit","k":"terjerit-jerit","pos":["verb"],"root":"jerit","ms":[{"def":"Menjerit berulang kali.","src":"manual"}],"en":[{"def":"screaming continuously or uncontrollably","src":"enwikt"}],"pri":7}
@@ -1695,7 +1695,7 @@
 {"id":"ms_terkapah-kapah","k":"terkapah-kapah","pos":["verb"],"en":[{"def":"to gasp, struggle for breath","src":"manual"}],"pri":1}
 {"id":"ms_terkapar","k":"terkapar","pos":["verb"],"ms":[{"def":"Terbaring tidak bergerak.","src":"manual"}],"en":[{"def":"to lie sprawled","src":"manual"}],"pri":7}
 {"id":"ms_terkapuk","k":"terkapuk","pos":["verb"],"root":"kapuk","ms":[{"def":"Terpeluk atau terlekat.","src":"manual"}],"en":[{"def":"clung onto; got stuck onto","src":"enwikt"}],"pri":6}
-{"id":"ms_terkapung-kapung","k":"terkapung-kapung","pos":["verb"],"en":[{"def":"to drift, float about","src":"manual"}],"pri":2}
+{"id":"ms_terkapung-kapung","k":"terkapung-kapung","pos":["verb"],"ms":[{"def":"Hanyut di permukaan air.","src":"manual"}],"en":[{"def":"to drift, float about","src":"manual"}],"pri":2}
 {"id":"ms_Terkarang","k":"Terkarang","pos":["noun"],"ms":[{"def":"Dikarang; dirangkai","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Buku iko terkarang oleh.","src":"mswikt","s":0}],"pri":3}
 {"id":"ms_terkata","k":"terkata","pos":["verb"],"root":"kata","ms":[{"def":"Dapat diucapkan atau digambarkan.","src":"manual"}],"en":[{"def":"to be able to speak or say","src":"enwikt"},{"def":"to be able to be described","src":"enwikt"}],"syn":["terkata-kata","terkatakan","terperikan"],"ex":[{"ms":"Dia tidak terkata lagi selepas diberitahu tentang keadaan emaknya.","en":"He couldn't speak anymore after he was told about his mother's condition.","src":"enwikt"},{"ms":"Tidak terkata baunya yang sungguh harum.","en":"It couldn't be described how good he smelt.","src":"enwikt"}],"pri":23}
 {"id":"ms_terkatakan","k":"terkatakan","pos":["verb"],"ipa":"[tə(r).ka.tə.kan]","root":"kata","ms":[{"def":"Dapat digambarkan dengan kata-kata.","src":"manual"}],"en":[{"def":"to be able to be described; describable","src":"enwikt"}],"syn":["terkata","terperikan"],"ex":[{"ms":"Kecantikannya tidak terkatakan.","en":"Her beauty couldn't be described.","src":"enwikt"}],"pri":18}
@@ -1715,9 +1715,9 @@
 {"id":"ms_terkejar-kejar","k":"terkejar-kejar","pos":["adv"],"root":"kejar","en":[{"def":"in a rush, hurriedly","src":"manual"}],"pri":1}
 {"id":"ms_terkejut","k":"terkejut","pos":["adj","verb"],"root":"kejut","ms":[{"def":"Memiliki perasaan kejut.","src":"mswikt","pos":"adj"}],"en":[{"def":"shocked, surprised","src":"enwikt","pos":"adj"},{"def":"to accidentally wake someone","src":"enwikt","pos":"verb"}],"pri":48}
 {"id":"ms_terkejut_besar","k":"terkejut besar","pos":["adj"],"en":[{"def":"greatly shocked","src":"manual"}],"pri":1}
-{"id":"ms_terkelepai","k":"terkelepai","pos":["adj"],"en":[{"def":"drooping, limp","src":"manual"}],"syn":["terkulai"],"pri":2}
+{"id":"ms_terkelepai","k":"terkelepai","pos":["adj"],"ms":[{"def":"Terkulai.","src":"manual"}],"en":[{"def":"drooping, limp","src":"manual"}],"syn":["terkulai"],"pri":2}
 {"id":"ms_terkelepek","k":"terkelepek","pos":["verb"],"en":[{"def":"to droop, collapse limply","src":"manual"}],"pri":1}
-{"id":"ms_terkelopak","k":"terkelopak","pos":["adj"],"root":"kelopak","en":[{"def":"peeling","src":"manual"}],"pri":2}
+{"id":"ms_terkelopak","k":"terkelopak","pos":["adj"],"root":"kelopak","ms":[{"def":"Terkupas.","src":"manual"}],"en":[{"def":"peeling","src":"manual"}],"pri":2}
 {"id":"ms_terkeluar","k":"terkeluar","pos":["verb"],"root":"luar","ms":[{"def":"Keluar dengan tidak sengaja.","src":"manual"},{"def":"Tidak termasuk.","src":"manual"}],"en":[{"def":"excluded; left out; accidentally came out","src":"enwikt"}],"pri":19}
 {"id":"ms_terkeluh","k":"terkeluh","pos":["verb"],"root":"keluh","ms":[{"def":"Mengeluh secara tidak sengaja.","src":"manual"}],"en":[{"def":"to accidentally sigh","src":"enwikt"}],"pri":6}
 {"id":"ms_terkelupas","k":"terkelupas","pos":["adj"],"root":"kelupas","en":[{"def":"peeled off","src":"manual"}],"pri":1}
@@ -1769,7 +1769,7 @@
 {"id":"ms_terlalu_banyak","k":"terlalu banyak","pos":["adv"],"ms":[{"def":"Melebihi yang patut.","src":"manual"}],"en":[{"def":"too much","note":"excessively","src":"enwikt"}],"pri":8}
 {"id":"ms_terlama","k":"terlama","pos":["adj"],"root":"lama","ms":[{"def":"Darjah penghabisan bagi lama","of":"lama","src":"mswikt"}],"pri":2}
 {"id":"ms_terlambat","k":"terlambat","pos":["adj"],"root":"lambat","ms":[{"def":"Lewat daripada masa yang ditetapkan.","src":"manual"}],"en":[{"def":"too late; already late; delayed (happening or arriving after the expected or proper time)","src":"enwikt"}],"syn":["terlewat"],"ex":[{"ms":"Saya sudah terlambat ke sekolah.","en":"I am already too late for school.","src":"enwikt"},{"ms":"Sudah terlambat untuk menyesal.","en":"It is too late to regret.","src":"enwikt"},{"ms":"Bantuan perubatan tiba terlambat.","en":"The medical aid arrived late.","src":"enwikt"}],"pri":27}
-{"id":"ms_terlambung-lambung","k":"terlambung-lambung","pos":["verb"],"root":"lambung","en":[{"def":"to be tossed up and down","src":"manual"}],"pri":2}
+{"id":"ms_terlambung-lambung","k":"terlambung-lambung","pos":["verb"],"root":"lambung","ms":[{"def":"Terlempar ke atas dan ke bawah.","src":"manual"}],"en":[{"def":"to be tossed up and down","src":"manual"}],"pri":2}
 {"id":"ms_terlampau","k":"terlampau","pos":["adv"],"ms":[{"def":"Terlalu.","src":"manual"}],"en":[{"def":"too, excessively","src":"manual"}],"pri":18}
 {"id":"ms_terlampaui","k":"terlampaui","pos":["verb"],"en":[{"def":"to be exceeded, be surpassed","src":"manual"}],"pri":1}
 {"id":"ms_terlanda","k":"terlanda","pos":["verb"],"ms":[{"def":"Dilanda sesuatu.","src":"manual"}],"en":[{"def":"to be hit, be struck","src":"manual"}],"pri":6}
@@ -1813,7 +1813,7 @@
 {"id":"ms_terlingkar","k":"terlingkar","pos":["verb"],"root":"lingkar","ms":[{"def":"Bergelung.","src":"manual"}],"en":[{"def":"coiled; wound","src":"enwikt"}],"pri":6}
 {"id":"ms_terlingkung","k":"terlingkung","pos":["adj"],"en":[{"def":"enclosed, surrounded","src":"manual"}],"pri":1}
 {"id":"ms_terlintang","k":"terlintang","pos":["verb"],"root":"lintang","ms":[{"def":"Terletak melintang.","src":"manual"}],"en":[{"def":"lying across","src":"enwikt"}],"pri":6}
-{"id":"ms_terlintas","k":"terlintas","pos":["verb"],"root":"lintas","en":[{"def":"to cross one's mind","src":"manual"}],"pri":2}
+{"id":"ms_terlintas","k":"terlintas","pos":["verb"],"root":"lintas","ms":[{"def":"Timbul dalam fikiran.","src":"manual"}],"en":[{"def":"to cross one's mind","src":"manual"}],"pri":2}
 {"id":"ms_terlipat","k":"terlipat","pos":["verb"],"root":"lipat","ms":[{"def":"Sudah berlipat.","src":"manual"}],"en":[{"def":"folded","src":"enwikt"}],"pri":12}
 {"id":"ms_terliur","k":"terliur","pos":["verb"],"en":[{"def":"to have one's mouth water, crave","src":"manual"}],"pri":1}
 {"id":"ms_terlompat","k":"terlompat","pos":["verb"],"root":"lompat","ms":[{"def":"Melompat secara tidak sengaja.","src":"manual"}],"en":[{"def":"incid//mom asp of lompat","of":"lompat","src":"enwikt"}],"syn":["terloncat"],"pri":4}
@@ -1947,7 +1947,7 @@
 {"id":"ms_terperinci","k":"terperinci","pos":["adj"],"ms":[{"def":"Dengan setiap butiran.","src":"manual"}],"en":[{"def":"detailed","src":"manual"}],"pri":16}
 {"id":"ms_terperosok","k":"terperosok","pos":["verb"],"ms":[{"def":"Jatuh atau masuk ke dalam sesuatu yang rendah.","src":"manual"}],"en":[{"def":"to sink into, fall into (a hole)","src":"manual"}],"pri":11}
 {"id":"ms_terpesong","k":"terpesong","pos":["verb"],"ms":[{"def":"Tersasar dari arah yang betul.","src":"manual"}],"en":[{"def":"to stray, deviate","src":"manual"}],"pri":14}
-{"id":"ms_terpikat","k":"terpikat","pos":["adj"],"root":"pikat","en":[{"def":"attracted, captivated","src":"manual"}],"pri":2}
+{"id":"ms_terpikat","k":"terpikat","pos":["adj"],"root":"pikat","ms":[{"def":"Tertarik hati.","src":"manual"}],"en":[{"def":"attracted, captivated","src":"manual"}],"pri":2}
 {"id":"ms_terpilih","k":"terpilih","pos":["adj"],"root":"pilih","ms":[{"def":"Dipilih antara yang banyak.","src":"manual"}],"en":[{"def":"chosen, selected","src":"manual"}],"pri":8}
 {"id":"ms_terpimpin","k":"terpimpin","pos":["verb"],"root":"pimpin","ms":[{"def":"Dibimbing atau diarahkan.","src":"manual"}],"en":[{"def":"guided; directed","src":"enwikt"}],"pri":18}
 {"id":"ms_terpinga","k":"terpinga","pos":["verb","adj"],"root":"pinga","ms":[{"def":"Tercengang kerana bingung.","src":"manual","pos":"adj"}],"en":[{"def":"bewildered; dumbfounded","src":"enwikt","pos":"verb"}],"pri":6}
@@ -2012,7 +2012,7 @@
 {"id":"ms_tersengal-sengal","k":"tersengal-sengal","pos":["verb"],"root":"sengal","en":[{"def":"to gasp for breath","src":"manual"}],"pri":1}
 {"id":"ms_tersengat","k":"tersengat","pos":["verb"],"root":"sengat","ms":[{"def":"Terkena sengatan.","src":"manual"}],"en":[{"def":"accidentally stung","src":"enwikt"}],"pri":6}
 {"id":"ms_tersengat-sengat","k":"tersengat-sengat","pos":["verb"],"root":"sengat","ms":[{"def":"Terasa pedih berulang kali.","src":"manual"}],"en":[{"def":"stung repeatedly; feeling sudden throbbing stings","src":"enwikt"}],"pri":6}
-{"id":"ms_tersengguk","k":"tersengguk","pos":["verb"],"en":[{"def":"to nod off","src":"manual"},{"def":"to sob","src":"manual"}],"syn":["tersengguk-sengguk"],"pri":2}
+{"id":"ms_tersengguk","k":"tersengguk","pos":["verb"],"ms":[{"def":"Terangguk kerana mengantuk.","src":"manual"},{"def":"Tersedu.","src":"manual"}],"en":[{"def":"to nod off","src":"manual"},{"def":"to sob","src":"manual"}],"syn":["tersengguk-sengguk"],"pri":2}
 {"id":"ms_tersengguk-sengguk","k":"tersengguk-sengguk","pos":["verb"],"ms":[{"def":"Terangguk-angguk kerana mengantuk.","src":"manual"},{"def":"Menangis tersedu-sedu.","src":"manual"}],"en":[{"def":"to nod off","src":"manual"},{"def":"to sob","src":"manual"}],"syn":["tersengguk"],"pri":3}
 {"id":"ms_tersengih","k":"tersengih","pos":["verb"],"ms":[{"def":"Tersenyum sehingga nampak gigi.","src":"manual"}],"en":[{"def":"to grin","note":"To smile showing the teeth","src":"enwikt"}],"pri":21}
 {"id":"ms_tersengih-sengih","k":"tersengih-sengih","pos":["verb"],"en":[{"def":"to grin","src":"manual"}],"pri":1}
@@ -2028,7 +2028,7 @@
 {"id":"ms_terserlah","k":"terserlah","pos":["adj"],"root":"serlah","ms":[{"def":"Nampak jelas.","src":"manual"}],"en":[{"def":"clear, prominent, outstanding","src":"manual"}],"pri":7}
 {"id":"ms_tersesat","k":"tersesat","pos":["adj"],"root":"sesat","en":[{"def":"lost","src":"manual"}],"pri":1}
 {"id":"ms_tersiar","k":"tersiar","pos":["verb"],"ms":[{"def":"Sudah disiarkan.","src":"manual"}],"en":[{"def":"to be broadcast, be published, spread","src":"manual"}],"pri":6}
-{"id":"ms_tersidai","k":"tersidai","pos":["adj"],"root":"sida","en":[{"def":"hung out","src":"manual"}],"pri":2}
+{"id":"ms_tersidai","k":"tersidai","pos":["adj"],"root":"sida","ms":[{"def":"Tergantung untuk dijemur.","src":"manual"}],"en":[{"def":"hung out","src":"manual"}],"pri":2}
 {"id":"ms_tersilap","k":"tersilap","pos":["verb"],"root":"silap","ms":[{"def":"Melakukan kesilapan dengan tidak sengaja.","src":"manual"}],"en":[{"def":"to make a mistake","src":"manual"}],"syn":["tersalah"],"pri":18}
 {"id":"ms_tersimbah","k":"tersimbah","pos":["verb"],"root":"simbah","ms":[{"def":"Tercurah atau basah oleh cecair.","src":"manual"}],"en":[{"def":"accidentally splashed, drenched, or poured","src":"enwikt"}],"pri":6}
 {"id":"ms_tersimpan","k":"tersimpan","pos":["adj","verb"],"root":"simpan","ms":[{"def":"Disimpan di sesuatu tempat.","src":"manual","pos":"verb"}],"en":[{"def":"kept, stored","src":"manual","pos":"adj"}],"pri":17}
@@ -2041,8 +2041,8 @@
 {"id":"ms_tersobok","k":"tersobok","pos":["verb"],"en":[{"def":"to come across, bump into","src":"manual"}],"pri":1}
 {"id":"ms_tersohor","k":"tersohor","pos":["adj"],"en":[{"def":"famous, renowned","src":"manual"}],"pri":1}
 {"id":"ms_tersondol","k":"tersondol","pos":["verb"],"root":"sondol","ms":[{"def":"Disondol secara tidak sengaja.","src":"manual"}],"en":[{"def":"accidentally butted; bumped into","src":"enwikt"}],"pri":6}
-{"id":"ms_tersorok","k":"tersorok","pos":["adj"],"root":"sorok","en":[{"def":"hidden","src":"manual"}],"pri":2}
-{"id":"ms_tersorong","k":"tersorong","pos":["verb"],"root":"sorong","en":[{"def":"to be pushed forward","src":"manual"}],"pri":2}
+{"id":"ms_tersorok","k":"tersorok","pos":["adj"],"root":"sorok","ms":[{"def":"Tersembunyi.","src":"manual"}],"en":[{"def":"hidden","src":"manual"}],"pri":2}
+{"id":"ms_tersorong","k":"tersorong","pos":["verb"],"root":"sorong","ms":[{"def":"Tertolak ke hadapan.","src":"manual"}],"en":[{"def":"to be pushed forward","src":"manual"}],"pri":2}
 {"id":"ms_tersumbat","k":"tersumbat","pos":["verb"],"root":"sumbat","ms":[{"def":"Tertutup sehingga tidak dapat dilalui.","src":"manual"}],"en":[{"def":"clogged; blocked; stuffed up","src":"enwikt"}],"syn":["menyekat","terhimpit"],"pri":19}
 {"id":"ms_tersungkur","k":"tersungkur","pos":["verb"],"ms":[{"def":"Jatuh yang mukanya terkena permukaan","src":"mswikt"}],"en":[{"def":"to fall flat on one's face","src":"manual"}],"pri":7}
 {"id":"ms_tersurat","k":"tersurat","pos":["verb"],"root":"surat","ms":[{"def":"Tertulis.","src":"manual"}],"en":[{"def":"perfective passive of menyurat; written","of":"menyurat","src":"enwikt"},{"def":"fated","src":"enwikt"}],"pri":7}
@@ -2164,7 +2164,7 @@
 {"id":"ms_testosteron","k":"testosteron","pos":["noun"],"en":[{"def":"testosterone","src":"wn"}],"pri":1}
 {"id":"ms_teta","k":"teta","pos":["noun"],"ms":[{"def":"Huruf kelapan dalam abjad Yunani.","src":"manual"}],"en":[{"def":"theta","note":"Greek letter","src":"enwikt"}],"pri":8}
 {"id":"ms_tetak","k":"tetak","pos":["verb"],"forms":["menetak","menetakkan","ditetak","tetakan","bertetak","bertetakan","ditetaki","ditetakkan","menetaki","penetakan","tertetak","tetaki","tetakkan"],"comp":["tetak-menetak"],"ms":[{"def":"Potong dengan parang atau senjata tajam.","src":"manual"}],"en":[{"def":"to chop; to slash; to hack; to notch","src":"enwikt"}],"pri":16}
-{"id":"ms_tetakan","k":"tetakan","pos":["noun"],"root":"tetak","en":[{"def":"slash, cut","src":"manual"}],"syn":["kelar"],"pri":2}
+{"id":"ms_tetakan","k":"tetakan","pos":["noun"],"root":"tetak","ms":[{"def":"Kesan atau perbuatan menetak.","src":"manual"}],"en":[{"def":"slash, cut","src":"manual"}],"syn":["kelar"],"pri":2}
 {"id":"ms_tetamu","k":"tetamu","pos":["noun"],"comp":["tetamu kehormat","tetamu tak diundang","tetamu undangan"],"ms":[{"def":"Orang yang datang berkunjung atau dijemput.","src":"manual"}],"en":[{"def":"guest; visitor (a person invited to visit someone's home, attend an event, or stay at a hotel)","src":"enwikt"}],"syn":["tamu","pengunjung","pelawat"],"ex":[{"ms":"Kami menerima ramai tetamu pada hari raya.","en":"We received many guests during Eid.","src":"enwikt"},{"ms":"Tuan rumah sedang melayan tetamu.","en":"The host is entertaining the guests.","src":"enwikt"}],"pri":34}
 {"id":"ms_tetamu_kehormat","k":"tetamu kehormat","ms":[{"def":"Tetamu yang dimuliakan.","src":"manual"}],"en":[{"def":"guest of honor","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_tetamu_tak_diundang","k":"tetamu tak diundang","ms":[{"def":"Tetamu yang datang tanpa jemputan.","src":"manual"}],"en":[{"def":"uninvited guest; gatecrasher","src":"enwikt"}],"pri":6,"pos":["noun"]}
@@ -2179,7 +2179,7 @@
 {"id":"ms_tetas","k":"tetas","pos":["verb"],"ipa":"/tətas/","forms":["menetas","menetaskan","penetasan","ditetaskan","penetas"],"ms":[{"def":"Pecah telur untuk keluar.","src":"manual"},{"def":"Buka jahitan.","src":"manual"}],"en":[{"def":"to hatch (to emerge from an egg)","tag":["intransitive"],"src":"enwikt"},{"def":"to unstitch; to rip out (the seams of a garment)","tag":["transitive","sewing"],"src":"enwikt"}],"syn":["retas"],"pri":6}
 {"id":"ms_tetegou","k":"tetegou","pos":["verb","adj"],"ms":[{"def":"Tetegur","tag":["Dumai"],"src":"mswikt","pos":"verb"},{"def":"Tertegur; kesurupan; keadaan tidak sedarkan diri akibat dimasuki atau dikuasai oleh makhluk halus atau roh jahat","tag":["Siak"],"src":"mswikt","pos":"adj"}],"ex":[{"ms":"Siannyo budak tu tetegou .","src":"mswikt","s":0},{"ms":"Budak tu tetegou lepas balik dari hutan.","src":"mswikt","s":1}],"pri":20}
 {"id":"ms_tetek","k":"tetek","pos":["noun"],"forms":["menetek","meneteki"],"ms":[{"def":"Buah dada; ketulan pada dada wanita.","tag":["kasar"],"src":"mswikt"}],"en":[{"def":"female breasts","src":"enwikt"}],"syn":["payudara","buah dada"],"pri":22}
-{"id":"ms_tetiba","k":"tetiba","pos":["adv"],"ipa":"/tətiba/","en":[{"def":"alternative form of tiba-tiba","of":"tiba-tiba","src":"enwikt"}],"pri":2}
+{"id":"ms_tetiba","k":"tetiba","pos":["adv"],"ipa":"/tətiba/","ms":[{"def":"Bentuk lain bagi \"tiba-tiba\".","src":"manual"}],"en":[{"def":"alternative form of tiba-tiba","of":"tiba-tiba","src":"enwikt"}],"pri":2}
 {"id":"ms_tetibe","k":"tetibe","pos":["adv"],"ms":[{"def":"Ejaan lain bagi tiba-tiba","tag":["bahasa basahan"],"of":"tiba-tiba","src":"mswikt"}],"pri":2}
 {"id":"ms_tetikus","k":"tetikus","pos":["noun"],"ms":[{"def":"Alat untuk menggerakkan penunjuk pada skrin komputer.","src":"manual"}],"en":[{"def":"mouse","tag":["computing"],"src":"enwikt"}],"pri":20}
 {"id":"ms_tetingkap","k":"tetingkap","pos":["noun"],"ms":[{"def":"Bahagian dinding yang dapat dibuka untuk udara dan cahaya.","src":"manual"}],"en":[{"def":"window","tag":["computing"],"src":"enwikt"}],"pri":14}
@@ -2260,7 +2260,7 @@
 {"id":"ms_tidak_menjadi","k":"tidak menjadi","pos":["phrase"],"alt":["tak menjadi"],"ms":[{"def":"Gagal atau tidak berhasil.","src":"manual"}],"en":[{"def":"(idiomatic) to fail; to not work out; to be unsuccessful","src":"enwikt"}],"syn":["gagal"],"ant":["berjaya","menjadi"],"ex":[{"ms":"Percubaan itu tidak menjadi.","en":"The attempt failed.","src":"enwikt"},{"ms":"Masakan saya tidak menjadi hari ini.","en":"My cooking did not turn out well today.","src":"enwikt"}],"pri":6}
 {"id":"ms_tidak_nampak_batang_hidung","k":"tidak nampak batang hidung","ms":[{"def":"Tidak kelihatan langsung rupa seseorang kerana tidak hadir, tidak pernah muncul.","tag":["kiasan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_tidak_nampak_muka_hidung","k":"tidak nampak muka hidung","ms":[{"def":"Tidak kelihatan langsung rupa seseorang kerana tidak hadir, tidak pernah muncul.","tag":["kiasan"],"src":"mswikt"}],"pri":6}
-{"id":"ms_tidak_organik","k":"tidak organik","pos":["adj"],"alt":["tak organik"],"en":[{"def":"alternative form of tak organik (inorganic)","of":"tak organik","src":"enwikt"}],"ex":[{"ms":"baja tidak organik","en":"inorganic fertiliser","src":"enwikt"}],"pri":2}
+{"id":"ms_tidak_organik","k":"tidak organik","pos":["adj"],"alt":["tak organik"],"ms":[{"def":"Bentuk lain bagi \"tak organik\".","src":"manual"}],"en":[{"def":"alternative form of tak organik (inorganic)","of":"tak organik","src":"enwikt"}],"ex":[{"ms":"baja tidak organik","en":"inorganic fertiliser","src":"enwikt"}],"pri":2}
 {"id":"ms_tidak_payah","k":"tidak payah","ms":[{"def":"Tidak perlu.","src":"manual"}],"en":[{"def":"no need; unnecessary","src":"enwikt"}],"pri":6,"pos":["adv"]}
 {"id":"ms_tidak_perlu","k":"tidak perlu","ms":[{"def":"Tidak dikehendaki.","src":"manual"}],"en":[{"def":"no need","src":"enwikt"}],"syn":["sia-sia"],"pri":7,"pos":["adj"]}
 {"id":"ms_tidak_pernah","k":"tidak pernah","pos":["adv"],"alt":["tak pernah"],"ms":[{"def":"Tidak berlaku atau dibuat sama sekali sebelum ini.","src":"mswikt"}],"en":[{"def":"never (at no time (in the past or present))","src":"enwikt"}],"syn":["nggak pernah"],"ex":[{"ms":"Pihak tertuduh mendakwa bahawa beliau tidak pernah menerima sebarang arahan bertulis daripada majikannya.","en":"The accused claims that he never received any written instructions from his employer.","src":"enwikt"}],"pri":14}
@@ -2552,9 +2552,9 @@
 {"id":"ms_tolak_ansur","k":"tolak ansur","pos":["noun"],"comp":["bertolak ansur"],"ms":[{"def":"Sikap mahu mengalah.","src":"manual"}],"en":[{"def":"tolerance","src":"enwikt"}],"syn":["toleransi"],"pri":7}
 {"id":"ms_tolak-menolak","k":"tolak-menolak","pos":["verb"],"root":"tolak","en":[{"def":"to push one another","src":"manual"}],"pri":1}
 {"id":"ms_toleh","k":"toleh","pos":["verb"],"ipa":"[to.leh]","forms":["menolehkan","menoleh","tertoleh-toleh","pertolehan","tolehkan"],"comp":["toleh tenggala"],"ms":[{"def":"Pusingkan muka ke belakang atau ke sisi.","src":"manual"}],"en":[{"def":"infinitive of menoleh","of":"menoleh","src":"enwikt"}],"pri":3}
-{"id":"ms_tolehkan","k":"tolehkan","pos":["verb"],"ipa":"[to.leh.kan]","root":"toleh","en":[{"def":"infinitive of menolehkan","of":"menolehkan","src":"enwikt"}],"pri":2}
+{"id":"ms_tolehkan","k":"tolehkan","pos":["verb"],"ipa":"[to.leh.kan]","root":"toleh","ms":[{"def":"Palingkan muka.","src":"manual"}],"en":[{"def":"infinitive of menolehkan","of":"menolehkan","src":"enwikt"}],"pri":2}
 {"id":"ms_toleran","k":"toleran","pos":["adj"],"en":[{"def":"tolerant","tag":["Indonesian"],"src":"manual"}],"syn":["bertoleransi"],"pri":1}
-{"id":"ms_toleransi","k":"toleransi","pos":["noun"],"en":[{"def":"tolerance","src":"manual"}],"pri":2}
+{"id":"ms_toleransi","k":"toleransi","pos":["noun"],"ms":[{"def":"Sikap menerima perbezaan orang.","src":"manual"}],"en":[{"def":"tolerance","src":"manual"}],"pri":2}
 {"id":"ms_tolok","k":"tolok","pos":["noun"],"en":[{"def":"equal, match","src":"manual"},{"def":"gauge","src":"manual"}],"pri":1}
 {"id":"ms_tolok_angin","k":"tolok angin","ms":[{"def":"Alat mengukur kelajuan angin.","src":"manual"}],"en":[{"def":"anemometer","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_tolol","k":"tolol","pos":["adj"],"ms":[{"def":"Kurang cerdik; bodoh, dungu.","src":"mswikt"}],"en":[{"def":"stupid, foolish, moronic","src":"enwikt"}],"syn":["dungu","pandir","bebal","dogol","beloh","tumpul","bodoh","ayam kampung"],"ex":[{"ms":"Guru tolol, murid pun tolol.","en":"Foolish is the teacher, foolish too is the student.","src":"enwikt"}],"pri":34}
@@ -2684,7 +2684,7 @@
 {"id":"ms_translate","k":"translate","pos":["verb"],"ms":[{"def":"Terjemah, alih bahasa","src":"mswikt"}],"pri":6}
 {"id":"ms_transliterasi","k":"transliterasi","pos":["noun"],"forms":["bertransliterasi","mentransliterasikan","pentransliterasi","pentransliterasian"],"ms":[{"def":"Penukaran tulisan daripada satu abjad kepada abjad lain mengikut bunyi.","tag":["linguistik"],"src":"manual"}],"en":[{"def":"transliteration","src":"enwikt"}],"syn":["alih aksara","alih huruf"],"pri":14}
 {"id":"ms_transmigrasi","k":"transmigrasi","pos":["noun"],"ipa":"/transmiɡrasi/","root":"migrasi","ms":[{"def":"Perpindahan penduduk dari suatu tempat ke tempat lain.","src":"mswikt"}],"en":[{"def":"transmigration","note":"Perpindahan penduduk dari suatu tempat ke tempat lain","src":"mswikt"}],"pri":6}
-{"id":"ms_transmisi","k":"transmisi","pos":["noun"],"en":[{"def":"transmission","src":"manual"}],"syn":["pemancaran"],"pri":2}
+{"id":"ms_transmisi","k":"transmisi","pos":["noun"],"ms":[{"def":"Penghantaran atau pemancaran.","src":"manual"}],"en":[{"def":"transmission","src":"manual"}],"syn":["pemancaran"],"pri":2}
 {"id":"ms_transnasional","k":"transnasional","pos":["adj"],"en":[{"def":"transnational","src":"manual"}],"pri":1}
 {"id":"ms_transparensi","k":"transparensi","pos":["noun"],"en":[{"def":"transparency (for a projector)","src":"manual"}],"pri":1}
 {"id":"ms_transpirasi","k":"transpirasi","pos":["noun"],"ms":[{"def":"Pengewapan air daripada daun.","src":"manual"}],"en":[{"def":"transpiration","note":"botany: the loss of water by evaporation in terrestrial plants","src":"enwikt"}],"pri":9}
@@ -2781,7 +2781,7 @@
 {"id":"ms_tuanku","k":"tuanku","pos":["noun","pron"],"ipa":"[tu.an.ku]","root":"tuan","comp":["daulat tuanku"],"ms":[{"def":"Kata sapaan hormat, gelaran, atau sebutan pemuliaan yang diperuntukkan bagi mempertuankan atau memuliakan raja, kerabat diraja, serta tokoh berpengaruh yang dipertuankan; tuanku, baginda, yang dipertuan","tag":["Riau"],"src":"mswikt","pos":"noun"}],"en":[{"def":"you","tag":["royal"],"src":"enwikt","pos":"pron"},{"def":"Your Highness, Your Majesty","src":"enwikt","pos":"pron"}],"ex":[{"ms":"Ampun tuanku, patik datang membawa warkah dari negeri sebelah.","src":"mswikt","s":0},{"ms":"Daulat tuanku!","en":"Long live Your Majesty!","src":"enwikt"}],"pri":39}
 {"id":"ms_tuanku_kubur","k":"tuanku kubur","ms":[{"def":"Orang yang sudah meninggal dunia.","src":"manual"}],"en":[{"def":"deceased","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_tuan-puan_sekalian","k":"tuan-puan sekalian","pos":["noun"],"ms":[{"def":"Panggilan kepada semua yang hadir.","src":"manual"}],"en":[{"def":"ladies and gentlemen","note":"phrase used to address an audience of men and women","src":"enwikt"}],"pri":8}
-{"id":"ms_tuan_punya","k":"tuan punya","pos":["noun"],"en":[{"def":"owner","src":"manual"}],"syn":["empunya","pemilik"],"pri":2}
+{"id":"ms_tuan_punya","k":"tuan punya","pos":["noun"],"ms":[{"def":"Pemilik.","src":"manual"}],"en":[{"def":"owner","src":"manual"}],"syn":["empunya","pemilik"],"pri":2}
 {"id":"ms_tuan_rumah","k":"tuan rumah","pos":["noun"],"ms":[{"def":"Pemilik rumah atau pihak yang menjemput.","src":"manual"}],"en":[{"def":"house owner","src":"enwikt"},{"def":"host","src":"enwikt"}],"syn":["hos"],"ex":[{"ms":"Tuan rumah Piala Dunia Fifa 2030 ialah Arab Saudi.","en":"The host for the 2030 Fifa World Cup will be Saudi Arabia.","src":"enwikt"}],"pri":10}
 {"id":"ms_tuan_tanah","k":"tuan tanah","pos":["noun"],"ms":[{"def":"Empunya atau pemilik sebidang tanah persendirian dan bangunannya.","src":"mswikt"},{"def":"Orang pertama yang membuat hantaran dalam suatu forum atau laman perbincangan.","tag":["Internet"],"src":"mswikt"}],"en":[{"def":"landlord (a person who collects rent money from residents)","src":"enwikt"}],"syn":["TT"],"pri":13}
 {"id":"ms_tuan-tuan","k":"tuan-tuan","pos":["noun"],"root":"tuan","ms":[{"def":"Panggilan hormat bagi beberapa orang lelaki.","src":"manual"}],"en":[{"def":"gentlemen","src":"manual"}],"pri":13}
@@ -2869,7 +2869,7 @@
 {"id":"ms_tukang_karut","k":"tukang karut","pos":["noun"],"ipa":"/tukaŋ karut/","ms":[{"def":"Penyanyi dikir barat yang mencipta pantun secara spontan.","src":"manual"}],"en":[{"def":"the most important person in a dikir barat performance who improvises and sings pantuns on the spot during the performance","src":"enwikt"}],"pri":6}
 {"id":"ms_tukang_kasut","k":"tukang kasut","pos":["noun"],"en":[{"def":"shoemaker, cobbler","src":"manual"}],"pri":1}
 {"id":"ms_tukang_kayu","k":"tukang kayu","pos":["noun"],"ms":[{"def":"Orang yang mengolah kayu menjadi barangan dan alat seperti perabot.","src":"mswikt"}],"en":[{"def":"carpenter","src":"enwikt"}],"pri":15}
-{"id":"ms_tukang_kebun","k":"tukang kebun","pos":["noun"],"en":[{"def":"gardener","src":"manual"}],"pri":2}
+{"id":"ms_tukang_kebun","k":"tukang kebun","pos":["noun"],"ms":[{"def":"Orang yang menjaga kebun.","src":"manual"}],"en":[{"def":"gardener","src":"manual"}],"pri":2}
 {"id":"ms_tukang_masak","k":"tukang masak","pos":["noun"],"ms":[{"def":"Orang yang kerjanya memasak.","src":"manual"}],"en":[{"def":"cook","note":"person who prepares food","src":"enwikt"}],"pri":9}
 {"id":"ms_tukang_menara","k":"tukang menara","pos":["noun"],"ms":[{"def":"Orang yang membaiki menara atau cerobong tinggi.","src":"manual"}],"en":[{"def":"steeplejack","src":"enwikt"}],"pri":8}
 {"id":"ms_tukang_nyanyi","k":"tukang nyanyi","pos":["noun"],"ms":[{"def":"Penyanyi.","src":"manual"}],"en":[{"def":"singer","note":"person who sings (male or generic term)","src":"enwikt"}],"pri":8}
@@ -2888,7 +2888,7 @@
 {"id":"ms_tukaran","k":"tukaran","pos":["noun"],"root":"tukar","ms":[{"def":"Sesuatu yang ditukarkan, pengganti","src":"mswikt"}],"pri":12}
 {"id":"ms_tukar_barang","k":"tukar barang","pos":["noun"],"en":[{"def":"barter","src":"manual"}],"pri":1}
 {"id":"ms_tukar_langkah","k":"tukar langkah","pos":["noun"],"ms":[{"def":"Perintah kawad supaya langkah ditukar.","src":"manual"}],"en":[{"def":"change step","src":"enwikt"}],"pri":6}
-{"id":"ms_tukar-menukar","k":"tukar-menukar","pos":["noun","verb"],"root":"tukar","en":[{"def":"exchange","src":"manual","pos":"noun"},{"def":"to exchange with one another","src":"manual","pos":"verb"}],"pri":2}
+{"id":"ms_tukar-menukar","k":"tukar-menukar","pos":["noun","verb"],"root":"tukar","ms":[{"def":"Hal saling menukar.","src":"manual","pos":"noun"},{"def":"Saling menukar.","src":"manual","pos":"verb"}],"en":[{"def":"exchange","src":"manual","pos":"noun"},{"def":"to exchange with one another","src":"manual","pos":"verb"}],"pri":2}
 {"id":"ms_tukik","k":"tukik","pos":["noun"],"en":[{"def":"baby turtle, hatchling","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_tukil","k":"tukil","pos":["noun"],"ipa":"/tukil/","forms":["menukilkan"],"ms":[{"def":"Tabung buluh untuk mengisi air.","src":"manual"}],"en":[{"def":"bamboo vessel","src":"enwikt"}],"ex":[{"ms":"tebuan dalam tukil","en":"making a terrible buzz, fig. for the devil of a fuss","src":"enwikt"}],"pri":18}
 {"id":"ms_tukul","k":"tukul","pos":["noun"],"forms":["penukul","menukul"],"ms":[{"def":"Alat berkepala besi untuk mengetuk paku.","src":"manual"}],"en":[{"def":"hammer","src":"enwikt"}],"syn":["martil"],"pri":19}
@@ -3050,7 +3050,7 @@
 {"id":"ms_Tunis","k":"Tunis","pos":["name"],"ms":[{"def":"Ibu negara Tunisia.","src":"manual"}],"en":[{"def":"Tunis","note":"capital of Tunisia","src":"enwikt"}],"pri":5}
 {"id":"ms_Tunisia","k":"Tunisia","pos":["name"],"ms":[{"def":"Sebuah negara di utara Afrika.","src":"mswikt"}],"en":[{"def":"Tunisia","note":"Republic of Tunisia","src":"enwikt"}],"pri":10}
 {"id":"ms_tunjang","k":"tunjang","pos":["noun"],"ms":[{"def":"Akar utama pokok.","src":"manual"},{"def":"Sokongan utama.","src":"manual"}],"en":[{"def":"prop root","src":"manual"},{"def":"pillar, support","src":"manual"}],"pri":14}
-{"id":"ms_tunjangan","k":"tunjangan","pos":["noun"],"en":[{"def":"allowance, support payment","src":"manual"}],"pri":2}
+{"id":"ms_tunjangan","k":"tunjangan","pos":["noun"],"ms":[{"def":"Wang bantuan atau elaun.","src":"manual"}],"en":[{"def":"allowance, support payment","src":"manual"}],"pri":2}
 {"id":"ms_tunjok","k":"tunjok","pos":["verb","noun"],"ms":[{"def":"Ejaan usang bagi tunjuk","tag":["ejaan 1924–1972"],"of":"tunjuk","src":"mswikt","pos":"verb"},{"def":"Telunjuk","tag":["Deli"],"src":"mswikt","pos":"noun"}],"pri":2}
 {"id":"ms_tunjuk","k":"tunjuk","pos":["verb"],"ipa":"/tund͡ʒuk/","forms":["menunjukkan","penunjuk","pertunjukan","menunjuk","petunjuk","telunjuk","menunjuk-nunjuk","ditunjukkan","tertunjuk","bertunjukkan","menunjuki"],"comp":["tunjuk perasaan","tunjuk belang","tunjuk ajar"],"ms":[{"def":"Menghalakan jari ke suatu untuk mengarahkan perhatian terhadap objek.","src":"mswikt"},{"def":"Membawakan perhatian seseorang terhadap suatu perkara.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"to point; to indicate (to direct attention towards something, especially by extending a finger or pointer)","src":"enwikt"},{"def":"to show; to display; to demonstrate","src":"enwikt"}],"syn":["tuju","isyarat","tayang","pamer","papar"],"ex":[{"ms":"Jangan tunjuk ke arah orang itu.","en":"Do not point at that person.","src":"enwikt"},{"ms":"Tolong tunjuk jalan ke stesen bas.","en":"Please show (point) the way to the bus station.","src":"enwikt"},{"ms":"Dia mahu tunjuk bakat melukisnya.","en":"He wants to show his painting talent.","src":"enwikt"}],"pri":49}
 {"id":"ms_tunjuk_ajar","k":"tunjuk ajar","ms":[{"def":"Bimbingan.","src":"manual"}],"en":[{"def":"guidance; advice; instruction","src":"enwikt"}],"pri":6,"pos":["noun"]}

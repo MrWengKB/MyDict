@@ -16,7 +16,7 @@
 {"id":"ms_Babezo","k":"Babezo","pos":["adj"],"ms":[{"def":"Berbeda","tag":["Pekanbaru"],"src":"mswikt"}],"pri":1}
 {"id":"ms_babi","k":"babi","pos":["noun","intj"],"forms":["kebabian","babi-babi","membabi"],"comp":["babi hutan","babi buta","babi duyung","babi rusa","babi tanah","babi alu","babi balar","babi bodoh","babi janggut","babi laut","babi nangoi","babi rantai","babi tunggal"],"alt":["vavi"],"ms":[{"def":"Sejenis haiwan mamalia daripada genus Sus yang berbadan gemuk, berkaki pendek, dan bermuncung.","src":"mswikt","pos":"noun"},{"def":"Suatu makian yang digunakan kerana marah atau benci.","tag":["kasar"],"src":"mswikt","pos":"intj"}],"en":[{"def":"pig (mammal of genus Sus)","src":"enwikt","pos":"noun"},{"def":"contemptible person","tag":["pejorative","offensive"],"src":"enwikt","pos":"noun"}],"syn":["kendik","kerbau pendek","khinzir","kambing batu"],"pri":39}
 {"id":"ms_babi_air","k":"babi air","pos":["noun"],"ms":[{"def":"Kapibara.","src":"manual"}],"en":[{"def":"capybara","note":"Hydrochoerus","src":"enwikt"}],"pri":8}
-{"id":"ms_babi-babi","k":"babi-babi","pos":["noun"],"ipa":"/babi babi/","root":"babi","en":[{"def":"plural of babi","of":"babi","src":"enwikt"}],"pri":2}
+{"id":"ms_babi-babi","k":"babi-babi","pos":["noun"],"ipa":"/babi babi/","root":"babi","ms":[{"def":"Kata jamak bagi \"babi\".","src":"manual"}],"en":[{"def":"plural of babi","of":"babi","src":"enwikt"}],"pri":2}
 {"id":"ms_babi_buta","k":"babi buta","pos":["verb"],"ms":[{"def":"Melakukan sesuatu dengan terburu-buru.","src":"mswikt"}],"en":[{"def":"to act blindly","tag":["idiomatic"],"src":"enwikt"}],"syn":["buta tuli"],"pri":12}
 {"id":"ms_babi_duyung","k":"babi duyung","pos":["noun"],"ms":[{"def":"Mamalia laut yang makan rumput laut.","src":"manual"}],"en":[{"def":"synonym of duyung","src":"enwikt","of":"duyung"}],"pri":8}
 {"id":"ms_babi_hutan","k":"babi hutan","pos":["noun"],"ipa":"/babi hutan/","ms":[{"def":"Sejenis babi liar dengan nama saitifik Sus scrofa.","src":"mswikt"}],"en":[{"def":"wild boar (Sus scrofa)","src":"enwikt"}],"syn":["celeng"],"pri":16}
@@ -412,7 +412,7 @@
 {"id":"ms_bait","k":"bait","pos":["noun"],"ms":[{"def":"Rangkap puisi.","src":"manual"},{"def":"Rumah.","src":"manual"}],"en":[{"def":"house (abode)","src":"enwikt"},{"def":"home (house or structure in which someone lives)","src":"enwikt"},{"def":"couplet (a pair of lines in poetry)","tag":["literature"],"src":"enwikt"},{"def":"byte","src":"enwikt"}],"pri":11}
 {"id":"ms_Baitul_Laham","k":"Baitul Laham","pos":["name"],"ms":[{"def":"Bandar di Palestin tempat Nabi Isa dilahirkan.","src":"manual"}],"en":[{"def":"Bethlehem","note":"city","src":"enwikt"}],"pri":5}
 {"id":"ms_Baitullaham","k":"Baitullaham","pos":["name"],"ms":[{"def":"Bandar di Palestin tempat Nabi Isa dilahirkan.","src":"manual"}],"en":[{"def":"Bethlehem","note":"city","src":"enwikt"}],"pri":5}
-{"id":"ms_Baitulmaqdis","k":"Baitulmaqdis","pos":["name"],"en":[{"def":"alternative form of Baitulmuqaddis","of":"Baitulmuqaddis","src":"enwikt"}],"pri":2}
+{"id":"ms_Baitulmaqdis","k":"Baitulmaqdis","pos":["name"],"ms":[{"def":"Kota suci yang juga disebut Jerusalem.","src":"manual"}],"en":[{"def":"alternative form of Baitulmuqaddis","of":"Baitulmuqaddis","src":"enwikt"}],"pri":2}
 {"id":"ms_Baitulmuqaddis","k":"Baitulmuqaddis","pos":["name"],"alt":["Baitulmaqdis"],"ms":[{"def":"Suatu kota berdekatan Laut Mediterranean yang dianggap suci oleh agama Islam, Kristian dan Yahudi.","src":"mswikt"}],"en":[{"def":"Jerusalem, the claimed (and de-facto) capital city of c and Israel; in Palestine>>","src":"enwikt"}],"syn":["Yerusalem"],"pri":14}
 {"id":"ms_baj","k":"baj","pos":["noun"],"en":[{"def":"barge","src":"manual"}],"pri":1}
 {"id":"ms_baja","k":"baja","pos":["noun","pron"],"ipa":"/bad͡ʒa/","forms":["pembajaan","membaja","membajai"],"ms":[{"def":"Suatu bahan yang ditabur ke tanah untuk menggalakkan pertumbuhan tumbuhan dalam pertanian.","tag":["pertanian"],"src":"mswikt","pos":"noun"},{"def":"Besi yang diproses menjadi bahan yang lebih kuat; keluli.","src":"mswikt","pos":"noun"},{"def":"Esok","src":"mswikt","pos":"pron"}],"en":[{"def":"fertilizer, manure","src":"enwikt","pos":"noun"}],"syn":["keluli","waja","gemuk","pupuk"],"pri":42}
@@ -529,11 +529,11 @@
 {"id":"ms_balkoni","k":"balkoni","pos":["noun"],"ms":[{"def":"Bahagian luar tingkat atas bangunan yang berpagar.","src":"manual"}],"en":[{"def":"balcony","src":"enwikt"},{"def":"an accessible structure extending from a building, especially outside a window","tag":["architecture"],"src":"enwikt"},{"def":"an accessible structure overlooking a stage or the like","src":"enwikt"}],"syn":["langkan","beranda"],"pri":9}
 {"id":"ms_bal_lampu","k":"bal lampu","pos":["noun"],"en":[{"def":"bulb, lightbulb, electric-light bulb","src":"wn"}],"pri":1}
 {"id":"ms_baloi","k":"baloi","pos":["noun","adj"],"forms":["berbaloi"],"ms":[{"def":"Setimpal dengan usaha atau harga.","src":"manual","pos":"adj"}],"en":[{"def":"worth","src":"enwikt","pos":"noun"}],"pri":6}
-{"id":"ms_balok","k":"balok","pos":["noun"],"en":[{"def":"beam, log","tag":["Indonesian"],"src":"manual"},{"def":"cuboid","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_balok","k":"balok","pos":["noun"],"ms":[{"def":"Batang kayu yang besar.","src":"manual"},{"def":"Bentuk kuboid.","src":"manual"}],"en":[{"def":"beam, log","tag":["Indonesian"],"src":"manual"},{"def":"cuboid","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_balon","k":"balon","pos":["noun"],"en":[{"def":"balloon","src":"wn","tag":["Indonesian"]}],"syn":["belon","gelembung"],"pri":1}
 {"id":"ms_balsam","k":"balsam","pos":["noun"],"ms":[{"def":"Minyak pekat yang harum untuk ubat sapu.","src":"manual"}],"en":[{"def":"balsam","note":"soothing ointment","src":"enwikt"}],"syn":["salap","param"],"pri":8}
 {"id":"ms_balu","k":"balu","pos":["noun"],"ipa":"/balu/","ms":[{"def":"Seorang isteri yang kehilangan suami akibat kematian.","src":"mswikt"},{"def":"Bunyi yang terbit daripada kejadian petir.","src":"mswikt"}],"en":[{"def":"widow","src":"enwikt"},{"def":"thunder; the sound heard right after lightning strikes","src":"enwikt"}],"syn":["janda","guruh","randa"],"pri":15}
-{"id":"ms_baluarti","k":"baluarti","pos":["noun"],"en":[{"def":"palace wall, rampart","src":"manual"}],"pri":2}
+{"id":"ms_baluarti","k":"baluarti","pos":["noun"],"ms":[{"def":"Tembok istana.","src":"manual"}],"en":[{"def":"palace wall, rampart","src":"manual"}],"pri":2}
 {"id":"ms_baluk","k":"baluk","pos":["noun"],"en":[{"def":"small sailing boat","src":"manual"}],"pri":1}
 {"id":"ms_balun","k":"balun","pos":["verb"],"ms":[{"def":"Hentam, hayun","src":"mswikt"}],"ex":[{"ms":"Ini pun main balun aje, janji cukup syarat","src":"mswikt","s":0}],"pri":20}
 {"id":"ms_balung","k":"balung","pos":["noun"],"alt":["balong"],"ms":[{"def":"Jambul merah pada kepala ayam.","src":"manual"}],"en":[{"def":"cockscomb (fleshy red crest of a rooster)","src":"enwikt"}],"pri":10}
@@ -613,7 +613,7 @@
 {"id":"ms_Bangladesh","k":"Bangladesh","pos":["name"],"ms":[{"def":"Sebuah negara di Asia Selatan.","src":"mswikt"}],"en":[{"def":"Bangladesh","note":"country","src":"enwikt"}],"pri":14}
 {"id":"ms_banglo","k":"banglo","pos":["noun"],"ms":[{"def":"Rumah besar yang berdiri sendiri dengan halamannya.","src":"manual"}],"en":[{"def":"bungalow","note":"single-storey house","src":"enwikt"}],"pri":14}
 {"id":"ms_bangor","k":"bangor","pos":["adj"],"ms":[{"def":"Nakal","tag":["Deli","Jakarta"],"src":"mswikt"}],"pri":2}
-{"id":"ms_bangpak","k":"bangpak","pos":["adj"],"en":[{"def":"ugly","src":"wn"},{"def":"wicked","src":"wn"}],"pri":2}
+{"id":"ms_bangpak","k":"bangpak","pos":["adj"],"ms":[{"def":"Buruk atau jahat.","src":"manual"}],"en":[{"def":"ugly","src":"wn"},{"def":"wicked","src":"wn"}],"pri":2}
 {"id":"ms_bangsa","k":"bangsa","pos":["noun"],"forms":["kebangsaan","bangsawan","berbangsa","sebangsa","bangsakan","berkebangsaan"],"comp":["antarabangsa","ilmu bangsa"],"ms":[{"def":"Kumpulan besar manusia yang mempunyai asal, bahasa, budaya atau sejarah yang sama.","src":"manual"}],"en":[{"def":"a nation; a group of society that is huge and has a shared civilization, custom, art, language, history, tradition, and identity, and also inhabits an area with clear borders","src":"enwikt"},{"def":"a race","src":"enwikt"},{"def":"a large group of people distinguished from others on the basis of common physical characteristics, such as skin colour or hair type","src":"enwikt"},{"def":"a large group of people distinguished from others on the basis of a common heritage; an ethnicity or ethnic group","tag":["uncommon"],"src":"enwikt"},{"def":"a type or kind","src":"enwikt"},{"def":"a gender or sex","src":"enwikt"},{"def":"High status or prestige","src":"enwikt"}],"syn":["ras","kaum","kelompok etnik","puak","suku","macam","jenis","jantina","jenis kelamin","seks","gender"],"ex":[{"ms":"bangsa Norway","en":"nation of Norway","src":"enwikt"},{"ms":"Pertubuhan Bangsa-Bangsa Bersatu","en":"United Nations","src":"enwikt"},{"ms":"bangsa Melayu","en":"Malay race","src":"enwikt"},{"ms":"bangsa Minangkabau","en":"Minangkabau ethnicity","src":"enwikt"},{"ms":"Sesuatu bahasa kehilangan bangsanya hanya apabila tiada lagi penuturnya.","en":"A language loses its prestige only when it does not have any speakers anymore.","src":"enwikt"}],"pri":48}
 {"id":"ms_bangsa_han","k":"bangsa han","pos":["noun"],"ms":[{"def":"Kumpulan etnik terbesar di China.","src":"manual"}],"en":[{"def":"Han Chinese","note":"the largest ethnic group native to China","src":"enwikt"}],"pri":8}
 {"id":"ms_bangsai","k":"bangsai","pos":["adj"],"en":[{"def":"bad, spoilt, spoiled","src":"wn"}],"syn":["reput"],"pri":1}
@@ -647,7 +647,7 @@
 {"id":"ms_banjir_termenung","k":"banjir termenung","pos":["noun"],"ms":[{"def":"Sejenis banjir yang lambat surut atau hilang airnya.","src":"mswikt"}],"pri":6}
 {"id":"ms_banjo","k":"banjo","pos":["noun"],"ms":[{"def":"Alat muzik bertali yang badannya seperti gendang.","src":"manual"}],"en":[{"def":"banjo","tag":["musical instruments"],"src":"enwikt"}],"pri":8}
 {"id":"ms_bank","k":"bank","pos":["noun"],"forms":["bankrap","perbankan","pembankan"],"comp":["bank negara","bank perdagangan","bank pusat","bank darah","bank data","bank luar pesisir","bank pelaburan","bank pembangunan","bank pertanian","bank simpanan","Bank Harimau","Bank Sotong","bank Islam","bank eksport-import","bank jurubank","bank kerajaan","bank konsortium","bank koperasi","bank mata","bank saudagar"],"ms":[{"def":"Sebuah syarikat, institusi atau pemilikan persendirian yang memberikan kemudahan untuk menyimpan wang dan barang-barang berharga. Bank menjalankan urus niaga berasaskan wang, di mana bank memberikan faedah kepada pendeposit, selain itu bank juga memberikan kemudahan peminjaman wang kepada orang perseorangan atau syarikat lalu mengenakan faedah ke atas peminjaman tersebut.","src":"mswikt"}],"en":[{"def":"a bank","src":"enwikt"},{"def":"an institution that offers various financial services","src":"enwikt"},{"def":"a stock or reserve of something for use when it is needed","src":"enwikt"}],"ex":[{"ms":"bank asing","en":"foreign bank","src":"enwikt"},{"ms":"bank tempatan","en":"local bank","src":"enwikt"},{"ms":"bank antarabangsa","en":"international bank","src":"enwikt"},{"ms":"bank darah","en":"blood bank","src":"enwikt"}],"pri":45}
-{"id":"ms_bankbiljet","k":"bankbiljet","pos":["noun"],"en":[{"def":"banknote","tag":["Indonesia","obsolete","archaic"],"src":"enwikt"}],"pri":2}
+{"id":"ms_bankbiljet","k":"bankbiljet","pos":["noun"],"ms":[{"def":"Wang kertas.","src":"manual"}],"en":[{"def":"banknote","tag":["Indonesia","obsolete","archaic"],"src":"enwikt"}],"pri":2}
 {"id":"ms_bank_darah","k":"bank darah","ms":[{"def":"Tempat menyimpan darah derma.","src":"manual"}],"en":[{"def":"blood bank","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bank_data","k":"bank data","ms":[{"def":"Simpanan data yang besar.","src":"manual"}],"en":[{"def":"databank","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Bank_Dunia","k":"Bank Dunia","pos":["noun"],"en":[{"def":"World Bank","src":"manual"}],"pri":0}
@@ -768,7 +768,7 @@
 {"id":"ms_barat_barat_laut","k":"barat barat laut","pos":["noun"],"ms":[{"def":"Arah antara barat dengan barat laut.","src":"manual"}],"en":[{"def":"west-northwest","note":"compass point","src":"enwikt"}],"pri":8}
 {"id":"ms_barat_daya","k":"barat daya","pos":["noun"],"ms":[{"def":"Arah antara barat dengan selatan.","src":"manual"}],"en":[{"def":"southwest","src":"enwikt"}],"syn":["barat semata selatan","selatan barat"],"pri":9}
 {"id":"ms_barat_laut","k":"barat laut","pos":["noun"],"ms":[{"def":"Arah antara barat dengan utara.","src":"manual"}],"en":[{"def":"northwest","note":"compass point","src":"enwikt"}],"pri":9}
-{"id":"ms_barat_semata_selatan","k":"barat semata selatan","pos":["noun"],"en":[{"def":"obsolete form of barat daya (southwest)","of":"barat daya","src":"enwikt"}],"pri":2}
+{"id":"ms_barat_semata_selatan","k":"barat semata selatan","pos":["noun"],"ms":[{"def":"Bentuk lama bagi \"barat daya\".","src":"manual"}],"en":[{"def":"obsolete form of barat daya (southwest)","of":"barat daya","src":"enwikt"}],"pri":2}
 {"id":"ms_Barat_Tengah_Amerika_Syarikat","k":"Barat Tengah Amerika Syarikat","pos":["noun"],"en":[{"def":"Midwest, middle west, midwestern United States","src":"wn"}],"pri":0}
 {"id":"ms_Barbados","k":"Barbados","pos":["name","noun","adj"],"ms":[{"def":"Sebuah negara di Karibia.","src":"mswikt","pos":"name"}],"en":[{"def":"Barbados","src":"enwikt","pos":"name"},{"def":"Barbadian","src":"enwikt","pos":"noun"}],"pri":8}
 {"id":"ms_barbar","k":"barbar","pos":["adj","noun"],"en":[{"def":"barbaric","src":"manual","pos":"adj"},{"def":"barbarian","src":"manual","pos":"noun"}],"pri":1}
@@ -794,7 +794,7 @@
 {"id":"ms_baris_di_bawah","k":"baris di bawah","pos":["noun"],"ms":[{"def":"Tanda bunyi \"i\" dalam tulisan Arab.","src":"manual"}],"en":[{"def":"kasra","note":"in the Arabic script, the vowel point for \"i\" (kasra)","src":"enwikt"}],"pri":8}
 {"id":"ms_baris_di_hadapan","k":"baris di hadapan","pos":["noun"],"ms":[{"def":"Tanda bunyi \"u\" dalam tulisan Arab.","src":"manual"}],"en":[{"def":"damma","note":"an Arabic diacritic denoting the vowel point \"u\" (ḍamma)","src":"enwikt"}],"pri":8}
 {"id":"ms_baris_mati","k":"baris mati","pos":["noun"],"ms":[{"def":"Tanda huruf tidak bervokal dalam tulisan Arab.","src":"manual"}],"en":[{"def":"sukun","note":"Diacritic used to mark the absence of a vowel","src":"enwikt"}],"pri":8}
-{"id":"ms_bariton","k":"bariton","pos":["noun"],"en":[{"def":"baritone, barytone","src":"wn"},{"def":"baritone voice","src":"wn"}],"pri":2}
+{"id":"ms_bariton","k":"bariton","pos":["noun"],"ms":[{"def":"Suara lelaki antara tenor dengan bas.","src":"manual"}],"en":[{"def":"baritone, barytone","src":"wn"},{"def":"baritone voice","src":"wn"}],"pri":2}
 {"id":"ms_barium","k":"barium","pos":["noun"],"ipa":"[bariom]","ms":[{"def":"Unsur logam, lambangnya Ba.","src":"manual"}],"en":[{"def":"barium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_barli","k":"barli","pos":["noun"],"ms":[{"def":"Sejenis tumbuhan bijirin pertanian, Hordeum vulgare.","src":"mswikt"}],"en":[{"def":"barley","note":"Hordeum vulgare or its grains","src":"enwikt"}],"pri":21}
 {"id":"ms_barok","k":"barok","pos":["noun"],"en":[{"def":"baroque, baroqueness","src":"wn"}],"pri":1}
@@ -807,7 +807,7 @@
 {"id":"ms_barua","k":"barua","pos":["noun"],"ipa":"[baru(w)a]","ms":[{"def":"Orang tengah dalam pelacuran; juga kata makian yang kasar.","src":"manual"}],"en":[{"def":"a pimp; someone who seeks prostitutes for customers","src":"enwikt"},{"def":"a person hired to perform vice or crimes","src":"enwikt"},{"def":"a bastard","tag":["vulgar","derogatory"],"src":"enwikt"}],"syn":["alku","jaruman","pinang muda"],"pri":20}
 {"id":"ms_baru-baru_ini","k":"baru-baru ini","pos":["adv"],"ms":[{"def":"Tidak lama dahulu.","src":"manual"}],"en":[{"def":"recently","note":"in the recent past","src":"enwikt"}],"pri":9}
 {"id":"ms_baruh","k":"baruh","pos":["noun"],"forms":["membaruh"],"ms":[{"def":"Tanah rendah dekat sungai atau laut.","src":"manual"}],"en":[{"def":"low-lying land; flatland (especially an area near a river or sea, often used for cultivating paddy)","src":"enwikt"},{"def":"downstream; the lower part of a river or region","src":"enwikt"}],"syn":["pamah","lembah","hilir","bawah"],"ant":["hulu","darat"],"ex":[{"ms":"Petani menanam padi di tanah baruh.","en":"Farmers plant paddy on the flatland.","src":"enwikt"},{"ms":"Kawasan baruh itu sering ditenggelami air.","en":"That low-lying area is often flooded.","src":"enwikt"},{"ms":"Rumahnya terletak di baruh kampung.","en":"His house is located in the lower part of the village.","src":"enwikt"}],"pri":27}
-{"id":"ms_barung","k":"barung","pos":["noun"],"en":[{"def":"booth, stall, shanty, a temporary makeshift residence for traders","tag":["obsolete"],"src":"enwikt"}],"pri":2}
+{"id":"ms_barung","k":"barung","pos":["noun"],"ms":[{"def":"Pondok kecil untuk berjualan.","src":"manual"}],"en":[{"def":"booth, stall, shanty, a temporary makeshift residence for traders","tag":["obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_barut","k":"barut","pos":["noun"],"ms":[{"def":"Kain pembalut perut atau luka.","src":"manual"}],"en":[{"def":"bandage","note":"medical binding made with strip of gauze or similar","src":"enwikt"}],"pri":14}
 {"id":"ms_bas","k":"bas","pos":["noun"],"ipa":"/bas/","ms":[{"def":"Kenderaan besar yang membawa ramai penumpang.","src":"manual"}],"en":[{"def":"bus","src":"enwikt"}],"syn":["koc"],"pri":41}
 {"id":"ms_basa","k":"basa","pos":["noun"],"ms":[{"def":"Bahasa atau sopan santun.","src":"manual"}],"en":[{"def":"manner, etiquette","tag":["uncommon"],"src":"enwikt"}],"syn":["bahasa","adab"],"pri":7}
@@ -837,7 +837,7 @@
 {"id":"ms_basilisk","k":"basilisk","pos":["noun"],"ms":[{"def":"Ular ajaib dalam cerita dongeng.","src":"manual"}],"en":[{"def":"basilisk","note":"snake-like dragon type","src":"enwikt"}],"pri":8}
 {"id":"ms_basilus","k":"basilus","pos":["noun"],"en":[{"def":"bacillus","src":"manual"}],"syn":["basil"],"pri":1}
 {"id":"ms_basketbol","k":"basketbol","pos":["noun"],"ms":[{"def":"Bola keranjang.","src":"manual"}],"en":[{"def":"basketball","src":"enwikt"}],"syn":["bola keranjang","basket"],"pri":6}
-{"id":"ms_baskom","k":"baskom","pos":["noun"],"en":[{"def":"basin","tag":["Indonesian"],"src":"wn"}],"syn":["besen"],"pri":2}
+{"id":"ms_baskom","k":"baskom","pos":["noun"],"ms":[{"def":"Besen.","src":"manual"}],"en":[{"def":"basin","tag":["Indonesian"],"src":"wn"}],"syn":["besen"],"pri":2}
 {"id":"ms_bas_mini","k":"bas mini","pos":["noun"],"ms":[{"def":"Bas kecil.","src":"manual"}],"en":[{"def":"minibus","note":"a small bus","src":"enwikt"}],"pri":8}
 {"id":"ms_baso","k":"baso","pos":["adj"],"ms":[{"def":"Bahasa, percakapan, atau adat sopan santun ketika berbicara","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_bas_persiaran","k":"bas persiaran","pos":["noun"],"en":[{"def":"tour bus, coach","src":"manual"}],"syn":["koc"],"pri":1}
@@ -862,7 +862,7 @@
 {"id":"ms_batas","k":"batas","pos":["noun"],"forms":["batasan","terbatas","perbatasan","membatasi","berbatas","pembatas","membataskan","pembatasan","berbatasan","keterbatasan","membatas"],"comp":["batas waktu","garis batas","luar batas","tanpa batas"],"ms":[{"def":"Had yang tidak patut dilampaui.","src":"manual"},{"def":"Tanah yang ditinggikan antara petak sawah atau untuk ditanami sayur.","src":"manual"}],"en":[{"def":"limit: a restriction; a bound beyond which one may not go","src":"enwikt"},{"def":"bund; dyke; ridge (a raised bank of earth, especially in a paddy field or garden)","src":"enwikt"}],"syn":["had","permatang"],"ex":[{"ms":"Petani itu berjalan di atas batas sawah.","en":"The farmer walked on the paddy field bund.","src":"enwikt"},{"ms":"Ayah menanam sayur di atas batas.","en":"Father planted vegetables on the ridge.","src":"enwikt"}],"pri":42}
 {"id":"ms_batasan","k":"batasan","pos":["noun"],"root":"batas","ms":[{"def":"Garisan yang menandakan hujung suatu kawasan; sempadan.","src":"mswikt"},{"def":"Titik akhir dalam mana suatu perkara atau perbuatan dianggap diterima.","src":"mswikt"},{"def":"Sebarang perkara yang menghalang seseorang untuk melakukan sesuatu.","src":"mswikt"}],"en":[{"def":"limitation","src":"enwikt"}],"syn":["limitasi"],"pri":32}
 {"id":"ms_batas_waktu","k":"batas waktu","ms":[{"def":"Tempoh terakhir untuk sesuatu.","src":"manual"}],"en":[{"def":"time limit; deadline","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_baterai","k":"baterai","pos":["noun"],"ipa":"[batəˈrai̯]","en":[{"def":"battery: a device used to power electric devices","tag":["Riau"],"src":"enwikt"}],"syn":["bateri"],"pri":2}
+{"id":"ms_baterai","k":"baterai","pos":["noun"],"ipa":"[batəˈrai̯]","ms":[{"def":"Bateri.","src":"manual"}],"en":[{"def":"battery: a device used to power electric devices","tag":["Riau"],"src":"enwikt"}],"syn":["bateri"],"pri":2}
 {"id":"ms_bateri","k":"bateri","pos":["noun"],"forms":["berbateri"],"comp":["bateri kering"],"alt":["baterai"],"ms":[{"def":"Alat yang dapat mengumpulkan serta membekalkan tenaga elektrik melalui tindak balas kimia.","tag":["elektronik"],"src":"mswikt"},{"def":"Sekumpulan unit tentera yang dilengkapi dengan meriam.","tag":["ketenteraan"],"src":"mswikt"}],"en":[{"def":"battery","src":"enwikt"},{"def":"device producing electricity","src":"enwikt"},{"def":"army unit equipped with artilleries","tag":["military"],"src":"enwikt"}],"syn":["aki"],"pri":35}
 {"id":"ms_bateri_kering","k":"bateri kering","pos":["noun"],"en":[{"def":"dry cell, dry battery","src":"manual"}],"pri":1}
 {"id":"ms_batik","k":"batik","pos":["noun"],"ipa":"/bateʔ/","forms":["membatik","pembatik","pembatikan"],"ms":[{"def":"Suatu seni kain bercorak asal Jawa yang melibatkan kain yang diwarnakan dengan bantuan lilin.","src":"mswikt"}],"en":[{"def":"batik","src":"enwikt"}],"pri":14}
@@ -1006,7 +1006,7 @@
 {"id":"ms_bayi_merah","k":"bayi merah","ms":[{"def":"Bayi yang baru lahir.","src":"manual"}],"en":[{"def":"neonate","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bayi_tabung_uji","k":"bayi tabung uji","ms":[{"def":"Bayi yang disenyawakan di luar badan ibu.","src":"manual"}],"en":[{"def":"test tube baby","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bayo","k":"bayo","pos":["verb"],"ms":[{"def":"Membayar","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Aku nak bayo makanan ni.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_bayo-","k":"bayo-","pos":["prefix"],"en":[{"def":"obsolete form of bio-","tag":["pre-1972"],"src":"enwikt","of":"bio-"}],"pri":2}
+{"id":"ms_bayo-","k":"bayo-","pos":["prefix"],"ms":[{"def":"Bentuk lama bagi \"bio-\".","src":"manual"}],"en":[{"def":"obsolete form of bio-","tag":["pre-1972"],"src":"enwikt","of":"bio-"}],"pri":2}
 {"id":"ms_bayonet","k":"bayonet","pos":["noun"],"ms":[{"def":"Suatu senjata berupakan pisau yang dipasang pada senapang.","tag":["ketenteraan"],"src":"mswikt"},{"def":"Suatu pin yang dimasukkan ke dalam lubang sebagai alat penyambung objek.","tag":["kejuruteraan"],"src":"mswikt"}],"en":[{"def":"bayonet","src":"wn"}],"syn":["sangkur","benet"],"pri":7}
 {"id":"ms_bayu","k":"bayu","pos":["noun"],"alt":["wayu"],"ms":[{"def":"Angin.","src":"manual"}],"en":[{"def":"wind (movement of air)","src":"enwikt"}],"syn":["angin","pawana"],"pri":21}
 {"id":"ms_bayu_laut","k":"bayu laut","pos":["noun"],"ms":[{"def":"Angin yang bertiup dari laut.","src":"manual"}],"en":[{"def":"sea breeze","note":"wind from the sea","src":"enwikt"}],"pri":8}
@@ -1019,7 +1019,7 @@
 {"id":"ms_BBNU","k":"BBNU","pos":["noun"],"ms":[{"def":"Singkatan bagi budak baru nak up#Bahasa Inggeris","tag":["hiburan","informal"],"of":"budak baru nak up#Bahasa Inggeris","src":"mswikt"},{"def":"Golongan muda secara am.","tag":["perluasan","informal"],"src":"mswikt"}],"en":[{"def":"initialism of Budak Baru Nak Up","tag":["Malaysia","colloquial"],"src":"enwikt"}],"pri":8}
 {"id":"ms_bdk","k":"bdk","pos":["noun"],"ms":[{"def":"Singkatan bagi budak","tag":["mesej"],"of":"budak","src":"mswikt"}],"pri":2}
 {"id":"ms_BDM","k":"BDM","pos":["noun"],"ms":[{"def":"Inisialisme bagi berat dengan muatan.","tag":["automotif"],"of":"berat dengan muatan","src":"mswikt"}],"ant":["berat tanpa muatan","BTM"],"pri":1}
-{"id":"ms_be-","k":"be-","pos":["prefix"],"en":[{"def":"alternative form of ber-","of":"ber-","src":"enwikt"}],"pri":2}
+{"id":"ms_be-","k":"be-","pos":["prefix"],"ms":[{"def":"Bentuk lain bagi \"ber-\".","src":"manual"}],"en":[{"def":"alternative form of ber-","of":"ber-","src":"enwikt"}],"pri":2}
 {"id":"ms_bea","k":"bea","pos":["noun"],"ms":[{"def":"Cukai barang.","src":"manual"}],"en":[{"def":"Taxes, toll, dues","src":"enwikt"}],"pri":8}
 {"id":"ms_beagak","k":"beagak","pos":["adv"],"ms":[{"def":"Perkiraan","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Beagak ujan hai ko.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_bea_meterai","k":"bea meterai","pos":["noun"],"en":[{"def":"stamp duty, stamp tax","src":"wn"}],"pri":1}
@@ -1084,7 +1084,7 @@
 {"id":"ms_begawan","k":"begawan","pos":["noun","adj"],"ipa":"/bə.ɡɑ.wɑn/","comp":["seri begawan","Bandar Seri Begawan"],"ms":[{"def":"Gelaran untuk pendeta atau pertapa","src":"mswikt","pos":"noun"},{"def":"Yang berbahagia atau yang mulia","src":"mswikt","pos":"noun"}],"en":[{"def":"holy","src":"enwikt","pos":"adj"}],"syn":["suci"],"pri":12}
 {"id":"ms_beg_bimbit","k":"beg bimbit","pos":["noun"],"ms":[{"def":"Beg yang diangkut secara bimbit dan digunakan untuk membawa barangan.","src":"mswikt"}],"en":[{"def":"briefcase","src":"wn"}],"syn":["map"],"pri":7}
 {"id":"ms_beg_duit","k":"beg duit","pos":["noun"],"en":[{"def":"purse, wallet","src":"manual"}],"syn":["dompet"],"pri":1}
-{"id":"ms_begedil","k":"begedil","pos":["noun"],"en":[{"def":"nonstandard form of bergedel","of":"bergedel","src":"enwikt"}],"pri":2}
+{"id":"ms_begedil","k":"begedil","pos":["noun"],"ms":[{"def":"Bentuk tidak baku bagi \"bergedel\".","src":"manual"}],"en":[{"def":"nonstandard form of bergedel","of":"bergedel","src":"enwikt"}],"pri":2}
 {"id":"ms_begej","k":"begej","pos":["noun"],"ipa":"/bɛɡɛd͡ʒ/","ms":[{"def":"Bagasi.","src":"manual"}],"en":[{"def":"baggage","tag":["Malaysia"],"src":"enwikt"}],"syn":["bagasi"],"pri":6}
 {"id":"ms_beg_galas","k":"beg galas","pos":["noun"],"ms":[{"def":"Beg yang dibawa di belakang badan.","src":"manual"}],"en":[{"def":"backpack","note":"worn on a person's back, e.g., for hiking","src":"enwikt"}],"pri":9}
 {"id":"ms_beghangkat","k":"beghangkat","pos":["verb"],"ms":[{"def":"Berangkat","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Dio dah beghangkat.","src":"mswikt","s":0}],"pri":5}
@@ -1171,7 +1171,7 @@
 {"id":"ms_belajo","k":"belajo","pos":["verb"],"ms":[{"def":"Belajar","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Sayo nak belajo di kampus.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_belaka","k":"belaka","pos":["adv"],"ms":[{"def":"Semuanya; semata-mata.","src":"manual"}],"en":[{"def":"entirely, only, without exception","src":"manual"}],"syn":["semata-mata"],"pri":11}
 {"id":"ms_belakang","k":"belakang","pos":["noun","adv"],"ipa":"/bəlakaŋ/","forms":["membelakangkan","terbelakang","terkebelakang","membelakangi"],"comp":["tulang belakang","latar belakang","kebelakangan","halaman belakang"],"alt":["blkg"],"ms":[{"def":"Anggota permukaan badan berlawanan permukaan dada dan abdomen.","src":"mswikt","pos":"noun"},{"def":"Tempat berlawanan dengan permukaan yang menghadap suatu titik rujukan (hadapan).","src":"mswikt","pos":"noun"},{"def":"Waktu atau titik masa yang terakhir.","src":"mswikt","pos":"noun"}],"en":[{"def":"back (the rear of body)","tag":["anatomy"],"src":"enwikt","pos":"noun"},{"def":"back; rear (that which is farthest away from the front)","src":"enwikt","pos":"noun"},{"def":"behind (in position or sequence); following","src":"enwikt","pos":"adv"}],"syn":["jemah","kelak","nanti","kemudian","beka","entar","kalakian"],"ex":[{"ms":"Sila pergi ke pintu belakang.","en":"Please go to the back door.","src":"enwikt"},{"ms":"Dia berjalan di belakang.","en":"He walked behind.","src":"enwikt"},{"ms":"Taman itu terletak di belakang rumah.","en":"The garden is located behind the house.","src":"enwikt"},{"ms":"Dalam perlumbaan itu, dia berada jauh di belakang pelari lain.","en":"In the race, he was far behind the other runners.","src":"enwikt"}],"pri":60}
-{"id":"ms_belakangan","k":"belakangan","pos":["adv"],"en":[{"def":"later, afterwards","src":"manual"},{"def":"lately","src":"manual"}],"pri":2}
+{"id":"ms_belakangan","k":"belakangan","pos":["adv"],"ms":[{"def":"Kemudian daripada itu.","src":"manual"}],"en":[{"def":"later, afterwards","src":"manual"},{"def":"lately","src":"manual"}],"pri":2}
 {"id":"ms_belakang_hari","k":"belakang hari","ms":[{"def":"Masa yang akan datang.","src":"mswikt"}],"pri":6}
 {"id":"ms_belalai","k":"belalai","pos":["noun"],"ms":[{"def":"Hidung panjang gajah.","src":"manual"}],"en":[{"def":"trunk","note":"extended nasal organ of an elephant","src":"enwikt"}],"syn":["belalai gajah","probosis"],"pri":8}
 {"id":"ms_belalai_air","k":"belalai air","pos":["noun"],"ms":[{"def":"Sengkayan; bencana alam apabila fenomena pusaran udara seperti puting beliung berlaku di kawasan air.","tag":["meteorologi"],"src":"mswikt"}],"syn":["sengkayan"],"pri":6}
@@ -1290,7 +1290,7 @@
 {"id":"ms_benda","k":"benda","pos":["noun"],"ipa":"/ˈbən.də/","forms":["kebendaan","berbenda","membendakan","pembendaan","perbendaan"],"comp":["apa benda"],"alt":["bende","bnde","mende"],"ms":[{"def":"Suatu bahan yang bersifat tampak dan dapat dirasai oleh pancaindera secara am.","src":"mswikt"}],"en":[{"def":"object, thing, stuff, item, good","src":"enwikt"},{"def":"material","src":"enwikt"},{"def":"Used as an intensifier in phrases grammatically requiring a noun","tag":["Malaysia"],"src":"enwikt"}],"syn":["objek","barang","bahan","natang"],"ex":[{"ms":"Apa benda kau merepek ni?","en":"What the heck are you blabbering about?","src":"enwikt"}],"pri":78}
 {"id":"ms_benda_alah","k":"benda alah","pos":["noun"],"ms":[{"def":"Suatu kata nama untuk merujuk kepada apa-apa objek yang tidak diketahui atau tidak ingin disebut namanya.","tag":["bahasa basahan"],"src":"mswikt"}],"en":[{"def":"thingy","note":"a thing","src":"enwikt"}],"pri":14}
 {"id":"ms_bendahara","k":"bendahara","pos":["noun"],"forms":["perbendaharaan"],"ms":[{"def":"Pembesar tertinggi di bawah raja pada zaman kesultanan Melayu.","src":"manual"},{"def":"Bendahari negeri.","src":"manual"}],"en":[{"def":"the treasurer of a kingdom or sultanate","tag":["archaic"],"src":"enwikt"},{"def":"the chief minister and advisor to a Malay sultan in ancient times; a vizier","tag":["historical"],"src":"enwikt"},{"def":"the queen piece in chess","tag":["chess"],"src":"enwikt"}],"syn":["bendahari","menteri","permaisuri","ratu"],"pri":22}
-{"id":"ms_bendaharawan","k":"bendaharawan","pos":["noun"],"en":[{"def":"treasurer","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_bendaharawan","k":"bendaharawan","pos":["noun"],"ms":[{"def":"Orang yang mengurus wang.","src":"manual"}],"en":[{"def":"treasurer","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_bendahari","k":"bendahari","pos":["noun"],"ipa":"[bən.da.ha.ri]","ms":[{"def":"Orang yang menjaga kewangan persatuan.","src":"manual"}],"en":[{"def":"the treasurer of an association, organization or any other body","src":"enwikt"},{"def":"the treasurer of a kingdom or sultanate","tag":["archaic"],"src":"enwikt"}],"syn":["bendaharawan","bendahara"],"pri":8}
 {"id":"ms_benda_hidup","k":"benda hidup","pos":["noun"],"ms":[{"def":"Sebarang benda yang hidup dan mempunyai nyawa.","src":"mswikt"}],"en":[{"def":"living thing, organism","src":"manual"}],"pri":7}
 {"id":"ms_bendalir","k":"bendalir","pos":["noun"],"ms":[{"def":"Sebarang bahan yang boleh mengalir secara sendiri, lazimnya merujuk kepada cecair dan gas.","src":"mswikt"}],"en":[{"def":"fluid","src":"wn"}],"syn":["cair"],"pri":29}
@@ -1353,7 +1353,7 @@
 {"id":"ms_benjol","k":"benjol","pos":["noun"],"ms":[{"def":"Bengkak kecil pada kepala atau badan.","src":"manual"}],"en":[{"def":"bump, swelling","src":"manual"}],"pri":12}
 {"id":"ms_bensin","k":"bensin","pos":["noun"],"ms":[{"def":"Petrol.","src":"manual"}],"en":[{"def":"gasoline","note":"motor fuel","src":"enwikt"}],"pri":20}
 {"id":"ms_Bentala","k":"Bentala","pos":["noun"],"ms":[{"def":"Bumi.","src":"manual"}],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Buana"],"pri":4}
-{"id":"ms_bentala","k":"bentala","pos":["noun"],"en":[{"def":"earth; ground","tag":["chiefly","obsolete"],"src":"enwikt"}],"pri":2}
+{"id":"ms_bentala","k":"bentala","pos":["noun"],"ms":[{"def":"Bumi.","src":"manual"}],"en":[{"def":"earth; ground","tag":["chiefly","obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_bentang","k":"bentang","pos":["verb"],"forms":["terbentang","membentang","bentangan","membentangkan","pembentangan","pembentang"],"comp":["bentang alam"],"ms":[{"def":"Memberi taklimat, penerangan atau pendapat","src":"mswikt"},{"def":"Membuka sesuatu daripada gulungan atau lipatan seluas-luasnya; hampar.","src":"mswikt"}],"en":[{"def":"to lay out","src":"enwikt"},{"def":"to stretch out","src":"enwikt"},{"def":"to explain","src":"enwikt"}],"syn":["terang","jelas"],"pri":33}
 {"id":"ms_bentangan","k":"bentangan","pos":["noun"],"root":"bentang","ms":[{"def":"Sesuatu yang dihamparkan.","src":"manual"},{"def":"Penerangan yang dikemukakan.","src":"manual"}],"en":[{"def":"spread; expanse; something that is spread out","src":"enwikt"},{"def":"presentation; explanation; act of presenting","src":"enwikt"}],"ex":[{"ms":"Di hadapan kami terbentang bentangan padang rumput yang luas.","en":"Before us lay an expanse of wide grassland.","src":"enwikt"},{"ms":"Dia memberikan bentangan mengenai projek baru itu.","en":"He gave a presentation about the new project.","src":"enwikt"}],"pri":26}
 {"id":"ms_bentara","k":"bentara","pos":["noun"],"ms":[{"def":"Pegawai istana yang menyampaikan titah raja.","src":"manual"}],"en":[{"def":"herald","src":"enwikt"},{"def":"sergeant-at-arms","src":"enwikt"}],"pri":8}
@@ -1448,7 +1448,7 @@
 {"id":"ms_berandal","k":"berandal","pos":["noun"],"ms":[{"def":"Penyamun atau orang jahat.","src":"manual"}],"en":[{"def":"bandit","note":"one who robs others","src":"enwikt"}],"pri":8}
 {"id":"ms_berandang","k":"berandang","pos":["adj"],"en":[{"def":"conspicuous","src":"manual"}],"pri":1}
 {"id":"ms_beraneka","k":"beraneka","pos":["adj"],"ms":[{"def":"Pelbagai.","src":"manual"}],"en":[{"def":"various, assorted","src":"manual"}],"pri":12}
-{"id":"ms_beraneka_warna","k":"beraneka warna","pos":["adj"],"en":[{"def":"colourful, multicoloured","src":"manual"}],"pri":2}
+{"id":"ms_beraneka_warna","k":"beraneka warna","pos":["adj"],"ms":[{"def":"Mempunyai pelbagai warna.","src":"manual"}],"en":[{"def":"colourful, multicoloured","src":"manual"}],"pri":2}
 {"id":"ms_berang","k":"berang","pos":["adj"],"ms":[{"def":"Sangat marah.","src":"manual"}],"en":[{"def":"angry, furious","src":"manual"}],"syn":["meradang","marah","geram","gusar"],"pri":15}
 {"id":"ms_berangan","k":"berangan","pos":["verb"],"ms":[{"def":"Berkhayal.","src":"manual"}],"en":[{"def":"to daydream","note":"to have such a series of thoughts","src":"enwikt"}],"pri":14}
 {"id":"ms_berangan-angan","k":"berangan-angan","pos":["verb"],"root":"angan","ms":[{"def":"Mengkhayalkan sesuatu yang diingini.","src":"manual"}],"en":[{"def":"to daydream, dream (of)","src":"manual"}],"pri":5}
@@ -1490,7 +1490,7 @@
 {"id":"ms_berasa","k":"berasa","pos":["verb"],"root":"rasa","ms":[{"def":"Mengalami perasaan atau deria tertentu.","src":"manual"}],"en":[{"def":"to feel","note":"transitive: to experience an emotion or other mental state about","src":"enwikt"}],"pri":52}
 {"id":"ms_berasak","k":"berasak","pos":["verb"],"ms":[{"def":"Bergerak dalam keadaan sesak.","src":"manual"}],"en":[{"def":"to crowd, jostle","src":"manual"},{"def":"to shift","src":"manual"}],"pri":5}
 {"id":"ms_berasak-asak","k":"berasak-asak","pos":["verb"],"ms":[{"def":"Bertolak-tolakan dalam keadaan sesak.","src":"manual"}],"en":[{"def":"to crowd, jostle, push","src":"manual"}],"pri":4}
-{"id":"ms_berasak-asakan","k":"berasak-asakan","pos":["verb"],"en":[{"def":"to crowd, jostle one another","src":"manual"}],"syn":["berjejal","berjejal-jejal","berasak","berasak-asak","berkerumun"],"pri":2}
+{"id":"ms_berasak-asakan","k":"berasak-asakan","pos":["verb"],"ms":[{"def":"Bertolak-tolakan dalam keadaan sesak.","src":"manual"}],"en":[{"def":"to crowd, jostle one another","src":"manual"}],"syn":["berjejal","berjejal-jejal","berasak","berasak-asak","berkerumun"],"pri":2}
 {"id":"ms_berasal","k":"berasal","pos":["verb"],"root":"asal","ms":[{"def":"Datang dari tempat, keturunan atau punca tertentu.","src":"manual"}],"en":[{"def":"to come from, to originate from","src":"enwikt"}],"pri":38}
 {"id":"ms_berasap","k":"berasap","pos":["adj","verb"],"root":"asap","ms":[{"def":"Menghasilkan asap.","src":"mswikt","pos":"adj"}],"en":[{"def":"to smoke, give off smoke","src":"manual","pos":"verb"},{"def":"smoky","src":"manual","pos":"adj"}],"syn":["merokok"],"pri":13}
 {"id":"ms_berasas","k":"berasas","pos":["adj"],"ms":[{"def":"Mempunyai asas atau alasan yang kukuh.","src":"manual"}],"en":[{"def":"well-founded, justified, based","src":"manual"}],"pri":13}
@@ -1544,7 +1544,7 @@
 {"id":"ms_berbahasa","k":"berbahasa","pos":["verb"],"ipa":"[bə(r).ba.hə.sa]","root":"bahasa","ms":[{"def":"Bercakap dalam sesuatu bahasa.","src":"manual"},{"def":"Orang Kemboja berbahasa Khmer.","src":"mswikt"},{"def":"Mempunyai budi bahasa yang baik, berbudi bahasa.","src":"mswikt"},{"def":"Dia seorang yang berbahasa.","src":"mswikt"}],"en":[{"def":"to speak (of a language)","tag":["transitive"],"src":"enwikt"},{"def":"to have good manners","tag":["intransitive"],"src":"enwikt"}],"syn":["berbudi bahasa","beradab"],"ex":[{"ms":"Adam fasih berbahasa Perancis.","en":"Adam speaks French fluently.","src":"enwikt"}],"pri":36}
 {"id":"ms_berbahaya","k":"berbahaya","pos":["adj"],"root":"bahaya","ms":[{"def":"Memiliki bahaya","src":"mswikt"}],"en":[{"def":"dangerous; hazardous","src":"enwikt"}],"pri":35}
 {"id":"ms_berbaik","k":"berbaik","pos":["verb"],"root":"baik","en":[{"def":"to be on good terms, make up","src":"manual"}],"pri":1}
-{"id":"ms_berbakat","k":"berbakat","pos":["adj"],"root":"bakat","en":[{"def":"gifted, talented","src":"manual"}],"pri":2}
+{"id":"ms_berbakat","k":"berbakat","pos":["adj"],"root":"bakat","ms":[{"def":"Mempunyai bakat.","src":"manual"}],"en":[{"def":"gifted, talented","src":"manual"}],"pri":2}
 {"id":"ms_berbaki","k":"berbaki","pos":["verb"],"root":"baki","ms":[{"def":"Masih ada yang tinggal.","src":"manual"}],"en":[{"def":"to remain, be left over","src":"manual"}],"pri":7}
 {"id":"ms_berbakti","k":"berbakti","pos":["verb"],"root":"bakti","en":[{"def":"to serve, be of service, devote oneself","src":"manual"}],"pri":1}
 {"id":"ms_berbalah","k":"berbalah","pos":["verb"],"root":"balah","ms":[{"def":"Bertengkar.","src":"manual"}],"en":[{"def":"to quarrel, dispute","src":"manual"}],"pri":12}
@@ -1584,7 +1584,7 @@
 {"id":"ms_berbau","k":"berbau","pos":["verb"],"root":"bau","ms":[{"def":"Mengeluarkan atau mempunyai bau.","src":"manual"}],"en":[{"def":"to smell bad; to smell","tag":["intransitive"],"src":"enwikt"},{"def":"to have the smell of something or some quality","tag":["transitive"],"src":"enwikt"},{"def":"to possess a quality of something","tag":["transitive"],"src":"enwikt"}],"syn":["bersifat","berunsur"],"ex":[{"ms":"Baju ini agak berbau.","en":"This shirt quite smells.","src":"enwikt"},{"ms":"Makanan ini berbau sedap.","en":"This food smells delicious.","src":"enwikt"},{"ms":"Ketiak Cik Cheung berbau masam apabila dia mengangkat lengannya selama memegang pada palang bas.","en":"Ms. Cheung's armpits smells sour when she raises her arms while holding on the bars of the bus.","src":"enwikt"},{"ms":"mesej berbau kebencian","en":"hate-filled message","src":"enwikt"}],"pri":40}
 {"id":"ms_berbaur","k":"berbaur","pos":["verb"],"ms":[{"def":"Bercampur.","src":"manual"}],"en":[{"def":"to mix, mingle","src":"manual"}],"pri":14}
 {"id":"ms_berbayang","k":"berbayang","pos":["verb"],"ipa":"[bə(r).ba.jaŋ]","root":"bayang","alt":["berbayang-bayang"],"ms":[{"def":"Mempunyai bayang atau kelihatan samar.","src":"manual"}],"en":[{"def":"to appear or seem like a shadow","tag":["intransitive"],"src":"enwikt"},{"def":"to be apparent (in one's thoughts, etc.)","tag":["intransitive"],"src":"enwikt"}],"pri":6}
-{"id":"ms_berbayang-bayang","k":"berbayang-bayang","pos":["verb"],"ipa":"[bə(r).ba.jaŋ ba.jaŋ]","root":"bayang-bayang","en":[{"def":"alternative form of berbayang","of":"berbayang","src":"enwikt"}],"pri":2}
+{"id":"ms_berbayang-bayang","k":"berbayang-bayang","pos":["verb"],"ipa":"[bə(r).ba.jaŋ ba.jaŋ]","root":"bayang-bayang","ms":[{"def":"Mempunyai bayang atau kelihatan samar.","src":"manual"}],"en":[{"def":"alternative form of berbayang","of":"berbayang","src":"enwikt"}],"pri":2}
 {"id":"ms_berbayar","k":"berbayar","pos":["adj"],"root":"bayar","ms":[{"def":"Perlu dibayar.","src":"manual"}],"en":[{"def":"paid","src":"manual"}],"pri":15}
 {"id":"ms_berbebar","k":"berbebar","pos":["verb"],"ms":[{"def":"Bertaburan ke merata arah.","src":"manual"}],"en":[{"def":"to scatter in all directions, flutter about","src":"manual"}],"pri":7}
 {"id":"ms_berbedil-bedilan","k":"berbedil-bedilan","pos":["noun"],"en":[{"def":"shot, shooting","src":"wn"}],"pri":1}
@@ -1607,7 +1607,7 @@
 {"id":"ms_berbenteng","k":"berbenteng","pos":["verb"],"root":"benteng","ms":[{"def":"Mempunyai benteng.","src":"manual"}],"en":[{"def":"to be fortified","src":"enwikt"}],"pri":6}
 {"id":"ms_berbentengkan","k":"berbentengkan","pos":["verb"],"root":"benteng","ms":[{"def":"Menggunakan sesuatu sebagai benteng.","src":"manual"}],"en":[{"def":"to use as a fortification","src":"enwikt"}],"pri":6}
 {"id":"ms_berbentrokan","k":"berbentrokan","pos":["verb"],"ms":[{"def":"Bertembung atau bercanggah.","src":"manual"}],"en":[{"def":"to clash, collide","tag":["Indonesian"],"src":"manual"}],"pri":8}
-{"id":"ms_berbenturan","k":"berbenturan","pos":["verb"],"en":[{"def":"to clash, collide","tag":["Indonesian"],"src":"wn"}],"syn":["berbentrokan","selisih"],"pri":2}
+{"id":"ms_berbenturan","k":"berbenturan","pos":["verb"],"ms":[{"def":"Berlanggaran.","src":"manual"}],"en":[{"def":"to clash, collide","tag":["Indonesian"],"src":"wn"}],"syn":["berbentrokan","selisih"],"pri":2}
 {"id":"ms_berberaian","k":"berberaian","pos":["verb"],"root":"berai","ms":[{"def":"Bertaburan ke sana sini.","src":"manual"}],"en":[{"def":"to be scattered, dispersed","src":"manual"}],"pri":4}
 {"id":"ms_berberas","k":"berberas","pos":["adj"],"ipa":"/bər.bə.ras/","root":"beras","ms":[{"def":"Mempunyai beras.","src":"mswikt"}],"pri":6}
 {"id":"ms_berbesar_hati","k":"berbesar hati","pos":["adj"],"en":[{"def":"proud","src":"manual"},{"def":"pleased","src":"manual"}],"pri":1}
@@ -1615,7 +1615,7 @@
 {"id":"ms_berbetulan","k":"berbetulan","pos":["verb"],"root":"betul","ms":[{"def":"Kebetulan sama.","src":"manual"}],"en":[{"def":"to coincide; coincidentally matching","src":"enwikt"}],"pri":7}
 {"id":"ms_berbeza","k":"berbeza","pos":["verb"],"ipa":"/bərˈbɛ.za/","root":"beza","ms":[{"def":"Tidak sama.","src":"manual"}],"en":[{"def":"to have difference; to be different","tag":["stative"],"src":"enwikt"}],"syn":["beraneka","bervariasi","mempertukarkan","berlainan"],"pri":41}
 {"id":"ms_berbeza-beza","k":"berbeza-beza","pos":["verb"],"root":"beza","ms":[{"def":"Tidak sama antara satu dengan yang lain.","src":"manual"}],"en":[{"def":"to vary, differ","src":"manual"}],"pri":7}
-{"id":"ms_berbiak","k":"berbiak","pos":["verb"],"root":"biak","en":[{"def":"to breed, multiply","src":"manual"}],"syn":["membiak"],"pri":2}
+{"id":"ms_berbiak","k":"berbiak","pos":["verb"],"root":"biak","ms":[{"def":"Bertambah banyak dengan melahirkan anak.","src":"manual"}],"en":[{"def":"to breed, multiply","src":"manual"}],"syn":["membiak"],"pri":2}
 {"id":"ms_berbicara","k":"berbicara","pos":["verb"],"root":"bicara","ms":[{"def":"Bercakap.","src":"manual"}],"en":[{"def":"to speak, talk","src":"manual"},{"def":"to discuss","src":"manual"}],"pri":24}
 {"id":"ms_berbiji","k":"berbiji","pos":["adj"],"root":"biji","en":[{"def":"seeded, having seeds","src":"manual"},{"def":"grainy","src":"manual"}],"pri":1}
 {"id":"ms_berbiku-biku","k":"berbiku-biku","pos":["adj"],"root":"biku","en":[{"def":"zigzag, zig-zag","src":"wn"}],"pri":1}
@@ -1682,7 +1682,7 @@
 {"id":"ms_bercalar","k":"bercalar","pos":["adj"],"en":[{"def":"scratched","src":"manual"}],"pri":1}
 {"id":"ms_bercambah","k":"bercambah","pos":["verb"],"ms":[{"def":"Mula tumbuh.","src":"manual"}],"en":[{"def":"to sprout, germinate","src":"manual"}],"syn":["bertunas"],"pri":11}
 {"id":"ms_bercampur","k":"bercampur","pos":["verb"],"root":"campur","ms":[{"def":"Bersatu dengan yang lain dalam satu campuran.","src":"manual"},{"def":"Bergaul.","src":"manual"}],"en":[{"def":"mixed","src":"enwikt"}],"pri":35}
-{"id":"ms_bercampur_aduk","k":"bercampur aduk","pos":["verb"],"en":[{"def":"to be mixed up, jumbled","src":"manual"}],"pri":2}
+{"id":"ms_bercampur_aduk","k":"bercampur aduk","pos":["verb"],"ms":[{"def":"Bercampur tidak teratur.","src":"manual"}],"en":[{"def":"to be mixed up, jumbled","src":"manual"}],"pri":2}
 {"id":"ms_bercampuran","k":"bercampuran","pos":["verb"],"root":"campur","ms":[{"def":"Bergaul menjadi satu.","src":"manual"}],"en":[{"def":"to mix, mingle","src":"manual"}],"pri":7}
 {"id":"ms_bercampur_baur","k":"bercampur baur","pos":["verb"],"en":[{"def":"to mix, mingle freely","src":"manual"},{"def":"to be jumbled","src":"manual"}],"syn":["mengaduk"],"pri":1}
 {"id":"ms_bercamuk","k":"bercamuk","pos":["verb"],"en":[{"def":"to be in turmoil, rage","src":"manual"}],"pri":1}
@@ -1725,7 +1725,7 @@
 {"id":"ms_bercikun-cikun","k":"bercikun-cikun","pos":["verb"],"en":[{"def":"to act secretly, whisper in secret","src":"manual"}],"pri":1}
 {"id":"ms_bercinta","k":"bercinta","pos":["verb"],"root":"cinta","ms":[{"def":"Menjalinkan hubungan cinta.","src":"mswikt"},{"def":"Menaruh rasa cinta.","src":"mswikt"}],"en":[{"def":"to be in love","tag":["intransitive"],"src":"enwikt"}],"pri":13}
 {"id":"ms_bercintakan","k":"bercintakan","pos":["verb"],"root":"cinta","ms":[{"def":"Mencintai.","src":"manual"}],"en":[{"def":"to be in love with sth or sb","src":"enwikt"}],"pri":7}
-{"id":"ms_bercita-cita","k":"bercita-cita","pos":["verb"],"en":[{"def":"to aspire, have an ambition","src":"manual"}],"pri":2}
+{"id":"ms_bercita-cita","k":"bercita-cita","pos":["verb"],"ms":[{"def":"Mempunyai cita-cita.","src":"manual"}],"en":[{"def":"to aspire, have an ambition","src":"manual"}],"pri":2}
 {"id":"ms_bercium","k":"bercium","pos":["verb"],"root":"cium","ms":[{"def":"Melakukan perbuatan cium.","src":"mswikt"}],"en":[{"def":"to kiss (one another)","src":"manual"}],"pri":7}
 {"id":"ms_bercium-ciuman","k":"bercium-ciuman","pos":["verb"],"root":"cium","en":[{"def":"to kiss, buss, snog","src":"wn"}],"pri":1}
 {"id":"ms_berciut","k":"berciut","pos":["verb"],"en":[{"def":"to squeak, chirp","src":"manual"}],"syn":["menciut","berkeriut"],"pri":1}
@@ -1779,7 +1779,7 @@
 {"id":"ms_berdebik","k":"berdebik","pos":["verb"],"en":[{"def":"to thud softly","src":"manual"}],"pri":1}
 {"id":"ms_berdebu","k":"berdebu","pos":["adj"],"ipa":"/bər.də.bu/","root":"debu","ms":[{"def":"Dipenuhi debu.","src":"manual"}],"en":[{"def":"dusty; covered with dust","src":"enwikt"}],"syn":["berhabuk"],"ex":[{"ms":"Meja itu sangat berdebu kerana tidak dibersihkan.","en":"The table is very dusty because it was not cleaned.","src":"enwikt"},{"ms":"Jalan tanah merah itu berdebu pada musim panas.","en":"The dirt road is dusty in the dry season.","src":"enwikt"}],"pri":26}
 {"id":"ms_berdebum","k":"berdebum","pos":["verb"],"en":[{"def":"to thud, crash","src":"manual"}],"pri":1}
-{"id":"ms_berdebur","k":"berdebur","pos":["verb"],"en":[{"def":"to splash, crash (of waves)","src":"manual"}],"pri":2}
+{"id":"ms_berdebur","k":"berdebur","pos":["verb"],"ms":[{"def":"Berbunyi seperti ombak.","src":"manual"}],"en":[{"def":"to splash, crash (of waves)","src":"manual"}],"pri":2}
 {"id":"ms_berdecit","k":"berdecit","pos":["verb"],"en":[{"def":"to screech, squeak, whine","src":"wn"}],"pri":1}
 {"id":"ms_berdedai-dedai","k":"berdedai-dedai","pos":["verb"],"en":[{"def":"to stream along in long lines","src":"manual"}],"pri":1}
 {"id":"ms_berdedikasi","k":"berdedikasi","pos":["adj"],"en":[{"def":"dedicated","src":"manual"}],"pri":1}
@@ -1802,37 +1802,37 @@
 {"id":"ms_berdengar","k":"berdengar","pos":["verb"],"root":"dengar","ms":[{"def":"Kedengaran.","src":"manual"}],"en":[{"def":"to be heard","src":"enwikt"}],"pri":6}
 {"id":"ms_berdengking","k":"berdengking","pos":["verb"],"ms":[{"def":"Menyalak nyaring kerana sakit (tentang anjing).","src":"manual"}],"en":[{"def":"to yelp, squeal (of a dog)","src":"manual"}],"syn":["mendengking","menciar-ciar"],"pri":3}
 {"id":"ms_berdengkur","k":"berdengkur","pos":["verb"],"root":"dengkur","ms":[{"def":"Mengeluarkan bunyi nafas kuat ketika tidur.","src":"manual"}],"en":[{"def":"to snore","note":"breathe during sleep with harsh noises","src":"enwikt"}],"pri":9}
-{"id":"ms_berdengkus","k":"berdengkus","pos":["verb"],"en":[{"def":"to snort, puff","src":"manual"}],"syn":["mendengkus"],"pri":2}
+{"id":"ms_berdengkus","k":"berdengkus","pos":["verb"],"ms":[{"def":"Menghembus nafas kuat melalui hidung.","src":"manual"}],"en":[{"def":"to snort, puff","src":"manual"}],"syn":["mendengkus"],"pri":2}
 {"id":"ms_berdengung","k":"berdengung","pos":["verb"],"ms":[{"def":"Berbunyi seperti lebah.","src":"manual"}],"en":[{"def":"to buzz, hum, drone","src":"manual"}],"syn":["dengung"],"pri":4}
 {"id":"ms_berdengus","k":"berdengus","pos":["verb"],"root":"dengus","en":[{"def":"to snort","src":"wn"}],"syn":["mendengus"],"pri":1}
 {"id":"ms_berdengut","k":"berdengut","pos":["verb"],"ms":[{"def":"Berbunyi seperti burung merpati.","src":"manual"},{"def":"Berdenyut.","src":"manual"}],"en":[{"def":"to coo","src":"manual"},{"def":"to throb","src":"manual"}],"pri":4}
-{"id":"ms_berdentam","k":"berdentam","pos":["verb"],"en":[{"def":"to bang, slam","src":"wn"}],"syn":["membanting","menghempaskan"],"pri":2}
+{"id":"ms_berdentam","k":"berdentam","pos":["verb"],"ms":[{"def":"Berbunyi seperti pintu dihempas.","src":"manual"}],"en":[{"def":"to bang, slam","src":"wn"}],"syn":["membanting","menghempaskan"],"pri":2}
 {"id":"ms_berdentang","k":"berdentang","pos":["verb"],"en":[{"def":"to clang, clangor","src":"wn"}],"syn":["berdentang-dentang"],"pri":1}
 {"id":"ms_berdentang-dentang","k":"berdentang-dentang","pos":["verb"],"en":[{"def":"to clang, clangor","src":"wn"}],"syn":["berdentang"],"pri":1}
-{"id":"ms_berdenting","k":"berdenting","pos":["verb"],"en":[{"def":"to tinkle, clink","src":"manual"}],"pri":2}
-{"id":"ms_berdentum","k":"berdentum","pos":["verb"],"en":[{"def":"to boom, thunder","src":"manual"}],"syn":["bergemuruh"],"pri":2}
+{"id":"ms_berdenting","k":"berdenting","pos":["verb"],"ms":[{"def":"Berbunyi seperti gelas berlaga.","src":"manual"}],"en":[{"def":"to tinkle, clink","src":"manual"}],"pri":2}
+{"id":"ms_berdentum","k":"berdentum","pos":["verb"],"ms":[{"def":"Berbunyi seperti meriam.","src":"manual"}],"en":[{"def":"to boom, thunder","src":"manual"}],"syn":["bergemuruh"],"pri":2}
 {"id":"ms_berdenyut","k":"berdenyut","pos":["verb"],"ms":[{"def":"Bergerak-gerak seperti nadi.","src":"manual"}],"en":[{"def":"to throb, pulsate, beat","src":"manual"}],"pri":10}
 {"id":"ms_berderai","k":"berderai","pos":["verb"],"en":[{"def":"to scatter in drops or pieces","src":"manual"},{"def":"to tinkle, peal (of laughter)","src":"manual"},{"def":"to trickle","src":"manual"}],"pri":1}
 {"id":"ms_berderak","k":"berderak","pos":["verb"],"en":[{"def":"to crack, creak","src":"manual"}],"syn":["retak"],"pri":1}
 {"id":"ms_berderam","k":"berderam","pos":["verb"],"en":[{"def":"to growl, rumble","src":"manual"}],"pri":1}
-{"id":"ms_berderam-derum","k":"berderam-derum","pos":["verb"],"en":[{"def":"to rumble, roar","src":"manual"}],"pri":2}
-{"id":"ms_berderap","k":"berderap","pos":["verb"],"en":[{"def":"to tramp, clatter (of footsteps)","src":"manual"}],"pri":2}
+{"id":"ms_berderam-derum","k":"berderam-derum","pos":["verb"],"ms":[{"def":"Berbunyi kuat berterusan seperti enjin.","src":"manual"}],"en":[{"def":"to rumble, roar","src":"manual"}],"pri":2}
+{"id":"ms_berderap","k":"berderap","pos":["verb"],"ms":[{"def":"Berbunyi seperti tapak kaki berjalan.","src":"manual"}],"en":[{"def":"to tramp, clatter (of footsteps)","src":"manual"}],"pri":2}
 {"id":"ms_berderau","k":"berderau","pos":["verb"],"root":"derau","ms":[{"def":"Berbunyi seperti hujan turun.","src":"manual"}],"en":[{"def":"to make a rushing sound","src":"enwikt"}],"pri":6}
 {"id":"ms_berderau_darah","k":"berderau darah","pos":["verb"],"ms":[{"def":"Terasa takut atau terkejut secara tiba-tiba.","src":"manual"}],"en":[{"def":"to feel a sudden rush of fear or shock","src":"enwikt"}],"pri":6}
 {"id":"ms_berderau-derau","k":"berderau-derau","pos":["verb"],"root":"derau","ms":[{"def":"Berbunyi seperti hujan turun berterusan.","src":"manual"}],"en":[{"def":"making continuous rushing sounds","src":"enwikt"}],"pri":6}
 {"id":"ms_berderet","k":"berderet","pos":["verb"],"ms":[{"def":"Tersusun dalam barisan.","src":"manual"}],"en":[{"def":"to be in a row, line up","src":"manual"}],"pri":10}
 {"id":"ms_berderet-deret","k":"berderet-deret","pos":["verb"],"root":"deret","ms":[{"def":"Tersusun dalam banyak barisan.","src":"manual"}],"en":[{"def":"in multiple rows; in long lines","src":"enwikt"}],"pri":6}
-{"id":"ms_berdering","k":"berdering","pos":["verb"],"en":[{"def":"to ring, tinkle","src":"manual"}],"syn":["keleneng"],"pri":2}
+{"id":"ms_berdering","k":"berdering","pos":["verb"],"ms":[{"def":"Berbunyi seperti loceng.","src":"manual"}],"en":[{"def":"to ring, tinkle","src":"manual"}],"syn":["keleneng"],"pri":2}
 {"id":"ms_berdering-dering","k":"berdering-dering","pos":["verb"],"en":[{"def":"to ring repeatedly","src":"manual"}],"pri":1}
 {"id":"ms_berderit","k":"berderit","pos":["verb"],"en":[{"def":"to creak, squeak","src":"manual"}],"syn":["berkeriut","berciut"],"pri":1}
 {"id":"ms_berderma","k":"berderma","pos":["verb"],"ipa":"[bə(r).də(r).ma]","root":"derma","ms":[{"def":"Memberikan sumbangan.","src":"manual"}],"en":[{"def":"to donate","tag":["active","ambitransitive"],"src":"enwikt"}],"ex":[{"ms":"Adam berderma RM1,000 walaupun dia tak berkemampuan.","en":"Adam donated RM1,000 even though he couldn't afford it.","src":"enwikt"}],"pri":23}
-{"id":"ms_berderum","k":"berderum","pos":["verb"],"en":[{"def":"to roar, rumble (of an engine)","src":"manual"}],"syn":["menderum"],"pri":2}
+{"id":"ms_berderum","k":"berderum","pos":["verb"],"ms":[{"def":"Berbunyi seperti enjin.","src":"manual"}],"en":[{"def":"to roar, rumble (of an engine)","src":"manual"}],"syn":["menderum"],"pri":2}
 {"id":"ms_berdesak-desakan","k":"berdesak-desakan","pos":["verb"],"root":"desak","en":[{"def":"to jostle","src":"wn"}],"pri":1}
 {"id":"ms_berdesar","k":"berdesar","pos":["verb"],"en":[{"def":"to sizzle, hiss, rustle","src":"manual"}],"syn":["berdesir"],"pri":1}
-{"id":"ms_berdesing","k":"berdesing","pos":["verb"],"en":[{"def":"to whizz, whistle, sing (of a bullet)","src":"manual"}],"pri":2}
+{"id":"ms_berdesing","k":"berdesing","pos":["verb"],"ms":[{"def":"Berbunyi seperti peluru.","src":"manual"}],"en":[{"def":"to whizz, whistle, sing (of a bullet)","src":"manual"}],"pri":2}
 {"id":"ms_berdesir","k":"berdesir","pos":["verb"],"ms":[{"def":"Berbunyi seperti angin meniup daun.","src":"manual"}],"en":[{"def":"to rustle, swish, hiss","src":"manual"}],"syn":["berdesar","mendesis"],"pri":3}
 {"id":"ms_berdesis","k":"berdesis","pos":["verb"],"root":"desis","en":[{"def":"to hiss","src":"manual"}],"pri":1}
-{"id":"ms_berdetak","k":"berdetak","pos":["verb"],"en":[{"def":"to tick, beat, click","src":"manual"}],"pri":2}
+{"id":"ms_berdetak","k":"berdetak","pos":["verb"],"ms":[{"def":"Berbunyi seperti jam.","src":"manual"}],"en":[{"def":"to tick, beat, click","src":"manual"}],"pri":2}
 {"id":"ms_berdetap","k":"berdetap","pos":["verb"],"en":[{"def":"to snap, tap","src":"manual"}],"pri":1}
 {"id":"ms_berdetar","k":"berdetar","pos":["verb"],"en":[{"def":"to rattle","src":"wn"}],"pri":1}
 {"id":"ms_berdetik","k":"berdetik","pos":["verb"],"root":"detik","en":[{"def":"to tick, click","src":"wn"}],"pri":1}
@@ -1870,8 +1870,8 @@
 {"id":"ms_berdukung","k":"berdukung","pos":["verb"],"ipa":"[bə(r).du.koŋ]","root":"dukung","ms":[{"def":"Berada di atas belakang atau pinggang orang.","src":"manual"}],"en":[{"def":"to sit carried or piggybacked on someone","src":"enwikt"}],"ex":[{"ms":"Bayi itu berdukung pada ibunya.","en":"That baby is sitting being carried on his mother.","src":"enwikt"}],"pri":18}
 {"id":"ms_berdunia","k":"berdunia","pos":["verb"],"root":"dunia","ms":[{"def":"Hidup atau berada di dunia","src":"mswikt"},{"def":"Bersuka-suka di dunia.","src":"mswikt"}],"pri":6}
 {"id":"ms_berduri","k":"berduri","pos":["adj"],"root":"duri","ms":[{"def":"Mempunyai duri.","src":"manual"}],"en":[{"def":"thorny, prickly","src":"manual"}],"pri":10}
-{"id":"ms_berdusta","k":"berdusta","pos":["verb"],"en":[{"def":"to lie","src":"wn"}],"pri":2}
-{"id":"ms_berduyun-duyun","k":"berduyun-duyun","pos":["verb"],"en":[{"def":"to come in crowds, flock","src":"manual"}],"syn":["berbondong-bondong"],"pri":2}
+{"id":"ms_berdusta","k":"berdusta","pos":["verb"],"ms":[{"def":"Bercakap bohong.","src":"manual"}],"en":[{"def":"to lie","src":"wn"}],"pri":2}
+{"id":"ms_berduyun-duyun","k":"berduyun-duyun","pos":["verb"],"ms":[{"def":"Datang beramai-ramai.","src":"manual"}],"en":[{"def":"to come in crowds, flock","src":"manual"}],"syn":["berbondong-bondong"],"pri":2}
 {"id":"ms_berdwibahasa","k":"berdwibahasa","pos":["verb"],"ms":[{"def":"Menggunakan dua bahasa.","src":"manual"}],"en":[{"def":"to use two languages","src":"enwikt"}],"pri":6}
 {"id":"ms_bereaksi","k":"bereaksi","pos":["verb"],"ms":[{"def":"Bertindak balas.","src":"manual"}],"en":[{"def":"to react, respond","src":"wn"},{"def":"to oppose","src":"wn"}],"syn":["mereaksi","bertindak balas"],"pri":2}
 {"id":"ms_beredar","k":"beredar","pos":["verb"],"root":"edar","ms":[{"def":"Bergerak mengelilingi sesuatu.","src":"manual"},{"def":"Meninggalkan sesuatu tempat.","src":"manual"},{"def":"Tersebar daripada seorang kepada yang lain.","src":"manual"}],"en":[{"def":"to leave","tag":["intransitive"],"src":"enwikt"},{"def":"to oscillate, to revolve (of planet)","tag":["intransitive"],"src":"enwikt"},{"def":"to distribute","tag":["intransitive"],"src":"enwikt"}],"pri":35}
@@ -1888,7 +1888,7 @@
 {"id":"ms_berekreasi","k":"berekreasi","pos":["verb"],"ipa":"/bərekreasi/","root":"rekreasi","ms":[{"def":"Melakukan kegiatan yang menyegarkan.","src":"manual"}],"en":[{"def":"to engage in recreations","src":"enwikt"}],"pri":6}
 {"id":"ms_berela-ela","k":"berela-ela","root":"ela","ms":[{"def":"Panjangnya beberapa ela.","src":"manual"}],"en":[{"def":"measuring many yards","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_beremas","k":"beremas","pos":["verb","adj"],"root":"emas","ms":[{"def":"Memakai emas.","src":"mswikt","pos":"verb"},{"def":"Mempunyai emas.","src":"mswikt","pos":"verb"}],"en":[{"def":"to wear gold, have gold","src":"manual","pos":"verb"},{"def":"gilded","src":"manual","pos":"adj"}],"pri":7}
-{"id":"ms_berembuk","k":"berembuk","pos":["verb"],"en":[{"def":"to confer, discuss","tag":["Indonesian"],"src":"manual"}],"syn":["merundingkan","berunding","membicarakan"],"pri":2}
+{"id":"ms_berembuk","k":"berembuk","pos":["verb"],"ms":[{"def":"Berunding.","src":"manual"}],"en":[{"def":"to confer, discuss","tag":["Indonesian"],"src":"manual"}],"syn":["merundingkan","berunding","membicarakan"],"pri":2}
 {"id":"ms_beremosi","k":"beremosi","pos":["verb"],"ipa":"/bəremosi/","root":"emosi","ms":[{"def":"Menunjukkan emosi.","src":"manual"}],"en":[{"def":"to have emotions","src":"enwikt"}],"pri":13}
 {"id":"ms_berempah","k":"berempah","pos":["adj"],"root":"rempah","ms":[{"def":"Mengandungi rempah.","src":"manual"}],"en":[{"def":"spiced","src":"enwikt"}],"pri":14}
 {"id":"ms_berempat","k":"berempat","pos":["verb"],"root":"empat","ms":[{"def":"Yang empat jumlahnya, berjumlah empat.","src":"mswikt"}],"en":[{"def":"the four of us/them; in a group of four","src":"enwikt"}],"pri":12}
@@ -1912,7 +1912,7 @@
 {"id":"ms_berentetan","k":"berentetan","pos":["adj"],"en":[{"def":"successive, one after another","src":"manual"}],"pri":1}
 {"id":"ms_bererti","k":"bererti","pos":["adj","verb"],"ipa":"[bə.rə(r).ti]","root":"erti","ms":[{"def":"Membawa maksud.","src":"manual","pos":"verb"},{"def":"Penting atau berguna.","src":"manual","pos":"adj"}],"en":[{"def":"having meaning; meaningful","src":"enwikt","pos":"adj"},{"def":"having use; useful","src":"enwikt","pos":"adj"},{"def":"to mean","src":"enwikt","pos":"verb"}],"syn":["bermakna","berguna","berfaedah","mustahak","penting","bermaksud"],"ex":[{"ms":"Kata 'mangan' bererti 'makan' dalam bahasa Jawa.","en":"The word 'mangan' means 'to eat' in Javanese.","src":"enwikt"}],"pri":21}
 {"id":"ms_beres","k":"beres","pos":["verb","adj"],"ms":[{"def":"Melakukan suatu perkara hingga selesai.","src":"mswikt","pos":"verb"},{"def":"Sudah selesai atau siap; berjaya dilakukan.","src":"mswikt","pos":"adj"}],"en":[{"def":"settled, done, in order","src":"manual","pos":"adj"}],"pri":7}
-{"id":"ms_beresok","k":"beresok","pos":["noun","adv"],"en":[{"def":"alternative form of esok","of":"esok","src":"enwikt","pos":"noun"}],"pri":2}
+{"id":"ms_beresok","k":"beresok","pos":["noun","adv"],"ms":[{"def":"Bentuk lain bagi \"esok\".","src":"manual","pos":"noun"}],"en":[{"def":"alternative form of esok","of":"esok","src":"enwikt","pos":"noun"}],"pri":2}
 {"id":"ms_beret","k":"beret","pos":["noun"],"en":[{"def":"beret","src":"manual"}],"pri":1}
 {"id":"ms_berevolusi","k":"berevolusi","pos":["verb"],"root":"evolusi","ms":[{"def":"Berkembang secara beransur-ansur.","src":"mswikt"}],"en":[{"def":"to evolve","src":"enwikt"}],"syn":["memperkembangkan"],"pri":13}
 {"id":"ms_berezeki","k":"berezeki","pos":["verb"],"root":"rezeki","ms":[{"def":"Mendapat rezeki.","src":"manual"}],"en":[{"def":"to have luck; to have sustenance","src":"enwikt"}],"pri":6}
@@ -1981,7 +1981,7 @@
 {"id":"ms_bergembar-gembur","k":"bergembar-gembur","pos":["verb"],"en":[{"def":"to boast, bluster","src":"manual"}],"pri":1}
 {"id":"ms_bergembira","k":"bergembira","pos":["verb"],"root":"gembira","ms":[{"def":"Bersuka ria.","src":"manual"}],"en":[{"def":"to be happy","src":"enwikt"}],"syn":["bersukacita"],"pri":8}
 {"id":"ms_bergembung","k":"bergembung","pos":["adj"],"en":[{"def":"swollen, inflated","src":"manual"}],"pri":1}
-{"id":"ms_bergembut-gembut","k":"bergembut-gembut","pos":["verb"],"en":[{"def":"to throb, move up and down","src":"manual"}],"pri":2}
+{"id":"ms_bergembut-gembut","k":"bergembut-gembut","pos":["verb"],"ms":[{"def":"Bergerak naik turun.","src":"manual"}],"en":[{"def":"to throb, move up and down","src":"manual"}],"pri":2}
 {"id":"ms_bergemeresik","k":"bergemeresik","pos":["verb"],"en":[{"def":"to rustle","src":"manual"}],"syn":["menggeresek"],"pri":1}
 {"id":"ms_bergemerincing","k":"bergemerincing","pos":["verb"],"en":[{"def":"to jingle, jangle, jingle-jangle","src":"wn"}],"pri":1}
 {"id":"ms_bergemerlapan","k":"bergemerlapan","pos":["verb"],"en":[{"def":"to sparkle, scintillate, coruscate","src":"wn"}],"pri":1}
@@ -2015,7 +2015,7 @@
 {"id":"ms_bergirang_hati","k":"bergirang hati","pos":["verb"],"ms":[{"def":"Berasa gembira.","src":"manual"}],"en":[{"def":"to be delighted; to feel cheerful at heart","src":"enwikt"}],"pri":7}
 {"id":"ms_bergocoh","k":"bergocoh","pos":["verb"],"ms":[{"def":"Bertumbuk.","src":"manual"}],"en":[{"def":"to fight with fists","src":"manual"}],"pri":3}
 {"id":"ms_bergolak","k":"bergolak","pos":["verb"],"ms":[{"def":"Mendidih.","src":"manual"},{"def":"Tidak aman.","src":"manual"}],"en":[{"def":"to boil, seethe","src":"manual"},{"def":"to be in turmoil","src":"manual"}],"pri":4}
-{"id":"ms_bergolek","k":"bergolek","pos":["verb"],"en":[{"def":"to roll","src":"manual"}],"pri":2}
+{"id":"ms_bergolek","k":"bergolek","pos":["verb"],"ms":[{"def":"Bergerak dengan berpusing-pusing.","src":"manual"}],"en":[{"def":"to roll","src":"manual"}],"pri":2}
 {"id":"ms_bergolek-golek","k":"bergolek-golek","pos":["verb"],"en":[{"def":"to roll, turn over","src":"wn"}],"pri":1}
 {"id":"ms_bergomol","k":"bergomol","pos":["verb"],"root":"gomol","ms":[{"def":"Bergelut dan berpelukan.","src":"manual"}],"en":[{"def":"to wrestle; to grapple; to tussle","src":"enwikt"}],"pri":7}
 {"id":"ms_bergomol-gomol","k":"bergomol-gomol","pos":["verb"],"root":"gomol","ms":[{"def":"Bergelut berulang kali.","src":"manual"}],"en":[{"def":"to wrestle or tussle repeatedly","src":"enwikt"}],"pri":6}
@@ -2026,12 +2026,12 @@
 {"id":"ms_bergraduasi","k":"bergraduasi","pos":["verb"],"ipa":"[bə(r).ɡra.du.a.si]","root":"graduasi","ms":[{"def":"Menamatkan pengajian di universiti.","src":"manual"}],"en":[{"def":"to graduate","tag":["intransitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_bergris","k":"bergris","pos":["adj"],"en":[{"def":"greasy","src":"manual"}],"pri":1}
 {"id":"ms_berguam","k":"berguam","pos":["verb"],"root":"guam","en":[{"def":"to litigate","src":"manual"},{"def":"to quarrel","src":"manual"}],"pri":1}
-{"id":"ms_berguguran","k":"berguguran","pos":["verb"],"root":"gugur","en":[{"def":"to fall in large numbers (of leaves)","src":"manual"}],"pri":2}
+{"id":"ms_berguguran","k":"berguguran","pos":["verb"],"root":"gugur","ms":[{"def":"Jatuh dengan banyak (tentang daun).","src":"manual"}],"en":[{"def":"to fall in large numbers (of leaves)","src":"manual"}],"pri":2}
 {"id":"ms_bergula","k":"bergula","pos":["verb"],"root":"gula","ms":[{"def":"Mengandungi gula.","src":"manual"}],"en":[{"def":"to contain sugar","src":"enwikt"}],"pri":12}
 {"id":"ms_bergulat","k":"bergulat","pos":["verb"],"ms":[{"def":"Bergelut untuk menjatuhkan lawan.","src":"manual"}],"en":[{"def":"to wrestle","src":"wn"}],"syn":["bergusti"],"pri":3}
 {"id":"ms_berguling","k":"berguling","pos":["verb"],"root":"guling","ms":[{"def":"Bergerak sambil berputar.","src":"manual"}],"en":[{"def":"to toss","note":"to roll around as in restless sleep","src":"enwikt"}],"pri":8}
 {"id":"ms_bergulingan","k":"bergulingan","pos":["verb"],"en":[{"def":"to roll, turn over","src":"wn"}],"pri":1}
-{"id":"ms_berguling-guling","k":"berguling-guling","pos":["verb"],"root":"guling","en":[{"def":"to roll, turn over","src":"wn"},{"def":"to thrash, toss, thresh","src":"wn"},{"def":"to undulate","src":"wn"}],"pri":2}
+{"id":"ms_berguling-guling","k":"berguling-guling","pos":["verb"],"root":"guling","ms":[{"def":"Bergolek berulang kali.","src":"manual"}],"en":[{"def":"to roll, turn over","src":"wn"},{"def":"to thrash, toss, thresh","src":"wn"},{"def":"to undulate","src":"wn"}],"pri":2}
 {"id":"ms_bergulung-gulung","k":"bergulung-gulung","pos":["verb","adj"],"root":"gulung","ms":[{"def":"Bergerak sambil bergulung.","src":"manual","pos":"verb"}],"en":[{"def":"to roll in (of waves, smoke)","src":"manual","pos":"verb"},{"def":"in rolls","src":"manual","pos":"adj"}],"pri":7}
 {"id":"ms_bergulut-gulut","k":"bergulut-gulut","pos":["verb"],"en":[{"def":"to hurry, rush","src":"manual"}],"pri":1}
 {"id":"ms_bergumam","k":"bergumam","pos":["verb"],"en":[{"def":"to mutter, mumble, maunder","src":"wn"}],"pri":1}
@@ -2042,7 +2042,7 @@
 {"id":"ms_bergunung","k":"bergunung","pos":["adj"],"root":"gunung","ms":[{"def":"Mempunyai gunung.","src":"mswikt"}],"pri":6}
 {"id":"ms_bergunung-ganang","k":"bergunung-ganang","pos":["adj"],"root":"gunung-ganang","ms":[{"def":"Mempunyai banyak gunung.","src":"mswikt"}],"en":[{"def":"mountainous","src":"wn"}],"syn":["bergunung-gunung"],"pri":7}
 {"id":"ms_bergunung-gunung","k":"bergunung-gunung","pos":["verb","adj"],"root":"gunung","ms":[{"def":"Mempunyai banyak gunung.","src":"manual","pos":"adj"}],"en":[{"def":"mountainous","src":"enwikt","pos":"verb"}],"pri":13}
-{"id":"ms_bergurah","k":"bergurah","pos":["verb"],"en":[{"def":"to gargle, rinse the mouth","src":"manual"}],"pri":2}
+{"id":"ms_bergurah","k":"bergurah","pos":["verb"],"ms":[{"def":"Berkumur.","src":"manual"}],"en":[{"def":"to gargle, rinse the mouth","src":"manual"}],"pri":2}
 {"id":"ms_bergurau","k":"bergurau","pos":["verb"],"root":"gurau","ms":[{"def":"Berjenaka.","src":"manual"}],"en":[{"def":"to joke, jest","src":"manual"}],"syn":["melawak","berolok-olok","berseloroh","berjenaka","bercanda"],"pri":13}
 {"id":"ms_bergurau_senda","k":"bergurau senda","pos":["verb"],"en":[{"def":"to joke, banter","src":"manual"}],"pri":1}
 {"id":"ms_bergusti","k":"bergusti","pos":["verb"],"root":"gusti","ms":[{"def":"Berlawan gusti.","src":"manual"}],"en":[{"def":"to wrestle","src":"enwikt"}],"syn":["bergulat","bergelut","melawan","bergaduh","berkelahi","beradu","bercakar-cakaran","bergocoh"],"pri":10}
@@ -2098,7 +2098,7 @@
 {"id":"ms_berhijrah","k":"berhijrah","pos":["verb"],"ms":[{"def":"Berpindah ke tempat lain.","src":"manual"}],"en":[{"def":"to migrate","src":"manual"}],"pri":14}
 {"id":"ms_berhikmah","k":"berhikmah","pos":["verb"],"root":"hikmah","ms":[{"def":"Dengan hikmah.","src":"mswikt"}],"pri":6}
 {"id":"ms_berhimpit","k":"berhimpit","pos":["verb"],"ms":[{"def":"Bersesak rapat.","src":"manual"}],"en":[{"def":"to be pressed together, be squeezed","src":"manual"}],"pri":7}
-{"id":"ms_berhimpit-himpit","k":"berhimpit-himpit","pos":["verb"],"en":[{"def":"to crowd together, be packed","src":"manual"}],"syn":["berpusu-pusu"],"pri":2}
+{"id":"ms_berhimpit-himpit","k":"berhimpit-himpit","pos":["verb"],"ms":[{"def":"Berada dalam keadaan sangat rapat.","src":"manual"}],"en":[{"def":"to crowd together, be packed","src":"manual"}],"syn":["berpusu-pusu"],"pri":2}
 {"id":"ms_berhimpun","k":"berhimpun","pos":["verb"],"root":"himpun","ms":[{"def":"Berkumpul.","src":"manual"}],"en":[{"def":"to gather, assemble","src":"manual"}],"pri":15}
 {"id":"ms_berhingga","k":"berhingga","pos":["verb"],"root":"hingga","ms":[{"def":"Ada hadnya.","src":"manual"}],"en":[{"def":"limited; having a limit or bound","src":"enwikt"}],"pri":7}
 {"id":"ms_berhitung","k":"berhitung","pos":["verb"],"root":"hitung","ms":[{"def":"Membuat kira-kira, berkira-kira.","src":"mswikt"}],"en":[{"def":"to count, do sums","src":"manual"}],"pri":7}
@@ -2134,7 +2134,7 @@
 {"id":"ms_berikhtiar","k":"berikhtiar","pos":["verb"],"root":"ikhtiar","ms":[{"def":"Berusaha mencari jalan.","src":"manual"}],"en":[{"def":"to try, make an effort","src":"manual"}],"syn":["berusaha"],"pri":6}
 {"id":"ms_beriklan","k":"beriklan","pos":["verb"],"ipa":"[bə.ri.klan]","root":"iklan","ms":[{"def":"Membuat atau mempunyai iklan.","src":"manual"}],"en":[{"def":"to contain adverts or ads","src":"enwikt"}],"ex":[{"ms":"halaman beriklan","en":"page with adverts (lit. \"page that contains adverts\")","src":"enwikt"}],"pri":18}
 {"id":"ms_beriklim","k":"beriklim","pos":["verb"],"root":"iklim","ms":[{"def":"Mempunyai iklim tertentu.","src":"manual"}],"en":[{"def":"to have a climate","src":"enwikt"}],"pri":16}
-{"id":"ms_berikrar","k":"berikrar","pos":["verb"],"root":"ikrar","en":[{"def":"to pledge, vow","src":"manual"}],"pri":2}
+{"id":"ms_berikrar","k":"berikrar","pos":["verb"],"root":"ikrar","ms":[{"def":"Membuat janji dengan sungguh-sungguh.","src":"manual"}],"en":[{"def":"to pledge, vow","src":"manual"}],"pri":2}
 {"id":"ms_berikut","k":"berikut","pos":["verb"],"root":"ikut","forms":["berikutnya"],"ms":[{"def":"Menyusul selepas ini.","src":"manual"}],"en":[{"def":"to follow","src":"enwikt"}],"syn":["ikut","ikut serta","membuntuti","mencontoh","menelusuri","menganut","menguntit","menguntiti"],"pri":17}
 {"id":"ms_berikutan","k":"berikutan","pos":["adv"],"root":"ikut","ms":[{"def":"Akibat daripada sesuatu.","src":"manual"}],"en":[{"def":"following, subsequently, as a result of","src":"manual"}],"pri":13}
 {"id":"ms_berikutnya","k":"berikutnya","pos":["adj","adv"],"root":"ikut","ms":[{"def":"Yang menyusul selepas ini.","src":"manual","pos":"adj"}],"en":[{"def":"next, following","src":"enwikt","pos":"adj"},{"def":"subsequently; following","src":"enwikt","pos":"adv"}],"syn":["selanjutnya"],"ex":[{"ms":"Sila baca halaman berikutnya.","en":"Please read the next page.","src":"enwikt"},{"ms":"Dia menyelesaikan bab pertama, dan berikutnya dia berehat.","en":"He finished the first chapter, and subsequently he rested.","src":"enwikt"}],"pri":24}
@@ -2177,7 +2177,7 @@
 {"id":"ms_berjajaran","k":"berjajaran","pos":["verb"],"en":[{"def":"to be in rows, line up","src":"manual"}],"pri":1}
 {"id":"ms_berjalan","k":"berjalan","pos":["verb"],"root":"jalan","alt":["bŭr-jalan"],"ms":[{"def":"Bergerak dengan melangkahkan kaki","src":"mswikt"},{"def":"Bergerak dari satu tempat ke tempat lain","src":"mswikt"},{"def":"Berlangsung, berlaku.","src":"mswikt"}],"en":[{"def":"to walk","src":"enwikt"}],"ex":[{"ms":"Kamu berjalan dengan baik sekali selepas patah kaki tempoh hari.","src":"mswikt","s":0}],"pri":64}
 {"id":"ms_berjalan-jalan","k":"berjalan-jalan","pos":["verb"],"root":"jalan","ms":[{"def":"Bersiar-siar.","src":"mswikt"}],"en":[{"def":"to talk a walk","src":"enwikt"}],"pri":27}
-{"id":"ms_berjalan_kaki","k":"berjalan kaki","pos":["verb","adv","adj"],"en":[{"def":"to walk","src":"wn","pos":"verb"},{"def":"to foot, hoof, hoof it","src":"wn","pos":"verb"},{"def":"afoot","src":"wn","pos":"adv"}],"pri":2}
+{"id":"ms_berjalan_kaki","k":"berjalan kaki","pos":["verb","adv","adj"],"ms":[{"def":"Bergerak dengan kaki.","src":"manual","pos":"verb"},{"def":"Dengan berjalan.","src":"manual","pos":"adv"}],"en":[{"def":"to walk","src":"wn","pos":"verb"},{"def":"to foot, hoof, hoof it","src":"wn","pos":"verb"},{"def":"afoot","src":"wn","pos":"adv"}],"pri":2}
 {"id":"ms_berjalan_mendada","k":"berjalan mendada","pos":["verb"],"en":[{"def":"to walk with the chest out, swagger","src":"manual"}],"pri":1}
 {"id":"ms_berjalan_rengkat","k":"berjalan rengkat","pos":["verb"],"en":[{"def":"to hitch, hobble, limp","src":"wn"}],"pri":1}
 {"id":"ms_berjalan_terhuyung-hayang","k":"berjalan terhuyung-hayang","pos":["verb"],"ms":[{"def":"Berjalan dengan badan tidak seimbang.","src":"manual"}],"en":[{"def":"to stagger, reel, totter","src":"manual"}],"syn":["terhuyung-hayang","gelayaran"],"pri":3}
@@ -2195,7 +2195,7 @@
 {"id":"ms_berjantang","k":"berjantang","pos":["adj"],"en":[{"def":"clear, plainly visible","src":"manual"}],"pri":1}
 {"id":"ms_berjarah","k":"berjarah","pos":["noun"],"ms":[{"def":"Ziarah; melawat seseorang atau suatu kawasan.","tag":["Sarawak"],"src":"mswikt"}],"pri":6}
 {"id":"ms_berjarak","k":"berjarak","pos":["verb"],"ms":[{"def":"Mempunyai jarak.","src":"manual"}],"en":[{"def":"to be spaced, be at a distance (of)","src":"manual"}],"pri":14}
-{"id":"ms_berjasa","k":"berjasa","pos":["verb","adj"],"en":[{"def":"to render service","src":"manual","pos":"verb"},{"def":"meritorious","src":"manual","pos":"adj"}],"pri":2}
+{"id":"ms_berjasa","k":"berjasa","pos":["verb","adj"],"ms":[{"def":"Melakukan jasa.","src":"manual","pos":"verb"},{"def":"Mempunyai jasa.","src":"manual","pos":"adj"}],"en":[{"def":"to render service","src":"manual","pos":"verb"},{"def":"meritorious","src":"manual","pos":"adj"}],"pri":2}
 {"id":"ms_berjatuhan","k":"berjatuhan","pos":["verb"],"root":"jatuh","ms":[{"def":"Jatuh dengan banyak.","src":"manual"}],"en":[{"def":"to fall in large numbers","src":"enwikt"}],"pri":6}
 {"id":"ms_berjauhan","k":"berjauhan","pos":["adj"],"root":"jauh","ms":[{"def":"Jauh antara satu sama lain.","src":"manual"}],"en":[{"def":"far apart","src":"manual"}],"pri":15}
 {"id":"ms_berjawab","k":"berjawab","pos":["adj","verb"],"root":"jawab","ms":[{"def":"Mendapat jawapan.","src":"manual","pos":"verb"}],"en":[{"def":"having an answer; answered","src":"enwikt","pos":"adj"}],"ex":[{"ms":"soalan berjawab","en":"answered question","src":"enwikt"}],"pri":18}
@@ -2272,7 +2272,7 @@
 {"id":"ms_berkala","k":"berkala","pos":["adj"],"root":"kala","ms":[{"def":"Menuruti kala.","src":"mswikt"},{"def":"Berulang secara tetap.","src":"mswikt"}],"en":[{"def":"periodic; regular; occurring at intervals","src":"enwikt"}],"pri":36}
 {"id":"ms_berkala-kala","k":"berkala-kala","pos":["verb"],"root":"kala","ms":[{"def":"Berlaku dari semasa ke semasa.","src":"manual"}],"en":[{"def":"occurring periodically; from time to time","src":"enwikt"}],"pri":7}
 {"id":"ms_berkaliber","k":"berkaliber","pos":["adj"],"en":[{"def":"capable, of high calibre","src":"manual"}],"pri":1}
-{"id":"ms_berkalih","k":"berkalih","pos":["verb"],"en":[{"def":"to shift, change direction","src":"manual"}],"pri":2}
+{"id":"ms_berkalih","k":"berkalih","pos":["verb"],"ms":[{"def":"Beralih.","src":"manual"}],"en":[{"def":"to shift, change direction","src":"manual"}],"pri":2}
 {"id":"ms_berkali-kali","k":"berkali-kali","pos":["adv"],"root":"kali","ms":[{"def":"Banyak kali; berulang-ulang.","src":"manual"}],"en":[{"def":"repeatedly, again and again","src":"manual"}],"pri":25}
 {"id":"ms_berkampung","k":"berkampung","pos":["noun"],"root":"kampung","ms":[{"def":"Berhimpun, berkumpul.","src":"mswikt"}],"pri":6}
 {"id":"ms_ber-_-kan","k":"ber- -kan","pos":["affix"],"ipa":"[be.r- -kan]","ms":[{"def":"Imbuhan pembentuk kata kerja yang bermaksud menjadikan sebagai.","src":"manual"}],"en":[{"def":"Forms an intransitive verb meaning \"to have the [noun complement] as the [base]\"","src":"enwikt"}],"ex":[{"ms":"rancangan","en":"plan","src":"enwikt"},{"ms":"berdasarkan rancangan","en":"to be based on the plan","src":"enwikt"},{"ms":"komunisme","en":"communism","src":"enwikt"},{"ms":"bertemakan komunisme","en":"communism-themed","src":"enwikt"}],"pri":6}
@@ -2308,7 +2308,7 @@
 {"id":"ms_berkecai","k":"berkecai","pos":["verb"],"root":"kecai","ms":[{"def":"Pecah menjadi kepingan kecil.","src":"manual"}],"en":[{"def":"to shatter; to break into pieces","src":"enwikt"}],"syn":["hancur"],"pri":14}
 {"id":"ms_berkecai-kecai","k":"berkecai-kecai","pos":["verb"],"root":"kecai","ms":[{"def":"Hancur menjadi serpihan kecil.","src":"manual"}],"en":[{"def":"shattered into tiny pieces","src":"enwikt"}],"pri":6}
 {"id":"ms_berkecambah","k":"berkecambah","pos":["verb"],"en":[{"def":"to sprout, germinate, spud","src":"wn"}],"pri":1}
-{"id":"ms_berkecamuk","k":"berkecamuk","pos":["verb"],"en":[{"def":"to rage, be in turmoil","src":"manual"}],"pri":2}
+{"id":"ms_berkecamuk","k":"berkecamuk","pos":["verb"],"ms":[{"def":"Berlaku dengan hebat atau kacau.","src":"manual"}],"en":[{"def":"to rage, be in turmoil","src":"manual"}],"pri":2}
 {"id":"ms_berkecimpung","k":"berkecimpung","pos":["verb"],"ipa":"/bər.kə.t͡ʃim.puŋ/","ms":[{"def":"Bermain dalam air sambil menepuk-nepuknya (hingga berbunyi).","src":"mswikt"},{"def":"Melibatkan diri dengan giat dalam sesuatu bidang.","tag":["kiasan"],"src":"manual"}],"en":[{"def":"to in","note":"Menceburkan diri","src":"mswikt"}],"ex":[{"ms":"Kejayaan-kejayaan yang diperolehi ini adalah alat untuk para belia berkecimpung mencorakkan masa depan negara.","src":"mswikt","s":1}],"pri":18}
 {"id":"ms_berkecuali","k":"berkecuali","pos":["adj"],"root":"kecuali","ms":[{"def":"Tidak berpihak kepada mana-mana pihak.","src":"mswikt"},{"def":"Ada pengecualian (sesuatu yang tidak dilibatkan).","src":"mswikt"}],"en":[{"def":"neutrality","note":"state of being neutral; taking no part on either side","src":"enwikt"}],"pri":21}
 {"id":"ms_berkecumik","k":"berkecumik","pos":["verb"],"ms":[{"def":"Menggerakkan bibir tanpa suara.","src":"manual"}],"en":[{"def":"to move the lips, mumble","src":"manual"}],"syn":["menggumam"],"pri":2}
@@ -2331,7 +2331,7 @@
 {"id":"ms_berkelanjutan","k":"berkelanjutan","pos":["noun","verb"],"root":"lanjut","ms":[{"def":"Berterusan.","src":"manual","pos":"verb"}],"en":[{"def":"continuous; ongoing; sustainable","src":"enwikt","pos":"noun"}],"pri":6}
 {"id":"ms_berkelas","k":"berkelas","pos":["adj"],"root":"kelas","en":[{"def":"classy","src":"manual"},{"def":"divided into classes","src":"manual"}],"pri":1}
 {"id":"ms_berkelayakan","k":"berkelayakan","pos":["adj"],"root":"layak","ms":[{"def":"Mempunyai kelayakan.","src":"manual"}],"en":[{"def":"qualified","src":"wn"}],"syn":["berkemampuan","berijazah","berkelulusan"],"pri":13}
-{"id":"ms_berkelebihan","k":"berkelebihan","pos":["adj"],"root":"lebih","en":[{"def":"having an advantage","src":"manual"},{"def":"more than enough","src":"manual"}],"pri":2}
+{"id":"ms_berkelebihan","k":"berkelebihan","pos":["adj"],"root":"lebih","ms":[{"def":"Mempunyai kelebihan.","src":"manual"}],"en":[{"def":"having an advantage","src":"manual"},{"def":"more than enough","src":"manual"}],"pri":2}
 {"id":"ms_berkeliaran","k":"berkeliaran","pos":["verb"],"root":"liar","en":[{"def":"to roam, wander about","src":"manual"}],"pri":1}
 {"id":"ms_berkeliling","k":"berkeliling","pos":["verb","adv"],"root":"keliling","ms":[{"def":"Pergi mengelilingi sesuatu.","src":"manual","pos":"verb"}],"en":[{"def":"to go around, tour","src":"manual","pos":"verb"},{"def":"around","src":"manual","pos":"adv"}],"pri":11}
 {"id":"ms_berkelip","k":"berkelip","pos":["verb"],"root":"kelip","ms":[{"def":"Bersinar sekejap terang sekejap padam.","src":"manual"}],"en":[{"def":"to blink, twinkle, flicker","src":"manual"}],"syn":["berkedip-kedip","berkelip-kelip","berkedip","mengejapkan","mengerlip","berkelipan"],"pri":3}
@@ -2394,7 +2394,7 @@
 {"id":"ms_berkerut","k":"berkerut","pos":["verb","adj"],"ms":[{"def":"Menjadi kerut.","src":"manual","pos":"verb"},{"def":"Mempunyai kerut.","src":"manual","pos":"adj"}],"en":[{"def":"to wrinkle, frown","src":"manual","pos":"verb"},{"def":"wrinkled","src":"manual","pos":"adj"}],"pri":4}
 {"id":"ms_berkerut-kerut","k":"berkerut-kerut","pos":["adj"],"ms":[{"def":"Mempunyai banyak kedut.","src":"manual"}],"en":[{"def":"wrinkled, full of creases","src":"manual"}],"syn":["berkerepot"],"pri":7}
 {"id":"ms_berkesan","k":"berkesan","pos":["adj"],"root":"kesan","ms":[{"def":"Mendatangkan hasil yang dikehendaki.","src":"manual"}],"en":[{"def":"effective","note":"having the power to produce a required effect or effects","src":"enwikt"}],"syn":["efektif","mujarab"],"pri":22}
-{"id":"ms_berketak","k":"berketak","pos":["verb"],"en":[{"def":"to cackle (of a hen)","src":"manual"}],"pri":2}
+{"id":"ms_berketak","k":"berketak","pos":["verb"],"ms":[{"def":"Berbunyi seperti ayam betina.","src":"manual"}],"en":[{"def":"to cackle (of a hen)","src":"manual"}],"pri":2}
 {"id":"ms_berketakutan","k":"berketakutan","pos":["adj"],"root":"takut","en":[{"def":"afraid, frightened","src":"manual"}],"pri":1}
 {"id":"ms_berketam","k":"berketam","pos":["verb"],"root":"ketam","ms":[{"def":"(telah) dilicinkan dengan ketam, diketam.","src":"mswikt"}],"pri":6}
 {"id":"ms_berketar","k":"berketar","pos":["verb"],"root":"ketar","ms":[{"def":"Menggigil.","src":"manual"}],"en":[{"def":"to tremble; to shiver","src":"enwikt"}],"pri":6}
@@ -2403,7 +2403,7 @@
 {"id":"ms_berketuk","k":"berketuk","pos":["verb"],"en":[{"def":"to cluck, cackle","src":"manual"}],"pri":1}
 {"id":"ms_berketul-ketul","k":"berketul-ketul","pos":["adj"],"root":"ketul","en":[{"def":"lumpy, in lumps","src":"manual"}],"pri":1}
 {"id":"ms_berkeupayaan","k":"berkeupayaan","pos":["adj"],"root":"upaya","ms":[{"def":"Mempunyai kebolehan.","src":"manual"}],"en":[{"def":"capable","src":"wn"}],"syn":["berdaya","berkebolehan"],"pri":7}
-{"id":"ms_berkewajiban","k":"berkewajiban","pos":["verb"],"ipa":"[bə(r).kə.wa.d͡ʒe.ban]","root":"wajib","en":[{"def":"alternative form of berkewajipan","of":"berkewajipan","src":"enwikt"}],"pri":2}
+{"id":"ms_berkewajiban","k":"berkewajiban","pos":["verb"],"ipa":"[bə(r).kə.wa.d͡ʒe.ban]","root":"wajib","ms":[{"def":"Bentuk lain bagi \"berkewajipan\".","src":"manual"}],"en":[{"def":"alternative form of berkewajipan","of":"berkewajipan","src":"enwikt"}],"pri":2}
 {"id":"ms_berkewajipan","k":"berkewajipan","pos":["verb"],"ipa":"[bə(r).kə.wa.d͡ʒe.pan]","root":"kewajipan","alt":["berkewajiban"],"ms":[{"def":"Mempunyai kewajipan.","src":"manual"}],"en":[{"def":"to have an obligation","src":"enwikt"}],"pri":7}
 {"id":"ms_berkeyakinan","k":"berkeyakinan","pos":["verb"],"root":"yakin","ms":[{"def":"Mempunyai keyakinan.","src":"manual"}],"en":[{"def":"to have confidence; to be confident","src":"enwikt"}],"pri":6}
 {"id":"ms_berkhalwat","k":"berkhalwat","pos":["verb"],"ipa":"[bə(r).xal.wat]","root":"khalwat","ms":[{"def":"Berdua-duaan dengan bukan muhrim di tempat sunyi.","src":"manual"}],"en":[{"def":"to be alone with an unmarried partner in a hidden and obscured place","tag":["law","Islam"],"src":"enwikt"},{"def":"to be in solitude, to retreat","tag":["uncommon"],"src":"enwikt"}],"pri":6}
@@ -2412,10 +2412,10 @@
 {"id":"ms_berkhemah","k":"berkhemah","pos":["verb"],"root":"khemah","ms":[{"def":"Tinggal di dalam khemah.","src":"manual"}],"en":[{"def":"to camp, bivouac, tent","src":"wn"}],"pri":13}
 {"id":"ms_berkhianat","k":"berkhianat","pos":["verb"],"en":[{"def":"to betray, be treacherous","src":"manual"}],"pri":1}
 {"id":"ms_berkhidmat","k":"berkhidmat","pos":["verb"],"root":"khidmat","ms":[{"def":"Bekerja untuk pihak lain atau untuk masyarakat.","src":"manual"}],"en":[{"def":"to serve","note":"to work for","src":"enwikt"}],"pri":29}
-{"id":"ms_berkhutbah","k":"berkhutbah","pos":["verb"],"en":[{"def":"to preach, give a sermon","src":"manual"}],"pri":2}
+{"id":"ms_berkhutbah","k":"berkhutbah","pos":["verb"],"ms":[{"def":"Menyampaikan khutbah.","src":"manual"}],"en":[{"def":"to preach, give a sermon","src":"manual"}],"pri":2}
 {"id":"ms_berkibar","k":"berkibar","pos":["verb"],"root":"kibar","ms":[{"def":"Bergerak-gerak ditiup angin.","src":"manual"}],"en":[{"def":"to flutter, fly, wave (of a flag)","src":"manual"}],"pri":6}
 {"id":"ms_berkibaran","k":"berkibaran","pos":["verb"],"en":[{"def":"to flutter, wave (of many flags)","src":"manual"}],"pri":1}
-{"id":"ms_berkibar-kibar","k":"berkibar-kibar","pos":["verb"],"root":"kibar","en":[{"def":"to flutter, wave","src":"manual"}],"pri":2}
+{"id":"ms_berkibar-kibar","k":"berkibar-kibar","pos":["verb"],"root":"kibar","ms":[{"def":"Bergerak-gerak ditiup angin.","src":"manual"}],"en":[{"def":"to flutter, wave","src":"manual"}],"pri":2}
 {"id":"ms_berkicap","k":"berkicap","pos":["adj"],"root":"kicap","ms":[{"def":"Mengandungi kicap.","src":"manual"}],"en":[{"def":"soy sauce-based","src":"enwikt"},{"def":"sweaty, soaked in sweat","tag":["slang"],"src":"enwikt"},{"def":"bleeding","tag":["slang"],"src":"enwikt"}],"ex":[{"ms":"Masakan berkicap.","en":"Soy sauce-based dish.","src":"enwikt"}],"pri":18}
 {"id":"ms_berkicau","k":"berkicau","pos":["verb"],"root":"kicau","ms":[{"def":"Mengeluarkan bunyi berulang-ulang (tentang burung).","src":"manual"}],"en":[{"def":"to chirp; to twitter; to sing (to make a short, high-pitched sound, usually of magpies)","src":"enwikt"},{"def":"to chatter; to babble (to talk quickly and continuously)","tag":["figuratively"],"src":"enwikt"},{"def":"to tweet","tag":["Twitter"],"src":"enwikt"}],"syn":["berciak","bebel","celoteh","berciap"],"ex":[{"ms":"Burung murai itu berkicau pada waktu pagi.","en":"The magpie-robin chirps in the morning.","src":"enwikt"},{"ms":"Budak kecil itu berkicau tanpa henti.","en":"The little child chatters non-stop.","src":"enwikt"}],"pri":32}
 {"id":"ms_berkik","k":"berkik","pos":["noun"],"en":[{"def":"snipe","src":"wn"}],"pri":1}
@@ -2425,7 +2425,7 @@
 {"id":"ms_berkilatan","k":"berkilatan","pos":["verb"],"en":[{"def":"to gleam, flash","src":"manual"}],"pri":1}
 {"id":"ms_berkilat-kilat","k":"berkilat-kilat","pos":["verb"],"root":"kilat","ms":[{"def":"Bercahaya berulang kali.","src":"manual"}],"en":[{"def":"to gleam, flash","src":"manual"}],"pri":7}
 {"id":"ms_berkilau","k":"berkilau","pos":["adj","verb"],"ms":[{"def":"Memancarkan cahaya yang bergemerlapan.","src":"manual","pos":"verb"}],"en":[{"def":"luminous","note":"emitting light; glowing brightly","src":"enwikt","pos":"adj"}],"syn":["berkilat","bersinar-sinar"],"pri":30}
-{"id":"ms_berkilau-kilauan","k":"berkilau-kilauan","pos":["verb"],"en":[{"def":"to sparkle, glitter","src":"manual"}],"syn":["merelap","merelap-relap"],"pri":2}
+{"id":"ms_berkilau-kilauan","k":"berkilau-kilauan","pos":["verb"],"ms":[{"def":"Bersinar-sinar.","src":"manual"}],"en":[{"def":"to sparkle, glitter","src":"manual"}],"syn":["merelap","merelap-relap"],"pri":2}
 {"id":"ms_berkipas","k":"berkipas","pos":["verb"],"root":"kipas","ms":[{"def":"Menyejukkan badan dengan kipas.","src":"manual"}],"en":[{"def":"to fan oneself","src":"manual"}],"pri":4}
 {"id":"ms_berkira-kira","k":"berkira-kira","pos":["verb"],"root":"kira","ms":[{"def":"Bercadang; berniat; bertujuan (membuat sesuatu).","src":"mswikt"},{"def":"Lama sudah dia berkira-kira hendak melanjutkan pelajarannya ke seberang laut.","src":"mswikt"},{"def":"Berfikir-fikir; menimbang.","src":"mswikt"},{"def":"Dia mengeluarkan kata-kata itu dengan tidak berkira-kira lagi.","src":"mswikt"}],"en":[{"def":"to intend, plan","src":"manual"},{"def":"to weigh up, calculate","src":"manual"}],"pri":13}
 {"id":"ms_berkisah","k":"berkisah","pos":["verb"],"root":"kisah","ms":[{"def":"Bercerita.","src":"manual"}],"en":[{"def":"to tell a story; to relate to","src":"enwikt"}],"pri":6}
@@ -2434,7 +2434,7 @@
 {"id":"ms_berkitab","k":"berkitab","pos":["verb"],"root":"kitab","ms":[{"def":"Memakai buku suci.","src":"mswikt"}],"pri":6}
 {"id":"ms_berkitar","k":"berkitar","pos":["verb"],"root":"kitar","ms":[{"def":"Bergerak dalam pusingan yang berulang.","src":"manual"}],"en":[{"def":"to revolve, circulate","src":"manual"}],"pri":21}
 {"id":"ms_berkiut","k":"berkiut","pos":["verb"],"en":[{"def":"to squeak","src":"manual"}],"pri":1}
-{"id":"ms_berkobar","k":"berkobar","pos":["verb"],"en":[{"def":"to blaze, flare up","src":"manual"}],"syn":["melalak","memarak"],"pri":2}
+{"id":"ms_berkobar","k":"berkobar","pos":["verb"],"ms":[{"def":"Menyala dengan besar.","src":"manual"}],"en":[{"def":"to blaze, flare up","src":"manual"}],"syn":["melalak","memarak"],"pri":2}
 {"id":"ms_berkobar-kobar","k":"berkobar-kobar","pos":["verb","adj"],"ms":[{"def":"Penuh semangat.","src":"manual","pos":"adj"}],"en":[{"def":"to blaze","src":"manual","pos":"verb"},{"def":"passionate, fiery","src":"manual","pos":"adj"}],"syn":["berapi-api"],"pri":10}
 {"id":"ms_berkocak","k":"berkocak","pos":["verb"],"root":"kocak","ms":[{"def":"Bergerak-gerak (tentang air).","src":"manual"}],"en":[{"def":"to slosh; to ripple; to be agitated","src":"enwikt"}],"pri":6}
 {"id":"ms_berkocak-kocak","k":"berkocak-kocak","pos":["verb"],"root":"kocak","en":[{"def":"to ripple, splash about","src":"manual"}],"pri":1}
@@ -2445,10 +2445,10 @@
 {"id":"ms_berkomputer","k":"berkomputer","pos":["adj"],"root":"komputer","en":[{"def":"computerised","src":"manual"}],"pri":1}
 {"id":"ms_berkomunikasi","k":"berkomunikasi","pos":["verb"],"root":"komunikasi","ms":[{"def":"Bertukar-tukar maklumat.","src":"manual"}],"en":[{"def":"to communicate","note":"to impart information or knowledge of; to make known, to tell","src":"enwikt"}],"pri":17}
 {"id":"ms_berkongsi","k":"berkongsi","pos":["verb","adj"],"root":"kongsi","ms":[{"def":"Menggunakan atau memiliki bersama-sama.","src":"manual","pos":"verb"}],"en":[{"def":"to share","src":"manual","pos":"verb"},{"def":"shared, joint","src":"manual","pos":"adj"}],"syn":["kongsi"],"pri":20}
-{"id":"ms_berkonsultasi","k":"berkonsultasi","pos":["verb"],"en":[{"def":"to consult, confer with","src":"wn"}],"syn":["merujuk"],"pri":2}
+{"id":"ms_berkonsultasi","k":"berkonsultasi","pos":["verb"],"ms":[{"def":"Meminta nasihat atau berunding.","src":"manual"}],"en":[{"def":"to consult, confer with","src":"wn"}],"syn":["merujuk"],"pri":2}
 {"id":"ms_berkorban","k":"berkorban","pos":["verb"],"root":"korban","ms":[{"def":"Menyerahkan sesuatu yang berharga demi orang lain.","src":"manual"}],"en":[{"def":"to make sacrifices","src":"manual"}],"pri":18}
 {"id":"ms_berkota","k":"berkota","pos":["verb"],"ipa":"[bə(r).ko.tə]","root":"kota","ms":[{"def":"Mempunyai kota.","src":"manual"}],"en":[{"def":"to have a rampart","src":"enwikt"},{"def":"to have a city","src":"enwikt"},{"def":"to build a fort","tag":["obsolete"],"src":"enwikt"},{"def":"to be fulfilled and not broken (of a promise, words, etc.)","tag":["figurative"],"src":"enwikt"}],"syn":["berbenteng","ditepati"],"ant":["dimungkiri"],"ex":[{"ms":"petempatan berkota","en":"settlement that has a rampart","src":"enwikt"},{"ms":"negeri yang berkota besar","en":"state that has a big city","src":"enwikt"}],"pri":23}
-{"id":"ms_berkotakan","k":"berkotakan","pos":["verb"],"ipa":"[bə(r).ko.tə.kan]","root":"kota","en":[{"def":"to have as a rampart","tag":["obsolete"],"src":"enwikt"}],"pri":2}
+{"id":"ms_berkotakan","k":"berkotakan","pos":["verb"],"ipa":"[bə(r).ko.tə.kan]","root":"kota","ms":[{"def":"Menjadikan sesuatu sebagai kota.","src":"manual"}],"en":[{"def":"to have as a rampart","tag":["obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_berkotek","k":"berkotek","pos":["verb"],"root":"kotek","en":[{"def":"to cackle","src":"wn"}],"syn":["berketak"],"pri":1}
 {"id":"ms_berkrim","k":"berkrim","pos":["adj"],"root":"krim","ms":[{"def":"Mengandungi krim.","src":"manual"}],"en":[{"def":"creamy","note":"containing cream","src":"enwikt"}],"pri":8}
 {"id":"ms_berkristal","k":"berkristal","pos":["adj"],"ms":[{"def":"Berbentuk kristal.","src":"manual"}],"en":[{"def":"crystalline","note":"relating to crystals","src":"enwikt"}],"pri":9}
@@ -2461,12 +2461,12 @@
 {"id":"ms_berkubang","k":"berkubang","pos":["verb"],"root":"kubang","ms":[{"def":"Bergelumang","src":"mswikt"}],"en":[{"def":"intransitive of kubang","of":"kubang","src":"enwikt"},{"def":"to wallow in mud, dirt (of buffaloes or pigs)","src":"enwikt"},{"def":"to be stuck in something unpleasant","tag":["figuratively"],"src":"enwikt"}],"ex":[{"ms":"Miker nak jadi koba ke, berkubang di bendang tu?","src":"mswikt","s":0}],"pri":27}
 {"id":"ms_berkubu","k":"berkubu","pos":["verb"],"root":"kubu","ms":[{"def":"Mempunyai kubu atau bertahan di dalamnya.","src":"manual"}],"en":[{"def":"to be entrenched, have a stronghold","src":"manual"}],"pri":3}
 {"id":"ms_berkucing-kucing","k":"berkucing-kucing","pos":["verb"],"root":"kucing","ms":[{"def":"Sejenis permainan kanak-kanak.","src":"mswikt"},{"def":"Berlaku sumbang (laki-laki dan perempuan).","src":"mswikt"}],"pri":6}
-{"id":"ms_berkucur","k":"berkucur","pos":["verb"],"en":[{"def":"to flow, stream out","src":"manual"}],"syn":["mengucur"],"pri":2}
+{"id":"ms_berkucur","k":"berkucur","pos":["verb"],"ms":[{"def":"Mengalir keluar dengan banyak.","src":"manual"}],"en":[{"def":"to flow, stream out","src":"manual"}],"syn":["mengucur"],"pri":2}
 {"id":"ms_berkuda","k":"berkuda","pos":["verb"],"root":"kuda","ms":[{"def":"Mempunyai kuda.","src":"mswikt"}],"en":[{"def":"to ride a horse; to go horseback riding","src":"enwikt"}],"ex":[{"ms":"Mei Lin dan Xiao Chen berkuda ke padang rumput Mongolia Dalam.","en":"Mei Lin and Xiao Chen ride horses into the grasslands of Inner Mongolia.","src":"enwikt"}],"pri":25}
 {"id":"ms_berkudrat","k":"berkudrat","pos":["verb"],"root":"kudrat","ms":[{"def":"Mempunyai tenaga.","src":"manual"}],"en":[{"def":"having strength; powerful","src":"enwikt"}],"pri":6}
 {"id":"ms_berkuku","k":"berkuku","pos":["adj"],"root":"kuku","ms":[{"def":"Mempunyai kuku.","src":"manual"}],"en":[{"def":"having nails or claws","src":"manual"}],"pri":10}
 {"id":"ms_berkukur","k":"berkukur","pos":["verb"],"root":"kukur","ms":[{"def":"Berbunyi seperti burung tekukur.","src":"manual"}],"en":[{"def":"to coo (of a dove)","src":"enwikt"}],"pri":6}
-{"id":"ms_berkukus","k":"berkukus","pos":["verb"],"root":"kukus","en":[{"def":"to steam, give off steam","src":"manual"}],"pri":2}
+{"id":"ms_berkukus","k":"berkukus","pos":["verb"],"root":"kukus","ms":[{"def":"Mengeluarkan wap.","src":"manual"}],"en":[{"def":"to steam, give off steam","src":"manual"}],"pri":2}
 {"id":"ms_berkulat","k":"berkulat","pos":["adj"],"root":"kulat","en":[{"def":"mouldy, moldy","src":"manual"}],"syn":["bercendawan","berlapuk"],"pri":1}
 {"id":"ms_berkuli","k":"berkuli","pos":["verb"],"en":[{"def":"to work as a labourer","src":"manual"}],"pri":1}
 {"id":"ms_berkuliah","k":"berkuliah","pos":["verb"],"root":"kuliah","en":[{"def":"to attend lectures","src":"manual"},{"def":"to study at university","src":"manual"}],"pri":1}
@@ -2547,14 +2547,14 @@
 {"id":"ms_berleher","k":"berleher","pos":["adj"],"root":"leher","ms":[{"def":"Mempunyai leher.","src":"manual"}],"en":[{"def":"having a neck","src":"manual"}],"pri":7}
 {"id":"ms_berlekas-lekas","k":"berlekas-lekas","pos":["verb"],"root":"lekas","en":[{"def":"to hurry","src":"manual"}],"pri":1}
 {"id":"ms_berlekuk","k":"berlekuk","pos":["adj"],"root":"lekuk","ms":[{"def":"Mempunyai lekuk.","src":"manual"}],"en":[{"def":"dented, hollow","src":"manual"}],"pri":7}
-{"id":"ms_berlelah-lelah","k":"berlelah-lelah","pos":["verb"],"root":"lelah","en":[{"def":"to tire oneself, toil","src":"manual"}],"pri":2}
+{"id":"ms_berlelah-lelah","k":"berlelah-lelah","pos":["verb"],"root":"lelah","ms":[{"def":"Bekerja keras hingga letih.","src":"manual"}],"en":[{"def":"to tire oneself, toil","src":"manual"}],"pri":2}
 {"id":"ms_berlelehan","k":"berlelehan","pos":["verb"],"en":[{"def":"to drip","src":"wn"},{"def":"to dribble","src":"wn"}],"syn":["menitis","meleleh","berleleran","meleler","menitik"],"pri":1}
 {"id":"ms_berleleran","k":"berleleran","pos":["verb"],"en":[{"def":"to drip","src":"wn"},{"def":"to dribble","src":"wn"}],"syn":["menitis","meleleh","berlelehan","meleler","menitik"],"pri":1}
 {"id":"ms_berlemak","k":"berlemak","pos":["adj"],"root":"lemak","ms":[{"def":"Mempunyai lemak.","src":"mswikt"}],"en":[{"def":"fatty","note":"containing fat","src":"enwikt"},{"def":"creamy","note":"of food or drink, having the taste or texture of cream","src":"enwikt"}],"syn":["lemak"],"pri":26}
 {"id":"ms_berlembut","k":"berlembut","pos":["verb"],"root":"lembut","en":[{"def":"to be gentle, be lenient","src":"manual"}],"pri":1}
 {"id":"ms_berlemuas","k":"berlemuas","pos":["adj"],"en":[{"def":"dirty, unclean, soiled","src":"wn"}],"pri":1}
 {"id":"ms_berlena-lena","k":"berlena-lena","pos":["verb"],"root":"lena","ms":[{"def":"Membuang masa dengan bersenang-senang.","src":"manual"}],"en":[{"def":"to dawdle, idle","src":"manual"}],"syn":["berlengah-lengah"],"pri":2}
-{"id":"ms_berlendir","k":"berlendir","pos":["adj"],"root":"lendir","en":[{"def":"slimy, mucous","src":"manual"}],"pri":2}
+{"id":"ms_berlendir","k":"berlendir","pos":["adj"],"root":"lendir","ms":[{"def":"Mempunyai lendir.","src":"manual"}],"en":[{"def":"slimy, mucous","src":"manual"}],"pri":2}
 {"id":"ms_berlengah","k":"berlengah","pos":["verb"],"root":"lengah","ms":[{"def":"Membuang masa.","src":"manual"}],"en":[{"def":"to idle; to dawdle","src":"enwikt"}],"pri":6}
 {"id":"ms_berlengah-lengah","k":"berlengah-lengah","pos":["verb"],"root":"lengah","ms":[{"def":"Melambat-lambatkan kerja.","src":"manual"}],"en":[{"def":"to dawdle; to waste time unnecessarily","src":"enwikt"}],"syn":["berlena-lena"],"pri":8}
 {"id":"ms_berlengan","k":"berlengan","pos":["noun","adj"],"root":"leng","ms":[{"def":"Mempunyai lengan.","src":"manual","pos":"adj"}],"en":[{"def":"having arms; having sleeves","src":"enwikt","pos":"noun"}],"pri":6}
@@ -2584,7 +2584,7 @@
 {"id":"ms_berliur","k":"berliur","pos":["verb"],"en":[{"def":"to salivate","src":"wn"}],"pri":1}
 {"id":"ms_berlogam","k":"berlogam","pos":["verb"],"root":"logam","ms":[{"def":"Mengandungi logam.","src":"manual"},{"def":"Bahan berlogam; kawasan berlogam.","src":"mswikt"}],"pri":6}
 {"id":"ms_berloncatan","k":"berloncatan","pos":["verb"],"en":[{"def":"to jump about (of many)","src":"manual"}],"pri":1}
-{"id":"ms_berlonggok","k":"berlonggok","pos":["verb"],"en":[{"def":"to be piled up","src":"manual"},{"def":"to gather","src":"manual"}],"syn":["berkumpul"],"pri":2}
+{"id":"ms_berlonggok","k":"berlonggok","pos":["verb"],"ms":[{"def":"Bertimbun atau berkumpul.","src":"manual"}],"en":[{"def":"to be piled up","src":"manual"},{"def":"to gather","src":"manual"}],"syn":["berkumpul"],"pri":2}
 {"id":"ms_berlonggok-longgok","k":"berlonggok-longgok","pos":["adj"],"en":[{"def":"in heaps","src":"manual"}],"pri":1}
 {"id":"ms_berlosen","k":"berlosen","pos":["verb"],"root":"losen","alt":["berlosyen","berlosion"],"ms":[{"def":"Mengandungi losen.","src":"manual"}],"en":[{"def":"to contain lotion","src":"enwikt"}],"syn":["bercalir"],"pri":6}
 {"id":"ms_berlubang-lubang","k":"berlubang-lubang","pos":["adj"],"root":"lubang","en":[{"def":"full of holes","src":"manual"}],"pri":1}
@@ -2615,7 +2615,7 @@
 {"id":"ms_bermalam","k":"bermalam","pos":["verb"],"ipa":"/bər.ma.lam/","root":"malam","ms":[{"def":"Tidur, menginap.","src":"mswikt"},{"def":"Sudah disimpan semalam (berkenaan masakan), sudah basi atau tidak sedap lagi dimakan.","src":"mswikt"}],"en":[{"def":"to spend","note":"Menginap","src":"mswikt"},{"def":"to stay the night","note":"Menginap","src":"mswikt"}],"ex":[{"ms":"“Tentu orang jauh bermalam di sini,” kata Temenggung Ali.","src":"mswikt","s":0},{"ms":"Aku berasa hendak muntah sesudah makan lauk yang sudah bermalam itu.","src":"mswikt","s":1}],"pri":24}
 {"id":"ms_bermalaman","k":"bermalaman","pos":["noun"],"root":"malam","ms":[{"def":"Tidur bersama, berseketiduran.","src":"mswikt"}],"pri":6}
 {"id":"ms_bermalas-malas","k":"bermalas-malas","pos":["verb"],"root":"malas","ms":[{"def":"Tidak membuat apa-apa kerja.","src":"manual"}],"en":[{"def":"to laze about, idle","src":"manual"}],"pri":6}
-{"id":"ms_bermandikan","k":"bermandikan","pos":["verb"],"root":"mandi","en":[{"def":"to be bathed in, drenched in","src":"manual"}],"pri":2}
+{"id":"ms_bermandikan","k":"bermandikan","pos":["verb"],"root":"mandi","ms":[{"def":"Basah atau diliputi dengan.","src":"manual"}],"en":[{"def":"to be bathed in, drenched in","src":"manual"}],"pri":2}
 {"id":"ms_bermanfaat","k":"bermanfaat","pos":["adj"],"root":"manfaat","ms":[{"def":"Mendatangkan faedah.","src":"manual"}],"en":[{"def":"useful, beneficial","src":"manual"}],"pri":10}
 {"id":"ms_bermangga","k":"bermangga","pos":["verb"],"root":"mangga","ms":[{"def":"Dikunci dengan mangga.","src":"manual"}],"en":[{"def":"to be locked by a padlock","src":"enwikt"}],"pri":6}
 {"id":"ms_bermanifesto","k":"bermanifesto","pos":["verb"],"ipa":"[bər.ma.ni.fes.to]","root":"manifesto","ms":[{"def":"Mempunyai manifesto.","src":"manual"}],"en":[{"def":"to manifesto","src":"enwikt"}],"pri":6}
@@ -2631,8 +2631,8 @@
 {"id":"ms_bermastautin","k":"bermastautin","pos":["verb"],"root":"mastautin","ms":[{"def":"Berdomisil; menetap atau mendiami secara rasmi","src":"mswikt"}],"en":[{"def":"to reside, be domiciled","src":"manual"}],"pri":15}
 {"id":"ms_bermasyarakat","k":"bermasyarakat","pos":["verb"],"root":"masyarakat","ms":[{"def":"Merupakan (hidup sebagai satu) masyarakat, menggabungkan diri.","src":"mswikt"}],"en":[{"def":"living in a society","src":"enwikt"}],"pri":13}
 {"id":"ms_bermeditasi","k":"bermeditasi","pos":["verb"],"en":[{"def":"to meditate","src":"manual"}],"syn":["bersemadi"],"pri":1}
-{"id":"ms_bermegah","k":"bermegah","pos":["verb"],"en":[{"def":"to boast, be proud","src":"manual"}],"syn":["bermegah-megah"],"pri":2}
-{"id":"ms_bermegah-megah","k":"bermegah-megah","pos":["verb"],"en":[{"def":"to boast, show off","src":"manual"}],"syn":["bermegah"],"pri":2}
+{"id":"ms_bermegah","k":"bermegah","pos":["verb"],"ms":[{"def":"Berbangga.","src":"manual"}],"en":[{"def":"to boast, be proud","src":"manual"}],"syn":["bermegah-megah"],"pri":2}
+{"id":"ms_bermegah-megah","k":"bermegah-megah","pos":["verb"],"ms":[{"def":"Menunjuk-nunjuk kemegahan.","src":"manual"}],"en":[{"def":"to boast, show off","src":"manual"}],"syn":["bermegah"],"pri":2}
 {"id":"ms_bermekap","k":"bermekap","pos":["adj"],"en":[{"def":"wearing make-up","src":"manual"}],"pri":1}
 {"id":"ms_bermenantu","k":"bermenantu","pos":["verb"],"root":"menantu","ms":[{"def":"Mempunyai menantu.","src":"manual"}],"en":[{"def":"to have a child-in-law","src":"enwikt"}],"pri":6}
 {"id":"ms_bermenantukan","k":"bermenantukan","pos":["verb"],"root":"menantu","ms":[{"def":"Menjadikan seseorang sebagai menantu.","src":"manual"}],"en":[{"def":"to take someone as a child-in-law","src":"enwikt"}],"pri":6}
@@ -2834,13 +2834,13 @@
 {"id":"ms_berpuaka","k":"berpuaka","pos":["verb"],"root":"puaka","ms":[{"def":"Didiami hantu.","src":"manual"}],"en":[{"def":"haunted","src":"enwikt"}],"pri":6}
 {"id":"ms_berpuak-puak","k":"berpuak-puak","pos":["adj"],"root":"puak","en":[{"def":"in groups, factional","src":"manual"}],"pri":1}
 {"id":"ms_berpuasa","k":"berpuasa","pos":["verb"],"root":"puasa","ms":[{"def":"Melakukan perbuatan puasa.","src":"mswikt"}],"en":[{"def":"to fast","note":"to abstain from food","src":"enwikt"}],"pri":27}
-{"id":"ms_berpuas_hati","k":"berpuas hati","pos":["adj"],"en":[{"def":"satisfied, content","src":"manual"}],"syn":["puas","puas hati"],"pri":2}
+{"id":"ms_berpuas_hati","k":"berpuas hati","pos":["adj"],"ms":[{"def":"Berasa puas.","src":"manual"}],"en":[{"def":"satisfied, content","src":"manual"}],"syn":["puas","puas hati"],"pri":2}
 {"id":"ms_berpucuk","k":"berpucuk","pos":["verb"],"root":"pucuk","en":[{"def":"to sprout, germinate, spud","src":"wn"}],"syn":["bertunas","menunas","merecup"],"pri":1}
 {"id":"ms_berpulang","k":"berpulang","pos":["verb"],"root":"pulang","ms":[{"def":"Meninggal dunia.","src":"manual"},{"def":"Terserah kepada.","src":"manual"}],"en":[{"def":"to pass away","src":"manual"},{"def":"to return","src":"manual"},{"def":"to be up (to)","src":"manual"}],"pri":6}
 {"id":"ms_berpulas","k":"berpulas","pos":["adj"],"en":[{"def":"twisted","src":"manual"}],"pri":1}
 {"id":"ms_berpuluh","k":"berpuluh","pos":["num"],"root":"puluh","forms":["berpuluh-puluh"],"ms":[{"def":"Beberapa puluh.","src":"manual"}],"en":[{"def":"tens of; dozens of (indicating an indefinite quantity in the multiples of ten)","src":"enwikt"}],"ex":[{"ms":"Sudah berpuluh tahun dia menetap di sini.","en":"He has lived here for tens of years.","src":"enwikt"}],"pri":18}
 {"id":"ms_berpuluh-puluh","k":"berpuluh-puluh","pos":["verb","num"],"root":"puluh","ms":[{"def":"Beberapa puluh.","src":"manual","pos":"num"}],"en":[{"def":"tens of; scores of","src":"enwikt","pos":"verb"}],"pri":6}
-{"id":"ms_berpunca","k":"berpunca","pos":["verb"],"root":"punca","en":[{"def":"to originate, stem (from)","src":"manual"}],"pri":2}
+{"id":"ms_berpunca","k":"berpunca","pos":["verb"],"root":"punca","ms":[{"def":"Berasal daripada.","src":"manual"}],"en":[{"def":"to originate, stem (from)","src":"manual"}],"pri":2}
 {"id":"ms_berpuncak","k":"berpuncak","pos":["verb"],"root":"puncak","ms":[{"def":"Mempunyai puncak atau punca.","src":"manual"}],"en":[{"def":"to originate from; to have a peak","src":"enwikt"}],"pri":6}
 {"id":"ms_berpunya","k":"berpunya","pos":["verb"],"root":"punya","ms":[{"def":"Sudah ada pemilik atau pasangan.","src":"manual"},{"def":"Kaya.","src":"manual"}],"en":[{"def":"to have an owner","src":"enwikt"},{"def":"to be rich","src":"enwikt"},{"def":"to already be taken or married; to already have a spouse; to have already been engaged to someone","src":"enwikt"}],"syn":["berada","kaya"],"pri":7}
 {"id":"ms_berpupuh","k":"berpupuh","pos":["verb"],"en":[{"def":"to fight (of cocks)","src":"manual"}],"pri":1}
@@ -2852,7 +2852,7 @@
 {"id":"ms_berpusing","k":"berpusing","pos":["verb"],"root":"pusing","ms":[{"def":"Bergerak mengelilingi satu titik.","src":"manual"}],"en":[{"def":"to turn, spin, go round","src":"manual"}],"pri":29}
 {"id":"ms_berpusing_ke_belakang","k":"berpusing ke belakang","pos":["phrase"],"ms":[{"def":"Perintah kawad untuk menghadap ke belakang.","src":"manual"}],"en":[{"def":"about-turn","src":"enwikt"}],"syn":["ke kanan pusing"],"pri":6}
 {"id":"ms_berpusing-pusing","k":"berpusing-pusing","pos":["verb"],"root":"pusing","ms":[{"def":"Berputar berulang kali.","src":"manual"},{"def":"Berjalan-jalan.","src":"manual"}],"en":[{"def":"to spin round and round","src":"manual"},{"def":"to go about","src":"manual"}],"pri":7}
-{"id":"ms_berpusu-pusu","k":"berpusu-pusu","pos":["verb"],"en":[{"def":"to crowd, herd","src":"wn"},{"def":"to crowd together","src":"wn"}],"syn":["berasak-asak","berkerumun","berhimpit-himpit","berasak-asakan"],"pri":2}
+{"id":"ms_berpusu-pusu","k":"berpusu-pusu","pos":["verb"],"ms":[{"def":"Bergerak beramai-ramai dan berasak-asak.","src":"manual"}],"en":[{"def":"to crowd, herd","src":"wn"},{"def":"to crowd together","src":"wn"}],"syn":["berasak-asak","berkerumun","berhimpit-himpit","berasak-asakan"],"pri":2}
 {"id":"ms_berputar","k":"berputar","pos":["verb"],"root":"putar","ms":[{"def":"Bergerak mengelilingi paksi.","src":"manual"}],"en":[{"def":"to turn, spin, rotate, revolve","src":"manual"}],"pri":24}
 {"id":"ms_berputik","k":"berputik","pos":["verb"],"en":[{"def":"to bud","src":"manual"},{"def":"to begin to form fruit","src":"manual"}],"pri":1}
 {"id":"ms_berputus_asa","k":"berputus asa","pos":["verb"],"en":[{"def":"to despair, give up hope","src":"manual"}],"pri":1}
@@ -2901,14 +2901,14 @@
 {"id":"ms_bersangkut","k":"bersangkut","pos":["verb"],"root":"sangkut","ms":[{"def":"Tergantung atau berkaitan.","src":"manual"}],"en":[{"def":"to be hung; to be involved","src":"enwikt"}],"pri":6}
 {"id":"ms_bersangkutan","k":"bersangkutan","pos":["noun","adj"],"root":"sangkut","ms":[{"def":"Ada kaitan.","src":"manual","pos":"adj"}],"en":[{"def":"related; concerning","src":"enwikt","pos":"noun"}],"pri":12}
 {"id":"ms_bersantai","k":"bersantai","pos":["verb"],"root":"santai","en":[{"def":"to relax, unwind, unbend","src":"wn"}],"pri":1}
-{"id":"ms_bersantap","k":"bersantap","pos":["verb"],"root":"santap","en":[{"def":"to eat, dine (formal)","src":"manual"}],"pri":2}
+{"id":"ms_bersantap","k":"bersantap","pos":["verb"],"root":"santap","ms":[{"def":"Makan (tentang raja).","src":"manual"}],"en":[{"def":"to eat, dine (formal)","src":"manual"}],"pri":2}
 {"id":"ms_bersara","k":"bersara","pos":["verb","adj"],"ms":[{"def":"Berhenti bekerja kerana sudah sampai umur.","src":"manual","pos":"verb"}],"en":[{"def":"to retire","src":"manual","pos":"verb"},{"def":"retired","src":"manual","pos":"adj"}],"syn":["membersarakan"],"pri":15}
 {"id":"ms_bersarang","k":"bersarang","pos":["verb"],"root":"sarang","ms":[{"def":"Membuat atau mempunyai sarang.","src":"manual"}],"en":[{"def":"intransitive of sarang","of":"sarang","src":"enwikt"},{"def":"to nest; to build or occupy a nest","tag":["of birds","insects","etc."],"src":"enwikt"},{"def":"to lodge; to dwell; to be located within","tag":["figurative"],"src":"enwikt"}],"ex":[{"ms":"Burung layang-layang bersarang di bawah bumbung rumah.","en":"Swallows nest under the roof of the house.","src":"enwikt"},{"ms":"Peluru itu masih bersarang di kakinya.","en":"The bullet is still lodged in his leg.","src":"enwikt"},{"ms":"Kebencian yang bersarang di hatinya.","en":"The hatred that dwells in his heart.","src":"enwikt"}],"pri":27}
 {"id":"ms_bersarapan","k":"bersarapan","pos":["verb"],"root":"sarap","ms":[{"def":"Makan pada waktu pagi.","src":"manual"}],"en":[{"def":"to eat/have breakfast","src":"enwikt"}],"syn":["menyarap","sarapan"],"pri":8}
 {"id":"ms_bersarung","k":"bersarung","pos":["verb","adj"],"root":"sarung","ms":[{"def":"Memakai sarung.","src":"mswikt","pos":"verb"}],"en":[{"def":"to wear a sarong","src":"manual","pos":"verb"},{"def":"sheathed, gloved","src":"manual","pos":"adj"}],"pri":7}
 {"id":"ms_bersatu","k":"bersatu","pos":["verb","adj"],"root":"satu","ms":[{"def":"Bergabung menjadi satu.","src":"mswikt"},{"def":"Bertaut atau bertemu (menjadi satu yang lebih besar).","src":"mswikt"},{"def":"Bersebati (menjadi satu).","src":"mswikt"},{"def":"[bersamaan dengan satu hati] bermuafakat benar, seia sekata.","src":"mswikt"},{"def":"Duduk bersama (sebagai suami isteri).","src":"mswikt"},{"def":"(bahasa halus) melakukan hubungan jenis, bersetubuh, bersama.","src":"mswikt"}],"en":[{"def":"to unify; to unite","tag":["intransitive"],"src":"enwikt","pos":"verb"},{"def":"united","src":"enwikt","pos":"adj"}],"syn":["menyatu"],"pri":38}
 {"id":"ms_bersatu_teguh,_bercerai_roboh","k":"bersatu teguh, bercerai roboh","pos":["phrase"],"ms":[{"def":"Bersatu menjadikan kuat, berpecah membawa kemusnahan.","src":"manual"}],"en":[{"def":"united we stand, divided we fall","note":"people are more successful as a group than as individuals","src":"enwikt"}],"pri":8}
-{"id":"ms_bersaudara","k":"bersaudara","pos":["verb"],"root":"saudara","en":[{"def":"to be related, be brothers and sisters","src":"manual"}],"pri":2}
+{"id":"ms_bersaudara","k":"bersaudara","pos":["verb"],"root":"saudara","ms":[{"def":"Mempunyai hubungan saudara.","src":"manual"}],"en":[{"def":"to be related, be brothers and sisters","src":"manual"}],"pri":2}
 {"id":"ms_bersauh","k":"bersauh","pos":["verb"],"root":"sauh","en":[{"def":"to be anchored, drop anchor","src":"manual"}],"pri":1}
 {"id":"ms_bersawala","k":"bersawala","pos":["verb"],"ms":[{"def":"Berbahas atau bertengkar.","src":"manual"}],"en":[{"def":"to debate, argue","src":"manual"}],"syn":["berdebat","memperdebatkan","mendebat","berbahas","mendebatkan"],"pri":3}
 {"id":"ms_bersayap","k":"bersayap","pos":["adj"],"root":"sayap","ms":[{"def":"Ada sayap","src":"mswikt"}],"pri":16}
@@ -2959,23 +2959,23 @@
 {"id":"ms_berselut","k":"berselut","pos":["adj"],"en":[{"def":"muddy","src":"manual"}],"syn":["berlumpur","keruh"],"pri":1}
 {"id":"ms_bersemadi","k":"bersemadi","pos":["verb"],"root":"semadi","ms":[{"def":"Bertapa atau bertafakur.","src":"manual"},{"def":"Dikuburkan.","src":"manual"}],"en":[{"def":"to meditate","src":"manual"},{"def":"to rest in peace, be buried","src":"manual"}],"syn":["bermeditasi"],"pri":2}
 {"id":"ms_bersemangat","k":"bersemangat","pos":["adj"],"root":"semangat","ms":[{"def":"Mempunyai semangat yang tinggi.","src":"manual"}],"en":[{"def":"vibrant","note":"pulsing with energy or activity","src":"enwikt"}],"pri":24}
-{"id":"ms_bersemarak","k":"bersemarak","pos":["adj"],"root":"semarak","en":[{"def":"radiant, splendid","src":"manual"}],"pri":2}
+{"id":"ms_bersemarak","k":"bersemarak","pos":["adj"],"root":"semarak","ms":[{"def":"Berseri dan gemilang.","src":"manual"}],"en":[{"def":"radiant, splendid","src":"manual"}],"pri":2}
 {"id":"ms_bersemayam","k":"bersemayam","pos":["verb"],"ms":[{"def":"Duduk di atas takhta atau tinggal (tentang raja).","src":"manual"}],"en":[{"def":"to reside, sit on the throne (of royalty)","src":"manual"},{"def":"to be lodged (in the heart)","src":"manual"}],"pri":17}
 {"id":"ms_bersemba","k":"bersemba","pos":["adj"],"ms":[{"def":"Berhabuk, berpasir, berdebu","src":"mswikt"}],"ex":[{"ms":"Ape lantei bersemba je ha, tak pernah sapu ke ape?","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_bersembah","k":"bersembah","pos":["verb"],"root":"sembah","ms":[{"def":"Berkata kepada raja.","src":"manual"}],"en":[{"def":"to say","src":"enwikt"}],"syn":["berkata","bercakap"],"pri":6}
-{"id":"ms_bersembahkan","k":"bersembahkan","pos":["verb"],"root":"sembah","en":[{"def":"synonym of mempersembahkan (to present)","tag":["obsolete"],"src":"enwikt","of":"mempersembahkan"}],"pri":2}
+{"id":"ms_bersembahkan","k":"bersembahkan","pos":["verb"],"root":"sembah","ms":[{"def":"Memberikan kepada raja.","src":"manual"}],"en":[{"def":"synonym of mempersembahkan (to present)","tag":["obsolete"],"src":"enwikt","of":"mempersembahkan"}],"pri":2}
 {"id":"ms_bersembahyang","k":"bersembahyang","pos":["verb"],"ipa":"[bə(r).səm.bah.jaŋ]","root":"sembahyang","comp":["bersembahyang pujian"],"ms":[{"def":"Mengerjakan sembahyang.","src":"manual"}],"en":[{"def":"to pray","tag":["intransitive"],"src":"enwikt"}],"syn":["solat"],"ex":[{"ms":"Kamu sudah bersembahyangkah?","en":"Have you prayed yet?","src":"enwikt"}],"pri":19}
 {"id":"ms_bersembang","k":"bersembang","pos":["verb"],"root":"sembang","ms":[{"def":"Berbual-bual.","src":"manual"}],"en":[{"def":"to chat","note":"be engaged in informal conversation","src":"enwikt"}],"syn":["berleter","berceloteh","mengumpat","berbual","meronyeh","berbual-bual","celoteh"],"pri":30}
 {"id":"ms_bersembilan","k":"bersembilan","pos":["noun"],"root":"sembilan","ms":[{"def":"Sembilan orang bersama-sama.","src":"manual"}],"en":[{"def":"in a group of nine; all nine together","src":"enwikt"}],"pri":12}
 {"id":"ms_bersembunyi","k":"bersembunyi","pos":["verb"],"root":"sembunyi","ms":[{"def":"Berada di tempat yang tidak dapat dilihat orang.","src":"manual"}],"en":[{"def":"to hide","note":"(intransitive) put oneself in a place where one will be harder to find","src":"enwikt"}],"syn":["menyorok","mengamankan","berbenam","memurukkan","menguburkan","menyamarkan","berselindung","merondok"],"pri":28}
 {"id":"ms_bersemburan","k":"bersemburan","pos":["verb"],"en":[{"def":"to spurt, spray out","src":"manual"}],"syn":["menyembur"],"pri":1}
 {"id":"ms_bersembur-sembur","k":"bersembur-sembur","pos":["verb"],"root":"sembur","en":[{"def":"to spray","src":"wn"}],"pri":1}
-{"id":"ms_bersememeh","k":"bersememeh","pos":["adj"],"en":[{"def":"smeared, dirty (round the mouth)","src":"manual"}],"syn":["comot"],"pri":2}
+{"id":"ms_bersememeh","k":"bersememeh","pos":["adj"],"ms":[{"def":"Comot di sekeliling mulut.","src":"manual"}],"en":[{"def":"smeared, dirty (round the mouth)","src":"manual"}],"syn":["comot"],"pri":2}
 {"id":"ms_bersemi","k":"bersemi","pos":["verb"],"en":[{"def":"to bud, sprout","src":"manual"},{"def":"to blossom (of love)","src":"manual"}],"syn":["bertunas"],"pri":1}
 {"id":"ms_bersempadan","k":"bersempadan","pos":["noun"],"root":"sempadan","ms":[{"def":"Berbatas dengan.","src":"mswikt"}],"en":[{"def":"to share a border; bordering","src":"enwikt"}],"pri":25}
 {"id":"ms_bersemuka","k":"bersemuka","pos":["adv"],"ms":[{"def":"Bertemu muka dengan muka.","src":"manual"}],"en":[{"def":"face to face","note":"in person","src":"enwikt"}],"pri":14}
 {"id":"ms_bersenam","k":"bersenam","pos":["verb"],"root":"senam","ms":[{"def":"Menggerakkan badan supaya sihat.","src":"manual"}],"en":[{"def":"to exercise","src":"enwikt"}],"pri":29}
-{"id":"ms_bersenandung","k":"bersenandung","pos":["verb"],"root":"senandung","en":[{"def":"to hum, croon","src":"manual"}],"pri":2}
+{"id":"ms_bersenandung","k":"bersenandung","pos":["verb"],"root":"senandung","ms":[{"def":"Menyanyi perlahan-lahan.","src":"manual"}],"en":[{"def":"to hum, croon","src":"manual"}],"pri":2}
 {"id":"ms_bersenang-senang","k":"bersenang-senang","pos":["verb"],"root":"senang","ms":[{"def":"Berehat dengan senang hati.","src":"manual"}],"en":[{"def":"to enjoy oneself, take it easy","src":"manual"}],"pri":8}
 {"id":"ms_bersenda","k":"bersenda","pos":["verb"],"ms":[{"def":"Bergurau.","src":"manual"}],"en":[{"def":"to joke, jest","src":"manual"}],"pri":7}
 {"id":"ms_bersenda_gurau","k":"bersenda gurau","pos":["verb"],"en":[{"def":"to joke, banter","src":"manual"}],"syn":["melawak","bergurau","berolok-olok","berseloroh"],"pri":1}
@@ -2987,17 +2987,17 @@
 {"id":"ms_bersendu","k":"bersendu","pos":["adj"],"en":[{"def":"sad, sorrowful","src":"manual"}],"pri":1}
 {"id":"ms_bersengat","k":"bersengat","pos":["verb"],"root":"sengat","ms":[{"def":"Mempunyai sengat.","src":"manual"}],"en":[{"def":"having a stinger; venomous; having sharp/caustic words","src":"enwikt"}],"pri":18}
 {"id":"ms_bersenggama","k":"bersenggama","pos":["verb"],"root":"senggama","ms":[{"def":"Melakukan hubungan kelamin.","src":"manual"}],"en":[{"def":"to have sex","note":"take part in a sexual act","src":"enwikt"}],"pri":8}
-{"id":"ms_bersengketa","k":"bersengketa","pos":["verb"],"en":[{"def":"to quarrel, be in dispute","src":"manual"}],"syn":["bergaduh","berkelahi","bertelingkah"],"pri":2}
+{"id":"ms_bersengketa","k":"bersengketa","pos":["verb"],"ms":[{"def":"Bertelingkah.","src":"manual"}],"en":[{"def":"to quarrel, be in dispute","src":"manual"}],"syn":["bergaduh","berkelahi","bertelingkah"],"pri":2}
 {"id":"ms_berseni","k":"berseni","pos":["adj"],"root":"seni","en":[{"def":"artistic","src":"manual"}],"pri":1}
 {"id":"ms_bersenjata","k":"bersenjata","pos":["adj"],"root":"senjata","ms":[{"def":"Membawa senjata.","src":"manual"}],"en":[{"def":"armed","src":"wn"}],"pri":13}
 {"id":"ms_bersentosa","k":"bersentosa","pos":["verb"],"root":"sentosa","en":[{"def":"to be at peace","src":"manual"}],"pri":1}
 {"id":"ms_bersentuhan","k":"bersentuhan","pos":["verb"],"root":"sentuh","ms":[{"def":"Saling tersentuh.","src":"manual"}],"en":[{"def":"to touch each other, be in contact","src":"manual"}],"pri":11}
 {"id":"ms_berseorangan","k":"berseorangan","pos":["adj","adv"],"root":"orang","ms":[{"def":"Secara seorang diri.","src":"mswikt","pos":"adj"},{"def":"Dengan cara seorang dengan seorang","src":"mswikt","pos":"adj"},{"def":"Seorang diri.","src":"mswikt","pos":"adj"}],"en":[{"def":"alone, single","src":"manual","pos":"adj"},{"def":"alone, by oneself","src":"manual","pos":"adv"}],"syn":["sendiri","sendirian"],"pri":13}
 {"id":"ms_bersepadu","k":"bersepadu","pos":["adj"],"root":"padu","ms":[{"def":"Digabungkan menjadi satu kesatuan.","src":"manual"}],"en":[{"def":"integrated","note":"composed and coordinated to form a whole","src":"enwikt"}],"syn":["padu"],"pri":25}
-{"id":"ms_bersepah","k":"bersepah","pos":["adj"],"en":[{"def":"scattered about, in a mess","src":"manual"}],"pri":2}
+{"id":"ms_bersepah","k":"bersepah","pos":["adj"],"ms":[{"def":"Berselerak.","src":"manual"}],"en":[{"def":"scattered about, in a mess","src":"manual"}],"pri":2}
 {"id":"ms_bersepah-sepah","k":"bersepah-sepah","pos":["adj"],"en":[{"def":"scattered everywhere, in a mess","src":"manual"}],"pri":1}
 {"id":"ms_bersepai","k":"bersepai","pos":["verb"],"ms":[{"def":"Pecah berkecai.","src":"manual"}],"en":[{"def":"to disintegrate","note":"break up into one's parts","src":"enwikt"}],"syn":["berkecai"],"pri":14}
-{"id":"ms_bersepakat","k":"bersepakat","pos":["verb"],"root":"pakat","en":[{"def":"to agree, reach agreement","src":"manual"}],"pri":2}
+{"id":"ms_bersepakat","k":"bersepakat","pos":["verb"],"root":"pakat","ms":[{"def":"Mencapai persetujuan.","src":"manual"}],"en":[{"def":"to agree, reach agreement","src":"manual"}],"pri":2}
 {"id":"ms_bersependapat","k":"bersependapat","pos":["verb"],"root":"dapat","en":[{"def":"to agree, share an opinion","src":"manual"}],"syn":["mengiakan","asese","sepakat","setuju"],"pri":1}
 {"id":"ms_bersepit","k":"bersepit","pos":["verb"],"root":"sepit","ms":[{"def":"Mempunyai sepit.","src":"manual"}],"en":[{"def":"having pincers","src":"enwikt"}],"pri":16}
 {"id":"ms_bersepuh","k":"bersepuh","pos":["adj"],"en":[{"def":"gilded, plated","src":"manual"}],"pri":1}
@@ -3024,7 +3024,7 @@
 {"id":"ms_bersiar","k":"bersiar","pos":["verb"],"en":[{"def":"to stroll, take a trip","src":"manual"}],"pri":1}
 {"id":"ms_bersiar-siar","k":"bersiar-siar","pos":["verb"],"ms":[{"def":"Berjalan-jalan untuk bersuka-suka.","src":"manual"}],"en":[{"def":"to stroll, go sightseeing","src":"manual"}],"pri":17}
 {"id":"ms_bersia-sia","k":"bersia-sia","pos":["adv","adj"],"en":[{"def":"in vain","src":"manual","pos":"adv"},{"def":"wasteful","src":"manual","pos":"adj"}],"pri":1}
-{"id":"ms_bersidang","k":"bersidang","pos":["verb"],"root":"sidang","en":[{"def":"to sit, meet, convene","src":"manual"}],"pri":2}
+{"id":"ms_bersidang","k":"bersidang","pos":["verb"],"root":"sidang","ms":[{"def":"Mengadakan mesyuarat rasmi.","src":"manual"}],"en":[{"def":"to sit, meet, convene","src":"manual"}],"pri":2}
 {"id":"ms_bersifat","k":"bersifat","pos":["verb"],"root":"sifat","ms":[{"def":"Mempunyai sifat atau ciri tertentu.","src":"manual"}],"en":[{"def":"to have the quality (of), be (by nature)","src":"manual"}],"pri":41}
 {"id":"ms_bersih","k":"bersih","pos":["adj","verb"],"ipa":"/bərseh/","forms":["kebersihan","dibersihkan","pembersih","bersihkan","pembersihan","membersihkan","terbersih","bersih-bersih","membersih-bersihkan","sebersih-bersihnya"],"comp":["berat bersih","bersih hati","bersih tangan","gaji bersih","harta bersih","kebersihan awam","keuntungan bersih","pendapatan bersih","sapu bersih"],"alt":["berseh"],"ms":[{"def":"Tidak ada kotoran, sampah dll.","src":"mswikt","pos":"adj"},{"def":"Bebas daripada unsur-unsur buruk.","src":"mswikt","pos":"adj"},{"def":"Selepas mengira perbelanjaan dll.","src":"mswikt","pos":"adj"},{"def":"Menjadikan sesebuah tempat tiada kotoran dll.","src":"mswikt","pos":"verb"}],"en":[{"def":"clean; tidy (free from dirt, stains, pollution, or foreign matter)","src":"enwikt","pos":"adj"},{"def":"pure; untainted; innocent (free from moral blemish, corruption, or guilt)","src":"enwikt","pos":"adj"},{"def":"net (remaining after all deductions, taxes, or expenses have been subtracted)","tag":["finance","commerce"],"src":"enwikt","pos":"adj"},{"def":"to clean; to tidy up (to remove dirt, mess, or unwanted items)","src":"enwikt","pos":"verb"}],"syn":["cuci","kemas","rapi","kudus","murni","suci","neto","membersihkan"],"ant":["cemar","kotor","berdosa","keji","kasar","mengotorkan"],"ex":[{"ms":"Bilik tidurnya sentiasa kelihatan bersih.","en":"His bedroom always looks clean.","src":"enwikt"},{"ms":"Hatinya amat bersih dan ikhlas.","en":"His heart is very pure and sincere.","src":"enwikt"},{"ms":"Keuntungan bersih syarikat meningkat tahun ini.","en":"The company's net profit increased this year.","src":"enwikt"},{"ms":"Tolong bersih kawasan dapur sekarang.","en":"Please clean the kitchen area now.","src":"enwikt"}],"pri":57}
 {"id":"ms_bersih-bersih","k":"bersih-bersih","root":"bersih","ms":[{"def":"Mengemas dan mencuci.","src":"manual"}],"en":[{"def":"fairly clean; to clean casually","src":"enwikt"}],"pri":6,"pos":["verb"]}
@@ -3067,7 +3067,7 @@
 {"id":"ms_bersuami","k":"bersuami","pos":["adj"],"root":"suami","ms":[{"def":"Mempunyai suami, sudah berkahwin.","src":"mswikt"}],"en":[{"def":"married (of a woman)","src":"manual"}],"syn":["berumah tangga","beristeri"],"pri":7}
 {"id":"ms_bersuamikan","k":"bersuamikan","pos":["verb"],"root":"suami","ms":[{"def":"Mempunyai sebagai suami, berkahwin dengan.","src":"mswikt"}],"pri":6}
 {"id":"ms_bersuara","k":"bersuara","pos":["verb"],"root":"suara","ms":[{"def":"Melafazkan atau mengutarakan suatu pendapat atau perkara.","src":"mswikt"}],"en":[{"def":"to voice","note":"to give utterance or expression to","src":"enwikt"}],"pri":32}
-{"id":"ms_bersubahat","k":"bersubahat","pos":["verb"],"en":[{"def":"to be an accomplice, conspire","src":"manual"}],"syn":["bersekongkol","berkomplot"],"pri":2}
+{"id":"ms_bersubahat","k":"bersubahat","pos":["verb"],"ms":[{"def":"Turut serta dalam kejahatan.","src":"manual"}],"en":[{"def":"to be an accomplice, conspire","src":"manual"}],"syn":["bersekongkol","berkomplot"],"pri":2}
 {"id":"ms_bersuci","k":"bersuci","pos":["verb"],"root":"suci","en":[{"def":"to purify oneself, cleanse oneself","src":"manual"}],"pri":1}
 {"id":"ms_bersuit","k":"bersuit","pos":["verb"],"en":[{"def":"to whistle","src":"manual"}],"syn":["bersiul"],"pri":1}
 {"id":"ms_bersujud","k":"bersujud","pos":["verb"],"root":"sujud","ms":[{"def":"Meletakkan dahi di lantai ketika menyembah.","src":"manual"}],"en":[{"def":"to prostrate","note":"to throw oneself down in submission","src":"enwikt"}],"pri":8}
@@ -3077,7 +3077,7 @@
 {"id":"ms_bersuka_ria","k":"bersuka ria","pos":["verb"],"en":[{"def":"to make merry, enjoy oneself","src":"manual"}],"pri":1}
 {"id":"ms_bersuku","k":"bersuku","pos":["adj"],"root":"suku","en":[{"def":"tribal","src":"manual"},{"def":"having a leg or a quarter","src":"manual"}],"pri":1}
 {"id":"ms_bersuku-suku","k":"bersuku-suku","pos":["adj"],"root":"suku","en":[{"def":"in tribes","src":"manual"},{"def":"in quarters","src":"manual"}],"pri":1}
-{"id":"ms_bersulur","k":"bersulur","pos":["adj"],"root":"sulur","en":[{"def":"having tendrils","src":"manual"}],"pri":2}
+{"id":"ms_bersulur","k":"bersulur","pos":["adj"],"root":"sulur","ms":[{"def":"Mempunyai sulur.","src":"manual"}],"en":[{"def":"having tendrils","src":"manual"}],"pri":2}
 {"id":"ms_bersumbar","k":"bersumbar","pos":["verb"],"en":[{"def":"to boast, challenge","src":"manual"}],"syn":["beraga","berpongah-pongah"],"pri":1}
 {"id":"ms_bersumbat","k":"bersumbat","pos":["verb"],"root":"sumbat","ms":[{"def":"Mempunyai penyumbat.","src":"manual"}],"en":[{"def":"having a plug; plugged","src":"enwikt"}],"pri":6}
 {"id":"ms_bersumber","k":"bersumber","pos":["verb"],"root":"sumber","ms":[{"def":"Berasal daripada sesuatu sumber.","src":"manual"}],"en":[{"def":"to be sourced at","src":"enwikt"}],"pri":12}
@@ -3150,7 +3150,7 @@
 {"id":"ms_bertapak","k":"bertapak","pos":["verb","adj"],"root":"tapak","ms":[{"def":"Mempunyai kedudukan yang kukuh.","src":"manual","pos":"verb"},{"def":"Mempunyai tapak.","src":"manual","pos":"adj"}],"en":[{"def":"to gain a foothold, be established","src":"manual","pos":"verb"},{"def":"soled","src":"manual","pos":"adj"}],"pri":3}
 {"id":"ms_bertara","k":"bertara","pos":["adj"],"en":[{"def":"equal, comparable","src":"manual"}],"syn":["setanding","sebanding"],"pri":1}
 {"id":"ms_bertarah","k":"bertarah","pos":["adj"],"root":"tarah","en":[{"def":"planed, hewn smooth","src":"manual"}],"pri":1}
-{"id":"ms_bertarak","k":"bertarak","pos":["verb"],"en":[{"def":"to live as an ascetic","src":"manual"}],"pri":2}
+{"id":"ms_bertarak","k":"bertarak","pos":["verb"],"ms":[{"def":"Hidup menjauhi kesenangan dunia.","src":"manual"}],"en":[{"def":"to live as an ascetic","src":"manual"}],"pri":2}
 {"id":"ms_bertarawih","k":"bertarawih","pos":["verb"],"ipa":"/bər.ta.ra.wiħ/","root":"tarawih","ms":[{"def":"Melakukan tarawih.","src":"mswikt"}],"ex":[{"ms":"Penohkan-lah masjid2 dan surau2 dengan sembahyang berjuma'ah, bertarawih dan bertedarus dan sa-bagai-nya.","src":"mswikt","s":0}],"pri":18}
 {"id":"ms_bertarikh","k":"bertarikh","pos":["adj"],"root":"tarikh","en":[{"def":"dated","src":"manual"}],"pri":1}
 {"id":"ms_bertaru","k":"bertaru","pos":["verb"],"root":"taru","ms":[{"def":"Berbunyi (tentang nafiri diraja).","src":"manual"}],"en":[{"def":"to sound the nafiri, esp. in an ensemble (nobat), as flourish for processions, etc","src":"enwikt"}],"pri":8}
@@ -3160,10 +3160,10 @@
 {"id":"ms_bertarung","k":"bertarung","pos":["verb"],"ms":[{"def":"Berlawan atau bertanding.","src":"manual"}],"en":[{"def":"to fight, battle","src":"manual"},{"def":"to compete","src":"manual"}],"pri":5}
 {"id":"ms_bertas","k":"bertas","pos":["verb"],"ipa":"/bər.tas/","alt":["betas"],"ms":[{"def":"Tetas atau koyakkan jahitan.","src":"manual"}],"en":[{"def":"unstitch; rip open","src":"enwikt"}],"pri":6}
 {"id":"ms_bertatahkan","k":"bertatahkan","pos":["verb"],"root":"tatah","en":[{"def":"to be inlaid, studded (with)","src":"manual"}],"pri":1}
-{"id":"ms_bertatih-tatih","k":"bertatih-tatih","pos":["verb"],"en":[{"def":"to toddle, take first steps","src":"manual"}],"pri":2}
+{"id":"ms_bertatih-tatih","k":"bertatih-tatih","pos":["verb"],"ms":[{"def":"Baru belajar berjalan.","src":"manual"}],"en":[{"def":"to toddle, take first steps","src":"manual"}],"pri":2}
 {"id":"ms_bertaubat","k":"bertaubat","pos":["verb"],"root":"taubat","en":[{"def":"to repent","src":"manual"}],"pri":1}
 {"id":"ms_bertauliah","k":"bertauliah","pos":["adj"],"en":[{"def":"accredited, licensed, commissioned","src":"manual"}],"syn":["berlesen"],"pri":1}
-{"id":"ms_bertaut","k":"bertaut","pos":["verb"],"en":[{"def":"to join, close up, be linked","src":"manual"}],"pri":2}
+{"id":"ms_bertaut","k":"bertaut","pos":["verb"],"ms":[{"def":"Bercantum atau berhubung.","src":"manual"}],"en":[{"def":"to join, close up, be linked","src":"manual"}],"pri":2}
 {"id":"ms_bertawar-tawaran","k":"bertawar-tawaran","pos":["verb"],"root":"tawar","en":[{"def":"to bargain, haggle","src":"manual"}],"syn":["tawar-menawar"],"pri":1}
 {"id":"ms_berteduh","k":"berteduh","pos":["verb"],"en":[{"def":"to take shelter","src":"manual"}],"pri":1}
 {"id":"ms_bertegah","k":"bertegah","pos":["verb"],"root":"tegah","en":[{"def":"to quarrel","src":"manual"}],"pri":1}
@@ -3188,7 +3188,7 @@
 {"id":"ms_bertembung","k":"bertembung","pos":["verb"],"root":"tembung","ms":[{"def":"Bertemu atau berlaga dari arah bertentangan.","src":"manual"}],"en":[{"def":"to collide; to run into; to meet","src":"enwikt"}],"syn":["berjumpa","bertemu","rapat","bercantum","memusat"],"pri":21}
 {"id":"ms_bertempat","k":"bertempat","pos":["verb","adj"],"ipa":"/bərtəmpat/","root":"tempat","ms":[{"def":"Berlangsung atau berada di sesuatu tempat.","src":"manual","pos":"verb"},{"def":"Sesuai dengan keadaan.","src":"manual","pos":"adj"}],"en":[{"def":"to take place or be held at","tag":["intransitive"],"src":"enwikt","pos":"verb"},{"def":"to be located or live at","tag":["intransitive"],"src":"enwikt","pos":"verb"},{"def":"appropriate to the place (time, situation, etc.)","tag":["figurative"],"src":"enwikt","pos":"adj"}],"syn":["berpusat","menugasi","berpangkalan","terletak"],"ex":[{"ms":"Perlawanan itu akan bertempat di Stadium Sultan Ibrahim.","en":"That match will take place at the Sultan Ibrahim Stadium.","src":"enwikt"},{"ms":"Ibu pejabat syarikat ini bertempat di Singapura.","en":"This company's headquarters is located in Singapore.","src":"enwikt"},{"ms":"Kalau ingin mengkritik pun, buatlah pada masa bertempat.","en":"If you want to criticize, do it at the appropriate time.","src":"enwikt"}],"pri":26}
 {"id":"ms_bertemper","k":"bertemper","pos":["noun"],"ms":[{"def":"Kesalahan ejaan bagi bertempel (“ilmu berkenaan kiraan dengan nilai yang tak diketahui”).","src":"mswikt"}],"pri":6}
-{"id":"ms_bertempiaran","k":"bertempiaran","pos":["verb"],"en":[{"def":"to scatter in all directions, flee","src":"manual"}],"syn":["berbebar"],"pri":2}
+{"id":"ms_bertempiaran","k":"bertempiaran","pos":["verb"],"ms":[{"def":"Lari ke merata arah.","src":"manual"}],"en":[{"def":"to scatter in all directions, flee","src":"manual"}],"syn":["berbebar"],"pri":2}
 {"id":"ms_bertempik","k":"bertempik","pos":["verb"],"root":"tempik","ms":[{"def":"Menjerit dengan kuat.","src":"manual"}],"en":[{"def":"to shout, yell","src":"manual"}],"pri":4}
 {"id":"ms_bertempur","k":"bertempur","pos":["verb"],"ms":[{"def":"Berperang.","src":"manual"}],"en":[{"def":"to fight, battle","src":"manual"}],"syn":["pertarungan","perjuangan","pertempuran"],"pri":12}
 {"id":"ms_bertemu","k":"bertemu","pos":["verb"],"root":"temu","ms":[{"def":"Bersua atau berjumpa dengan seseorang.","src":"manual"},{"def":"Bersentuh atau bercantum pada satu titik.","src":"manual"}],"en":[{"def":"to meet","note":"to come face to face with by accident; to encounter","src":"enwikt"}],"pri":46}
@@ -3198,7 +3198,7 @@
 {"id":"ms_bertenang","k":"bertenang","pos":["noun"],"root":"tenang","ms":[{"def":"Sesuatu perbuatan yang menurunkan tekanan darah serta memberi rasa selesa","src":"mswikt"}],"pri":18}
 {"id":"ms_bertenang-tenang","k":"bertenang-tenang","pos":["verb"],"root":"tenang","en":[{"def":"to relax, stay calm","src":"manual"}],"pri":1}
 {"id":"ms_bertenggang","k":"bertenggang","pos":["verb"],"en":[{"def":"to be considerate","src":"manual"},{"def":"to share","src":"manual"}],"pri":1}
-{"id":"ms_bertengger","k":"bertengger","pos":["verb"],"en":[{"def":"to perch, roost","src":"wn"}],"syn":["hinggap"],"pri":2}
+{"id":"ms_bertengger","k":"bertengger","pos":["verb"],"ms":[{"def":"Hinggap di dahan.","src":"manual"}],"en":[{"def":"to perch, roost","src":"wn"}],"syn":["hinggap"],"pri":2}
 {"id":"ms_bertengkar","k":"bertengkar","pos":["verb"],"ms":[{"def":"Berbalah dengan kata-kata.","src":"manual"}],"en":[{"def":"to quarrel, argue","src":"manual"}],"pri":19}
 {"id":"ms_bertengking","k":"bertengking","pos":["verb"],"en":[{"def":"to shout, bellow","src":"manual"}],"pri":1}
 {"id":"ms_bertentang","k":"bertentang","pos":["verb"],"root":"tentang","ms":[{"def":"Berhadapan.","src":"manual"}],"en":[{"def":"to face each other; to contradict, to interfere","src":"enwikt"}],"pri":6}
@@ -3232,7 +3232,7 @@
 {"id":"ms_bertimbal_balik","k":"bertimbal balik","pos":["adj"],"en":[{"def":"reciprocal, mutual","src":"wn"}],"syn":["saling","berbalasan"],"pri":1}
 {"id":"ms_bertimbang","k":"bertimbang","pos":["verb","adj"],"root":"timbang","en":[{"def":"to be considerate","src":"manual","pos":"verb"},{"def":"to exchange","src":"manual","pos":"verb"},{"def":"balanced","src":"manual","pos":"adj"}],"pri":1}
 {"id":"ms_bertimbangan","k":"bertimbangan","pos":["verb"],"en":[{"def":"to weigh up, consider","src":"manual"}],"pri":1}
-{"id":"ms_bertimbang_rasa","k":"bertimbang rasa","pos":["adj"],"en":[{"def":"considerate, sympathetic","src":"manual"}],"pri":2}
+{"id":"ms_bertimbang_rasa","k":"bertimbang rasa","pos":["adj"],"ms":[{"def":"Memikirkan perasaan orang.","src":"manual"}],"en":[{"def":"considerate, sympathetic","src":"manual"}],"pri":2}
 {"id":"ms_bertimbun","k":"bertimbun","pos":["verb"],"ms":[{"def":"Bertumpuk banyak.","src":"manual"}],"en":[{"def":"to pile up, accumulate","src":"manual"}],"syn":["mengonggokkan","mengumpulkan"],"pri":7}
 {"id":"ms_bertimbunan","k":"bertimbunan","pos":["verb"],"en":[{"def":"to be piled up in heaps","src":"manual"}],"pri":1}
 {"id":"ms_bertimpa-timpa","k":"bertimpa-timpa","pos":["adj"],"root":"timpa","ms":[{"def":"Berlaku satu demi satu.","src":"manual"}],"en":[{"def":"one on top of another, one after another","src":"manual"}],"pri":7}
@@ -3246,7 +3246,7 @@
 {"id":"ms_bertingkah","k":"bertingkah","pos":["verb"],"root":"tingkah","ms":[{"def":"Berbuat mengada-ada.","src":"manual"},{"def":"Berbunyi bersahut-sahutan.","src":"manual"}],"en":[{"def":"to bicker; to be capricious; to clash","src":"enwikt"}],"pri":24}
 {"id":"ms_bertingkah_laku","k":"bertingkah laku","pos":["verb"],"en":[{"def":"to act, behave","src":"wn"}],"pri":1}
 {"id":"ms_bertinjau-tinjauan","k":"bertinjau-tinjauan","pos":["verb"],"root":"tinjau","ms":[{"def":"Saling meninjau.","src":"manual"}],"en":[{"def":"to watch each other","src":"manual"}],"pri":5}
-{"id":"ms_bertinju","k":"bertinju","pos":["verb"],"root":"tinju","en":[{"def":"to box","src":"wn"}],"pri":2}
+{"id":"ms_bertinju","k":"bertinju","pos":["verb"],"root":"tinju","ms":[{"def":"Bertumbuk dalam sukan tinju.","src":"manual"}],"en":[{"def":"to box","src":"wn"}],"pri":2}
 {"id":"ms_bertin-tin","k":"bertin-tin","root":"tin","ms":[{"def":"Banyak tin.","src":"manual"}],"en":[{"def":"in many cans or tins","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_bertitah","k":"bertitah","pos":["verb"],"root":"titah","ms":[{"def":"Berkata (tentang raja).","src":"manual"}],"en":[{"def":"to speak, decree (of a king)","src":"manual"}],"syn":["berbicara","bercakap"],"pri":3}
 {"id":"ms_bertitis","k":"bertitis","pos":["verb"],"root":"titis","en":[{"def":"to drip, trickle","src":"manual"}],"pri":1}
@@ -3331,12 +3331,12 @@
 {"id":"ms_berurat","k":"berurat","pos":["adj"],"root":"urat","en":[{"def":"veined, sinewy","src":"manual"}],"pri":1}
 {"id":"ms_berurat_berakar","k":"berurat berakar","pos":["adj"],"en":[{"def":"deep-rooted","src":"manual"}],"pri":1}
 {"id":"ms_berurus","k":"berurus","pos":["adj"],"root":"urus","ms":[{"def":"Teratur.","src":"manual"}],"en":[{"def":"orderly, properly managed","src":"manual"}],"pri":3}
-{"id":"ms_berurusan","k":"berurusan","pos":["verb"],"en":[{"def":"to have dealings (with)","src":"manual"}],"pri":2}
+{"id":"ms_berurusan","k":"berurusan","pos":["verb"],"ms":[{"def":"Mempunyai urusan dengan.","src":"manual"}],"en":[{"def":"to have dealings (with)","src":"manual"}],"pri":2}
 {"id":"ms_berus","k":"berus","pos":["noun","verb"],"ipa":"[bə.ros]","forms":["memberus","diberus","berberus","pemberus","pemberusan"],"comp":["berus gigi","berus rambut"],"ms":[{"def":"Alat berbulu untuk menyapu, mencuci atau mengecat.","src":"manual","pos":"noun"},{"def":"Gosok dengan berus.","src":"manual","pos":"verb"}],"en":[{"def":"a brush","src":"enwikt","pos":"noun"},{"def":"to brush","tag":["transitive"],"src":"enwikt","pos":"verb"}],"pri":19}
 {"id":"ms_berusaha","k":"berusaha","pos":["verb"],"root":"usaha","ms":[{"def":"Bekerja bersungguh-sungguh untuk mencapai sesuatu.","src":"manual"}],"en":[{"def":"to try, strive, make an effort","src":"manual"}],"syn":["berikhtiar"],"pri":33}
 {"id":"ms_berus_gigi","k":"berus gigi","pos":["noun"],"ms":[{"def":"Berus untuk membersihkan gigi.","src":"manual"}],"en":[{"def":"a toothbrush","src":"enwikt"}],"pri":8}
 {"id":"ms_berusia","k":"berusia","pos":["verb"],"root":"usia","ms":[{"def":"Berumur.","src":"manual"}],"en":[{"def":"to be aged, be (so many years) old","src":"manual"}],"syn":["berumur"],"pri":14}
-{"id":"ms_bervariasi","k":"bervariasi","pos":["adj","verb"],"en":[{"def":"varied","src":"manual","pos":"adj"},{"def":"to vary","src":"manual","pos":"verb"}],"pri":2}
+{"id":"ms_bervariasi","k":"bervariasi","pos":["adj","verb"],"ms":[{"def":"Pelbagai.","src":"manual","pos":"adj"},{"def":"Berubah-ubah.","src":"manual","pos":"verb"}],"en":[{"def":"varied","src":"manual","pos":"adj"},{"def":"to vary","src":"manual","pos":"verb"}],"pri":2}
 {"id":"ms_berwahanakan","k":"berwahanakan","pos":["verb"],"root":"wahana","ms":[{"def":"Menggunakan sesuatu sebagai wahana.","src":"mswikt"}],"pri":6}
 {"id":"ms_berwajah","k":"berwajah","pos":["verb"],"root":"wajah","ms":[{"def":"Mempunyai wajah yang tertentu.","src":"manual"},{"def":"Mempunyai atau menampakkan wajah (rupa atau keadaan sebagaimana yang dapat dilihat).","src":"mswikt"}],"pri":16}
 {"id":"ms_berwajib","k":"berwajib","pos":["verb"],"ipa":"[bə(r).wa.d͡ʒep]","root":"wajib","ms":[{"def":"Mempunyai tanggungjawab untuk mengurus sesuatu.","src":"manual"}],"en":[{"def":"to be responsible for","src":"enwikt"}],"ex":[{"ms":"Aduan ini akan disampaikan kepada pihak berwajib.","en":"This complaint will be passed to those responsible for it.","src":"enwikt"}],"pri":24}
@@ -3374,7 +3374,7 @@
 {"id":"ms_besen","k":"besen","pos":["noun"],"ms":[{"def":"Bekas lebar untuk air.","src":"manual"}],"en":[{"def":"basin","note":"wide bowl for washing","src":"enwikt"}],"syn":["baskom"],"pri":9}
 {"id":"ms_besepah","k":"besepah","pos":["verb"],"ms":[{"def":"Banyak","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Banyak betul niau tu","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_besepai","k":"besepai","pos":["adj"],"ms":[{"def":"Bersepai, berkecai","tag":["Kepulauan Riau"],"src":"mswikt"}],"ex":[{"ms":"Buah jambu jatoh besepai.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_beser","k":"beser","pos":["verb"],"en":[{"def":"to urinate often, be incontinent","src":"manual"}],"pri":2}
+{"id":"ms_beser","k":"beser","pos":["verb"],"ms":[{"def":"Selalu kencing.","src":"manual"}],"en":[{"def":"to urinate often, be incontinent","src":"manual"}],"pri":2}
 {"id":"ms_beserak","k":"beserak","pos":["adj"],"root":"serak","forms":["berserak"],"ms":[{"def":"Bertebaran, berteraburan, atau berada di mana-mana dalam keadaan tidak kemas/tidak teratur; berserakan, bertaburan","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Kemas barang-barang kau tu, jangan dibiarkan beserak kat dalam bilik.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_beserbankan","k":"beserbankan","pos":["noun"],"root":"serban","ms":[{"def":"Memakai sesuatu sebagai serban.","src":"mswikt"}],"pri":6}
 {"id":"ms_besi","k":"besi","pos":["noun"],"ipa":"[bəsi]","forms":["membesi"],"ms":[{"def":"Suatu unsur kimia berupakan logam serta bahan kelabu berkilat dan kuat.","src":"mswikt"}],"en":[{"def":"iron","tag":["physics","chemistry","metallurgy"],"src":"enwikt"},{"def":"a common, inexpensive metal, silvery grey when untarnished, that rusts, is attracted by magnets, and is used in making steel: a chemical element having atomic number 26 and symbol Fe","tag":["uncountable"],"src":"enwikt"},{"def":"any material, not a steel, predominantly made of elemental iron","tag":["uncountable","countable"],"src":"enwikt"}],"syn":["ferum"],"pri":53}
@@ -3440,7 +3440,7 @@
 {"id":"ms_bi","k":"bi","pos":["noun"],"ms":[{"def":"Lebah.","src":"manual"}],"en":[{"def":"bee","note":"name of the letter B, b","src":"enwikt"}],"syn":["bismut"],"pri":14}
 {"id":"ms_bi-","k":"bi-","pos":["prefix"],"ipa":"/bi/","ms":[{"def":"Imbuhan awalan yang menandakan penafian atau ketiadaan sesuatu perkara","src":"mswikt"},{"def":"Dua, 2","src":"mswikt"},{"def":"Berpasangan (antara dua perkara)","src":"mswikt"}],"en":[{"def":"-less; prefix expressing the lack of the root word","src":"enwikt"},{"def":"bi-","tag":["unproductive prefix","fossilized in direct English loans"],"src":"enwikt"}],"syn":["di-","dwi-","nir-","nis-"],"ex":[{"ms":"biseks","en":"bisexual","src":"enwikt"}],"pri":14}
 {"id":"ms_biadab","k":"biadab","pos":["noun","adj"],"root":"adab","forms":["kebiadaban"],"alt":["biadap"],"ms":[{"def":"Tidak beradab; kurang ajar.","src":"mswikt","pos":"noun"},{"def":"Tidak bertamadun, belum maju kebudayaannya.","src":"mswikt","pos":"noun"}],"en":[{"def":"uncivilised","src":"enwikt","pos":"adj"},{"def":"impolite","src":"enwikt","pos":"adj"},{"def":"barbaric","src":"enwikt","pos":"adj"}],"syn":["kurang ajar","kurang adat"],"ant":["beradab"],"pri":23}
-{"id":"ms_biadap","k":"biadap","pos":["adj"],"en":[{"def":"nonstandard form of biadab","of":"biadab","src":"enwikt"}],"pri":2}
+{"id":"ms_biadap","k":"biadap","pos":["adj"],"ms":[{"def":"Bentuk tidak baku bagi \"biadab\".","src":"manual"}],"en":[{"def":"nonstandard form of biadab","of":"biadab","src":"enwikt"}],"pri":2}
 {"id":"ms_biadi","k":"biadi","pos":["noun"],"en":[{"def":"pinworm, threadworm, Enterobius vermicularis","src":"wn"}],"syn":["cacing kerawit","cacing keruit"],"pri":1}
 {"id":"ms_biah","k":"biah","pos":["noun"],"ms":[{"def":"Rumah ibadat Yahudi.","src":"manual"}],"en":[{"def":"synagogue","note":"Jewish place of worship","src":"enwikt"}],"pri":8}
 {"id":"ms_biak","k":"biak","pos":["verb","adj"],"forms":["pembiakan","membiak","membiakkan","mempebiakkan","pembiak","berbiak"],"comp":["pembiakbakaan","biak baka"],"ms":[{"def":"Bertambah banyak melalui keturunan.","src":"manual","pos":"verb"},{"def":"Subur.","src":"manual","pos":"adj"}],"en":[{"def":"to breed; to multiply; to reproduce (to produce offspring, especially in large numbers)","src":"enwikt","pos":"verb"},{"def":"prolific; fertile; flourishing (growing, yielding, or multiplying rapidly and abundantly)","src":"enwikt","pos":"adj"}],"syn":["tumbuh","beranak","subur"],"ex":[{"ms":"Nyamuk mudah biak di dalam air bertakung.","en":"Mosquitoes easily breed in stagnant water.","src":"enwikt"},{"ms":"Tanaman di kebun ini sangat biak.","en":"The crops in this garden are very prolific.","src":"enwikt"}],"pri":29}
@@ -3499,7 +3499,7 @@
 {"id":"ms_bidan","k":"bidan","pos":["noun"],"ipa":"/bidan/","forms":["perbidanan"],"ms":[{"def":"Wanita yang bertanggungjawab membantu ibu selepas bersalin.","src":"mswikt"}],"en":[{"def":"midwife (person who assists women in childbirth)","src":"enwikt"}],"syn":["dukun beranak","pengulin"],"pri":26}
 {"id":"ms_bidang","k":"bidang","pos":["noun","clf"],"ipa":"/bidaŋ/","forms":["subbidang","membidangkan"],"ms":[{"def":"Lapangan ilmu, kerja atau kegiatan.","src":"manual","pos":"noun"},{"def":"Ukuran lebar sesuatu.","src":"manual","pos":"noun"},{"def":"Penjodoh bilangan bagi benda yang luas dan leper, seperti tanah dan tikar.","src":"manual","pos":"clf"}],"en":[{"def":"field (of study or activity)","src":"enwikt","pos":"noun"},{"def":"breadth; width","src":"enwikt","pos":"noun"},{"def":"Classifier for wide and flat objects like land or mats","src":"enwikt","pos":"clf"}],"pri":65}
 {"id":"ms_bidang_kuasa","k":"bidang kuasa","pos":["noun"],"en":[{"def":"jurisdiction","src":"wn"}],"pri":1}
-{"id":"ms_bidasan","k":"bidasan","pos":["noun"],"en":[{"def":"rebuttal, sharp criticism","src":"manual"}],"syn":["selaran"],"pri":2}
+{"id":"ms_bidasan","k":"bidasan","pos":["noun"],"ms":[{"def":"Kritikan balas yang tajam.","src":"manual"}],"en":[{"def":"rebuttal, sharp criticism","src":"manual"}],"syn":["selaran"],"pri":2}
 {"id":"ms_Bidayuh","k":"Bidayuh","pos":["noun"],"ms":[{"def":"Suku peribumi asal pulau Borneo, yang juga dikenali sebagai Dayak Darat","src":"mswikt"}],"pri":4}
 {"id":"ms_bidik","k":"bidik","pos":["verb"],"forms":["membidik","membidikkan","pembidik"],"ms":[{"def":"Halakan senjata kepada sasaran.","src":"manual"}],"en":[{"def":"to look with one eye while closing another (i.e. through a scope)","src":"enwikt"},{"def":"to aim one's firearm","src":"enwikt"}],"pri":13}
 {"id":"ms_biduan","k":"biduan","pos":["noun"],"ms":[{"def":"Penyanyi lelaki.","src":"manual"}],"en":[{"def":"songster","src":"enwikt"}],"syn":["biduanita","penyanyi","vokalis"],"pri":8}
@@ -3581,7 +3581,7 @@
 {"id":"ms_bilik_rehat","k":"bilik rehat","pos":["noun"],"ms":[{"def":"Bilik untuk berehat.","src":"manual"}],"en":[{"def":"a resting room","src":"enwikt"}],"pri":6}
 {"id":"ms_bilik_tamu","k":"bilik tamu","pos":["noun"],"en":[{"def":"living room, sitting room","src":"manual"}],"pri":1}
 {"id":"ms_bilik_tidur","k":"bilik tidur","pos":["noun"],"ms":[{"def":"Suatu bilik yang dikhususkan sebagai tempat tidur seseorang serta ruang peribadi diri secara am.","src":"mswikt"}],"en":[{"def":"bedroom","src":"enwikt"}],"syn":["bilik","kamar","kamar tidur"],"pri":14}
-{"id":"ms_biling","k":"biling","pos":["verb"],"en":[{"def":"obsolete form of beleng","of":"beleng","src":"enwikt"}],"pri":2}
+{"id":"ms_biling","k":"biling","pos":["verb"],"ms":[{"def":"Bentuk lama bagi \"beleng\".","src":"manual"}],"en":[{"def":"obsolete form of beleng","of":"beleng","src":"enwikt"}],"pri":2}
 {"id":"ms_bilingualisme","k":"bilingualisme","pos":["noun"],"ms":[{"def":"Penggunaan dua bahasa.","src":"manual"}],"en":[{"def":"bilingualism","note":"condition of being bilingual","src":"enwikt"}],"pri":8}
 {"id":"ms_bilion","k":"bilion","pos":["num"],"ipa":"/bilion/","forms":["sebilion"],"ms":[{"def":"Seribu juta, 1,000,000,000.","src":"mswikt"}],"en":[{"def":"billion","src":"enwikt"}],"syn":["ribu juta","milyar"],"pri":29}
 {"id":"ms_bilionair","k":"bilionair","pos":["noun"],"ms":[{"def":"Seseorang dengan nilai harta sekurang-kurangya satu bilion dalam unit mata wang (lazimnya dolar Amerika sebagai ukuran piawai).","src":"mswikt"}],"pri":6}
@@ -3752,7 +3752,7 @@
 {"id":"ms_birah_kecil","k":"birah kecil","ms":[{"def":"Tumbuhan keladi yang kecil.","src":"manual"}],"en":[{"def":"Typhonium roxburghii","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_birah_keladi","k":"birah keladi","ms":[{"def":"Tumbuhan keladi yang ubinya dimakan.","src":"manual"}],"en":[{"def":"Colocasia esculenta","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_birai","k":"birai","pos":["noun"],"ms":[{"def":"Tepi atau pagar rendah.","src":"manual"}],"en":[{"def":"edge, border","src":"manual"},{"def":"parapet, railing","src":"manual"}],"syn":["jidar"],"pri":3}
-{"id":"ms_birai_hias","k":"birai hias","pos":["noun"],"en":[{"def":"frieze","src":"manual"}],"pri":2}
+{"id":"ms_birai_hias","k":"birai hias","pos":["noun"],"ms":[{"def":"Jalur hiasan pada dinding bangunan.","src":"manual"}],"en":[{"def":"frieze","src":"manual"}],"pri":2}
 {"id":"ms_biram","k":"biram","pos":["noun","adj"],"ipa":"/biram/","ms":[{"def":"Gajah","src":"mswikt","pos":"noun"},{"def":"Merah (warna)","src":"mswikt","pos":"noun"},{"def":"Sifat berwarna merah","src":"mswikt","pos":"adj"}],"en":[{"def":"alternative form of berma","of":"berma","src":"enwikt","pos":"adj"}],"syn":["gajah"],"pri":14}
 {"id":"ms_biras","k":"biras","pos":["noun"],"ms":[{"def":"Suami atau isteri kepada ipar.","src":"manual"}],"en":[{"def":"brother-in-law","note":"husband of the sister of one's husband","src":"enwikt"},{"def":"sister-in-law","note":"wife's brother's wife","src":"enwikt"}],"pri":12}
 {"id":"ms_bir_hitam","k":"bir hitam","pos":["noun"],"en":[{"def":"stout","src":"wn"}],"pri":1}
@@ -3805,7 +3805,7 @@
 {"id":"ms_bistu","k":"bistu","pos":["adv","intj"],"ms":[{"def":"Bentuk percakapan bagi \"habis itu\".","src":"manual","pos":"adv"}],"en":[{"def":"alternative form of habis tu","tag":["colloquial"],"src":"enwikt","of":"habis tu","pos":"adv"}],"syn":["dahtu","pastu"],"pri":18}
 {"id":"ms_bisu","k":"bisu","pos":["adj","noun"],"forms":["membisu","kebisuan","kemembisuan","membisukan","pembisu"],"comp":["bisu tuli","pekak bisu"],"ms":[{"def":"Tidak boleh bercakap.","src":"manual","pos":"adj"}],"en":[{"def":"mute; speechless; dumb; unable to speak","src":"enwikt","pos":"adj"},{"def":"silent; wordless; not speaking","src":"enwikt","pos":"adj"},{"def":"a person who is mute or unable to speak","src":"enwikt","pos":"noun"}],"ex":[{"ms":"Sejak kecil dia bisu dan tidak dapat bercakap.","en":"He has been mute since childhood and cannot speak.","src":"enwikt"},{"ms":"Mereka bisu kerana terkejut dengan berita itu.","en":"They were speechless after hearing the news.","src":"enwikt"},{"ms":"Sekolah khas disediakan untuk golongan bisu dan pekak.","en":"Special schools are provided for the mute and the deaf.","src":"enwikt"}],"pri":31}
 {"id":"ms_bisul","k":"bisul","pos":["noun"],"ipa":"/bisul/","forms":["berbisul"],"ms":[{"def":"Bengkak bernanah pada kulit.","src":"manual"}],"en":[{"def":"abscess, boil, carbuncle","src":"enwikt"}],"pri":21}
-{"id":"ms_bit","k":"bit","pos":["noun"],"en":[{"def":"beetroot, beet","src":"manual"}],"pri":2}
+{"id":"ms_bit","k":"bit","pos":["noun"],"ms":[{"def":"Ubi merah yang dimakan sebagai sayur.","src":"manual"}],"en":[{"def":"beetroot, beet","src":"manual"}],"pri":2}
 {"id":"ms_bitamin","k":"bitamin","pos":["noun"],"ms":[{"def":"Ejaan usang bagi vitamin","tag":["ejaan sekolah"],"of":"vitamin","src":"mswikt"}],"pri":2}
 {"id":"ms_bitara","k":"bitara","pos":["noun","pron"],"forms":["kebitaraan"],"ms":[{"def":"Tiada tara atau bandingan.","src":"mswikt","pos":"noun"},{"def":"Langit","src":"mswikt","pos":"pron"}],"en":[{"def":"one and only","note":"unique","src":"enwikt","pos":"adj"}],"ant":["setara"],"pri":14}
 {"id":"ms_bit_gula","k":"bit gula","pos":["noun"],"en":[{"def":"sugar beet","src":"manual"}],"pri":1}
@@ -3818,7 +3818,7 @@
 {"id":"ms_Bizantium","k":"Bizantium","pos":["adj"],"ms":[{"def":"Berkaitan dengan Empayar Rom Timur.","src":"manual"}],"en":[{"def":"Byzantine","note":"of or pertaining to Byzantium","src":"enwikt"}],"pri":5}
 {"id":"ms_bkn","k":"bkn","pos":["adv"],"ms":[{"def":"Singkatan bagi bukan.","tag":["slanga","slanga Internet"],"of":"bukan","src":"mswikt"}],"pri":2}
 {"id":"ms_blaster","k":"blaster","pos":["noun"],"en":[{"def":"blaster","src":"manual"}],"pri":1}
-{"id":"ms_blaus","k":"blaus","pos":["noun"],"en":[{"def":"blouse","src":"manual"}],"pri":2}
+{"id":"ms_blaus","k":"blaus","pos":["noun"],"ms":[{"def":"Baju perempuan bahagian atas.","src":"manual"}],"en":[{"def":"blouse","src":"manual"}],"pri":2}
 {"id":"ms_blazer","k":"blazer","pos":["noun"],"ipa":"/bla.zər/","ms":[{"def":"Jaket kemas yang sering mempunyai lencana sekolah atau kelab.","src":"manual"}],"en":[{"def":"blazer","note":"Jaket","src":"mswikt"}],"syn":["jaket","baju panas"],"pri":8}
 {"id":"ms_blh","k":"blh","pos":["verb"],"ms":[{"def":"Singkatan bagi boleh","tag":["informal","mesej","slanga Internet"],"of":"boleh","src":"mswikt"}],"pri":2}
 {"id":"ms_blk","k":"blk","pos":["verb","noun"],"ms":[{"def":"Singkatan bagi balik","tag":["mesej"],"of":"balik","src":"mswikt","pos":"verb"},{"def":"Singkatan bagi bilik","tag":["mesej"],"of":"bilik","src":"mswikt","pos":"noun"}],"pri":2}
@@ -3838,7 +3838,7 @@
 {"id":"ms_bngga","k":"bngga","pos":["verb"],"ms":[{"def":"Singkatan bagi bangga","tag":["mesej"],"of":"bangga","src":"mswikt"}],"pri":2}
 {"id":"ms_BNM","k":"BNM","pos":["name"],"ms":[{"def":"Singkatan bagi \"Bank Negara Malaysia\".","src":"manual"}],"en":[{"def":"initialism of Bank Negara Malaysia (Central Bank of Malaysia)","tag":["Malaysia"],"src":"enwikt"}],"pri":4}
 {"id":"ms_bnyk","k":"bnyk","pos":["adv"],"ms":[{"def":"Singkatan bagi banyak.","tag":["tidak formal","slanga","slanga Internet"],"of":"banyak","src":"mswikt"}],"en":[{"def":"abbreviation of banyak","tag":["informal","text messaging","Internet slang"],"src":"enwikt","of":"banyak"}],"pri":12}
-{"id":"ms_boat","k":"boat","pos":["verb"],"ipa":"/buat/","alt":["buat"],"en":[{"def":"obsolete form of buat","of":"buat","src":"enwikt"}],"pri":2}
+{"id":"ms_boat","k":"boat","pos":["verb"],"ipa":"/buat/","alt":["buat"],"ms":[{"def":"Ejaan lama bagi \"buat\".","src":"manual"}],"en":[{"def":"obsolete form of buat","of":"buat","src":"enwikt"}],"pri":2}
 {"id":"ms_bob","k":"bob","pos":["noun"],"en":[{"def":"bouffant","src":"wn"}],"pri":1}
 {"id":"ms_bobal","k":"bobal","pos":["adj"],"ms":[{"def":"Bodoh","tag":["Rokan Hilir"],"src":"mswikt"}],"ex":[{"ms":"Bobal kau ko","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_bobok","k":"bobok","pos":["verb"],"en":[{"def":"to sleep (child's word)","tag":["Indonesian"],"src":"manual"}],"syn":["tidur"],"pri":1}
@@ -3983,7 +3983,7 @@
 {"id":"ms_Borneo_Utara","k":"Borneo Utara","pos":["name"],"ms":[{"def":"Nama lama bagi Sabah.","src":"manual"}],"en":[{"def":"North Borneo","note":"former British protectorate","src":"enwikt"}],"pri":6}
 {"id":"ms_Borneo_Utara_British","k":"Borneo Utara British","pos":["noun"],"en":[{"def":"British North Borneo","src":"manual"}],"pri":0}
 {"id":"ms_boroh","k":"boroh","pos":["adj"],"ms":[{"def":"Mukak bengkak disengat lebah","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Mukak malin boroh.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_boroi","k":"boroi","pos":["adj"],"en":[{"def":"pot-bellied","src":"manual"}],"pri":2}
+{"id":"ms_boroi","k":"boroi","pos":["adj"],"ms":[{"def":"Berperut besar.","src":"manual"}],"en":[{"def":"pot-bellied","src":"manual"}],"pri":2}
 {"id":"ms_borok","k":"borok","pos":["noun"],"en":[{"def":"ulcer, festering sore","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_boron","k":"boron","pos":["noun"],"ipa":"/bɔrɔn/","ms":[{"def":"Suatu logam serta unsur kimia dengan nombor atom 5; berupakan metaloid berwarna kelabu.","src":"mswikt"}],"en":[{"def":"boron (chemical element)","src":"enwikt"}],"pri":14}
 {"id":"ms_borong","k":"borong","pos":["adv","verb"],"ms":[{"def":"Secara besar-besaran atau menyeluruh.","src":"mswikt","pos":"adv"}],"en":[{"def":"wholesale","src":"manual","pos":"adv"},{"def":"to buy up, buy in bulk","src":"manual","pos":"verb"}],"syn":["borongan"],"pri":7}
@@ -4045,7 +4045,7 @@
 {"id":"ms_briologi","k":"briologi","pos":["noun"],"ms":[{"def":"Kajian tentang lumut.","src":"manual"}],"en":[{"def":"bryology","note":"The study of bryophytes","src":"enwikt"}],"pri":8}
 {"id":"ms_Britania","k":"Britania","pos":["name"],"ms":[{"def":"Britain.","src":"manual"}],"en":[{"def":"Britain","note":"island","src":"enwikt"}],"pri":5}
 {"id":"ms_British_North_Borneo","k":"British North Borneo","pos":["noun"],"en":[{"def":"British North Borneo (now Sabah)","src":"manual"}],"pri":0}
-{"id":"ms_briyani","k":"briyani","pos":["noun"],"ipa":"[bri.ja.ni]","en":[{"def":"alternative form of beriani","of":"beriani","src":"enwikt"}],"pri":2}
+{"id":"ms_briyani","k":"briyani","pos":["noun"],"ipa":"[bri.ja.ni]","ms":[{"def":"Bentuk lain bagi \"beriani\".","src":"manual"}],"en":[{"def":"alternative form of beriani","of":"beriani","src":"enwikt"}],"pri":2}
 {"id":"ms_brknlan","k":"brknlan","pos":["verb"],"ms":[{"def":"Singkatan bagi berkenalan","tag":["mesej"],"of":"berkenalan","src":"mswikt"}],"pri":2}
 {"id":"ms_broker","k":"broker","pos":["noun"],"ms":[{"def":"Orang tengah dalam jual beli.","src":"manual"}],"en":[{"def":"broker","note":"mediator between a buyer and seller","src":"enwikt"}],"pri":10}
 {"id":"ms_broker_saham","k":"broker saham","pos":["noun"],"en":[{"def":"stockbroker","src":"wn"}],"syn":["makelar"],"pri":1}
@@ -4198,7 +4198,7 @@
 {"id":"ms_bujor","k":"bujor","pos":["adj"],"ms":[{"def":"Lurus.","src":"manual"}],"en":[{"def":"straight (not bent)","tag":["Pontianak"],"src":"enwikt"}],"pri":6}
 {"id":"ms_bujorbuntar","k":"bujorbuntar","pos":["adj"],"ms":[{"def":"Eliptik","tag":["biologi","lama"],"src":"mswikt"}],"pri":6}
 {"id":"ms_bujuk","k":"bujuk","pos":["verb","noun"],"en":[{"def":"to coax, persuade","src":"manual","pos":"verb"},{"def":"a snakehead fish","src":"manual","pos":"noun"}],"pri":1}
-{"id":"ms_bujukan","k":"bujukan","pos":["noun"],"en":[{"def":"persuasion, coaxing","src":"manual"}],"pri":2}
+{"id":"ms_bujukan","k":"bujukan","pos":["noun"],"ms":[{"def":"Pujukan.","src":"manual"}],"en":[{"def":"persuasion, coaxing","src":"manual"}],"pri":2}
 {"id":"ms_bujur","k":"bujur","pos":["noun","adj"],"forms":["membujur","terbujur","membujurkan","sebujur"],"comp":["garisan bujur","bujur telur","bujur sirih"],"ms":[{"def":"Suatu bentuk yang menyerupai telur.","src":"mswikt","pos":"noun"}],"en":[{"def":"oval; elliptic (having the shape of an elongated circle or an egg)","src":"enwikt","pos":"adj"},{"def":"longitudinal; lengthwise (extending along the long axis)","src":"enwikt","pos":"adj"},{"def":"longitude (imaginary lines running from the North Pole to the South Pole)","tag":["geography"],"src":"enwikt","pos":"noun"}],"syn":["lonjong"],"ant":["lintang"],"ex":[{"ms":"Bola ragbi berbentuk bujur.","en":"A rugby ball is oval shaped.","src":"enwikt"},{"ms":"Mayat itu diletakkan membujur di tengah rumah.","en":"The body [corpse] was placed lengthwise in the middle of the house.","src":"enwikt"},{"ms":"Garisan bujur utama ialah Garisan Meridian Greenwich.","en":"The prime longitude line is the Greenwich Meridian.","src":"enwikt"}],"pri":36}
 {"id":"ms_bujur_sirih","k":"bujur sirih","ms":[{"def":"Berbentuk seperti daun sirih.","src":"manual"}],"en":[{"def":"oval (like a betel leaf)","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_bujur_telur","k":"bujur telur","ms":[{"def":"Berbentuk seperti telur.","src":"manual"}],"en":[{"def":"oval (egg-shaped)","src":"enwikt"}],"syn":["bulat panjang","elips","lonjong"],"pri":7,"pos":["adj"]}
@@ -4302,7 +4302,7 @@
 {"id":"ms_buletin","k":"buletin","pos":["noun"],"ms":[{"def":"Terbitan berita ringkas.","src":"manual"}],"en":[{"def":"bulletin","src":"enwikt"}],"syn":["selebaran","pengumuman"],"pri":7}
 {"id":"ms_Bulgaria","k":"Bulgaria","pos":["name"],"ms":[{"def":"Sebuah negara di tenggara Eropah.","src":"mswikt"}],"en":[{"def":"Bulgaria","note":"country","src":"enwikt"},{"def":"Bulgarian","note":"relating to Bulgaria, its people or the Bulgarian language","src":"enwikt"}],"pri":11}
 {"id":"ms_buli","k":"buli","pos":["noun","verb"],"forms":["pembuli"],"ms":[{"def":"Perbuatan mengganggu, memaksa dan merendah-rendahkan seseorang secara melampau-lampau, terutamanya yang berdarjat lebih rendah.","src":"mswikt","pos":"noun"},{"def":"Melakukan perbuatan buli.","src":"mswikt","pos":"verb"}],"en":[{"def":"bullying","src":"manual","pos":"noun"},{"def":"to bully","src":"manual","pos":"verb"}],"pri":26}
-{"id":"ms_bulih","k":"bulih","pos":["verb"],"ipa":"[bu.leh]","en":[{"def":"obsolete form of boleh","of":"boleh","src":"enwikt"}],"pri":2}
+{"id":"ms_bulih","k":"bulih","pos":["verb"],"ipa":"[bu.leh]","ms":[{"def":"Bentuk lama bagi \"boleh\".","src":"manual"}],"en":[{"def":"obsolete form of boleh","of":"boleh","src":"enwikt"}],"pri":2}
 {"id":"ms_bulir","k":"bulir","pos":["noun"],"en":[{"def":"spike, capitulum, ear","src":"wn"}],"syn":["tongkol"],"pri":1}
 {"id":"ms_buli_siber","k":"buli siber","pos":["noun"],"ms":[{"def":"Perbuatan buli atau serangan terhadap seseorang secara dalam talian.","tag":["Internet"],"src":"mswikt"}],"en":[{"def":"cyberbullying","note":"bullying online","src":"enwikt"}],"pri":14}
 {"id":"ms_bullet","k":"bullet","pos":["noun"],"ms":[{"def":"Tanda bulat dalam senarai.","src":"manual"},{"def":"Peluru.","src":"manual"}],"en":[{"def":"bullet","note":"projectile","src":"enwikt"}],"pri":8}
@@ -4311,7 +4311,7 @@
 {"id":"ms_bulu","k":"bulu","pos":["noun"],"ipa":"/bulu/","forms":["berbulu","bulu-bulu"],"ms":[{"def":"Suatu lapisan rambut yang tumbuh dari kulit manusia dan haiwan.","tag":["anatomi"],"src":"mswikt"},{"def":"Suatu lapisan seperti rambut yang tumbuh dari kulit burung.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"body hair","src":"enwikt"},{"def":"fur","src":"enwikt"},{"def":"feather","src":"enwikt"}],"pri":48}
 {"id":"ms_bulu_ari-ari","k":"bulu ari-ari","pos":["noun"],"ms":[{"def":"Bulu di bahagian kemaluan.","src":"manual"}],"en":[{"def":"pubic hair","note":"collectively","src":"enwikt"}],"pri":8}
 {"id":"ms_bulu_babi","k":"bulu babi","pos":["noun"],"en":[{"def":"sea urchin","src":"wn"}],"syn":["landak laut"],"pri":1}
-{"id":"ms_bulu_biri-biri","k":"bulu biri-biri","pos":["noun"],"en":[{"def":"sheep's wool","src":"manual"}],"pri":2}
+{"id":"ms_bulu_biri-biri","k":"bulu biri-biri","pos":["noun"],"ms":[{"def":"Bulu yang diperoleh daripada biri-biri.","src":"manual"}],"en":[{"def":"sheep's wool","src":"manual"}],"pri":2}
 {"id":"ms_bulu-bulu","k":"bulu-bulu","pos":["noun"],"root":"bulu","en":[{"def":"down, fine hairs","src":"manual"}],"pri":1}
 {"id":"ms_buluh","k":"buluh","pos":["noun"],"ipa":"/buluh/","forms":["pembuluh"],"comp":["buluh duri","buluh Jawa","buluh akar","buluh aloh bukit","buluh anap","buluh apo","buluh balai","buluh batu","buluh berang","buluh bersumpitan","buluh beting","buluh betong","buluh betong Burma","buluh brang","buluh busi","buluh cina","buluh engkalad","buluh galah","buluh giling","buluh hantu","buluh hitam","buluh jalu","buluh kapur","buluh kasap","buluh lemang","buluh madu","buluh minyak","buluh padi","buluh pagar","buluh pahit","buluh pelang","buluh pepanjat","buluh perindu","buluh pus","buluh raga","buluh semantan","buluh semeliang","buluh sewor","buluh sikai","buluh sumbiling","buluh sumpitan","buluh telor","buluh tumpat","buluh yakyak","rebung buluh"],"alt":["buloh"],"ms":[{"def":"Sejenis tumbuhan yang berbatang keras serta berongga dan beruas, dari puak Bambuseae, famili Poaceae.","src":"mswikt"},{"def":"Batang pokok ini yang telah dipotong.","src":"mswikt"}],"en":[{"def":"bamboo","src":"enwikt"}],"syn":["aur","bambu"],"pri":44}
 {"id":"ms_buluh_duri","k":"buluh duri","pos":["noun"],"ms":[{"def":"Buluh yang berduri.","src":"manual"}],"en":[{"def":"spiny bamboo","note":"Bambusa blumeana","src":"enwikt"}],"pri":8}
@@ -4339,7 +4339,7 @@
 {"id":"ms_buncit","k":"buncit","pos":["noun","adj"],"forms":["membuncitkan","membuncit","buncitkan","dibuncitkan","kebuncitan","pembuncitan","sebuncit","sebuncit-buncitnya"],"ms":[{"def":"Mengandungi lemak yang berlebihan di bahagian perut","src":"mswikt","pos":"noun"},{"def":"Gemuk (penampilan fizikal)","src":"mswikt","pos":"noun"},{"def":"Berlemak","src":"mswikt","pos":"adj"},{"def":"Gemuk","src":"mswikt","pos":"adj"}],"en":[{"def":"(especially of belly) bloated, protuberant","src":"enwikt","pos":"adj"},{"def":"pregnant, knocked up","tag":["vulgar"],"src":"enwikt","pos":"adj"}],"syn":["bunting","hamil","mengandung"],"pri":30}
 {"id":"ms_bundar","k":"bundar","pos":["adj"],"forms":["bundaran","membundar","membundarkan","bundarkan"],"ms":[{"def":"Bulat","tag":["Deli"],"src":"mswikt"}],"en":[{"def":"circular, round","src":"enwikt"},{"def":"rounded (of a vowel)","tag":["linguistics"],"src":"enwikt"}],"syn":["bulat","buntar"],"ant":["hampar"],"pri":15}
 {"id":"ms_bundaran","k":"bundaran","pos":["noun"],"root":"bundar","ms":[{"def":"Benda yang bulat atau bulatan jalan.","src":"manual"}],"en":[{"def":"any round or circular object","src":"enwikt"}],"syn":["lingkaran"],"pri":8}
-{"id":"ms_bundarkan","k":"bundarkan","pos":["verb"],"root":"bundar","en":[{"def":"bare form of membundarkan","of":"membundarkan","src":"enwikt"}],"pri":2}
+{"id":"ms_bundarkan","k":"bundarkan","pos":["verb"],"root":"bundar","ms":[{"def":"Jadikan bundar.","src":"manual"}],"en":[{"def":"bare form of membundarkan","of":"membundarkan","src":"enwikt"}],"pri":2}
 {"id":"ms_bundel","k":"bundel","pos":["noun"],"en":[{"def":"bundle, package, packet","src":"wn"},{"def":"sheaf","src":"wn"}],"syn":["ikat","bungkusan"],"pri":1}
 {"id":"ms_bundi","k":"bundi","pos":["noun"],"ms":[{"def":"Liang lahad¹, bekas simpanan (duit, syiling, bijian)²","src":"mswikt"}],"ex":[{"ms":"Bundinye udah siap ke? Ade tiga orang meninggei harini","src":"mswikt","s":0},{"ms":"Opah selalu simpan cabai dalam bundi","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_bundle","k":"bundle","pos":["noun"],"ms":[{"def":"Pakaian terpakai yang dijual murah.","src":"manual"}],"en":[{"def":"clothes sold in the thrift store","tag":["colloquial"],"src":"enwikt"}],"pri":6}
@@ -4380,7 +4380,7 @@
 {"id":"ms_bungkus","k":"bungkus","pos":["verb","noun","clf"],"forms":["membungkus","bungkusan","pembungkus","berbungkus","bungkuskan","dibungkus","dibungkuskan","membungkuskan","pembungkusan","terbungkus"],"comp":["nasi bungkus"],"ms":[{"def":"Melitupi suatu barang dengan suatu helaian untuk melindungi barang itu.","tag":["pasif"],"src":"mswikt","pos":"verb"},{"def":"Tidak lagi beroperasi atau berlaku.","tag":["kiasan"],"src":"mswikt","pos":"verb"}],"en":[{"def":"wrap, wrapper: paper or sheeting wrapped around something to protect, contain, or conceal it","src":"enwikt","pos":"noun"},{"def":"counter for wrapped or packaged objects","src":"enwikt","pos":"clf"},{"def":"to wrap","src":"enwikt","pos":"verb"},{"def":"to take away, to pack food so it can be consumed elsewhere, to tapao","src":"enwikt","pos":"verb"},{"def":"to nab, to apprehend","tag":["informal","Malay Peninsula"],"src":"enwikt","pos":"verb"},{"def":"to seize (of property, by the police)","tag":["informal","Malay Peninsula"],"src":"enwikt","pos":"verb"},{"def":"to cancel (of a program etc.)","tag":["colloquial","Riau"],"src":"enwikt","pos":"verb"}],"syn":["balut","tapau","tahan","berkas","sita","batal"],"ex":[{"ms":"sebungkus burger","en":"a (wrapped) burger","src":"enwikt"}],"pri":35}
 {"id":"ms_bungkusan","k":"bungkusan","pos":["noun"],"root":"bungkus","ms":[{"def":"Apa-apa benda yang dibungkus.","src":"mswikt"}],"en":[{"def":"package","note":"something which is packed","src":"enwikt"}],"pri":25}
 {"id":"ms_bunglon","k":"bunglon","pos":["noun"],"en":[{"def":"chameleon","tag":["Indonesian"],"src":"manual"},{"def":"opportunist","tag":["Indonesian"],"src":"manual"}],"syn":["sumpah-sumpah"],"pri":1}
-{"id":"ms_bungsu","k":"bungsu","pos":["adj"],"ipa":"/boŋsu/","alt":["bongsu"],"en":[{"def":"obsolete form of bongsu","of":"bongsu","src":"enwikt"}],"pri":2}
+{"id":"ms_bungsu","k":"bungsu","pos":["adj"],"ipa":"/boŋsu/","alt":["bongsu"],"ms":[{"def":"Bentuk lama bagi \"bongsu\".","src":"manual"}],"en":[{"def":"obsolete form of bongsu","of":"bongsu","src":"enwikt"}],"pri":2}
 {"id":"ms_bungur","k":"bungur","pos":["noun"],"ms":[{"def":"Pokok hiasan berbunga ungu atau merah jambu.","src":"manual"}],"en":[{"def":"crape myrtle","note":"tree","src":"enwikt"}],"pri":8}
 {"id":"ms_buni","k":"buni","pos":["noun"],"forms":["bunian","dibunikan","membunikan","terbuni"],"ms":[{"def":"Pokok yang buahnya kecil dan masam.","src":"manual"}],"en":[{"def":"concealment","tag":["rare"],"src":"enwikt"},{"def":"a wild cherry tree (Antidesma bunius)","src":"enwikt"},{"def":"fruit of this tree","src":"enwikt"}],"syn":["peruan hitam"],"pri":6}
 {"id":"ms_bunian","k":"bunian","pos":["noun"],"root":"buni","comp":["orang bunian"],"ms":[{"def":"Orang halus di dalam hutan.","src":"manual"}],"en":[{"def":"invisible elves of the forest","src":"enwikt"},{"def":"elves, an elf (humanoid beings from European mythology and fantasy)","tag":["by extension"],"src":"enwikt"}],"syn":["elf"],"pri":7}
@@ -4450,7 +4450,7 @@
 {"id":"ms_burung_dara","k":"burung dara","pos":["noun"],"en":[{"def":"pigeon","src":"wn"},{"def":"dove","src":"wn"}],"syn":["merpati"],"pri":1}
 {"id":"ms_burung_dendang_air","k":"burung dendang air","pos":["noun"],"ms":[{"def":"Mana-mana pelbagai burung laut hitam sederhana besar dalam keluarga Phalacrocoracidae, Phalacrocorax carbo.","src":"mswikt"}],"en":[{"def":"cormorant","note":"Burung laut","src":"mswikt"}],"syn":["pecuk"],"pri":7}
 {"id":"ms_burung_falko_dahi_putih","k":"burung falko dahi putih","pos":["noun"],"ms":[{"def":"Sejenis burung pemangsa terkecil di dunia yang tergolong dalam keluarga burung Alap-alap atau Falconidae, hanya boleh ditemui di Malaysia khususnya di Sabah; nama saintifiknya Microhierax latifrons","src":"mswikt"}],"syn":["burung alap-alap dahi putih","burung lang belalang"],"pri":6}
-{"id":"ms_burung_gereja","k":"burung gereja","pos":["noun"],"en":[{"def":"sparrow","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_burung_gereja","k":"burung gereja","pos":["noun"],"ms":[{"def":"Burung kecil berwarna coklat yang tinggal dekat rumah.","src":"manual"}],"en":[{"def":"sparrow","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_burung_hantu","k":"burung hantu","pos":["noun"],"ipa":"/bu.roŋ han.tu/","alt":["burhan"],"ms":[{"def":"Sejenis burung yang aktif pada waktu malam di bawah order Strigiformes.","src":"mswikt"}],"en":[{"def":"owl (a bird)","src":"enwikt"}],"syn":["pungguk","celepuk"],"pri":14}
 {"id":"ms_Burung_Hantu_Kuang_Kuik","k":"Burung Hantu Kuang Kuik","pos":["noun"],"en":[{"def":"Oriental scops owl, Otus sunia","src":"wn"}],"pri":0}
 {"id":"ms_burung_hantu_telinga_panjang","k":"burung hantu telinga panjang","pos":["noun"],"ms":[{"def":"Burung hantu yang berjambul seperti telinga.","src":"manual"}],"en":[{"def":"long-eared owl","note":"Asio otus","src":"enwikt"}],"pri":8}
@@ -4500,7 +4500,7 @@
 {"id":"ms_busi","k":"busi","pos":["noun"],"en":[{"def":"spark plug","tag":["Indonesian"],"src":"manual"}],"syn":["palam pencucuh"],"pri":1}
 {"id":"ms_bustan","k":"bustan","pos":["noun"],"ipa":"[bus.tan]","ms":[{"def":"Taman.","src":"manual"}],"en":[{"def":"garden","tag":["classical"],"src":"enwikt"}],"syn":["taman","kebun"],"pri":6}
 {"id":"ms_busu","k":"busu","pos":["noun"],"ipa":"/buˈsu/","ms":[{"def":"Panggilan kepada adik-beradik bongsu.","src":"mswikt"}],"pri":6}
-{"id":"ms_busudo","k":"busudo","pos":["noun"],"en":[{"def":"bushido, ethical code held by samurai prevalent in feudal Japan that advocated unquestioning loyalty to the master at all costs and obedience in all deeds, valuing honor above life","tag":["archaic"],"src":"enwikt"}],"pri":2}
+{"id":"ms_busudo","k":"busudo","pos":["noun"],"ms":[{"def":"Tata susila samurai Jepun.","src":"manual"}],"en":[{"def":"bushido, ethical code held by samurai prevalent in feudal Japan that advocated unquestioning loyalty to the master at all costs and obedience in all deeds, valuing honor above life","tag":["archaic"],"src":"enwikt"}],"pri":2}
 {"id":"ms_busuk","k":"busuk","pos":["adj"],"forms":["membusuk","kebusukan","pembusukan","membusukkan","terbusuk","busuk-busuk","busukkan","dibusukkan"],"comp":["busuk hati","busuk budi","busuk mulut","kutu busuk"],"ms":[{"def":"Keadaan bau yang tidak enak atau menyenangkan.","src":"mswikt"},{"def":"Jahat perwatakan.","src":"mswikt"}],"en":[{"def":"having a bad smell; smelly","src":"enwikt"},{"def":"bad, immoral, evil","src":"enwikt"}],"syn":["harum","wangi","berbau","dengki","khianat","jahat"],"ant":["sedap","baik"],"pri":46}
 {"id":"ms_busuk_hati","k":"busuk hati","pos":["adj"],"en":[{"def":"spiteful, malicious","src":"manual"}],"pri":1}
 {"id":"ms_busung","k":"busung","pos":["verb"],"forms":["membusungkan","membusung","terbusung"],"ms":[{"def":"Menggembung.","src":"manual"}],"en":[{"def":"to inflate","src":"enwikt"}],"pri":8}
@@ -4513,7 +4513,7 @@
 {"id":"ms_buta_bular","k":"buta bular","ms":[{"def":"Tidak dapat melihat kerana katarak.","src":"manual"}],"en":[{"def":"blind due to cataracts","src":"enwikt"}],"pri":6,"pos":["adj"]}
 {"id":"ms_buta_hati","k":"buta hati","ms":[{"def":"Tidak dapat menerima kebenaran atau tidak berperasaan.","src":"manual"}],"en":[{"def":"unfeeling; callous; ignorant","src":"enwikt"}],"syn":["bodoh","jahil","hampa"],"pri":7,"pos":["adj"]}
 {"id":"ms_buta_huruf","k":"buta huruf","pos":["adj"],"ipa":"[bu.tə hu.rof]","forms":["kebutahurufan"],"ms":[{"def":"Tidak tahu membaca dan menulis.","src":"manual"}],"en":[{"def":"unable to read and write; illiterate","src":"enwikt"}],"ant":["celik huruf","kenal huruf"],"pri":9}
-{"id":"ms_butak","k":"butak","pos":["adj"],"ipa":"/butaʔ/","alt":["botak"],"en":[{"def":"obsolete form of botak","of":"botak","src":"enwikt"}],"pri":2}
+{"id":"ms_butak","k":"butak","pos":["adj"],"ipa":"/butaʔ/","alt":["botak"],"ms":[{"def":"Bentuk lama bagi \"botak\".","src":"manual"}],"en":[{"def":"obsolete form of botak","of":"botak","src":"enwikt"}],"pri":2}
 {"id":"ms_butana","k":"butana","pos":["noun"],"ms":[{"def":"Sebatian hidrokarbon teringkas terdiri daripada empat atom karbon, C₄H₁₀, dan wujud sebagai sebatian utama dalam pecahan petroleum.","tag":["kimia organik"],"src":"mswikt"}],"en":[{"def":"butane","src":"wn"}],"pri":7}
 {"id":"ms_butang","k":"butang","pos":["noun"],"forms":["membutangkan"],"ms":[{"def":"Suatu cakera atau benda bulat leper di pakaian yang diselitkan melalui lubang, dan bertindak sebagai kancing.","src":"mswikt"},{"def":"Suatu papan atau tempat yang ditekan untuk menghidupkan atau mematikan suatu peralatan atau litar elektrik.","src":"mswikt"},{"def":"Suatu kawasan di skrin yang dapat diklik untuk menghidupkan suatu fungsi.","tag":["pengkomputeran"],"src":"mswikt"}],"en":[{"def":"button","src":"enwikt"},{"def":"knob or disc that is passed through a loop or (buttonhole), serving as a fastener of clothes","src":"enwikt"},{"def":"mechanical device to press with a finger in order to open or close an electric circuit or to activate a mechanism","src":"enwikt"}],"syn":["kancing","punat","tombol"],"pri":40}
 {"id":"ms_butang_tekan","k":"butang tekan","pos":["noun"],"ms":[{"def":"Butang yang ditekan untuk menghidupkan alat.","src":"manual"}],"en":[{"def":"push-button","note":"electrical switch","src":"enwikt"}],"pri":8}

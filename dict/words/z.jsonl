@@ -28,7 +28,7 @@
 {"id":"ms_Zaman_Batu","k":"Zaman Batu","pos":["name"],"ms":[{"def":"Zaman manusia menggunakan alat batu.","src":"manual"}],"en":[{"def":"Stone Age","src":"enwikt"}],"pri":5}
 {"id":"ms_zaman_batu","k":"zaman batu","ms":[{"def":"Zaman manusia menggunakan alat batu.","src":"manual"}],"en":[{"def":"stone age","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Batu_Kapur","k":"Zaman Batu Kapur","pos":["noun"],"en":[{"def":"Cretaceous period","src":"manual"}],"syn":["Usia Kapur"],"pri":0}
-{"id":"ms_zaman-berzaman","k":"zaman-berzaman","pos":["adv"],"root":"zaman","alt":["berzaman-zaman"],"en":[{"def":"alternative form of berzaman-zaman","of":"berzaman-zaman","src":"enwikt"}],"pri":2}
+{"id":"ms_zaman-berzaman","k":"zaman-berzaman","pos":["adv"],"root":"zaman","alt":["berzaman-zaman"],"ms":[{"def":"Bentuk lain bagi \"berzaman-zaman\".","src":"manual"}],"en":[{"def":"alternative form of berzaman-zaman","of":"berzaman-zaman","src":"enwikt"}],"pri":2}
 {"id":"ms_Zaman_Besi","k":"Zaman Besi","pos":["name"],"ms":[{"def":"Zaman manusia mula menggunakan alat besi.","src":"manual"}],"en":[{"def":"Iron Age","note":"archaeology","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_besi","k":"zaman besi","ms":[{"def":"Zaman manusia mula menggunakan alat besi.","src":"manual"}],"en":[{"def":"Iron Age","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_zaman_dahulu","k":"zaman dahulu","ms":[{"def":"Masa yang sudah lama berlalu.","src":"manual"}],"en":[{"def":"olden days; the past","src":"enwikt"}],"pri":7,"pos":["noun"]}
@@ -39,7 +39,7 @@
 {"id":"ms_zaman_gemilang","k":"zaman gemilang","pos":["noun"],"en":[{"def":"golden age, heyday","src":"manual"}],"pri":1}
 {"id":"ms_Zaman_Kelam","k":"Zaman Kelam","pos":["name"],"ms":[{"def":"Awal Zaman Pertengahan di Eropah.","src":"manual"}],"en":[{"def":"Dark Ages","note":"historic period","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_kini","k":"zaman kini","ms":[{"def":"Masa sekarang.","src":"manual"}],"en":[{"def":"modern times, present day","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["kepurbaan"],"pri":2}
+{"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"ms":[{"def":"Zaman dahulu kala.","src":"manual"}],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["kepurbaan"],"pri":2}
 {"id":"ms_Zaman_Mesolitik","k":"Zaman Mesolitik","pos":["noun"],"en":[{"def":"Mesolithic","src":"manual"}],"pri":0}
 {"id":"ms_zaman_moden","k":"zaman moden","ms":[{"def":"Zaman yang maju dan terkini.","src":"manual"}],"en":[{"def":"modern times","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Neolitik","k":"Zaman Neolitik","pos":["noun"],"en":[{"def":"Neolithic, New Stone Age","src":"manual"}],"pri":0}

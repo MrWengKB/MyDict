@@ -58,7 +58,7 @@
 {"id":"ms_pad_prik","k":"pad prik","pos":["noun"],"ms":[{"def":"Masakan Thai yang pedas dan manis.","src":"manual"}],"en":[{"def":"a sweet, spicy sauce found in Malaysia and based on Thai cooking","src":"enwikt"}],"pri":6}
 {"id":"ms_padsyah","k":"padsyah","pos":["noun"],"ms":[{"def":"Raja.","src":"manual"}],"en":[{"def":"king","note":"a male of a royal family who is the supreme ruler of his nation","src":"enwikt"}],"pri":8}
 {"id":"ms_padu","k":"padu","pos":["adj"],"forms":["perpaduan","bersepadu","berpadu","paduan","terpadu"],"comp":["perpaduan","bersepadu","berpadu","isipadu","memadu","memadukan","memperpadukan","paduan","pemaduan","terpadu","berpadu-padu","dipadukan","pemadu","sepadu"],"ms":[{"def":"Pejal dan kukuh.","src":"manual"},{"def":"Bersatu dan tidak terpisah.","src":"manual"},{"def":"Sangat bagus.","src":"manual"}],"en":[{"def":"solid, dense","src":"enwikt"},{"def":"combined, blended, mixed (of people, substances, etc.)","src":"enwikt"},{"def":"intact, complete","tag":["figuratively"],"src":"enwikt"},{"def":"awesome, excellent, impressive","tag":["slang"],"src":"enwikt"}],"syn":["mampat","padat","pejal","tumpat","sebati","teguh","kukuh","utuh","terbaik","mantap","bagus"],"pri":28}
-{"id":"ms_paduan","k":"paduan","pos":["noun"],"root":"padu","en":[{"def":"blend, combination","src":"manual"}],"pri":2}
+{"id":"ms_paduan","k":"paduan","pos":["noun"],"root":"padu","ms":[{"def":"Gabungan.","src":"manual"}],"en":[{"def":"blend, combination","src":"manual"}],"pri":2}
 {"id":"ms_paduan_suara","k":"paduan suara","pos":["noun"],"ms":[{"def":"Nyanyian beramai-ramai.","src":"manual"}],"en":[{"def":"choir","note":"singing group","src":"enwikt"}],"pri":8}
 {"id":"ms_paduka","k":"paduka","pos":["noun"],"ms":[{"def":"Panggilan hormat bagi raja atau orang besar.","src":"manual"},{"def":"Kasut kayu zaman dahulu.","src":"manual"}],"en":[{"def":"His Majesty, Your Majesty (for a king or sultan)","src":"enwikt"},{"def":"an ancient footwear","src":"enwikt"},{"def":"an address for a very respected person, the honourable","src":"enwikt"}],"pri":16}
 {"id":"ms_pagan","k":"pagan","pos":["noun","adj"],"en":[{"def":"pagan","src":"manual","pos":"noun"},{"def":"pagan","src":"manual","pos":"adj"}],"pri":1}
@@ -98,7 +98,7 @@
 {"id":"ms_pain","k":"pain","pos":["noun"],"ms":[{"def":"Pokok berdaun seperti jarum di kawasan sejuk.","src":"manual"}],"en":[{"def":"pine","note":"tree of the genus Pinus","src":"enwikt"}],"pri":9}
 {"id":"ms_paingan","k":"paingan","pos":["noun"],"ipa":"/paj.ŋan/","ms":[{"def":"Kelakuan ganjil yang dibawa sejak lahir, seperti tingkah laku binatang.","tag":["Brunei"],"src":"manual"},{"def":"Sesuatu yang kerap kali dilakukan oleh seseorang tanpa disedarinya.","tag":["Brunei"],"src":"mswikt"}],"syn":["kenan","kebiasaan"],"ex":[{"ms":"Paingan lelaki itu menggerak-gerakkan jarinya.","src":"mswikt","s":1}],"pri":16}
 {"id":"ms_paip","k":"paip","pos":["noun"],"forms":["perpaipan"],"ms":[{"def":"Suatu tiub (silinder berongga) yang digunakan sebagai saluran menghantar air atau sebarang bendalir.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"pipe","src":"enwikt"}],"pri":35}
-{"id":"ms_pajak","k":"pajak","pos":["noun","verb"],"forms":["pajakan"],"en":[{"def":"monopoly, lease","src":"manual","pos":"noun"},{"def":"tax","src":"manual","pos":"noun"},{"def":"to pawn","src":"manual","pos":"verb"}],"pri":2}
+{"id":"ms_pajak","k":"pajak","pos":["noun","verb"],"forms":["pajakan"],"ms":[{"def":"Hak untuk mengusahakan sesuatu dengan bayaran.","src":"manual","pos":"noun"},{"def":"Cukai.","src":"manual","pos":"noun"},{"def":"Gadai.","src":"manual","pos":"verb"}],"en":[{"def":"monopoly, lease","src":"manual","pos":"noun"},{"def":"tax","src":"manual","pos":"noun"},{"def":"to pawn","src":"manual","pos":"verb"}],"pri":2}
 {"id":"ms_pajakan","k":"pajakan","pos":["noun"],"root":"pajak","ms":[{"def":"Kontrak menyewa harta untuk tempoh tertentu.","src":"manual"}],"en":[{"def":"lease (a contract (power or right) that allows another person to use or occupy another person's land, building, etc. for a period of time and with a certain payment)","src":"enwikt"}],"syn":["penyewaan"],"pri":7}
 {"id":"ms_pajak_penghasilan","k":"pajak penghasilan","pos":["noun"],"en":[{"def":"income tax","src":"wn","tag":["Indonesian"]}],"syn":["cukai pendapatan"],"pri":1}
 {"id":"ms_pajuh","k":"pajuh","pos":["verb"],"en":[{"def":"to gobble, eat greedily","src":"manual"}],"pri":1}
@@ -123,19 +123,19 @@
 {"id":"ms_pakat","k":"pakat","pos":["verb"],"ipa":"/pakat/","forms":["pakatan","berpakat","bersepakat"],"ms":[{"def":"Berkumpul sekelompok orang untuk melakukan suatu perkara.","src":"mswikt"}],"en":[{"def":"to approve, to agree","src":"enwikt"}],"pri":22}
 {"id":"ms_pakatan","k":"pakatan","pos":["noun"],"root":"pakat","ms":[{"def":"Orang atau kumpulan yang berpakat.","src":"mswikt"},{"def":"Perjanjian atau persekutuan.","src":"mswikt"}],"en":[{"def":"alliance, pact","src":"enwikt"},{"def":"entente","src":"enwikt"}],"pri":18}
 {"id":"ms_pakatan_bunuh_diri","k":"pakatan bunuh diri","ms":[{"def":"Persetujuan untuk membunuh diri bersama-sama.","src":"manual"}],"en":[{"def":"suicide pact","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_pakatan_sulit","k":"pakatan sulit","pos":["noun"],"en":[{"def":"conspiracy, secret pact","src":"manual"}],"syn":["komplot"],"pri":2}
+{"id":"ms_pakatan_sulit","k":"pakatan sulit","pos":["noun"],"ms":[{"def":"Persetujuan rahsia untuk berbuat jahat.","src":"manual"}],"en":[{"def":"conspiracy, secret pact","src":"manual"}],"syn":["komplot"],"pri":2}
 {"id":"ms_Pakatan_Warsaw","k":"Pakatan Warsaw","pos":["name"],"ms":[{"def":"Pakatan tentera negara komunis Eropah Timur.","src":"manual"}],"en":[{"def":"Warsaw Pact","note":"pact","src":"enwikt"}],"pri":5}
 {"id":"ms_pakau","k":"pakau","pos":["noun"],"en":[{"def":"a kind of card game","src":"manual"}],"pri":1}
 {"id":"ms_pak_belang","k":"pak belang","pos":["noun"],"ipa":"/paʔ bəlaŋ/","ms":[{"def":"Gelaran bagi harimau.","src":"mswikt"}],"en":[{"def":"tiger (The mammal Panthera tigris)","src":"enwikt"}],"syn":["harimau","harimau belang","harimau dandi","harimau loreng","harimau terung kasau","macan loreng"],"pri":13}
 {"id":"ms_pak_cik","k":"pak cik","pos":["noun"],"alt":["pakcik","pokcik"],"ms":[{"def":"Adik-beradik lelaki kepada ibu atau bapa.","src":"manual"}],"en":[{"def":"uncle (parent's brother)","src":"enwikt"},{"def":"address for third or fourth oldest, or youngest uncle","src":"enwikt"},{"def":"informal address for anyone in the same age or older than their parents; mister, sir","src":"enwikt"}],"syn":["mamak","mamanda","paman","om","mamang"],"pri":7}
-{"id":"ms_pakcik","k":"pakcik","pos":["noun"],"en":[{"def":"alternative spelling of pak cik","of":"pak cik","src":"enwikt"}],"pri":2}
+{"id":"ms_pakcik","k":"pakcik","pos":["noun"],"ms":[{"def":"Ejaan lain bagi \"pak cik\".","src":"manual"}],"en":[{"def":"alternative spelling of pak cik","of":"pak cik","src":"enwikt"}],"pri":2}
 {"id":"ms_Pakcik_Sam","k":"Pakcik Sam","pos":["name"],"ms":[{"def":"Watak yang melambangkan kerajaan Amerika Syarikat.","src":"manual"}],"en":[{"def":"Uncle Sam","note":"personification of the United States federal government or citizens","src":"enwikt"}],"pri":5}
 {"id":"ms_pak_cu","k":"pak cu","pos":["noun"],"en":[{"def":"youngest uncle","src":"manual"}],"pri":1}
 {"id":"ms_pakej","k":"pakej","pos":["noun"],"ipa":"[pɛ.ked͡ʒ]","forms":["pakejkan"],"ms":[{"def":"Beberapa barang atau khidmat yang ditawarkan bersama.","src":"manual"}],"en":[{"def":"a package","src":"enwikt"},{"def":"a package deal","src":"enwikt"},{"def":"a piece of software which has been prepared in such a way that it can be installed with a package manager","tag":["software"],"src":"enwikt"}],"pri":8}
 {"id":"ms_pakejkan","k":"pakejkan","pos":["verb"],"root":"pakej","ms":[{"def":"Jadikan satu pakej.","src":"manual"}],"en":[{"def":"to package","src":"enwikt"}],"pri":6}
 {"id":"ms_paket","k":"paket","pos":["noun"],"ipa":"[pɛ.kɛt]","ms":[{"def":"Bentuk lain bagi \"peket\".","src":"manual"}],"en":[{"def":"alternative form of peket","of":"peket","src":"enwikt"}],"pri":3}
 {"id":"ms_pakiderma","k":"pakiderma","pos":["noun"],"en":[{"def":"pachyderm","src":"manual"}],"pri":1}
-{"id":"ms_pakis","k":"pakis","pos":["noun"],"en":[{"def":"fern","src":"manual"}],"pri":2}
+{"id":"ms_pakis","k":"pakis","pos":["noun"],"ms":[{"def":"Paku-pakis.","src":"manual"}],"en":[{"def":"fern","src":"manual"}],"pri":2}
 {"id":"ms_Pakistan","k":"Pakistan","pos":["name","adj"],"ms":[{"def":"Negara di Asia Selatan yang beribu negara Islamabad.","src":"manual","pos":"name"}],"en":[{"def":"Pakistan","note":"country in South Asia","src":"enwikt","pos":"name"},{"def":"Pakistani","note":"of, from, or pertaining to Pakistan, or its people","src":"enwikt","pos":"adj"}],"pri":11}
 {"id":"ms_Pakis_Tanduk_Rusa","k":"Pakis Tanduk Rusa","pos":["noun"],"en":[{"def":"staghorn fern","src":"manual"}],"pri":0}
 {"id":"ms_Pakistan_Timur","k":"Pakistan Timur","pos":["noun"],"en":[{"def":"East Pakistan","src":"manual"}],"pri":0}
@@ -497,7 +497,7 @@
 {"id":"ms_Parti_Buruh_Australia","k":"Parti Buruh Australia","pos":["noun"],"en":[{"def":"Australian Labor Party","src":"wn"}],"pri":0}
 {"id":"ms_Parti_Demokrat","k":"Parti Demokrat","pos":["noun"],"en":[{"def":"Democratic Party","src":"wn"}],"syn":["Parti Demokratik"],"pri":0}
 {"id":"ms_Parti_Demokratik","k":"Parti Demokratik","pos":["noun"],"en":[{"def":"Democratic Party","src":"wn"}],"syn":["Parti Demokrat"],"pri":0}
-{"id":"ms_partikel","k":"partikel","pos":["noun"],"en":[{"def":"particle","src":"manual"}],"syn":["zarah"],"pri":2}
+{"id":"ms_partikel","k":"partikel","pos":["noun"],"ms":[{"def":"Butir yang sangat kecil.","src":"manual"}],"en":[{"def":"particle","src":"manual"}],"syn":["zarah"],"pri":2}
 {"id":"ms_partikel_alfa","k":"partikel alfa","pos":["noun"],"ms":[{"def":"Zarah yang terdiri daripada dua proton dan dua neutron.","src":"manual"}],"en":[{"def":"alpha particle","note":"positively charged nucleus","src":"enwikt"}],"pri":8}
 {"id":"ms_partikel_beta","k":"partikel beta","pos":["noun"],"ms":[{"def":"Elektron yang dipancarkan bahan radioaktif.","src":"manual"}],"en":[{"def":"beta particle","note":"energetic electron or positron","src":"enwikt"}],"pri":8}
 {"id":"ms_partikelir","k":"partikelir","pos":["adj"],"en":[{"def":"private","src":"manual"}],"pri":1}
@@ -660,7 +660,7 @@
 {"id":"ms_Paulus","k":"Paulus","pos":["name"],"ms":[{"def":"Penyebar utama agama Kristian pada zaman awal.","src":"manual"}],"en":[{"def":"Paul","note":"Christian apostle","src":"enwikt"}],"pri":5}
 {"id":"ms_paun","k":"paun","pos":["noun"],"comp":["roti paun","masuk paun","paun sterling"],"ms":[{"def":"Unit berat bersamaan kira-kira 454 gram.","src":"manual"},{"def":"Mata wang United Kingdom.","src":"manual"}],"en":[{"def":"a pound","src":"enwikt"},{"def":"the pound sterling; the currency of the United Kingdom","src":"enwikt"},{"def":"the currency of some countries (Sudan, Syria, and Egypt)","src":"enwikt"},{"def":"a unit of mass equal to 16 ounces or 0.4536 kilograms","src":"enwikt"},{"def":"Jewellery (bracelets, lockets, etc.) made out of gold that are shaped like coins","src":"enwikt"},{"def":"a pound; a place for confining animals (buffaloes, cows, etc.) that roam around a lot","src":"enwikt"}],"pri":24}
 {"id":"ms_Paun_British","k":"Paun British","pos":["noun"],"en":[{"def":"pound sterling","src":"manual"}],"syn":["paun"],"pri":0}
-{"id":"ms_paung","k":"paung","pos":["noun"],"ipa":"[pa.(w)oŋ]","comp":["pisau paung"],"en":[{"def":"bread (foodstuff made out of dough)","tag":["archaic"],"src":"enwikt"}],"syn":["roti"],"pri":2}
+{"id":"ms_paung","k":"paung","pos":["noun"],"ipa":"[pa.(w)oŋ]","comp":["pisau paung"],"ms":[{"def":"Roti.","src":"manual"}],"en":[{"def":"bread (foodstuff made out of dough)","tag":["archaic"],"src":"enwikt"}],"syn":["roti"],"pri":2}
 {"id":"ms_Paun_Mesir","k":"Paun Mesir","pos":["noun"],"en":[{"def":"Egyptian pound","src":"wn"}],"pri":0}
 {"id":"ms_Paus","k":"Paus","pos":["noun"],"en":[{"def":"alternative case form of paus (pope)","of":"paus","src":"enwikt"}],"pri":1}
 {"id":"ms_paus","k":"paus","pos":["noun"],"alt":["Paus"],"ms":[{"def":"Mamalia laut yang sangat besar.","src":"manual"},{"def":"Ketua gereja Katolik.","src":"manual"}],"en":[{"def":"a whale","src":"enwikt"},{"def":"an honorary title of the Roman Catholic bishop of Rome as father and head of his church, a sovereign of the Vatican city state; a pope","tag":["Roman Catholicism & generally"],"src":"enwikt"}],"syn":["bapa Suci"],"pri":10}
@@ -812,7 +812,7 @@
 {"id":"ms_pejoratif","k":"pejoratif","pos":["adj"],"ipa":"/ped͡ʒoratif/","ms":[{"def":"Membawa maksud menghina.","src":"manual"}],"en":[{"def":"pejorative","src":"enwikt"}],"pri":19}
 {"id":"ms_pejuang","k":"pejuang","pos":["noun"],"root":"juang","ms":[{"def":"Orang yang berjuang.","src":"manual"}],"en":[{"def":"warrior, fighter","src":"enwikt"}],"pri":12}
 {"id":"ms_pek","k":"pek","pos":["noun"],"comp":["pek jet","pek bateri","pek roket"],"ms":[{"def":"Bungkusan barang.","src":"manual"}],"en":[{"def":"pack (of something, usually wrapped in cloth or paper)","src":"enwikt"}],"ex":[{"ms":"Saya beli satu pek susu Milo di pasar raya semalam.","en":"I bought one pack of Milo at the supermarket yesterday.","src":"enwikt"}],"pri":21}
-{"id":"ms_peka","k":"peka","pos":["adj"],"en":[{"def":"sensitive","src":"manual"}],"syn":["sensitif"],"pri":2}
+{"id":"ms_peka","k":"peka","pos":["adj"],"ms":[{"def":"Cepat merasa atau menyedari.","src":"manual"}],"en":[{"def":"sensitive","src":"manual"}],"syn":["sensitif"],"pri":2}
 {"id":"ms_pekak","k":"pekak","pos":["adj","verb","noun"],"forms":["memekakkan","memekak","kepekakan","pekakkan","terpekak"],"comp":["pekak labang","pekak badak","pekak batu"],"ms":[{"def":"Tidak dapat mendengar langsung atau tidak dapat mendengar dengan baik, tuli.","src":"mswikt","pos":"adj"},{"def":"Bengap, tidak nyaring bunyinya.","src":"mswikt","pos":"adj"},{"def":"Membuat bising.","src":"mswikt","pos":"verb"},{"def":"Menjadikan pekak.","src":"mswikt","pos":"verb"},{"def":"Menyebabkan terasa pekak.","src":"mswikt","pos":"verb"},{"def":"Menjadi pekak secara tiba-tiba.","src":"manual","pos":"verb"},{"def":"Daun terup yang bertanda J.","src":"mswikt","pos":"noun"}],"en":[{"def":"deaf","src":"enwikt","pos":"adj"},{"def":"dull (not clear)","src":"enwikt","pos":"adj"},{"def":"jack (playing card)","src":"enwikt","pos":"noun"}],"syn":["tuli","congek","bengap"],"ex":[{"ms":"Ayahanda orang tua, kabur mata, pekak telinga.","src":"mswikt","s":0},{"ms":"Bunyi enjinnya memekakkan telinga.","src":"mswikt","s":4}],"pri":37}
 {"id":"ms_pekakkan","k":"pekakkan","pos":["verb"],"root":"pekak","ms":[{"def":"Jadikan pekak.","src":"manual"}],"en":[{"def":"to deafen (make deaf)","src":"enwikt"}],"pri":6}
 {"id":"ms_pekak_labang","k":"pekak labang","pos":["adj"],"en":[{"def":"deaf","src":"wn"}],"pri":1}
@@ -1049,7 +1049,7 @@
 {"id":"ms_pelosok","k":"pelosok","pos":["noun"],"en":[{"def":"remote corner, nook","src":"manual"}],"pri":1}
 {"id":"ms_peluahan","k":"peluahan","pos":["noun"],"root":"luah","ms":[{"def":"Perihal meluahkan sesuatu.","src":"mswikt"}],"pri":6}
 {"id":"ms_peluang","k":"peluang","pos":["noun"],"ms":[{"def":"Masa atau keadaan yang baik untuk melakukan sesuatu.","src":"manual"}],"en":[{"def":"chance, opportunity","src":"enwikt"}],"pri":42}
-{"id":"ms_peluasan","k":"peluasan","pos":["noun"],"root":"luas","en":[{"def":"expansion, extension","src":"manual"}],"syn":["pengembangan","perluasan","pembesaran"],"pri":2}
+{"id":"ms_peluasan","k":"peluasan","pos":["noun"],"root":"luas","ms":[{"def":"Hal menjadikan lebih luas.","src":"manual"}],"en":[{"def":"expansion, extension","src":"manual"}],"syn":["pengembangan","perluasan","pembesaran"],"pri":2}
 {"id":"ms_pelubangan","k":"pelubangan","pos":["noun"],"root":"lubang","en":[{"def":"making of holes, perforation","src":"manual"}],"pri":1}
 {"id":"ms_pelucu","k":"pelucu","pos":["noun"],"root":"lucu","ms":[{"def":"Orang yang suka membuat lucu, jenaka","src":"mswikt"}],"pri":6}
 {"id":"ms_pelucutan_senjata","k":"pelucutan senjata","pos":["noun"],"en":[{"def":"disarming, disarmament","src":"wn"}],"pri":1}
@@ -1114,7 +1114,7 @@
 {"id":"ms_pemakan","k":"pemakan","pos":["noun"],"ipa":"/pə.ma.kan/","root":"makan","ms":[{"def":"Orang atau haiwan yang makan","src":"mswikt"},{"def":"Orang yang suka makan.","src":"mswikt"}],"en":[{"def":"eater","src":"enwikt"}],"pri":25}
 {"id":"ms_pemakanan","k":"pemakanan","pos":["noun"],"ipa":"/pəmakanan/","root":"makan","ms":[{"def":"Makanan yang biasa atau patut dimakan oleh seseorang.","src":"manual"},{"def":"Perbuatan (proses) makan.","src":"mswikt"}],"en":[{"def":"diet","src":"enwikt"},{"def":"act of eating","src":"enwikt"},{"def":"nutrition","src":"enwikt"}],"ex":[{"ms":"Pemakanan sihat","en":"Healthy diet","src":"enwikt"},{"ms":"Pemakanan sayur-sayuran","en":"Eating of vegetables","src":"enwikt"}],"pri":33}
 {"id":"ms_pemakluman","k":"pemakluman","pos":["noun"],"ms":[{"def":"Pemberitahuan.","src":"manual"}],"en":[{"def":"announcement","note":"act","src":"enwikt"}],"pri":8}
-{"id":"ms_pemaksaan","k":"pemaksaan","pos":["noun"],"root":"paksa","en":[{"def":"coercion, compulsion","src":"manual"}],"syn":["paksaan"],"pri":2}
+{"id":"ms_pemaksaan","k":"pemaksaan","pos":["noun"],"root":"paksa","ms":[{"def":"Perbuatan memaksa.","src":"manual"}],"en":[{"def":"coercion, compulsion","src":"manual"}],"syn":["paksaan"],"pri":2}
 {"id":"ms_pemalam","k":"pemalam","pos":["noun"],"root":"palam","ms":[{"def":"Perisian tambahan pada program komputer.","src":"manual"}],"en":[{"def":"plug-in","tag":["computing"],"src":"enwikt"}],"pri":8}
 {"id":"ms_pemalaman","k":"pemalaman","pos":["noun"],"root":"palam","ms":[{"def":"Perbuatan memasukkan palam.","src":"manual"}],"en":[{"def":"accommodation","note":"lodging","src":"enwikt"}],"pri":8}
 {"id":"ms_pemalar","k":"pemalar","pos":["noun"],"root":"malar","ms":[{"def":"Nilai atau kuantiti yang telah ditetapkan.","tag":["algebra"],"src":"mswikt"},{"def":"Suatu nilai yang menerangkan sifat suatu perkara yang kekal tepat dalam apa jua keadaan.","tag":["sains"],"src":"mswikt"}],"en":[{"def":"constant","src":"enwikt"}],"syn":["malar"],"pri":24}
@@ -1173,7 +1173,7 @@
 {"id":"ms_pemantul_cahaya","k":"pemantul cahaya","pos":["noun"],"ms":[{"def":"Alat di jalan yang memantulkan cahaya lampu kereta.","src":"manual"}],"en":[{"def":"cat's eye","note":"retroreflective device placed on a road surface","src":"enwikt"}],"pri":8}
 {"id":"ms_pemantun","k":"pemantun","pos":["noun"],"root":"pantun","en":[{"def":"pantun reciter","src":"manual"}],"pri":1}
 {"id":"ms_pemaparan","k":"pemaparan","pos":["noun"],"en":[{"def":"depiction, portrayal, depicting","src":"wn"}],"syn":["pelukisan"],"pri":1}
-{"id":"ms_pemarah","k":"pemarah","pos":["adj","noun"],"root":"marah","en":[{"def":"hot-tempered","src":"manual","pos":"adj"},{"def":"hot-tempered person","src":"manual","pos":"noun"}],"pri":2}
+{"id":"ms_pemarah","k":"pemarah","pos":["adj","noun"],"root":"marah","ms":[{"def":"Cepat marah.","src":"manual","pos":"adj"},{"def":"Orang yang cepat marah.","src":"manual","pos":"noun"}],"en":[{"def":"hot-tempered","src":"manual","pos":"adj"},{"def":"hot-tempered person","src":"manual","pos":"noun"}],"pri":2}
 {"id":"ms_pemarak","k":"pemarak","pos":["noun"],"root":"marak","ms":[{"def":"Sesuatu yang memarakkan.","src":"manual"}],"en":[{"def":"igniter; catalyst","src":"enwikt"}],"pri":6}
 {"id":"ms_pemasa","k":"pemasa","pos":["noun"],"root":"masa","comp":["pemasa bilang menurun"],"ms":[{"def":"Alat mengukur masa.","src":"manual"}],"en":[{"def":"a timer (device)","src":"enwikt"}],"syn":["pengatur waktu"],"pri":7}
 {"id":"ms_pemasaan","k":"pemasaan","pos":["noun"],"ipa":"[pə.ma.sə.ʔan]","root":"masa","ms":[{"def":"Perbuatan menentukan masa.","src":"manual"}],"en":[{"def":"the process of timing something","src":"enwikt"}],"pri":6}
@@ -1301,7 +1301,7 @@
 {"id":"ms_pembelajaran_mesin","k":"pembelajaran mesin","pos":["noun"],"ms":[{"def":"Kaedah komputer belajar daripada data.","src":"manual"}],"en":[{"def":"machine learning","note":"field of study","src":"enwikt"}],"pri":8}
 {"id":"ms_pembelajaran_teradun","k":"pembelajaran teradun","pos":["noun"],"ms":[{"def":"Kaedah pembelajaran yang menggabungkan pembelajaran secara bersemuka dengan pembelajaran jarak jauh.","tag":["pendidikan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_pembelajinakan","k":"pembelajinakan","pos":["noun"],"ms":[{"def":"Penjinakan haiwan atau tumbuhan.","src":"manual"}],"en":[{"def":"domestication","note":"the action of taming","src":"enwikt"}],"pri":8}
-{"id":"ms_pembelanja","k":"pembelanja","pos":["noun"],"root":"belanja","en":[{"def":"spender","src":"manual"}],"pri":2}
+{"id":"ms_pembelanja","k":"pembelanja","pos":["noun"],"root":"belanja","ms":[{"def":"Orang yang berbelanja.","src":"manual"}],"en":[{"def":"spender","src":"manual"}],"pri":2}
 {"id":"ms_pembelanjawanan","k":"pembelanjawanan","pos":["noun"],"root":"belanjawan","ms":[{"def":"Perbuatan menyusun belanjawan.","src":"manual"}],"en":[{"def":"budgeting: the activity of constructing a budget","tag":["finance","government"],"src":"enwikt"}],"pri":8}
 {"id":"ms_pembelauan","k":"pembelauan","pos":["noun"],"root":"belau","ms":[{"def":"Pertukaran arah pergerakan gelombang apabila mengenai suatu halangan.","tag":["fizik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_pembeli","k":"pembeli","pos":["noun"],"root":"beli","ms":[{"def":"Orang yang membeli.","src":"manual"}],"en":[{"def":"customer; purchaser","src":"enwikt"}],"syn":["penerima","penyambut"],"pri":29}
@@ -1317,7 +1317,7 @@
 {"id":"ms_pembendung","k":"pembendung","pos":["noun"],"root":"bendung","ms":[{"def":"Tambak penahan air.","src":"manual"}],"en":[{"def":"dam","note":"structure placed across a flowing body of water","src":"enwikt"}],"pri":8}
 {"id":"ms_pembendungan","k":"pembendungan","pos":["noun"],"root":"bendung","en":[{"def":"damming, containment","src":"manual"}],"pri":1}
 {"id":"ms_pembengis","k":"pembengis","pos":["adj","noun"],"root":"bengis","en":[{"def":"cruel, fierce","src":"manual","pos":"adj"},{"def":"cruel person","src":"manual","pos":"noun"}],"pri":1}
-{"id":"ms_pembengkakan","k":"pembengkakan","pos":["noun"],"root":"bengkak","en":[{"def":"lump, swelling, puffiness","src":"wn"}],"pri":2}
+{"id":"ms_pembengkakan","k":"pembengkakan","pos":["noun"],"root":"bengkak","ms":[{"def":"Keadaan menjadi bengkak.","src":"manual"}],"en":[{"def":"lump, swelling, puffiness","src":"wn"}],"pri":2}
 {"id":"ms_pembengkokan","k":"pembengkokan","pos":["noun"],"root":"bengkok","en":[{"def":"bending","src":"manual"}],"pri":1}
 {"id":"ms_pembenihan","k":"pembenihan","pos":["noun"],"root":"benih","ms":[{"def":"Proses menyemai atau menghasilkan benih.","src":"manual"}],"en":[{"def":"seeding","src":"enwikt"}],"pri":7}
 {"id":"ms_pembentangan","k":"pembentangan","pos":["noun"],"root":"bentang","ms":[{"def":"Perbuatan membentang sesuatu.","src":"mswikt"},{"def":"Perbuatan menyampaikan pengetahuan tentang suatu topik di hadapan sekumpulan orang.","tag":["komunikasi"],"src":"mswikt"}],"en":[{"def":"spread, spreading","src":"enwikt"},{"def":"unfolding","src":"enwikt"},{"def":"presentation","src":"enwikt"}],"pri":13}
@@ -1367,7 +1367,7 @@
 {"id":"ms_pembidik","k":"pembidik","pos":["noun"],"root":"bidik","en":[{"def":"marksman","src":"manual"},{"def":"gun sight","src":"manual"}],"syn":["pejera"],"pri":1}
 {"id":"ms_pembilang","k":"pembilang","pos":["noun"],"ipa":"/pəm.bi.laŋ/","root":"bilang","ms":[{"def":"Orang yang kerjanya membilang.","src":"mswikt"}],"en":[{"def":"counter, person who counts","src":"manual"},{"def":"numerator","src":"manual"}],"pri":7}
 {"id":"ms_pembilangan","k":"pembilangan","pos":["noun"],"ipa":"/pəm.bi.la.ŋan/","root":"bilang","ms":[{"def":"Perbuatan membilang, pengiraan, penghitungan.","src":"mswikt"}],"en":[{"def":"counting, count","src":"manual"}],"ex":[{"ms":"Pembilangan undi dilakukan pada sebelah petang.","src":"mswikt","s":0}],"pri":16}
-{"id":"ms_pembilasan","k":"pembilasan","pos":["noun"],"en":[{"def":"rinsing","src":"manual"}],"pri":2}
+{"id":"ms_pembilasan","k":"pembilasan","pos":["noun"],"ms":[{"def":"Perbuatan membilas.","src":"manual"}],"en":[{"def":"rinsing","src":"manual"}],"pri":2}
 {"id":"ms_pembimbang","k":"pembimbang","pos":["noun"],"root":"bimbang","ms":[{"def":"Orang yang mudah bimbang.","src":"manual"}],"en":[{"def":"a worrier; someone who is easily anxious","src":"enwikt"}],"pri":6}
 {"id":"ms_pembimbing","k":"pembimbing","pos":["noun"],"root":"bimbing","ms":[{"def":"Orang yang membimbing.","src":"manual"}],"en":[{"def":"guide, mentor","src":"manual"}],"pri":3}
 {"id":"ms_pembinaan","k":"pembinaan","pos":["noun"],"root":"bina","ms":[{"def":"Perbuatan membina","src":"mswikt"},{"def":"Pembangunan","src":"mswikt"},{"def":"Perihal membina.","src":"mswikt"}],"en":[{"def":"building","src":"enwikt"},{"def":"construction: the process of constructing","src":"enwikt"}],"pri":39}
@@ -1377,11 +1377,11 @@
 {"id":"ms_pembisik","k":"pembisik","pos":["noun"],"root":"bisik","ms":[{"def":"Orang yang membisikkan sesuatu.","src":"manual"}],"en":[{"def":"prompter; whisperer","src":"enwikt"}],"pri":6}
 {"id":"ms_pembiusan","k":"pembiusan","pos":["noun"],"root":"bius","en":[{"def":"anaesthesia, drugging","src":"manual"}],"pri":1}
 {"id":"ms_pemblog","k":"pemblog","pos":["noun"],"ms":[{"def":"Orang yang menulis blog.","src":"manual"}],"en":[{"def":"blogger","note":"contributor to a blog","src":"enwikt"}],"pri":8}
-{"id":"ms_pemblokiran","k":"pemblokiran","pos":["noun"],"en":[{"def":"blocking","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_pemblokiran","k":"pemblokiran","pos":["noun"],"ms":[{"def":"Penyekatan.","src":"manual"}],"en":[{"def":"blocking","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_pembocoran","k":"pembocoran","pos":["noun"],"en":[{"def":"leaking (of information)","src":"manual"}],"pri":1}
 {"id":"ms_pembodek","k":"pembodek","pos":["noun"],"en":[{"def":"toady, sycophant","src":"manual"}],"syn":["pengampu"],"pri":1}
 {"id":"ms_pembohong","k":"pembohong","pos":["noun"],"root":"bohong","ms":[{"def":"Orang yang suka berbohong.","src":"manual"}],"en":[{"def":"liar","note":"one who tells lies","src":"enwikt"}],"pri":19}
-{"id":"ms_pembohongan","k":"pembohongan","pos":["noun"],"root":"bohong","en":[{"def":"lying, deception","src":"manual"}],"syn":["pendustaan"],"pri":2}
+{"id":"ms_pembohongan","k":"pembohongan","pos":["noun"],"root":"bohong","ms":[{"def":"Perbuatan berbohong.","src":"manual"}],"en":[{"def":"lying, deception","src":"manual"}],"syn":["pendustaan"],"pri":2}
 {"id":"ms_pemboikotan","k":"pemboikotan","pos":["noun"],"root":"boikot","ms":[{"def":"Perbuatan memboikot.","src":"manual"}],"en":[{"def":"boycott","note":"the act of boycotting","src":"enwikt"}],"syn":["pemulauan"],"pri":8}
 {"id":"ms_pemboleh_daya","k":"pemboleh daya","pos":["noun"],"ms":[{"def":"Orang atau benda yang membolehkan sesuatu berlaku.","src":"manual"}],"en":[{"def":"enabler","note":"one who helps something to happen","src":"enwikt"}],"pri":8}
 {"id":"ms_pemboleh_ubah","k":"pemboleh ubah","pos":["noun"],"ms":[{"def":"Sesuatu yang nilainya dapat berubah.","src":"manual"}],"en":[{"def":"variable","tag":["mathematics"],"src":"enwikt"}],"ex":[{"ms":"Pemboleh ubah x dan y","en":"Variables x and y","src":"enwikt"}],"pri":6}
@@ -1464,12 +1464,12 @@
 {"id":"ms_pemerap","k":"pemerap","pos":["noun"],"root":"perap","ms":[{"def":"Bahan untuk memerap makanan.","src":"manual"}],"en":[{"def":"something to be used as marinade","src":"enwikt"}],"pri":6}
 {"id":"ms_pemerapan","k":"pemerapan","pos":["noun"],"root":"perap","ms":[{"def":"Perbuatan memerap.","src":"manual"}],"en":[{"def":"marination","src":"enwikt"}],"pri":6}
 {"id":"ms_pemeras","k":"pemeras","pos":["noun"],"root":"peras","en":[{"def":"blackmailer, extortionist","src":"manual"}],"pri":1}
-{"id":"ms_pemerasan","k":"pemerasan","pos":["noun"],"root":"peras","en":[{"def":"extortion, exploitation","src":"manual"},{"def":"squeezing","src":"manual"}],"pri":2}
+{"id":"ms_pemerasan","k":"pemerasan","pos":["noun"],"root":"peras","ms":[{"def":"Perbuatan memeras.","src":"manual"}],"en":[{"def":"extortion, exploitation","src":"manual"},{"def":"squeezing","src":"manual"}],"pri":2}
 {"id":"ms_pemerbadanan","k":"pemerbadanan","pos":["noun"],"root":"badan","en":[{"def":"incorporation","src":"wn"}],"pri":1}
 {"id":"ms_pemerdagangan","k":"pemerdagangan","pos":["noun"],"root":"dagang","ms":[{"def":"Urus niaga atau perdagangan dalam sesuatu benda yang haram atau menyalahi undang-undang","src":"mswikt"}],"pri":6}
 {"id":"ms_pemerdeka","k":"pemerdeka","pos":["noun"],"root":"merdeka","ms":[{"def":"Orang yang memerdekakan.","src":"manual"}],"en":[{"def":"liberator","src":"enwikt"}],"pri":6}
 {"id":"ms_pemerdekaan","k":"pemerdekaan","pos":["noun"],"ipa":"/pə.mər.de.ka.an/","root":"merdeka","ms":[{"def":"Perihal atau perbuatan memerdekakan; pembebasan.","src":"mswikt"}],"en":[{"def":"liberation, freeing, emancipation","src":"enwikt"}],"syn":["pembebasan","emansipasi","kemerdekaan"],"pri":13}
-{"id":"ms_pemergian","k":"pemergian","pos":["noun"],"root":"pergi","en":[{"def":"departure, passing","src":"manual"}],"syn":["keberangkatan"],"pri":2}
+{"id":"ms_pemergian","k":"pemergian","pos":["noun"],"root":"pergi","ms":[{"def":"Hal pergi atau meninggal dunia.","src":"manual"}],"en":[{"def":"departure, passing","src":"manual"}],"syn":["keberangkatan"],"pri":2}
 {"id":"ms_pemerhati","k":"pemerhati","pos":["noun"],"root":"hati","ms":[{"def":"Orang yang memerhatikan sesuatu.","src":"manual"}],"en":[{"def":"observer","src":"enwikt"}],"syn":["pengamat","penonton"],"pri":22}
 {"id":"ms_pemerhatian","k":"pemerhatian","pos":["noun"],"root":"hati","ms":[{"def":"Perbuatan atau perihal perhati.","src":"mswikt"}],"en":[{"def":"observation","src":"enwikt"}],"syn":["catatan","pengamatan","pencerapan"],"pri":32}
 {"id":"ms_pemerian","k":"pemerian","pos":["noun"],"root":"peri","ms":[{"def":"Penerangan tentang ciri sesuatu.","src":"manual"}],"en":[{"def":"description","src":"enwikt"}],"syn":["deskripsi","penghuraian"],"pri":8}
@@ -1532,7 +1532,7 @@
 {"id":"ms_peminang","k":"peminang","pos":["noun"],"root":"pinang","ms":[{"def":"Orang yang meminang.","src":"manual"}],"en":[{"def":"suitor","src":"enwikt"}],"pri":6}
 {"id":"ms_peminangan","k":"peminangan","pos":["noun"],"root":"pinang","en":[{"def":"marriage proposal","src":"manual"}],"pri":1}
 {"id":"ms_peminat","k":"peminat","pos":["noun"],"root":"minat","ms":[{"def":"Orang yang minat akan sesuatu atau seseorang.","src":"mswikt"}],"en":[{"def":"a fan or supporter (of a musical artist, a sports team, etc.)","src":"enwikt"},{"def":"an enthusiast; someone who is very interested in a particular subject","src":"enwikt"}],"syn":["penyokong","penggemar"],"ex":[{"ms":"peminat BTS","en":"BTS fan","src":"enwikt"},{"ms":"peminat linguistik","en":"linguistics enthusiast","src":"enwikt"}],"pri":44}
-{"id":"ms_pemindaan","k":"pemindaan","pos":["noun"],"en":[{"def":"amendment, modification","src":"manual"}],"syn":["pindaan"],"pri":2}
+{"id":"ms_pemindaan","k":"pemindaan","pos":["noun"],"ms":[{"def":"Perbuatan meminda.","src":"manual"}],"en":[{"def":"amendment, modification","src":"manual"}],"syn":["pindaan"],"pri":2}
 {"id":"ms_pemindah","k":"pemindah","pos":["noun"],"root":"pindah","ms":[{"def":"Orang yang dipindahkan atau yang memindahkan.","src":"manual"}],"en":[{"def":"evacuee","note":"person","src":"enwikt"}],"pri":8}
 {"id":"ms_pemindahan","k":"pemindahan","pos":["noun"],"root":"pindah","ms":[{"def":"Perbuatan memindahkan sesuatu.","src":"manual"}],"en":[{"def":"transference; relocation","src":"enwikt"}],"pri":33}
 {"id":"ms_pemindahan_darah","k":"pemindahan darah","pos":["noun"],"ms":[{"def":"Pemberian darah kepada pesakit.","src":"manual"}],"en":[{"def":"blood transfusion","src":"enwikt"}],"syn":["transfusi"],"pri":9}
@@ -1588,7 +1588,7 @@
 {"id":"ms_pemudah_cara","k":"pemudah cara","pos":["noun"],"ms":[{"def":"Orang yang melancarkan perbincangan.","src":"manual"}],"en":[{"def":"facilitator","src":"enwikt"}],"pri":8}
 {"id":"ms_pemugaran","k":"pemugaran","pos":["noun"],"en":[{"def":"restoration, refurbishment, renovation","src":"wn"}],"pri":1}
 {"id":"ms_pemuisi","k":"pemuisi","pos":["noun"],"root":"puisi","en":[{"def":"poet","src":"wn"}],"pri":1}
-{"id":"ms_pemuja","k":"pemuja","pos":["noun"],"en":[{"def":"worshipper, admirer","src":"manual"}],"pri":2}
+{"id":"ms_pemuja","k":"pemuja","pos":["noun"],"ms":[{"def":"Orang yang memuja.","src":"manual"}],"en":[{"def":"worshipper, admirer","src":"manual"}],"pri":2}
 {"id":"ms_pemujaan","k":"pemujaan","pos":["noun"],"ms":[{"def":"Perbuatan memuja.","src":"manual"}],"en":[{"def":"worship, adoration","src":"manual"}],"pri":7}
 {"id":"ms_pemuji","k":"pemuji","pos":["noun"],"en":[{"def":"admirer, flatterer","src":"manual"}],"pri":1}
 {"id":"ms_pemujukan","k":"pemujukan","pos":["noun"],"en":[{"def":"persuasion","src":"manual"}],"pri":1}
@@ -1657,9 +1657,9 @@
 {"id":"ms_penakan","k":"penakan","pos":["noun"],"ms":[{"def":"Anak saudara.","src":"manual"}],"en":[{"def":"nephew","note":"fraternal or sororal nephew","src":"enwikt"},{"def":"niece","note":"fraternal or sororal niece","src":"enwikt"},{"def":"nibling","note":"gender-neutral term for child of one's sibling or sibling-in-law","src":"enwikt"}],"pri":11}
 {"id":"ms_penakbiran","k":"penakbiran","pos":["noun"],"root":"takbir","ms":[{"def":"Kesimpulan daripada bukti.","src":"manual"}],"en":[{"def":"inference","note":"act or process of inferring by deduction or induction","src":"enwikt"}],"pri":8}
 {"id":"ms_penakik","k":"penakik","pos":["noun"],"en":[{"def":"rubber tapper","src":"manual"}],"pri":1}
-{"id":"ms_penakluk","k":"penakluk","pos":["noun"],"en":[{"def":"conqueror","src":"manual"}],"pri":2}
+{"id":"ms_penakluk","k":"penakluk","pos":["noun"],"ms":[{"def":"Orang yang menakluk.","src":"manual"}],"en":[{"def":"conqueror","src":"manual"}],"pri":2}
 {"id":"ms_penaklukan","k":"penaklukan","pos":["noun"],"ms":[{"def":"Perbuatan menakluk.","src":"manual"}],"en":[{"def":"conquest, subjugation","src":"manual"}],"pri":3}
-{"id":"ms_penaksir","k":"penaksir","pos":["noun"],"root":"taksir","en":[{"def":"assessor, valuer","src":"manual"}],"syn":["penilai"],"pri":2}
+{"id":"ms_penaksir","k":"penaksir","pos":["noun"],"root":"taksir","ms":[{"def":"Orang yang menaksir nilai.","src":"manual"}],"en":[{"def":"assessor, valuer","src":"manual"}],"syn":["penilai"],"pri":2}
 {"id":"ms_penaksiran","k":"penaksiran","pos":["noun"],"root":"taksir","alt":["pentaksiran"],"ms":[{"def":"Perbuatan menilai.","src":"manual"}],"en":[{"def":"appraisal","src":"enwikt"},{"def":"adjustment","src":"enwikt"},{"def":"assessment: the systematic process of documenting and using empirical data on the knowledge, skill, attitudes, aptitude and beliefs to refine programs and improve student learning","tag":["education"],"src":"enwikt"}],"pri":7}
 {"id":"ms_penaksiran_risiko","k":"penaksiran risiko","pos":["noun"],"ms":[{"def":"Kajian tentang bahaya yang mungkin berlaku.","src":"manual"}],"en":[{"def":"risk assessment","note":"overall process of identifying risks","src":"enwikt"}],"pri":8}
 {"id":"ms_penakung","k":"penakung","pos":["noun"],"en":[{"def":"reservoir, catchment","src":"manual"}],"pri":1}
@@ -1669,7 +1669,7 @@
 {"id":"ms_penalaan","k":"penalaan","pos":["noun"],"ms":[{"def":"Kerja melaraskan bunyi atau mesin.","src":"manual"}],"en":[{"def":"tuning","note":"the calibration of a musical instrument to a standard pitch","src":"enwikt"}],"pri":8}
 {"id":"ms_pena_laut","k":"pena laut","pos":["noun"],"ms":[{"def":"Haiwan laut yang bentuknya seperti pena bulu.","src":"manual"}],"en":[{"def":"sea pen","note":"cnidarian in order Pennatulacea","src":"enwikt"}],"pri":8}
 {"id":"ms_penale","k":"penale","pos":["verb"],"ms":[{"def":"Penampar","src":"mswikt"}],"ex":[{"ms":"Udah tak pasei kene penale ngan orang tine. Aoknye ngorat sikit aje.","src":"mswikt","s":0}],"pri":16}
-{"id":"ms_penalti","k":"penalti","pos":["noun"],"en":[{"def":"penalty","src":"manual"}],"pri":2}
+{"id":"ms_penalti","k":"penalti","pos":["noun"],"ms":[{"def":"Hukuman atau tendangan hukuman dalam bola sepak.","src":"manual"}],"en":[{"def":"penalty","src":"manual"}],"pri":2}
 {"id":"ms_penama","k":"penama","pos":["noun"],"root":"nama","ms":[{"def":"Orang yang mencalonkan seseorang.","src":"manual"},{"def":"Orang yang dinamakan (dikemukakan) sebagai waris dll.","src":"mswikt"}],"en":[{"def":"nominee","src":"manual"},{"def":"nominator","src":"manual"}],"pri":7}
 {"id":"ms_penamaan","k":"penamaan","pos":["noun"],"root":"nama","ms":[{"def":"Perihal menamakan, pencalonan.","src":"mswikt"}],"en":[{"def":"naming","src":"enwikt"}],"syn":["pelantikan","pencalonan"],"pri":13}
 {"id":"ms_penamat","k":"penamat","pos":["noun"],"root":"tamat","ms":[{"def":"Perkara atau benda yang menyebabkan tamatnya suatu benda.","src":"mswikt"}],"en":[{"def":"ending; conclusion; finisher","src":"enwikt"}],"pri":32}
@@ -1735,7 +1735,7 @@
 {"id":"ms_penawar","k":"penawar","pos":["noun"],"root":"tawar","ms":[{"def":"Bahan yang berupaya menghilangkan penyakit atau kesakitan.","src":"mswikt"},{"def":"Sesautu yang berupaya menghilangkan masalah atau kesulitan.","src":"mswikt"},{"def":"Orang yang melakukan tawaran.","src":"mswikt"},{"def":"Orang yang menwarkan sesuatu.","src":"mswikt"}],"en":[{"def":"antidote, cure, remedy","src":"manual"},{"def":"bidder","src":"manual"}],"pri":11}
 {"id":"ms_penawaran","k":"penawaran","pos":["noun"],"root":"tawar","ms":[{"def":"Perbuatan menawar.","src":"mswikt"}],"en":[{"def":"supply","note":"act of supplying","src":"enwikt"}],"pri":15}
 {"id":"ms_penawar_hati","k":"penawar hati","pos":["noun"],"en":[{"def":"solace, consolation, solacement","src":"wn"}],"syn":["penawar"],"pri":1}
-{"id":"ms_penayangan","k":"penayangan","pos":["noun"],"root":"tayang","en":[{"def":"screening, showing","src":"manual"}],"pri":2}
+{"id":"ms_penayangan","k":"penayangan","pos":["noun"],"root":"tayang","ms":[{"def":"Perbuatan menayangkan.","src":"manual"}],"en":[{"def":"screening, showing","src":"manual"}],"pri":2}
 {"id":"ms_pen_bebola","k":"pen bebola","pos":["noun"],"ms":[{"def":"Pen yang mempunyai bola kecil di hujungnya.","src":"manual"}],"en":[{"def":"ballpoint pen","note":"pen","src":"enwikt"}],"pri":8}
 {"id":"ms_pencabar","k":"pencabar","pos":["noun"],"root":"cabar","en":[{"def":"challenger","src":"manual"}],"pri":1}
 {"id":"ms_pencabul","k":"pencabul","pos":["noun"],"root":"cabul","en":[{"def":"molester","src":"manual"}],"pri":1}
@@ -1769,7 +1769,7 @@
 {"id":"ms_pencari_nafkah","k":"pencari nafkah","pos":["noun"],"ms":[{"def":"Orang yang menyara keluarga.","src":"manual"}],"en":[{"def":"breadwinner","note":"primary income-earner in a household","src":"enwikt"}],"pri":8}
 {"id":"ms_pencarta","k":"pencarta","pos":["noun"],"root":"carta","ms":[{"def":"Orang yang membuat carta.","src":"manual"}],"en":[{"def":"chartist","src":"enwikt"}],"pri":6}
 {"id":"ms_pencartaan","k":"pencartaan","pos":["noun"],"root":"carta","ms":[{"def":"Perbuatan membuat carta.","src":"manual"}],"en":[{"def":"act of charting","src":"enwikt"}],"pri":6}
-{"id":"ms_pencatat","k":"pencatat","pos":["noun"],"en":[{"def":"recorder, scorer","src":"manual"}],"pri":2}
+{"id":"ms_pencatat","k":"pencatat","pos":["noun"],"ms":[{"def":"Orang yang mencatat.","src":"manual"}],"en":[{"def":"recorder, scorer","src":"manual"}],"pri":2}
 {"id":"ms_pencatatan","k":"pencatatan","pos":["noun"],"ms":[{"def":"Perbuatan mencatat.","src":"manual"}],"en":[{"def":"recording, registration","src":"manual"}],"syn":["pendaftaran"],"pri":7}
 {"id":"ms_pencatuan","k":"pencatuan","pos":["noun"],"en":[{"def":"rationing","src":"wn"}],"pri":1}
 {"id":"ms_pencawang","k":"pencawang","pos":["noun"],"root":"cawang","ms":[{"def":"Stesen tempat arus (voltan) elektrik yang diterima dari stesen penjana diubah bentuk untuk disalurkan kepada pengguna.","src":"mswikt"}],"en":[{"def":"substation","note":"electrical substation","src":"enwikt"}],"pri":14}
@@ -1822,11 +1822,11 @@
 {"id":"ms_pencoretan","k":"pencoretan","pos":["noun"],"en":[{"def":"crossing out","src":"manual"},{"def":"scribbling","src":"manual"}],"pri":1}
 {"id":"ms_pencorot","k":"pencorot","pos":["noun"],"en":[{"def":"the last one, the one at the bottom","src":"manual"}],"pri":1}
 {"id":"ms_pencuci","k":"pencuci","pos":["noun"],"root":"cuci","ms":[{"def":"Bahan atau orang yang mencuci.","src":"manual"}],"en":[{"def":"washer","src":"enwikt"}],"syn":["pembersih","pembasuh"],"pri":18}
-{"id":"ms_pencucian","k":"pencucian","pos":["noun"],"root":"cuci","en":[{"def":"washing, cleaning","src":"manual"}],"syn":["cucian"],"pri":2}
+{"id":"ms_pencucian","k":"pencucian","pos":["noun"],"root":"cuci","ms":[{"def":"Perbuatan mencuci.","src":"manual"}],"en":[{"def":"washing, cleaning","src":"manual"}],"syn":["cucian"],"pri":2}
 {"id":"ms_pencucian_kering","k":"pencucian kering","pos":["noun"],"ms":[{"def":"Cara mencuci pakaian dengan bahan kimia tanpa air.","src":"manual"}],"en":[{"def":"dry cleaning","note":"process of cleaning without water","src":"enwikt"}],"pri":8}
 {"id":"ms_pencuci_mulut","k":"pencuci mulut","pos":["noun"],"ms":[{"def":"Makanan manis selepas hidangan utama.","src":"manual"}],"en":[{"def":"dessert (sweet confection served as the last course of a meal)","src":"enwikt"}],"syn":["pembasuh mulut"],"pri":10}
 {"id":"ms_pencucuh","k":"pencucuh","pos":["noun"],"ms":[{"def":"Alat menyalakan api.","src":"manual"}],"en":[{"def":"lighter, igniter","src":"manual"},{"def":"instigator","src":"manual"}],"pri":7}
-{"id":"ms_pencucuhan","k":"pencucuhan","pos":["noun"],"en":[{"def":"ignition","src":"manual"}],"syn":["penyalaan"],"pri":2}
+{"id":"ms_pencucuhan","k":"pencucuhan","pos":["noun"],"ms":[{"def":"Perbuatan mencucuh.","src":"manual"}],"en":[{"def":"ignition","src":"manual"}],"syn":["penyalaan"],"pri":2}
 {"id":"ms_pencucuk","k":"pencucuk","pos":["noun"],"root":"cucuk","en":[{"def":"skewer, pricker","src":"manual"},{"def":"instigator","src":"manual"}],"pri":1}
 {"id":"ms_pencukur","k":"pencukur","pos":["noun"],"root":"cukur","en":[{"def":"razor, shaver","src":"manual"},{"def":"barber","src":"manual"}],"pri":1}
 {"id":"ms_pencukuran","k":"pencukuran","pos":["noun"],"en":[{"def":"shave, shaving","src":"wn"}],"syn":["cukur"],"pri":1}
@@ -1839,7 +1839,7 @@
 {"id":"ms_pendaftar","k":"pendaftar","pos":["noun"],"root":"daftar","ms":[{"def":"Pegawai yang mendaftar.","src":"manual"}],"en":[{"def":"registrar","src":"manual"}],"pri":7}
 {"id":"ms_pendaftaran","k":"pendaftaran","pos":["noun"],"root":"daftar","ms":[{"def":"Perbuatan mencatatkan nama dalam daftar.","src":"manual"}],"en":[{"def":"registration","note":"the act of signing up or registering for something","src":"enwikt"}],"pri":29}
 {"id":"ms_pendahagi","k":"pendahagi","pos":["noun"],"en":[{"def":"rebel, insurgent","src":"manual"}],"syn":["pemberontak"],"pri":1}
-{"id":"ms_pendahulu","k":"pendahulu","pos":["noun"],"root":"dahulu","en":[{"def":"predecessor, forerunner","src":"manual"}],"pri":2}
+{"id":"ms_pendahulu","k":"pendahulu","pos":["noun"],"root":"dahulu","ms":[{"def":"Orang yang terdahulu.","src":"manual"}],"en":[{"def":"predecessor, forerunner","src":"manual"}],"pri":2}
 {"id":"ms_pendahuluan","k":"pendahuluan","pos":["noun"],"ms":[{"def":"Bahagian awal buku atau ucapan.","src":"manual"},{"def":"Wang yang dibayar lebih dahulu.","src":"manual"}],"en":[{"def":"advance","src":"enwikt"},{"def":"advancement","src":"enwikt"},{"def":"forward","src":"enwikt"},{"def":"proem","src":"enwikt"}],"pri":12}
 {"id":"ms_pendakap_gigi","k":"pendakap gigi","pos":["noun"],"ms":[{"def":"Dawai untuk meluruskan gigi.","src":"manual"}],"en":[{"def":"braces","note":"device for straightening teeth","src":"enwikt"}],"pri":8}
 {"id":"ms_pendaki","k":"pendaki","pos":["noun"],"root":"daki","ms":[{"def":"Orang yang mendaki gunung.","src":"manual"}],"en":[{"def":"climber","src":"enwikt"}],"pri":7}
@@ -1881,7 +1881,7 @@
 {"id":"ms_pendawaian","k":"pendawaian","pos":["noun"],"root":"dawai","ms":[{"def":"Pengurusan atau kerja berkenaan dawai atau wayar.","src":"mswikt"}],"pri":6}
 {"id":"ms_pendayangan","k":"pendayangan","pos":["noun"],"root":"dayang","ms":[{"def":"Dayang-dayang di istana.","src":"mswikt"}],"pri":6}
 {"id":"ms_pendayaupayaan","k":"pendayaupayaan","pos":["noun"],"ms":[{"def":"Pemberian kuasa dan keupayaan kepada seseorang.","src":"manual"}],"en":[{"def":"empowerment","note":"granting of power","src":"enwikt"}],"pri":8}
-{"id":"ms_pendayung","k":"pendayung","pos":["noun"],"root":"dayung","en":[{"def":"oar, paddle","src":"manual"},{"def":"rower","src":"manual"}],"pri":2}
+{"id":"ms_pendayung","k":"pendayung","pos":["noun"],"root":"dayung","ms":[{"def":"Alat untuk mendayung.","src":"manual"},{"def":"Orang yang mendayung.","src":"manual"}],"en":[{"def":"oar, paddle","src":"manual"},{"def":"rower","src":"manual"}],"pri":2}
 {"id":"ms_pendebungaan","k":"pendebungaan","pos":["noun"],"root":"debunga","ms":[{"def":"Proses persenyawaan tumbuhan berbunga melibatkan pemindahan debunga dari kelamin bunga jantan ke betina.","tag":["botani"],"src":"mswikt"}],"en":[{"def":"pollination","note":"transfer of pollen from an anther to a stigma","src":"enwikt"}],"pri":21}
 {"id":"ms_pendedahan","k":"pendedahan","pos":["noun"],"root":"dedah","ms":[{"def":"Perbuatan mendedahkan.","src":"manual"},{"def":"Peluang untuk mengalami sesuatu yang baharu.","src":"manual"}],"en":[{"def":"exposure; revelation; disclosure","src":"enwikt"}],"pri":21}
 {"id":"ms_pendegil","k":"pendegil","pos":["noun"],"root":"degil","ms":[{"def":"Orang yang degil.","src":"manual"}],"en":[{"def":"stubborn person","src":"enwikt"}],"pri":6}
@@ -1912,7 +1912,7 @@
 {"id":"ms_pendermaan","k":"pendermaan","pos":["noun"],"ipa":"[pən.də(r).ma.ʔan]","root":"derma","ms":[{"def":"Perbuatan memberikan derma.","src":"manual"}],"en":[{"def":"the action or process of donating; donation","src":"enwikt"}],"ex":[{"ms":"Pendermaan boleh dilaksanakan secara dalam talian.","en":"Donations can be performed online.","src":"enwikt"}],"pri":19}
 {"id":"ms_pendesakan","k":"pendesakan","pos":["noun"],"root":"desak","en":[{"def":"urging, pressing","src":"manual"}],"pri":1}
 {"id":"ms_pendeta","k":"pendeta","pos":["noun"],"forms":["kependetaan"],"ms":[{"def":"Orang yang bijaksana atau alim.","src":"manual"},{"def":"Paderi agama Hindu.","src":"manual"}],"en":[{"def":"wise person","src":"enwikt"},{"def":"monk","src":"enwikt"},{"def":"priest, especially of Hindu faith","src":"enwikt"}],"syn":["paderi","pastor"],"pri":16}
-{"id":"ms_pendewaan","k":"pendewaan","pos":["noun"],"root":"dewa","en":[{"def":"deification, idolisation","src":"manual"}],"pri":2}
+{"id":"ms_pendewaan","k":"pendewaan","pos":["noun"],"root":"dewa","ms":[{"def":"Perbuatan memuja seperti dewa.","src":"manual"}],"en":[{"def":"deification, idolisation","src":"manual"}],"pri":2}
 {"id":"ms_pendewasaan","k":"pendewasaan","pos":["noun"],"en":[{"def":"maturing, growing up","src":"manual"}],"pri":1}
 {"id":"ms_pendiam","k":"pendiam","pos":["noun"],"root":"diam","ms":[{"def":"Orang yang tidak banyak bercakap.","src":"manual"}],"en":[{"def":"quiet person","src":"enwikt"}],"pri":17}
 {"id":"ms_pendiang","k":"pendiang","pos":["noun"],"ms":[{"def":"Tempat api untuk memanaskan badan.","src":"manual"}],"en":[{"def":"fireplace","note":"open hearth","src":"enwikt"}],"pri":8}
@@ -1961,12 +1961,12 @@
 {"id":"ms_penegakan","k":"penegakan","pos":["verb","noun"],"root":"tegak","ms":[{"def":"Perbuatan menegakkan.","src":"manual","pos":"noun"}],"en":[{"def":"enforcement; establishment","src":"enwikt","pos":"verb"}],"pri":7}
 {"id":"ms_penegasan","k":"penegasan","pos":["noun"],"root":"tegas","ms":[{"def":"Perbuatan atau perihal tegas.","src":"mswikt"}],"en":[{"def":"emphasis; assertion","src":"enwikt"}],"syn":["penekanan"],"pri":23}
 {"id":"ms_peneguhan","k":"peneguhan","pos":["noun"],"en":[{"def":"strengthening, reinforcement","src":"manual"}],"syn":["pengukuhan"],"pri":1}
-{"id":"ms_penekan","k":"penekan","pos":["noun"],"root":"tekan","en":[{"def":"presser, press","src":"manual"}],"pri":2}
+{"id":"ms_penekan","k":"penekan","pos":["noun"],"root":"tekan","ms":[{"def":"Alat untuk menekan.","src":"manual"}],"en":[{"def":"presser, press","src":"manual"}],"pri":2}
 {"id":"ms_penekanan","k":"penekanan","pos":["noun"],"root":"tekan","ms":[{"def":"Perhatian lebih yang diberikan kepada sesuatu.","src":"manual"},{"def":"Perbuatan menekan.","src":"manual"}],"en":[{"def":"emphasis","src":"enwikt"},{"def":"stress: a suprasegmental feature of a language having additional attention raised to a sound, word or word group by means of of loudness, duration or pitch; phonological prominence","tag":["linguistics"],"src":"enwikt"},{"def":"an act of pressing","src":"enwikt"}],"syn":["emfasis"],"ex":[{"ms":"Penekanan utama kempen ini adalah kebersihan.","en":"The main emphasis of this campaign is cleanliness.","src":"enwikt"},{"ms":"Penekanan pada suku kata terakhir mengubah makna perkataan itu.","en":"The stress on the last syllable changes the meaning of that word.","src":"enwikt"},{"ms":"Penekanan butang kecemasan akan membunyikan siren.","en":"The pressing of the emergency button will sound the siren.","src":"enwikt"}],"pri":31}
 {"id":"ms_penekap","k":"penekap","pos":["noun"],"root":"tekap","ms":[{"def":"Alat untuk menekap.","src":"manual"}],"en":[{"def":"cover; tool for pressing or tracing","src":"enwikt"}],"pri":6}
 {"id":"ms_peneliti","k":"peneliti","pos":["noun"],"root":"teliti","ms":[{"def":"Orang yang mengkaji dengan teliti.","src":"manual"}],"en":[{"def":"researcher; investigator","src":"enwikt"}],"syn":["penyelidik","pengkaji"],"pri":7}
 {"id":"ms_penelitian","k":"penelitian","pos":["noun"],"root":"teliti","ms":[{"def":"Pemeriksaan yang teliti.","src":"manual"}],"en":[{"def":"research; examination; scrutiny","src":"enwikt"}],"syn":["penyelidikan","siasatan","penyiasatan","pemeriksaan"],"pri":20}
-{"id":"ms_penembak","k":"penembak","pos":["noun"],"root":"tembak","en":[{"def":"shooter, gunman, marksman","src":"manual"}],"pri":2}
+{"id":"ms_penembak","k":"penembak","pos":["noun"],"root":"tembak","ms":[{"def":"Orang yang menembak.","src":"manual"}],"en":[{"def":"shooter, gunman, marksman","src":"manual"}],"pri":2}
 {"id":"ms_penembakan","k":"penembakan","pos":["noun"],"root":"tembak","ms":[{"def":"Kejadian atau perbuatan tembak dengan menggunakan senjata, lazimnya sebagai suatu jenayah.","src":"mswikt"}],"en":[{"def":"shooting, firing","src":"manual"}],"pri":8}
 {"id":"ms_penembak_hendap","k":"penembak hendap","pos":["noun"],"ms":[{"def":"Penembak tepat dari tempat tersembunyi.","src":"manual"}],"en":[{"def":"sniper","src":"enwikt"}],"pri":8}
 {"id":"ms_penembusan","k":"penembusan","pos":["noun"],"root":"tembus","ms":[{"def":"Perbuatan menembusi.","src":"manual"}],"en":[{"def":"penetration; breakthrough","src":"enwikt"}],"pri":9}
@@ -1975,7 +1975,7 @@
 {"id":"ms_penempatan","k":"penempatan","pos":["noun"],"root":"tempat","ms":[{"def":"Tempat orang menetap.","src":"manual"},{"def":"Perbuatan menempatkan.","src":"manual"}],"en":[{"def":"settlement","note":"the state of being settled","src":"enwikt"}],"pri":19}
 {"id":"ms_penempatan_semula","k":"penempatan semula","pos":["noun"],"ms":[{"def":"Pemindahan ke tempat baharu.","src":"manual"}],"en":[{"def":"relocation","note":"moving to another place","src":"enwikt"}],"pri":8}
 {"id":"ms_penempur","k":"penempur","pos":["noun"],"ms":[{"def":"Orang atau pesawat yang bertempur.","src":"manual"}],"en":[{"def":"combatant","note":"person engaged in combat, often armed","src":"enwikt"}],"pri":9}
-{"id":"ms_penemu","k":"penemu","pos":["noun"],"root":"temu","en":[{"def":"finder, discoverer","src":"manual"}],"pri":2}
+{"id":"ms_penemu","k":"penemu","pos":["noun"],"root":"temu","ms":[{"def":"Orang yang menemukan.","src":"manual"}],"en":[{"def":"finder, discoverer","src":"manual"}],"pri":2}
 {"id":"ms_penemuan","k":"penemuan","pos":["noun"],"root":"temu","ms":[{"def":"Sesuatu yang ditemui.","src":"manual"}],"en":[{"def":"discovery","note":"something discovered","src":"enwikt"}],"syn":["jumpaan"],"pri":11}
 {"id":"ms_penemu_duga","k":"penemu duga","pos":["noun"],"ms":[{"def":"Orang yang menjalankan temu duga.","src":"manual"}],"en":[{"def":"interviewer","note":"one who interviews","src":"enwikt"}],"syn":["pewawancara","penemu ramah"],"pri":8}
 {"id":"ms_penemu_ramah","k":"penemu ramah","pos":["noun"],"en":[{"def":"interviewer","src":"wn"}],"syn":["pewawancara","penemu duga"],"pri":1}
@@ -1996,7 +1996,7 @@
 {"id":"ms_penerang","k":"penerang","pos":["noun"],"root":"terang","ms":[{"def":"Sesuatu yang menerangi.","src":"mswikt"}],"en":[{"def":"illuminator; clarifier","src":"enwikt"}],"pri":24}
 {"id":"ms_penerangan","k":"penerangan","pos":["noun"],"root":"terang","ms":[{"def":"Perihal perbuatan memberi keterangan","src":"mswikt"}],"en":[{"def":"information; explanation","src":"enwikt"}],"pri":25}
 {"id":"ms_penerapan","k":"penerapan","pos":["noun"],"root":"apan","ms":[{"def":"Perbuatan menerapkan.","src":"manual"}],"en":[{"def":"application, instilling","src":"manual"}],"syn":["aplikasi"],"pri":12}
-{"id":"ms_penerbang","k":"penerbang","pos":["noun"],"root":"terbang","en":[{"def":"flier, pilot","src":"manual"}],"syn":["juruterbang"],"pri":2}
+{"id":"ms_penerbang","k":"penerbang","pos":["noun"],"root":"terbang","ms":[{"def":"Orang yang menerbangkan kapal terbang.","src":"manual"}],"en":[{"def":"flier, pilot","src":"manual"}],"syn":["juruterbang"],"pri":2}
 {"id":"ms_penerbangan","k":"penerbangan","pos":["noun"],"root":"terbang","ms":[{"def":"Perihal dan perbuatan terbang.","src":"mswikt"},{"def":"Perjalanan dengan kapal terbang.","src":"mswikt"},{"def":"Keilmuan dan industri berkaitan kapal terbang.","src":"mswikt"}],"en":[{"def":"flight","src":"enwikt"},{"def":"aviation","src":"enwikt"}],"pri":33}
 {"id":"ms_penerbit","k":"penerbit","pos":["noun"],"root":"terbit","ms":[{"def":"Syarikat atau orang yang menerbitkan.","src":"manual"}],"en":[{"def":"publisher","src":"enwikt"}],"syn":["produser"],"pri":12}
 {"id":"ms_penerbitan","k":"penerbitan","pos":["noun"],"root":"terbit","ms":[{"def":"Proses terbit suatu karya.","src":"mswikt"}],"en":[{"def":"publication (act of publishing)","src":"enwikt"}],"pri":28}
@@ -2064,7 +2064,7 @@
 {"id":"ms_pengamal","k":"pengamal","pos":["noun"],"ms":[{"def":"Orang yang mengamalkan sesuatu.","src":"manual"}],"en":[{"def":"user","note":"one who uses something, a consumer","src":"enwikt"},{"def":"practitioner","note":"person who practices a profession or art","src":"enwikt"}],"pri":10}
 {"id":"ms_pengamal_perubatan","k":"pengamal perubatan","pos":["noun"],"ms":[{"def":"Doktor.","src":"manual"}],"en":[{"def":"medical practitioner","note":"one who practices medicine","src":"enwikt"}],"pri":8}
 {"id":"ms_pengamanan","k":"pengamanan","pos":["noun"],"ms":[{"def":"Usaha menjadikan aman.","src":"manual"}],"en":[{"def":"pacification","note":"the process of pacifying","src":"enwikt"}],"syn":["selamat","keselamatan","sekuriti"],"pri":8}
-{"id":"ms_pengamat","k":"pengamat","pos":["noun"],"en":[{"def":"observer","src":"manual"}],"syn":["pemerhati","peninjau"],"pri":2}
+{"id":"ms_pengamat","k":"pengamat","pos":["noun"],"ms":[{"def":"Orang yang mengamati.","src":"manual"}],"en":[{"def":"observer","src":"manual"}],"syn":["pemerhati","peninjau"],"pri":2}
 {"id":"ms_pengamatan","k":"pengamatan","pos":["noun"],"root":"amat","ms":[{"def":"Perbuatan mengamati.","src":"manual"}],"en":[{"def":"observation","src":"manual"}],"syn":["pencerapan","pemerhatian"],"pri":3}
 {"id":"ms_pengambil","k":"pengambil","pos":["noun"],"root":"ambil","ms":[{"def":"Orang atau sesuatu yang mengambil.","src":"mswikt"}],"en":[{"def":"taker","src":"enwikt"}],"syn":["penerima","pembeli","penyambut"],"pri":13}
 {"id":"ms_pengambilalihan","k":"pengambilalihan","pos":["noun"],"root":"ambil alih","ms":[{"def":"Perbuatan ambil alih.","src":"mswikt"}],"en":[{"def":"takeover","src":"manual"}],"pri":7}
@@ -2209,7 +2209,7 @@
 {"id":"ms_pengeditan","k":"pengeditan","pos":["noun"],"ipa":"/pəŋeditan/","root":"edit","ms":[{"def":"Proses menyunting.","src":"manual"}],"en":[{"def":"process of editing","src":"enwikt"}],"pri":6}
 {"id":"ms_pengehadan","k":"pengehadan","pos":["noun"],"en":[{"def":"limitation, restriction","src":"manual"}],"syn":["batasan","pembatasan","sekatan"],"pri":1}
 {"id":"ms_pengeja","k":"pengeja","pos":["noun"],"ipa":"[pə.ŋe.d͡ʒa]","root":"eja","ms":[{"def":"Orang yang mengeja.","src":"manual"}],"en":[{"def":"speller","src":"enwikt"}],"pri":6}
-{"id":"ms_pengejaran","k":"pengejaran","pos":["noun"],"en":[{"def":"pursuit, chase","src":"manual"}],"pri":2}
+{"id":"ms_pengejaran","k":"pengejaran","pos":["noun"],"ms":[{"def":"Perbuatan mengejar.","src":"manual"}],"en":[{"def":"pursuit, chase","src":"manual"}],"pri":2}
 {"id":"ms_pengekalan","k":"pengekalan","pos":["noun"],"root":"kekal","ms":[{"def":"Usaha dan perihal mengekalkan sesuatu.","src":"mswikt"}],"en":[{"def":"preservation, retention","src":"manual"}],"pri":8}
 {"id":"ms_pengekangan","k":"pengekangan","pos":["noun"],"root":"kang","ms":[{"def":"Perbuatan menahan atau mengawal.","src":"manual"}],"en":[{"def":"restraint, curbing","src":"manual"}],"pri":7}
 {"id":"ms_pengekod","k":"pengekod","pos":["noun"],"en":[{"def":"encoder","src":"manual"}],"pri":1}
@@ -2219,7 +2219,7 @@
 {"id":"ms_pengeksportan","k":"pengeksportan","pos":["noun"],"ipa":"/pə.ŋeks.por.tan/","root":"eksport","alt":["pĕngekspotan"],"ms":[{"def":"Perihal atau perbuatan mengeksport.","src":"mswikt"}],"en":[{"def":"exportation, export","src":"enwikt"}],"ant":["pengimportan"],"ex":[{"ms":"pengeksportan kereta","en":"exportation of cars","src":"enwikt"}],"pri":25}
 {"id":"ms_pengekspresan_gen","k":"pengekspresan gen","pos":["noun"],"ms":[{"def":"Proses maklumat gen digunakan untuk membina protein.","src":"manual"}],"en":[{"def":"gene expression","note":"transcription and translation of a gene into messenger RNA","src":"enwikt"}],"pri":8}
 {"id":"ms_pengekstrakan","k":"pengekstrakan","pos":["noun"],"ms":[{"def":"Proses mengeluarkan sesuatu bahan.","src":"manual"}],"en":[{"def":"extraction","note":"act of extracting","src":"enwikt"}],"pri":8}
-{"id":"ms_pengelakan","k":"pengelakan","pos":["noun"],"root":"kelak","en":[{"def":"avoidance, evasion","src":"manual"}],"pri":2}
+{"id":"ms_pengelakan","k":"pengelakan","pos":["noun"],"root":"kelak","ms":[{"def":"Perbuatan mengelak.","src":"manual"}],"en":[{"def":"avoidance, evasion","src":"manual"}],"pri":2}
 {"id":"ms_pengelamun","k":"pengelamun","pos":["noun"],"root":"lamun","en":[{"def":"daydreamer","src":"manual"}],"syn":["pelamun"],"pri":1}
 {"id":"ms_pengelandik","k":"pengelandik","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
 {"id":"ms_pengelap","k":"pengelap","pos":["noun"],"root":"lap","forms":["pengelapan"],"ms":[{"def":"Kain atau alat untuk mengelap.","src":"manual"}],"en":[{"def":"wiper","src":"enwikt"},{"def":"something, such as a towel, rag, that is used for wiping","src":"enwikt"},{"def":"windscreen wiper","tag":["automotive"],"src":"enwikt"}],"syn":["penyakap kaca"],"pri":7}
@@ -2230,7 +2230,7 @@
 {"id":"ms_pengelat","k":"pengelat","pos":["noun"],"en":[{"def":"cheat, person who dodges","src":"manual"}],"pri":1}
 {"id":"ms_pengelip","k":"pengelip","pos":["noun"],"root":"kelip","ms":[{"def":"Lampu yang berkelip.","src":"manual"}],"en":[{"def":"blinker","src":"enwikt"}],"pri":6}
 {"id":"ms_pengelipan","k":"pengelipan","pos":["noun"],"root":"kelip","ms":[{"def":"Perbuatan mengelip.","src":"manual"}],"en":[{"def":"act of blinking","src":"enwikt"}],"pri":6}
-{"id":"ms_pengelola","k":"pengelola","pos":["noun"],"root":"kelola","en":[{"def":"manager, organiser","src":"manual"}],"syn":["pengurus","penganjur"],"pri":2}
+{"id":"ms_pengelola","k":"pengelola","pos":["noun"],"root":"kelola","ms":[{"def":"Orang yang menguruskan.","src":"manual"}],"en":[{"def":"manager, organiser","src":"manual"}],"syn":["pengurus","penganjur"],"pri":2}
 {"id":"ms_pengelolaan","k":"pengelolaan","pos":["noun"],"ms":[{"def":"Pengurusan.","src":"manual"}],"en":[{"def":"handling: a touching, controlling, managing, using, take care of, etc., with the hand or hands, or as with the hands","src":"enwikt"}],"pri":8}
 {"id":"ms_pengelompokan","k":"pengelompokan","pos":["verb","noun"],"root":"kelompok","ms":[{"def":"Perbuatan mengumpulkan mengikut kelompok.","src":"manual","pos":"noun"}],"en":[{"def":"grouping; clustering","src":"enwikt","pos":"verb"}],"pri":7}
 {"id":"ms_pengeluar","k":"pengeluar","pos":["noun"],"root":"luar","ms":[{"def":"Pihak yang menghasilkan barang.","src":"manual"}],"en":[{"def":"producer; manufacturer","src":"enwikt"}],"syn":["pengilang","pembuat","pengusaha"],"pri":9}
@@ -2257,19 +2257,19 @@
 {"id":"ms_pengendaan","k":"pengendaan","pos":["noun"],"ms":[{"def":"Alam sekeliling","src":"mswikt"},{"def":"Pemandangan","src":"mswikt"}],"pri":6}
 {"id":"ms_pengendali","k":"pengendali","pos":["noun"],"ms":[{"def":"Orang yang mengendalikan sesuatu.","src":"manual"}],"en":[{"def":"handler, controller, operator","src":"manual"}],"syn":["operator"],"pri":9}
 {"id":"ms_pengendalian","k":"pengendalian","pos":["noun"],"root":"kendali","ms":[{"def":"Cara mengendalikan sesuatu.","src":"manual"}],"en":[{"def":"handling, control, conduct","src":"manual"}],"pri":16}
-{"id":"ms_pengenduran","k":"pengenduran","pos":["noun"],"en":[{"def":"loosening, slackening","src":"manual"}],"syn":["pelonggaran"],"pri":2}
+{"id":"ms_pengenduran","k":"pengenduran","pos":["noun"],"ms":[{"def":"Perbuatan menjadikan kendur.","src":"manual"}],"en":[{"def":"loosening, slackening","src":"manual"}],"syn":["pelonggaran"],"pri":2}
 {"id":"ms_pengentak","k":"pengentak","pos":["noun"],"root":"entak","ms":[{"def":"Alat menumbuk atau mengasak.","src":"manual"}],"en":[{"def":"pestle","note":"instrument used with a mortar to grind things","src":"enwikt"}],"pri":8}
-{"id":"ms_pengentalan","k":"pengentalan","pos":["noun"],"root":"kental","en":[{"def":"thickening, coagulation","src":"manual"}],"pri":2}
+{"id":"ms_pengentalan","k":"pengentalan","pos":["noun"],"root":"kental","ms":[{"def":"Proses menjadi kental.","src":"manual"}],"en":[{"def":"thickening, coagulation","src":"manual"}],"pri":2}
 {"id":"ms_pengenyahan","k":"pengenyahan","pos":["noun"],"ipa":"/pə.ŋə.ɲa.han/","root":"nyah","ms":[{"def":"Perbuatan membuang atau menghapuskan.","src":"manual"}],"en":[{"def":"expulsion, elimination","src":"manual"}],"pri":7}
 {"id":"ms_pengepak","k":"pengepak","pos":["noun"],"root":"kepak","en":[{"def":"packer","src":"manual"}],"pri":1}
 {"id":"ms_pengepala","k":"pengepala","pos":["noun"],"ipa":"/pəŋəpala/","root":"kepala","ms":[{"def":"Ketua atau bahagian atas halaman.","src":"manual"}],"en":[{"def":"leader","src":"enwikt"},{"def":"header","tag":["computing"],"src":"enwikt"}],"syn":["ketua","pemimpin"],"ant":["pengaki"],"pri":9}
 {"id":"ms_pengepit","k":"pengepit","pos":["noun"],"root":"kepit","ms":[{"def":"Alat untuk mengepit.","src":"manual"}],"en":[{"def":"clip; clamp","src":"enwikt"}],"syn":["sepit","playar","klip"],"pri":7}
 {"id":"ms_pengepungan","k":"pengepungan","pos":["noun"],"ms":[{"def":"Perbuatan mengepung.","src":"manual"}],"en":[{"def":"siege","note":"military blockade of settlement","src":"enwikt"}],"syn":["kepungan","pemblokiran"],"pri":9}
-{"id":"ms_pengerahan","k":"pengerahan","pos":["noun"],"root":"kerah","en":[{"def":"mobilisation, deployment","src":"manual"}],"syn":["mobilisasi"],"pri":2}
+{"id":"ms_pengerahan","k":"pengerahan","pos":["noun"],"root":"kerah","ms":[{"def":"Perbuatan mengerahkan.","src":"manual"}],"en":[{"def":"mobilisation, deployment","src":"manual"}],"syn":["mobilisasi"],"pri":2}
 {"id":"ms_pengeram","k":"pengeram","pos":["noun"],"en":[{"def":"incubator, brooding hen","src":"manual"}],"syn":["inkubator"],"pri":1}
 {"id":"ms_pengeramai","k":"pengeramai","pos":["noun"],"root":"ramai","ms":[{"def":"Orang atau benda yang memeriahkan.","src":"manual"}],"en":[{"def":"enlivener; something or someone that enlivens","src":"enwikt"}],"pri":6}
 {"id":"ms_pengeraman","k":"pengeraman","pos":["noun"],"en":[{"def":"incubation, brooding","src":"manual"}],"pri":1}
-{"id":"ms_pengerasan","k":"pengerasan","pos":["noun"],"root":"keras","en":[{"def":"hardening","src":"manual"}],"pri":2}
+{"id":"ms_pengerasan","k":"pengerasan","pos":["noun"],"root":"keras","ms":[{"def":"Proses menjadi keras.","src":"manual"}],"en":[{"def":"hardening","src":"manual"}],"pri":2}
 {"id":"ms_pengerat","k":"pengerat","pos":["noun"],"root":"erat","ms":[{"def":"Alat memotong.","src":"manual"}],"en":[{"def":"cutter; cutting tool","src":"enwikt"}],"syn":["pengikat"],"pri":7}
 {"id":"ms_pengering","k":"pengering","pos":["noun"],"root":"kering","ms":[{"def":"Alat mengeringkan.","src":"manual"}],"en":[{"def":"dryer","src":"enwikt"}],"pri":7}
 {"id":"ms_pengeringan","k":"pengeringan","pos":["noun"],"root":"kering","ms":[{"def":"Proses menjadikan kering.","src":"manual"}],"en":[{"def":"act or process of drying","src":"enwikt"}],"pri":15}
@@ -2329,7 +2329,7 @@
 {"id":"ms_penggawa","k":"penggawa","pos":["noun"],"ms":[{"def":"Ketua daerah.","src":"manual"}],"en":[{"def":"head (of a district)","src":"enwikt"}],"pri":6}
 {"id":"ms_penggayaan","k":"penggayaan","pos":["noun"],"root":"gaya","ms":[{"def":"Cara atau perihal menggayakan sesuatu.","src":"mswikt"}],"pri":16}
 {"id":"ms_penggelapan","k":"penggelapan","pos":["noun"],"root":"gelap","ms":[{"def":"Penyalahgunaan wang amanah.","src":"manual"}],"en":[{"def":"embezzlement; obscuration","src":"enwikt"}],"pri":8}
-{"id":"ms_penggeledahan","k":"penggeledahan","pos":["noun"],"en":[{"def":"search, ransacking","src":"manual"}],"pri":2}
+{"id":"ms_penggeledahan","k":"penggeledahan","pos":["noun"],"ms":[{"def":"Perbuatan menggeledah.","src":"manual"}],"en":[{"def":"search, ransacking","src":"manual"}],"pri":2}
 {"id":"ms_penggelek","k":"penggelek","pos":["noun"],"ms":[{"def":"Alat bulat untuk meratakan sesuatu.","src":"manual"}],"en":[{"def":"roller","src":"wn"}],"syn":["penggiling"],"pri":9}
 {"id":"ms_penggemar","k":"penggemar","pos":["noun"],"ipa":"/pəŋɡəmar/","root":"gemar","ms":[{"def":"Orang yang sangat suka akan sesuatu.","src":"manual"}],"en":[{"def":"an enthusiast; someone who is very interested in a particular subject","src":"enwikt"}],"syn":["peminat"],"ex":[{"ms":"penggemar arkeologi","en":"archaeology enthusiast","src":"enwikt"}],"pri":23}
 {"id":"ms_penggembala","k":"penggembala","pos":["noun"],"root":"gembala","ms":[{"def":"Orang yang menjaga ternakan.","src":"manual"}],"en":[{"def":"herder","src":"enwikt"}],"pri":8}
@@ -2386,7 +2386,7 @@
 {"id":"ms_penghala","k":"penghala","pos":["noun"],"root":"hala","ms":[{"def":"Suatu alat yang membenarkan suatu jaringan Internet tempatan disambungkan ke medan Internet yang lebih am.","tag":["Internet"],"src":"mswikt"}],"en":[{"def":"router","note":"device that connects local area networks to form a larger internet","src":"enwikt"}],"pri":14}
 {"id":"ms_penghalang","k":"penghalang","pos":["noun"],"root":"halang","ms":[{"def":"Sesuatu yang menghalang.","src":"manual"}],"en":[{"def":"obstacle, barrier","src":"manual"}],"pri":18}
 {"id":"ms_penghalau","k":"penghalau","pos":["noun"],"en":[{"def":"repellent, one that drives away","src":"manual"}],"pri":1}
-{"id":"ms_penghalauan","k":"penghalauan","pos":["noun"],"en":[{"def":"expulsion, driving out","src":"manual"}],"syn":["pemecatan"],"pri":2}
+{"id":"ms_penghalauan","k":"penghalauan","pos":["noun"],"ms":[{"def":"Perbuatan menghalau.","src":"manual"}],"en":[{"def":"expulsion, driving out","src":"manual"}],"syn":["pemecatan"],"pri":2}
 {"id":"ms_penghalus","k":"penghalus","pos":["noun"],"root":"halus","ms":[{"def":"Alat atau bahan yang menghaluskan.","src":"manual"}],"en":[{"def":"tool or agent used for refining or smoothing; refiner","src":"enwikt"}],"pri":6}
 {"id":"ms_penghalusan","k":"penghalusan","pos":["noun"],"root":"halus","ms":[{"def":"Proses menjadikan halus.","src":"manual"}],"en":[{"def":"refinement; smoothing; purification","src":"enwikt"}],"pri":7}
 {"id":"ms_penghambaan","k":"penghambaan","pos":["noun"],"root":"hamba","en":[{"def":"servitude, enslavement","src":"manual"}],"pri":1}
@@ -2408,7 +2408,7 @@
 {"id":"ms_pengharu","k":"pengharu","pos":["noun"],"root":"haru","ms":[{"def":"Orang yang menimbulkan kekacauan.","src":"manual"}],"en":[{"def":"troublemaker; agitator; disturber","src":"enwikt"}],"pri":6}
 {"id":"ms_pengharuan","k":"pengharuan","pos":["noun"],"root":"haru","ms":[{"def":"Perbuatan mengacau.","src":"manual"}],"en":[{"def":"act of disturbing or stirring up turmoil","src":"enwikt"}],"pri":6}
 {"id":"ms_pengharungan","k":"pengharungan","pos":["noun"],"root":"harung","ms":[{"def":"Perbuatan mengharungi.","src":"manual"}],"en":[{"def":"the process of wading or enduring","src":"enwikt"}],"pri":6}
-{"id":"ms_penghasil","k":"penghasil","pos":["noun"],"root":"hasil","en":[{"def":"producer","src":"manual"}],"pri":2}
+{"id":"ms_penghasil","k":"penghasil","pos":["noun"],"root":"hasil","ms":[{"def":"Pihak yang menghasilkan sesuatu.","src":"manual"}],"en":[{"def":"producer","src":"manual"}],"pri":2}
 {"id":"ms_penghasilan","k":"penghasilan","pos":["noun"],"root":"hasil","ms":[{"def":"Proses menghasilkan sesuatu benda.","src":"mswikt"}],"en":[{"def":"production, output","src":"manual"}],"pri":35}
 {"id":"ms_penghasut","k":"penghasut","pos":["noun"],"en":[{"def":"instigator, agitator","src":"manual"}],"pri":2}
 {"id":"ms_penghawa_dingin","k":"penghawa dingin","pos":["noun"],"ms":[{"def":"Alat menyejukkan udara bilik.","src":"manual"}],"en":[{"def":"air conditioner","src":"enwikt"}],"pri":8}
@@ -2474,7 +2474,7 @@
 {"id":"ms_pengilustrasi","k":"pengilustrasi","pos":["noun"],"en":[{"def":"illustrator","src":"wn"}],"syn":["ilustrator","pelukis"],"pri":1}
 {"id":"ms_pengimbalan","k":"pengimbalan","pos":["noun"],"en":[{"def":"counterbalancing","src":"manual"}],"pri":1}
 {"id":"ms_pengimbang","k":"pengimbang","pos":["noun"],"root":"timbang","ms":[{"def":"Alat untuk menimbang","src":"mswikt"}],"en":[{"def":"counterbalance, balancer","src":"manual"}],"pri":8}
-{"id":"ms_pengimbangan","k":"pengimbangan","pos":["noun"],"en":[{"def":"balancing","src":"manual"}],"pri":2}
+{"id":"ms_pengimbangan","k":"pengimbangan","pos":["noun"],"ms":[{"def":"Perbuatan mengimbangkan.","src":"manual"}],"en":[{"def":"balancing","src":"manual"}],"pri":2}
 {"id":"ms_pengimbang_balas","k":"pengimbang balas","pos":["noun"],"ms":[{"def":"Benda yang mengimbangi berat atau daya lain.","src":"manual"}],"en":[{"def":"counterbalancer: One who, or that which, counterbalances","src":"enwikt"}],"pri":6}
 {"id":"ms_pengimbas","k":"pengimbas","pos":["noun"],"root":"imbas","ms":[{"def":"Peranti yang menukar teks, lukisan, gambar dan lain-lain ke bentuk digital.","src":"mswikt"}],"en":[{"def":"scanner","src":"enwikt"}],"pri":14}
 {"id":"ms_pengimbasan","k":"pengimbasan","pos":["noun"],"ipa":"/pə.ŋim.ba.san/","root":"imbas","ms":[{"def":"Kaedah memeriksa bahagian tertentu tubuh, sama ada dengan menggunakan gelombang bunyi atau sinaran.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"scanning","note":"Kaedah memeriksa bahagian tertentu tubuh","src":"mswikt"}],"ex":[{"ms":"\"semakin banyak kami membuat pengimbasan kepada pengguna, kami boleh mengesan lebih banyak penyakit\".","src":"mswikt","s":0}],"pri":17}
@@ -2530,7 +2530,7 @@
 {"id":"ms_pengkaryaan","k":"pengkaryaan","pos":["noun"],"root":"karya","ms":[{"def":"Perihal atau perbuatan menghasilkan karya; penciptaan (sesuatu karya)","src":"mswikt"},{"def":"Kumpulan penulis itu agak kurang cergas dalam soal pengkaryaan.","src":"mswikt"}],"pri":6}
 {"id":"ms_pengkategorian","k":"pengkategorian","pos":["noun"],"ipa":"[pəŋ.kɛ.tə.ɡo.ri.(j)an]","root":"kategori","ms":[{"def":"Perbuatan menyusun mengikut kategori.","src":"manual"}],"en":[{"def":"the action or process of categorizing something; categorization","src":"enwikt"}],"pri":6}
 {"id":"ms_pengkelatan","k":"pengkelatan","pos":["noun"],"ms":[{"def":"Pengikatan ion logam oleh molekul.","src":"manual"}],"en":[{"def":"chelation","note":"formation of a polydentate chelate compound from a metal salt","src":"enwikt"}],"pri":8}
-{"id":"ms_pengkhayal","k":"pengkhayal","pos":["noun"],"root":"khayal","en":[{"def":"dreamer","src":"manual"}],"pri":2}
+{"id":"ms_pengkhayal","k":"pengkhayal","pos":["noun"],"root":"khayal","ms":[{"def":"Orang yang suka berkhayal.","src":"manual"}],"en":[{"def":"dreamer","src":"manual"}],"pri":2}
 {"id":"ms_pengkhianat","k":"pengkhianat","pos":["noun"],"root":"khianat","ms":[{"def":"Orang yang berkhianat.","src":"manual"}],"en":[{"def":"a traitor","src":"enwikt"}],"pri":23}
 {"id":"ms_pengkhianatan","k":"pengkhianatan","pos":["noun"],"root":"khianat","ms":[{"def":"Perbuatan khianat.","src":"manual"}],"en":[{"def":"treason","note":"crime of betraying one’s country","src":"enwikt"}],"syn":["khianat","penderhakaan"],"pri":11}
 {"id":"ms_pengkhususan","k":"pengkhususan","pos":["noun"],"root":"khusus","ms":[{"def":"Tumpuan kepada bidang tertentu.","src":"manual"}],"en":[{"def":"specialization","note":"act or process of specializing","src":"enwikt"}],"syn":["spesialisasi"],"pri":11}
@@ -2547,7 +2547,7 @@
 {"id":"ms_penglibatan","k":"penglibatan","pos":["noun"],"ms":[{"def":"Hal turut serta dalam sesuatu.","src":"manual"}],"en":[{"def":"involvement; commitment","src":"enwikt"}],"pri":24}
 {"id":"ms_penglihat","k":"penglihat","pos":["noun"],"ms":[{"def":"Orang yang melihat.","src":"manual"}],"en":[{"def":"observer; one who sees","src":"enwikt"}],"pri":6}
 {"id":"ms_penglihatan","k":"penglihatan","pos":["noun"],"ipa":"[pəŋ.li.ha.tan]","root":"lihat","alt":["pelihatan"],"ms":[{"def":"Kebolehan mata untuk melihat.","src":"mswikt"},{"def":"Sebarang perkara yang dilihat.","src":"mswikt"}],"en":[{"def":"the ability to see; eyesight, vision","src":"enwikt"},{"def":"the faculty of sight","src":"enwikt"},{"def":"Anything that is viewed or looked at","src":"enwikt"},{"def":"the action of process of looking","src":"enwikt"}],"syn":["pandangan"],"pri":39}
-{"id":"ms_penglima","k":"penglima","pos":["noun"],"root":"lima","en":[{"def":"adjutant, aide-de-camp or commander-in-chief of an army or a fleet second in immediate authority after a chief executive like a sovereign or tribal leader (penghulu) - archaic form of panglima","tag":["archaic","obsolete"],"src":"enwikt"}],"pri":2}
+{"id":"ms_penglima","k":"penglima","pos":["noun"],"root":"lima","ms":[{"def":"Ketua askar atau pembantu ketua tentera.","src":"manual"}],"en":[{"def":"adjutant, aide-de-camp or commander-in-chief of an army or a fleet second in immediate authority after a chief executive like a sovereign or tribal leader (penghulu) - archaic form of panglima","tag":["archaic","obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_pengokot","k":"pengokot","pos":["noun"],"root":"kokot","ms":[{"def":"Alat mencantumkan kertas dengan dawai kokot.","src":"manual"}],"en":[{"def":"stapler","src":"enwikt"}],"syn":["stapler","jepretan"],"pri":8}
 {"id":"ms_pengoksidaan","k":"pengoksidaan","pos":["noun"],"root":"oksida","ms":[{"def":"Proses pembentukan oksida; penambahan oksigen terhadap suatu bahan kimia.","src":"mswikt"}],"en":[{"def":"oxidation","src":"enwikt"}],"pri":27}
 {"id":"ms_pengoksigenan","k":"pengoksigenan","pos":["noun"],"ipa":"[pə.ŋɔk.si.d͡ʒə.nan]","root":"oksigen","ms":[{"def":"Proses membekalkan oksigen.","src":"manual"}],"en":[{"def":"oxygenation","src":"enwikt"},{"def":"oxidation","src":"enwikt"}],"pri":6}
@@ -2654,7 +2654,7 @@
 {"id":"ms_pengutukan","k":"pengutukan","pos":["noun"],"en":[{"def":"condemnation, cursing","src":"manual"}],"pri":1}
 {"id":"ms_pengutus","k":"pengutus","pos":["noun"],"root":"utus","ms":[{"def":"Orang yang mengutus.","src":"manual"}],"en":[{"def":"messenger","note":"one who brings messages","src":"enwikt"}],"pri":8}
 {"id":"ms_peni","k":"peni","pos":["noun"],"ms":[{"def":"Wang syiling kecil British.","src":"manual"}],"en":[{"def":"penny","note":"1/240 of a pound sterling or Irish pound","src":"enwikt"}],"pri":10}
-{"id":"ms_peniadaan","k":"peniadaan","pos":["noun"],"root":"tiada","en":[{"def":"abolition, elimination","src":"manual"}],"pri":2}
+{"id":"ms_peniadaan","k":"peniadaan","pos":["noun"],"root":"tiada","ms":[{"def":"Penghapusan.","src":"manual"}],"en":[{"def":"abolition, elimination","src":"manual"}],"pri":2}
 {"id":"ms_peniaga","k":"peniaga","pos":["noun"],"root":"niaga","ms":[{"def":"Orang yang berniaga.","src":"manual"}],"en":[{"def":"businessman","note":"a man in business, one who works at a commercial institution","src":"enwikt"}],"pri":24}
 {"id":"ms_penidur","k":"penidur","pos":["noun"],"ipa":"/pəˈni.dur/","root":"tidur","ms":[{"def":"Orang yang mudah tidur, kaki tidur","src":"mswikt"},{"def":"Ubat tidur.","src":"mswikt"}],"en":[{"def":"a sleeper, a person who sleeps","src":"enwikt"},{"def":"a sleepyhead, a person who likes or falls asleep easily","src":"enwikt"}],"pri":13}
 {"id":"ms_penikam","k":"penikam","pos":["noun"],"root":"tikam","ms":[{"def":"Orang yang menikam.","src":"manual"}],"en":[{"def":"stabber; bettor","src":"enwikt"}],"pri":6}
@@ -2761,7 +2761,7 @@
 {"id":"ms_penjermanan","k":"penjermanan","pos":["noun"],"ms":[{"def":"Proses menjadikan bersifat Jerman.","src":"manual"}],"en":[{"def":"Germanization","note":"Making more German","src":"enwikt"}],"pri":8}
 {"id":"ms_penjilat","k":"penjilat","pos":["noun"],"root":"jilat","ms":[{"def":"Orang yang suka mengampu.","src":"manual"}],"en":[{"def":"licker, bootlicker, coward","src":"enwikt"}],"pri":8}
 {"id":"ms_penjilid","k":"penjilid","pos":["noun"],"en":[{"def":"bookbinder","src":"manual"}],"pri":1}
-{"id":"ms_penjimatan","k":"penjimatan","pos":["noun"],"root":"jimat","en":[{"def":"saving, economy","src":"wn"}],"pri":2}
+{"id":"ms_penjimatan","k":"penjimatan","pos":["noun"],"root":"jimat","ms":[{"def":"Perbuatan berjimat.","src":"manual"}],"en":[{"def":"saving, economy","src":"wn"}],"pri":2}
 {"id":"ms_penjinak","k":"penjinak","pos":["noun"],"root":"jinak","en":[{"def":"tamer","src":"manual"}],"pri":1}
 {"id":"ms_penjinakan","k":"penjinakan","pos":["noun"],"en":[{"def":"taming, domestication","src":"manual"}],"pri":1}
 {"id":"ms_penjiplak","k":"penjiplak","pos":["noun"],"en":[{"def":"plagiarist","src":"manual"}],"pri":1}
@@ -2827,7 +2827,7 @@
 {"id":"ms_pentadbiran_awam","k":"pentadbiran awam","pos":["noun"],"ms":[{"def":"Pengurusan urusan kerajaan.","src":"manual"}],"en":[{"def":"public administration","note":"implementation of public policy","src":"enwikt"}],"pri":9}
 {"id":"ms_Pentadbiran_Makanan_Dan_Ubat-Ubatan","k":"Pentadbiran Makanan Dan Ubat-Ubatan","pos":["noun"],"en":[{"def":"FDA, Food and Drug Administration","src":"wn"}],"pri":0}
 {"id":"ms_pentadbiran_perniagaan","k":"pentadbiran perniagaan","pos":["noun"],"ms":[{"def":"Ilmu mengurus perniagaan.","src":"manual"}],"en":[{"def":"business administration","note":"course of study","src":"enwikt"}],"pri":8}
-{"id":"ms_pentafsir","k":"pentafsir","pos":["noun"],"root":"tafsir","en":[{"def":"interpreter","src":"manual"}],"pri":2}
+{"id":"ms_pentafsir","k":"pentafsir","pos":["noun"],"root":"tafsir","ms":[{"def":"Orang yang mentafsirkan.","src":"manual"}],"en":[{"def":"interpreter","src":"manual"}],"pri":2}
 {"id":"ms_pentafsiran","k":"pentafsiran","pos":["noun"],"en":[{"def":"interpretation","src":"manual"}],"pri":1}
 {"id":"ms_Pentagon","k":"Pentagon","pos":["name"],"ipa":"/pentaɡon/","ms":[{"def":"Ibu Pejabat Jabatan Pertahanan Amerika Syarikat.","src":"mswikt"}],"en":[{"def":"Pentagon","note":"Ibu pejabat jabatan pertahanan AS","src":"mswikt"}],"pri":4}
 {"id":"ms_pentagon","k":"pentagon","pos":["noun"],"ipa":"/pentaɡon/","ms":[{"def":"Poligon yang mempunyai lina sisi.","tag":["geometri"],"src":"mswikt"}],"en":[{"def":"pentagon","note":"Segi lima","src":"mswikt"}],"syn":["segi","lima"],"pri":7}
@@ -2861,13 +2861,13 @@
 {"id":"ms_penuaian","k":"penuaian","pos":["noun"],"root":"tuai","ms":[{"def":"Perbuatan menuai.","src":"manual"}],"en":[{"def":"harvesting, harvest","src":"manual"}],"syn":["tuai","tuaian","pengetaman"],"pri":8}
 {"id":"ms_penubuhan","k":"penubuhan","pos":["noun"],"root":"tubuh","ms":[{"def":"Perbuatan menubuhkan sesuatu.","src":"manual"}],"en":[{"def":"constitution","src":"enwikt"}],"pri":19}
 {"id":"ms_penuding","k":"penuding","pos":["noun"],"ms":[{"def":"Alat atau tanda penunjuk.","src":"manual"}],"en":[{"def":"pointer","note":"anything that points or is used for pointing","src":"enwikt"}],"pri":9}
-{"id":"ms_penugasan","k":"penugasan","pos":["noun"],"root":"tugas","en":[{"def":"assignment","src":"manual"}],"pri":2}
+{"id":"ms_penugasan","k":"penugasan","pos":["noun"],"root":"tugas","ms":[{"def":"Perbuatan memberi tugas.","src":"manual"}],"en":[{"def":"assignment","src":"manual"}],"pri":2}
 {"id":"ms_penuh","k":"penuh","pos":["adj"],"ipa":"/pənoh/","forms":["memenuhi","sepenuh","memenuhkan","dipenuhi","dipenuhkan","kepenuhan","pemenuh","pemenuhan","penuh-penuh","penuhi","penuhkan","terpenuhi"],"comp":["sepenuhnya"],"alt":["ponuh","penoh"],"ms":[{"def":"Terisi keseluruhan suatu bekas atau objek.","src":"mswikt"},{"def":"Terisi keseluruhan suatu ruang atau peluang.","src":"mswikt"}],"en":[{"def":"full (containing the maximum possible amount)","src":"enwikt"}],"pri":56}
 {"id":"ms_penuh_harapan","k":"penuh harapan","pos":["adj"],"en":[{"def":"hopeful","src":"manual"}],"pri":2}
 {"id":"ms_penuh_misteri","k":"penuh misteri","pos":["adj"],"ms":[{"def":"Sangat sukar diketahui atau dijelaskan.","src":"manual"}],"en":[{"def":"mysterious","note":"of unknown origin","src":"enwikt"}],"pri":9}
 {"id":"ms_penuh_perasaan","k":"penuh perasaan","pos":["adj"],"ms":[{"def":"Dengan perasaan yang mendalam.","src":"manual"}],"en":[{"def":"full of feeling, emotional","src":"manual"}],"syn":["emosional"],"pri":3}
 {"id":"ms_penuh_semangat","k":"penuh semangat","pos":["adj"],"ms":[{"def":"Sangat bersemangat.","src":"manual"}],"en":[{"def":"spirited, enthusiastic","src":"manual"}],"pri":4}
-{"id":"ms_penuh_sesak","k":"penuh sesak","pos":["adj"],"en":[{"def":"packed, overcrowded","src":"manual"}],"pri":2}
+{"id":"ms_penuh_sesak","k":"penuh sesak","pos":["adj"],"ms":[{"def":"Terlalu ramai hingga tiada ruang.","src":"manual"}],"en":[{"def":"packed, overcrowded","src":"manual"}],"pri":2}
 {"id":"ms_penujuh","k":"penujuh","pos":["noun"],"root":"tujuh","ms":[{"def":"Kenduri kerana menujuh hari.","src":"mswikt"}],"pri":6}
 {"id":"ms_penukar","k":"penukar","pos":["noun"],"root":"tukar","en":[{"def":"exchanger, converter, changer","src":"manual"}],"pri":1}
 {"id":"ms_penukaran","k":"penukaran","pos":["noun"],"ipa":"/pə.nu.ka.ran/","root":"tukar","ms":[{"def":"Perbuatan menukar sesuatu.","src":"manual"},{"def":"Perbuatan menukar.","src":"mswikt"}],"en":[{"def":"change, exchange, conversion","src":"manual"}],"ex":[{"ms":"Pendudok2 kampong di-sini di-beri tahu bahawa penukaran penghulu mereka ka-kawasan lain ia-lah untok kebajikan ra'ayat jua.","src":"mswikt","s":0}],"pri":37}
@@ -2989,7 +2989,7 @@
 {"id":"ms_penyamaan","k":"penyamaan","pos":["noun"],"root":"sama","en":[{"def":"equating, equalisation","src":"manual"}],"pri":1}
 {"id":"ms_penyaman","k":"penyaman","pos":["noun"],"root":"nyaman","comp":["penyaman udara"],"ms":[{"def":"Alat untuk menyejukkan atau menyegarkan udara.","src":"manual"}],"en":[{"def":"a tool used to make people feel fresher or better","src":"enwikt"}],"pri":18}
 {"id":"ms_penyaman_udara","k":"penyaman udara","pos":["noun"],"ms":[{"def":"Alat yang menyejukkan bilik.","src":"manual"}],"en":[{"def":"AC; air conditioner","src":"enwikt"}],"syn":["pendingin hawa","penghawa dingin"],"ex":[{"ms":"Harga penyaman udara berapa?","en":"What is the cost of an air conditioner?","src":"enwikt"}],"pri":9}
-{"id":"ms_penyamar","k":"penyamar","pos":["noun"],"root":"samar","en":[{"def":"impostor, person in disguise","src":"manual"}],"pri":2}
+{"id":"ms_penyamar","k":"penyamar","pos":["noun"],"root":"samar","ms":[{"def":"Orang yang menyamar.","src":"manual"}],"en":[{"def":"impostor, person in disguise","src":"manual"}],"pri":2}
 {"id":"ms_penyamaran","k":"penyamaran","pos":["noun"],"root":"samar","ms":[{"def":"Perbuatan menyamar.","src":"manual"}],"en":[{"def":"camouflage","src":"enwikt"}],"syn":["kamuflag"],"pri":10}
 {"id":"ms_penyamarataan","k":"penyamarataan","pos":["noun"],"en":[{"def":"levelling, equalisation","src":"manual"}],"pri":1}
 {"id":"ms_penyambar","k":"penyambar","pos":["noun"],"root":"sambar","ms":[{"def":"Orang atau haiwan yang menyambar.","src":"manual"}],"en":[{"def":"snatcher; predator","src":"enwikt"}],"pri":6}
@@ -3060,10 +3060,10 @@
 {"id":"ms_penyeka_cermin","k":"penyeka cermin","ms":[{"def":"Alat menyapu air di cermin kereta.","src":"manual"}],"en":[{"def":"windscreen wiper","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_penyeka_peluh","k":"penyeka peluh","ms":[{"def":"Kain untuk mengesat peluh.","src":"manual"}],"en":[{"def":"sweat cloth; towel","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_penyekat","k":"penyekat","pos":["noun"],"root":"sekat","ms":[{"def":"Benda yang memisahkan ruang.","src":"manual"}],"en":[{"def":"partition, barrier","src":"manual"}],"pri":3}
-{"id":"ms_penyekatan","k":"penyekatan","pos":["noun"],"root":"sekat","en":[{"def":"partitioning, restriction, obstruction","src":"manual"}],"pri":2}
+{"id":"ms_penyekatan","k":"penyekatan","pos":["noun"],"root":"sekat","ms":[{"def":"Perbuatan menyekat.","src":"manual"}],"en":[{"def":"partitioning, restriction, obstruction","src":"manual"}],"pri":2}
 {"id":"ms_penyeksa","k":"penyeksa","pos":["noun"],"root":"seksa","en":[{"def":"torturer","src":"wn"}],"syn":["penganiaya"],"pri":1}
 {"id":"ms_penyeksaan","k":"penyeksaan","pos":["noun"],"ms":[{"def":"Perbuatan menyeksa.","src":"manual"}],"en":[{"def":"torture","note":"intentional causing of somebody's experiencing agony","src":"enwikt"}],"syn":["penganiayaan","seksa","azab"],"pri":10}
-{"id":"ms_penyelak","k":"penyelak","pos":["noun"],"root":"selak","en":[{"def":"bolt, latch","src":"manual"}],"pri":2}
+{"id":"ms_penyelak","k":"penyelak","pos":["noun"],"root":"selak","ms":[{"def":"Selak pintu.","src":"manual"}],"en":[{"def":"bolt, latch","src":"manual"}],"pri":2}
 {"id":"ms_penyelaku","k":"penyelaku","pos":["noun"],"root":"laku","ms":[{"def":"Alat yang meniru keadaan sebenar.","src":"manual"}],"en":[{"def":"simulator","note":"machine or system","src":"enwikt"}],"pri":8}
 {"id":"ms_penyelakuan","k":"penyelakuan","pos":["noun"],"ms":[{"def":"Peniruan keadaan sebenar.","src":"manual"}],"en":[{"def":"simulation","note":"something which simulates","src":"enwikt"}],"pri":8}
 {"id":"ms_penyelakuan_komputer","k":"penyelakuan komputer","pos":["noun"],"ms":[{"def":"Tiruan keadaan sebenar dengan komputer.","src":"manual"}],"en":[{"def":"computer simulation","note":"computer model","src":"enwikt"}],"pri":8}
@@ -3102,7 +3102,7 @@
 {"id":"ms_penyembahan","k":"penyembahan","pos":["noun"],"root":"sembah","ms":[{"def":"Perbuatan sembah.","src":"mswikt"}],"en":[{"def":"an act of worship","src":"enwikt"}],"syn":["pemujaan"],"pri":22}
 {"id":"ms_penyembelih","k":"penyembelih","pos":["noun"],"root":"sembelih","en":[{"def":"slaughterer","src":"manual"}],"syn":["pembantai","penjagal"],"pri":1}
 {"id":"ms_penyembelihan","k":"penyembelihan","pos":["noun"],"ms":[{"def":"Perbuatan menyembelih.","src":"manual"}],"en":[{"def":"slaughter","note":"killing of animals","src":"enwikt"}],"syn":["pembantaian"],"pri":14}
-{"id":"ms_penyembuhan","k":"penyembuhan","pos":["noun"],"en":[{"def":"healing, cure","src":"manual"}],"pri":2}
+{"id":"ms_penyembuhan","k":"penyembuhan","pos":["noun"],"ms":[{"def":"Proses menjadi sembuh.","src":"manual"}],"en":[{"def":"healing, cure","src":"manual"}],"pri":2}
 {"id":"ms_penyembunyian","k":"penyembunyian","pos":["noun"],"root":"sembunyi","en":[{"def":"concealment","src":"manual"}],"pri":1}
 {"id":"ms_penyembur","k":"penyembur","pos":["noun"],"root":"sembur","en":[{"def":"sprayer","src":"manual"}],"pri":1}
 {"id":"ms_penyemburan","k":"penyemburan","pos":["noun"],"en":[{"def":"spraying","src":"manual"}],"pri":1}
@@ -3140,7 +3140,7 @@
 {"id":"ms_penyetir","k":"penyetir","pos":["noun"],"en":[{"def":"driver","tag":["Indonesian"],"src":"manual"}],"syn":["pengemudi"],"pri":1}
 {"id":"ms_penyewa","k":"penyewa","pos":["noun"],"root":"sewa","ms":[{"def":"Orang yang menyewa.","src":"manual"}],"en":[{"def":"tenant, renter","src":"enwikt"}],"pri":8}
 {"id":"ms_penyewaan","k":"penyewaan","pos":["noun"],"root":"sewa","ms":[{"def":"Perbuatan menyewa atau menyewakan.","src":"manual"}],"en":[{"def":"renting, hiring, leasing","src":"manual"}],"syn":["sewaan"],"pri":3}
-{"id":"ms_penyiar","k":"penyiar","pos":["noun"],"en":[{"def":"broadcaster, announcer","src":"manual"}],"syn":["juruhebah"],"pri":2}
+{"id":"ms_penyiar","k":"penyiar","pos":["noun"],"ms":[{"def":"Orang yang menyampaikan siaran.","src":"manual"}],"en":[{"def":"broadcaster, announcer","src":"manual"}],"syn":["juruhebah"],"pri":2}
 {"id":"ms_penyiaran","k":"penyiaran","pos":["noun"],"ms":[{"def":"Perbuatan siar (melakukan siaran).","src":"mswikt"}],"en":[{"def":"broadcasting","note":"business or profession of radio and television","src":"enwikt"}],"syn":["penyebaran","siaran"],"pri":26}
 {"id":"ms_penyiasat","k":"penyiasat","pos":["noun"],"root":"siasat","ms":[{"def":"Orang yang menyiasat.","src":"manual"}],"en":[{"def":"detective","note":"person employed to find information","src":"enwikt"},{"def":"investigator","note":"one who investigates","src":"enwikt"}],"pri":10}
 {"id":"ms_penyiasatan","k":"penyiasatan","pos":["noun"],"root":"siasat","ms":[{"def":"Perbuatan siasat; perbuatan mencari huraian tentang satu-satu kejadian atua perkara.","src":"mswikt"}],"en":[{"def":"investigation","note":"the act of investigating","src":"enwikt"}],"pri":23}
@@ -3193,7 +3193,7 @@
 {"id":"ms_penyu_lipas_Pasifik","k":"penyu lipas Pasifik","pos":["noun"],"ms":[{"def":"Penyu kecil di laut tropika yang bertelur beramai-ramai.","src":"manual"}],"en":[{"def":"the olive ridley sea turtle, Lepidochelys olivacea","src":"enwikt"}],"syn":["penyu lekang"],"pri":4}
 {"id":"ms_penyulitan","k":"penyulitan","pos":["noun"],"ms":[{"def":"Penukaran maklumat kepada kod rahsia.","src":"manual"}],"en":[{"def":"encryption","note":"process","src":"enwikt"}],"pri":8}
 {"id":"ms_penyuluhan","k":"penyuluhan","pos":["noun"],"root":"suluh","en":[{"def":"illumination","src":"manual"},{"def":"extension work, counselling","src":"manual"}],"syn":["pencerahan"],"pri":1}
-{"id":"ms_penyumbang","k":"penyumbang","pos":["noun"],"root":"sumbang","en":[{"def":"contributor, donor","src":"manual"}],"pri":2}
+{"id":"ms_penyumbang","k":"penyumbang","pos":["noun"],"root":"sumbang","ms":[{"def":"Orang yang memberi sumbangan.","src":"manual"}],"en":[{"def":"contributor, donor","src":"manual"}],"pri":2}
 {"id":"ms_penyumbangan","k":"penyumbangan","pos":["noun"],"en":[{"def":"contribution, donation","src":"wn"}],"pri":1}
 {"id":"ms_penyumbat","k":"penyumbat","pos":["noun"],"root":"sumbat","ms":[{"def":"Benda untuk menyumbat lubang.","src":"manual"}],"en":[{"def":"stopper; plug","src":"enwikt"}],"pri":14}
 {"id":"ms_penyumbat_botol","k":"penyumbat botol","pos":["noun"],"ms":[{"def":"Penutup botol daripada gabus.","src":"manual"}],"en":[{"def":"cork","note":"bottle stopper","src":"enwikt"}],"pri":8}
@@ -3235,7 +3235,7 @@
 {"id":"ms_Peperangan_Tiga_Puluh_Tahun","k":"Peperangan Tiga Puluh Tahun","pos":["noun"],"en":[{"def":"Thirty Years' War","src":"wn"}],"syn":["Perang Tiga Puluh Tahun"],"pri":0}
 {"id":"ms_peperiksaan","k":"peperiksaan","pos":["noun"],"ipa":"/pə.pə.riʔ.sa.ʔan/","root":"periksa","ms":[{"def":"Ujian (untuk menentukan kebolehan atau kepandaian seseorang).","src":"mswikt"}],"en":[{"def":"examination","note":"Ujian rasmi","src":"mswikt"}],"syn":["pengujian"],"ex":[{"ms":"Tuan Cheah telah mengambil peperiksaan dalam bahasa Melayu dan Inggeris, tetapi telah tidak di-luluskan oleh Tuan Bennett.","src":"mswikt","s":0}],"pri":46}
 {"id":"ms_Peperiksaan_Tamat_Sekolah_Rendah","k":"Peperiksaan Tamat Sekolah Rendah","pos":["name"],"ms":[{"def":"Peperiksaan akhir sekolah rendah di Singapura.","src":"manual"}],"en":[{"def":"PSLE","note":"Names of Primary Six Leaving Examinations in Singapore","src":"enwikt"}],"pri":5}
-{"id":"ms_pepermin","k":"pepermin","pos":["noun"],"en":[{"def":"peppermint","src":"manual"}],"pri":2}
+{"id":"ms_pepermin","k":"pepermin","pos":["noun"],"ms":[{"def":"Tumbuhan pudina atau gula-gula yang berperisa pudina.","src":"manual"}],"en":[{"def":"peppermint","src":"manual"}],"pri":2}
 {"id":"ms_peperoni","k":"peperoni","pos":["noun"],"ms":[{"def":"Sejenis sosej asal Amerika yang lazim digunakan sebagai hiasan piza","src":"mswikt"}],"pri":6}
 {"id":"ms_pepet","k":"pepet","pos":["noun"],"en":[{"def":"schwa","src":"manual"}],"pri":1}
 {"id":"ms_pepijat","k":"pepijat","pos":["noun"],"ipa":"/pəpid͡ʒat/","root":"pijat","alt":["pijat-pijat"],"ms":[{"def":"Serangga kecil penghisap darah.","src":"manual"},{"def":"Kesilapan dalam program komputer.","src":"manual"}],"en":[{"def":"a bedbug","src":"enwikt"},{"def":"a bug; a problem that needs fixing","tag":["computing"],"src":"enwikt"},{"def":"a concealed electronic eavesdropping or intercept device","src":"enwikt"},{"def":"a type of plant in the Rose family a part of the Prunus genus","src":"enwikt"}],"syn":["pijat-pijat","kepinding"],"pri":8}
@@ -3338,7 +3338,7 @@
 {"id":"ms_perangkawan","k":"perangkawan","pos":["noun"],"ms":[{"def":"Ahli dalam bidang perangkaan.","src":"mswikt"}],"en":[{"def":"statistician","src":"enwikt"}],"pri":14}
 {"id":"ms_perang_kemerah-merahan","k":"perang kemerah-merahan","pos":["noun","adj"],"ms":[{"def":"Berwarna perang yang agak merah.","src":"manual","pos":"adj"}],"en":[{"def":"auburn","note":"reddish-brown","src":"enwikt","pos":"noun"},{"def":"bay","note":"of reddish-brown color","src":"enwikt","pos":"adj"}],"pri":12}
 {"id":"ms_perang_kimia","k":"perang kimia","pos":["noun"],"en":[{"def":"chemical warfare","src":"manual"}],"pri":1}
-{"id":"ms_perangko","k":"perangko","pos":["noun"],"en":[{"def":"postage stamp, a small designed piece of printed paper with a face value stuck on an item to be mailed, indicating that postage or other costs such as tax or licence fees has been prepaid","tag":["Riau"],"src":"enwikt"}],"syn":["setem","kepala raja"],"pri":2}
+{"id":"ms_perangko","k":"perangko","pos":["noun"],"ms":[{"def":"Setem.","src":"manual"}],"en":[{"def":"postage stamp, a small designed piece of printed paper with a face value stuck on an item to be mailed, indicating that postage or other costs such as tax or licence fees has been prepaid","tag":["Riau"],"src":"enwikt"}],"syn":["setem","kepala raja"],"pri":2}
 {"id":"ms_Perang_Korea","k":"Perang Korea","pos":["noun"],"en":[{"def":"Korean War","src":"wn"}],"pri":0}
 {"id":"ms_Perang_Krimea","k":"Perang Krimea","pos":["noun"],"en":[{"def":"Crimean War","src":"wn"}],"syn":["Perang Crimean"],"pri":0}
 {"id":"ms_Perang_Lepanto","k":"Perang Lepanto","pos":["noun"],"en":[{"def":"Battle of Lepanto","src":"manual"}],"syn":["Pertempuran Lepanto"],"pri":0}
@@ -3516,7 +3516,7 @@
 {"id":"ms_perekat","k":"perekat","pos":["noun"],"ms":[{"def":"Bahan untuk melekatkan sesuatu.","src":"manual"}],"en":[{"def":"glue, adhesive","src":"manual"}],"syn":["pelekat","gam"],"pri":12}
 {"id":"ms_perekrutan","k":"perekrutan","pos":["noun"],"ms":[{"def":"Pengambilan pekerja atau anggota baharu.","src":"manual"}],"en":[{"def":"recruitment","note":"process or art of finding candidates or recruits","src":"enwikt"}],"pri":8}
 {"id":"ms_pereksa","k":"pereksa","pos":["verb"],"ms":[{"def":"Ejaan usang bagi periksa","tag":["ejaan 1924–1972"],"of":"periksa","src":"mswikt"}],"pri":2}
-{"id":"ms_perelok","k":"perelok","pos":["verb"],"ipa":"[pə.re.loʔ]","root":"elok","en":[{"def":"infinitive of memperelok","of":"memperelok","src":"enwikt"}],"pri":2}
+{"id":"ms_perelok","k":"perelok","pos":["verb"],"ipa":"[pə.re.loʔ]","root":"elok","ms":[{"def":"Jadikan lebih elok.","src":"manual"}],"en":[{"def":"infinitive of memperelok","of":"memperelok","src":"enwikt"}],"pri":2}
 {"id":"ms_peremajaan","k":"peremajaan","pos":["noun"],"root":"remaja","en":[{"def":"rejuvenation","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_perembangan","k":"perembangan","pos":["noun"],"root":"rembang","ms":[{"def":"Kedudukan jasad langit yang paling tinggi.","src":"manual"}],"en":[{"def":"culmination","note":"astronomy: attainment of the highest point","src":"enwikt"}],"pri":8}
 {"id":"ms_perembesan","k":"perembesan","pos":["noun"],"en":[{"def":"seepage, secretion","src":"manual"}],"pri":1}
@@ -3555,7 +3555,7 @@
 {"id":"ms_pergelangan_kaki","k":"pergelangan kaki","pos":["noun"],"ms":[{"def":"Bahagian antara betis dengan kaki.","src":"manual"}],"en":[{"def":"ankle","note":"joint between foot and leg","src":"enwikt"}],"syn":["mata kaki","buku lali"],"pri":8}
 {"id":"ms_pergelangan_tangan","k":"pergelangan tangan","pos":["noun"],"ms":[{"def":"Kawasan lilitan lengan di bawah tangan.","src":"mswikt"}],"en":[{"def":"wrist","src":"enwikt"}],"pri":14}
 {"id":"ms_pergelapan","k":"pergelapan","pos":["noun"],"root":"gelap","ms":[{"def":"Keadaan gelap kerana lampu dipadamkan.","src":"manual"}],"en":[{"def":"blackout","note":"the mandatory blinding of all light","src":"enwikt"}],"pri":8}
-{"id":"ms_pergelutan","k":"pergelutan","pos":["noun"],"root":"gelut","en":[{"def":"struggle, wrestling","src":"manual"}],"pri":2}
+{"id":"ms_pergelutan","k":"pergelutan","pos":["noun"],"root":"gelut","ms":[{"def":"Perbuatan bergelut.","src":"manual"}],"en":[{"def":"struggle, wrestling","src":"manual"}],"pri":2}
 {"id":"ms_pergentingan","k":"pergentingan","pos":["noun"],"root":"genting","ms":[{"def":"Tempat yang genting.","src":"mswikt"}],"pri":6}
 {"id":"ms_pergerakan","k":"pergerakan","pos":["noun"],"ipa":"/pə(r).ɡə.ra.kan/","root":"gerak","ms":[{"def":"Perbuatan atau keadaan bergerak.","src":"manual"},{"def":"Usaha sekumpulan orang untuk mencapai tujuan bersama.","src":"manual"}],"en":[{"def":"movement (physical motion)","src":"enwikt"},{"def":"movement (trend in various fields or social categories)","src":"enwikt"}],"syn":["kebangkitan"],"pri":45}
 {"id":"ms_pergerakan_belia","k":"pergerakan belia","pos":["noun"],"ms":[{"def":"Pertubuhan untuk orang muda.","src":"manual"}],"en":[{"def":"youth movement","src":"enwikt"}],"pri":8}
@@ -3599,7 +3599,7 @@
 {"id":"ms_peribadi","k":"peribadi","pos":["adj"],"forms":["keperibadian","berkeperibadian"],"comp":["memperibadikan"],"ms":[{"def":"Berkenaan diri sendiri semata-mata.","src":"mswikt"},{"def":"Berkait rapat dengan sendiri, dan tidak bagi orang luar.","src":"mswikt"},{"def":"Milik diri sendiri berbanding kelompok.","src":"mswikt"}],"en":[{"def":"personal, private","src":"enwikt"}],"pri":48}
 {"id":"ms_peribahasa","k":"peribahasa","pos":["noun"],"ms":[{"def":"Suatu ayat atau kelompok kata yang tetap dengan makna yang tertentu.","src":"mswikt"}],"en":[{"def":"proverb","src":"enwikt"},{"def":"figure of speech","tag":["in general"],"src":"enwikt"}],"syn":["pepatah","perumpamaan","bidalan"],"pri":25}
 {"id":"ms_periberi","k":"periberi","pos":["noun"],"alt":["pribri"],"en":[{"def":"dative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["datif"],"pri":2}
-{"id":"ms_peribuat","k":"peribuat","pos":["noun"],"alt":["priboewat"],"en":[{"def":"accusative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["akusatif"],"pri":2}
+{"id":"ms_peribuat","k":"peribuat","pos":["noun"],"alt":["priboewat"],"ms":[{"def":"Kasus akusatif dalam tatabahasa.","src":"manual"}],"en":[{"def":"accusative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["akusatif"],"pri":2}
 {"id":"ms_peribumi","k":"peribumi","pos":["noun","adj"],"ms":[{"def":"Penduduk asal sesuatu tempat.","src":"manual","pos":"noun"}],"en":[{"def":"native, indigenous person","src":"manual","pos":"noun"},{"def":"indigenous","src":"manual","pos":"adj"}],"syn":["anak negeri"],"pri":18}
 {"id":"ms_peridi","k":"peridi","pos":["adj"],"en":[{"def":"fertile, prolific","src":"wn"}],"syn":["biak"],"pri":1}
 {"id":"ms_perigi","k":"perigi","pos":["noun"],"ipa":"/pəriɡi/","comp":["perigi buta","perigi wakaf"],"ms":[{"def":"Sebuah lubang yang digali ke dalam tanah untuk mendapatkan air tanah (atau minyak mentah dan gas asli).","src":"mswikt"}],"en":[{"def":"well (hole sunk into the ground)","src":"enwikt"}],"syn":["sumur","telaga"],"pri":14}
@@ -3636,16 +3636,16 @@
 {"id":"ms_perintang","k":"perintang","pos":["noun"],"ms":[{"def":"Komponen yang menghalang arus elektrik.","src":"manual"}],"en":[{"def":"resistor","note":"electric component","src":"enwikt"}],"syn":["penyekat"],"pri":10}
 {"id":"ms_perintang_api","k":"perintang api","pos":["noun"],"ms":[{"def":"Bahan yang melambatkan api merebak.","src":"manual"}],"en":[{"def":"fire retardant","src":"enwikt"}],"pri":8}
 {"id":"ms_perintis","k":"perintis","pos":["noun"],"root":"rintis","ms":[{"def":"Orang yang memulakan sesuatu.","src":"manual"}],"en":[{"def":"pioneer","src":"enwikt"}],"pri":13}
-{"id":"ms_periode","k":"periode","pos":["noun"],"en":[{"def":"period","tag":["Indonesian"],"src":"wn"}],"pri":2}
+{"id":"ms_periode","k":"periode","pos":["noun"],"ms":[{"def":"Tempoh masa.","src":"manual"}],"en":[{"def":"period","tag":["Indonesian"],"src":"wn"}],"pri":2}
 {"id":"ms_periodontitis","k":"periodontitis","pos":["noun"],"ms":[{"def":"Radang tisu di sekeliling gigi.","src":"manual"}],"en":[{"def":"periodontitis","note":"disease of periodontium","src":"enwikt"}],"pri":8}
-{"id":"ms_peripanggil","k":"peripanggil","pos":["noun"],"alt":["pripangil"],"en":[{"def":"vocative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["vokatif"],"pri":2}
+{"id":"ms_peripanggil","k":"peripanggil","pos":["noun"],"alt":["pripangil"],"ms":[{"def":"Kasus vokatif dalam tatabahasa.","src":"manual"}],"en":[{"def":"vocative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["vokatif"],"pri":2}
 {"id":"ms_peri-peri","k":"peri-peri","pos":["noun"],"root":"peri","ms":[{"def":"Pari-pari.","src":"manual"}],"en":[{"def":"fairy","src":"enwikt"}],"pri":6}
-{"id":"ms_peripunya","k":"peripunya","pos":["noun"],"alt":["pripoenja"],"en":[{"def":"genitive case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["genitif"],"pri":2}
+{"id":"ms_peripunya","k":"peripunya","pos":["noun"],"alt":["pripoenja"],"ms":[{"def":"Kasus genitif dalam tatabahasa.","src":"manual"}],"en":[{"def":"genitive case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["genitif"],"pri":2}
 {"id":"ms_perisa","k":"perisa","pos":["noun","adj"],"forms":["keperisaan"],"ms":[{"def":"Suatu bahan yang ditambah pada makanan atau minuman untuk menambahkan suatu rasa baharu terhadapnya.","src":"mswikt","pos":"noun"},{"def":"Rasa asli yang ada pada suatu makanan atau minuman.","src":"mswikt","pos":"noun"},{"def":"Memiliki rasa yang baik; sedap.","src":"mswikt","pos":"adj"}],"en":[{"def":"flavour","src":"enwikt","pos":"noun"}],"syn":["perencah","enak","lazat","sedap","rasa"],"ex":[{"ms":"perisa limau","en":"lemon flavour","src":"enwikt"}],"pri":34}
 {"id":"ms_Perisai","k":"Perisai","pos":["name"],"ms":[{"def":"Buruj Scutum.","src":"manual"}],"en":[{"def":"Scutum","note":"constellation","src":"enwikt"}],"pri":9}
 {"id":"ms_perisai","k":"perisai","pos":["noun"],"forms":["berperisai"],"comp":["kereta perisai","perisai pusingan"],"ms":[{"def":"Suatu kelengkapan yang dipakai untuk menahan serangan yang menggunakan senjata.","src":"mswikt"},{"def":"Sebarang perkara yang menghalang diri atau sesuatu daripada sebarang perkara yang tidak diingini.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"a shield","src":"enwikt"},{"def":"One who protects or defends","tag":["by extension","figurative"],"src":"enwikt"}],"pri":21}
 {"id":"ms_perisai_kepala","k":"perisai kepala","pos":["noun"],"ms":[{"def":"Epikranium","tag":["biologi","lama"],"src":"mswikt"}],"pri":6}
-{"id":"ms_perisebut","k":"perisebut","pos":["noun"],"alt":["priseboet"],"en":[{"def":"nominative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["nominatif"],"pri":2}
+{"id":"ms_perisebut","k":"perisebut","pos":["noun"],"alt":["priseboet"],"ms":[{"def":"Kasus nominatif dalam tatabahasa.","src":"manual"}],"en":[{"def":"nominative case","tag":["linguistics","obsolete"],"src":"enwikt"}],"syn":["nominatif"],"pri":2}
 {"id":"ms_perisian","k":"perisian","pos":["noun"],"root":"isi","ms":[{"def":"Program atau atur cara komputer yang dapat digunakan untuk melakukan tugas tertentu pada sistem komputer.","src":"mswikt"}],"en":[{"def":"software","tag":["computing"],"src":"enwikt"}],"syn":["sofwe"],"pri":40}
 {"id":"ms_perisian_bebas","k":"perisian bebas","pos":["noun"],"ms":[{"def":"Perisian yang boleh diubah dan diedarkan secara bebas.","src":"manual"}],"en":[{"def":"free software","note":"software that can be freely copied and modified","src":"enwikt"}],"pri":8}
 {"id":"ms_perisian_berbahaya","k":"perisian berbahaya","pos":["noun"],"ms":[{"def":"Perisian yang merosakkan komputer.","src":"manual"}],"en":[{"def":"malware","note":"software developed to cause harm to a computer system","src":"enwikt"}],"pri":8}
@@ -3712,7 +3712,7 @@
 {"id":"ms_per_kapita","k":"per kapita","pos":["adj"],"ms":[{"def":"Mengikut atau terbahagi bagi setiap individu; per individu.","src":"mswikt"}],"pri":6}
 {"id":"ms_perkara","k":"perkara","pos":["noun"],"forms":["memperkarakan","berperkara"],"ms":[{"def":"Sesuatu yang dibincangkan, difikirkan atau berlaku; hal.","src":"manual"},{"def":"Satu bahagian bernombor dalam dokumen undang-undang atau perlembagaan.","src":"manual"}],"en":[{"def":"case","src":"enwikt"},{"def":"matter","src":"enwikt"},{"def":"article: a section of a legal document, bylaws, etc.","tag":["law"],"src":"enwikt"}],"pri":75}
 {"id":"ms_perkara_kecil","k":"perkara kecil","pos":["noun"],"en":[{"def":"small matter, trifle","src":"manual"}],"pri":1}
-{"id":"ms_perkarangan","k":"perkarangan","pos":["noun"],"root":"karang","en":[{"def":"compound, yard","src":"manual"}],"syn":["halaman"],"pri":2}
+{"id":"ms_perkarangan","k":"perkarangan","pos":["noun"],"root":"karang","ms":[{"def":"Kawasan di sekeliling rumah atau bangunan.","src":"manual"}],"en":[{"def":"compound, yard","src":"manual"}],"syn":["halaman"],"pri":2}
 {"id":"ms_perkasa","k":"perkasa","pos":["adj"],"forms":["keperkasaan","pemerkasaan","memperkasa","memperkasakan"],"ms":[{"def":"Gagah perkasa: gagah berani.","src":"mswikt"},{"def":"Berkuasa, hebat, kuat.","src":"mswikt"}],"en":[{"def":"mighty; powerful; strong (physically or in terms of influence)","src":"enwikt"},{"def":"brave; valiant; courageous (especially of a warrior or hero)","src":"enwikt"}],"syn":["gagah","berani","hebat","kuat","keras","tegas","gagah berani"],"ant":["penakut","lemah"],"ex":[{"ms":"Laksamana Hang Tuah adalah seorang hulubalang Melayu yang gagah perkasa.","src":"mswikt","s":0},{"ms":"Tentera yang perkasa itu berjaya menawan kota tersebut.","en":"The mighty army succeeded in capturing the city.","src":"enwikt"},{"ms":"Hang Tuah dikenali sebagai seorang laksamana yang perkasa.","en":"Hang Tuah is known as a valiant admiral.","src":"enwikt"}],"pri":34}
 {"id":"ms_perkataan","k":"perkataan","pos":["noun"],"ipa":"/pər.ka.ta.ʔan/","root":"kata","ms":[{"def":"Kumpulan kata; kata","src":"mswikt"},{"def":"Apa yang dikatakan.","src":"manual"}],"en":[{"def":"a word","src":"enwikt"},{"def":"Something that has been said","tag":["uncommon"],"src":"enwikt"},{"def":"a story","tag":["classical","obsolete"],"src":"enwikt"}],"syn":["kata","cerita","kisah","hal"],"ex":[{"ms":"Perkataan 'kertas' seasal dengan perkataan 'kad'.","en":"The word 'kertas' is cognate with the word 'kad'.","src":"enwikt"},{"ms":"Saya cuma mengikut perkataan cikgu saja ini.","en":"I'm just following what my teacher has said.","src":"enwikt"}],"pri":57}
 {"id":"ms_perkatakan","k":"perkatakan","pos":["verb"],"ipa":"[pə(r).ka.tə.kan]","forms":["memperkatakan"],"ms":[{"def":"Bincangkan tentang.","src":"manual"}],"en":[{"def":"infinitive of memperkatakan","of":"memperkatakan","src":"enwikt"}],"pri":4}
@@ -3829,7 +3829,7 @@
 {"id":"ms_permohonan","k":"permohonan","pos":["noun"],"root":"mohon","ms":[{"def":"Benda yang dimohon atau minta.","src":"mswikt"}],"en":[{"def":"application","src":"enwikt"}],"pri":21}
 {"id":"ms_permua","k":"permua","pos":["noun"],"ms":[{"def":"Sebuah permainan video yang dibangunkan buat peranti mudah alih.","src":"mswikt"}],"en":[{"def":"mobile game","note":"electronic game played using a cellular phone","src":"enwikt"}],"pri":14}
 {"id":"ms_permuafakatan","k":"permuafakatan","pos":["noun"],"root":"muafakat","en":[{"def":"agreement, consensus","src":"manual"}],"pri":1}
-{"id":"ms_permudah","k":"permudah","pos":["verb"],"ipa":"[pə(r).mu.dah]","root":"mudah","en":[{"def":"infinitive of mempermudah","of":"mempermudah","src":"enwikt"}],"pri":2}
+{"id":"ms_permudah","k":"permudah","pos":["verb"],"ipa":"[pə(r).mu.dah]","root":"mudah","ms":[{"def":"Jadikan lebih mudah.","src":"manual"}],"en":[{"def":"infinitive of mempermudah","of":"mempermudah","src":"enwikt"}],"pri":2}
 {"id":"ms_permukaan","k":"permukaan","pos":["noun"],"root":"muka","ms":[{"def":"Bahagian atas suatu benda rata seperti tanah atau lantai.","src":"mswikt"}],"en":[{"def":"surface","note":"up-side of a flat object","src":"enwikt"}],"pri":61}
 {"id":"ms_permukaan_laut","k":"permukaan laut","pos":["noun"],"en":[{"def":"sea level","src":"wn"}],"syn":["aras laut"],"pri":1}
 {"id":"ms_permukiman","k":"permukiman","pos":["noun"],"root":"mukim","en":[{"def":"settlement, residential area","tag":["Indonesian"],"src":"manual"}],"pri":1}
@@ -3844,7 +3844,7 @@
 {"id":"ms_pernyataan","k":"pernyataan","pos":["noun"],"ipa":"/pərɲataan/","root":"nyata","ms":[{"def":"Perkara yang dinyatakan.","src":"mswikt"}],"en":[{"def":"Declaration","src":"enwikt"},{"def":"Statement","src":"enwikt"}],"syn":["kenyataan"],"ex":[{"ms":"Pernyataan itu disiarkan lewat di TV.","en":"That declaration was played late on TV.","src":"enwikt"},{"ms":"Sebuah pernyataan telah diberi sebentar tadi oleh presiden syarikat.","en":"A statement was given earlier by the president of the company.","src":"enwikt"}],"pri":41}
 {"id":"ms_perobohan","k":"perobohan","pos":["noun"],"root":"roboh","ms":[{"def":"Perbuatan roboh","src":"mswikt"}],"en":[{"def":"demolition","note":"the action of demolishing or destroying","src":"enwikt"}],"syn":["pemusnahan"],"pri":15}
 {"id":"ms_perogol","k":"perogol","pos":["noun"],"root":"rogol","ms":[{"def":"Orang yang merogol.","src":"manual"}],"en":[{"def":"rapist","note":"one who has committed rape","src":"enwikt"}],"syn":["pemerkosa","pencabul"],"pri":8}
-{"id":"ms_peroi","k":"peroi","pos":["adj"],"en":[{"def":"crumbly","src":"manual"}],"pri":2}
+{"id":"ms_peroi","k":"peroi","pos":["adj"],"ms":[{"def":"Mudah hancur.","src":"manual"}],"en":[{"def":"crumbly","src":"manual"}],"pri":2}
 {"id":"ms_perokok","k":"perokok","pos":["noun"],"ipa":"[pə.ro.koʔ]","root":"rokok","ms":[{"def":"Orang yang merokok.","src":"mswikt"}],"en":[{"def":"smoker","src":"enwikt"}],"syn":["penghisap"],"ex":[{"ms":"Saya berasa kesian sungguh kepada perokok.","en":"I really pity smokers.","src":"enwikt"}],"pri":25}
 {"id":"ms_perokok_tegar","k":"perokok tegar","pos":["noun"],"ms":[{"def":"Orang yang merokok tanpa henti.","src":"manual"}],"en":[{"def":"chain smoker","note":"one who habitually smokes a lot","src":"enwikt"}],"pri":8}
 {"id":"ms_peroksida","k":"peroksida","pos":["noun"],"en":[{"def":"peroxide","src":"wn"}],"pri":1}
@@ -3859,7 +3859,7 @@
 {"id":"ms_peronda","k":"peronda","pos":["noun"],"en":[{"def":"patrolman, patrol","src":"manual"}],"pri":1}
 {"id":"ms_perorangan","k":"perorangan","pos":["noun"],"root":"orang","ms":[{"def":"Perihal orang seorang.","src":"mswikt"}],"pri":6}
 {"id":"ms_perosak","k":"perosak","pos":["noun"],"root":"rosak","ms":[{"def":"Orang, haiwan atau serangga yang merosakkan.","src":"manual"}],"en":[{"def":"wrecker, destroyer","src":"enwikt"},{"def":"vermin, pest","src":"enwikt"}],"pri":23}
-{"id":"ms_perosakan","k":"perosakan","pos":["noun"],"root":"rosak","en":[{"def":"damage, destruction","src":"manual"}],"pri":2}
+{"id":"ms_perosakan","k":"perosakan","pos":["noun"],"root":"rosak","ms":[{"def":"Perbuatan merosakkan.","src":"manual"}],"en":[{"def":"damage, destruction","src":"manual"}],"pri":2}
 {"id":"ms_perot","k":"perot","pos":["noun"],"ms":[{"def":"Perut","tag":["Kapuas Hulu"],"src":"mswikt"}],"ex":[{"ms":"Perot ya bosar baka bola","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_perotan","k":"perotan","pos":["noun"],"root":"rotan","ms":[{"def":"Orang yang bekerja mencari rotan.","src":"mswikt"}],"pri":6}
 {"id":"ms_perpadian","k":"perpadian","pos":["noun"],"root":"padi","ms":[{"def":"Hal yang berkaitan dengan penanaman padi.","src":"manual"}],"en":[{"def":"matters related to rice cultivation","src":"enwikt"}],"pri":6}
@@ -3950,7 +3950,7 @@
 {"id":"ms_personal","k":"personal","pos":["adj"],"ms":[{"def":"Peribadi.","src":"manual"}],"en":[{"def":"personal","src":"wn"}],"syn":["peribadi","persendirian"],"pri":13}
 {"id":"ms_personaliti","k":"personaliti","pos":["noun"],"ms":[{"def":"Perihal atau sifat peribadi seseorang; keperibadian.","src":"mswikt"}],"en":[{"def":"personality","src":"wn"}],"pri":7}
 {"id":"ms_personifikasi","k":"personifikasi","pos":["noun"],"ms":[{"def":"Pemberian sifat manusia kepada benda.","src":"manual"}],"en":[{"def":"personification","note":"person, thing or name typifying a certain quality or idea","src":"enwikt"}],"pri":8}
-{"id":"ms_perspektif","k":"perspektif","pos":["noun"],"en":[{"def":"perspective","src":"manual"}],"pri":2}
+{"id":"ms_perspektif","k":"perspektif","pos":["noun"],"ms":[{"def":"Sudut pandangan.","src":"manual"}],"en":[{"def":"perspective","src":"manual"}],"pri":2}
 {"id":"ms_perspirasi","k":"perspirasi","pos":["noun"],"en":[{"def":"perspiration","src":"manual"}],"pri":1}
 {"id":"ms_persuasif","k":"persuasif","pos":["adj"],"en":[{"def":"persuasive","src":"wn"}],"syn":["meyakinkan"],"pri":1}
 {"id":"ms_persubahatan","k":"persubahatan","pos":["noun"],"ms":[{"def":"Perbuatan bersubahat dalam kejahatan.","src":"manual"}],"en":[{"def":"abetment","note":"act of abetting a crime","src":"enwikt"},{"def":"collaboration","note":"treasonous cooperation","src":"enwikt"}],"syn":["komplot","pakatan sulit"],"pri":11}
@@ -3966,13 +3966,13 @@
 {"id":"ms_pertalian","k":"pertalian","pos":["noun"],"root":"tali","ms":[{"def":"Hubungan antara orang atau perkara.","src":"manual"}],"en":[{"def":"relationship, link, tie","src":"manual"}],"pri":24}
 {"id":"ms_pertama","k":"pertama","pos":["adj","adv"],"forms":["pertama-tama","dipertamakan"],"ms":[{"def":"Turutan atau di kedudukan yang terawal.","src":"mswikt","pos":"adj"},{"def":"Paling penting atau diutamakan.","src":"mswikt","pos":"adj"}],"en":[{"def":"first","src":"enwikt","pos":"adj"},{"def":"most important","src":"enwikt","pos":"adj"},{"def":"first of all","src":"enwikt","pos":"adv"}],"syn":["terutama","terpenting","pertama kali"],"ex":[{"ms":"orang pertama","en":"first person","src":"enwikt"}],"pri":54}
 {"id":"ms_pertamanan","k":"pertamanan","pos":["noun"],"root":"taman","en":[{"def":"landscaping, gardening","src":"manual"}],"syn":["perkebunan","berkebun","hortikultur"],"pri":1}
-{"id":"ms_pertama-tama","k":"pertama-tama","pos":["adv"],"root":"pertama","en":[{"def":"first of all","src":"manual"}],"syn":["pertama"],"pri":2}
+{"id":"ms_pertama-tama","k":"pertama-tama","pos":["adv"],"root":"pertama","ms":[{"def":"Mula-mula sekali.","src":"manual"}],"en":[{"def":"first of all","src":"manual"}],"syn":["pertama"],"pri":2}
 {"id":"ms_pertambahan","k":"pertambahan","pos":["noun"],"root":"tambah","ms":[{"def":"Keadaan menjadi lebih banyak.","src":"manual"}],"en":[{"def":"increase, growth","src":"manual"}],"pri":5}
 {"id":"ms_pertanaman","k":"pertanaman","pos":["noun"],"root":"tanam","ms":[{"def":"Kawasan yang ditanami.","src":"manual"}],"en":[{"def":"plantation; cultivated area","src":"enwikt"}],"pri":6}
 {"id":"ms_pertanda","k":"pertanda","pos":["verb","noun"],"root":"tanda","ms":[{"def":"Tanda bahawa sesuatu akan berlaku.","src":"manual","pos":"noun"},{"def":"Orang yang menjalankan hukuman mati.","src":"manual","pos":"noun"}],"en":[{"def":"executioner","src":"enwikt","pos":"verb"}],"syn":["algojo","pelebaya"],"pri":16}
 {"id":"ms_pertandingan","k":"pertandingan","pos":["noun"],"root":"tanding","ms":[{"def":"Suatu acara yang melibatkan orang berlumba-lumba atau bersaing untuk menjadi yang terbaik.","src":"mswikt"}],"en":[{"def":"competition","note":"contest for a prize or award","src":"enwikt"}],"pri":55}
 {"id":"ms_pertanggungan","k":"pertanggungan","pos":["noun"],"en":[{"def":"insurance, liability","src":"manual"}],"syn":["insurans","asuransi"],"pri":1}
-{"id":"ms_pertanggungjawaban","k":"pertanggungjawaban","pos":["noun"],"root":"tanggungjawab","en":[{"def":"accountability, responsibility","src":"manual"}],"pri":2}
+{"id":"ms_pertanggungjawaban","k":"pertanggungjawaban","pos":["noun"],"root":"tanggungjawab","ms":[{"def":"Hal menanggung tanggungjawab.","src":"manual"}],"en":[{"def":"accountability, responsibility","src":"manual"}],"pri":2}
 {"id":"ms_pertanian","k":"pertanian","pos":["noun"],"root":"tani","ms":[{"def":"Perbuatan mengusahakan makhluk-makhluk untuk memperoleh makanan daripada makhluk itu untuk kegunaan diri dan orang lain.","src":"mswikt"}],"en":[{"def":"farming, agriculture","src":"enwikt"}],"syn":["perladangan","penternakan","perkebunan"],"pri":43}
 {"id":"ms_pertanyaan","k":"pertanyaan","pos":["noun"],"root":"tanya","ms":[{"def":"Perbuatan tanya.","src":"mswikt"},{"def":"Perkara yang ditanya; soalan.","src":"mswikt"}],"en":[{"def":"question","src":"enwikt"}],"syn":["soalan"],"pri":40}
 {"id":"ms_pertapa","k":"pertapa","pos":["noun"],"ms":[{"def":"Orang yang bertapa.","src":"manual"}],"en":[{"def":"ascetic","note":"devotee to the practice of self-denial","src":"enwikt"}],"pri":15}
@@ -4010,7 +4010,7 @@
 {"id":"ms_pertimbangan","k":"pertimbangan","pos":["noun"],"root":"timbang","ms":[{"def":"Perbuatan menimbangkan baik buruk sesuatu sebelum memutuskan.","src":"manual"}],"en":[{"def":"consideration; judgment","src":"enwikt"}],"pri":34}
 {"id":"ms_pertindanan","k":"pertindanan","pos":["noun"],"ms":[{"def":"Keadaan bertindan.","src":"manual"}],"en":[{"def":"overlapping","note":"the situation in which things overlap","src":"enwikt"}],"syn":["pertindihan"],"pri":9}
 {"id":"ms_pertindihan","k":"pertindihan","pos":["noun"],"ms":[{"def":"Keadaan bertindih.","src":"manual"}],"en":[{"def":"overlap","note":"something that overlaps","src":"enwikt"},{"def":"overlapping","note":"the situation in which things overlap","src":"enwikt"}],"syn":["pertindanan"],"pri":11}
-{"id":"ms_pertolehan","k":"pertolehan","pos":["noun"],"ipa":"[pə(r).to.le.han]","root":"toleh","en":[{"def":"the morning (around 9 a.m.) or the afternoon (around 3 p.m.)","tag":["obsolete"],"src":"enwikt"}],"pri":2}
+{"id":"ms_pertolehan","k":"pertolehan","pos":["noun"],"ipa":"[pə(r).to.le.han]","root":"toleh","ms":[{"def":"Waktu pagi sekitar pukul sembilan atau petang sekitar pukul tiga.","src":"manual"}],"en":[{"def":"the morning (around 9 a.m.) or the afternoon (around 3 p.m.)","tag":["obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_pertolongan","k":"pertolongan","pos":["noun"],"root":"tolong","ms":[{"def":"Bantuan.","src":"manual"}],"en":[{"def":"help","note":"action given to provide assistance","src":"enwikt"},{"def":"aid","note":"help; succor; assistance; relief","src":"enwikt"}],"pri":32}
 {"id":"ms_pertolongan_cemas","k":"pertolongan cemas","pos":["noun"],"ms":[{"def":"Rawatan awal sebelum doktor tiba.","src":"manual"}],"en":[{"def":"first aid","note":"basic care","src":"enwikt"}],"pri":8}
 {"id":"ms_pertontonkan","k":"pertontonkan","pos":["verb"],"root":"tonton","ms":[{"def":"Tunjukkan kepada orang ramai.","src":"manual"}],"en":[{"def":"to display","src":"enwikt"}],"syn":["perlihatkan","pertunjukkan","pamerkan"],"pri":6}
@@ -4072,7 +4072,7 @@
 {"id":"ms_perunggu","k":"perunggu","pos":["noun"],"ms":[{"def":"Gangsa; logam campuran tembaga dan timah.","src":"mswikt"}],"en":[{"def":"bronze","src":"enwikt"}],"syn":["gangsa"],"pri":15}
 {"id":"ms_perungut","k":"perungut","pos":["noun"],"en":[{"def":"grumbler","src":"manual"}],"pri":1}
 {"id":"ms_peruntukan","k":"peruntukan","pos":["noun"],"root":"untuk","comp":["perancangan peruntukan","peruntukan kuasa","peruntukan nilai","peruntukan peralihan","peruntukan ubahsuai"],"ms":[{"def":"Wang atau sumber yang dikhaskan untuk sesuatu.","src":"manual"},{"def":"Syarat dalam undang-undang.","src":"manual"}],"en":[{"def":"apportionment","src":"enwikt"},{"def":"allocation","src":"enwikt"},{"def":"appropriation","src":"enwikt"},{"def":"provision","src":"enwikt"},{"def":"settlement","tag":["law"],"src":"enwikt"}],"pri":22}
-{"id":"ms_peruntungan","k":"peruntungan","pos":["noun"],"root":"untung","en":[{"def":"fortune, luck","src":"manual"}],"syn":["nasib","keberuntungan"],"pri":2}
+{"id":"ms_peruntungan","k":"peruntungan","pos":["noun"],"root":"untung","ms":[{"def":"Nasib.","src":"manual"}],"en":[{"def":"fortune, luck","src":"manual"}],"syn":["nasib","keberuntungan"],"pri":2}
 {"id":"ms_perusahaan","k":"perusahaan","pos":["noun"],"root":"usaha","ms":[{"def":"Kegiatan atau syarikat yang mengeluarkan barang atau perkhidmatan.","src":"manual"}],"en":[{"def":"industry","src":"enwikt"}],"syn":["industri"],"pri":27}
 {"id":"ms_perusuh","k":"perusuh","pos":["noun"],"root":"rusuh","ms":[{"def":"Orang yang terlibat dalam rusuhan.","src":"mswikt"}],"en":[{"def":"rioter","src":"manual"}],"pri":8}
 {"id":"ms_perusuhan","k":"perusuhan","pos":["noun"],"en":[{"def":"riot, rioting","src":"manual"}],"pri":1}
@@ -4096,8 +4096,8 @@
 {"id":"ms_pesakit_dalam","k":"pesakit dalam","pos":["noun"],"ms":[{"def":"Pesakit yang bermalam di hospital.","src":"manual"}],"en":[{"def":"inpatient","src":"enwikt"}],"pri":8}
 {"id":"ms_pesakit_luar","k":"pesakit luar","pos":["noun"],"ms":[{"def":"Pesakit yang tidak bermalam di hospital.","src":"manual"}],"en":[{"def":"outpatient","note":"patient","src":"enwikt"}],"pri":8}
 {"id":"ms_pesal","k":"pesal","pos":["adv"],"ms":[{"def":"Bentuk lain bagi \"apa pasal\".","src":"manual"}],"en":[{"def":"alternative form of apa pasal","tag":["colloquial"],"src":"enwikt","of":"apa pasal"}],"pri":6}
-{"id":"ms_pesalah","k":"pesalah","pos":["noun"],"en":[{"def":"offender, culprit","src":"manual"}],"pri":2}
-{"id":"ms_pesam","k":"pesam","pos":["adj"],"en":[{"def":"lukewarm, warm","src":"manual"}],"syn":["suam"],"pri":2}
+{"id":"ms_pesalah","k":"pesalah","pos":["noun"],"ms":[{"def":"Orang yang melakukan kesalahan.","src":"manual"}],"en":[{"def":"offender, culprit","src":"manual"}],"pri":2}
+{"id":"ms_pesam","k":"pesam","pos":["adj"],"ms":[{"def":"Suam.","src":"manual"}],"en":[{"def":"lukewarm, warm","src":"manual"}],"syn":["suam"],"pri":2}
 {"id":"ms_pesan","k":"pesan","pos":["noun","verb"],"forms":["pesanan","memesan","dipesan","berpesan","memesankan","pemesan"],"ms":[{"def":"Kata-kata yang ditinggalkan untuk disampaikan atau diingat.","src":"manual","pos":"noun"},{"def":"Minta sesuatu disediakan atau disampaikan.","src":"manual","pos":"verb"}],"en":[{"def":"message; instruction; advice (information, a directive, or a reminder left for someone)","src":"enwikt","pos":"noun"},{"def":"to order; to reserve (to request food, goods, or a service to be made or supplied)","src":"enwikt","pos":"verb"},{"def":"to instruct; to remind; to advise (to give an instruction or reminder to someone)","src":"enwikt","pos":"verb"}],"syn":["pesanan","amanat","nasihat","mesej","tempah","beli","suruh","ingat"],"ex":[{"ms":"Dia tinggalkan pesan sebelum pergi.","en":"He left a message before leaving.","src":"enwikt"},{"ms":"Tolong ingat pesan guru.","en":"Please remember the teacher's advice.","src":"enwikt"},{"ms":"Saya mahu pesan nasi goreng.","en":"I want to order fried rice.","src":"enwikt"},{"ms":"Sila pesan tiket awal-awal.","en":"Please reserve the tickets early.","src":"enwikt"},{"ms":"Ibu pesan suruh balik awal.","en":"Mother reminded to come home early.","src":"enwikt"}],"pri":34}
 {"id":"ms_pesanan","k":"pesanan","pos":["noun"],"root":"pesan","ms":[{"def":"Perbuatan pesan; perbuatan memberitahu","src":"mswikt"},{"def":"Benda yang dipesan","src":"mswikt"}],"en":[{"def":"message","src":"enwikt"}],"pri":34}
 {"id":"ms_pesanggerahan","k":"pesanggerahan","pos":["noun"],"root":"sanggerah","ms":[{"def":"Rumah rehat kerajaan.","src":"manual"}],"en":[{"def":"office, resthouse or residence for government use","src":"enwikt"}],"pri":6}
@@ -4167,7 +4167,7 @@
 {"id":"ms_petang","k":"petang","pos":["noun"],"ipa":"/pətaŋ/","forms":["kepetangan","memetang-metangkan","pemetang-metangkan","sepetang-petangan"],"alt":["patang"],"ms":[{"def":"Waktu selepas tengah hari (mulai dari matahari turun hingga matahari masuk).","src":"mswikt"}],"en":[{"def":"afternoon (part of the day between noon and evening)","src":"enwikt"}],"syn":["sore"],"ant":["pagi"],"ex":[{"ms":"Matahari terbit lebih kurang pada pukul 6 pagi dan masuk lebih kurang pada pukul 7 petang.","src":"mswikt","s":0}],"pri":53}
 {"id":"ms_petang_hari","k":"petang hari","pos":["noun"],"ms":[{"def":"Bahagian sebelah petang.","src":"mswikt"}],"en":[{"def":"afternoon, evening","src":"manual"}],"pri":11}
 {"id":"ms_petani","k":"petani","pos":["noun"],"root":"tani","ms":[{"def":"Orang yang kerjanya bercucuk tanam.","src":"manual"}],"en":[{"def":"farmer; person that tends to agricultural land","src":"enwikt"}],"syn":["peladang"],"pri":42}
-{"id":"ms_peta-peta","k":"peta-peta","pos":["noun"],"root":"peta","en":[{"def":"plural of peta","of":"peta","src":"enwikt"}],"pri":2}
+{"id":"ms_peta-peta","k":"peta-peta","pos":["noun"],"root":"peta","ms":[{"def":"Kata jamak bagi \"peta\".","src":"manual"}],"en":[{"def":"plural of peta","of":"peta","src":"enwikt"}],"pri":2}
 {"id":"ms_petaruh","k":"petaruh","pos":["noun"],"root":"taruh","en":[{"def":"stake, bet","src":"manual"},{"def":"bettor","src":"manual"},{"def":"something entrusted","src":"manual"}],"pri":1}
 {"id":"ms_petaruhan","k":"petaruhan","pos":["noun"],"root":"taruh","en":[{"def":"stake, bet","src":"manual"},{"def":"something entrusted","src":"manual"}],"pri":1}
 {"id":"ms_petas","k":"petas","pos":["noun"],"en":[{"def":"cracker, firecracker, banger","src":"wn"}],"syn":["mercun","petasan"],"pri":1}
@@ -4229,7 +4229,7 @@
 {"id":"ms_Phuket","k":"Phuket","pos":["name"],"ms":[{"def":"Suatu wilayah bagi Thailand.","src":"mswikt"},{"def":"Suatu pulau bagi Phuket Province, Thailand.","src":"mswikt"},{"def":"The ibu kota di Phuket Province, Thailand.","src":"mswikt"}],"pri":11}
 {"id":"ms_phutin","k":"phutin","pos":["noun"],"ms":[{"def":"Ubi kayu","tag":["Selangor"],"src":"mswikt"}],"pri":6}
 {"id":"ms_pi","k":"pi","pos":["noun","verb"],"ms":[{"def":"Huruf ke-16 bagi abjad Yunani,","src":"mswikt","pos":"noun"},{"def":"Pemalar bagi nisbah panjang lilitan dengan diameter bulatan lazim, bernilai sekitar 3.142.","tag":["matematik"],"src":"mswikt","pos":"noun"},{"def":"Bentuk pendek bagi pergi","src":"mswikt","pos":"verb"}],"en":[{"def":"pi","note":"letter of Greek alphabet","src":"enwikt","pos":"noun"},{"def":"pee","note":"name of the letter P, p","src":"enwikt","pos":"noun"}],"pri":16}
-{"id":"ms_piadah","k":"piadah","pos":["noun"],"en":[{"def":"the pawn piece in chess","tag":["chess","obsolete"],"src":"enwikt"}],"syn":["bidak","pion"],"pri":2}
+{"id":"ms_piadah","k":"piadah","pos":["noun"],"ms":[{"def":"Buah catur yang paling kecil.","src":"manual"}],"en":[{"def":"the pawn piece in chess","tag":["chess","obsolete"],"src":"enwikt"}],"syn":["bidak","pion"],"pri":2}
 {"id":"ms_piagam","k":"piagam","pos":["noun"],"ms":[{"def":"Dokumen rasmi tentang hak atau peraturan.","src":"manual"}],"en":[{"def":"constitution (legal or formal document or statement)","src":"enwikt"}],"pri":9}
 {"id":"ms_pial","k":"pial","pos":["noun"],"en":[{"def":"wattle, cockscomb","src":"manual"}],"syn":["balung"],"pri":1}
 {"id":"ms_piala","k":"piala","pos":["noun"],"forms":["berpiala"],"comp":["Piala Dunia","Piala Thomas","piala bergilir","piala federasi","piala tetap"],"ms":[{"def":"Suatu objek berupakan cawan besar dan berkaki yang lazimnya diberikan kepada para pemenang suatu pertandingan.","src":"mswikt"}],"en":[{"def":"goblet, wide-brimmed and stemmed drinking cup","tag":["literary"],"src":"enwikt"},{"def":"trophy in the shape of an oversized cup","src":"enwikt"}],"syn":["cangkir","trofi"],"pri":37}
@@ -4368,7 +4368,7 @@
 {"id":"ms_pinus","k":"pinus","pos":["noun"],"ms":[{"def":"Pokok pain.","src":"manual"}],"en":[{"def":"pine","note":"tree of the genus Pinus","src":"enwikt"}],"pri":8}
 {"id":"ms_pion","k":"pion","pos":["noun"],"ms":[{"def":"Buah catur yang paling kecil.","src":"manual"},{"def":"Zarah subatom.","src":"manual"}],"en":[{"def":"the pawn piece in chess","tag":["chess"],"src":"enwikt"},{"def":"a pion","tag":["physics"],"src":"enwikt"}],"syn":["bidak","piadah"],"pri":8}
 {"id":"ms_pior","k":"pior","pos":["adj"],"ms":[{"def":"Tulen, asli","src":"mswikt"}],"ex":[{"ms":"Ate miker nak aok ngelabun Perak pior rope mane? Serope filem Mamat Khalid? Dok sio le.","src":"mswikt","s":0}],"pri":16}
-{"id":"ms_pipa","k":"pipa","pos":["noun"],"en":[{"def":"pipe","tag":["Indonesian"],"src":"manual"}],"syn":["paip"],"pri":2}
+{"id":"ms_pipa","k":"pipa","pos":["noun"],"ms":[{"def":"Paip.","src":"manual"}],"en":[{"def":"pipe","tag":["Indonesian"],"src":"manual"}],"syn":["paip"],"pri":2}
 {"id":"ms_pipet","k":"pipet","pos":["noun"],"ms":[{"def":"Sejenis peralatan makmal yang digunakan untuk memindahkan cecair dalam jumlah yang kecil.","tag":["sains"],"src":"mswikt"}],"en":[{"def":"pipette","src":"manual"}],"pri":7}
 {"id":"ms_pipi","k":"pipi","pos":["noun"],"ms":[{"def":"Bahagian muka di kiri dan kanan hidung.","src":"manual"}],"en":[{"def":"cheek (part of face)","tag":["anatomy"],"src":"enwikt"}],"pri":33}
 {"id":"ms_pipih","k":"pipih","pos":["adj"],"forms":["memipihkan","diperpipih","dipipihkan","perpipih","pipihkan","terpipih"],"comp":["penyu pipih"],"ms":[{"def":"Sekata permukaannya serta tidak tinggi (nipis).","src":"mswikt"}],"en":[{"def":"flat","src":"enwikt"}],"pri":24}
@@ -4702,7 +4702,7 @@
 {"id":"ms_populer","k":"populer","pos":["adj"],"ms":[{"def":"Ejaan lain bagi \"popular\".","src":"manual"}],"en":[{"def":"alternative spelling of popular (popular)","tag":["Indonesia"],"src":"enwikt","of":"popular"}],"pri":6}
 {"id":"ms_populis","k":"populis","pos":["noun"],"en":[{"def":"populist","src":"manual"}],"pri":1}
 {"id":"ms_populisme","k":"populisme","pos":["noun"],"ms":[{"def":"Politik yang memenangi hati rakyat biasa.","src":"manual"}],"en":[{"def":"populism","note":"a political doctrine or philosophy","src":"enwikt"}],"pri":8}
-{"id":"ms_pori","k":"pori","pos":["noun"],"en":[{"def":"pore","src":"wn"}],"pri":2}
+{"id":"ms_pori","k":"pori","pos":["noun"],"ms":[{"def":"Lubang halus pada kulit.","src":"manual"}],"en":[{"def":"pore","src":"wn"}],"pri":2}
 {"id":"ms_porno","k":"porno","pos":["adj","noun"],"en":[{"def":"pornographic","src":"manual","pos":"adj"},{"def":"pornography","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_pornografi","k":"pornografi","pos":["noun"],"ms":[{"def":"Bahan media yang mengandungi gambaran dan/atau babak kebogelan dan persetubuhan sebagai tema utama.","src":"mswikt"}],"en":[{"def":"pornography","src":"manual"}],"syn":["porno"],"pri":13}
 {"id":"ms_pornografi_berat","k":"pornografi berat","pos":["noun"],"ms":[{"def":"Bahan lucah yang sangat terang-terangan.","src":"manual"}],"en":[{"def":"hardcore pornography","src":"enwikt"}],"pri":8}
@@ -4846,7 +4846,7 @@
 {"id":"ms_pro_bono","k":"pro bono","pos":["adj"],"ms":[{"def":"Secara percuma atau secara sukarela, terutamanya kepada pihak yang berkeperluan.","tag":["undang-undang"],"src":"mswikt"}],"pri":6}
 {"id":"ms_probosis","k":"probosis","pos":["noun"],"en":[{"def":"proboscis","src":"manual"}],"syn":["belalai gajah"],"pri":1}
 {"id":"ms_produk","k":"produk","pos":["noun"],"ipa":"[pro.dak̚]","ms":[{"def":"Barang atau hasil yang dikeluarkan untuk dijual atau digunakan.","src":"manual"}],"en":[{"def":"a product; an item, service or any other thing that is produced by a factory or offered by an institution and others","src":"enwikt"}],"syn":["hasil","keluaran","barang dagangan"],"ex":[{"ms":"Eksport produk ini memuncak pada Q2 tahun 2022.","en":"The export of this product peaked at around Q2 2022.","src":"enwikt"}],"pri":37}
-{"id":"ms_produksi","k":"produksi","pos":["noun"],"en":[{"def":"production","src":"manual"}],"pri":2}
+{"id":"ms_produksi","k":"produksi","pos":["noun"],"ms":[{"def":"Pengeluaran.","src":"manual"}],"en":[{"def":"production","src":"manual"}],"pri":2}
 {"id":"ms_produk_susu","k":"produk susu","pos":["noun"],"ms":[{"def":"Makanan yang dibuat daripada susu.","src":"manual"}],"en":[{"def":"dairy","note":"products produced from milk","src":"enwikt"}],"pri":8}
 {"id":"ms_produk_tenusu","k":"produk tenusu","pos":["noun"],"ms":[{"def":"Makanan yang dibuat daripada susu.","src":"manual"}],"en":[{"def":"dairy","note":"products produced from milk","src":"enwikt"}],"pri":8}
 {"id":"ms_produktif","k":"produktif","pos":["adj"],"ipa":"[pro.dak̚.tif]","ms":[{"def":"Banyak menghasilkan sesuatu.","src":"manual"}],"en":[{"def":"productive (capable of producing something, especially in abundance; fertile)","src":"enwikt"},{"def":"productive (yielding good or useful results; constructive)","src":"enwikt"},{"def":"productive (of, or relating to the creation of goods or services)","src":"enwikt"},{"def":"productive (consistently applicable to any of an open set of words)","tag":["linguistics","of an affix or word construction rule"],"src":"enwikt"}],"syn":["subur","berhasil","konstruktif"],"pri":8}
@@ -5136,7 +5136,7 @@
 {"id":"ms_puntung_rokok","k":"puntung rokok","pos":["noun"],"ms":[{"def":"Sisa rokok yang sudah dihisap.","src":"manual"}],"en":[{"def":"butt","note":"remnant of a smoked cigarette or cigar","src":"enwikt"}],"syn":["rokok"],"pri":8}
 {"id":"ms_punya","k":"punya","pos":["noun","particle","verb"],"root":"empu","forms":["kepunyaan","sepunya","berpunya","pemunya","dipunyai","punyai","dipunyakan","mempunyakan","punyakan"],"alt":["pnye"],"ms":[{"def":"Kata yang menunjukkan milik.","src":"manual","pos":"particle"},{"def":"Mempunyai.","src":"manual","pos":"verb"}],"en":[{"def":"owner","src":"enwikt","pos":"noun"},{"def":"possession (something that is owned)","src":"enwikt","pos":"noun"},{"def":"Used to indicate possession, similar to English 's","tag":["informal"],"src":"enwikt","pos":"particle"},{"def":"to have","src":"enwikt","pos":"verb"},{"def":"to own","src":"enwikt","pos":"verb"},{"def":"emphasizes a word that is repeated","tag":["spoken"],"src":"enwikt","pos":"verb"}],"syn":["pemunya","pemilik","empunya","tuan","yang punya","tuan punya","kepunyaan","hak","milik","punyai","ada"],"ex":[{"ms":"rumah punya Adam","en":"house that is Adam's possession","src":"enwikt"},{"ms":"Adam punya buku","en":"Adams book","src":"enwikt"},{"ms":"Saya punya enam buku.","en":"I have six books.","src":"enwikt"},{"ms":"Saya punya dua buah rumah.","en":"I own two houses.","src":"enwikt"}],"pri":42}
 {"id":"ms_punyai","k":"punyai","pos":["verb"],"ipa":"[pu.ɲə.ʔi]","root":"punya","ms":[{"def":"Miliki.","src":"manual"}],"en":[{"def":"to have","src":"enwikt"},{"def":"to own","src":"enwikt"}],"syn":["punya","ada","miliki","taruh"],"ex":[{"ms":"Buku ini mempunyai enam bab.","en":"This book has six chapters.","src":"enwikt"},{"ms":"Anak syarikat ini dipunyai Microsoft.","en":"This subsidiary company is owned by Microsoft.","src":"enwikt"}],"pri":6}
-{"id":"ms_punyakan","k":"punyakan","pos":["verb"],"ipa":"[pu.ɲə.kan]","root":"punya","en":[{"def":"to make something be under one's ownership","tag":["archaic"],"src":"enwikt"},{"def":"synonym of punyai","tag":["archaic"],"src":"enwikt","of":"punyai"}],"pri":2}
+{"id":"ms_punyakan","k":"punyakan","pos":["verb"],"ipa":"[pu.ɲə.kan]","root":"punya","ms":[{"def":"Jadikan milik seseorang.","src":"manual"}],"en":[{"def":"to make something be under one's ownership","tag":["archaic"],"src":"enwikt"},{"def":"synonym of punyai","tag":["archaic"],"src":"enwikt","of":"punyai"}],"pri":2}
 {"id":"ms_pupa","k":"pupa","pos":["noun"],"ms":[{"def":"Peringkat kepompong serangga.","src":"manual"}],"en":[{"def":"pupa","note":"insect","src":"enwikt"}],"syn":["kepompong"],"pri":8}
 {"id":"ms_pupil","k":"pupil","pos":["noun"],"ms":[{"def":"Lubang di tengah iris mata.","src":"manual"}],"en":[{"def":"pupil (the hole in the middle of the iris of the eye)","tag":["anatomy"],"src":"enwikt"}],"syn":["anak mata"],"pri":8}
 {"id":"ms_pupogh","k":"pupogh","pos":["noun"],"ms":[{"def":"Bedak.","src":"manual"}],"en":[{"def":"powder","tag":["Pontianak","cosmetics"],"src":"enwikt"}],"syn":["pupur"],"pri":6}
@@ -5243,7 +5243,7 @@
 {"id":"ms_putu","k":"putu","pos":["noun"],"ms":[{"def":"Kuih daripada tepung kacang hijau dan gula.","src":"manual"}],"en":[{"def":"a type of kuih made from mung bean crushed with sugar","src":"enwikt"},{"def":"a general term for a number of kuihs made out of rice flour","src":"enwikt"}],"syn":["putu kacang"],"pri":6}
 {"id":"ms_putu_mayam","k":"putu mayam","pos":["noun"],"ms":[{"def":"Makanan seperti bihun daripada tepung beras.","src":"manual"}],"en":[{"def":"idiyappam","note":"rice noodles","src":"enwikt"}],"pri":8}
 {"id":"ms_putus","k":"putus","pos":["verb","adj"],"ipa":"/putos/","root":"utus","forms":["keputusan","memutuskan","terputus","pemutusan","terputus-putus","memutus","pemutus","putusan","berkeputusan","berputusan","memutusi","perputusan"],"ms":[{"def":"Memisahkan tali atau benang menjadi dua.","tag":["tak transitif"],"src":"mswikt","pos":"verb"},{"def":"Tidak lagi menghubungkan atau bersama sesama dua benda atau perkara.","src":"mswikt","pos":"verb"},{"def":"Keadaan terpisah.","src":"mswikt","pos":"adj"},{"def":"Keadaan ketiadaan suatu benda setelah seketika; habis.","src":"mswikt","pos":"adj"}],"en":[{"def":"cut off","src":"enwikt","pos":"adj"},{"def":"shortened","src":"enwikt","pos":"adj"},{"def":"to cut off","src":"enwikt","pos":"verb"},{"def":"to break up a relationship","tag":["figurative"],"src":"enwikt","pos":"verb"},{"def":"to end","src":"enwikt","pos":"verb"},{"def":"to decide","src":"enwikt","pos":"verb"}],"syn":["clash"],"pri":53}
-{"id":"ms_putusan","k":"putusan","pos":["noun"],"root":"putus","en":[{"def":"decision, result, verdict","src":"manual"}],"pri":2}
+{"id":"ms_putusan","k":"putusan","pos":["noun"],"root":"putus","ms":[{"def":"Keputusan.","src":"manual"}],"en":[{"def":"decision, result, verdict","src":"manual"}],"pri":2}
 {"id":"ms_putus_asa","k":"putus asa","pos":["adj"],"ms":[{"def":"Hilang harapan.","src":"manual"}],"en":[{"def":"hopeless","note":"destitute of hope; having no expectation of good; despairing","src":"enwikt"}],"syn":["kecewa"],"pri":9}
 {"id":"ms_putus_bekalan","k":"putus bekalan","pos":["noun"],"comp":["putus bekalan air","putus bekalan elektrik","putus bekalan makanan","putus bekalan minyak"],"ms":[{"def":"Gangguan air atau elektrik.","src":"manual"}],"en":[{"def":"a disruption of a service, such as electricity and water supply","src":"enwikt"},{"def":"power outage, blackout (a large-scale shutdown caused by electrical disruption)","tag":["specifically"],"src":"enwikt"}],"syn":["gangguan bekalan"],"ex":[{"ms":"Putus bekalan elektrik, telefon sukarkan mangsa banjir","en":"Disruption of electrical supply and phone access makes it more difficult for flood victims","src":"enwikt"}],"pri":8}
 {"id":"ms_putus_bekalan_air","k":"putus bekalan air","ms":[{"def":"Keadaan tiada air paip.","src":"manual"}],"en":[{"def":"water supply disruption","src":"enwikt"}],"pri":6,"pos":["noun"]}

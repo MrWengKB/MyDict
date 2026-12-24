@@ -3,7 +3,7 @@
 {"id":"ms_waad","k":"waad","pos":["noun"],"ms":[{"def":"Janji.","src":"manual"}],"en":[{"def":"promise","tag":["classical"],"src":"enwikt"},{"def":"death","tag":["classical"],"src":"enwikt"}],"syn":["janji","ajal"],"pri":6}
 {"id":"ms_Waalaikummussalam","k":"Waalaikummussalam","pos":["noun"],"ms":[{"def":"Salam sejahtera ke atas kamu juga.","src":"mswikt"}],"pri":4}
 {"id":"ms_waalaikumussalam","k":"waalaikumussalam","pos":["intj"],"ipa":"/wa.ʕa.lai.ku.mus.sa.laːm/","ms":[{"def":"Dan selamat sejahtera kepada kamu juga.","src":"mswikt"}],"en":[{"def":"Used as a response greeting to assalamualaikum","tag":["Islam"],"src":"enwikt"}],"pri":12}
-{"id":"ms_wabah","k":"wabah","pos":["noun"],"en":[{"def":"plague, pest, pestilence","src":"wn"},{"def":"epidemic","src":"wn"}],"syn":["wabak","pes"],"pri":2}
+{"id":"ms_wabah","k":"wabah","pos":["noun"],"ms":[{"def":"Penyakit yang merebak dengan cepat.","src":"manual"}],"en":[{"def":"plague, pest, pestilence","src":"wn"},{"def":"epidemic","src":"wn"}],"syn":["wabak","pes"],"pri":2}
 {"id":"ms_wabak","k":"wabak","pos":["noun"],"ms":[{"def":"Kejadian suatu penyakit menjadi meluas dalam kalangan masyarakat atau kelompok.","src":"mswikt"}],"en":[{"def":"epidemic","src":"enwikt"}],"syn":["epidemik"],"pri":34}
 {"id":"ms_wacana","k":"wacana","pos":["noun"],"ms":[{"def":"Tulisan yang menyampaikan satu-satu fikiran atau perkara.","src":"mswikt"},{"def":"Perbincangan atau pertuturan tentang satu fikiran dll.","src":"mswikt"}],"pri":22}
 {"id":"ms_wad","k":"wad","pos":["noun"],"ms":[{"def":"Suatu ruang dalam hospital yang menjadi tempat diletakkan pesakit untuk dirawat.","src":"mswikt"}],"en":[{"def":"ward","note":"part of a hospital where patients reside","src":"enwikt"}],"pri":15}
@@ -98,7 +98,7 @@
 {"id":"ms_wangkang","k":"wangkang","pos":["noun"],"ms":[{"def":"Kapal besar Cina.","src":"manual"}],"en":[{"def":"junk (Chinese ship)","src":"enwikt"}],"pri":7}
 {"id":"ms_wang_kertas","k":"wang kertas","pos":["noun"],"ms":[{"def":"Wang yang diperbuat daripada kertas.","src":"manual"}],"en":[{"def":"banknote","src":"enwikt"}],"pri":8}
 {"id":"ms_wang_langganan","k":"wang langganan","pos":["noun"],"en":[{"def":"subscription","src":"wn"}],"syn":["yuran"],"pri":2}
-{"id":"ms_wang_muka","k":"wang muka","pos":["noun"],"en":[{"def":"deposit, down payment","src":"manual"}],"syn":["cengkeram","cagaran"],"pri":2}
+{"id":"ms_wang_muka","k":"wang muka","pos":["noun"],"ms":[{"def":"Wang pendahuluan.","src":"manual"}],"en":[{"def":"deposit, down payment","src":"manual"}],"syn":["cengkeram","cagaran"],"pri":2}
 {"id":"ms_wang_pelangkah","k":"wang pelangkah","ms":[{"def":"Pemberian kepada kakak atau abang yang didahului adiknya berkahwin.","src":"manual"}],"en":[{"def":"traditional gift given to an elder sibling when a younger sibling marries first","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_wang_perlindungan","k":"wang perlindungan","pos":["noun"],"en":[{"def":"protection money","src":"manual"}],"pri":1}
 {"id":"ms_wang_pokok","k":"wang pokok","pos":["noun"],"en":[{"def":"principal","src":"wn"}],"syn":["modal"],"pri":1}
@@ -135,7 +135,7 @@
 {"id":"ms_warga_emas","k":"warga emas","ms":[{"def":"Orang yang sudah tua.","src":"manual"}],"en":[{"def":"senior citizen","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_warga_jagat","k":"warga jagat","pos":["noun"],"en":[{"def":"citizen of the world","src":"manual"}],"syn":["warga dunia"],"pri":1}
 {"id":"ms_warga_maya","k":"warga maya","pos":["noun"],"alt":["wargamaya"],"ms":[{"def":"Pengguna internet.","src":"manual"}],"en":[{"def":"netizen","tag":["Internet"],"src":"enwikt"}],"syn":["netizen","warga siber"],"pri":6}
-{"id":"ms_wargamaya","k":"wargamaya","pos":["noun"],"en":[{"def":"alternative form of warga maya","of":"warga maya","src":"enwikt"}],"pri":2}
+{"id":"ms_wargamaya","k":"wargamaya","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"warga maya\".","src":"manual"}],"en":[{"def":"alternative form of warga maya","of":"warga maya","src":"enwikt"}],"pri":2}
 {"id":"ms_warga_maya//wargamaya","k":"warga maya//wargamaya","ms":[{"def":"Pengguna internet.","src":"manual"}],"en":[{"def":"netizen","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_warga_negara","k":"warga negara","pos":["noun"],"ipa":"/war.ɡa nə.ɡa.ra/","en":[{"def":"nonstandard form of warganegara","of":"warganegara","src":"enwikt"}],"pri":2}
 {"id":"ms_warganegara","k":"warganegara","pos":["noun"],"ipa":"/war.ɡa.nə.ɡa.ra/","forms":["kewarganegaraan","pewarganegaraan","mewarganegarakan"],"ms":[{"def":"Orang atau rakyat yang menjadi penduduk rasmi sesebuah negara.","src":"mswikt"}],"en":[{"def":"citizen","src":"enwikt"}],"syn":["rakyat"],"pri":33}
@@ -202,7 +202,7 @@
 {"id":"ms_wayar","k":"wayar","pos":["noun"],"ipa":"[wa.ja(r)]","forms":["nirwayar"],"ms":[{"def":"Tali diperbuat daripada logam.","src":"mswikt"}],"en":[{"def":"wire","src":"enwikt"}],"syn":["dawai","kawat"],"ex":[{"ms":"wayar elektrik","en":"electric wire","src":"enwikt"}],"pri":41}
 {"id":"ms_wayarles","k":"wayarles","pos":["adj","noun"],"ipa":"[wa.ja(r).les]","ms":[{"def":"Tanpa wayar; dapat digunakan tanpa bantuan wayar penyambung.","src":"mswikt","pos":"adj"}],"en":[{"def":"wireless","src":"enwikt","pos":"adj"},{"def":"not having any wires","src":"enwikt","pos":"adj"},{"def":"of or relating to communication without a wired connection, such as by radio waves","src":"enwikt","pos":"adj"},{"def":"a radio","src":"enwikt","pos":"noun"}],"syn":["nirwayar","tanpa wayar"],"pri":16}
 {"id":"ms_wayu","k":"wayu","pos":["noun"],"ipa":"/waju/","en":[{"def":"alternative form of bayu","of":"bayu","src":"enwikt"}],"pri":2}
-{"id":"ms_wazir","k":"wazir","pos":["noun"],"en":[{"def":"vizier, vicegerent, viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["wizurai"],"pri":2}
+{"id":"ms_wazir","k":"wazir","pos":["noun"],"ms":[{"def":"Menteri besar kerajaan Islam zaman dahulu.","src":"manual"}],"en":[{"def":"vizier, vicegerent, viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["wizurai"],"pri":2}
 {"id":"ms_weber","k":"weber","pos":["noun"],"ms":[{"def":"Unit fluks magnet.","src":"manual"}],"en":[{"def":"weber","note":"derived unit of magnetic flux","src":"enwikt"}],"pri":8}
 {"id":"ms_website","k":"website","pos":["noun"],"ms":[{"def":"Tapak sesawang, laman sesawang","tag":["Internet"],"src":"mswikt"}],"pri":6}
 {"id":"ms_WeChat","k":"WeChat","pos":["name"],"comp":["bahasa WeChat"],"alt":["Wicet"],"ms":[{"def":"Aplikasi mesej dari China.","src":"manual"}],"en":[{"def":"WeChat","src":"enwikt"}],"pri":9}
@@ -278,7 +278,7 @@
 {"id":"ms_wiski","k":"wiski","pos":["noun"],"ms":[{"def":"Minuman keras daripada bijirin.","src":"manual"}],"en":[{"def":"whiskey","note":"alcoholic drink","src":"enwikt"}],"pri":8}
 {"id":"ms_wisma","k":"wisma","pos":["noun"],"comp":["Wisma Putra","tuna wisma"],"ms":[{"def":"Bangunan besar, biasanya untuk pejabat.","src":"manual"}],"en":[{"def":"building","src":"enwikt"}],"syn":["bangunan"],"pri":6}
 {"id":"ms_Wisma_Putra","k":"Wisma Putra","pos":["name"],"ms":[{"def":"Kementerian Luar Negeri Malaysia","tag":["metonimi","Malaysia"],"src":"mswikt"}],"en":[{"def":"the Ministry of Foreign Affairs (Malaysia)","tag":["informal","colloquial","slang","metonym"],"src":"enwikt"}],"pri":8}
-{"id":"ms_wizurai","k":"wizurai","pos":["noun"],"alt":["bedurai","bizurai","waizuri"],"en":[{"def":"viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["naib raja","wazir"],"pri":2}
+{"id":"ms_wizurai","k":"wizurai","pos":["noun"],"alt":["bedurai","bizurai","waizuri"],"ms":[{"def":"Wakil raja di tanah jajahan.","src":"manual"}],"en":[{"def":"viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["naib raja","wazir"],"pri":2}
 {"id":"ms_wlpn","k":"wlpn","pos":["conj","abbrev"],"ms":[{"def":"Singkatan bagi \"walaupun\".","src":"manual","pos":"abbrev"}],"en":[{"def":"abbreviation of walaupun (although)","tag":["Internet slang","texting"],"src":"enwikt","of":"walaupun","pos":"conj"}],"pri":6}
 {"id":"ms_woi","k":"woi","pos":["intj"],"ms":[{"def":"Kata untuk memanggil orang.","src":"manual"}],"en":[{"def":"yo, hey – exclamation to get attention","tag":["informal"],"src":"enwikt"}],"syn":["hoi","weh","wei"],"pri":8}
 {"id":"ms_woksyop","k":"woksyop","pos":["noun"],"ipa":"/wok.ʃop/","ms":[{"def":"Bengkel kenderaan.","src":"mswikt"}],"en":[{"def":"workshop for repairing vehicles; garage","tag":["colloquial","uncommon"],"src":"enwikt"}],"syn":["bengkel"],"ex":[{"ms":"Kereta aku rosak dan sekarang ada di worksyop.","src":"mswikt","s":0}],"pri":15}

@@ -109,7 +109,7 @@
 {"id":"ms_lakri","k":"lakri","pos":["noun"],"en":[{"def":"sealing wax","src":"manual"}],"pri":1}
 {"id":"ms_lakrimasi","k":"lakrimasi","pos":["noun"],"en":[{"def":"tearing, watering, lachrymation","src":"wn"}],"pri":1}
 {"id":"ms_laksa","k":"laksa","pos":["noun","num"],"forms":["berlaksa-laksa"],"ms":[{"def":"Sejenis mi berwarna putih yang berjurai-jurai panjang yang dibuat daripada tepung beras.","src":"mswikt","pos":"noun"},{"def":"Sejenis masakan berasaskan laksa.","src":"mswikt","pos":"noun"},{"def":"Sepuluh ribu.","src":"mswikt","pos":"noun"}],"en":[{"def":"laksa (a spicy stew from Indonesia or Malaysia)","src":"enwikt","pos":"noun"},{"def":"ten thousand","src":"enwikt","pos":"num"}],"syn":["puluh ribu"],"pri":21}
-{"id":"ms_laksa_geronggang","k":"laksa geronggang","pos":["noun"],"en":[{"def":"macaroni (a type of pasta)","tag":["obsolete"],"src":"enwikt"}],"syn":["makaroni"],"pri":2}
+{"id":"ms_laksa_geronggang","k":"laksa geronggang","pos":["noun"],"ms":[{"def":"Makaroni.","src":"manual"}],"en":[{"def":"macaroni (a type of pasta)","tag":["obsolete"],"src":"enwikt"}],"syn":["makaroni"],"pri":2}
 {"id":"ms_laksamana","k":"laksamana","pos":["noun"],"ms":[{"def":"Pegawai tertinggi tentera laut.","src":"manual"}],"en":[{"def":"admiral, naval officer of the highest rank","tag":["military"],"src":"enwikt"}],"syn":["raja laut"],"pri":24}
 {"id":"ms_laksamana_muda","k":"laksamana muda","pos":["noun"],"en":[{"def":"rear admiral","src":"manual"}],"pri":1}
 {"id":"ms_laksana","k":"laksana","pos":["prep","noun"],"forms":["melaksanakan","dilaksanakan","pelaksanaan","perlaksanaan","pelaksana","terlaksana","kelaksanaan"],"ms":[{"def":"Seperti; bagai.","src":"manual","pos":"prep"},{"def":"Sifat atau tanda baik.","src":"manual","pos":"noun"}],"en":[{"def":"like; as; resembling (used to compare two things)","src":"enwikt","pos":"prep"},{"def":"characteristic; quality; attribute","tag":["literary"],"src":"enwikt","pos":"noun"},{"def":"execution; implementation; action","src":"enwikt","pos":"noun"}],"syn":["seperti","bagai","umpama","ibarat","macam","sifat","ciri"],"ex":[{"ms":"Wajahnya berseri laksana bulan purnama.","en":"Her face is radiant like the full moon.","src":"enwikt"},{"ms":"Mereka berdua rapat laksana isi dengan kuku.","en":"The two of them are close like flesh and nail.","src":"enwikt"}],"pri":30}
@@ -905,7 +905,7 @@
 {"id":"ms_Libra","k":"Libra","pos":["name"],"ms":[{"def":"Buruj Neraca.","src":"manual"}],"en":[{"def":"Libra","note":"constellation","src":"enwikt"}],"pri":6}
 {"id":"ms_libreto","k":"libreto","pos":["noun"],"en":[{"def":"libretto","src":"wn"}],"pri":1}
 {"id":"ms_libur","k":"libur","pos":["noun"],"en":[{"def":"holiday, vacation","tag":["Indonesian"],"src":"manual"}],"syn":["liburan","cuti","percutian"],"pri":1}
-{"id":"ms_liburan","k":"liburan","pos":["noun"],"en":[{"def":"holiday, vacation","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_liburan","k":"liburan","pos":["noun"],"ms":[{"def":"Cuti.","src":"manual"}],"en":[{"def":"holiday, vacation","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_Libya","k":"Libya","pos":["name"],"ms":[{"def":"Sebuah negara di utara Afrika.","src":"mswikt"}],"en":[{"def":"Libya","src":"enwikt"}],"pri":10}
 {"id":"ms_licau","k":"licau","pos":["adj"],"en":[{"def":"shiny, sleek","src":"manual"}],"pri":1}
 {"id":"ms_lici","k":"lici","pos":["noun"],"en":[{"def":"lychee","src":"manual"}],"syn":["laici"],"pri":1}
@@ -1154,7 +1154,7 @@
 {"id":"ms_lohong_hitam","k":"lohong hitam","pos":["noun"],"ipa":"/lo.hoŋ.hi.tam/","ms":[{"def":"Objek di cakerawala yang terbentuk daripada letupan supernova, dan mempunyai medan graviti yang terlalu kuat sehingga halaju lepasan berhampiran lohong hitam melebihi kelajuan cahaya.","src":"mswikt"}],"en":[{"def":"black hole","note":"Objek cakerawala","src":"mswikt"}],"pri":8}
 {"id":"ms_lohor","k":"lohor","pos":["noun"],"ipa":"[lo.ho(r)]","ms":[{"def":"Bentuk lain bagi \"zuhur\".","src":"manual"}],"en":[{"def":"alternative form of zuhur","tag":["informal"],"src":"enwikt","of":"zuhur"}],"pri":6}
 {"id":"ms_Loire","k":"Loire","pos":["name"],"ms":[{"def":"Sungai terpanjang di Perancis.","src":"manual"}],"en":[{"def":"Loire","note":"river","src":"enwikt"}],"pri":5}
-{"id":"ms_-loji","k":"-loji","pos":["suffix"],"en":[{"def":"obsolete form of -logi","of":"-logi","src":"enwikt"}],"pri":2}
+{"id":"ms_-loji","k":"-loji","pos":["suffix"],"ms":[{"def":"Bentuk lama bagi \"-logi\".","src":"manual"}],"en":[{"def":"obsolete form of -logi","of":"-logi","src":"enwikt"}],"pri":2}
 {"id":"ms_loji","k":"loji","pos":["noun"],"ms":[{"def":"Kilang atau tempat memproses sesuatu.","src":"manual"}],"en":[{"def":"big building","src":"enwikt"},{"def":"plant, factory","src":"enwikt"}],"syn":["gedung","kilang"],"pri":13}
 {"id":"ms_lojik","k":"lojik","pos":["adj"],"en":[{"def":"logical","src":"wn"}],"pri":2}
 {"id":"ms_loji_kuasa","k":"loji kuasa","pos":["noun"],"en":[{"def":"power station","src":"manual"}],"pri":1}
@@ -1248,7 +1248,7 @@
 {"id":"ms_lotong_kelabu","k":"lotong kelabu","ms":[{"def":"Monyet kelabu yang bercelak putih di mata.","src":"manual"}],"en":[{"def":"dusky leaf monkey (Trachypithecus obscurus)","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_lotong_mencolek","k":"lotong mencolek","ms":[{"def":"Monyet yang berbulu keperakan.","src":"manual"}],"en":[{"def":"silvered leaf monkey (Trachypithecus cristatus)","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Löwe","k":"Löwe","pos":["adj"],"ipa":"/ˈløːvə/","ms":[{"def":"Lebar","tag":["Rokan Hulu"],"src":"mswikt"}],"ex":[{"ms":"Lanpangan tu lowe","src":"mswikt","s":0}],"pri":3}
-{"id":"ms_lowong","k":"lowong","pos":["adj"],"en":[{"def":"vacant","tag":["Indonesian"],"src":"manual"}],"syn":["kosong"],"pri":2}
+{"id":"ms_lowong","k":"lowong","pos":["adj"],"ms":[{"def":"Kosong (tentang jawatan).","src":"manual"}],"en":[{"def":"vacant","tag":["Indonesian"],"src":"manual"}],"syn":["kosong"],"pri":2}
 {"id":"ms_lowongan","k":"lowongan","pos":["noun"],"en":[{"def":"vacancy","src":"wn"}],"syn":["kekosongan"],"pri":1}
 {"id":"ms_loya","k":"loya","pos":["noun","adj"],"ms":[{"def":"Suatu rasa seperti ingin muntah akibat perasaan tidak selesa.","src":"mswikt","pos":"noun"},{"def":"Rasa seperti ingin muntah akibat perasaan tidak selesa.","src":"mswikt","pos":"adj"}],"en":[{"def":"nauseous, queasy","src":"manual","pos":"adj"},{"def":"nausea","src":"manual","pos":"noun"}],"syn":["mual"],"pri":22}
 {"id":"ms_loyal","k":"loyal","pos":["adj"],"ms":[{"def":"Setia.","src":"manual"}],"en":[{"def":"loyal","note":"firm in allegiance to a person or institution","src":"enwikt"}],"syn":["setia","taat","setiawan","taat setia"],"pri":9}
@@ -1285,7 +1285,7 @@
 {"id":"ms_lubang_orang","k":"lubang orang","pos":["noun"],"ms":[{"def":"Lubang jalan untuk masuk ke pembetung.","src":"manual"}],"en":[{"def":"manhole","src":"enwikt"}],"pri":8}
 {"id":"ms_lubang_roma","k":"lubang roma","ms":[{"def":"Lubang halus pada kulit.","src":"manual"}],"en":[{"def":"skin pore","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Lubnan","k":"Lubnan","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Lebanon","src":"enwikt"}],"syn":["Republik Lubnan"],"pri":10}
-{"id":"ms_lubuk","k":"lubuk","pos":["noun"],"en":[{"def":"deep pool in a river","src":"manual"}],"pri":2}
+{"id":"ms_lubuk","k":"lubuk","pos":["noun"],"ms":[{"def":"Bahagian sungai yang dalam.","src":"manual"}],"en":[{"def":"deep pool in a river","src":"manual"}],"pri":2}
 {"id":"ms_lubuk_hati","k":"lubuk hati","ms":[{"def":"Bahagian hati yang paling dalam.","src":"manual"}],"en":[{"def":"depths of one's heart; bottom of the heart","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_lucah","k":"lucah","pos":["adj"],"forms":["kelucahan"],"ms":[{"def":"Tidak sopan kerana berkaitan dengan seks.","src":"manual"}],"en":[{"def":"obscene, vulgar","src":"enwikt"},{"def":"pornographic","src":"enwikt"}],"ex":[{"ms":"kata-kata lucah","en":"obscene language","src":"enwikt"},{"ms":"filem lucah","en":"pornographic film","src":"enwikt"}],"pri":30}
 {"id":"ms_lucu","k":"lucu","pos":["adj"],"ipa":"/lu.t͡ʃu/","forms":["kelucuan","melucu","pelucu","berlucu"],"ms":[{"def":"Membuat orang ketawa.","src":"mswikt"},{"def":"Comel","tag":["Kepulauan Riau"],"src":"mswikt"}],"en":[{"def":"funny; hilarious","src":"enwikt"}],"syn":["lawak","jenaka","kelakar","pelik","menggelikan hati"],"ex":[{"ms":"Lucu sekali anak ini.","src":"mswikt","s":1}],"pri":36}

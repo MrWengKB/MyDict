@@ -204,7 +204,7 @@
 {"id":"ms_umpama","k":"umpama","pos":["noun","conj"],"forms":["mengumpamakan","seumpama","perumpamaan","berumpama","mengumpamai"],"ms":[{"def":"Seperti; bagaikan.","src":"manual","pos":"conj"},{"def":"Contoh.","src":"manual","pos":"noun"}],"en":[{"def":"instance, model, example","src":"enwikt","pos":"noun"},{"def":"as though, like, as if","src":"enwikt","pos":"conj"}],"syn":["contoh","model","ibarat","misal","instansi","bagai","bak","laksana","seperti"],"ex":[{"ms":"Ilmu yang kita memiliki umpama setitik air di laut.","en":"The knowledge we have is like a drop of water in the ocean.","src":"enwikt"}],"pri":23}
 {"id":"ms_umpan","k":"umpan","pos":["noun"],"forms":["mengumpan","mengumpani"],"ms":[{"def":"Suatu makanan yang dipasang di suatu tempat untuk menarik haiwan yang ingin diburu.","src":"mswikt"},{"def":"Suatu benda atau perkara yang digunakan untuk memperdaya seseorang.","src":"mswikt"}],"en":[{"def":"bait","src":"enwikt"}],"pri":32}
 {"id":"ms_umpan_api","k":"umpan api","pos":["noun"],"en":[{"def":"tinder, kindling","src":"manual"}],"pri":1}
-{"id":"ms_umpatan","k":"umpatan","pos":["noun"],"en":[{"def":"slander, backbiting","src":"manual"}],"syn":["fitnah"],"pri":2}
+{"id":"ms_umpatan","k":"umpatan","pos":["noun"],"ms":[{"def":"Kata-kata buruk tentang orang di belakangnya.","src":"manual"}],"en":[{"def":"slander, backbiting","src":"manual"}],"syn":["fitnah"],"pri":2}
 {"id":"ms_umpau","k":"umpau","pos":["noun"],"ipa":"[um.pau̯]","ms":[{"def":"Dompet.","src":"manual"}],"en":[{"def":"a wallet","tag":["Johor"],"src":"enwikt"}],"syn":["dompet"],"pri":6}
 {"id":"ms_umpuk","k":"umpuk","pos":["noun"],"en":[{"def":"pile, heap","src":"manual"},{"def":"portion","src":"manual"}],"pri":1}
 {"id":"ms_umrah","k":"umrah","pos":["noun"],"ipa":"/umrah/","forms":["berumrah"],"ms":[{"def":"Ibadat di Makkah yang serupa dengan haji tetapi lebih ringkas.","src":"manual"}],"en":[{"def":"umrah","src":"enwikt"}],"syn":["haji kecil"],"pri":35}
@@ -426,7 +426,7 @@
 {"id":"ms_uswah_hasanah","k":"uswah hasanah","ms":[{"def":"Teladan yang baik.","src":"mswikt"}],"pri":6}
 {"id":"ms_uswah_hasnah","k":"uswah hasnah","ms":[{"def":"Teladan yang baik.","src":"manual"}],"en":[{"def":"good example","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_usyur","k":"usyur","pos":["noun"],"ms":[{"def":"Sepersepuluh daripada harta.","src":"manual"}],"pri":6}
-{"id":"ms_utak","k":"utak","pos":["noun"],"ipa":"/utaʔ/","en":[{"def":"obsolete form of otak","of":"otak","src":"enwikt"}],"pri":2}
+{"id":"ms_utak","k":"utak","pos":["noun"],"ipa":"/utaʔ/","ms":[{"def":"Bentuk lama bagi \"otak\".","src":"manual"}],"en":[{"def":"obsolete form of otak","of":"otak","src":"enwikt"}],"pri":2}
 {"id":"ms_utama","k":"utama","pos":["adj"],"forms":["terutama","keutamaan","pengutamaan","mengutamakan","utamakan"],"ms":[{"def":"Paling penting.","src":"manual"},{"def":"Terbaik antara yang lain.","src":"manual"}],"en":[{"def":"best","src":"enwikt"},{"def":"main (principal), foremost","src":"enwikt"}],"syn":["unggul","pokok"],"pri":58}
 {"id":"ms_utan","k":"utan","pos":["noun"],"en":[{"def":"misspelling of hutan","of":"hutan","src":"enwikt"}],"pri":2}
 {"id":"ms_UTAR","k":"UTAR","pos":["name"],"ms":[{"def":"Singkatan bagi \"Universiti Tunku Abdul Rahman\".","src":"manual"}],"en":[{"def":"acronym of Universiti Tunku Abdul Rahman (Tunku Abdul Rahman University)","src":"enwikt"}],"pri":4}

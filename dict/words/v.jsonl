@@ -46,7 +46,7 @@
 {"id":"ms_vena_kava","k":"vena kava","pos":["noun"],"ms":[{"def":"Vena yang menyalurkan darah berkurangan oksigen ke atrium jantung.","tag":["anatomi"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Venezuela","k":"Venezuela","pos":["name"],"ms":[{"def":"Sebuah negara di utara Amerika Selatan.","src":"manual"}],"en":[{"def":"Venezuela","note":"country","src":"enwikt"}],"pri":6}
 {"id":"ms_Venis","k":"Venis","pos":["name"],"ipa":"/venis/","ms":[{"def":"Bandar di Itali yang terkenal dengan terusannya.","src":"manual"}],"en":[{"def":"Venice, a city","src":"enwikt"}],"pri":5}
-{"id":"ms_ventilasi","k":"ventilasi","pos":["noun"],"en":[{"def":"ventilation, airing","src":"wn"}],"pri":2}
+{"id":"ms_ventilasi","k":"ventilasi","pos":["noun"],"ms":[{"def":"Pengaliran udara.","src":"manual"}],"en":[{"def":"ventilation, airing","src":"wn"}],"pri":2}
 {"id":"ms_ventilator","k":"ventilator","pos":["noun"],"en":[{"def":"ventilator","src":"wn"}],"syn":["kipas angin"],"pri":1}
 {"id":"ms_ventrikel","k":"ventrikel","pos":["noun"],"ms":[{"def":"Ruang bawah jantung.","src":"manual"}],"en":[{"def":"ventricle","note":"one of two lower chambers of the heart","src":"enwikt"}],"pri":8}
 {"id":"ms_ventrilokuisme","k":"ventrilokuisme","pos":["noun"],"en":[{"def":"ventriloquism, ventriloquy","src":"wn"}],"pri":1}
@@ -77,7 +77,7 @@
 {"id":"ms_videofon","k":"videofon","pos":["noun"],"ms":[{"def":"Telefon yang menunjukkan gambar orang yang bercakap.","src":"manual"}],"en":[{"def":"videophone","src":"enwikt"}],"pri":6}
 {"id":"ms_videografi","k":"videografi","pos":["noun"],"root":"video","ms":[{"def":"Seni atau kerja merakam video.","src":"manual"}],"en":[{"def":"videography","src":"enwikt"}],"pri":6}
 {"id":"ms_videografik","k":"videografik","pos":["noun"],"ms":[{"def":"Gambar yang dihasilkan untuk video.","src":"manual"}],"en":[{"def":"videographic","note":"video recording","src":"enwikt"}],"pri":8}
-{"id":"ms_videokan","k":"videokan","pos":["verb"],"root":"video","en":[{"def":"bare form of memvideokan","of":"memvideokan","src":"enwikt"}],"pri":2}
+{"id":"ms_videokan","k":"videokan","pos":["verb"],"root":"video","ms":[{"def":"Rakam sebagai video.","src":"manual"}],"en":[{"def":"bare form of memvideokan","of":"memvideokan","src":"enwikt"}],"pri":2}
 {"id":"ms_video_muzik","k":"video muzik","pos":["noun"],"ms":[{"def":"Video yang mengiringi lagu.","src":"manual"}],"en":[{"def":"music video","note":"motion picture accompanying a song","src":"enwikt"}],"pri":8}
 {"id":"ms_video_siar","k":"video siar","pos":["noun"],"ipa":"[vi.di.jo si.ja(r)]","ms":[{"def":"Rancangan video bersiri di internet.","src":"manual"}],"en":[{"def":"a vodcast","tag":["uncommon","official"],"src":"enwikt"}],"syn":["audio siar","siniar"],"pri":8}
 {"id":"ms_Vienna","k":"Vienna","pos":["name"],"ms":[{"def":"Ibu negara Austria.","src":"manual"}],"en":[{"def":"Vienna","note":"capital of Austria","src":"enwikt"}],"pri":5}
