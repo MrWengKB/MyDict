@@ -1,4 +1,10 @@
-[{"k":"jangkungan","pos":["noun"],"ms":[{"def":"Kayu tinggi untuk berjalan.","src":"manual"}],"en":[{"def":"stilts","src":"manual"}]},
+[{"k":"jangka warna","pos":["noun"],"ms":[{"def":"Alat mengukur warna.","src":"manual"}],"en":[{"def":"colorimeter","note":"instrument designed to determine color","src":"enwikt"}]},
+{"k":"jangka watt","pos":["noun"],"ms":[{"def":"Alat mengukur kuasa elektrik.","src":"manual"}],"en":[{"def":"wattmeter","note":"device for measuring electric power","src":"enwikt"}]},
+{"k":"jangkerik","pos":["noun"],"ms":[{"def":"Cengkerik.","src":"manual"}],"en":[{"def":"cricket","src":"wn"}],"syn":["cengkerik","jengkerik","keridik"]},
+{"k":"jangkit","pos":["verb"],"forms":["berjangkit","jangkitan","menjangkit","menjangkiti","penjangkitan","menjangkitkan","berjangkitan","dijangkiti","keberjangkitan","kejangkitan","penjangkit","perjangkitan","terjangkit","terjangkiti"],"ms":[{"def":"Merebak daripada seorang kepada yang lain.","src":"manual"}],"en":[{"def":"to infect","src":"enwikt"}]},
+{"k":"jangkitan","pos":["noun"],"ipa":"/d͡ʒaŋkitan/","root":"jangkit","ms":[{"def":"Perihal serta proses jangkit.","src":"mswikt"}],"en":[{"def":"infection","src":"enwikt"}],"syn":["infeksi"]},
+{"k":"jangkung","pos":["adj"],"ms":[{"def":"Tinggi dan kurus.","src":"manual"}],"en":[{"def":"tall, lanky","tag":["Indonesian"],"src":"manual"}]},
+{"k":"jangkungan","pos":["noun"],"ms":[{"def":"Kayu tinggi untuk berjalan.","src":"manual"}],"en":[{"def":"stilts","src":"manual"}]},
 {"k":"jangla","pos":["adj"],"ms":[{"def":"Liar.","src":"manual"}],"en":[{"def":"wild","src":"manual"}],"syn":["liar"]},
 {"k":"jangok","pos":["adj"],"ms":[{"def":"Cantik kerana berhias.","tag":["Kelantan-Patani"],"src":"mswikt"}]},
 {"k":"jani","pos":["noun"],"ms":[{"def":"Landak laut.","src":"manual"}],"en":[{"def":"sea urchin","note":"any of many marine echinoderms of the class Echinoidea","src":"enwikt"}]},
@@ -238,9 +244,4 @@
 {"k":"jeneral","pos":["noun"],"ms":[{"def":"Pegawai tinggi tentera darat.","src":"manual"}],"en":[{"def":"general","tag":["military"],"src":"enwikt"}]},
 {"k":"jenewer","pos":["noun"],"ms":[{"def":"Minuman keras Belanda seperti gin.","src":"manual"}],"en":[{"def":"jenever","note":"spirit","src":"enwikt"}]},
 {"k":"jengah","pos":["verb"],"forms":["menjengah","dijengah","jengahan","menjengah-jengah","menjengahkan","terjengah-jengah"],"ms":[{"def":"Jenguk dengan menjulurkan kepala.","src":"manual"}],"en":[{"def":"bare form of menjengah","of":"menjengah","src":"enwikt"}]},
-{"k":"jenggala","pos":["noun"],"ms":[{"def":"Hutan","tag":["slanga"],"src":"mswikt"}],"en":[{"def":"forest","tag":["classical"],"src":"enwikt"}]},
-{"k":"jengger","pos":["noun"],"ms":[{"def":"Balung ayam.","src":"manual"}],"en":[{"def":"comb, coxcomb, cockscomb","src":"wn","tag":["Indonesian"]}],"syn":["balung"]},
-{"k":"jeng jeng jeng","pos":["intj"],"ms":[{"def":"Kata untuk menunjukkan atau memperkenalkan sesuatu yang telah muncul (terutamanya secara tiba-tiba).","src":"mswikt"}],"en":[{"def":"Used to present something intended to be surprising (especially something that has suddenly appeared); ta-da","src":"enwikt"}]},
-{"k":"jengkal","pos":["noun"],"ipa":"/d͡ʒəŋ.kal/","forms":["jengkalkan","menjengkal","sejengkal"],"ms":[{"def":"Ukuran dari hujung ibu jari hingga hujung jari kelengkeng yang direnggangkan.","src":"manual"}],"en":[{"def":"a span (between the tips of stretched thumb and little finger or index-finger)","src":"enwikt"}]},
-{"k":"jengkaut","pos":["noun"],"ms":[{"def":"Jentera pengorek tanah.","src":"manual"}],"en":[{"def":"excavator","note":"vehicle","src":"enwikt"}]},
-{"k":"jengkerik","pos":["noun"],"ms":[{"def":"Cengkerik.","src":"manual"}],"en":[{"def":"cricket","src":"wn"}],"syn":["cengkerik","keridik","jangkerik"]}]
+{"k":"jenggala","pos":["noun"],"ms":[{"def":"Hutan","tag":["slanga"],"src":"mswikt"}],"en":[{"def":"forest","tag":["classical"],"src":"enwikt"}]}]

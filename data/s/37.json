@@ -1,4 +1,6 @@
-[{"k":"eugenika","pos":["noun"],"ms":[{"def":"Fahaman memperbaik baka manusia secara terpilih.","src":"manual"}],"en":[{"def":"eugenics","note":"social philosophy","src":"enwikt"}]},
+[{"k":"euforia","pos":["noun"],"ms":[{"def":"Rasa gembira yang meluap-luap.","src":"manual"}],"en":[{"def":"euphoria: an excited state of joy; a feeling of intense happiness","src":"enwikt"}],"syn":["kegirangan"]},
+{"k":"eugenik","pos":["noun"],"ms":[{"def":"Fahaman memperbaik baka manusia secara terpilih.","src":"manual"}],"en":[{"def":"eugenics","note":"social philosophy","src":"enwikt"}]},
+{"k":"eugenika","pos":["noun"],"ms":[{"def":"Fahaman memperbaik baka manusia secara terpilih.","src":"manual"}],"en":[{"def":"eugenics","note":"social philosophy","src":"enwikt"}]},
 {"k":"euglena","pos":["noun"],"ms":[{"def":"Hidupan satu sel yang berwarna hijau.","src":"manual"}],"en":[{"def":"euglena","src":"wn"}]},
 {"k":"Eukaris","pos":["noun"],"ms":[{"def":"Upacara Kristian memakan roti dan meminum wain.","src":"manual"}],"en":[{"def":"Eucharist, Liturgy, Lord's Supper","src":"wn"}],"syn":["Perjamuan Tuhan"]},
 {"k":"eulogi","pos":["noun"],"ms":[{"def":"Ucapan memuji orang yang telah meninggal.","src":"manual"}],"en":[{"def":"eulogy","src":"manual"}]},
@@ -274,7 +276,4 @@
 {"k":"fondu","pos":["noun"],"ms":[{"def":"Hidangan keju cair untuk mencicah roti.","src":"manual"}],"en":[{"def":"fondue","note":"dish","src":"enwikt"}]},
 {"k":"fonem","pos":["noun"],"ms":[{"def":"Unit bunyi terkecil yang membezakan makna.","src":"manual"}],"en":[{"def":"phoneme","note":"indivisible unit of sound","src":"enwikt"}]},
 {"k":"fonemik","pos":["adj"],"ipa":"/fo.ne.mik/","ms":[{"def":"Berkaitan fonem.","tag":["linguistik"],"src":"mswikt"},{"def":"Kajian linguistik tentang fonem.","src":"mswikt"}],"en":[{"def":"phonemic","note":"relating to phonemes","src":"enwikt"}]},
-{"k":"fonetik","pos":["noun"],"ms":[{"def":"Ilmu linguistik berkenaan bunyi-bunyi huruf atau abjad dalam sesebuah bahasa serta percakapan manusia.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"phonetics","note":"study of speech sounds and their representation by written symbols","src":"enwikt"}]},
-{"k":"fon kepala","pos":["noun"],"ms":[{"def":"Suatu alat yang dipakai di kepala dan disambungkan ke suatu sumber bunyi untuk mengarahkan bunyi terus ke telinga.","src":"mswikt"}],"en":[{"def":"headphone","src":"enwikt"}]},
-{"k":"fono-","pos":["prefix"],"ipa":"/fono-/ [fo.no-]","ms":[{"def":"Awalan berkaitan bunyi.","src":"mswikt"}],"en":[{"def":"phono-","src":"enwikt"}]},
-{"k":"fonologi","pos":["noun"],"ms":[{"def":"Ilmu berkenaan bunyi yang wujud dan struktur penggunaan bunyi dalam sesebuah bahasa.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"phonology","src":"enwikt"}]}]
+{"k":"fonetik","pos":["noun"],"ms":[{"def":"Ilmu linguistik berkenaan bunyi-bunyi huruf atau abjad dalam sesebuah bahasa serta percakapan manusia.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"phonetics","note":"study of speech sounds and their representation by written symbols","src":"enwikt"}]}]

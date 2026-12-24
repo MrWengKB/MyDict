@@ -1,5 +1,4 @@
-{"shaker":{"w":[["shaker","noun","a container in which something can be shaken",[29975],1]]},
-"shakeup":{"w":[["shakeup","noun","the imposition of a new organization",[33476],1]]},
+{"shakeup":{"w":[["shakeup","noun","the imposition of a new organization",[33476],1]]},
 "shakiness":{"w":[["shakiness","noun","a shaky motion",[15365,11198,15384],1]]},
 "shaking":{"w":[["shaking","noun","a shaky motion",[15365,11198,15384],1]],"g":[11157,29979],"t":[10848,38934]},
 "shaky":{"w":[["shaky","adj","inclined to shake as from weakness or defect",[4398,11197,11196,19186],1],["shaky","adj","vibrating slightly and irregularly",[39149,23731],1],["shaky","adj","not secure",[11197,11196],1]]},
@@ -278,7 +277,7 @@
 "shoulder joint":{"w":[["shoulder joint","noun","a ball-and-socket joint between the head of the humerus and a cavity of the scapula",[2767],1]]},
 "shoulder strap":{"w":[["shoulder strap","noun","a band that goes over the shoulder and supports a garment or bag",[34356],1]]},
 "shoulders":{"t":[24439,25307]},
-"shout":{"w":[["shout","noun","a loud burst of voice",[13662],0],["shout","verb","to utter a sudden and loud outcry",[5591],0]],"g":[39011,35930,36647,18946,38519,39012,18947,28456,20886,4907,22964,5566,25313,4655,21801,4756,5577,38593],"t":[13664,38520,5592,13665,23018,39013,5433,20887,21564,22965,24626,21802,22988,20888,38592,24017,39494,11975,25196,35877]},
+"shout":{"w":[["shout","noun","a loud burst of voice",[13662],0],["shout","verb","to utter a sudden and loud outcry",[5591],0]],"g":[39011,35930,18946,39012,18947,28456,20886,4907,22964,5566,25313,4655,21801,4756,5577,38593],"t":[36647,38519,13664,38520,5592,13665,23018,39013,5433,20887,21564,22965,24626,21802,22988,20888,38592,24017,39494,11975]},
 "shout out":{"w":[["shout out","verb","utter a sudden loud cry",[39075,37929],1],["shout out","verb","utter in a very loud voice",[5591],1]],"g":[21802,20888]},
 "shouted":{"t":[8733,9097]},
 "shouting":{"w":[["shouting","noun","encouragement in the form of cheers from spectators",[39012,13662],1]],"g":[36648]},
@@ -480,4 +479,5 @@
 "silicate":{"w":[["silicate","noun","a salt or ester derived from silicic acid",[36223],1]],"t":[1037,41705]},
 "silicon":{"w":[["silicon","noun","non-metallic element",[36224],0]],"t":[36225,36222]},
 "silicon chip":{"w":[["silicon chip","noun","electronic equipment consisting of a small crystal of a silicon semiconductor fabricated to carry out a …",[25951],1]]},
-"silicon dioxide":{"w":[["silicon dioxide","noun","SiO2",[36225],0]],"g":[36222]}}
+"silicon dioxide":{"w":[["silicon dioxide","noun","SiO2",[36225],0]],"g":[36222]},
+"silicon oxide":{"w":[["silicon oxide","noun","a white or colorless vitreous insoluble solid (SiO2)",[36222],1]]}}

@@ -1,8 +1,4 @@
-{"steam engine":{"w":[["steam engine","noun","external-combustion engine in which heat is used to raise steam which either turns a turbine or forces a …",[9798],1]]},
-"steam turbine":{"w":[["steam turbine","noun","system through which steam is passed",[40501],0]]},
-"steamboat":{"w":[["steamboat","noun","a boat propelled by a steam engine",[14477],1]]},
-"steamed":{"w":[["steamed","adj","cooked in steam",[18275],1]]},
-"steamer":{"w":[["steamer","noun","cooking appliance",[30217],0]],"g":[14477]},
+{"steamer":{"w":[["steamer","noun","cooking appliance",[30217],0]],"g":[14477]},
 "steaming":{"w":[["steaming","adj","",[5721],2]]},
 "steamship":{"w":[["steamship","noun","vessel propelled by steam",[14506],0]],"g":[14477]},
 "steamy":{"w":[["steamy","adj","filled with steam or emitting moisture in the form of vapor or mist",[5721],1],["steamy","adj","hot or warm and humid",[5721],1]]},
@@ -469,4 +465,9 @@
 "sturdiness":{"w":[["sturdiness","noun","the state of being vigorous and robust",[16950],1]]},
 "sturdy":{"w":[["sturdy","adj","having rugged physical strength",[18914,34496,38224,10359,18121],1],["sturdy","adj","not making concessions",[3445,7195,4328],1],["sturdy","adj","substantially made or constructed",[38224],1]],"g":[18268,389,3456,2484],"t":[38225]},
 "sturgeon":{"w":[["sturgeon","noun","large primitive fishes valued for their flesh and roe",[36880],1]],"g":[37142]},
-"sturm und drang":{"w":[["Sturm und Drang","noun","a state of violent disturbance and disorder (as in politics or social conditions generally)",[16669,15536,31187],1]]}}
+"sturm und drang":{"w":[["Sturm und Drang","noun","a state of violent disturbance and disorder (as in politics or social conditions generally)",[16669,15536,31187],1]]},
+"stutter":{"w":[["stutter","verb","speak haltingly",[10366,38924,38932,4307],1]],"g":[38923]},
+"stutterer":{"w":[["stutterer","noun","someone who speaks with involuntary pauses and repetitions",[27431],1]]},
+"stuttering":{"g":[15345]},
+"stuttgart":{"w":[["Stuttgart","noun","a city in southwestern Germany famous for innovative architecture",[["Stuttgart",""]],1]]},
+"sty":{"w":[["sty","noun","an infection of the sebaceous gland of the eyelid",[17118],1]]}}

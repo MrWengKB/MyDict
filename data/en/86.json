@@ -1,8 +1,4 @@
-{"tick":{"w":[["tick","noun","arachnid",[35540],0],["tick","noun","checkmark",[7021],0],["tick","verb","make a clicking or ticking sound",[22821,8344,4212],1],["tick","verb","make a sound like a clock or a timer",[4212],1],["tick","verb","put a check mark on or near or next to",[37849],1]],"g":[4209,39727]},
-"tick off":{"w":[["tick off","verb","put a check mark on or near or next to",[37849],1]]},
-"tick over":{"w":[["tick over","verb","run disconnected or idle",[23227],1]]},
-"ticker":{"w":[["ticker","noun","the hollow muscular organ located behind the sternum and between the lungs",[13384],1],["ticker","noun","a small portable timepiece",[13291],1]]},
-"ticket":{"w":[["ticket","noun","admission to entertainment",[39741],0],["ticket","noun","pass for transportation",[39741],0],["ticket","verb","issue a ticket or a fine to as a penalty",[22775],1]],"g":[14577],"t":[40713]},
+{"ticket":{"w":[["ticket","noun","admission to entertainment",[39741],0],["ticket","noun","pass for transportation",[39741],0],["ticket","verb","issue a ticket or a fine to as a penalty",[22775],1]],"g":[14577],"t":[40713]},
 "ticket tout":{"g":[40713]},
 "ticking":{"t":[16633]},
 "tickle":{"w":[["tickle","noun","act of tickling",[10705],0],["tickle","verb","touch (a body part) lightly so as to excite the surface nerves and cause uneasiness, laughter, or spasmodic …",[23732,23739],1],["tickle","verb","feel sudden intense sensation or emotion",[23739],1],["tickle","verb","touch or stroke lightly",[23732],1]]},
@@ -492,4 +488,7 @@
 "tract":{"w":[["tract","noun","a brief treatise on a subject of interest",[33725],1]],"t":[34264]},
 "tractile":{"w":[["tractile","adj","capable of being shaped or bent or drawn out",[19309],1]]},
 "traction":{"w":[["traction","noun","the friction between a body and the surface on which it moves (as between an automobile tire and the road)",[7299],1]]},
-"tractor":{"w":[["tractor","noun","farm vehicle",[40072,38023],0]]}}
+"tractor":{"w":[["tractor","noun","farm vehicle",[40072,38023],0]]},
+"trade":{"w":[["trade","noun","buying and selling",[31103],0],["trade","verb","engage in the trade of",[24452,5059,31103,4122],1],["trade","verb","turn in as payment or part payment for a purchase",[31103,4122],1],["trade","verb","be traded at a certain price or under certain conditions",[31103,4122],1],["trade","verb","exchange or give (something) in exchange for",[40297,23157],1]],"g":[7786,26933,3927,4607],"t":[17712,16718,31104,33019,2701,3933,12626,31636,31643,41436,22034,22117,35523,22698,1894,26866,3123,31644]},
+"trade balance":{"w":[["trade balance","noun","",[["imbangan dagangan",""]],2]]},
+"trade embargo":{"w":[["trade embargo","noun","a government order imposing a trade barrier",[9645],1]]}}

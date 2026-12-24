@@ -1,4 +1,9 @@
-[{"k":"Hari Satu","pos":["name"],"ms":[{"def":"Hari Isnin.","src":"manual"}],"en":[{"def":"Monday","tag":["Malacca","Singapore"],"src":"enwikt"}],"syn":["Isnin"]},
+[{"k":"Hari Raya Puasa","pos":["name"],"ms":[{"def":"Hari raya Islam pada bulan Syawal; Hari Raya Aidilfitri.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"synonym of Hari Raya Aidilfitri","tag":["Islam"],"src":"enwikt","of":"Hari Raya Aidilfitri"}]},
+{"k":"Haris","pos":["name"],"ipa":"[ha.res]","alt":["Harith"],"ms":[{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"a male given name","src":"enwikt"}]},
+{"k":"Hari Saint Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari St. Patrick"]},
+{"k":"Hari Santo Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn","tag":["Indonesian"]}],"syn":["Hari St. Patrick","Hari Saint Patrick"]},
+{"k":"Hari Santo Stefanus","pos":["name"],"ms":[{"def":"Hari perayaan Kristian selepas Krismas.","src":"manual"}],"en":[{"def":"St. Stephen's Day","note":"Christian holiday commemorating Saint Stephen","src":"enwikt"}]},
+{"k":"Hari Satu","pos":["name"],"ms":[{"def":"Hari Isnin.","src":"manual"}],"en":[{"def":"Monday","tag":["Malacca","Singapore"],"src":"enwikt"}],"syn":["Isnin"]},
 {"k":"hari sekolah","pos":["noun"],"ms":[{"def":"Hari murid pergi ke sekolah.","src":"manual"}],"en":[{"def":"school day","src":"wn"}]},
 {"k":"Hari St. Patrick","pos":["noun"],"ms":[{"def":"Hari kebesaran orang Ireland pada 17 Mac.","src":"manual"}],"en":[{"def":"March 17, Saint Patrick's Day, St Patrick's Day","src":"wn"}],"syn":["Hari Santo Patrick","Hari Saint Patrick"]},
 {"k":"Hari Tahun Baharu","pos":["name"],"ms":[{"def":"Suatu hari perayaan menyambut ketibaan tahun baharu pada 1 Januari dalam takwim Masihi.","src":"mswikt"}]},
@@ -248,8 +253,4 @@
 {"k":"hidrofobia","pos":["noun"],"ms":[{"def":"Rasa takut akan air, biasanya akibat rabies.","src":"manual"}],"en":[{"def":"hydrophobia","note":"rabies","src":"enwikt"}]},
 {"k":"hidrofobik","pos":["adj"],"ms":[{"def":"Tidak boleh larut dalam air atau tiada tarikan terhadap molekul air.","tag":["kimia","fizik"],"src":"mswikt"}],"ant":["hidrofilik"]},
 {"k":"hidrogen","pos":["noun"],"ipa":"/hidroɡən/","ms":[{"def":"(Kimia): Sejenis unsur kimia bukan logam. Dengan nombor atom 1 dan jisim atom 1.00794, ia unsur paling ringan.","src":"mswikt"},{"def":"Sejenis gas yang tidak berwarna, tidak berbau, tidak mempunyai rasa dan tidak beracun, tetapi sangat mudah terbakar.","src":"mswikt"}],"en":[{"def":"hydrogen (chemical element)","src":"enwikt"}]},
-{"k":"hidrogen karbonat","pos":["noun"],"ipa":"[hidroɡən ka(r)bonat]","ms":[{"def":"Ion atau garam asid karbonik.","src":"manual"}],"en":[{"def":"hydrogen carbonate (carbonic acid)","tag":["chemistry"],"src":"enwikt"}]},
-{"k":"hidrogen klorida","pos":["noun"],"ipa":"[hidroɡən klɔridə]","ms":[{"def":"Gas berasid yang mengandungi hidrogen dan klorin.","src":"manual"}],"en":[{"def":"hydrogen chloride (compound with the formula HCl)","tag":["inorganic compound"],"src":"enwikt"}]},
-{"k":"hidrogen peroksida","pos":["noun"],"ms":[{"def":"Cecair peluntur dan pembunuh kuman.","src":"manual"}],"en":[{"def":"hydrogen peroxide (H2O2)","tag":["inorganic compound"],"src":"enwikt"}]},
-{"k":"hidrogen selenida","pos":["noun"],"ms":[{"def":"Gas beracun daripada hidrogen dan selenium.","src":"manual"}],"en":[{"def":"hydrogen selenide","note":"hydride of selenium","src":"enwikt"}]},
-{"k":"hidrografi","pos":["noun"],"ms":[{"def":"Kajian dan pemetaan laut serta sungai.","src":"manual"}],"en":[{"def":"hydrography","note":"Measurement and description of navigable waters","src":"enwikt"}]}]
+{"k":"hidrogen karbonat","pos":["noun"],"ipa":"[hidroɡən ka(r)bonat]","ms":[{"def":"Ion atau garam asid karbonik.","src":"manual"}],"en":[{"def":"hydrogen carbonate (carbonic acid)","tag":["chemistry"],"src":"enwikt"}]}]

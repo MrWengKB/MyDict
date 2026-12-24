@@ -3,7 +3,7 @@
 "bicker":{"w":[["bicker","noun","a quarrel about petty points",[31162],1],["bicker","verb","argue over petty things",[4305],1]],"g":[5620,4076,7206]},
 "bickering":{"w":[["bickering","noun","a quarrel about petty points",[31162],1]]},
 "biconvex":{"w":[["biconvex","adj","convex on both sides",[9418],1]]},
-"bicycle":{"w":[["bicycle","noun","vehicle",[3201,16521,35698,32039],0],["bicycle","verb","to ride a bicycle",[3952],0]],"t":[3203,18665,19756,3207,3208,6542,14872,26585]},
+"bicycle":{"w":[["bicycle","noun","vehicle",[3201,16521,35698,32039],0],["bicycle","verb","to ride a bicycle",[3952],0]],"t":[3203,18665,19756,3207,3208,6542,26585]},
 "bicycle lane":{"w":[["bicycle lane","noun","lane of a roadway designated for use by cyclists",[19756],0]]},
 "bicycle path":{"w":[["bicycle path","noun","segregated path for the use of bicycles",[18665],0]]},
 "bid":{"w":[["bid","verb","propose a payment",[21635,22979],1],["bid","verb","ask for or request earnestly",[33255],1],["bid","noun","an authoritative direction or instruction to do something",[38156,1068,31247],1],["bid","noun","an attempt to get something",[38156],1],["bid","noun","a formal proposal to buy at a specified price",[5863,38566,19180,29350,38156],1],["bid","noun","(bridge) the number of tricks a bridge player is willing to contract to make",[38161],1]]},
@@ -492,5 +492,5 @@
 "blotting paper":{"w":[["blotting paper","noun","absorbent paper used to dry ink",[16615,16625,16619],1]]},
 "blotto":{"w":[["blotto","adj","very drunk",[19924],1]]},
 "blouse":{"w":[["blouse","noun","a top worn by women",[15996,6194],1]],"g":[17544]},
-"blow":{"w":[["blow","verb","to produce an air current",[39913,11926],0],["blow","noun","a powerful stroke with the fist or a weapon",[11927,37767,32649,11957],1],["blow","noun","an impact (as from a collision)",[31380,32649],1]],"g":[5627,21754,32762,24520,23999,4461,5221,22236,21607],"t":[24000,20929,21044,23477,6700,30031,23776]},
+"blow":{"w":[["blow","verb","to produce an air current",[39913,11926],0],["blow","noun","a powerful stroke with the fist or a weapon",[11927,37767,32649,11957],1],["blow","noun","an impact (as from a collision)",[31380,32649],1]],"g":[5627,21754,24520,23999,4461,5221,22236,21607],"t":[24000,20929,21044,23477,6700,30031,23776]},
 "blow fly":{"w":[["blow fly","noun","large usually hairy metallic blue or green fly",[18771],1]]}}

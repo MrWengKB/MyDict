@@ -1,4 +1,5 @@
-[{"k":"kebongkokkan","pos":["noun"],"root":"bongkok","ms":[{"def":"Keadaan bongkok.","src":"manual"}],"en":[{"def":"stoopedness, the state of being hunched","src":"enwikt"}]},
+[{"k":"kebongkaran","pos":["noun"],"ms":[{"def":"Keadaan terbongkar.","src":"manual"}],"en":[{"def":"being exposed, being broken open","src":"manual"}]},
+{"k":"kebongkokkan","pos":["noun"],"root":"bongkok","ms":[{"def":"Keadaan bongkok.","src":"manual"}],"en":[{"def":"stoopedness, the state of being hunched","src":"enwikt"}]},
 {"k":"kebosanan","pos":["noun"],"root":"bosan","ms":[{"def":"Perihal atau sifat bosan.","src":"mswikt"}],"en":[{"def":"boredom","src":"enwikt"}]},
 {"k":"kebotakan","pos":["noun"],"root":"botak","ms":[{"def":"Keadaan botak.","src":"manual"}],"en":[{"def":"baldness","src":"manual"}]},
 {"k":"kebuasan","pos":["noun"],"root":"buas","ms":[{"def":"Sifat buas.","src":"manual"}],"en":[{"def":"ferocity, savagery","src":"manual"}]},
@@ -297,5 +298,4 @@
 {"k":"kehebatan","pos":["noun"],"root":"hebat","ms":[{"def":"Perihal dan darjat hebat.","src":"mswikt"}],"en":[{"def":"greatness","src":"enwikt"}]},
 {"k":"kehebohan","pos":["noun"],"ms":[{"def":"Keadaan heboh.","src":"manual"}],"en":[{"def":"commotion, stir, fuss","src":"manual"}]},
 {"k":"kehematan","pos":["noun"],"ms":[{"def":"Sifat hemat.","src":"manual"}],"en":[{"def":"thrift, carefulness","src":"manual"}]},
-{"k":"kehendak","pos":["noun"],"root":"hendak","forms":["berkehendak","berkehendakkan","sekehendak"],"comp":["sekehendak hati"],"ms":[{"def":"Sesuatu yang dimahukan; kemahuan.","src":"manual"}],"en":[{"def":"wish; desire; want; will (a strong feeling of wanting something to happen or be done)","src":"enwikt"}],"syn":["kemahuan","keinginan","hasrat"],"ex":[{"ms":"Itu adalah kehendak bapa saya.","en":"That is my father's wish.","src":"enwikt"},{"ms":"Kita mesti akur pada kehendak Tuhan.","en":"We must submit to God's will.","src":"enwikt"}]},
-{"k":"kehendak hati","pos":["noun"],"ms":[{"def":"Apa yang diinginkan oleh hati.","src":"manual"}],"en":[{"def":"one's wish, heart's desire","src":"manual"}]}]
+{"k":"kehendak","pos":["noun"],"root":"hendak","forms":["berkehendak","berkehendakkan","sekehendak"],"comp":["sekehendak hati"],"ms":[{"def":"Sesuatu yang dimahukan; kemahuan.","src":"manual"}],"en":[{"def":"wish; desire; want; will (a strong feeling of wanting something to happen or be done)","src":"enwikt"}],"syn":["kemahuan","keinginan","hasrat"],"ex":[{"ms":"Itu adalah kehendak bapa saya.","en":"That is my father's wish.","src":"enwikt"},{"ms":"Kita mesti akur pada kehendak Tuhan.","en":"We must submit to God's will.","src":"enwikt"}]}]

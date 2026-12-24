@@ -1,6 +1,4 @@
-{"sponsor":{"w":[["sponsor","noun","person or organization that pays all or part of the cost of an event, publication, etc.",[29721],0],["sponsor","verb","to be a sponsor for",[23252],0]],"g":[22297,29266]},
-"sponsorship":{"w":[["sponsorship","noun","state or practice",[37543],0]],"g":[29722]},
-"spontaneity":{"w":[["spontaneity","noun","the quality of being spontaneous and coming from natural feelings without constraint",[16848],1]]},
+{"spontaneity":{"w":[["spontaneity","noun","the quality of being spontaneous and coming from natural feelings without constraint",[16848],1]]},
 "spontaneous":{"w":[["spontaneous","adj","self generated; happening without any apparent external cause",[36762],0]]},
 "spontaneous abortion":{"w":[["spontaneous abortion","noun","a natural loss of the products of conception",[11262],1]]},
 "spontaneous generation":{"w":[["spontaneous generation","noun","a hypothetical organic phenomenon by which living organisms are created from nonliving matter",[121],1]]},
@@ -467,4 +465,8 @@
 "stealthily":{"t":[38987]},
 "stealthy":{"w":[["stealthy","adj","marked by quiet and caution and secrecy",[22684],1]]},
 "steam":{"w":[["steam","noun","water vapor",[41260,36834],0],["steam","noun","pressurized water vapor",[36834],0],["steam","verb","cooking: to cook with steam",[18275],0]],"g":[4843,24349,5721],"t":[40501,9798]},
-"steam boiler":{"w":[["steam boiler","noun","sealed vessel where water is converted to steam",[7913],1]]}}
+"steam boiler":{"w":[["steam boiler","noun","sealed vessel where water is converted to steam",[7913],1]]},
+"steam engine":{"w":[["steam engine","noun","external-combustion engine in which heat is used to raise steam which either turns a turbine or forces a …",[9798],1]]},
+"steam turbine":{"w":[["steam turbine","noun","system through which steam is passed",[40501],0]]},
+"steamboat":{"w":[["steamboat","noun","a boat propelled by a steam engine",[14477],1]]},
+"steamed":{"w":[["steamed","adj","cooked in steam",[18275],1]]}}

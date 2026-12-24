@@ -1,5 +1,4 @@
-{"sort":{"w":[["sort","noun","type",[13612],0],["sort","verb","examine in order to test suitability",[25321,2309,38015],1],["sort","verb","arrange or order by classes or categories",[13612,23434,24224,24612,24192],1]],"g":[12982],"t":[7790,40548]},
-"sort of":{"w":[["sort of","adv","to some (great or small) extent",[34729,34861,34736,13822,383],1]]},
+{"sort of":{"w":[["sort of","adv","to some (great or small) extent",[34729,34861,34736,13822,383],1]]},
 "sort out":{"w":[["sort out","verb","arrange or order by classes or categories",[13612,23434,24224,24612,24192],1],["sort out","verb","make free from confusion or ambiguity",[13545,22578,25265],1]]},
 "sorter":{"w":[["sorter","noun","a machine for sorting things (such as punched cards or letters) into classes",[30130],1]]},
 "sortie":{"w":[["sortie","noun","a military action in which besieged troops burst forth from their position",[35818],1]]},
@@ -187,7 +186,7 @@
 "spatter":{"w":[["spatter","verb","dash a liquid upon or against",[21856,5166],1],["spatter","verb","rain gently",[31093,21856,25643,25644],1]],"g":[31092],"t":[38518]},
 "spatula":{"w":[["spatula","noun","kitchen utensil for turning and lifting",[36963],0]]},
 "spawn":{"w":[["spawn","noun","the mass of eggs deposited by fish or amphibians or molluscs",[38399],1],["spawn","verb","lay spawn",[5557],1]]},
-"speak":{"w":[["speak","verb","to communicate with one's voice using words",[4050],0]],"g":[6989,3918,35338,5664,40632,3993,5235,5860,34043,24879,5678,40545,5680,5625,4298,5168],"t":[28557,6179,22081,38237,21665,23318,39110,39112,5599,3696,4053,35342,35343,24374,22474,4257,2565,6274,6276,23238]},
+"speak":{"w":[["speak","verb","to communicate with one's voice using words",[4050],0]],"g":[6989,3918,35338,5664,40632,3993,5235,5860,24879,5678,40545,5680,5625,4298,5168],"t":[28557,6179,22081,38237,21665,23318,39110,39112,5599,3696,4053,35342,35343,24374,22474,4257,2565,6274,6276,23238]},
 "speak of the devil":{"g":[27959]},
 "speak up":{"g":[38237,23238]},
 "speaker":{"w":[["speaker","noun","loudspeaker",[28964],0],["speaker","noun","linguistics: producer of a given utterance",[30534],0]],"g":[29414,28979,29125,890],"t":[30536,30535]},
@@ -434,4 +433,6 @@
 "sponger":{"w":[["sponger","noun","a follower who hangs around a host (without benefit to the host) in hope of gain or advantage",[3671,19560,28064,27508],1]]},
 "spongiform":{"t":[30581,30582]},
 "spongioblastoma":{"w":[["spongioblastoma","noun","a fast-growing malignant brain tumor composed of spongioblasts",[21365],1]]},
-"spongy":{"w":[["spongy","adj","easily squashed",[20264],1],["spongy","adj","like a sponge in being able to absorb liquids and yield it back when compressed",[20264],1]]}}
+"spongy":{"w":[["spongy","adj","easily squashed",[20264],1],["spongy","adj","like a sponge in being able to absorb liquids and yield it back when compressed",[20264],1]]},
+"sponsor":{"w":[["sponsor","noun","person or organization that pays all or part of the cost of an event, publication, etc.",[29721],0],["sponsor","verb","to be a sponsor for",[23252],0]],"g":[22297,29266]},
+"sponsorship":{"w":[["sponsorship","noun","state or practice",[37543],0]],"g":[29722]}}

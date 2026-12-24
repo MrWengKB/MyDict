@@ -1,12 +1,4 @@
-{"tenting":{"w":[["tenting","noun","the act of encamping and living in tents in a camp",[["camping",""],31349],1]]},
-"tenuity":{"w":[["tenuity","noun","the quality of lacking intensity or substance",[15923],1]]},
-"tenure":{"w":[["tenure","noun","",[["tempoh jawatan",""]],2]]},
-"teochew":{"w":[["Teochew","name","one of the divisions of the Chinese language",[2740],0]]},
-"tepic":{"w":[["Tepic","noun","a city in west central Mexico",[["Tepic",""]],1]]},
-"tepid":{"w":[["tepid","adj","lukewarm",[36892],0]]},
-"tera":{"w":[["tera-","prefix","SI prefix",[38703],0]]},
-"terabyte":{"w":[["terabyte","noun","1,000,000,000,000 bytes",[38709],0]]},
-"terap":{"g":[38747]},
+{"terap":{"g":[38747]},
 "terbium":{"w":[["terbium","noun","chemical element",[38827],0]]},
 "tercet":{"w":[["tercet","noun","the cardinal number that is the sum of one and one and one",[39700],1]]},
 "terengganu":{"w":[["Terengganu","name","state in Malaysia",[38912],0]],"g":[7968,7451,28187],"t":[18064,15927,38913,16598]},
@@ -476,4 +468,8 @@
 "tibia":{"w":[["tibia","noun","the inner and thicker of the two bones of the human leg between the knee and ankle",[40331],1]]},
 "tibia vara":{"w":[["tibia vara","noun","a leg bowed outward at the knee (or below the knee)",[4975],1]]},
 "tibur":{"w":[["Tibur","noun","a town twenty miles to the east of Rome (Tibur is the ancient name)",[["Tibur",""],["Tivoli",""]],1]]},
-"ticino":{"w":[["Ticino","noun","an Italian-speaking region of southern Switzerland",[["Tessin",""],["Ticino",""]],1]]}}
+"ticino":{"w":[["Ticino","noun","an Italian-speaking region of southern Switzerland",[["Tessin",""],["Ticino",""]],1]]},
+"tick":{"w":[["tick","noun","arachnid",[35540],0],["tick","noun","checkmark",[7021],0],["tick","verb","make a clicking or ticking sound",[22821,8344,4212],1],["tick","verb","make a sound like a clock or a timer",[4212],1],["tick","verb","put a check mark on or near or next to",[37849],1]],"g":[4209,39727]},
+"tick off":{"w":[["tick off","verb","put a check mark on or near or next to",[37849],1]]},
+"tick over":{"w":[["tick over","verb","run disconnected or idle",[23227],1]]},
+"ticker":{"w":[["ticker","noun","the hollow muscular organ located behind the sternum and between the lungs",[13384],1],["ticker","noun","a small portable timepiece",[13291],1]]}}

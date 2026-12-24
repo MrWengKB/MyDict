@@ -1,9 +1,4 @@
-{"stutter":{"w":[["stutter","verb","speak haltingly",[10366,38924,38932,4307],1]],"g":[38923]},
-"stutterer":{"w":[["stutterer","noun","someone who speaks with involuntary pauses and repetitions",[27431],1]]},
-"stuttering":{"g":[15345]},
-"stuttgart":{"w":[["Stuttgart","noun","a city in southwestern Germany famous for innovative architecture",[["Stuttgart",""]],1]]},
-"sty":{"w":[["sty","noun","an infection of the sebaceous gland of the eyelid",[17118],1]]},
-"stye":{"w":[["stye","noun","an infection of the sebaceous gland of the eyelid",[17118],1]]},
+{"stye":{"w":[["stye","noun","an infection of the sebaceous gland of the eyelid",[17118],1]]},
 "style":{"w":[["style","noun","manner of expression in writing or speech",[36783],0],["style","noun","manner of creating, doing, or presenting something, especially a work of architecture or art",[10591,36783],0]],"g":[7100,32358,18890,27283,19274,23349,18572],"t":[39066,1490,19276,10592,23702,33293,17619,8139,14262]},
 "stylemark":{"w":[["stylemark","noun","a distinctive characteristic or attribute",[7525],1]]},
 "stylish":{"w":[["stylish","adj","having elegance or taste or refinement in manners or dress",[4331],1],["stylish","adj","being or in accordance with current social fashions",[32313],1]],"g":[4252,33320,33147]},
@@ -479,7 +474,7 @@
 "surfer":{"w":[["surfer","noun","person who surfs the Internet",[28576],0]]},
 "surfing":{"w":[["surfing","noun","sport",[21178,19864],0]]},
 "surfriding":{"w":[["surfriding","noun","the sport of riding a surfboard toward the shore on the crest of a wave",[35139,19864],1]]},
-"surge":{"w":[["surge","verb","rise and move, as in waves or billows",[4413,4746],1],["surge","verb","rise rapidly",[21121,26602,23340,21140,24660],1],["surge","verb","rise or move forward",[23032],1]],"g":[6479,4349,10739,23750],"t":[8290,19885,28639,28640,29779,32817,14553]},
+"surge":{"w":[["surge","verb","rise and move, as in waves or billows",[4413,4746],1],["surge","verb","rise rapidly",[21121,26602,23340,21140,24660],1],["surge","verb","rise or move forward",[23032],1]],"g":[6479,4349,10739,23750],"t":[19885,28639,28640,29779,32817,14553]},
 "surge protector":{"w":[["surge protector","noun","appliance designed to protect electrical devices",[28640,28639,29779],0]]},
 "surgeon":{"w":[["surgeon","noun","doctor who performs surgery",[27731,467],0]],"g":[9177],"t":[1855]},
 "surgery":{"w":[["surgery","noun","procedure involving major incisions",[28904],0],["surgery","noun","medical specialty",[28904],0]],"g":[37220],"t":[3440,28905]},
@@ -502,4 +497,7 @@
 "surpassed":{"t":[39184]},
 "surpassing":{"w":[["surpassing","adj","far beyond what is usual in magnitude or degree",[13039,19791],1]]},
 "surplus":{"w":[["surplus","adj","more than is needed, desired, or required",[4916,15736,4917],1],["surplus","noun","a quantity much larger than is needed",[19068,37227,15736,19069],1]],"t":[7897]},
-"surplusage":{"w":[["surplusage","noun","a quantity much larger than is needed",[19068,37227,15736,19069],1]]}}
+"surplusage":{"w":[["surplusage","noun","a quantity much larger than is needed",[19068,37227,15736,19069],1]]},
+"surprise":{"w":[["surprise","noun","something not expected",[15529],0],["surprise","noun","attributively: that is unexpected",[23407],0],["surprise","verb","cause to be surprised",[23104,21850,23408,23927],1],["surprise","verb","come upon or take unawares",[21850],1],["surprise","verb","attack by storm",[23104],1]],"t":[1738,1748,1108,32654,10876]},
+"surprised":{"w":[["surprised","adj","caused to feel surprise",[39126],0]],"g":[11437,39353]},
+"surprising":{"w":[["surprising","adj","causing surprise or wonder or amazement",[21850,23927],1]],"g":[23408]}}

@@ -1,4 +1,5 @@
-[{"k":"di mana bumi dipijak, di situ langit dijunjung","pos":["phrase"],"ms":[{"def":"Hendaklah mematuhi adat atau peraturan setempat apabila mengunjungi suatu tempat","src":"mswikt"}],"en":[{"def":"when in Rome, do as the Romans do","src":"enwikt"}],"ex":[{"ms":"Kita hendaklah membuka kasut sebelum masuk ke rumah kerana di mana bumi dipijak, di situ langit dijunjung.","src":"mswikt","s":0}]},
+[{"k":"di mana ada kemahuan, di situ ada jalan","pos":["phrase"],"ms":[{"def":"Orang yang bersungguh-sungguh akan mendapat caranya.","src":"manual"}],"en":[{"def":"where there is a will there is a way","src":"enwikt"}],"syn":["ada padi semua kerja jadi, ada beras semua kerja deras"]},
+{"k":"di mana bumi dipijak, di situ langit dijunjung","pos":["phrase"],"ms":[{"def":"Hendaklah mematuhi adat atau peraturan setempat apabila mengunjungi suatu tempat","src":"mswikt"}],"en":[{"def":"when in Rome, do as the Romans do","src":"enwikt"}],"ex":[{"ms":"Kita hendaklah membuka kasut sebelum masuk ke rumah kerana di mana bumi dipijak, di situ langit dijunjung.","src":"mswikt","s":0}]},
 {"k":"di mana jua","pos":["conj"],"ms":[{"def":"Di segala tempat.","src":"manual"}],"en":[{"def":"wherever","note":"in any place, anywhere","src":"enwikt"}]},
 {"k":"di manakah","pos":["adv"],"ms":[{"def":"Di mana; adverba penyoal bagi persoalan kedudukan.","src":"mswikt"}]},
 {"k":"di mana-mana","pos":["conj","adv"],"ms":[{"def":"Di merata tempat.","src":"manual","pos":"adv"}],"en":[{"def":"wherever","note":"in all places, everywhere","src":"enwikt","pos":"conj"}]},
@@ -315,6 +316,4 @@
 {"k":"ditegah","pos":["verb"],"root":"tegah","ms":[{"def":"Dilarang.","src":"manual"}],"en":[{"def":"to be forbidden","src":"enwikt"}]},
 {"k":"ditegur","pos":["verb"],"ipa":"[di.tə.ɡo(r)]","root":"tegur","ms":[{"def":"Disapa atau dinasihati.","src":"manual"}],"en":[{"def":"third-person passive of tegur","of":"tegur","src":"enwikt"}]},
 {"k":"ditekap","pos":["verb"],"root":"tekap","ms":[{"def":"Ditutup dengan tangan.","src":"manual"},{"def":"Disalin melalui kertas nipis.","src":"manual"}],"en":[{"def":"to be covered; to be traced","src":"enwikt"}]},
-{"k":"ditelan","pos":["verb"],"root":"telan","ms":[{"def":"Pasif diri ketiga bagi telan","of":"telan","src":"mswikt"}]},
-{"k":"ditelan mati emak, diluah mati bapak","pos":["phrase"],"ms":[{"def":"Berada dalam keadaan serba salah.","src":"manual"}],"en":[{"def":"between a rock and a hard place, to have the wolf by the ear","tag":["idiomatic"],"src":"enwikt"}]},
-{"k":"ditelan zaman","pos":["verb"],"ms":[{"def":"Menjadi usang atau tidak penting dalam masa kini.","tag":["kiasan"],"src":"mswikt"}]}]
+{"k":"ditelan","pos":["verb"],"root":"telan","ms":[{"def":"Pasif diri ketiga bagi telan","of":"telan","src":"mswikt"}]}]

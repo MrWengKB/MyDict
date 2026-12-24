@@ -1,7 +1,4 @@
-{"surprise":{"w":[["surprise","noun","something not expected",[15529],0],["surprise","noun","attributively: that is unexpected",[23407],0],["surprise","verb","cause to be surprised",[23104,21850,23408,23927],1],["surprise","verb","come upon or take unawares",[21850],1],["surprise","verb","attack by storm",[23104],1]],"t":[1738,1748,1108,32654,10876]},
-"surprised":{"w":[["surprised","adj","caused to feel surprise",[39126],0]],"g":[11437,39353]},
-"surprising":{"w":[["surprising","adj","causing surprise or wonder or amazement",[21850,23927],1]],"g":[23408]},
-"surrealism":{"w":[["surrealism","noun","a 20th century movement of artists and writers (developing out of dadaism) who used fantastic images and …",[37219],1]]},
+{"surrealism":{"w":[["surrealism","noun","a 20th century movement of artists and writers (developing out of dadaism) who used fantastic images and …",[37219],1]]},
 "surrealist":{"g":[37218]},
 "surrender":{"w":[["surrender","noun","acceptance of despair",[16673],1],["surrender","noun","the act of surrendering (usually under agreed conditions)",[14531],1],["surrender","verb","give up or agree to forgo to the power or possession of another",[5548,25177,25180,4975,25179],1],["surrender","verb","relinquish possession or control over",[25177,25180],1]],"g":[35795,25176,32844,30735,37611,1463,16233],"t":[5380,30736]},
 "surrenderer":{"w":[["surrenderer","noun","a person who yields or surrenders",[25176],1]]},
@@ -444,4 +441,7 @@
 "take note":{"w":[["take note","verb","observe with care or pay close attention to",[21861,21366,24049],1]],"g":[23185]},
 "take off":{"w":[["take off","verb","leave",[22641,22357,22640,4938,22639],1],["take off","verb","take away or remove",[22641,22357,22639],1],["take off","verb","depart from the ground",[22641,22357],1]],"g":[21150]},
 "take on":{"w":[["take on","verb","take on titles, offices, duties, responsibilities",[24176],1],["take on","verb","accept as a challenge",[24539],1],["take on","verb","admit into a group or community",[39026],1]]},
-"take out":{"w":[["take out","verb","cause to leave",[23452],1]],"g":[20082]}}
+"take out":{"w":[["take out","verb","cause to leave",[23452],1]],"g":[20082]},
+"take over":{"w":[["take over","verb","seize and take control without authority and possibly with force",[22512,22541],1],["take over","verb","take on titles, offices, duties, responsibilities",[22512,24176],1],["take over","verb","free someone temporarily from his or her obligations",[20858,21501,22512],1],["take over","verb","take on as one's own the expenses or debts of another person",[39026],1]],"g":[1090]},
+"take part":{"w":[["take part","verb","participate or join",[25209],0]],"g":[12568,23179,20505]},
+"take place":{"w":[["take place","verb","come to pass",[39045,4876,4886,23200],1]],"g":[24522]}}

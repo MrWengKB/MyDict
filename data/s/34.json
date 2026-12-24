@@ -1,4 +1,6 @@
-[{"k":"ditelefon","pos":["verb"],"root":"telefon","ms":[{"def":"Dihubungi melalui telefon.","src":"manual"}],"en":[{"def":"third-person passive of menelefon","of":"menelefon","src":"enwikt"}]},
+[{"k":"ditelan mati emak, diluah mati bapak","pos":["phrase"],"ms":[{"def":"Berada dalam keadaan serba salah.","src":"manual"}],"en":[{"def":"between a rock and a hard place, to have the wolf by the ear","tag":["idiomatic"],"src":"enwikt"}]},
+{"k":"ditelan zaman","pos":["verb"],"ms":[{"def":"Menjadi usang atau tidak penting dalam masa kini.","tag":["kiasan"],"src":"mswikt"}]},
+{"k":"ditelefon","pos":["verb"],"root":"telefon","ms":[{"def":"Dihubungi melalui telefon.","src":"manual"}],"en":[{"def":"third-person passive of menelefon","of":"menelefon","src":"enwikt"}]},
 {"k":"diteliti","pos":["verb"],"root":"teliti","ms":[{"def":"Diperiksa dengan cermat.","src":"manual"}],"en":[{"def":"to be examined; to be scrutinized","src":"enwikt"}]},
 {"k":"ditempah","pos":["verb"],"root":"tempah","ms":[{"def":"Dipesan lebih awal.","src":"manual"}],"en":[{"def":"to be booked; to be ordered","src":"enwikt"}]},
 {"k":"ditempah khas","pos":["adj"],"ms":[{"def":"Dibuat mengikut permintaan.","src":"manual"}],"en":[{"def":"custom","note":"custom-made","src":"enwikt"},{"def":"tailored","note":"adjusted by a tailor, fitted","src":"enwikt"},{"def":"custom-made","src":"enwikt"}]},
@@ -272,6 +274,4 @@
 {"k":"dulu kala","ms":[{"def":"Zaman yang sudah lama berlalu.","src":"manual"}],"en":[{"def":"times of old; ancient times; long ago","src":"enwikt"}],"pos":["noun"]},
 {"k":"dulu lagi","ms":[{"def":"Sejak lama.","src":"manual"}],"en":[{"def":"way back then; long ago; even earlier","src":"enwikt"}],"pos":["adv"]},
 {"k":"dulu parang","ms":[{"def":"Sudah merosot nilai atau kedudukannya.","src":"manual"}],"en":[{"def":"degraded in quality, status, or usefulness compared to the past","src":"enwikt"}],"pos":["phrase"]},
-{"k":"dulu sorak","ms":[{"def":"Bersorak sebelum menang.","src":"manual"}],"en":[{"def":"celebrating or boasting prematurely before anything happens","src":"enwikt"}],"pos":["phrase"]},
-{"k":"duma","pos":["noun"],"ms":[{"def":"Badan perundangan Rusia.","src":"manual"}],"en":[{"def":"duma","note":"lower house of Russian national parliament","src":"enwikt"}]},
-{"k":"dumoh","pos":["noun"],"ms":[{"def":"Rumah","tag":["Terengganu"],"src":"mswikt"}],"ex":[{"ms":"Ade orang dok kat rumoh?","src":"mswikt","s":0}]}]
+{"k":"dulu sorak","ms":[{"def":"Bersorak sebelum menang.","src":"manual"}],"en":[{"def":"celebrating or boasting prematurely before anything happens","src":"enwikt"}],"pos":["phrase"]}]

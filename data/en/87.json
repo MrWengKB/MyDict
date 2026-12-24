@@ -1,7 +1,4 @@
-{"trade":{"w":[["trade","noun","buying and selling",[31103],0],["trade","verb","engage in the trade of",[24452,5059,31103,4122],1],["trade","verb","turn in as payment or part payment for a purchase",[31103,4122],1],["trade","verb","be traded at a certain price or under certain conditions",[31103,4122],1],["trade","verb","exchange or give (something) in exchange for",[40297,23157],1]],"g":[7786,26933,3927,4607],"t":[17712,16718,31104,33019,2701,3933,12626,31636,31643,41436,22034,22117,35523,22698,1894,26866,3123,31644]},
-"trade balance":{"w":[["trade balance","noun","",[["imbangan dagangan",""]],2]]},
-"trade embargo":{"w":[["trade embargo","noun","a government order imposing a trade barrier",[9645],1]]},
-"trade gap":{"w":[["trade gap","noun","",[["defisit perdagangan",""]],2]]},
+{"trade gap":{"w":[["trade gap","noun","",[["defisit perdagangan",""]],2]]},
 "trade good":{"w":[["trade good","noun","articles of commerce",[3117,17620,3123,32462],1]]},
 "trade in":{"w":[["trade in","verb","turn in as payment or part payment for a purchase",[31103],1]],"g":[22034,22117,22698]},
 "trade name":{"w":[["trade name","noun","a name given to a product or service",[13588,18532],1]]},
@@ -458,4 +455,12 @@
 "try":{"w":[["try","verb","to attempt",[7639],0],["try","noun","an attempt",[7641],0]],"g":[5710,22650,23087,21634,27899,4508,40108,22651,24535,23617],"t":[24105,25020,24310,25920,2164,22993]},
 "try on":{"w":[["try on","verb","put on a garment in order to see whether it fits and looks nice",[25020],1]]},
 "try out":{"w":[["try out","verb","put to the test, as for its quality, or give experimental use to",[14555,40634,7639],1],["try out","verb","take a sample of",[7602,33198,22606,7639],1]]},
-"trying":{"w":[["trying","adj","extremely irritating to the nerves",[25376],1]],"t":[37656]}}
+"trying":{"w":[["trying","adj","extremely irritating to the nerves",[25376],1]],"t":[37656]},
+"tryout":{"w":[["tryout","noun","trying something to find out about it",[7639,40634,31098],1],["tryout","noun","a test of the suitability of a performer",[40640],1]]},
+"trypsin":{"w":[["trypsin","noun","digestive enzyme",[40141],0]]},
+"tsar":{"w":[["tsar","noun","an emperor",[7748],0]],"g":[40164],"t":[40166]},
+"tsarina":{"w":[["tsarina","noun","empress or wife of a tsar",[7749],0]],"g":[40165]},
+"tsaritsyn":{"w":[["Tsaritsyn","noun","a city in the European part of Russia on the Volga",[["Stalingrad",""],["Tsaritsyn",""],["Volgograd",""]],1]]},
+"tsetse":{"w":[["tsetse","noun","fly of the genus Glossina",[18659],0]]},
+"tsetse fly":{"w":[["tsetse fly","noun","bloodsucking African fly",[18659],1]]},
+"tsine":{"w":[["tsine","noun","wild ox of the Malay Archipelago",[38437,3063,3735],1]]}}
