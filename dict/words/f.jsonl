@@ -57,7 +57,7 @@
 {"id":"ms_fakultatif","k":"fakultatif","pos":["adj"],"en":[{"def":"optional, facultative","src":"manual"}],"pri":1}
 {"id":"ms_fakulti","k":"fakulti","pos":["noun"],"ms":[{"def":"Bahagian dalam universiti.","src":"manual"}],"en":[{"def":"faculty","src":"enwikt"}],"pri":9}
 {"id":"ms_falafel","k":"falafel","pos":["noun"],"ms":[{"def":"Bebola kacang kuda yang digoreng.","src":"manual"}],"en":[{"def":"falafel","note":"Middle Eastern food","src":"enwikt"}],"pri":8}
-{"id":"ms_falak","k":"falak","pos":["noun"],"en":[{"def":"celestial sphere","src":"enwikt"},{"def":"ellipsis of ilmu falak","src":"enwikt"},{"def":"universe; sky; heaven","src":"enwikt"}],"syn":["alam semesta","langit"],"pri":6}
+{"id":"ms_falak","k":"falak","pos":["noun"],"ms":[{"def":"Langit atau cakerawala.","src":"manual"}],"en":[{"def":"celestial sphere","src":"enwikt"},{"def":"ellipsis of ilmu falak","src":"enwikt"},{"def":"universe; sky; heaven","src":"enwikt"}],"syn":["alam semesta","langit"],"pri":6}
 {"id":"ms_Falange","k":"Falange","pos":["noun"],"en":[{"def":"Falange","src":"manual"}],"pri":0}
 {"id":"ms_falanks","k":"falanks","pos":["noun"],"ms":[{"def":"Tulang jari.","src":"manual"}],"en":[{"def":"phalanx","note":"finger or toe bone","src":"enwikt"}],"pri":8}
 {"id":"ms_falanks_distal","k":"falanks distal","pos":["noun"],"ms":[{"def":"Tulang di hujung jari.","src":"manual"}],"en":[{"def":"distal phalange","note":"bone","src":"enwikt"}],"pri":8}
@@ -83,7 +83,7 @@
 {"id":"ms_faringitis","k":"faringitis","pos":["noun"],"ipa":"[fɛ.rin.d͡ʒai̯.tes]","ms":[{"def":"Radang tekak.","src":"manual"}],"en":[{"def":"pharyngitis","tag":["pathology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_farinks","k":"farinks","pos":["noun"],"ipa":"[fɛ.reŋks]","ms":[{"def":"Bahagian tekak di belakang mulut dan hidung.","src":"manual"}],"en":[{"def":"pharynx","tag":["anatomy","zootomy"],"src":"enwikt"}],"pri":8}
 {"id":"ms_Farisi","k":"Farisi","pos":["noun"],"en":[{"def":"Pharisee","note":"member of an ancient Jewish political party, social movement, etc","src":"enwikt"}],"pri":5}
-{"id":"ms_farisi","k":"farisi","pos":["noun"],"alt":["Farisi"],"en":[{"def":"Pharisee","src":"enwikt"}],"pri":6}
+{"id":"ms_farisi","k":"farisi","pos":["noun"],"alt":["Farisi"],"ms":[{"def":"Ahli golongan agama Yahudi zaman dahulu.","src":"manual"}],"en":[{"def":"Pharisee","src":"enwikt"}],"pri":6}
 {"id":"ms_farmakodinamik","k":"farmakodinamik","pos":["noun"],"root":"dinamik","ms":[{"def":"Cabang farmakologi berkenaan kesan sesuatu ubat terhadap sistem-sistem dalam badan.","src":"mswikt"}],"pri":6}
 {"id":"ms_farmakokinetik","k":"farmakokinetik","pos":["noun"],"root":"kinetik","ms":[{"def":"Cabang farmakologi berkenaan kadar sesuatu ubat diperoleh, diproses dan dikumuhkan oleh badan.","src":"mswikt"},{"def":"Perihal atau kadar ubat diproses dalam badan.","src":"mswikt"}],"pri":6}
 {"id":"ms_farmakologi","k":"farmakologi","pos":["noun"],"ipa":"[fa(r).ma.ko.lo.d͡ʒi]","ms":[{"def":"Ilmu tentang ubat dan kesannya.","src":"manual"}],"en":[{"def":"pharmacology","src":"enwikt"}],"pri":18}
@@ -98,7 +98,7 @@
 {"id":"ms_fasa_gerak","k":"fasa gerak","pos":["noun"],"ms":[{"def":"Bahan yang mengalir dalam kromatografi.","src":"manual"}],"en":[{"def":"mobile phase","note":"fluid that flows through a chromatograhy system","src":"enwikt"}],"pri":8}
 {"id":"ms_fasal","k":"fasal","pos":["noun","prep","conj"],"ipa":"/fasal/","alt":["pasal"],"ms":[{"def":"Satu bahagian dalam undang-undang, perjanjian atau buku.","src":"manual","pos":"noun"}],"en":[{"def":"article: a section of a legal document, bylaws, etc. or, in the plural, the entire document seen as a collection of these","tag":["law"],"src":"enwikt","pos":"noun"},{"def":"case, matter","src":"enwikt","pos":"noun"},{"def":"cause, reason","src":"enwikt","pos":"noun"},{"def":"about","src":"enwikt","pos":"prep"},{"def":"because","src":"enwikt","pos":"conj"}],"syn":["artikel","hal","perkara","sebab","lantaran","berkenaan","mengenai","tentang","kerana"],"ex":[{"ms":"Video ini fasal apa?","en":"What is this video about?","src":"enwikt"},{"ms":"Aku suka masakan Kelantan fasal masakan Kelantan manis.","en":"I like Kelantanese cuisine because it's sweet.","src":"enwikt"}],"pri":29}
 {"id":"ms_faset","k":"faset","pos":["noun"],"en":[{"def":"aspect, facet","src":"wn"}],"syn":["segi"],"pri":1}
-{"id":"ms_fasi","k":"fasi","pos":["noun"],"ipa":"[fɛ.si]","en":[{"def":"alternative form of fasilitator","tag":["colloquial"],"src":"enwikt","of":"fasilitator"}],"pri":6}
+{"id":"ms_fasi","k":"fasi","pos":["noun"],"ipa":"[fɛ.si]","ms":[{"def":"Bentuk ringkas bagi \"fasilitator\".","src":"manual"}],"en":[{"def":"alternative form of fasilitator","tag":["colloquial"],"src":"enwikt","of":"fasilitator"}],"pri":6}
 {"id":"ms_fasih","k":"fasih","pos":["adj"],"ipa":"[fa.seh]","forms":["kefasihan","fasihkan","difasihkan","memfasihkan"],"comp":["berlidah fasih","fasih lidah"],"ms":[{"def":"Mudah dan elok berkata-kata atau kemahiran berbahasa, yakni tanpa tersekat-sekat.","src":"mswikt"}],"en":[{"def":"fluent","src":"enwikt"},{"def":"eloquent","src":"enwikt"}],"syn":["petah"],"pri":37}
 {"id":"ms_fasihkan","k":"fasihkan","pos":["verb"],"ipa":"[fa.seh.kan]","root":"fasih","ms":[{"def":"Jadikan fasih.","src":"manual"}],"en":[{"def":"to make fluent","tag":["transitive"],"src":"enwikt"},{"def":"to make eloquent","tag":["transitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_fasih_lidah","k":"fasih lidah","pos":["adj"],"ipa":"[fa.seh li.dah]","ms":[{"def":"Pandai bertutur.","src":"manual"}],"en":[{"def":"eloquent","src":"enwikt"}],"pri":6}
@@ -106,13 +106,13 @@
 {"id":"ms_fasiliti","k":"fasiliti","pos":["noun"],"ms":[{"def":"Kemudahan.","src":"manual"}],"en":[{"def":"facility","src":"enwikt"}],"syn":["kemudahan","kebolehan"],"pri":6}
 {"id":"ms_fasis","k":"fasis","pos":["noun"],"ipa":"[fɛ.ʃis]","ms":[{"def":"Penyokong fasisme.","src":"manual"}],"en":[{"def":"a fascist","src":"enwikt"}],"pri":8}
 {"id":"ms_fasisme","k":"fasisme","pos":["noun"],"ipa":"[fɛ.ʃis.ma]","ms":[{"def":"Fahaman nasionalis melampau yang bersifat diktator.","src":"manual"}],"en":[{"def":"Fascism","src":"enwikt"}],"pri":8}
-{"id":"ms_fatah","k":"fatah","pos":["noun"],"ipa":"/fatah/","en":[{"def":"conquest","src":"enwikt"},{"def":"opening","src":"enwikt"}],"syn":["penaklukan"],"pri":6}
+{"id":"ms_fatah","k":"fatah","pos":["noun"],"ipa":"/fatah/","ms":[{"def":"Pembukaan atau penaklukan.","src":"manual"}],"en":[{"def":"conquest","src":"enwikt"},{"def":"opening","src":"enwikt"}],"syn":["penaklukan"],"pri":6}
 {"id":"ms_fatal","k":"fatal","pos":["adj"],"en":[{"def":"fatal","src":"wn"}],"syn":["membawa maut","parah"],"pri":1}
 {"id":"ms_fatalis","k":"fatalis","pos":["noun"],"en":[{"def":"fatalist, predestinarian, determinist","src":"wn"}],"pri":1}
 {"id":"ms_fatalisme","k":"fatalisme","pos":["noun"],"en":[{"def":"fatalism","src":"wn"}],"pri":1}
 {"id":"ms_fatamorgana","k":"fatamorgana","pos":["noun"],"ms":[{"def":"Bayangan yang kelihatan kerana pembiasan cahaya.","src":"manual"}],"en":[{"def":"mirage","note":"optical phenomenon","src":"enwikt"}],"pri":8}
 {"id":"ms_fathah","k":"fathah","pos":["noun"],"ms":[{"def":"Tanda bunyi \"a\" dalam tulisan Arab.","src":"manual"}],"en":[{"def":"fatha","src":"enwikt"}],"pri":8}
-{"id":"ms_Fatimah","k":"Fatimah","pos":["name"],"en":[{"def":"a daughter of the prophet Muhammad, the wife of Ali","tag":["Islam"],"src":"enwikt"},{"def":"a female given name","src":"enwikt"}],"pri":6}
+{"id":"ms_Fatimah","k":"Fatimah","pos":["name"],"ms":[{"def":"Puteri Nabi Muhammad dan isteri Ali.","src":"manual"},{"def":"Nama perempuan.","src":"manual"}],"en":[{"def":"a daughter of the prophet Muhammad, the wife of Ali","tag":["Islam"],"src":"enwikt"},{"def":"a female given name","src":"enwikt"}],"pri":6}
 {"id":"ms_fatom","k":"fatom","pos":["noun"],"en":[{"def":"fathom, fthm","src":"wn"}],"syn":["depa"],"pri":1}
 {"id":"ms_fatometer","k":"fatometer","pos":["noun"],"ms":[{"def":"Alat mengukur kedalaman laut.","src":"manual"}],"en":[{"def":"fathometer","note":"depth finder","src":"enwikt"}],"pri":8}
 {"id":"ms_fatwa","k":"fatwa","pos":["noun"],"ipa":"/ˈfat.wa/","ms":[{"def":"Keputusan hukum agama oleh mufti.","src":"manual"}],"en":[{"def":"fatwa (legal opinion issued by a mufti)","tag":["Islam"],"src":"enwikt"}],"pri":14}
@@ -124,7 +124,7 @@
 {"id":"ms_Februari","k":"Februari","pos":["name"],"ipa":"[fɛbruari]","alt":["Feb"],"ms":[{"def":"Bulan kedua dalam tahun Masihi yang biasanya mengandungi 28 hari dan 29 hari pada tahun lompat, antara Januari dan Mac.","src":"mswikt"}],"en":[{"def":"February (second month of the Gregorian calendar)","src":"enwikt"}],"pri":25}
 {"id":"ms_federal","k":"federal","pos":["adj"],"en":[{"def":"federal","src":"wn"}],"pri":1}
 {"id":"ms_federasi","k":"federasi","pos":["noun"],"ms":[{"def":"Gabungan negeri atau persatuan.","src":"manual"}],"en":[{"def":"federation; federacy","tag":["government","politics"],"src":"enwikt"}],"syn":["persekutuan","federesyen"],"pri":9}
-{"id":"ms_federesen","k":"federesen","pos":["noun"],"en":[{"def":"alternative form of federesyen (federation)","tag":["Malaysia"],"src":"enwikt","of":"federesyen"}],"pri":6}
+{"id":"ms_federesen","k":"federesen","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"federesyen\".","src":"manual"}],"en":[{"def":"alternative form of federesyen (federation)","tag":["Malaysia"],"src":"enwikt","of":"federesyen"}],"pri":6}
 {"id":"ms_federesyen","k":"federesyen","pos":["noun"],"en":[{"def":"federation","tag":["Malaysia","obsolete"],"src":"enwikt"}],"syn":["persekutuan","federasi"],"pri":2}
 {"id":"ms_feedback","k":"feedback","pos":["noun"],"ms":[{"def":"Maklum balas","src":"mswikt"}],"pri":6}
 {"id":"ms_feldspar","k":"feldspar","pos":["noun"],"en":[{"def":"feldspar, felspar","src":"wn"}],"pri":1}
@@ -221,7 +221,7 @@
 {"id":"ms_fito-","k":"fito-","pos":["prefix"],"ms":[{"def":"Berkait dengan tumbuhan.","src":"mswikt"}],"pri":6}
 {"id":"ms_fitohormon","k":"fitohormon","pos":["noun"],"root":"hormon","ms":[{"def":"Hormon yang wujud dalam tumbuhan dan membantu dalam proses kehidupan diri tumbuhan; hormon tumbuhan.","tag":["biokimia"],"src":"mswikt"}],"pri":6}
 {"id":"ms_fitokimia","k":"fitokimia","pos":["noun"],"root":"kimia","ms":[{"def":"Bidang berkenaan sebatian kimia dan sistem kimia dalam tumbuhan.","tag":["botani","kimia"],"src":"mswikt"}],"en":[{"def":"phytochemistry","note":"Bidang berkenaan sebatian kimia tumbuhan","src":"mswikt"}],"pri":7}
-{"id":"ms_fitoterapi","k":"fitoterapi","pos":["noun"],"en":[{"def":"phytotherapy: The use of plant extracts for medical purposes","src":"enwikt"}],"pri":6}
+{"id":"ms_fitoterapi","k":"fitoterapi","pos":["noun"],"ms":[{"def":"Rawatan dengan bahan daripada tumbuhan.","src":"manual"}],"en":[{"def":"phytotherapy: The use of plant extracts for medical purposes","src":"enwikt"}],"pri":6}
 {"id":"ms_fitri","k":"fitri","pos":["adj"],"en":[{"def":"natural, pure","src":"manual"}],"pri":1}
 {"id":"ms_fius","k":"fius","pos":["noun"],"ms":[{"def":"Alat yang memutuskan litar apabila arus berlebihan.","src":"manual"}],"en":[{"def":"fuse, a device to prevent overloading of a circuit","tag":["electrical engineering"],"src":"enwikt"}],"pri":11}
 {"id":"ms_fiuslaj","k":"fiuslaj","pos":["noun"],"ms":[{"def":"Badan kapal terbang.","src":"manual"}],"en":[{"def":"fuselage","note":"main body of aerospace vehicle","src":"enwikt"}],"pri":8}
@@ -250,7 +250,7 @@
 {"id":"ms_foder","k":"foder","pos":["noun"],"ms":[{"def":"Makanan ternakan.","src":"manual"}],"en":[{"def":"fodder","note":"food for animals","src":"enwikt"}],"pri":8}
 {"id":"ms_fokus","k":"fokus","pos":["noun","verb"],"ms":[{"def":"Peralihan fikiran ke sesuatu; perhatian, tumpuan.","src":"mswikt","pos":"noun"},{"def":"Memberi fokus; memberi perhatian.","src":"mswikt","pos":"verb"}],"en":[{"def":"focus","src":"manual","pos":"noun"},{"def":"to focus","src":"manual","pos":"verb"}],"syn":["memfokuskan","berfokus"],"pri":18}
 {"id":"ms_fomen","k":"fomen","pos":["noun"],"en":[{"def":"foreman","src":"manual"}],"pri":1}
-{"id":"ms_-fon","k":"-fon","pos":["suffix"],"ipa":"[-fon]","en":[{"def":"-phone","tag":["non-productive"],"src":"enwikt"}],"ex":[{"ms":"telefon","en":"telephone","src":"enwikt"},{"ms":"xilofon","en":"xylophone","src":"enwikt"},{"ms":"alofon","en":"allophone","src":"enwikt"}],"pri":6}
+{"id":"ms_-fon","k":"-fon","pos":["suffix"],"ipa":"[-fon]","ms":[{"def":"Akhiran yang berkaitan dengan bunyi atau suara.","src":"manual"}],"en":[{"def":"-phone","tag":["non-productive"],"src":"enwikt"}],"ex":[{"ms":"telefon","en":"telephone","src":"enwikt"},{"ms":"xilofon","en":"xylophone","src":"enwikt"},{"ms":"alofon","en":"allophone","src":"enwikt"}],"pri":6}
 {"id":"ms_fon","k":"fon","pos":["noun"],"comp":["fon kepala","fon telinga"],"ms":[{"def":"Bentuk atau gaya tulisan huruf atau aksara yang boleh digunakan ketika menaip.","tag":["tipografi"],"src":"mswikt"}],"en":[{"def":"phone, telephone","src":"enwikt"},{"def":"font","tag":["computer","typography"],"src":"enwikt"},{"def":"phone","tag":["linguistics"],"src":"enwikt"}],"ex":[{"ms":"Fon ini siapa punya?","en":"Whose phone is this?","src":"enwikt"},{"ms":"fon serif","en":"serif font","src":"enwikt"}],"pri":45}
 {"id":"ms_fondu","k":"fondu","pos":["noun"],"ms":[{"def":"Hidangan keju cair untuk mencicah roti.","src":"manual"}],"en":[{"def":"fondue","note":"dish","src":"enwikt"}],"pri":8}
 {"id":"ms_fonem","k":"fonem","pos":["noun"],"ms":[{"def":"Unit bunyi terkecil yang membezakan makna.","src":"manual"}],"en":[{"def":"phoneme","note":"indivisible unit of sound","src":"enwikt"}],"pri":20}
@@ -308,7 +308,7 @@
 {"id":"ms_fotosintesis","k":"fotosintesis","pos":["noun"],"root":"sintesis","ms":[{"def":"Suatu proses metabolisme di kebanyakan tumbuhan yang menukarkan gas karbon dioksida kepada oksigen dengan bantuan tenaga cahaya.","tag":["biologi"],"src":"mswikt"}],"en":[{"def":"photosynthesis","src":"enwikt"}],"pri":26}
 {"id":"ms_fotostat","k":"fotostat","pos":["noun"],"ms":[{"def":"Salinan dokumen dengan mesin.","src":"manual"}],"en":[{"def":"photocopy","note":"copy made using a photocopier","src":"enwikt"}],"pri":8}
 {"id":"ms_fototerapi","k":"fototerapi","pos":["noun"],"root":"terapi","ms":[{"def":"Penggunaan cahaya dalam rawatan penyakit tertentu.","tag":["perubatan"],"src":"mswikt"}],"pri":6}
-{"id":"ms_four_flat","k":"four flat","pos":["noun"],"en":[{"def":"a grade point average of 4.00","tag":["Malaysia","education"],"src":"enwikt"}],"pri":6}
+{"id":"ms_four_flat","k":"four flat","pos":["noun"],"ms":[{"def":"Purata nilai gred 4.00.","src":"manual"}],"en":[{"def":"a grade point average of 4.00","tag":["Malaysia","education"],"src":"enwikt"}],"pri":6}
 {"id":"ms_foyer","k":"foyer","pos":["noun"],"en":[{"def":"foyer, lobby","src":"manual"}],"syn":["ruang legar"],"pri":1}
 {"id":"ms_fragmen","k":"fragmen","pos":["noun"],"ms":[{"def":"Serpihan.","src":"manual"}],"en":[{"def":"fragment","note":"portion or segment of an object","src":"enwikt"}],"syn":["pecahan","serpihan","nukilan"],"pri":9}
 {"id":"ms_fragmentasi","k":"fragmentasi","pos":["noun"],"ms":[{"def":"Keadaan terpecah-pecah.","src":"manual"}],"en":[{"def":"fragmentation","src":"enwikt"}],"pri":8}
@@ -356,7 +356,7 @@
 {"id":"ms_fungus","k":"fungus","pos":["noun"],"en":[{"def":"fungus","src":"wn"}],"syn":["kulat"],"pri":1}
 {"id":"ms_Furat","k":"Furat","pos":["name"],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
 {"id":"ms_fusi","k":"fusi","pos":["noun"],"en":[{"def":"fusion","src":"manual"}],"pri":2}
-{"id":"ms_futanari","k":"futanari","pos":["noun"],"en":[{"def":"futanari (pornography genre featuring intersex characters)","src":"enwikt"},{"def":"futanari (intersex character in such works)","src":"enwikt"}],"pri":6}
+{"id":"ms_futanari","k":"futanari","pos":["noun"],"ms":[{"def":"Watak dwijantina dalam komik dewasa Jepun.","src":"manual"}],"en":[{"def":"futanari (pornography genre featuring intersex characters)","src":"enwikt"},{"def":"futanari (intersex character in such works)","src":"enwikt"}],"pri":6}
 {"id":"ms_futuh","k":"futuh","pos":["noun"],"ms":[{"def":"Pembukaan","src":"mswikt"}],"pri":6}
 {"id":"ms_futur","k":"futur","pos":["noun"],"en":[{"def":"future","src":"manual"}],"pri":1}
 {"id":"ms_futuris","k":"futuris","pos":["noun"],"en":[{"def":"futurist","src":"manual"}],"pri":1}

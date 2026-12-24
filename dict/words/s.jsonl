@@ -65,7 +65,7 @@
 {"id":"ms_sahan","k":"sahan","pos":["noun"],"ms":[{"def":"Sejenis pinggan besar.","src":"mswikt"}],"pri":6}
 {"id":"ms_sahang","k":"sahang","pos":["noun"],"ms":[{"def":"Lada, merica.","tag":["arkaik"],"src":"mswikt"}],"pri":2}
 {"id":"ms_sahap_noda","k":"sahap noda","pos":["noun"],"ms":[{"def":"Solekan untuk menutup cela pada kulit.","src":"manual"}],"en":[{"def":"concealer","note":"cosmetic","src":"enwikt"}],"pri":8}
-{"id":"ms_Sahara_Barat","k":"Sahara Barat","pos":["name"],"en":[{"def":"Western Sahara","note":"a territory in North Africa","src":"enwikt"}],"pri":6}
+{"id":"ms_Sahara_Barat","k":"Sahara Barat","pos":["name"],"ms":[{"def":"Wilayah di barat laut Afrika.","src":"manual"}],"en":[{"def":"Western Sahara","note":"a territory in North Africa","src":"enwikt"}],"pri":6}
 {"id":"ms_Sahara_Sepanyol","k":"Sahara Sepanyol","pos":["noun"],"en":[{"def":"Spanish Sahara","src":"manual"}],"pri":0}
 {"id":"ms_sahaya","k":"sahaya","pos":["verb","noun","pron"],"ipa":"[sa.ha.jə]","ms":[{"def":"Abdi, hamba.","src":"mswikt","pos":"verb"},{"def":"Saya","src":"mswikt","pos":"verb"}],"en":[{"def":"slave","src":"enwikt","pos":"noun"},{"def":"I, me, my","tag":["possibly","obsolete"],"src":"enwikt","pos":"pron"}],"syn":["abdi","hamba","aku","beta","daku","ku","saya","gua"],"pri":13}
 {"id":"ms_sahih","k":"sahih","pos":["adj"],"forms":["kesahihan","menyahihkan","penyahihan","tersahihkan"],"ms":[{"def":"Sudah ditentukan benar.","src":"mswikt"},{"def":"Keadaan hadis yang ditentukan memang wujud dan benar dari Muhammad berdasarkan keturunan tradisi lisan yang terbukti.","tag":["hadis"],"src":"mswikt"}],"en":[{"def":"authentic, valid, true, verified, confirmed","src":"enwikt"},{"def":"authentic: said of a hadith that has been preserved and transmitted accurately","tag":["Islam"],"src":"enwikt"}],"syn":["sah","benar","tulen"],"pri":14}
@@ -83,7 +83,7 @@
 {"id":"ms_saif","k":"saif","pos":["noun"],"ms":[{"def":"Pedang.","src":"mswikt"}],"syn":["pedang"],"pri":6}
 {"id":"ms_saiko-","k":"saiko-","pos":["prefix"],"en":[{"def":"obsolete form of psiko-","of":"psiko-","src":"enwikt"}],"pri":2}
 {"id":"ms_saikoloji","k":"saikoloji","pos":["noun"],"en":[{"def":"obsolete form of psikologi","of":"psikologi","src":"enwikt"}],"pri":2}
-{"id":"ms_Sailan","k":"Sailan","pos":["name","adj"],"en":[{"def":"Ceylon","src":"enwikt","pos":"name"},{"def":"Ceylonese","src":"enwikt","pos":"adj"}],"pri":6}
+{"id":"ms_Sailan","k":"Sailan","pos":["name","adj"],"ms":[{"def":"Nama lama bagi Sri Lanka.","src":"manual","pos":"name"}],"en":[{"def":"Ceylon","src":"enwikt","pos":"name"},{"def":"Ceylonese","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_sain","k":"sain","pos":["verb"],"ms":[{"def":"Tandatangani.","src":"manual"}],"en":[{"def":"to sign","note":"to make (a document) official by writing one's signature","src":"enwikt"}],"pri":8}
 {"id":"ms_saingan","k":"saingan","pos":["noun"],"ms":[{"def":"Pihak yang bersaing.","src":"manual"}],"en":[{"def":"rival","note":"competitor with the same objective","src":"enwikt"}],"syn":["pencabar"],"pri":9}
 {"id":"ms_sains","k":"sains","pos":["noun"],"ipa":"/sains/","forms":["geosains","neurosains"],"ms":[{"def":"Bidang kajian berkenaan tatacara dan hukum alam dan makluk secara am yang ditakrif secara pembuktian.","src":"mswikt"}],"en":[{"def":"science","src":"enwikt"}],"pri":50}
@@ -391,7 +391,7 @@
 {"id":"ms_santan","k":"santan","pos":["noun"],"ms":[{"def":"Suatu cecair diterbitkan daripada parutan kelapa.","src":"mswikt"}],"en":[{"def":"coconut milk","src":"enwikt"}],"pri":29}
 {"id":"ms_santap","k":"santap","pos":["verb"],"forms":["santapan","bersantap","persantapan","menyantap","disantap"],"comp":["dewan santap"],"ms":[{"def":"Makan dan minum (bermakna halus, sopan, atau khusus digunakan untuk raja, bangsawan, atau dalam konteks adat/formal).","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"to eat, to feast, to regale","tag":["chiefly","royal"],"src":"enwikt"}],"ex":[{"ms":"Mari santap dulu.","src":"mswikt","s":0}],"pri":24}
 {"id":"ms_santapan","k":"santapan","pos":["noun"],"root":"santap","ms":[{"def":"Makanan (tentang raja).","src":"manual"}],"en":[{"def":"dish","note":"specific type of food","src":"enwikt"}],"syn":["hidangan","sajian","persantapan"],"pri":9}
-{"id":"ms_Santapan_Terakhir","k":"Santapan Terakhir","pos":["name"],"en":[{"def":"Last Supper","note":"last meal Jesus ate with disciples","src":"enwikt"}],"pri":6}
+{"id":"ms_Santapan_Terakhir","k":"Santapan Terakhir","pos":["name"],"ms":[{"def":"Jamuan terakhir Nabi Isa bersama muridnya menurut Alkitab.","src":"manual"}],"en":[{"def":"Last Supper","note":"last meal Jesus ate with disciples","src":"enwikt"}],"pri":6}
 {"id":"ms_santau","k":"santau","pos":["noun","verb"],"forms":["disantau","menyantau"],"ms":[{"def":"Racun atau ilmu hitam yang membunuh perlahan-lahan.","src":"manual","pos":"noun"},{"def":"Kenakan santau kepada seseorang.","src":"manual","pos":"verb"}],"en":[{"def":"a deadly mixture of poison","src":"enwikt","pos":"noun"},{"def":"black magic","src":"enwikt","pos":"noun"},{"def":"to feed poison","src":"enwikt","pos":"verb"},{"def":"to bewitch, to hex","src":"enwikt","pos":"verb"}],"syn":["ilmu hitam","teluh"],"pri":6}
 {"id":"ms_santo","k":"santo","pos":["noun"],"ms":[{"def":"Gelaran keramat bagi wali lelaki Kristian","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"saint","note":"person proclaimed as saint","src":"enwikt"}],"syn":["santa"],"pri":15}
 {"id":"ms_santun","k":"santun","pos":["adj"],"ms":[{"def":"Halus budi bahasa.","src":"manual"}],"en":[{"def":"polite, courteous","src":"manual"}],"syn":["sopan","bersopan"],"pri":22}
@@ -478,7 +478,7 @@
 {"id":"ms_sastera","k":"sastera","pos":["noun"],"forms":["sasterawan"],"comp":["kesusasteraan"],"ms":[{"def":"Bahasa yang digunakan dalam kitab-kitab","src":"mswikt"},{"def":"Hasil seni dalam bentuk karangan bebas atau dalam bentuk puisi","src":"mswikt"}],"en":[{"def":"literature","src":"enwikt"}],"syn":["kesusasteraan","persuratan"],"pri":40}
 {"id":"ms_sastera_liberal","k":"sastera liberal","pos":["noun"],"ms":[{"def":"Bidang ilmu kemanusiaan dan pengetahuan umum.","src":"manual"}],"en":[{"def":"liberal arts","note":"academic course of instruction intended to provide general knowledge","src":"enwikt"}],"pri":8}
 {"id":"ms_sasterawan","k":"sasterawan","pos":["noun"],"root":"sastera","ms":[{"def":"Orang yang terlibat dalam bidang sastera dan menerbitkan karya sastera.","src":"mswikt"},{"def":"Orang yang cerdik secara am; cendekiawan.","src":"mswikt"}],"en":[{"def":"man of letters, literary writer","src":"manual"}],"pri":13}
-{"id":"ms_Sasya","k":"Sasya","pos":["name"],"en":[{"def":"Sasha","note":"male given name","src":"enwikt"}],"pri":6}
+{"id":"ms_Sasya","k":"Sasya","pos":["name"],"ms":[{"def":"Nama orang.","src":"manual"}],"en":[{"def":"Sasha","note":"male given name","src":"enwikt"}],"pri":6}
 {"id":"ms_sasyimi","k":"sasyimi","pos":["noun"],"ms":[{"def":"Hirisan ikan mentah Jepun.","src":"manual"}],"en":[{"def":"sashimi","note":"dish of slices of raw fish or meat","src":"enwikt"}],"pri":8}
 {"id":"ms_sat","k":"sat","pos":["adj","adv","noun"],"ipa":"/sat/","ms":[{"def":"Daun terup bernilai tertinggi.","src":"manual","pos":"noun"},{"def":"Sekejap.","src":"manual","pos":"adv"}],"en":[{"def":"the highest value card in a playing card","src":"enwikt","pos":"adj"},{"def":"measurement for rice","tag":["archaic"],"src":"enwikt","pos":"adj"},{"def":"for a second, in a moment, wait","src":"enwikt","pos":"adv"}],"pri":8}
 {"id":"ms_satah","k":"satah","pos":["noun"],"ms":[{"def":"Permukaan yang rata.","src":"manual"}],"en":[{"def":"plane, flat, level surface","src":"enwikt"}],"syn":["permukaan","rataan"],"pri":24}
@@ -547,7 +547,7 @@
 {"id":"ms_saum","k":"saum","pos":["noun"],"en":[{"def":"fasting","src":"manual"}],"pri":1}
 {"id":"ms_saumaah","k":"saumaah","pos":["noun"],"ms":[{"def":"Rumah ibadat Yahudi.","src":"manual"}],"en":[{"def":"synagogue","note":"Jewish place of worship","src":"enwikt"}],"pri":8}
 {"id":"ms_sauna","k":"sauna","pos":["noun"],"en":[{"def":"sauna","src":"manual"}],"syn":["mandi sauna"],"pri":1}
-{"id":"ms_Saur","k":"Saur","pos":["name"],"en":[{"def":"Taurus","note":"constellation","src":"enwikt"}],"pri":6}
+{"id":"ms_Saur","k":"Saur","pos":["name"],"ms":[{"def":"Buruj Taurus.","src":"manual"}],"en":[{"def":"Taurus","note":"constellation","src":"enwikt"}],"pri":6}
 {"id":"ms_saus","k":"saus","pos":["noun"],"ms":[{"def":"Sos.","src":"manual"}],"en":[{"def":"sauce","note":"liquid condiment","src":"enwikt"}],"pri":9}
 {"id":"ms_saus_tomat","k":"saus tomat","pos":["noun"],"ms":[{"def":"Sos daripada tomato.","src":"manual"}],"en":[{"def":"ketchup","note":"tomato-vinegar based sauce","src":"enwikt"}],"pri":8}
 {"id":"ms_savana","k":"savana","pos":["noun"],"en":[{"def":"savannah","src":"manual"}],"pri":1}
@@ -670,7 +670,7 @@
 {"id":"ms_SBW","k":"SBW","pos":["noun"],"ms":[{"def":"Inisialisme bagi sarang burung walit.","tag":["pertanian"],"of":"sarang burung walit","src":"mswikt"}],"pri":1}
 {"id":"ms_Scandinavia","k":"Scandinavia","pos":["noun"],"en":[{"def":"Scandinavia","src":"manual"}],"pri":0}
 {"id":"ms_Scheherazad","k":"Scheherazad","pos":["name"],"en":[{"def":"Scheherazade","note":"female given name","src":"enwikt"}],"pri":5}
-{"id":"ms_Scotland","k":"Scotland","pos":["name"],"en":[{"def":"Scotland","note":"constituent country of the United Kingdom to the north of England","src":"enwikt"}],"pri":6}
+{"id":"ms_Scotland","k":"Scotland","pos":["name"],"ms":[{"def":"Negara di utara Britain.","src":"manual"}],"en":[{"def":"Scotland","note":"constituent country of the United Kingdom to the north of England","src":"enwikt"}],"pri":6}
 {"id":"ms_scroll","k":"scroll","pos":["verb"],"ms":[{"def":"Menatal","tag":["pengkomputeran"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Sdn._Bhd.","k":"Sdn. Bhd.","pos":["noun"],"en":[{"def":"abbreviation of Sendirian Berhad (private limited company; Ltd.)","src":"enwikt"}],"pri":4}
 {"id":"ms_se","k":"se","pos":["num"],"ipa":"/sə/","forms":["se-"],"alt":["esa","ĕsă","sĕ","sĕ-","sa","sa-","să","să-"],"ms":[{"def":"Satu","src":"mswikt"}],"en":[{"def":"one","src":"enwikt"}],"syn":["satu","tunggal","eka","eka-","ahad"],"pri":30}
@@ -1109,7 +1109,7 @@
 {"id":"ms_selamat_tinggal","k":"selamat tinggal","ms":[{"def":"Ucapan kepada orang yang ditinggalkan.","src":"manual"}],"en":[{"def":"goodbye; farewell","src":"enwikt"}],"pri":8,"pos":["intj"]}
 {"id":"ms_selamba","k":"selamba","pos":["adj","noun"],"alt":["sĕlamba"],"ms":[{"def":"Berlagak seolah-olah tidak tahu, berpura-pura","src":"mswikt","pos":"adj"},{"def":"Kurang ajar; tidak malu","src":"mswikt","pos":"adj"}],"en":[{"def":"poker-faced","src":"enwikt","pos":"adj"},{"def":"pretend, being a pretense","src":"enwikt","pos":"adj"},{"def":"impolite, rude, shameless","src":"enwikt","pos":"adj"},{"def":"a lump of stool, feces","src":"enwikt","pos":"noun"},{"def":"nonchalant, indifferent, carefree","src":"enwikt","pos":"adj"}],"syn":["gedubil","berbohong","berlagak","berlakon","berpura-pura","bersandiwara","buat biasa","biadab","kurang ajar","kurang asam","muka tarpal","muka tebal","muka tembok","tidak sopan"],"pri":23}
 {"id":"ms_sela-menyela","k":"sela-menyela","pos":["verb"],"en":[{"def":"to alternate","src":"manual"}],"syn":["berseling","berselang-seli","silih berganti","bersilih ganti"],"pri":3}
-{"id":"ms_Selan","k":"Selan","pos":["name","adj"],"en":[{"def":"Ceylon","src":"enwikt","pos":"name"},{"def":"Ceylonese","src":"enwikt","pos":"adj"}],"pri":6}
+{"id":"ms_Selan","k":"Selan","pos":["name","adj"],"ms":[{"def":"Nama lama bagi Sri Lanka.","src":"manual","pos":"name"}],"en":[{"def":"Ceylon","src":"enwikt","pos":"name"},{"def":"Ceylonese","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_selan","k":"selan","pos":["noun"],"ms":[{"def":"Nilam.","src":"manual"}],"en":[{"def":"sapphire","src":"enwikt"}],"syn":["nila","nilam"],"pri":6}
 {"id":"ms_selancang","k":"selancang","pos":["noun"],"alt":["sĕlanchang"],"en":[{"def":"a type of bird; pied triller (Lalage nigra)","src":"enwikt"}],"syn":["burung kapas","rembah kening putih","sewah kapas"],"pri":6}
 {"id":"ms_selancar","k":"selancar","pos":["adj","noun"],"root":"lancar","ms":[{"def":"Papan untuk meluncur di atas ombak.","src":"manual","pos":"noun"}],"en":[{"def":"equd of lancar","of":"lancar","src":"enwikt","pos":"adj"},{"def":"a surfboard","src":"enwikt","pos":"noun"}],"syn":["papan luncur air","papan selancar"],"ex":[{"ms":"selancar Mandela","en":"as eloquent as Mandela","src":"enwikt"}],"pri":19}
@@ -1169,18 +1169,18 @@
 {"id":"ms_selatan","k":"selatan","pos":["noun","adj"],"ipa":"/səlatan/","root":"selat","ms":[{"def":"Arah mata angin yang merujuk kepada arah bawah dalam kompas; bertentangan dengan utara.","src":"mswikt","pos":"noun"}],"en":[{"def":"south (compass point)","src":"enwikt","pos":"noun"},{"def":"south (of or pertaining to the south)","src":"enwikt","pos":"adj"}],"syn":["daksina"],"pri":53}
 {"id":"ms_selatan_barat_daya","k":"selatan barat daya","pos":["noun"],"ms":[{"def":"Arah antara selatan dengan barat daya.","src":"manual"}],"en":[{"def":"south-southwest","note":"compass point","src":"enwikt"}],"pri":8}
 {"id":"ms_selatan_tenggara","k":"selatan tenggara","pos":["noun"],"ms":[{"def":"Arah antara selatan dengan tenggara.","src":"manual"}],"en":[{"def":"south-southeast","note":"compass point","src":"enwikt"}],"pri":8}
-{"id":"ms_Selat_Bering","k":"Selat Bering","pos":["name"],"en":[{"def":"Bering Strait","note":"strait between Russia and Alaska","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Bering","k":"Selat Bering","pos":["name"],"ms":[{"def":"Selat antara Alaska dengan Siberia.","src":"manual"}],"en":[{"def":"Bering Strait","note":"strait between Russia and Alaska","src":"enwikt"}],"pri":6}
 {"id":"ms_Selat_Bosphorus","k":"Selat Bosphorus","pos":["name"],"en":[{"def":"Bosphorus","note":"a strait that passes through Istanbul","src":"enwikt"}],"pri":5}
 {"id":"ms_Selat_Bristol","k":"Selat Bristol","pos":["noun"],"en":[{"def":"Bristol Channel","src":"wn"}],"pri":0}
-{"id":"ms_Selat_Dover","k":"Selat Dover","pos":["name"],"en":[{"def":"Strait of Dover","note":"strait in the English Channel","src":"enwikt"}],"pri":6}
-{"id":"ms_Selat_Gibraltar","k":"Selat Gibraltar","pos":["name"],"en":[{"def":"Strait of Gibraltar","src":"enwikt"}],"pri":6}
-{"id":"ms_Selat_Inggeris","k":"Selat Inggeris","pos":["name"],"en":[{"def":"English Channel","note":"the part of the Atlantic Ocean between Great Britain and France","src":"enwikt"}],"pri":6}
-{"id":"ms_Selat_Korea","k":"Selat Korea","pos":["name"],"en":[{"def":"Korea Strait","note":"a strait between Korea and Japan","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Dover","k":"Selat Dover","pos":["name"],"ms":[{"def":"Selat paling sempit antara England dengan Perancis.","src":"manual"}],"en":[{"def":"Strait of Dover","note":"strait in the English Channel","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Gibraltar","k":"Selat Gibraltar","pos":["name"],"ms":[{"def":"Selat antara Sepanyol dengan Maghribi.","src":"manual"}],"en":[{"def":"Strait of Gibraltar","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Inggeris","k":"Selat Inggeris","pos":["name"],"ms":[{"def":"Laut sempit antara England dengan Perancis.","src":"manual"}],"en":[{"def":"English Channel","note":"the part of the Atlantic Ocean between Great Britain and France","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Korea","k":"Selat Korea","pos":["name"],"ms":[{"def":"Selat antara Korea dengan Jepun.","src":"manual"}],"en":[{"def":"Korea Strait","note":"a strait between Korea and Japan","src":"enwikt"}],"pri":6}
 {"id":"ms_Selat_La_Pérouse","k":"Selat La Pérouse","pos":["name"],"en":[{"def":"La Pérouse Strait","note":"strait","src":"enwikt"}],"pri":5}
 {"id":"ms_Selat_Magellan","k":"Selat Magellan","pos":["name"],"en":[{"def":"Strait of Magellan","src":"enwikt"}],"pri":5}
 {"id":"ms_Selat_Melaka","k":"Selat Melaka","pos":["name"],"ms":[{"def":"Sebuah selat di antara Semenanjung Malaysia dengan pulau Sumatera.","src":"mswikt"}],"en":[{"def":"Strait of Malacca","note":"strait between the Malay Peninsula and Sumatra","src":"enwikt"}],"pri":9}
 {"id":"ms_Selat_Taiwan","k":"Selat Taiwan","pos":["name"],"en":[{"def":"Taiwan Strait","note":"the channel of water between mainland China and Taiwan","src":"enwikt"}],"pri":5}
-{"id":"ms_Selat_Torres","k":"Selat Torres","pos":["name"],"en":[{"def":"Torres Strait","note":"a strait between Australia and New Guinea","src":"enwikt"}],"pri":6}
+{"id":"ms_Selat_Torres","k":"Selat Torres","pos":["name"],"ms":[{"def":"Selat antara Australia dengan New Guinea.","src":"manual"}],"en":[{"def":"Torres Strait","note":"a strait between Australia and New Guinea","src":"enwikt"}],"pri":6}
 {"id":"ms_selawat","k":"selawat","pos":["noun","verb"],"ms":[{"def":"Ucapan atau tuturan doa untuk memuliakan Muhammad.","tag":["Islam"],"src":"mswikt","pos":"noun"},{"def":"Mengucapkan selawat.","tag":["Islam"],"src":"mswikt","pos":"verb"}],"pri":18}
 {"id":"ms_selayaknya","k":"selayaknya","pos":["adv"],"ms":[{"def":"Sebagaimana yang patut.","src":"manual"}],"en":[{"def":"rightly, as is proper","src":"manual"}],"syn":["sewajarnya","sepantasnya"],"pri":7}
 {"id":"ms_sel_darah_merah","k":"sel darah merah","pos":["noun"],"ms":[{"def":"Suatu sel biologi dalam darah yang membantu mengangkut molekul oksigen di seluruh badan untuk menjamin fungsi badan.","tag":["sitologi"],"src":"mswikt"}],"syn":["eritrosit"],"pri":6}
@@ -1367,8 +1367,8 @@
 {"id":"ms_Semenanjung_Balkan","k":"Semenanjung Balkan","pos":["noun"],"en":[{"def":"Balkan Peninsula","src":"manual"}],"pri":0}
 {"id":"ms_Semenanjung_Chukchi","k":"Semenanjung Chukchi","pos":["noun"],"en":[{"def":"Chukchi Peninsula","src":"wn"}],"pri":0}
 {"id":"ms_Semenanjung_Gaza","k":"Semenanjung Gaza","pos":["noun"],"en":[{"def":"Gaza Strip","src":"manual"}],"pri":0}
-{"id":"ms_Semenanjung_Iberia","k":"Semenanjung Iberia","pos":["name"],"en":[{"def":"Iberian Peninsula","note":"peninsula","src":"enwikt"}],"pri":6}
-{"id":"ms_Semenanjung_Itali","k":"Semenanjung Itali","pos":["name"],"en":[{"def":"Italian Peninsula","note":"peninsula","src":"enwikt"}],"pri":6}
+{"id":"ms_Semenanjung_Iberia","k":"Semenanjung Iberia","pos":["name"],"ms":[{"def":"Semenanjung tempat terletaknya Sepanyol dan Portugal.","src":"manual"}],"en":[{"def":"Iberian Peninsula","note":"peninsula","src":"enwikt"}],"pri":6}
+{"id":"ms_Semenanjung_Itali","k":"Semenanjung Itali","pos":["name"],"ms":[{"def":"Semenanjung panjang di selatan Eropah.","src":"manual"}],"en":[{"def":"Italian Peninsula","note":"peninsula","src":"enwikt"}],"pri":6}
 {"id":"ms_Semenanjung_Korea","k":"Semenanjung Korea","pos":["noun"],"en":[{"def":"Korean Peninsula","src":"manual"}],"pri":0}
 {"id":"ms_Semenanjung_Malaysia","k":"Semenanjung Malaysia","pos":["name"],"ms":[{"def":"Kawasan Malaysia yang terletak di Semenanjung Tanah Melayu.","src":"mswikt"}],"en":[{"def":"Peninsular Malaysia","src":"enwikt"}],"syn":["Malaysia Barat"],"ant":["Malaysia Timur"],"pri":9}
 {"id":"ms_Semenanjung_Melayu","k":"Semenanjung Melayu","pos":["name"],"ms":[{"def":"Semenanjung yang meliputi Malaysia Barat dan selatan Thailand.","src":"manual"}],"en":[{"def":"Malay Peninsula","note":"peninsula in Southeast Asia","src":"enwikt"}],"pri":6}
@@ -1944,7 +1944,7 @@
 {"id":"ms_sesiapa","k":"sesiapa","pos":["pron"],"ipa":"/səsiapa/","root":"siapa","ms":[{"def":"Apa-apa orang secara am.","src":"mswikt"}],"en":[{"def":"alternative form of siapa-siapa","of":"siapa-siapa","src":"enwikt"}],"ex":[{"ms":"Sesiapa yang pergi ke tandas tanpa kebenaran cikgu akan dikenakan tindakan disiplin.","en":"Whoever goes to the toilet without the teacher's permission will be given a punishment.","src":"enwikt"},{"ms":"Senyum kepada sesiapa yang kamu jumpai.","en":"Smile at whomever you come across.","src":"enwikt"}],"pri":41}
 {"id":"ms_sesibar","k":"sesibar","pos":["noun"],"en":[{"def":"dragonfly","src":"manual"}],"pri":1}
 {"id":"ms_sesibur","k":"sesibur","pos":["noun"],"en":[{"def":"dragonfly","src":"manual"}],"pri":1}
-{"id":"ms_Sesiku","k":"Sesiku","pos":["name"],"en":[{"def":"Octans","note":"a circumpolar constellation","src":"enwikt"},{"def":"Norma","note":"constellation","src":"enwikt"}],"pri":6}
+{"id":"ms_Sesiku","k":"Sesiku","pos":["name"],"ms":[{"def":"Nama buruj di langit selatan.","src":"manual"}],"en":[{"def":"Octans","note":"a circumpolar constellation","src":"enwikt"},{"def":"Norma","note":"constellation","src":"enwikt"}],"pri":6}
 {"id":"ms_sesiku","k":"sesiku","pos":["noun"],"root":"siku","ms":[{"def":"Pembaris berbentuk siku.","src":"manual"}],"en":[{"def":"L square; T-square","src":"enwikt"}],"pri":8}
 {"id":"ms_Sesilia","k":"Sesilia","pos":["noun"],"en":[{"def":"caecilian","src":"manual"}],"pri":0}
 {"id":"ms_sesium","k":"sesium","pos":["noun"],"ipa":"[sesiom]","ms":[{"def":"Unsur logam sangat reaktif, lambangnya Cs.","src":"manual"}],"en":[{"def":"caesium (a metallic chemical element)","src":"enwikt"}],"pri":8}
@@ -2313,7 +2313,7 @@
 {"id":"ms_singkong","k":"singkong","pos":["noun"],"ms":[{"def":"Ubi kayu.","src":"manual"}],"en":[{"def":"tapioca","note":"starchy food from cassava","src":"enwikt"}],"syn":["ubi kayu"],"pri":8}
 {"id":"ms_singlet","k":"singlet","pos":["noun"],"ms":[{"def":"Baju dalam tanpa lengan.","src":"manual"}],"en":[{"def":"vest","note":"garment worn under a shirt","src":"enwikt"},{"def":"singlet","src":"enwikt"}],"pri":16}
 {"id":"ms_singsat","k":"singsat","pos":["adj"],"en":[{"def":"tight (of clothes)","src":"manual"}],"pri":1}
-{"id":"ms_Sinhala","k":"Sinhala","pos":["adj"],"en":[{"def":"Sinhalese","note":"of or pertaining to Sri Lanka","src":"enwikt"}],"pri":6}
+{"id":"ms_Sinhala","k":"Sinhala","pos":["adj"],"ms":[{"def":"Berkaitan dengan kaum terbesar di Sri Lanka.","src":"manual"}],"en":[{"def":"Sinhalese","note":"of or pertaining to Sri Lanka","src":"enwikt"}],"pri":6}
 {"id":"ms_sini","k":"sini","pos":["pron","adv","intj"],"ipa":"/sini/","comp":["dari sini","di sini","ke sini"],"ms":[{"def":"Tempat ini, tempat orang yang bercakap.","src":"mswikt","pos":"pron"}],"en":[{"def":"here","src":"enwikt","pos":"adv"},{"def":"come here!","src":"enwikt","pos":"intj"},{"def":"I, me, my","tag":["obsolete"],"src":"enwikt","pos":"pron"}],"syn":["mari","kemari","aku","saya"],"pri":52}
 {"id":"ms_siniar","k":"siniar","pos":["noun"],"ipa":"[si.ni.ja(r)]","ms":[{"def":"Rancangan audio di internet.","src":"manual"}],"en":[{"def":"podcast","tag":["rare","neologism"],"src":"enwikt"}],"pri":8}
 {"id":"ms_sinifikasi","k":"sinifikasi","pos":["noun"],"ms":[{"def":"Proses menjadikan bersifat Cina.","src":"manual"}],"en":[{"def":"sinicization","note":"process of sinicising","src":"enwikt"}],"pri":8}
@@ -2407,7 +2407,7 @@
 {"id":"ms_sistem_suria","k":"sistem suria","pos":["noun","name"],"ms":[{"def":"Matahari dan planet yang mengelilinginya.","src":"manual","pos":"noun"}],"en":[{"def":"solar system","note":"any collection of heavenly bodies orbiting a star","src":"enwikt","pos":"noun"}],"pri":9}
 {"id":"ms_sistem_terbuka","k":"sistem terbuka","pos":["noun"],"ms":[{"def":"Suatu sistem yang membenarkan jisim dan tenaga untuk keluar masuk.","tag":["kejuruteraan","fizik","termodinamik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_sistem_tertutup","k":"sistem tertutup","pos":["noun"],"ms":[{"def":"Sistem yang hanya membenarkan sebilangan kuantiti keluar masuk.","tag":["kimia","kejuruteraan","fizik"],"src":"mswikt"},{"def":"Sistem yang hanya mengekalkan haba dan kerja, tetapi tidak jirim.","tag":["termodinamik"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Sistem_Unit_Antarabangsa","k":"Sistem Unit Antarabangsa","pos":["name"],"en":[{"def":"International System of Units","note":"standard set of basic units of measurement","src":"enwikt"}],"pri":6}
+{"id":"ms_Sistem_Unit_Antarabangsa","k":"Sistem Unit Antarabangsa","pos":["name"],"ms":[{"def":"Sistem ukuran seperti meter, kilogram dan saat.","src":"manual"}],"en":[{"def":"International System of Units","note":"standard set of basic units of measurement","src":"enwikt"}],"pri":6}
 {"id":"ms_sistitis","k":"sistitis","pos":["noun"],"ms":[{"def":"Radang pundi kencing.","src":"manual"}],"en":[{"def":"cystitis","note":"inflammation of the urinary bladder","src":"enwikt"}],"pri":8}
 {"id":"ms_siswa","k":"siswa","pos":["noun"],"forms":["mahasiswa"],"ms":[{"def":"Pelajar lelaki di universiti.","src":"manual"}],"en":[{"def":"male student (person who studies an academic subject)","src":"enwikt"}],"syn":["murid"],"pri":7}
 {"id":"ms_siswazah","k":"siswazah","pos":["noun"],"ipa":"[sis.wa.zah]","forms":["pascasiswazah","prasiswazah"],"ms":[{"def":"Orang yang berijazah universiti.","src":"manual"}],"en":[{"def":"a graduate","src":"enwikt"}],"pri":10}
@@ -2538,7 +2538,7 @@
 {"id":"ms_socialisme_Buddha","k":"socialisme Buddha","en":[{"def":"Buddhist socialism","src":"enwikt"}],"pri":4}
 {"id":"ms_socialisme_Islam","k":"socialisme Islam","en":[{"def":"Islamic socialism","src":"enwikt"}],"pri":4}
 {"id":"ms_socialisme_negara","k":"socialisme negara","ms":[{"def":"Sosialisme yang dikuasai kerajaan.","src":"manual"}],"en":[{"def":"state socialism","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_Socrates","k":"Socrates","pos":["name"],"en":[{"def":"Socrates","note":"Greek philosopher","src":"enwikt"}],"pri":6}
+{"id":"ms_Socrates","k":"Socrates","pos":["name"],"ms":[{"def":"Ahli falsafah Yunani kuno.","src":"manual"}],"en":[{"def":"Socrates","note":"Greek philosopher","src":"enwikt"}],"pri":6}
 {"id":"ms_soda","k":"soda","pos":["noun"],"ms":[{"def":"Natrium karbonat atau air bergas.","src":"manual"}],"en":[{"def":"soda","src":"manual"}],"pri":10}
 {"id":"ms_soda_kaustik","k":"soda kaustik","pos":["noun"],"ms":[{"def":"Natrium hidroksida, bahan alkali yang kuat.","src":"manual"}],"en":[{"def":"sodium hydroxide","note":"caustic alkali","src":"enwikt"}],"pri":8}
 {"id":"ms_sodakoh","k":"sodakoh","pos":["noun"],"ms":[{"def":"Saudara","src":"mswikt"}],"pri":6}
@@ -2976,7 +2976,7 @@
 {"id":"ms_sukan_ekstrem","k":"sukan ekstrem","pos":["noun"],"ms":[{"def":"Sukan yang berbahaya dan mencabar.","src":"manual"}],"en":[{"def":"extreme sport","note":"sport","src":"enwikt"}],"pri":8}
 {"id":"ms_sukan_elektronik","k":"sukan elektronik","pos":["noun"],"ms":[{"def":"Pertandingan permainan video.","src":"manual"}],"en":[{"def":"electronic sport","src":"enwikt"}],"pri":8}
 {"id":"ms_Sukan_Komanwel","k":"Sukan Komanwel","pos":["name"],"en":[{"def":"Commonwealth Games","note":"sporting event","src":"enwikt"}],"pri":5}
-{"id":"ms_Sukan_Olimpik","k":"Sukan Olimpik","pos":["name"],"en":[{"def":"Olympic Games","note":"international multi-sport event inspired by the ancient festival","src":"enwikt"}],"pri":6}
+{"id":"ms_Sukan_Olimpik","k":"Sukan Olimpik","pos":["name"],"ms":[{"def":"Pertandingan sukan sedunia yang diadakan setiap empat tahun.","src":"manual"}],"en":[{"def":"Olympic Games","note":"international multi-sport event inspired by the ancient festival","src":"enwikt"}],"pri":6}
 {"id":"ms_Sukan_Olimpik_Musim_Sejuk","k":"Sukan Olimpik Musim Sejuk","pos":["noun"],"en":[{"def":"Winter Olympic Games","src":"manual"}],"pri":0}
 {"id":"ms_sukar","k":"sukar","pos":["adj"],"forms":["kesukaran","menyukarkan"],"ms":[{"def":"Susah dilakukan atau difahami.","src":"manual"}],"en":[{"def":"difficult","src":"enwikt"}],"pri":48}
 {"id":"ms_sukarela","k":"sukarela","pos":["adj"],"forms":["sukarelawan","bersukarela"],"ms":[{"def":"Sifat sesuatu yang dilakukan tanpa paksaan atau desakan luar, yakni atas kehendak sendiri.","src":"mswikt"}],"en":[{"def":"voluntary","src":"enwikt"}],"pri":27}
@@ -3008,7 +3008,7 @@
 {"id":"ms_sukun","k":"sukun","pos":["noun"],"ms":[{"def":"Buah bulat berkulit hijau yang digoreng atau direbus untuk dimakan.","src":"manual"}],"en":[{"def":"breadfruit, fruit of the tropical tree Artocarpus altilis","src":"enwikt"}],"syn":["kulur"],"pri":22}
 {"id":"ms_sula","k":"sula","pos":["verb","noun"],"ms":[{"def":"Menusuk badan seseorang dari dubur ke atas sebagai hukuman mati.","src":"mswikt","pos":"verb"},{"def":"Batang yang digunakan untuk melakukan sula.","src":"mswikt","pos":"noun"}],"en":[{"def":"to impale","note":"Tikam badan dari dubur","src":"mswikt"},{"def":"impale","note":"Tikam badan dari dubur","src":"mswikt"}],"pri":13}
 {"id":"ms_sulah","k":"sulah","pos":["adj"],"en":[{"def":"bald in front","src":"manual"}],"pri":1}
-{"id":"ms_Sulaiman","k":"Sulaiman","pos":["name"],"en":[{"def":"Solomon","note":"king of Israel","src":"enwikt"}],"pri":6}
+{"id":"ms_Sulaiman","k":"Sulaiman","pos":["name"],"ms":[{"def":"Nabi dan raja, anak Nabi Daud.","src":"manual"}],"en":[{"def":"Solomon","note":"king of Israel","src":"enwikt"}],"pri":6}
 {"id":"ms_sulam","k":"sulam","pos":["verb"],"ipa":"/sulam/","forms":["menyulam","disulam","sulaman","bersulam","bersulamkan","penyulam","penyulaman"],"comp":["sulam padu","sulam-menyulam"],"ms":[{"def":"Jahit benang berwarna sebagai hiasan pada kain.","src":"manual"}],"en":[{"def":"to embroider (to stitch a decorative design on fabric with needle and thread)","src":"enwikt"},{"def":"to intersperse; to weave in; to supplement","tag":["figuratively"],"src":"enwikt"},{"def":"to replant; to replace (dead plants or seeds to fill gaps in a crop)","tag":["agriculture"],"src":"enwikt"}],"ex":[{"ms":"Ibu sedang menyulam bunga pada baju kurung itu.","en":"Mother is embroidering flowers on the Baju Kurung.","src":"enwikt"},{"ms":"Ucapannya disulam dengan jenaka.","en":"His speech was interspersed with jokes.","src":"enwikt"},{"ms":"Petani itu sedang menyulam anak padi yang mati.","en":"The farmer is replanting the rice seedlings that died.","src":"enwikt"}],"pri":24}
 {"id":"ms_sulaman","k":"sulaman","pos":["noun"],"root":"sulam","en":[{"def":"embroidery","src":"manual"}],"pri":1}
 {"id":"ms_sulang","k":"sulang","pos":["noun"],"ms":[{"def":"Jelaga.","src":"manual"}],"en":[{"def":"soot","note":"fine black or dull brown particles","src":"enwikt"}],"pri":8}
@@ -3068,8 +3068,8 @@
 {"id":"ms_sunah","k":"sunah","pos":["noun"],"en":[{"def":"practice of the Prophet Muhammad","src":"manual"}],"pri":1}
 {"id":"ms_Sunah_Waljamaah","k":"Sunah Waljamaah","pos":["noun"],"en":[{"def":"Sunni Islam","src":"manual"}],"syn":["Ahli Sunah Waljamaah","Sunnah Waljamaah"],"pri":0}
 {"id":"ms_sunat","k":"sunat","pos":["noun","adj"],"forms":["menyunat"],"ms":[{"def":"Perbuatan memotong kulit hujung zakar.","src":"manual","pos":"noun"},{"def":"Berpahala jika dilakukan tetapi tidak berdosa jika ditinggalkan.","src":"manual","pos":"adj"}],"en":[{"def":"circumcision (excising foreskin from penis)","tag":["Islam"],"src":"enwikt","pos":"noun"}],"pri":23}
-{"id":"ms_Sunbulat","k":"Sunbulat","pos":["name"],"en":[{"def":"Virgo","note":"constellation","src":"enwikt"}],"pri":6}
-{"id":"ms_Sunda","k":"Sunda","pos":["name"],"en":[{"def":"Sundanese","note":"language","src":"enwikt"}],"pri":6}
+{"id":"ms_Sunbulat","k":"Sunbulat","pos":["name"],"ms":[{"def":"Buruj Virgo.","src":"manual"}],"en":[{"def":"Virgo","note":"constellation","src":"enwikt"}],"pri":6}
+{"id":"ms_Sunda","k":"Sunda","pos":["name"],"ms":[{"def":"Kaum di barat Pulau Jawa atau bahasanya.","src":"manual"}],"en":[{"def":"Sundanese","note":"language","src":"enwikt"}],"pri":6}
 {"id":"ms_sundal","k":"sundal","pos":["noun","adj"],"ms":[{"def":"Kata kasar bagi pelacur.","src":"manual","pos":"noun"}],"en":[{"def":"prostitute","src":"manual","pos":"noun"},{"def":"immoral (of a woman)","src":"manual","pos":"adj"}],"syn":["mesum","bejat","lacur"],"pri":10}
 {"id":"ms_sundal_malam","k":"sundal malam","pos":["noun"],"en":[{"def":"tuberose, Polianthes tuberosa","src":"wn"}],"syn":["sedap malam"],"pri":1}
 {"id":"ms_Sungai","k":"Sungai","pos":["name"],"ms":[{"def":"Buruj Eridanus.","src":"manual"}],"en":[{"def":"Eridanus","note":"constellation","src":"enwikt"}],"pri":34}
@@ -3084,7 +3084,7 @@
 {"id":"ms_Sungai_Euphrates","k":"Sungai Euphrates","pos":["noun"],"en":[{"def":"Euphrates River","src":"manual"}],"syn":["Sungai Furat"],"pri":0}
 {"id":"ms_Sungai_Furat","k":"Sungai Furat","pos":["noun"],"en":[{"def":"Euphrates River","src":"manual"}],"syn":["Sungai Euphrates"],"pri":0}
 {"id":"ms_Sungai_Ganges","k":"Sungai Ganges","pos":["noun"],"en":[{"def":"Ganges River","src":"manual"}],"pri":0}
-{"id":"ms_Sungai_Golok","k":"Sungai Golok","pos":["name"],"en":[{"def":"Su-ngai Kolok","note":"a district of Thailand","src":"enwikt"}],"pri":6}
+{"id":"ms_Sungai_Golok","k":"Sungai Golok","pos":["name"],"ms":[{"def":"Bandar Thailand di sempadan Kelantan.","src":"manual"}],"en":[{"def":"Su-ngai Kolok","note":"a district of Thailand","src":"enwikt"}],"pri":6}
 {"id":"ms_Sungai_Indus","k":"Sungai Indus","pos":["noun"],"en":[{"def":"Indus River","src":"manual"}],"pri":0}
 {"id":"ms_Sungai_Jordan","k":"Sungai Jordan","pos":["noun"],"en":[{"def":"Jordan River","src":"manual"}],"pri":0}
 {"id":"ms_sungai_kecil","k":"sungai kecil","pos":["noun"],"ms":[{"def":"Aliran air yang lebih kecil daripada sungai.","src":"manual"}],"en":[{"def":"stream","note":"small river","src":"enwikt"}],"pri":8}
@@ -3097,7 +3097,7 @@
 {"id":"ms_Sungai_Niger","k":"Sungai Niger","pos":["noun"],"en":[{"def":"Niger River","src":"manual"}],"pri":0}
 {"id":"ms_Sungai_Nil","k":"Sungai Nil","pos":["noun"],"en":[{"def":"Nile River","src":"manual"}],"pri":0}
 {"id":"ms_Sungai_Ob","k":"Sungai Ob","pos":["noun"],"en":[{"def":"Ob River","src":"manual"}],"pri":0}
-{"id":"ms_Sungai_Padi","k":"Sungai Padi","pos":["name"],"en":[{"def":"Su-ngai Padi","note":"a district of Thailand","src":"enwikt"}],"pri":6}
+{"id":"ms_Sungai_Padi","k":"Sungai Padi","pos":["name"],"ms":[{"def":"Daerah di selatan Thailand.","src":"manual"}],"en":[{"def":"Su-ngai Padi","note":"a district of Thailand","src":"enwikt"}],"pri":6}
 {"id":"ms_Sungai_Panjang","k":"Sungai Panjang","pos":["name"],"en":[{"def":"Yangtze","note":"the third longest river in the world","src":"enwikt"}],"pri":5}
 {"id":"ms_Sungai_Ping","k":"Sungai Ping","pos":["noun"],"en":[{"def":"Ping River","src":"manual"}],"pri":0}
 {"id":"ms_Sungai_Seine","k":"Sungai Seine","pos":["noun"],"en":[{"def":"Seine River","src":"manual"}],"pri":0}
@@ -3365,7 +3365,7 @@
 {"id":"ms_syiling","k":"syiling","pos":["noun"],"ipa":"[ʃi.leŋ]","comp":["duit syilling"],"ms":[{"def":"Sejenis kepingan duit yang diperbuat daripada logam dan ditetapkan nilai mata wang secara piawai.","src":"mswikt"}],"en":[{"def":"a metallic piece of currency; a coin","src":"enwikt"},{"def":"a former British coin equal to 1/20 of a pound or five pence; a shilling","tag":["historical"],"src":"enwikt"}],"pri":34}
 {"id":"ms_syim","k":"syim","pos":["noun"],"ipa":"[ʃem]","ms":[{"def":"Kepingan nipis untuk mengisi celah atau melaraskan.","src":"manual"}],"en":[{"def":"a strip of metal, wood, rubber and so on used for alignment and support; a shim","src":"enwikt"}],"syn":["penyendal","sendal","sesendal"],"pri":8}
 {"id":"ms_syinkansen","k":"syinkansen","pos":["noun"],"ms":[{"def":"Kereta api berkelajuan tinggi","src":"mswikt"}],"en":[{"def":"bullet train","src":"enwikt"}],"pri":15}
-{"id":"ms_Syinto","k":"Syinto","pos":["name"],"ipa":"[ʃin.to]","en":[{"def":"the traditional religion of Japanese society; Shinto","src":"enwikt"}],"pri":6}
+{"id":"ms_Syinto","k":"Syinto","pos":["name"],"ipa":"[ʃin.to]","ms":[{"def":"Agama tradisional orang Jepun.","src":"manual"}],"en":[{"def":"the traditional religion of Japanese society; Shinto","src":"enwikt"}],"pri":6}
 {"id":"ms_syiqaq","k":"syiqaq","pos":["noun"],"ms":[{"def":"Sebarang pertengkaran atau perselisihan antara suami dengan isteri dalam sesebuah rumah tangga.","src":"mswikt"}],"pri":6}
 {"id":"ms_syirik","k":"syirik","pos":["noun"],"ipa":"[ʃi.reʔ]","forms":["kesyirikan","syirikkan"],"ms":[{"def":"Menyembah atau menyekutukan sesuatu bersama-sama Allah (seperti berhala) atau politeisme secara zahir atau dalam kepercayaan dalaman diri.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"the unforgivable sin of association [of something with God]; shirk","tag":["Islam"],"src":"enwikt"}],"pri":13}
 {"id":"ms_syis","k":"syis","pos":["noun"],"ms":[{"def":"Batuan metamorfosis yang berlapis.","src":"manual"}],"en":[{"def":"schist","note":"crystalline foliated rock","src":"enwikt"}],"pri":8}

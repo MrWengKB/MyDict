@@ -32,7 +32,7 @@
 {"id":"ms_macho","k":"macho","pos":["adj"],"en":[{"def":"butch, macho","src":"wn"}],"pri":1}
 {"id":"ms_macis","k":"macis","pos":["noun"],"ms":[{"def":"Batang kecil untuk menyalakan api.","src":"manual"}],"en":[{"def":"match","note":"device to make fire","src":"enwikt"}],"syn":["gores api","mancis"],"pri":8}
 {"id":"ms_mad","k":"mad","pos":["noun"],"ms":[{"def":"Ilmu dan hukum tajwid berkenaan panjang (harakat) suatu sebutan huruf.","tag":["al-Quran"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Madagaskar","k":"Madagaskar","pos":["name"],"ipa":"[madaɡaskar]","en":[{"def":"Madagascar","src":"enwikt"}],"pri":6}
+{"id":"ms_Madagaskar","k":"Madagaskar","pos":["name"],"ipa":"[madaɡaskar]","ms":[{"def":"Negara pulau besar di timur Afrika.","src":"manual"}],"en":[{"def":"Madagascar","src":"enwikt"}],"pri":6}
 {"id":"ms_madah","k":"madah","pos":["noun"],"forms":["bermadah","memadahkan","bermadah-madah","madahkan","pemadah"],"ms":[{"def":"Kata-kata indah atau pujian.","src":"manual"}],"en":[{"def":"praise","src":"enwikt"},{"def":"tell","src":"enwikt"}],"syn":["puji","berkata-kata, beritahu, bilang"],"pri":16}
 {"id":"ms_madahka","k":"madahka","pos":["verb"],"ms":[{"def":"Memberitahukan","src":"mswikt"},{"def":"Mengumumkan","src":"mswikt"},{"def":"Memperkenalkan","src":"mswikt"},{"def":"Menunjukkan","src":"mswikt"}],"pri":6}
 {"id":"ms_Madani","k":"Madani","pos":["name"],"comp":["Madanon","Bandar Madani","Rumah Madani"],"ms":[{"def":"Nama kerajaan Malaysia di bawah Anwar Ibrahim.","src":"manual"}],"en":[{"def":"Anwar Ibrahim Cabinet","src":"enwikt"}],"syn":["Ketimbang"],"pri":13}
@@ -52,7 +52,7 @@
 {"id":"ms_mafhum","k":"mafhum","pos":["verb","noun"],"en":[{"def":"to understand, know","src":"manual","pos":"verb"},{"def":"meaning","src":"manual","pos":"noun"}],"pri":4}
 {"id":"ms_mafia","k":"mafia","pos":["noun"],"ms":[{"def":"Pertubuhan jenayah rahsia.","src":"manual"}],"en":[{"def":"mafia","note":"a crime syndicate","src":"enwikt"}],"pri":8}
 {"id":"ms_magai","k":"magai","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
-{"id":"ms_magang","k":"magang","pos":["noun","adj"],"ipa":"/maɡaŋ/","forms":["memagang","pemagangan"],"en":[{"def":"someone who will become an officer (but not yet receive a salary)","src":"enwikt","pos":"noun"},{"def":"overripe fruit","src":"enwikt","pos":"adj"},{"def":"become sour from fermentation","src":"enwikt","pos":"adj"}],"pri":6}
+{"id":"ms_magang","k":"magang","pos":["noun","adj"],"ipa":"/maɡaŋ/","forms":["memagang","pemagangan"],"ms":[{"def":"Orang yang berlatih sebelum menjadi pegawai.","src":"manual","pos":"noun"},{"def":"Terlalu masak (tentang buah).","src":"manual","pos":"adj"}],"en":[{"def":"someone who will become an officer (but not yet receive a salary)","src":"enwikt","pos":"noun"},{"def":"overripe fruit","src":"enwikt","pos":"adj"},{"def":"become sour from fermentation","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_magazin","k":"magazin","pos":["noun"],"ms":[{"def":"Kotak peluru yang dipasang di senjata api.","src":"mswikt"}],"en":[{"def":"magazine, cartridge clip","src":"manual"}],"pri":7}
 {"id":"ms_magenta","k":"magenta","pos":["noun"],"ms":[{"def":"Warna merah keunguan.","src":"manual"}],"en":[{"def":"magenta","note":"color","src":"enwikt"}],"syn":["merah tua","merah lembayung"],"pri":8}
 {"id":"ms_MAGERAN","k":"MAGERAN","pos":["noun"],"en":[{"def":"acronym of Majlis Gerakan Negara (National Operations Council)","src":"enwikt"}],"pri":4}
@@ -63,7 +63,7 @@
 {"id":"ms_magik","k":"magik","pos":["adj","noun"],"en":[{"def":"alternative form of magis","of":"magis","src":"enwikt","pos":"adj"}],"pri":2}
 {"id":"ms_Magindanau","k":"Magindanau","pos":["name"],"en":[{"def":"island of Mindanao","src":"enwikt"}],"pri":4}
 {"id":"ms_maging","k":"maging","pos":["noun"],"ms":[{"def":"Haiwan yang makan daging.","src":"manual"}],"en":[{"def":"syllabic abbreviation of makan daging: carnivore","tag":["dated"],"src":"enwikt"}],"syn":["karnivor"],"pri":14}
-{"id":"ms_magis","k":"magis","pos":["adj","noun"],"ipa":"[mɛ.d͡ʒis]","alt":["magik"],"en":[{"def":"magical","src":"enwikt","pos":"adj"},{"def":"magic","src":"enwikt","pos":"noun"}],"pri":6}
+{"id":"ms_magis","k":"magis","pos":["adj","noun"],"ipa":"[mɛ.d͡ʒis]","alt":["magik"],"ms":[{"def":"Seperti sihir.","src":"manual","pos":"adj"},{"def":"Kuasa sihir.","src":"manual","pos":"noun"}],"en":[{"def":"magical","src":"enwikt","pos":"adj"},{"def":"magic","src":"enwikt","pos":"noun"}],"pri":6}
 {"id":"ms_magma","k":"magma","pos":["noun"],"ms":[{"def":"Bahan lebur panas yang wujud di dalam Bumi; menjadi lava apabila meletus ke permukaan.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"magma","note":"molten matter","src":"enwikt"}],"pri":26}
 {"id":"ms_Magna_Carta","k":"Magna Carta","pos":["name"],"en":[{"def":"Magna Carta","note":"charter granted by King John to the barons at Runnymede in 1215","src":"enwikt"}],"pri":5}
 {"id":"ms_magnesium","k":"magnesium","pos":["noun"],"ipa":"/maknesiom/","ms":[{"def":"Suatu unsur kimia logam pepejal dengan nombor atom 12.","src":"mswikt"}],"en":[{"def":"magnesium (chemical element)","src":"enwikt"}],"pri":14}
@@ -86,7 +86,7 @@
 {"id":"ms_magnitud_mutlak","k":"magnitud mutlak","pos":["noun"],"ms":[{"def":"Kecerahan sebenar bintang pada jarak piawai.","src":"manual"}],"en":[{"def":"absolute magnitude","note":"intrinsic luminosity of a celestial body","src":"enwikt"}],"pri":8}
 {"id":"ms_magnolia","k":"magnolia","pos":["noun"],"ms":[{"def":"Pokok berbunga besar dan harum.","src":"manual"}],"en":[{"def":"magnolia","note":"tree","src":"enwikt"}],"pri":14}
 {"id":"ms_maha","k":"maha","pos":["prefix"],"ipa":"[ma.ha]","comp":["maha kaya","Maha Kaya","Maha Mengasihani"],"ms":[{"def":"Kata yang bermaksud paling atau teramat, biasanya untuk sifat Tuhan.","src":"manual"}],"en":[{"def":"most, of the greatest degree","tag":["literary"],"src":"enwikt"}],"syn":["teramat","paling"],"ex":[{"ms":"maha kaya","en":"most rich","src":"enwikt"}],"pri":36}
-{"id":"ms_maha-","k":"maha-","pos":["prefix"],"en":[{"def":"great, mighty","src":"enwikt"}],"pri":6}
+{"id":"ms_maha-","k":"maha-","pos":["prefix"],"ms":[{"def":"Awalan yang bermaksud sangat besar atau agung.","src":"manual"}],"en":[{"def":"great, mighty","src":"enwikt"}],"pri":6}
 {"id":"ms_Maha_Agung","k":"Maha Agung","pos":["adj"],"en":[{"def":"most great, supreme (of God)","src":"manual"}],"syn":["Maha Besar"],"pri":0}
 {"id":"ms_Maha_Berkuasa","k":"Maha Berkuasa","pos":["adj"],"en":[{"def":"almighty, omnipotent (of God)","src":"manual"}],"syn":["Maha Kuasa"],"pri":0}
 {"id":"ms_Maha_Besar","k":"Maha Besar","pos":["adj"],"en":[{"def":"most great (of God)","src":"manual"}],"syn":["Maha Agung"],"pri":0}
@@ -114,7 +114,7 @@
 {"id":"ms_mahkamah","k":"mahkamah","pos":["noun"],"comp":["mahkamah agung","mahkamah tentera","mahkamah rayuan","mahkamah syariah"],"ms":[{"def":"Badan tempat membicarakan suatu kes undang-undang; pengadilan.","src":"mswikt"},{"def":"Bangunan tempat perbicaraan dijalankan.","src":"mswikt"},{"def":"Hakim","src":"mswikt"}],"en":[{"def":"court; tribunal","tag":["law"],"src":"enwikt"}],"pri":47}
 {"id":"ms_mahkamah_agung","k":"mahkamah agung","pos":["noun"],"ms":[{"def":"Mahkamah yang berada di tahap teratas dalam sistem kehakiman sesebuah negara.","src":"mswikt"}],"en":[{"def":"supreme court","src":"enwikt"}],"pri":14}
 {"id":"ms_Mahkamah_Agung_Amerika_Syarikat","k":"Mahkamah Agung Amerika Syarikat","pos":["noun"],"en":[{"def":"Supreme Court of the United States","src":"manual"}],"pri":0}
-{"id":"ms_Mahkamah_Keadilan_Antarabangsa","k":"Mahkamah Keadilan Antarabangsa","pos":["name"],"en":[{"def":"International Court of Justice","src":"enwikt"}],"pri":6}
+{"id":"ms_Mahkamah_Keadilan_Antarabangsa","k":"Mahkamah Keadilan Antarabangsa","pos":["name"],"ms":[{"def":"Mahkamah utama Bangsa-Bangsa Bersatu di The Hague.","src":"manual"}],"en":[{"def":"International Court of Justice","src":"enwikt"}],"pri":6}
 {"id":"ms_Mahkamah_Persekutuan","k":"Mahkamah Persekutuan","pos":["name"],"ms":[{"def":"Mahkamah tertinggi Malaysia; mahkamah agung Malaysia.","tag":["undang-undang","Malaysia"],"src":"mswikt"}],"pri":4}
 {"id":"ms_mahkamah_rayuan","k":"mahkamah rayuan","pos":["noun"],"ms":[{"def":"Mahkamah yang mendengar rayuan.","src":"manual"}],"en":[{"def":"appellate court; appeals court","src":"enwikt"}],"pri":8}
 {"id":"ms_mahkamah_tentera","k":"mahkamah tentera","pos":["noun"],"ms":[{"def":"Mahkamah yang ditubuhkan bagi urusan undang-undang tentera.","tag":["undang-undang"],"src":"mswikt"}],"en":[{"def":"court martial","src":"enwikt"}],"syn":["mahkamah militer","pengadilan militer"],"pri":14}
@@ -198,7 +198,7 @@
 {"id":"ms_makar","k":"makar","pos":["noun"],"en":[{"def":"treason, plot","tag":["Indonesian"],"src":"manual"},{"def":"trickery","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_makaroni","k":"makaroni","pos":["noun"],"ms":[{"def":"Pasta berbentuk tiub pendek.","src":"manual"}],"en":[{"def":"macaroni","src":"enwikt"}],"syn":["laksa geronggang"],"pri":8}
 {"id":"ms_Makassar","k":"Makassar","pos":["name"],"en":[{"def":"Makassar","note":"city in Indonesia","src":"enwikt"}],"pri":5}
-{"id":"ms_Makau","k":"Makau","pos":["name"],"en":[{"def":"Macau","note":"a city just west of Hong Kong","src":"enwikt"}],"pri":6}
+{"id":"ms_Makau","k":"Makau","pos":["name"],"ms":[{"def":"Wilayah khas China yang pernah dijajah Portugal.","src":"manual"}],"en":[{"def":"Macau","note":"a city just west of Hong Kong","src":"enwikt"}],"pri":6}
 {"id":"ms_makaw","k":"makaw","pos":["noun"],"en":[{"def":"macaw","src":"wn"}],"pri":1}
 {"id":"ms_makbul","k":"makbul","pos":["adj"],"en":[{"def":"granted, answered (of a prayer)","src":"manual"}],"pri":1}
 {"id":"ms_mak_cik","k":"mak cik","pos":["noun"],"comp":["mak cik bawang"],"alt":["makcik"],"ms":[{"def":"Emak saudara atau panggilan bagi wanita tua.","src":"manual"}],"en":[{"def":"aunt (a parent’s sister or sister-in-law)","src":"enwikt"}],"syn":["emak saudara","tante"],"pri":8}
@@ -206,8 +206,8 @@
 {"id":"ms_mak_cik_bawang","k":"mak cik bawang","pos":["noun"],"ms":[{"def":"Orang yang suka mengumpat.","src":"manual"}],"en":[{"def":"a tattletale, a gossiper, one who slanders and makes rumours about other people","src":"enwikt"}],"pri":6}
 {"id":"ms_mak_cik_kiah","k":"mak cik kiah","pos":["noun"],"ms":[{"def":"Nama bagi wanita biasa dalam contoh, terutama penjual kecil-kecilan.","src":"manual"}],"en":[{"def":"Karen","note":"stereotypical woman","src":"enwikt"}],"pri":8}
 {"id":"ms_mak_cu","k":"mak cu","pos":["noun"],"en":[{"def":"youngest aunt","src":"manual"}],"pri":1}
-{"id":"ms_makdan","k":"makdan","pos":["noun"],"en":[{"def":"mine, quarry","src":"enwikt"}],"pri":6}
-{"id":"ms_Makedonia","k":"Makedonia","pos":["name","adj"],"en":[{"def":"Macedonia","note":"Republic of North Macedonia","src":"enwikt","pos":"name"},{"def":"Macedonian","note":"of Macedonia or its people or language","src":"enwikt","pos":"adj"}],"pri":6}
+{"id":"ms_makdan","k":"makdan","pos":["noun"],"ms":[{"def":"Lombong.","src":"manual"}],"en":[{"def":"mine, quarry","src":"enwikt"}],"pri":6}
+{"id":"ms_Makedonia","k":"Makedonia","pos":["name","adj"],"ms":[{"def":"Kawasan di Semenanjung Balkan.","src":"manual","pos":"name"}],"en":[{"def":"Macedonia","note":"Republic of North Macedonia","src":"enwikt","pos":"name"},{"def":"Macedonian","note":"of Macedonia or its people or language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_Makedonia_Utara","k":"Makedonia Utara","pos":["name"],"en":[{"def":"North Macedonia","note":"country in Europe","src":"enwikt"}],"pri":5}
 {"id":"ms_makelar","k":"makelar","pos":["noun"],"en":[{"def":"factor, agent, broker","src":"wn","tag":["Indonesian"]},{"def":"stockbroker","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_maken","k":"maken","pos":["noun"],"ms":[{"def":"Makan; maken","tag":["Kuantan Singingi"],"src":"mswikt"}],"ex":[{"ms":"Omak maken di dapue.","src":"mswikt","s":0}],"pri":18}
@@ -264,7 +264,7 @@
 {"id":"ms_mala","k":"mala","pos":["adj","noun"],"forms":["malapetaka","nirmala"],"ms":[{"def":"Bencana atau penyakit.","src":"manual","pos":"noun"},{"def":"Layu.","src":"manual","pos":"adj"}],"en":[{"def":"dirty, impure","tag":["obsolete"],"src":"enwikt","pos":"adj"},{"def":"withered, faded","tag":["dated"],"src":"enwikt","pos":"adj"},{"def":"fault, flaw","tag":["literary"],"src":"enwikt","pos":"noun"},{"def":"disease","tag":["dated","literary"],"src":"enwikt","pos":"noun"},{"def":"disaster","tag":["dated"],"src":"enwikt","pos":"noun"}],"syn":["kotor","cemar","layu","merana","cela","cacat","noda","penyakit","bahala","bahaya","bencana","cubaan","kecelakaan","kegagalan","kemalangan"],"pri":15}
 {"id":"ms_malah","k":"malah","pos":["conj"],"forms":["malahan"],"comp":["bukan sahaja ... malah ...","tidak hanya ... malah ..."],"ms":[{"def":"Bahkan; lebih daripada itu.","src":"manual"}],"en":[{"def":"in fact; even; moreover; on the contrary (used to emphasize that something goes further than or is contrary to the previous statement)","src":"enwikt"}],"syn":["malahan","bahkan"],"ex":[{"ms":"Dia tidak marah, malah tersenyum.","en":"He was not angry, in fact he smiled.","src":"enwikt"},{"ms":"Pesakit itu tidak pulih, malah semakin teruk.","en":"The patient did not recover, on the contrary, he got worse.","src":"enwikt"}],"pri":28}
 {"id":"ms_malahan","k":"malahan","pos":["noun","adv"],"root":"malah","ms":[{"def":"Bahkan.","src":"manual","pos":"adv"}],"en":[{"def":"even; in fact; moreover","src":"enwikt","pos":"noun"}],"pri":6}
-{"id":"ms_malai","k":"malai","pos":["noun"],"en":[{"def":"garland, especially an elaborate one adorned with gold, gemstones etc.","src":"enwikt"}],"pri":6}
+{"id":"ms_malai","k":"malai","pos":["noun"],"ms":[{"def":"Untaian bunga atau hiasan.","src":"manual"}],"en":[{"def":"garland, especially an elaborate one adorned with gold, gemstones etc.","src":"enwikt"}],"pri":6}
 {"id":"ms_malaikat","k":"malaikat","pos":["noun"],"forms":["kemalaikatan"],"ms":[{"def":"Sejenis makhluk halus yang dicipta daripada cahaya dan menjadi pesuruh Allah.","src":"mswikt"}],"en":[{"def":"angel","src":"enwikt"}],"syn":["bidadari"],"ant":["syaitan","setan","iblis"],"pri":29}
 {"id":"ms_malaikat_maut","k":"malaikat maut","ms":[{"def":"Malaikat yang mencabut nyawa.","src":"manual"}],"en":[{"def":"Angel of Death","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_malak","k":"malak","pos":["noun"],"ms":[{"def":"Malaikat.","src":"manual"}],"en":[{"def":"angel","note":"messenger from a deity","src":"enwikt"}],"pri":8}
@@ -285,7 +285,7 @@
 {"id":"ms_malamut_Alaska","k":"malamut Alaska","pos":["noun"],"en":[{"def":"Alaskan Malamute","note":"Alaskan Malamute sled dog","src":"enwikt"}],"pri":5}
 {"id":"ms_malang","k":"malang","pos":["adj","noun"],"ipa":"/malaŋ/","forms":["kemalangan","semalang"],"ms":[{"def":"Nasib yang tidak baik.","src":"mswikt","pos":"adj"},{"def":"Dalam kedudukan atau posisi lintang.","src":"mswikt","pos":"adj"}],"en":[{"def":"adversity, misfortune, mischance","src":"enwikt","pos":"noun"},{"def":"unfortunate, calamitous, ill-fated","src":"enwikt","pos":"adj"}],"syn":["celaka","sial"],"pri":43}
 {"id":"ms_malangnya","k":"malangnya","pos":["adv"],"en":[{"def":"alas, regrettably, unfortunately","src":"wn"}],"pri":1}
-{"id":"ms_malang_tidak_berbau","k":"malang tidak berbau","pos":["noun","phrase"],"alt":["malang tak berbau"],"en":[{"def":"an unforeseen accident or unfortunate event","src":"enwikt","pos":"noun"},{"def":"accidents will happen","src":"enwikt","pos":"phrase"}],"pri":6}
+{"id":"ms_malang_tidak_berbau","k":"malang tidak berbau","pos":["noun","phrase"],"alt":["malang tak berbau"],"ms":[{"def":"Kemalangan tidak dapat diduga.","src":"manual","pos":"phrase"}],"en":[{"def":"an unforeseen accident or unfortunate event","src":"enwikt","pos":"noun"},{"def":"accidents will happen","src":"enwikt","pos":"phrase"}],"pri":6}
 {"id":"ms_malap","k":"malap","pos":["adj"],"ms":[{"def":"Kurang bercahaya atau bersinar.","src":"mswikt"}],"en":[{"def":"dim, faint","src":"manual"},{"def":"sluggish (of business)","src":"manual"}],"pri":10}
 {"id":"ms_malapetaka","k":"malapetaka","pos":["noun"],"ms":[{"def":"Suatu kejadian yang menyebabkan kerosakan yang tidak tersangka.","src":"mswikt"}],"en":[{"def":"catastrophe, disaster","src":"enwikt"}],"syn":["bahala","bala","bencana","celaka","cending","gerah","geroh","kemalangan","kempunan","kesialan","mara","marabahaya","merbahaya","musibah","musibat"],"ex":[{"ms":"Yang di Pertuan Agong dan Tengku Abdul Rahman telah mengirim kawat2 ta'ziah kapada Presiden Korea Selatan kerana malapetaka banjir di-negeri itu baru2 ini.","src":"mswikt","s":0}],"pri":28}
 {"id":"ms_malar","k":"malar","pos":["adj"],"forms":["pemalar"],"ms":[{"def":"Tidak berubah nilai atau sifat sepanjang satu tempoh.","src":"mswikt"}],"en":[{"def":"constant","src":"wn"},{"def":"continuous, uninterrupted","src":"wn"}],"syn":["pemalar"],"pri":23}
@@ -293,7 +293,7 @@
 {"id":"ms_malaria","k":"malaria","pos":["noun"],"ms":[{"def":"Penyakit demam yang dibawa nyamuk.","src":"manual"}],"en":[{"def":"malaria","note":"disease","src":"enwikt"}],"pri":8}
 {"id":"ms_malas","k":"malas","pos":["adj"],"ipa":"[mä.läs]","forms":["pemalas","kemalasan","bermalas-malas","memalaskan"],"comp":["burung malas"],"ms":[{"def":"Keadaan enggan atau tidak mahu melakukan sesuatu kerja atau perkara atas sebab-sebab atau alasan peribadi.","src":"mswikt"}],"en":[{"def":"indolent","src":"enwikt"},{"def":"lazy","src":"enwikt"}],"syn":["berat tulang"],"ant":["rajin"],"pri":38}
 {"id":"ms_malat","k":"malat","pos":["noun"],"ms":[{"def":"Garam atau ester asid malik.","src":"manual"}],"en":[{"def":"malate","note":"salt or ester of malic acid","src":"enwikt"}],"pri":8}
-{"id":"ms_malaun","k":"malaun","pos":["noun"],"en":[{"def":"the damned, the cursed","tag":["derogatory"],"src":"enwikt"}],"pri":6}
+{"id":"ms_malaun","k":"malaun","pos":["noun"],"ms":[{"def":"Orang yang dilaknat.","src":"manual"}],"en":[{"def":"the damned, the cursed","tag":["derogatory"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Malawi","k":"Malawi","pos":["name"],"ms":[{"def":"Sebuah negara di selatan Afrika.","src":"mswikt"}],"pri":4}
 {"id":"ms_Malayalam","k":"Malayalam","pos":["noun"],"ipa":"[malajalam]","en":[{"def":"Malayalam","src":"enwikt"}],"pri":5}
 {"id":"ms_Malaysia","k":"Malaysia","pos":["name"],"ipa":"/mə.le.sia/","forms":["kemalaysiaan","memalaysiakan","pemalaysiaan"],"comp":["Bahasa Malaysia","Malaysia Boleh","anak Malaysia"],"ms":[{"def":"Negara yang terletak di Asia Tenggara yang ibu negaranya Kuala Lumpur, bahasa rasmi dan bahasa kebangsaannya bahasa Melayu, dan agama rasminya agama Islam.","src":"mswikt"}],"en":[{"def":"Malaysia","src":"enwikt"}],"ex":[{"ms":"orang Malaysia","en":"Malaysian (person)","src":"enwikt"}],"pri":41}
@@ -322,7 +322,7 @@
 {"id":"ms_malu","k":"malu","pos":["adj"],"forms":["kemaluan","memalukan","memalu","malu-malu","semalu","kemalu-maluan","pemalu","berkemaluan","bermalu","bermalu-malu","bermalu-maluan","dimalui","dimalukan","dipermalukan","ketermaluan","memalui","mempermalu","mempermalukan","pemaluan","permalukan","semalu-malu","semalu-malunya","termalu","termalu-malu"],"comp":["malu-malu kucing","malu besar","malu hati","malu mata","malu semalu-malunya","malu-malu alah","malu-malu asam","malu-malu bahasa"],"ms":[{"def":"Berasa aib atau rendah diri kerana sesuatu.","src":"manual"},{"def":"Segan.","src":"manual"}],"en":[{"def":"shy","src":"enwikt"},{"def":"embarassed","src":"enwikt"},{"def":"ashamed","src":"enwikt"}],"syn":["segan","takut-takut"],"pri":42}
 {"id":"ms_malu-malu","k":"malu-malu","pos":["adj"],"root":"malu","ms":[{"def":"Berasa segan.","src":"manual"}],"en":[{"def":"shy, bashful","src":"manual"}],"syn":["pemalu"],"pri":15}
 {"id":"ms_malu-malu_kucing","k":"malu-malu kucing","pos":["adj"],"en":[{"def":"coy","src":"wn"}],"pri":1}
-{"id":"ms_mam","k":"mam","pos":["verb","intj"],"forms":["gimam"],"comp":["nak mam"],"en":[{"def":"alternative form of mampus","tag":["slang"],"src":"enwikt","of":"mampus","pos":"verb"}],"pri":6}
+{"id":"ms_mam","k":"mam","pos":["verb","intj"],"forms":["gimam"],"comp":["nak mam"],"ms":[{"def":"Bentuk ringkas bagi \"mampus\".","src":"manual","pos":"verb"}],"en":[{"def":"alternative form of mampus","tag":["slang"],"src":"enwikt","of":"mampus","pos":"verb"}],"pri":6}
 {"id":"ms_mama","k":"mama","pos":["noun"],"ms":[{"def":"Ibu, emak","src":"mswikt"}],"en":[{"def":"mum, mamma, mummy","src":"wn"},{"def":"mother, female parent","src":"wn"}],"syn":["emak"],"pri":7}
 {"id":"ms_mamah","k":"mamah","pos":["verb"],"ipa":"/mamah/","forms":["memamah","dimamah","mamahan","dimamahkan","memamahkan","pemamah","termamah"],"ms":[{"def":"Kunyah.","src":"manual"}],"en":[{"def":"to chew, to masticate, to munch","tag":["transitive"],"src":"enwikt"}],"syn":["kunyah"],"pri":16}
 {"id":"ms_mamahan","k":"mamahan","pos":["noun"],"root":"mamah","en":[{"def":"something chewed, cud","src":"manual"}],"pri":1}
@@ -375,7 +375,7 @@
 {"id":"ms_mandala","k":"mandala","pos":["noun"],"ms":[{"def":"Lukisan bulat suci Hindu dan Buddha.","src":"manual"}],"en":[{"def":"mandala","note":"Hindu design","src":"enwikt"}],"pri":8}
 {"id":"ms_mandat","k":"mandat","pos":["noun"],"ms":[{"def":"Kuasa yang diberikan untuk bertindak bagi pihak orang lain.","src":"manual"}],"en":[{"def":"mandate","src":"enwikt"}],"pri":20}
 {"id":"ms_mandatori","k":"mandatori","pos":["adj"],"ms":[{"def":"Mesti dilakukan atau diperlukan tanpa sebarang pilihan lain; wajib.","src":"mswikt"}],"en":[{"def":"mandatory, compulsory","src":"manual"}],"pri":7}
-{"id":"ms_mandek","k":"mandek","pos":["verb"],"en":[{"def":"to stop, stall","tag":["Indonesian"],"src":"manual"}],"pri":6}
+{"id":"ms_mandek","k":"mandek","pos":["verb"],"ms":[{"def":"Terhenti.","src":"manual"}],"en":[{"def":"to stop, stall","tag":["Indonesian"],"src":"manual"}],"pri":6}
 {"id":"ms_mandi","k":"mandi","pos":["verb"],"ipa":"[mänˈdi]","forms":["mandian","bermandikan","bermandi"],"comp":["tab mandi","mandi kerbau","mandi safar"],"ms":[{"def":"Membasuh badan diri dengan air untuk membersihkan diri.","src":"mswikt"}],"en":[{"def":"to shower","src":"enwikt"},{"def":"to bathe","src":"enwikt"}],"syn":["bersiram","memandikan"],"pri":46}
 {"id":"ms_mandian","k":"mandian","pos":["noun"],"root":"mandi","ms":[{"def":"Perbuatan mandi.","src":"mswikt"}],"pri":6}
 {"id":"ms_mandibel","k":"mandibel","pos":["noun"],"ms":[{"def":"Tulang rahang bawah.","src":"manual"}],"en":[{"def":"mandible","note":"lower jaw","src":"enwikt"},{"def":"jawbone","note":"bone of the lower jaw","src":"enwikt"}],"syn":["tulang rahang"],"pri":11}
@@ -417,11 +417,11 @@
 {"id":"ms_mangkuk_tingkat","k":"mangkuk tingkat","ms":[{"def":"Bekas makanan yang bersusun.","src":"manual"}],"en":[{"def":"tiffin carrier","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_mangsa","k":"mangsa","pos":["noun"],"forms":["pemangsa","memangsakan","pemangsaan","pemangsangan"],"ms":[{"def":"Orang yang menerima kesan buruk, tercedera atau terbunuh dalam suatu kejadian buruk.","src":"mswikt"},{"def":"Sesuatu yang dijadikan sasaran dalam suatu perbuatan buruk.","src":"mswikt"},{"def":"Haiwan yang diburu dan dijadikan makanan oleh pemangsa.","tag":["ekologi"],"src":"mswikt"}],"en":[{"def":"prey (animal preyed on by other animals)","src":"enwikt"},{"def":"victim","tag":["figurative"],"src":"enwikt"}],"syn":["korban"],"ant":["pemangsa"],"ex":[{"ms":"Tikus merupakan mangsa kepada helang dan burung hantu.","en":"Rats are prey to eagles and owls.","src":"enwikt"},{"ms":"Ada mangsa yang tidak bersuara kerana takut dikecam orang kenalan.","en":"There are victims who don't speak up because they are worried they would be berated by their close ones.","src":"enwikt"}],"pri":53}
 {"id":"ms_mangsi","k":"mangsi","pos":["noun"],"ms":[{"def":"Dakwat hitam.","src":"manual"}],"en":[{"def":"ink","src":"enwikt"}],"syn":["dakwat","tinta"],"pri":8}
-{"id":"ms_mangun","k":"mangun","pos":["noun"],"en":[{"def":"rainbow","tag":["dialectal","Negeri Sembilan"],"src":"enwikt"}],"pri":6}
+{"id":"ms_mangun","k":"mangun","pos":["noun"],"ms":[{"def":"Pelangi.","src":"manual"}],"en":[{"def":"rainbow","tag":["dialectal","Negeri Sembilan"],"src":"enwikt"}],"pri":6}
 {"id":"ms_manhaj","k":"manhaj","pos":["noun"],"ms":[{"def":"Gaya membuat sesuatu; cara, kaedah.","src":"mswikt"},{"def":"Set pemikiran yang dijadikan asas untuk melakukan dan menetapkan sesuatu; doktrin.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"method","note":"process by which a task is completed","src":"enwikt"}],"pri":14}
 {"id":"ms_mani","k":"mani","pos":["noun"],"ms":[{"def":"Cecair pembiakan lelaki.","src":"manual"}],"en":[{"def":"semen","note":"male reproductive fluid","src":"enwikt"}],"syn":["sperma"],"pri":24}
 {"id":"ms_mania","k":"mania","pos":["noun"],"en":[{"def":"mania, manic disorder","src":"wn"}],"pri":1}
-{"id":"ms_maniak","k":"maniak","pos":["noun"],"ipa":"[ma.ni.jak]","en":[{"def":"maniac","tag":["psychology"],"src":"enwikt"}],"pri":6}
+{"id":"ms_maniak","k":"maniak","pos":["noun"],"ipa":"[ma.ni.jak]","ms":[{"def":"Orang yang tergila-gila akan sesuatu.","src":"manual"}],"en":[{"def":"maniac","tag":["psychology"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Manichaeisme","k":"Manichaeisme","pos":["noun"],"en":[{"def":"Manichaeanism, Manichaeism","src":"wn"}],"pri":0}
 {"id":"ms_manifestasi","k":"manifestasi","pos":["noun"],"en":[{"def":"manifestation","src":"wn"}],"pri":1}
 {"id":"ms_manifesto","k":"manifesto","pos":["noun"],"forms":["bermanifesto"],"ms":[{"def":"Suatu deklarasi atau senarai dasar dan hasrat parti politik; lazimnya dikeluarkan sempena pilihan raya.","src":"mswikt"},{"def":"Kenyataan dasar, hasrat dan pandangan seseorang atau kelompok.","src":"mswikt"}],"en":[{"def":"manifesto","src":"manual"}],"pri":7}
@@ -430,7 +430,7 @@
 {"id":"ms_manik-manik","k":"manik-manik","pos":["noun"],"en":[{"def":"bead","src":"wn"}],"pri":2}
 {"id":"ms_Manila","k":"Manila","pos":["name"],"ms":[{"def":"Ibu negara Filipina.","src":"manual"}],"en":[{"def":"Manila","note":"capital of the Philippines","src":"enwikt"}],"pri":9}
 {"id":"ms_manipulasi","k":"manipulasi","pos":["noun"],"forms":["pemanipulasi"],"ms":[{"def":"Pengendalian secara licik untuk kepentingan diri.","src":"manual"}],"en":[{"def":"manipulation","src":"manual"}],"pri":13}
-{"id":"ms_manipulatif","k":"manipulatif","pos":["adj"],"ipa":"[ma.ni.pu.la.tif]","en":[{"def":"manipulative","src":"enwikt"}],"pri":6}
+{"id":"ms_manipulatif","k":"manipulatif","pos":["adj"],"ipa":"[ma.ni.pu.la.tif]","ms":[{"def":"Suka mempengaruhi orang secara licik.","src":"manual"}],"en":[{"def":"manipulative","src":"enwikt"}],"pri":6}
 {"id":"ms_manira","k":"manira","pos":["pron"],"ipa":"/ma.ni.ra/","ms":[{"def":"Aku.","tag":["sastera"],"src":"mswikt"},{"def":"Kita.","tag":["sastera"],"src":"mswikt"}],"en":[{"def":"I (me, my)","tag":["classical"],"src":"enwikt"},{"def":"we (us, our)","tag":["classical"],"src":"enwikt"}],"pri":12}
 {"id":"ms_manis","k":"manis","pos":["adj"],"ipa":"/manis/","forms":["manisan","nisan","memaniskan","misan","pemanis","kemanisan","manis-manisan","memanis","mempermanis","bermanis"],"comp":["kayu manis","mempermanis","kurang manis","bermanis-manis","memanis-manis"],"ms":[{"def":"Keadaan rasa suatu makanan atau minuman seperti rasa gula.","src":"mswikt"},{"def":"Keadaan suatu rupa atau kenyataan yang menarik. Manisku","src":"mswikt"}],"en":[{"def":"sweet","tag":["of taste"],"src":"enwikt"},{"def":"attractive; lovely","src":"enwikt"}],"pri":58}
 {"id":"ms_manisan","k":"manisan","pos":["noun"],"root":"manis","ms":[{"def":"Makanan-makanan yang manis seperti gula-gula.","src":"mswikt"}],"en":[{"def":"nectar; sugared fruit","src":"enwikt"}],"syn":["madu"],"pri":25}
@@ -440,11 +440,11 @@
 {"id":"ms_manja","k":"manja","pos":["adj"],"forms":["memanjakan","bermanja-manja","bermanja","manjaan","memanja","termanja-manja","mempermanjakan"],"ms":[{"def":"Perangai yang selalu mahu diturut kehendaknya","src":"mswikt"},{"def":"Terlalu ramah kepada seseorang atau sesuatu","src":"mswikt"},{"def":"Lunak","tag":["berkenaan suara"],"src":"mswikt"}],"en":[{"def":"friendly","src":"enwikt"},{"def":"pampered; spoiled","src":"enwikt"}],"syn":["memanjakan"],"pri":37}
 {"id":"ms_manjaan","k":"manjaan","pos":["noun"],"root":"manja","ms":[{"def":"(orang atau haiwan peliharaan) yang dimanjakan","src":"mswikt"}],"pri":6}
 {"id":"ms_manjang","k":"manjang","pos":["adj"],"ms":[{"def":"Berpanjangan","src":"mswikt"}],"ex":[{"ms":"Dari tadi miker duk sini manjang, pikior ape?","src":"mswikt","s":0}],"pri":23}
-{"id":"ms_manjanik","k":"manjanik","pos":["noun"],"en":[{"def":"trebuchet","src":"enwikt"}],"pri":6}
+{"id":"ms_manjanik","k":"manjanik","pos":["noun"],"ms":[{"def":"Alat perang lama untuk melontar batu.","src":"manual"}],"en":[{"def":"trebuchet","src":"enwikt"}],"pri":6}
 {"id":"ms_Manjung","k":"Manjung","pos":["name"],"en":[{"def":"a district in Perak, Malaysia","src":"enwikt"}],"pri":5}
 {"id":"ms_manjur","k":"manjur","pos":["adj"],"en":[{"def":"effective, efficacious","tag":["Indonesian"],"src":"manual"}],"syn":["mujarab","mustajab"],"pri":2}
 {"id":"ms_mano","k":"mano","pos":["adv"],"ms":[{"def":"Mana","tag":["dialek","Riau"],"src":"mswikt"}],"pri":8}
-{"id":"ms_manoi","k":"manoi","pos":["adv"],"en":[{"def":"alternative form of mana","tag":["slang"],"src":"enwikt","of":"mana"}],"pri":6}
+{"id":"ms_manoi","k":"manoi","pos":["adv"],"ms":[{"def":"Bentuk lain bagi \"mana\".","src":"manual"}],"en":[{"def":"alternative form of mana","tag":["slang"],"src":"enwikt","of":"mana"}],"pri":6}
 {"id":"ms_manometer","k":"manometer","pos":["noun"],"ms":[{"def":"Alat mengukur tekanan gas.","src":"manual"}],"en":[{"def":"manometer","note":"instrument to measure pressure","src":"enwikt"}],"pri":8}
 {"id":"ms_manor","k":"manor","pos":["noun"],"en":[{"def":"manor, manor house","src":"wn"},{"def":"castle, palace","src":"wn"}],"pri":1}
 {"id":"ms_manset","k":"manset","pos":["noun"],"en":[{"def":"cuff, turnup","src":"wn","tag":["Indonesian"]}],"pri":1}
@@ -454,7 +454,7 @@
 {"id":"ms_mantau","k":"mantau","pos":["noun"],"ms":[{"def":"Roti kukus Cina tanpa inti.","src":"manual"}],"en":[{"def":"mantou","tag":["cuisine"],"src":"enwikt"}],"pri":8}
 {"id":"ms_mantel","k":"mantel","pos":["noun"],"ms":[{"def":"Lapisan dalaman Bumi di bawah kerak.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"mantle","note":"geology: layer of Earth","src":"enwikt"}],"pri":23}
 {"id":"ms_mantera","k":"mantera","pos":["noun"],"ms":[{"def":"Kata-kata yang dipercayai mempunyai kuasa ghaib.","src":"manual"}],"en":[{"def":"spell","note":"magical incantation","src":"enwikt"},{"def":"mantra","note":"the hymn portions of the Vedas","src":"enwikt"},{"def":"incantation","note":"process","src":"enwikt"}],"syn":["sihir","serapah","jampi"],"pri":25}
-{"id":"ms_manteri","k":"manteri","pos":["noun"],"comp":["manteri berchiri","manteri bertauliah"],"en":[{"def":"a group of royal dignitaries within the Sultanate of Brunei whose position ranks the fourth-highest official in the country behind the Sultan","tag":["Brunei"],"src":"enwikt"}],"pri":6}
+{"id":"ms_manteri","k":"manteri","pos":["noun"],"comp":["manteri berchiri","manteri bertauliah"],"ms":[{"def":"Pembesar istana di Brunei.","src":"manual"}],"en":[{"def":"a group of royal dignitaries within the Sultanate of Brunei whose position ranks the fourth-highest official in the country behind the Sultan","tag":["Brunei"],"src":"enwikt"}],"pri":6}
 {"id":"ms_mantik","k":"mantik","pos":["noun"],"forms":["memantik"],"ms":[{"def":"Ilmu berkenaan aliran atau jalan berkenaan sebab dan akibat kejadian berdasarkan akal; logik.","src":"mswikt"}],"en":[{"def":"logic","note":"method of human thought","src":"enwikt"}],"syn":["logik"],"pri":15}
 {"id":"ms_mantra","k":"mantra","pos":["noun"],"alt":["mantera"],"ms":[{"def":"Kata-kata yang dipercayai mempunyai kuasa ghaib.","src":"manual"}],"en":[{"def":"incantation","src":"enwikt"},{"def":"mantra","src":"enwikt"}],"syn":["jampi"],"pri":8}
 {"id":"ms_mantul","k":"mantul","pos":["adj"],"ipa":"/man.tul/","forms":["memantulkan"],"ms":[{"def":"Sangat mantap.","tag":["slanga"],"src":"mswikt"}],"en":[{"def":"extraordinary, wonderful","tag":["slang"],"src":"enwikt"}],"ex":[{"ms":"Saya juga bersyukur kerana Allah kurniakan saya perjalanan hidup yang sangat mantul dan dapat mengetahui sejauh mana kegilaan orang kita dalam media sosial.","src":"mswikt","s":0}],"pri":22}
@@ -482,7 +482,7 @@
 {"id":"ms_maraton","k":"maraton","pos":["noun"],"ms":[{"def":"Lumba lari sejauh kira-kira 42 kilometer.","src":"manual"}],"en":[{"def":"marathon","src":"manual"}],"pri":13}
 {"id":"ms_marcapada","k":"marcapada","pos":["noun"],"ms":[{"def":"Dunia kini (berbanding alam akhirat).","src":"mswikt"}],"pri":18}
 {"id":"ms_marem","k":"marem","pos":["adj"],"en":[{"def":"content, contented","src":"wn","tag":["Indonesian"]}],"pri":1}
-{"id":"ms_Maret","k":"Maret","pos":["name"],"ipa":"[ma.rət]","en":[{"def":"March (third month of the Gregorian calendar)","tag":["Indonesia"],"src":"enwikt"}],"syn":["Mac"],"pri":6}
+{"id":"ms_Maret","k":"Maret","pos":["name"],"ipa":"[ma.rət]","ms":[{"def":"Bulan Mac.","src":"manual"}],"en":[{"def":"March (third month of the Gregorian calendar)","tag":["Indonesia"],"src":"enwikt"}],"syn":["Mac"],"pri":6}
 {"id":"ms_marga","k":"marga","pos":["noun"],"en":[{"def":"clan, family name","src":"manual"}],"syn":["nama keluarga"],"pri":1}
 {"id":"ms_margay","k":"margay","pos":["noun"],"ms":[{"def":"Kucing liar kecil Amerika yang pandai memanjat.","src":"manual"}],"en":[{"def":"margay","note":"Leopardus wiedii","src":"enwikt"}],"pri":8}
 {"id":"ms_margin","k":"margin","pos":["noun"],"en":[{"def":"border, margin, perimeter","src":"wn"}],"pri":2}
@@ -503,7 +503,7 @@
 {"id":"ms_markas","k":"markas","pos":["noun"],"ms":[{"def":"Pusat pasukan tentera atau pertubuhan.","src":"manual"}],"en":[{"def":"HQ, military headquarters","src":"wn"}],"pri":7}
 {"id":"ms_markatur","k":"markatur","pos":["noun"],"ms":[{"def":"Pen berdakwat tebal.","src":"manual"}],"en":[{"def":"marker pen","note":"pen","src":"enwikt"}],"pri":8}
 {"id":"ms_markisa","k":"markisa","pos":["noun"],"ms":[{"def":"Buah bulat berisi biji berair yang masam manis.","src":"manual"}],"en":[{"def":"passion fruit","note":"plant","src":"enwikt"}],"pri":14}
-{"id":"ms_Markus","k":"Markus","pos":["name"],"en":[{"def":"Mark","note":"the Evangelist","src":"enwikt"}],"pri":6}
+{"id":"ms_Markus","k":"Markus","pos":["name"],"ms":[{"def":"Penulis salah satu kitab Injil.","src":"manual"}],"en":[{"def":"Mark","note":"the Evangelist","src":"enwikt"}],"pri":6}
 {"id":"ms_marlin","k":"marlin","pos":["noun"],"ms":[{"def":"Ikan laut besar yang muncungnya seperti tombak.","src":"manual"}],"en":[{"def":"marlin","note":"game fish with a pointed upper jaw","src":"enwikt"}],"pri":8}
 {"id":"ms_marmalad","k":"marmalad","pos":["noun"],"en":[{"def":"marmalade","src":"wn"}],"syn":["selai"],"pri":1}
 {"id":"ms_marmar","k":"marmar","pos":["noun"],"ipa":"/marmar/","ms":[{"def":"Batu licin untuk lantai dan bangunan.","src":"manual"}],"en":[{"def":"marble (building material)","src":"enwikt"}],"syn":["pualam"],"pri":8}
@@ -605,7 +605,7 @@
 {"id":"ms_masyarakat","k":"masyarakat","pos":["noun"],"forms":["kemasyarakatan","pemasyarakatan","bermasyarakat","memasyarakatkan","dimasyarakatkan","masyarakatkan","memasyarakat","semasyarakat"],"comp":["sampah masyarakat","masyarakat ramai","masyarakat majmuk"],"alt":["masarakat","musyarakah","musyarakat"],"ms":[{"def":"Kumpulan manusia yang hidup bersama (di sesuatu tempat dengan aturan dan cara tertentu), pergaulan hidup.","src":"mswikt"},{"def":"Keseluruhan hubungan sosial antara kumpulan haiwan.","src":"mswikt"}],"en":[{"def":"society","src":"enwikt"}],"syn":["mujtamak","bangsa","komuniti","golongan"],"ex":[{"ms":"Menjadi guru ialah sebaik-baik pekerjaan di sisi masyarakat.","src":"mswikt","s":0},{"ms":"masyarakat berbilang kaum","en":"multiracial society","src":"enwikt"}],"pri":54}
 {"id":"ms_masyarakat_idaman","k":"masyarakat idaman","pos":["noun"],"ms":[{"def":"Masyarakat yang sempurna.","src":"manual"}],"en":[{"def":"ideal society; utopia","src":"enwikt"}],"pri":6}
 {"id":"ms_masyarakatkan","k":"masyarakatkan","pos":["verb"],"root":"masyarakat","ms":[{"def":"Jadikan biasa dalam masyarakat.","src":"manual"}],"en":[{"def":"to make popular","src":"enwikt"}],"pri":6}
-{"id":"ms_masyarakat_madani","k":"masyarakat madani","pos":["noun"],"en":[{"def":"civilised society","src":"enwikt"}],"pri":6}
+{"id":"ms_masyarakat_madani","k":"masyarakat madani","pos":["noun"],"ms":[{"def":"Masyarakat yang maju, adil dan bertamadun.","src":"manual"}],"en":[{"def":"civilised society","src":"enwikt"}],"pri":6}
 {"id":"ms_masyarakat_majmuk","k":"masyarakat majmuk","ms":[{"def":"Masyarakat yang terdiri daripada beberapa bangsa (kumpulan etnik atau suku bangsa dsb).","src":"mswikt"}],"pri":6}
 {"id":"ms_masyarakat_ramai","k":"masyarakat ramai","pos":["noun"],"ms":[{"def":"Orang (khalayak) ramai.","src":"mswikt"}],"en":[{"def":"the public","src":"manual"}],"syn":["khalayak ramai"],"pri":7}
 {"id":"ms_masyhur","k":"masyhur","pos":["adj"],"forms":["kemasyhuran","termasyhur","pemasyhuran","memasyhurkan"],"ms":[{"def":"Dikenal atau diberi perhatian orang ramai.","src":"mswikt"}],"en":[{"def":"famous (well known)","src":"enwikt"}],"syn":["popular","terkenal"],"pri":34}
@@ -679,8 +679,8 @@
 {"id":"ms_mati_rasa","k":"mati rasa","pos":["adj"],"en":[{"def":"numb, asleep, benumbed","src":"wn"}],"pri":1}
 {"id":"ms_mati_suri","k":"mati suri","pos":["noun"],"en":[{"def":"suspended animation, near-death state","src":"manual"}],"pri":1}
 {"id":"ms_mati_syahid","k":"mati syahid","pos":["verb"],"ms":[{"def":"Mati kerana membela agama.","src":"manual"}],"en":[{"def":"to martyr","src":"enwikt"}],"pri":7}
-{"id":"ms_mati_tidak_kerana_sumpah,_hidup_tidak_kerana_kaul","k":"mati tidak kerana sumpah, hidup tidak kerana kaul","pos":["phrase"],"en":[{"def":"Life and death is fated","src":"enwikt"}],"pri":6}
-{"id":"ms_Matius","k":"Matius","pos":["name"],"en":[{"def":"Matthew","note":"biblical disciple","src":"enwikt"}],"pri":6}
+{"id":"ms_mati_tidak_kerana_sumpah,_hidup_tidak_kerana_kaul","k":"mati tidak kerana sumpah, hidup tidak kerana kaul","pos":["phrase"],"ms":[{"def":"Hidup dan mati ditentukan oleh takdir.","src":"manual"}],"en":[{"def":"Life and death is fated","src":"enwikt"}],"pri":6}
+{"id":"ms_Matius","k":"Matius","pos":["name"],"ms":[{"def":"Penulis salah satu kitab Injil.","src":"manual"}],"en":[{"def":"Matthew","note":"biblical disciple","src":"enwikt"}],"pri":6}
 {"id":"ms_mat_jambu","k":"mat jambu","pos":["noun"],"ms":[{"def":"Lelaki yang cantik rupanya.","src":"manual"}],"en":[{"def":"a pretty boy","tag":["Malaysia","slang"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Mat_Jargon","k":"Mat Jargon","en":[{"def":"Wan Ahmad Fayhsal","src":"enwikt"}],"pri":4}
 {"id":"ms_mat_jiwang","k":"mat jiwang","pos":["noun"],"ms":[{"def":"Lelaki yang suka lagu cinta yang sentimental.","src":"manual"}],"en":[{"def":"a sentimental music guy, associated with the 80s and 90s music era","tag":["Malaysia","slang"],"src":"enwikt"},{"def":"a romantic or sentimental guy, a lovesick or softie","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["mat bunga"],"pri":6}
@@ -709,7 +709,7 @@
 {"id":"ms_matriks","k":"matriks","pos":["noun"],"ms":[{"def":"Suatu persekitaran atau konteks dalam suatu tempat.","src":"mswikt"},{"def":"Suatu kumpulan tertib nombor atau pemboleh ubah yang disusun dalam suatu susunan segi empat yang digunakan dalam kiraan-kiraan tertentu.","tag":["matematik"],"src":"mswikt"}],"en":[{"def":"matrix","note":"9. math: rectangular arrangement of numbers or terms","src":"enwikt"}],"pri":16}
 {"id":"ms_matrikulasi","k":"matrikulasi","pos":["noun"],"ms":[{"def":"Tahap pengajian sebelum melanjutkan pengajian ijazah; prauniversiti.","src":"mswikt"}],"en":[{"def":"matriculation","note":"enrollment in a college or university","src":"enwikt"}],"pri":14}
 {"id":"ms_matrilineal","k":"matrilineal","pos":["adj"],"ipa":"/matrilineal/","ms":[{"def":"Berkenaan hubungan kekeluargaan atau keturunan menerusi garis ke­turunan sebelah perempuan atau sebelah ibu.","src":"mswikt"}],"en":[{"def":"matrilineal","tag":["anthropology"],"src":"enwikt"}],"ant":["patrilineal"],"pri":14}
-{"id":"ms_mat_ri_ye","k":"mat ri ye","pos":["phrase"],"alt":["matriye"],"en":[{"def":"alternative form of selamat Hari Raya","tag":["slang","text messaging"],"src":"enwikt","of":"selamat Hari Raya"}],"pri":6}
+{"id":"ms_mat_ri_ye","k":"mat ri ye","pos":["phrase"],"alt":["matriye"],"ms":[{"def":"Bentuk ringkas bagi \"selamat Hari Raya\".","src":"manual"}],"en":[{"def":"alternative form of selamat Hari Raya","tag":["slang","text messaging"],"src":"enwikt","of":"selamat Hari Raya"}],"pri":6}
 {"id":"ms_matriye","k":"matriye","pos":["phrase"],"alt":["mat ri ye"],"ms":[{"def":"Ejaan alternatif bagi selamat hari raya","tag":["slanga"],"of":"selamat hari raya","src":"mswikt"}],"en":[{"def":"alternative form of selamat Hari Raya","tag":["slang","text messaging"],"src":"enwikt","of":"selamat Hari Raya"}],"pri":12}
 {"id":"ms_Matriyer","k":"Matriyer","pos":["phrase"],"en":[{"def":"alternative form of selamat Hari Raya","tag":["slang","text messaging"],"src":"enwikt","of":"selamat Hari Raya"}],"pri":4}
 {"id":"ms_mat_rok","k":"mat rok","pos":["noun"],"ms":[{"def":"Lelaki yang minat muzik rock.","src":"manual"}],"en":[{"def":"a rock fan, associated with the 80s and 90s rock and heavy metal subcultures","tag":["Malaysia","slang"],"src":"enwikt"}],"pri":6}
@@ -742,7 +742,7 @@
 {"id":"ms_mawar","k":"mawar","pos":["noun"],"ms":[{"def":"Suatu bunga berwarna merah yang biasa dikaitkan dengan bau yang harum.","src":"mswikt"}],"en":[{"def":"rose (flower)","src":"enwikt"}],"syn":["ros"],"pri":35}
 {"id":"ms_mawas","k":"mawas","pos":["noun","verb"],"forms":["memawas"],"ms":[{"def":"Orang utan.","src":"manual","pos":"noun"},{"def":"Memperhatikan dan berjaga-jaga.","src":"manual","pos":"verb"}],"en":[{"def":"animals in the family Pongidae: chimpanzee, orangutan","src":"enwikt","pos":"noun"},{"def":"to observe","tag":["Java"],"src":"enwikt","pos":"verb"},{"def":"Baccaurea brevipes (a type of tree and its fruit)","src":"enwikt","pos":"noun"}],"syn":["beruk","monyet"],"pri":27}
 {"id":"ms_maya","k":"maya","pos":["adj"],"forms":["main","wargamaya"],"ms":[{"def":"Tidak wujud secara nyata atau dalam dunia tampak.","src":"mswikt"},{"def":"Wujud di dalam komputer atau alam siber.","src":"mswikt"}],"en":[{"def":"illusionary","src":"enwikt"},{"def":"virtual","src":"enwikt"}],"pri":39}
-{"id":"ms_Mayang","k":"Mayang","pos":["name"],"en":[{"def":"Virgo","note":"constellation","src":"enwikt"}],"pri":6}
+{"id":"ms_Mayang","k":"Mayang","pos":["name"],"ms":[{"def":"Buruj Virgo.","src":"manual"}],"en":[{"def":"Virgo","note":"constellation","src":"enwikt"}],"pri":6}
 {"id":"ms_mayapada","k":"mayapada","pos":["noun"],"ipa":"/majapada/","ms":[{"def":"Dunia.","tag":["sastera"],"src":"mswikt"}],"pri":18}
 {"id":"ms_mayat","k":"mayat","pos":["noun"],"ipa":"/ˈmajat̚/","alt":["mait"],"ms":[{"def":"Badan orang yang sudah mati.","src":"mswikt"}],"en":[{"def":"corpse","src":"enwikt"}],"syn":["jenazah","bangkai","batang"],"pri":40}
 {"id":"ms_mayday","k":"mayday","pos":["noun"],"ms":[{"def":"Isyarat kecemasan kapal atau pesawat.","src":"manual"}],"en":[{"def":"mayday","note":"international distress signal used by shipping and aircraft","src":"enwikt"}],"pri":8}
@@ -838,7 +838,7 @@
 {"id":"ms_Mekdi","k":"Mekdi","pos":["name"],"ms":[{"def":"Sebuah restoran McDonald's.","tag":["slanga","Malaysia","bahasa basahan"],"src":"mswikt"}],"en":[{"def":"a McDonald's restaurant","src":"enwikt"}],"pri":11}
 {"id":"ms_mekonat","k":"mekonat","pos":["noun"],"ms":[{"def":"Garam atau ester asid mekonik.","src":"manual"}],"en":[{"def":"meconate","src":"enwikt"}],"pri":8}
 {"id":"ms_mekonium","k":"mekonium","pos":["noun"],"ms":[{"def":"Najis pertama bayi.","src":"manual"}],"en":[{"def":"meconium","note":"contents of the fetal intestines","src":"enwikt"}],"pri":8}
-{"id":"ms_Meksiko","k":"Meksiko","pos":["name"],"en":[{"def":"Mexico","note":"country","src":"enwikt"}],"pri":6}
+{"id":"ms_Meksiko","k":"Meksiko","pos":["name"],"ms":[{"def":"Negara di selatan Amerika Syarikat.","src":"manual"}],"en":[{"def":"Mexico","note":"country","src":"enwikt"}],"pri":6}
 {"id":"ms_mel","k":"mel","pos":["noun"],"forms":["e-mel"],"comp":["mel elektronik","mel udara"],"ms":[{"def":"Surat dan bungkusan yang dihantar melalui pos.","src":"manual"}],"en":[{"def":"mail","tag":["uncommon","mostly in compounds"],"src":"enwikt"}],"syn":["pos","surat"],"pri":17}
 {"id":"ms_melabel","k":"melabel","pos":["verb"],"root":"label","ms":[{"def":"Melekatkan label.","src":"manual"}],"en":[{"def":"to put a label on something","src":"enwikt"},{"def":"active of label","of":"label","src":"enwikt"}],"pri":20}
 {"id":"ms_melabrak","k":"melabrak","pos":["verb"],"en":[{"def":"to attack, lay into","src":"manual"}],"pri":1}
@@ -898,7 +898,7 @@
 {"id":"ms_melampaui_keraguan_munasabah","k":"melampaui keraguan munasabah","pos":["phrase"],"ms":[{"def":"Terbukti sehingga tidak ada keraguan yang wajar.","src":"manual"}],"en":[{"def":"beyond a reasonable doubt","tag":["law"],"src":"enwikt"}],"pri":8}
 {"id":"ms_melampiaskan","k":"melampiaskan","pos":["verb"],"en":[{"def":"to vent, give free rein to","tag":["Indonesian"],"src":"manual"}],"pri":5}
 {"id":"ms_melampiri","k":"melampiri","pos":["verb"],"en":[{"def":"to attach to, enclose with","src":"manual"}],"pri":4}
-{"id":"ms_melampirkan","k":"melampirkan","pos":["verb"],"en":[{"def":"to attach, enclose","src":"manual"}],"pri":6}
+{"id":"ms_melampirkan","k":"melampirkan","pos":["verb"],"ms":[{"def":"Menyertakan bersama surat atau dokumen.","src":"manual"}],"en":[{"def":"to attach, enclose","src":"manual"}],"pri":6}
 {"id":"ms_melampung","k":"melampung","pos":["verb"],"en":[{"def":"to float","src":"manual"}],"pri":1}
 {"id":"ms_melamun","k":"melamun","pos":["verb"],"ipa":"/məlamun/","root":"lamun","forms":["lamunan"],"ms":[{"def":"Berkhayal.","src":"manual"}],"en":[{"def":"to daydream, to be lost in thought","src":"enwikt"}],"syn":["berkhayal","berangan"],"ex":[{"ms":"Dia sedang melamun di tepi tingkap.","en":"He is daydreaming by the window.","src":"enwikt"},{"ms":"Saya melamun tentang masa depan.","en":"I am daydreaming about the future.","src":"enwikt"}],"pri":26}
 {"id":"ms_Melanau","k":"Melanau","pos":["noun","name"],"en":[{"def":"a member of people who live on the island of Borneo, primarily in Sarawak, Malaysia, but also in Kalimantan, Indonesia","src":"enwikt","pos":"noun"},{"def":"Their language","src":"enwikt","pos":"name"}],"pri":4}
@@ -936,7 +936,7 @@
 {"id":"ms_melantasi","k":"melantasi","pos":["verb"],"root":"lantas","en":[{"def":"to pierce through","src":"manual"}],"pri":1}
 {"id":"ms_melantik","k":"melantik","pos":["verb"],"root":"lantik","ms":[{"def":"Memberikan jawatan kepada seseorang.","src":"manual"}],"en":[{"def":"to appoint","src":"manual"},{"def":"to inaugurate, swear in","src":"manual"}],"pri":15}
 {"id":"ms_melanting","k":"melanting","pos":["verb"],"en":[{"def":"to fling","src":"manual"},{"def":"to be flung","src":"manual"}],"pri":5}
-{"id":"ms_melantingkan","k":"melantingkan","pos":["verb"],"en":[{"def":"to fling, hurl","src":"manual"}],"pri":6}
+{"id":"ms_melantingkan","k":"melantingkan","pos":["verb"],"ms":[{"def":"Melontarkan.","src":"manual"}],"en":[{"def":"to fling, hurl","src":"manual"}],"pri":6}
 {"id":"ms_melantun","k":"melantun","pos":["verb"],"ms":[{"def":"Memantul balik.","src":"manual"}],"en":[{"def":"to ricochet","note":"to rebound","src":"enwikt"}],"syn":["memantul","membingkas","mengambul","menganjal","melambung","mengambung"],"pri":16}
 {"id":"ms_melantunkan","k":"melantunkan","pos":["verb"],"en":[{"def":"to bounce, reflect","src":"manual"}],"pri":1}
 {"id":"ms_melantur","k":"melantur","pos":["verb"],"en":[{"def":"to digress, stray from the point","src":"manual"}],"pri":1}
@@ -1017,13 +1017,13 @@
 {"id":"ms_meledakkan","k":"meledakkan","pos":["verb"],"en":[{"def":"to blow up, detonate","src":"manual"}],"pri":5}
 {"id":"ms_meleding","k":"meleding","pos":["verb"],"en":[{"def":"to warp, buckle","src":"manual"}],"pri":1}
 {"id":"ms_meledingkan","k":"meledingkan","pos":["verb"],"en":[{"def":"to warp","src":"manual"}],"syn":["meleding"],"pri":1}
-{"id":"ms_meledos","k":"meledos","pos":["verb"],"en":[{"def":"to burst with a pop","src":"manual"}],"pri":6}
+{"id":"ms_meledos","k":"meledos","pos":["verb"],"ms":[{"def":"Pecah dengan bunyi letusan kecil.","src":"manual"}],"en":[{"def":"to burst with a pop","src":"manual"}],"pri":6}
 {"id":"ms_meleduk","k":"meleduk","pos":["verb"],"root":"leduk","ms":[{"def":"Meletup.","src":"manual"}],"en":[{"def":"to explode, burst","src":"manual"}],"pri":6}
 {"id":"ms_melega","k":"melega","pos":["verb"],"en":[{"def":"to widen, clear","src":"manual"}],"pri":1}
 {"id":"ms_melegakan","k":"melegakan","pos":["verb"],"root":"lega","ms":[{"def":"Mengurangkan sakit, bimbang atau kesusahan.","src":"manual"}],"en":[{"def":"to relieve; to alleviate; to soothe","src":"enwikt"}],"pri":25}
 {"id":"ms_melegarkan","k":"melegarkan","pos":["verb"],"en":[{"def":"to circulate, turn round","src":"manual"}],"pri":4}
 {"id":"ms_meleis","k":"meleis","pos":["noun"],"ipa":"/mə.leis/","ms":[{"def":"Suatu gelaran yang tidak berunsur rasis kepada sebilangan atau keseluruhan kaum Melayu, terutamanya yang berperibadian atau berfahaman konservatif.","tag":["Malaysia","slanga Internet"],"src":"mswikt"}],"en":[{"def":"Malay people who behave with a backwards attitude, especially with conservative, racist, or extremely religious views","tag":["humorous","internet slang","derogatory","offensive"],"src":"enwikt"}],"pri":12}
-{"id":"ms_melejang","k":"melejang","pos":["verb"],"en":[{"def":"to kick","src":"manual"}],"pri":6}
+{"id":"ms_melejang","k":"melejang","pos":["verb"],"ms":[{"def":"Menendang.","src":"manual"}],"en":[{"def":"to kick","src":"manual"}],"pri":6}
 {"id":"ms_melejangkan","k":"melejangkan","pos":["verb"],"en":[{"def":"to kick","src":"wn"}],"pri":1}
 {"id":"ms_melejang-lejangkan","k":"melejang-lejangkan","pos":["verb"],"en":[{"def":"to kick","src":"wn"}],"pri":1}
 {"id":"ms_melejit","k":"melejit","pos":["verb"],"ms":[{"def":"Bergerak keluar dengan pantas.","src":"manual"}],"en":[{"def":"to shoot up","src":"manual"},{"def":"to dart off","src":"manual"}],"pri":10}
@@ -1093,7 +1093,7 @@
 {"id":"ms_melentuk","k":"melentuk","pos":["verb"],"en":[{"def":"to bend, lean","src":"manual"}],"pri":1}
 {"id":"ms_melentukkan","k":"melentukkan","pos":["verb"],"en":[{"def":"to bend, tilt","src":"manual"}],"syn":["melentur","kelok"],"pri":1}
 {"id":"ms_melentur","k":"melentur","pos":["verb"],"root":"lentur","en":[{"def":"to bend, flex, curl","src":"manual"}],"syn":["membengkokkan","melengkungkan","kelok","melentukkan"],"pri":3}
-{"id":"ms_melentur_buluh_biarlah_dari_rebungnya","k":"melentur buluh biarlah dari rebungnya","pos":["verb"],"en":[{"def":"to train or educate from a young age","tag":["idiomatic"],"src":"enwikt"}],"pri":6}
+{"id":"ms_melentur_buluh_biarlah_dari_rebungnya","k":"melentur buluh biarlah dari rebungnya","pos":["verb","phrase"],"ms":[{"def":"Didiklah anak sejak kecil.","src":"manual","pos":"phrase"}],"en":[{"def":"to train or educate from a young age","tag":["idiomatic"],"src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_melenturkan","k":"melenturkan","pos":["verb"],"root":"lentur","en":[{"def":"to bend, flex","src":"wn"},{"def":"to twist, deform","src":"wn"}],"syn":["menggeleding","membengkokkan","melengkung","melengkungkan"],"pri":2}
 {"id":"ms_melenyapkan","k":"melenyapkan","pos":["verb"],"root":"lenyap","ms":[{"def":"Menyebabkan hilang sama sekali.","src":"manual"}],"en":[{"def":"to make disappear, eliminate, destroy","src":"manual"}],"pri":19}
 {"id":"ms_melenyek","k":"melenyek","pos":["verb"],"en":[{"def":"to mash, crush","src":"manual"}],"pri":1}
@@ -1186,7 +1186,7 @@
 {"id":"ms_melitupi","k":"melitupi","pos":["verb"],"ms":[{"def":"Menutup seluruh permukaan.","src":"manual"}],"en":[{"def":"to cover, blanket","src":"manual"}],"pri":30}
 {"id":"ms_meliuk","k":"meliuk","pos":["verb"],"en":[{"def":"to sway, bend, twist","src":"manual"}],"pri":1}
 {"id":"ms_meliwat","k":"meliwat","pos":["verb"],"root":"liwat","en":[{"def":"to sodomise","src":"manual"}],"pri":1}
-{"id":"ms_mellotron","k":"mellotron","pos":["noun"],"alt":["melotron"],"en":[{"def":"mellotron","src":"enwikt"}],"pri":6}
+{"id":"ms_mellotron","k":"mellotron","pos":["noun"],"alt":["melotron"],"ms":[{"def":"Alat muzik papan kekunci yang memainkan bunyi daripada pita.","src":"manual"}],"en":[{"def":"mellotron","src":"enwikt"}],"pri":6}
 {"id":"ms_melo","k":"melo","pos":["adj"],"ms":[{"def":"Suka memanjakan diri, kerap meminta perhatian, atau bertingkah seperti anak-anak; manja","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Janganlah melo sangat, dah besar pun.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_melocot","k":"melocot","pos":["verb"],"en":[{"def":"to peel off","src":"manual"},{"def":"to be scalded","src":"manual"}],"pri":2}
 {"id":"ms_melodi","k":"melodi","pos":["noun"],"ms":[{"def":"Susunan nada yang membentuk lagu.","src":"manual"}],"en":[{"def":"melody","note":"sequence of notes that makes up a musical phrase","src":"enwikt"}],"syn":["lagu"],"pri":15}
@@ -1235,7 +1235,7 @@
 {"id":"ms_melubangi","k":"melubangi","pos":["verb"],"root":"lubang","en":[{"def":"to make a hole in, pierce","src":"manual"}],"syn":["menoblos"],"pri":2}
 {"id":"ms_melubangkan","k":"melubangkan","pos":["verb"],"root":"lubang","en":[{"def":"to make a hole in","src":"manual"}],"pri":1}
 {"id":"ms_melucu","k":"melucu","pos":["verb"],"root":"lucu","ms":[{"def":"Membuat orang ketawa.","src":"manual"}],"en":[{"def":"to be funny, joke","src":"manual"}],"syn":["berseloroh"],"pri":7}
-{"id":"ms_melucutkan","k":"melucutkan","pos":["verb"],"en":[{"def":"to strip (of), take off","src":"manual"},{"def":"to dismiss","src":"manual"},{"def":"to disarm","src":"manual"}],"pri":6}
+{"id":"ms_melucutkan","k":"melucutkan","pos":["verb"],"ms":[{"def":"Menanggalkan.","src":"manual"},{"def":"Memecat daripada jawatan.","src":"manual"}],"en":[{"def":"to strip (of), take off","src":"manual"},{"def":"to dismiss","src":"manual"},{"def":"to disarm","src":"manual"}],"pri":6}
 {"id":"ms_meludah","k":"meludah","pos":["verb"],"root":"ludah","en":[{"def":"to spit","src":"manual"}],"pri":2}
 {"id":"ms_meludahkan","k":"meludahkan","pos":["verb"],"root":"ludah","en":[{"def":"to spit out","src":"manual"}],"pri":1}
 {"id":"ms_mel_udara","k":"mel udara","pos":["noun"],"ms":[{"def":"Surat yang dihantar dengan kapal terbang.","src":"manual"}],"en":[{"def":"airmail","note":"the system of conveying mail using aircraft","src":"enwikt"}],"pri":8}
@@ -1463,7 +1463,7 @@
 {"id":"ms_membabitkan","k":"membabitkan","pos":["verb"],"ms":[{"def":"Melibatkan.","src":"manual"}],"en":[{"def":"to involve, implicate","src":"manual"}],"syn":["melibatkan"],"pri":8}
 {"id":"ms_membaca","k":"membaca","pos":["verb"],"root":"baca","ms":[{"def":"Melihat dan memahami tulisan.","src":"manual"},{"def":"Menyebut apa yang tertulis.","src":"manual"}],"en":[{"def":"to read","src":"enwikt"}],"pri":44}
 {"id":"ms_membacakan","k":"membacakan","pos":["verb"],"root":"baca","ms":[{"def":"Membaca untuk didengar orang lain.","src":"manual"}],"en":[{"def":"to read or recite to/for someone","src":"enwikt"}],"syn":["membaca","baca"],"pri":23}
-{"id":"ms_membacang","k":"membacang","pos":["noun"],"ipa":"/mem.ba.t͡ʃaŋ/","alt":["membachang"],"en":[{"def":"a type of mango, Mangifera foetida","src":"enwikt"}],"pri":6}
+{"id":"ms_membacang","k":"membacang","pos":["noun"],"ipa":"/mem.ba.t͡ʃaŋ/","alt":["membachang"],"ms":[{"def":"Sejenis mangga yang kuat baunya.","src":"manual"}],"en":[{"def":"a type of mango, Mangifera foetida","src":"enwikt"}],"pri":6}
 {"id":"ms_membaco","k":"membaco","pos":["verb"],"ms":[{"def":"Membaca","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Akak tu tengah membaco buku","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_membacok","k":"membacok","pos":["verb"],"en":[{"def":"to hack, slash","tag":["Indonesian"],"src":"manual"}],"pri":4}
 {"id":"ms_membadai","k":"membadai","pos":["verb"],"ipa":"/məm.ba.dai/","root":"badai","ms":[{"def":"(angin) bertiup kencang.","src":"mswikt"},{"def":"Sangat (seperti badai).","src":"mswikt"},{"def":"Menjadikan perasaan tidak tenteram.","src":"mswikt"}],"en":[{"def":"to rage, storm","src":"manual"}],"pri":8}
@@ -1648,7 +1648,7 @@
 {"id":"ms_membengkok-bengkok","k":"membengkok-bengkok","pos":["adj"],"root":"bengkok","ms":[{"def":"Banyak bengkoknya.","src":"manual"}],"en":[{"def":"crooked","note":"having one or more bends or angles","src":"enwikt"}],"pri":8}
 {"id":"ms_membengkokkan","k":"membengkokkan","pos":["verb"],"root":"bengkok","en":[{"def":"to bend, twist","src":"manual"}],"pri":4}
 {"id":"ms_membenihkan","k":"membenihkan","pos":["verb"],"root":"benih","en":[{"def":"to sow the seeds of, breed","src":"manual"}],"pri":1}
-{"id":"ms_membeningkan","k":"membeningkan","pos":["verb"],"en":[{"def":"to clarify, clear","src":"manual"}],"pri":6}
+{"id":"ms_membeningkan","k":"membeningkan","pos":["verb"],"ms":[{"def":"Menjadikan jernih.","src":"manual"}],"en":[{"def":"to clarify, clear","src":"manual"}],"pri":6}
 {"id":"ms_membentak","k":"membentak","pos":["verb"],"ms":[{"def":"Bercakap kuat kerana marah.","src":"manual"}],"en":[{"def":"to snap at, shout at","src":"manual"}],"pri":7}
 {"id":"ms_membentang","k":"membentang","pos":["verb"],"ipa":"/məm.bən.taŋ/","root":"bentang","ms":[{"def":"Membuka dan menghamparkan sesuatu.","src":"manual"},{"def":"Mengemukakan laporan atau rancangan.","src":"manual"}],"en":[{"def":"to spread; to stretch out; to unfold","src":"enwikt"},{"def":"(figurative) to present; to explain","src":"enwikt"}],"ex":[{"ms":"Dia membentang kain di atas lantai.","en":"She spread the cloth on the floor.","src":"enwikt"},{"ms":"Beliau membentang cadangan baharu itu kepada jawatankuasa.","en":"He presented the new proposal to the committee.","src":"enwikt"}],"pri":33}
 {"id":"ms_membentangkan","k":"membentangkan","pos":["verb"],"root":"bentang","ms":[{"def":"Menghamparkan.","src":"manual"},{"def":"Mengemukakan kertas kerja.","src":"manual"}],"en":[{"def":"to spread out","src":"manual"},{"def":"to present, put forward (a paper)","src":"manual"}],"pri":13}
@@ -1702,7 +1702,7 @@
 {"id":"ms_membesarkan_hati","k":"membesarkan hati","pos":["verb"],"en":[{"def":"to encourage, please","src":"manual"}],"syn":["memberanikan"],"pri":2}
 {"id":"ms_membeset","k":"membeset","pos":["verb"],"en":[{"def":"to graze, skin, tear off","src":"manual"}],"syn":["merelas","melapah"],"pri":3}
 {"id":"ms_membeslah","k":"membeslah","pos":["verb"],"en":[{"def":"to confiscate, seize","src":"manual"}],"pri":4}
-{"id":"ms_membesut","k":"membesut","pos":["verb"],"en":[{"def":"to refine, polish (a text)","src":"manual"},{"def":"to spurt out","src":"manual"}],"pri":6}
+{"id":"ms_membesut","k":"membesut","pos":["verb"],"ms":[{"def":"Memperbaiki atau memperhalus.","src":"manual"},{"def":"Memancut keluar.","src":"manual"}],"en":[{"def":"to refine, polish (a text)","src":"manual"},{"def":"to spurt out","src":"manual"}],"pri":6}
 {"id":"ms_membesutkan","k":"membesutkan","pos":["verb"],"en":[{"def":"to squirt out","src":"manual"}],"pri":2}
 {"id":"ms_membetahkan","k":"membetahkan","pos":["verb"],"en":[{"def":"to make feel at home","tag":["Indonesian"],"src":"manual"}],"pri":4}
 {"id":"ms_membetas","k":"membetas","pos":["verb"],"en":[{"def":"to rip, tear open","src":"manual"}],"pri":4}
@@ -2307,7 +2307,7 @@
 {"id":"ms_memulaukan","k":"memulaukan","pos":["verb"],"root":"pulau","en":[{"def":"to boycott, ostracise, isolate","src":"manual"}],"pri":1}
 {"id":"ms_memuliakan","k":"memuliakan","pos":["verb"],"root":"mulia","ms":[{"def":"Menghormati atau meninggikan darjat.","src":"manual"}],"en":[{"def":"to honour, glorify","src":"manual"}],"pri":16}
 {"id":"ms_memulihkan","k":"memulihkan","pos":["verb"],"root":"pulih","ms":[{"def":"Mengembalikan kepada keadaan asal.","src":"manual"}],"en":[{"def":"to restore, revive","src":"manual"}],"pri":17}
-{"id":"ms_memumpun","k":"memumpun","pos":["verb"],"en":[{"def":"to focus","src":"manual"}],"pri":6}
+{"id":"ms_memumpun","k":"memumpun","pos":["verb"],"ms":[{"def":"Menumpukan.","src":"manual"}],"en":[{"def":"to focus","src":"manual"}],"pri":6}
 {"id":"ms_memunahkan","k":"memunahkan","pos":["verb"],"en":[{"def":"to wipe out, destroy","src":"manual"}],"syn":["membasmi","memusnahkan","membinasakan","menumpas"],"pri":1}
 {"id":"ms_memuncak","k":"memuncak","pos":["verb"],"root":"puncak","ms":[{"def":"Sampai ke tahap paling tinggi.","src":"manual"}],"en":[{"def":"to peak; to rise","src":"enwikt"}],"pri":18}
 {"id":"ms_memuncakkan","k":"memuncakkan","pos":["verb"],"root":"puncak","en":[{"def":"to bring to a peak","src":"manual"}],"pri":1}
@@ -2484,12 +2484,12 @@
 {"id":"ms_Menara_Babel","k":"Menara Babel","pos":["noun"],"en":[{"def":"Babel, Tower of Babel","src":"wn"}],"pri":0}
 {"id":"ms_Menara_Berkembar_Petronas","k":"Menara Berkembar Petronas","pos":["noun"],"en":[{"def":"Petronas Twin Towers","src":"manual"}],"pri":0}
 {"id":"ms_menara_bungkam","k":"menara bungkam","pos":["noun"],"ms":[{"def":"Menara tempat meletakkan mayat penganut Zoroaster.","src":"manual"}],"en":[{"def":"tower of silence","src":"enwikt"}],"pri":8}
-{"id":"ms_Menara_Condong_Pisa","k":"Menara Condong Pisa","pos":["name"],"en":[{"def":"Leaning Tower of Pisa","note":"the leaning bell tower in the Italian town of Pisa","src":"enwikt"}],"pri":6}
+{"id":"ms_Menara_Condong_Pisa","k":"Menara Condong Pisa","pos":["name"],"ms":[{"def":"Menara di Itali yang terkenal kerana condong.","src":"manual"}],"en":[{"def":"Leaning Tower of Pisa","note":"the leaning bell tower in the Italian town of Pisa","src":"enwikt"}],"pri":6}
 {"id":"ms_Menara_Eiffel","k":"Menara Eiffel","pos":["noun"],"en":[{"def":"Eiffel Tower","src":"wn"}],"pri":0}
 {"id":"ms_menara_gading","k":"menara gading","pos":["noun"],"ms":[{"def":"Universiti.","src":"manual"}],"en":[{"def":"university","note":"institution of higher education","src":"enwikt"},{"def":"ivory tower","note":"overly-academic perspective","src":"enwikt"}],"pri":9}
 {"id":"ms_menarah","k":"menarah","pos":["verb"],"root":"tarah","ms":[{"def":"Meratakan kayu atau tanah.","src":"manual"}],"en":[{"def":"to plane, level, hew","src":"manual"}],"pri":7}
 {"id":"ms_menara_kawalan","k":"menara kawalan","pos":["noun"],"ms":[{"def":"Menara untuk mengawal penerbangan.","src":"manual"}],"en":[{"def":"control tower","note":"airport control tower","src":"enwikt"}],"pri":8}
-{"id":"ms_Menara_London","k":"Menara London","pos":["name"],"en":[{"def":"Tower of London","note":"a fortress in London","src":"enwikt"}],"pri":6}
+{"id":"ms_Menara_London","k":"Menara London","pos":["name"],"ms":[{"def":"Kubu lama di tepi Sungai Thames.","src":"manual"}],"en":[{"def":"Tower of London","note":"a fortress in London","src":"enwikt"}],"pri":6}
 {"id":"ms_Menara_Pisa","k":"Menara Pisa","pos":["name"],"en":[{"def":"Leaning Tower of Pisa","note":"the leaning bell tower in the Italian town of Pisa","src":"enwikt"}],"pri":5}
 {"id":"ms_menara_tumbuh_dengan_sendiri","k":"menara tumbuh dengan sendiri","pos":["phrase"],"ms":[{"def":"Perkara yang diambil mudah usaha berat di sebaliknya.","src":"mswikt"}],"ex":[{"ms":"Orang muda mengambil mudah akan keselesaan mereka kerana mereka tidak tahu perjuangan datuk nenek, ibarat menara tumbuh dengan sendiri.","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_menari","k":"menari","pos":["verb"],"ipa":"/mənari/","root":"tari","ms":[{"def":"Menggerakkan badan mengikut irama muzik.","src":"manual"}],"en":[{"def":"to dance","tag":["intransitive"],"src":"enwikt"}],"syn":["berdansa","bertari"],"ex":[{"ms":"Ayah aku pandai menari.","en":"My dad is good at dancing. (lit. \"My dad dances well.\")","src":"enwikt"}],"pri":31}
@@ -2612,7 +2612,7 @@
 {"id":"ms_mencaruk","k":"mencaruk","pos":["verb"],"en":[{"def":"to gobble, guzzle","src":"manual"}],"syn":["melahap"],"pri":1}
 {"id":"ms_mencarut","k":"mencarut","pos":["adj"],"ms":[{"def":"Berkata kata kasar kepada orang lain; asal kata carut","tag":["Riau"],"src":"mswikt"},{"def":"Alteratif dari kata kasar","src":"mswikt"}],"pri":6}
 {"id":"ms_mencatat","k":"mencatat","pos":["noun","verb"],"root":"catat","ms":[{"def":"Menulis sesuatu supaya tidak lupa.","src":"manual","pos":"verb"}],"en":[{"def":"register","note":"act of registering","src":"enwikt","pos":"noun"}],"pri":30}
-{"id":"ms_mencatatkan","k":"mencatatkan","pos":["verb"],"en":[{"def":"to record, register, note down","src":"manual"}],"pri":6}
+{"id":"ms_mencatatkan","k":"mencatatkan","pos":["verb"],"ms":[{"def":"Menulis sebagai catatan.","src":"manual"}],"en":[{"def":"to record, register, note down","src":"manual"}],"pri":6}
 {"id":"ms_mencatu","k":"mencatu","pos":["verb"],"en":[{"def":"to ration","src":"manual"}],"pri":5}
 {"id":"ms_mencatuk","k":"mencatuk","pos":["verb"],"root":"catuk","en":[{"def":"to peck, strike (of a snake)","src":"manual"}],"pri":1}
 {"id":"ms_mencatut","k":"mencatut","pos":["verb"],"en":[{"def":"to pull out with pincers","tag":["Indonesian"],"src":"manual"},{"def":"to scalp, profiteer","tag":["Indonesian"],"src":"manual"}],"pri":2}
@@ -2726,7 +2726,7 @@
 {"id":"ms_mencontohkan","k":"mencontohkan","pos":["verb"],"root":"contoh","forms":["dicontohkan"],"ms":[{"def":"Memberikan atau menjadikan contoh.","src":"manual"}],"en":[{"def":"to consider as an example","src":"enwikt"},{"def":"to give as an example","src":"enwikt"}],"syn":["mencontoh","mempercontohkan"],"pri":7}
 {"id":"ms_mencopot","k":"mencopot","pos":["verb"],"ms":[{"def":"Menanggalkan.","src":"manual"}],"en":[{"def":"to take off, remove","tag":["Indonesian"],"src":"manual"},{"def":"to dismiss","tag":["Indonesian"],"src":"manual"}],"pri":10}
 {"id":"ms_mencopoti","k":"mencopoti","pos":["verb"],"ms":[{"def":"Menanggalkan.","src":"manual"}],"en":[{"def":"to take off, part, start","src":"wn","tag":["Indonesian"]},{"def":"to free, dislodge","src":"wn","tag":["Indonesian"]},{"def":"to get out, pull out","src":"wn","tag":["Indonesian"]},{"def":"to unbrace, untie, unlace","src":"wn","tag":["Indonesian"]}],"pri":7}
-{"id":"ms_mencopotkan","k":"mencopotkan","pos":["verb"],"en":[{"def":"to take off, remove","tag":["Indonesian"],"src":"manual"},{"def":"to dismiss","tag":["Indonesian"],"src":"manual"}],"pri":6}
+{"id":"ms_mencopotkan","k":"mencopotkan","pos":["verb"],"ms":[{"def":"Menanggalkan.","src":"manual"},{"def":"Memecat.","src":"manual"}],"en":[{"def":"to take off, remove","tag":["Indonesian"],"src":"manual"},{"def":"to dismiss","tag":["Indonesian"],"src":"manual"}],"pri":6}
 {"id":"ms_mencorakkan","k":"mencorakkan","pos":["verb"],"ms":[{"def":"Menentukan corak atau bentuk.","src":"manual"}],"en":[{"def":"to pattern, shape","src":"manual"}],"pri":13}
 {"id":"ms_mencorek","k":"mencorek","pos":["verb"],"en":[{"def":"to scratch, draw lines","src":"manual"}],"pri":1}
 {"id":"ms_mencoreng","k":"mencoreng","pos":["verb"],"en":[{"def":"to smear, streak","src":"manual"},{"def":"to tarnish","src":"manual"}],"pri":5}
@@ -2756,7 +2756,7 @@
 {"id":"ms_mencumbu","k":"mencumbu","pos":["verb"],"en":[{"def":"to caress, flirt with","src":"manual"}],"syn":["membelai"],"pri":2}
 {"id":"ms_mencundang","k":"mencundang","pos":["verb"],"en":[{"def":"to defeat","src":"manual"}],"pri":3}
 {"id":"ms_mencungap","k":"mencungap","pos":["verb"],"en":[{"def":"to pant, gasp","src":"manual"}],"pri":1}
-{"id":"ms_mencungkil","k":"mencungkil","pos":["verb"],"en":[{"def":"to prise out, pick, dig out","src":"manual"}],"pri":6}
+{"id":"ms_mencungkil","k":"mencungkil","pos":["verb"],"ms":[{"def":"Mengeluarkan sesuatu dengan benda yang tajam.","src":"manual"}],"en":[{"def":"to prise out, pick, dig out","src":"manual"}],"pri":6}
 {"id":"ms_mencupaikan","k":"mencupaikan","pos":["verb"],"en":[{"def":"to neglect, disregard","src":"manual"}],"pri":1}
 {"id":"ms_mencuplik","k":"mencuplik","pos":["verb"],"en":[{"def":"to quote, excerpt","tag":["Indonesian"],"src":"manual"}],"pri":4}
 {"id":"ms_mencurah","k":"mencurah","pos":["verb"],"root":"curah","ms":[{"def":"Turun atau keluar dengan banyak.","src":"manual"}],"en":[{"def":"to pour down heavily","src":"enwikt"}],"syn":["menyiram"],"pri":7}
@@ -2776,7 +2776,7 @@
 {"id":"ms_mencuri_tulang","k":"mencuri tulang","pos":["verb"],"en":[{"def":"to shirk work, loaf","src":"manual"}],"pri":1}
 {"id":"ms_mencutikan","k":"mencutikan","pos":["verb"],"root":"cuti","ms":[{"def":"Memberikan cuti kepada.","src":"manual"}],"en":[{"def":"to grant leave to; to send on vacation","src":"enwikt"}],"pri":6}
 {"id":"ms_menda","k":"menda","pos":["adv"],"en":[{"def":"apheretic form of amenda","of":"amenda","src":"enwikt"}],"pri":2}
-{"id":"ms_mendabik_dada","k":"mendabik dada","pos":["verb"],"en":[{"def":"to beat one's chest (to boast; to brag; to show off; to behave arrogantly or proudly)","src":"enwikt"}],"syn":["bersombong"],"ex":[{"ms":"Dia sering mendabik dada akan kekayaannya.","en":"He often boasts about his wealth.","src":"enwikt"}],"pri":6}
+{"id":"ms_mendabik_dada","k":"mendabik dada","pos":["verb"],"ms":[{"def":"Berasa bangga dan menyombong.","src":"manual"}],"en":[{"def":"to beat one's chest (to boast; to brag; to show off; to behave arrogantly or proudly)","src":"enwikt"}],"syn":["bersombong"],"ex":[{"ms":"Dia sering mendabik dada akan kekayaannya.","en":"He often boasts about his wealth.","src":"enwikt"}],"pri":6}
 {"id":"ms_mendada","k":"mendada","pos":["verb"],"root":"dada","ms":[{"def":"Menghadapi dengan berani.","src":"manual"}],"en":[{"def":"to confront or face something or someone","src":"enwikt"}],"pri":7}
 {"id":"ms_mendadak","k":"mendadak","pos":["adj"],"ms":[{"def":"Berlaku dengan tiba-tiba.","src":"manual"}],"en":[{"def":"acute","note":"(medicine) of an abnormal condition of recent or sudden onset","src":"enwikt"}],"syn":["mengejut","tiba-tiba"],"pri":33}
 {"id":"ms_mendadak_sontak","k":"mendadak sontak","pos":["adv"],"en":[{"def":"suddenly","tag":["Indonesian"],"src":"manual"}],"syn":["sekonyong-konyong","tahu-tahu","tiba-tiba"],"pri":2}
@@ -2792,7 +2792,7 @@
 {"id":"ms_mendai","k":"mendai","pos":["adj"],"ms":[{"def":"Baik, bagus","tag":["Langkat"],"src":"mswikt"}],"pri":6}
 {"id":"ms_mendail","k":"mendail","pos":["verb"],"en":[{"def":"to dial","src":"wn"}],"syn":["putar"],"pri":1}
 {"id":"ms_mendajalkan","k":"mendajalkan","pos":["verb"],"root":"dajal","ms":[{"def":"Menipu atau mengkhianati.","src":"manual"}],"en":[{"def":"to harass; to play a wicked trick on","src":"enwikt"}],"pri":6}
-{"id":"ms_mendakan","k":"mendakan","pos":["noun"],"ipa":"/məndakan/","forms":["bermendakan"],"en":[{"def":"precipitate","src":"enwikt"}],"pri":6}
+{"id":"ms_mendakan","k":"mendakan","pos":["noun"],"ipa":"/məndakan/","forms":["bermendakan"],"ms":[{"def":"Pepejal yang mendap di dalam cecair.","src":"manual"}],"en":[{"def":"precipitate","src":"enwikt"}],"pri":6}
 {"id":"ms_mendakap","k":"mendakap","pos":["verb"],"en":[{"def":"to hug, embrace","src":"manual"}],"syn":["berpeluk"],"pri":3}
 {"id":"ms_mendaki","k":"mendaki","pos":["verb"],"root":"daki","ms":[{"def":"Naik ke tempat yang tinggi.","src":"manual"}],"en":[{"def":"to climb","note":"to ascend, to go up","src":"enwikt"}],"pri":24}
 {"id":"ms_mendakwa","k":"mendakwa","pos":["verb"],"root":"dakwa","ms":[{"def":"Menuduh di mahkamah.","src":"manual"},{"def":"Menyatakan sesuatu sebagai benar.","src":"manual"}],"en":[{"def":"to accuse, charge, prosecute","src":"manual"},{"def":"to claim","src":"manual"}],"pri":26}
@@ -2830,7 +2830,7 @@
 {"id":"ms_mendaya","k":"mendaya","pos":["verb"],"root":"daya","en":[{"def":"to deceive","src":"manual"}],"pri":1}
 {"id":"ms_mendayai","k":"mendayai","pos":["verb"],"en":[{"def":"to trick, deceive","src":"manual"}],"pri":1}
 {"id":"ms_mendayung","k":"mendayung","pos":["verb"],"root":"dayung","ms":[{"def":"Menggerakkan perahu dengan dayung.","src":"manual"}],"en":[{"def":"to row, paddle","src":"manual"}],"syn":["berdayung"],"pri":14}
-{"id":"ms_mende","k":"mende","pos":["adv","noun"],"en":[{"def":"pronunciation spelling of menda","of":"menda","src":"enwikt","pos":"adv"},{"def":"alternative spelling of benda","tag":["colloquial"],"src":"enwikt","of":"benda","pos":"noun"}],"pri":6}
+{"id":"ms_mende","k":"mende","pos":["adv","noun"],"ms":[{"def":"Bentuk lain bagi \"benda\".","src":"manual","pos":"adv"}],"en":[{"def":"pronunciation spelling of menda","of":"menda","src":"enwikt","pos":"adv"},{"def":"alternative spelling of benda","tag":["colloquial"],"src":"enwikt","of":"benda","pos":"noun"}],"pri":6}
 {"id":"ms_mendebarkan","k":"mendebarkan","pos":["verb","adj"],"en":[{"def":"to make the heart pound","src":"manual","pos":"verb"},{"def":"thrilling","src":"manual","pos":"adj"}],"pri":1}
 {"id":"ms_mendebat","k":"mendebat","pos":["verb"],"root":"debat","en":[{"def":"to debate, argue against","src":"manual"}],"syn":["berdebat","bersawala","memperdebatkan","berbahas","mendebatkan"],"pri":2}
 {"id":"ms_mendebatkan","k":"mendebatkan","pos":["verb"],"root":"debat","en":[{"def":"to debate","src":"manual"}],"syn":["berdebat","bersawala","memperdebatkan","mendebat","berbahas"],"pri":1}
@@ -2898,7 +2898,7 @@
 {"id":"ms_menderu","k":"menderu","pos":["verb"],"en":[{"def":"to roar, howl (of wind)","src":"manual"}],"pri":3}
 {"id":"ms_menderu-deru","k":"menderu-deru","pos":["verb"],"en":[{"def":"to roar, howl (of wind)","src":"manual"}],"syn":["mengaum","melolong","meraung"],"pri":2}
 {"id":"ms_menderum","k":"menderum","pos":["verb"],"en":[{"def":"to roar (of an engine)","src":"manual"},{"def":"to kneel (of a camel, elephant)","src":"manual"}],"syn":["berderum"],"pri":1}
-{"id":"ms_menderung","k":"menderung","pos":["noun"],"comp":["belalang menderung","menderung darat"],"alt":["menerung","menerong"],"en":[{"def":"sedges in the genera Cyperus or Scirpus","src":"enwikt"},{"def":"(rumput ~) Actinoscirpus; specifically Actinoscirpus grossus","src":"enwikt"}],"syn":["ketembuh","mensiang","mesiang","rumput kumbar","rumput morong","rumput murung"],"pri":6}
+{"id":"ms_menderung","k":"menderung","pos":["noun"],"comp":["belalang menderung","menderung darat"],"alt":["menerung","menerong"],"ms":[{"def":"Rumput paya yang batangnya dibuat tikar.","src":"manual"}],"en":[{"def":"sedges in the genera Cyperus or Scirpus","src":"enwikt"},{"def":"(rumput ~) Actinoscirpus; specifically Actinoscirpus grossus","src":"enwikt"}],"syn":["ketembuh","mensiang","mesiang","rumput kumbar","rumput morong","rumput murung"],"pri":6}
 {"id":"ms_menderung_darat","k":"menderung darat","pos":["verb","noun"],"ms":[{"def":"Rumput yang batangnya dibuat tikar.","src":"manual","pos":"noun"}],"en":[{"def":"Cyperus malaccensis","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_mendesah","k":"mendesah","pos":["verb"],"en":[{"def":"to sigh, moan, rustle","src":"manual"}],"pri":1}
 {"id":"ms_mendesak","k":"mendesak","pos":["verb","adj"],"root":"desak","ms":[{"def":"Meminta dengan keras supaya segera dilakukan.","src":"manual","pos":"verb"},{"def":"Perlu disegerakan.","src":"manual","pos":"adj"}],"en":[{"def":"to urge, press","src":"manual","pos":"verb"},{"def":"urgent, pressing","src":"manual","pos":"adj"}],"pri":10}
@@ -3132,7 +3132,7 @@
 {"id":"ms_meneteki","k":"meneteki","pos":["verb"],"root":"tetek","en":[{"def":"to breastfeed","tag":["Indonesian"],"src":"manual"}],"syn":["menyusui"],"pri":1}
 {"id":"ms_meneutralkan","k":"meneutralkan","pos":["verb"],"ms":[{"def":"Menjadikan neutral.","src":"manual"}],"en":[{"def":"to neutralise","src":"manual"}],"pri":8}
 {"id":"ms_menewaskan","k":"menewaskan","pos":["verb"],"en":[{"def":"to defeat","src":"manual"},{"def":"to kill","src":"manual"}],"pri":5}
-{"id":"ms_meng-","k":"meng-","pos":["prefix"],"ipa":"/məŋ-/","alt":["usage notes","nge-","ng-","n-","m-"],"en":[{"def":"Agent focus or active voice marker of a verb","src":"enwikt"},{"def":"Gives a meaning of doing an action","src":"enwikt"},{"def":"Forms the formal active form of a transitive verb","src":"enwikt"},{"def":"Letting out a voice","src":"enwikt"},{"def":"Throwing away, searching for, or collecting something","src":"enwikt"},{"def":"Approaching a target","src":"enwikt"},{"def":"Behaving like or resembling something","src":"enwikt"},{"def":"Gives a meaning of stating a condition or state","src":"enwikt"},{"def":"Living as something","src":"enwikt"},{"def":"Becoming something","src":"enwikt"}],"pri":6}
+{"id":"ms_meng-","k":"meng-","pos":["prefix"],"ipa":"/məŋ-/","alt":["usage notes","nge-","ng-","n-","m-"],"ms":[{"def":"Awalan yang membentuk kata kerja aktif.","src":"manual"}],"en":[{"def":"Agent focus or active voice marker of a verb","src":"enwikt"},{"def":"Gives a meaning of doing an action","src":"enwikt"},{"def":"Forms the formal active form of a transitive verb","src":"enwikt"},{"def":"Letting out a voice","src":"enwikt"},{"def":"Throwing away, searching for, or collecting something","src":"enwikt"},{"def":"Approaching a target","src":"enwikt"},{"def":"Behaving like or resembling something","src":"enwikt"},{"def":"Gives a meaning of stating a condition or state","src":"enwikt"},{"def":"Living as something","src":"enwikt"},{"def":"Becoming something","src":"enwikt"}],"pri":6}
 {"id":"ms_mengabadikan","k":"mengabadikan","pos":["verb"],"root":"abadi","ms":[{"def":"Menjadikan abadi, mengekalkan.","src":"mswikt"}],"en":[{"def":"formal active of abadikan","of":"abadikan","src":"enwikt"}],"pri":18}
 {"id":"ms_mengabah","k":"mengabah","pos":["verb"],"ipa":"[mə.ŋa.bah]","root":"abah","ms":[{"def":"Menuju ke arah.","src":"manual"}],"en":[{"def":"to go towards","src":"enwikt"}],"pri":6}
 {"id":"ms_mengabahkan","k":"mengabahkan","pos":["verb"],"ipa":"[mə.ŋa.bah.kan]","root":"abah","ms":[{"def":"Mengarahkan, menujukan.","src":"mswikt"}],"en":[{"def":"active of abahkan","of":"abahkan","src":"enwikt"}],"pri":12}
@@ -3281,7 +3281,7 @@
 {"id":"ms_mengambus","k":"mengambus","pos":["verb"],"en":[{"def":"to fill in, bury with earth","src":"manual"}],"pri":1}
 {"id":"ms_mengampaikan","k":"mengampaikan","pos":["verb"],"en":[{"def":"to hang over a line","src":"manual"}],"pri":2}
 {"id":"ms_mengampu","k":"mengampu","pos":["verb"],"root":"ampu","en":[{"def":"to support","src":"manual"},{"def":"to flatter, toady to","src":"manual"}],"pri":1}
-{"id":"ms_mengampul","k":"mengampul","pos":["verb"],"en":[{"def":"to swell, puff up","src":"manual"}],"pri":6}
+{"id":"ms_mengampul","k":"mengampul","pos":["verb"],"ms":[{"def":"Mengembang.","src":"manual"}],"en":[{"def":"to swell, puff up","src":"manual"}],"pri":6}
 {"id":"ms_mengampuni","k":"mengampuni","pos":["verb"],"root":"ampun","en":[{"def":"to forgive, pardon","src":"manual"}],"pri":2}
 {"id":"ms_mengampunkan","k":"mengampunkan","pos":["verb"],"ipa":"/mə.ŋam.pun.kan/","root":"ampun","ms":[{"def":"Memberikan ampun.","src":"mswikt"}],"en":[{"def":"to forgive, pardon","src":"manual"}],"pri":7}
 {"id":"ms_mengamput","k":"mengamput","pos":["verb"],"root":"amput","en":[{"def":"to have sex with (vulgar)","src":"manual"}],"pri":1}
@@ -3376,8 +3376,8 @@
 {"id":"ms_mĕngarang","k":"mĕngarang","pos":["verb"],"ms":[{"def":"Ejaan usang bagi mengarang","tag":["ejaan 1924–1972"],"of":"mengarang","src":"mswikt"}],"ex":[{"ms":"Yatim mĕngarang sa-puchok surat untok Isma.","src":"mswikt","s":0},{"ms":"Sa-orang mu'alim bernama Sufian dengan chĕpat dapat ia-nya mĕngarang hikayat.","src":"mswikt","s":0}],"pri":7}
 {"id":"ms_mengaratkan","k":"mengaratkan","pos":["verb"],"root":"karat","en":[{"def":"to make rust","src":"manual"}],"pri":1}
 {"id":"ms_mengarau","k":"mengarau","pos":["verb"],"ms":[{"def":"Mengacau dengan sudu.","src":"manual"}],"en":[{"def":"to stir (with a spoon)","src":"manual"}],"pri":7}
-{"id":"ms_mengarifi","k":"mengarifi","pos":["verb"],"en":[{"def":"to understand, know","src":"manual"}],"pri":6}
-{"id":"ms_mengarifkan","k":"mengarifkan","pos":["verb"],"en":[{"def":"to make wise","src":"manual"}],"pri":6}
+{"id":"ms_mengarifi","k":"mengarifi","pos":["verb"],"ms":[{"def":"Memahami.","src":"manual"}],"en":[{"def":"to understand, know","src":"manual"}],"pri":6}
+{"id":"ms_mengarifkan","k":"mengarifkan","pos":["verb"],"ms":[{"def":"Menjadikan arif.","src":"manual"}],"en":[{"def":"to make wise","src":"manual"}],"pri":6}
 {"id":"ms_mengarih","k":"mengarih","pos":["verb"],"ms":[{"def":"Mengacau nasi dengan senduk.","src":"manual"}],"en":[{"def":"to stir (rice)","src":"manual"}],"pri":7}
 {"id":"ms_mengarkib","k":"mengarkib","pos":["verb"],"root":"arkib","ms":[{"def":"Menyimpan sesuatu bahan di arkib.","src":"mswikt"}],"pri":12}
 {"id":"ms_mengarkibkan","k":"mengarkibkan","pos":["verb"],"root":"arkib","ms":[{"def":"Menyimpan sesuatu bahan di arkib.","src":"mswikt"}],"pri":6}
@@ -3675,7 +3675,7 @@
 {"id":"ms_mengerumuni","k":"mengerumuni","pos":["verb"],"root":"kerumun","en":[{"def":"to crowd round, swarm round","src":"manual"}],"syn":["mengerubungi"],"pri":2}
 {"id":"ms_mengerusi","k":"mengerusi","pos":["verb"],"root":"kerusi","ms":[{"def":"Menjadi pengerusi mesyuarat.","src":"manual"}],"en":[{"def":"to chair","note":"to act as chairperson","src":"enwikt"}],"pri":8}
 {"id":"ms_mengerut","k":"mengerut","pos":["verb"],"ms":[{"def":"Menjadi berkedut atau kecut.","src":"manual"}],"en":[{"def":"to wrinkle, shrink","src":"manual"}],"pri":8}
-{"id":"ms_mengerutkan","k":"mengerutkan","pos":["verb"],"en":[{"def":"to wrinkle, knit (the brow)","src":"manual"}],"pri":6}
+{"id":"ms_mengerutkan","k":"mengerutkan","pos":["verb"],"ms":[{"def":"Menjadikan berkerut.","src":"manual"}],"en":[{"def":"to wrinkle, knit (the brow)","src":"manual"}],"pri":6}
 {"id":"ms_mengerutup","k":"mengerutup","pos":["verb"],"en":[{"def":"to crackle, pop","src":"manual"}],"syn":["berdetus"],"pri":1}
 {"id":"ms_mengesah","k":"mengesah","pos":["verb"],"root":"kesah","en":[{"def":"to sigh","src":"manual"}],"pri":1}
 {"id":"ms_mengesahkan","k":"mengesahkan","pos":["verb"],"root":"sah","ms":[{"def":"Menyatakan atau membuktikan bahawa sesuatu itu benar atau sah.","src":"manual"}],"en":[{"def":"to verify; to confirm; to validate","src":"enwikt"}],"ex":[{"ms":"Pengguna individu harus mengesahkan sama ada mereka mempunyai kemampuan untuk menggantinya sebelum membeli.","en":"Individual users must confirm whether they have the ability to replace it before buying.","src":"enwikt"}],"pri":37}
@@ -3728,7 +3728,7 @@
 {"id":"ms_menggadaikan","k":"menggadaikan","pos":["verb"],"root":"gadai","ms":[{"def":"Menyerahkan barang sebagai cagaran hutang.","src":"manual"}],"en":[{"def":"to pawn, mortgage","src":"manual"}],"pri":7}
 {"id":"ms_menggadis","k":"menggadis","pos":["verb"],"root":"gadis","ms":[{"def":"Terus tidak berkahwin.","src":"manual"}],"en":[{"def":"to remain unmarried","src":"enwikt"}],"pri":6}
 {"id":"ms_menggaduh","k":"menggaduh","pos":["verb"],"root":"gaduh","en":[{"def":"to disturb, make trouble","src":"manual"}],"pri":4}
-{"id":"ms_menggaet","k":"menggaet","pos":["verb"],"en":[{"def":"to hook, snatch","tag":["Indonesian"],"src":"manual"}],"pri":6}
+{"id":"ms_menggaet","k":"menggaet","pos":["verb"],"ms":[{"def":"Mengait atau merebut.","src":"manual"}],"en":[{"def":"to hook, snatch","tag":["Indonesian"],"src":"manual"}],"pri":6}
 {"id":"ms_menggagahi","k":"menggagahi","pos":["verb"],"root":"gagah","en":[{"def":"to overpower by force","src":"manual"},{"def":"to rape","src":"manual"}],"pri":3}
 {"id":"ms_menggagalkan","k":"menggagalkan","pos":["verb"],"root":"gagal","ms":[{"def":"Menjadikan gagal.","src":"manual"}],"en":[{"def":"to foil, thwart, frustrate","src":"manual"}],"pri":13}
 {"id":"ms_menggagas","k":"menggagas","pos":["verb"],"en":[{"def":"to conceive, come up with (an idea)","tag":["Indonesian"],"src":"manual"}],"pri":1}
@@ -3843,7 +3843,7 @@
 {"id":"ms_menggema","k":"menggema","pos":["verb"],"root":"gema","en":[{"def":"to echo, reverberate","src":"manual"}],"syn":["membahana","bergaung","bergema","berkumandang"],"pri":3}
 {"id":"ms_menggemakan","k":"menggemakan","pos":["verb"],"root":"gema","en":[{"def":"to echo, make resound","src":"manual"}],"pri":1}
 {"id":"ms_menggemal","k":"menggemal","pos":["verb"],"root":"gemal","ms":[{"def":"Menggenggam menjadi ikatan.","src":"manual"}],"en":[{"def":"to grasp; to make into sheaves","src":"enwikt"}],"syn":["membungkus","menggabung"],"pri":8}
-{"id":"ms_menggemari","k":"menggemari","pos":["verb"],"en":[{"def":"to like, be fond of","src":"manual"}],"pri":6}
+{"id":"ms_menggemari","k":"menggemari","pos":["verb"],"ms":[{"def":"Menyukai.","src":"manual"}],"en":[{"def":"to like, be fond of","src":"manual"}],"pri":6}
 {"id":"ms_menggemarkan","k":"menggemarkan","pos":["verb"],"en":[{"def":"to please, delight","src":"manual"}],"pri":1}
 {"id":"ms_menggemaskan","k":"menggemaskan","pos":["verb","adj"],"en":[{"def":"to annoy, exasperate","src":"manual","pos":"verb"},{"def":"exasperating","src":"manual","pos":"adj"},{"def":"irresistibly cute","src":"manual","pos":"adj"}],"pri":1}
 {"id":"ms_menggembala","k":"menggembala","pos":["verb"],"root":"gembala","ms":[{"def":"Menjaga ternakan.","src":"manual"}],"en":[{"def":"to herd","src":"enwikt"}],"pri":7}
@@ -4020,7 +4020,7 @@
 {"id":"ms_menghalakan","k":"menghalakan","pos":["verb"],"root":"hala","ms":[{"def":"Menujukan ke satu arah.","src":"manual"}],"en":[{"def":"to direct; to aim something","src":"enwikt"}],"syn":["mengarahkan","menjuruskan"],"pri":25}
 {"id":"ms_menghalalkan","k":"menghalalkan","pos":["verb"],"root":"halal","ms":[{"def":"Menjadikan atau menganggap halal.","src":"manual"}],"en":[{"def":"to make lawful, permit (in Islam)","src":"manual"}],"pri":8}
 {"id":"ms_menghalang","k":"menghalang","pos":["verb"],"root":"halang","ms":[{"def":"Menjadikan sesuatu tidak dapat berlaku atau bergerak.","src":"manual"}],"en":[{"def":"to obstruct, block, prevent","src":"manual"}],"pri":39}
-{"id":"ms_menghalang-halangi","k":"menghalang-halangi","pos":["verb"],"en":[{"def":"to keep obstructing, hinder","src":"manual"}],"pri":6}
+{"id":"ms_menghalang-halangi","k":"menghalang-halangi","pos":["verb"],"ms":[{"def":"Menghalang berulang kali.","src":"manual"}],"en":[{"def":"to keep obstructing, hinder","src":"manual"}],"pri":6}
 {"id":"ms_menghalangi","k":"menghalangi","pos":["verb"],"root":"halang","ms":[{"def":"Menghalang.","src":"manual"}],"en":[{"def":"to obstruct, block, prevent","src":"manual"}],"pri":10}
 {"id":"ms_menghalau","k":"menghalau","pos":["verb"],"root":"halau","ms":[{"def":"Menyuruh atau memaksa pergi.","src":"manual"}],"en":[{"def":"to drive away, chase out","src":"manual"}],"pri":12}
 {"id":"ms_menghalus","k":"menghalus","pos":["verb"],"root":"halus","ms":[{"def":"Menjadi halus.","src":"manual"}],"en":[{"def":"to become fine or powdery","src":"enwikt"}],"pri":6}
@@ -4044,8 +4044,8 @@
 {"id":"ms_menghamun","k":"menghamun","pos":["verb"],"en":[{"def":"to revile, abuse","src":"manual"}],"syn":["memaki","mencerca"],"pri":2}
 {"id":"ms_menghancurkan","k":"menghancurkan","pos":["verb"],"root":"hancur","ms":[{"def":"Menjadikan hancur atau musnah.","src":"manual"}],"en":[{"def":"to destroy; to crush; to shatter","src":"enwikt"}],"pri":30}
 {"id":"ms_menghancurkan_hati","k":"menghancurkan hati","pos":["verb"],"en":[{"def":"to break someone's heart","src":"manual"}],"pri":1}
-{"id":"ms_menghancurleburkan","k":"menghancurleburkan","pos":["verb"],"en":[{"def":"to destroy totally","src":"manual"}],"pri":6}
-{"id":"ms_menghancurluluhkan","k":"menghancurluluhkan","pos":["verb"],"en":[{"def":"to shatter","src":"manual"}],"pri":6}
+{"id":"ms_menghancurleburkan","k":"menghancurleburkan","pos":["verb"],"ms":[{"def":"Memusnahkan sama sekali.","src":"manual"}],"en":[{"def":"to destroy totally","src":"manual"}],"pri":6}
+{"id":"ms_menghancurluluhkan","k":"menghancurluluhkan","pos":["verb"],"ms":[{"def":"Menghancurkan hingga lumat.","src":"manual"}],"en":[{"def":"to shatter","src":"manual"}],"pri":6}
 {"id":"ms_menghangati","k":"menghangati","pos":["verb"],"root":"hangat","en":[{"def":"to warm","src":"manual"}],"pri":1}
 {"id":"ms_menghangatkan","k":"menghangatkan","pos":["verb"],"root":"hangat","en":[{"def":"to heat, warm up","src":"manual"}],"syn":["memanaskan","memanasi","panas"],"pri":3}
 {"id":"ms_menghanguskan","k":"menghanguskan","pos":["verb"],"ms":[{"def":"Menjadikan hangus.","src":"manual"}],"en":[{"def":"to burn, scorch","src":"manual"},{"def":"to forfeit","src":"manual"}],"pri":9}
@@ -4292,7 +4292,7 @@
 {"id":"ms_mengkafirkan","k":"mengkafirkan","pos":["verb"],"ipa":"[məŋ.ka.fe(r).kan]","root":"kafir","en":[{"def":"active of kafirkan","of":"kafirkan","src":"enwikt"}],"pri":2}
 {"id":"ms_mengkaji","k":"mengkaji","pos":["verb"],"root":"kaji","ms":[{"def":"Menyelidik sesuatu dengan mendalam.","src":"manual"}],"en":[{"def":"to investigate","note":"(transitive) to examine","src":"enwikt"}],"syn":["belajar","menelaah","mempelajari"],"pri":35}
 {"id":"ms_mengkal","k":"mengkal","pos":["adj"],"en":[{"def":"half-ripe","src":"manual"},{"def":"annoyed, resentful","src":"manual"}],"pri":1}
-{"id":"ms_meng-_-kan","k":"meng- -kan","pos":["affix"],"en":[{"def":"formal active of -kan","of":"-kan","src":"enwikt"},{"def":"Forms an adjective that carries the meaning of causing something to be the base word","src":"enwikt"}],"pri":6}
+{"id":"ms_meng-_-kan","k":"meng- -kan","pos":["affix"],"ms":[{"def":"Imbuhan yang membentuk kata kerja aktif.","src":"manual"}],"en":[{"def":"formal active of -kan","of":"-kan","src":"enwikt"},{"def":"Forms an adjective that carries the meaning of causing something to be the base word","src":"enwikt"}],"pri":6}
 {"id":"ms_mengkanunkan","k":"mengkanunkan","pos":["verb"],"root":"kanun","en":[{"def":"to codify, enact as law","src":"manual"}],"syn":["mengekodkan"],"pri":1}
 {"id":"ms_mengkarung","k":"mengkarung","pos":["noun"],"en":[{"def":"alternative form of bengkarung (skink)","of":"bengkarung","src":"enwikt"}],"pri":2}
 {"id":"ms_Mengkasar","k":"Mengkasar","pos":["name"],"en":[{"def":"obsolete form of Makassar","of":"Makassar","src":"enwikt"}],"ex":[{"ms":"Setelah bertemu dengan kelengkapan Mengkasar lalu berperang berlanggar-langgaran.","en":"After meeting with the Makassar equipment, they fought side by side.","src":"enwikt"}],"pri":4}
@@ -4736,7 +4736,7 @@
 {"id":"ms_menjolor","k":"menjolor","pos":["verb"],"en":[{"def":"to creep, slither","src":"manual"}],"syn":["menjalar","menjulur","merangkak","julur","melata"],"pri":2}
 {"id":"ms_menjongket","k":"menjongket","pos":["verb"],"en":[{"def":"to tip up, be higher at one end","src":"manual"}],"pri":1}
 {"id":"ms_menjongketkan","k":"menjongketkan","pos":["verb"],"en":[{"def":"to tip up","src":"manual"}],"pri":1}
-{"id":"ms_menjorok","k":"menjorok","pos":["verb"],"en":[{"def":"to jut out, protrude","src":"manual"}],"pri":6}
+{"id":"ms_menjorok","k":"menjorok","pos":["verb"],"ms":[{"def":"Menganjur keluar.","src":"manual"}],"en":[{"def":"to jut out, protrude","src":"manual"}],"pri":6}
 {"id":"ms_menjorokkan","k":"menjorokkan","pos":["verb"],"en":[{"def":"to push out, shove in","src":"manual"}],"pri":1}
 {"id":"ms_menjual","k":"menjual","pos":["verb"],"root":"jual","ms":[{"def":"Memberikan sesuatu dengan menerima bayaran.","src":"manual"}],"en":[{"def":"to sell, to market","tag":["transitive","inanimate"],"src":"enwikt"}],"pri":43}
 {"id":"ms_menjual_angin","k":"menjual angin","pos":["verb"],"ms":[{"def":"Bercakap besar tanpa bukti.","src":"manual"}],"en":[{"def":"to make empty promises; to brag","src":"enwikt"}],"pri":6}
@@ -4787,7 +4787,7 @@
 {"id":"ms_menopang","k":"menopang","pos":["verb"],"ms":[{"def":"Menyokong dari bawah.","src":"manual"}],"en":[{"def":"to support, prop up","src":"manual"}],"pri":12}
 {"id":"ms_menopaus","k":"menopaus","pos":["noun"],"ms":[{"def":"Berhentinya haid pada usia tertentu.","src":"manual"}],"en":[{"def":"menopause","note":"ending of menstruation","src":"enwikt"}],"syn":["mati haid","putus haid"],"pri":8}
 {"id":"ms_menopengi","k":"menopengi","pos":["verb"],"root":"topeng","en":[{"def":"to mask","src":"wn"}],"pri":1}
-{"id":"ms_menora","k":"menora","pos":["noun"],"alt":["mĕnora","mendora"],"en":[{"def":"a traditional Thai theatrical and dance performance","src":"enwikt"}],"pri":6}
+{"id":"ms_menora","k":"menora","pos":["noun"],"alt":["mĕnora","mendora"],"ms":[{"def":"Drama tari tradisional Siam.","src":"manual"}],"en":[{"def":"a traditional Thai theatrical and dance performance","src":"enwikt"}],"pri":6}
 {"id":"ms_menorah","k":"menorah","pos":["noun"],"ms":[{"def":"Tempat lilin bercabang tujuh orang Yahudi.","src":"manual"}],"en":[{"def":"menorah","note":"seven-branch candelabrum","src":"enwikt"}],"pri":8}
 {"id":"ms_menoreh","k":"menoreh","pos":["verb"],"root":"toreh","ms":[{"def":"Memotong kulit pokok getah.","src":"manual"}],"en":[{"def":"to slit, cut, tap (rubber)","src":"manual"}],"pri":8}
 {"id":"ms_menormalkan","k":"menormalkan","pos":["verb"],"en":[{"def":"to normalise","src":"manual"}],"pri":1}
@@ -4929,7 +4929,7 @@
 {"id":"ms_menunggui","k":"menunggui","pos":["verb"],"root":"tunggu","en":[{"def":"to keep watch over, wait by","src":"manual"}],"pri":4}
 {"id":"ms_menunggu_kucing_bertanduk","k":"menunggu kucing bertanduk","pos":["adv"],"ms":[{"def":"Menanti sesuatu yang mustahil berlaku.","src":"manual"}],"en":[{"def":"when pigs fly","note":"never, expressed by an idiom","src":"enwikt"}],"pri":8}
 {"id":"ms_menungkus","k":"menungkus","pos":["verb"],"root":"tungkus","ms":[{"def":"Membungkus.","src":"manual"}],"en":[{"def":"to wrap; to bundle","src":"enwikt"}],"pri":6}
-{"id":"ms_menunjang","k":"menunjang","pos":["verb"],"en":[{"def":"to support","tag":["Indonesian"],"src":"manual"}],"pri":6}
+{"id":"ms_menunjang","k":"menunjang","pos":["verb"],"ms":[{"def":"Menyokong.","src":"manual"}],"en":[{"def":"to support","tag":["Indonesian"],"src":"manual"}],"pri":6}
 {"id":"ms_menunjuk","k":"menunjuk","pos":["verb"],"root":"tunjuk","ms":[{"def":"Menghalakan jari kepada sesuatu.","src":"manual"},{"def":"Mempamerkan kebolehan atau harta kerana sombong.","src":"manual"}],"en":[{"def":"to point; to show off","src":"enwikt"}],"pri":28}
 {"id":"ms_menunjuki","k":"menunjuki","pos":["verb"],"root":"tunjuk","en":[{"def":"to show, guide","src":"manual"}],"pri":2}
 {"id":"ms_menunjukkan","k":"menunjukkan","pos":["verb"],"root":"tunjuk","ms":[{"def":"Memperlihatkan sesuatu supaya diketahui atau difahami.","src":"manual"},{"def":"Menjadi tanda sesuatu.","src":"manual"}],"en":[{"def":"to show; to indicate; to demonstrate","src":"enwikt"}],"pri":53}
@@ -5169,7 +5169,7 @@
 {"id":"ms_menyeleweng","k":"menyeleweng","pos":["verb","adj"],"ms":[{"def":"Menyimpang daripada yang betul.","src":"manual","pos":"verb"}],"en":[{"def":"to deviate, go astray","src":"manual","pos":"verb"},{"def":"to misuse","src":"manual","pos":"verb"},{"def":"deviant, corrupt","src":"manual","pos":"adj"}],"pri":10}
 {"id":"ms_menyelewengkan","k":"menyelewengkan","pos":["verb"],"ms":[{"def":"Menyalahgunakan atau memesongkan.","src":"manual"}],"en":[{"def":"to misappropriate, distort, divert","src":"manual"}],"pri":6}
 {"id":"ms_menyelia","k":"menyelia","pos":["verb"],"root":"selia","ms":[{"def":"Mengawasi kerja.","src":"manual"}],"en":[{"def":"to supervise","src":"manual"}],"syn":["mengontrol","menjenangi","selia"],"pri":9}
-{"id":"ms_menyelidik","k":"menyelidik","pos":["verb"],"en":[{"def":"to investigate, research","src":"manual"}],"pri":6}
+{"id":"ms_menyelidik","k":"menyelidik","pos":["verb"],"ms":[{"def":"Mengkaji dengan teliti.","src":"manual"}],"en":[{"def":"to investigate, research","src":"manual"}],"pri":6}
 {"id":"ms_menyelidiki","k":"menyelidiki","pos":["verb"],"root":"selidik","ms":[{"def":"Memeriksa dengan teliti untuk mengetahui sesuatu.","src":"manual"}],"en":[{"def":"to investigate","note":"(transitive) to examine","src":"enwikt"},{"def":"to scrutinize","note":"to examine with great care","src":"enwikt"}],"pri":20}
 {"id":"ms_menyelimuti","k":"menyelimuti","pos":["verb"],"root":"selimut","en":[{"def":"to blanket, cover","src":"manual"}],"pri":4}
 {"id":"ms_menyelinap","k":"menyelinap","pos":["verb"],"en":[{"def":"to slip in or out, sneak","src":"manual"}],"pri":3}
@@ -5203,7 +5203,7 @@
 {"id":"ms_menyembilu","k":"menyembilu","pos":["verb"],"root":"sembilu","ms":[{"def":"Tajam dan pedih seperti sembilu.","src":"manual"}],"en":[{"def":"cutting; sharp; biting (especially of words or remarks)","src":"enwikt"}],"pri":6}
 {"id":"ms_menyembuhkan","k":"menyembuhkan","pos":["verb"],"ms":[{"def":"Menjadikan sembuh.","src":"manual"}],"en":[{"def":"to cure, heal","src":"manual"}],"syn":["penyembuhan"],"pri":12}
 {"id":"ms_menyembul","k":"menyembul","pos":["verb"],"ms":[{"def":"Timbul keluar.","src":"manual"}],"en":[{"def":"to bulge, stick out, emerge","src":"manual"}],"pri":7}
-{"id":"ms_menyembulkan","k":"menyembulkan","pos":["verb"],"en":[{"def":"to push out, stick out","src":"manual"}],"pri":6}
+{"id":"ms_menyembulkan","k":"menyembulkan","pos":["verb"],"ms":[{"def":"Menonjolkan keluar.","src":"manual"}],"en":[{"def":"to push out, stick out","src":"manual"}],"pri":6}
 {"id":"ms_menyembunyikan","k":"menyembunyikan","pos":["verb"],"root":"sembunyi","ms":[{"def":"Meletakkan sesuatu supaya tidak dilihat.","src":"manual"},{"def":"Merahsiakan.","src":"manual"}],"en":[{"def":"to hide","note":"(transitive) put in a place where it will be harder to discover","src":"enwikt"}],"pri":32}
 {"id":"ms_menyembur","k":"menyembur","pos":["verb"],"root":"sembur","ms":[{"def":"Memancutkan dalam bentuk titisan halus.","src":"manual"}],"en":[{"def":"to spurt, spray","src":"manual"}],"pri":6}
 {"id":"ms_menyemburi","k":"menyemburi","pos":["verb"],"root":"sembur","en":[{"def":"to spray","src":"manual"}],"pri":1}
@@ -5231,7 +5231,7 @@
 {"id":"ms_menyendirikan","k":"menyendirikan","pos":["verb"],"root":"sendiri","en":[{"def":"to isolate, set apart","src":"manual"}],"pri":1}
 {"id":"ms_menyendok","k":"menyendok","pos":["verb"],"ms":[{"def":"Mengambil dengan sudu atau senduk.","src":"manual"}],"en":[{"def":"to scoop, ladle","tag":["Indonesian"],"src":"manual"}],"syn":["mencedok"],"pri":8}
 {"id":"ms_menyenduk","k":"menyenduk","pos":["verb"],"root":"senduk","en":[{"def":"to scoop, ladle","src":"manual"}],"pri":1}
-{"id":"ms_menyengapkan","k":"menyengapkan","pos":["verb"],"en":[{"def":"to silence","src":"manual"}],"pri":6}
+{"id":"ms_menyengapkan","k":"menyengapkan","pos":["verb"],"ms":[{"def":"Menjadikan diam.","src":"manual"}],"en":[{"def":"to silence","src":"manual"}],"pri":6}
 {"id":"ms_menyengat","k":"menyengat","pos":["verb"],"root":"sengat","ms":[{"def":"Bau yang sangat berlebihan","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"to sting; to pierce; pungent (of smell); caustic (of words)","src":"enwikt"}],"syn":["sengat","menusuk hati","menokak"],"ex":[{"ms":"Bau dikau menyengat betul.","src":"mswikt","s":0}],"pri":23}
 {"id":"ms_menyengatkan","k":"menyengatkan","pos":["verb"],"root":"sengat","ms":[{"def":"Menyebabkan tersengat.","src":"manual"}],"en":[{"def":"to cause to sting","src":"enwikt"}],"pri":6}
 {"id":"ms_menyengat-nyengat","k":"menyengat-nyengat","pos":["verb"],"root":"sengat","ms":[{"def":"Terasa pedih berulang kali.","src":"manual"}],"en":[{"def":"to feel a sharp, throbbing, stinging sensation repeatedly","src":"enwikt"}],"pri":6}
@@ -5282,7 +5282,7 @@
 {"id":"ms_menyerentakkan","k":"menyerentakkan","pos":["verb"],"root":"rentak","en":[{"def":"to synchronise, do at the same time","src":"manual"}],"syn":["menyegerakkan"],"pri":2}
 {"id":"ms_menyeret","k":"menyeret","pos":["verb"],"root":"seret","ms":[{"def":"Menarik di atas tanah.","src":"manual"}],"en":[{"def":"to drag","src":"manual"}],"pri":8}
 {"id":"ms_menyergah","k":"menyergah","pos":["verb"],"en":[{"def":"to snap at, startle with a shout","src":"manual"}],"pri":1}
-{"id":"ms_menyergap","k":"menyergap","pos":["verb"],"en":[{"def":"to ambush, raid, pounce on","src":"manual"}],"pri":6}
+{"id":"ms_menyergap","k":"menyergap","pos":["verb"],"ms":[{"def":"Menyerang secara tiba-tiba.","src":"manual"}],"en":[{"def":"to ambush, raid, pounce on","src":"manual"}],"pri":6}
 {"id":"ms_menyerikan","k":"menyerikan","pos":["verb"],"ms":[{"def":"Menjadikan lebih berseri.","src":"manual"}],"en":[{"def":"to grace","note":"to adorn; to decorate; to embellish and dignify","src":"enwikt"}],"syn":["menyinari"],"pri":10}
 {"id":"ms_menyering","k":"menyering","pos":["verb"],"root":"sering","ms":[{"def":"Memintal tali dengan ketat.","src":"manual"}],"en":[{"def":"to twist or twine tightly (rope or thread)","src":"enwikt"}],"pri":6}
 {"id":"ms_menyeringai","k":"menyeringai","pos":["verb"],"en":[{"def":"to grin, bare the teeth","src":"manual"},{"def":"to grimace","src":"manual"}],"syn":["meringis"],"pri":2}
@@ -5557,7 +5557,7 @@
 {"id":"ms_merampingkan","k":"merampingkan","pos":["verb"],"root":"ramping","en":[{"def":"to slim, make slender","src":"manual"}],"pri":1}
 {"id":"ms_merampok","k":"merampok","pos":["verb"],"ipa":"[mərampoʔ]","root":"rampok","en":[{"def":"active of rampok","of":"rampok","src":"enwikt"}],"pri":3}
 {"id":"ms_merampungkan","k":"merampungkan","pos":["verb"],"en":[{"def":"to complete, finish","tag":["Indonesian"],"src":"manual"}],"pri":5}
-{"id":"ms_meramu","k":"meramu","pos":["verb"],"en":[{"def":"to gather (forest produce, herbs)","src":"manual"}],"pri":6}
+{"id":"ms_meramu","k":"meramu","pos":["verb"],"ms":[{"def":"Mengumpulkan hasil hutan atau bahan.","src":"manual"}],"en":[{"def":"to gather (forest produce, herbs)","src":"manual"}],"pri":6}
 {"id":"ms_merana","k":"merana","pos":["verb"],"ms":[{"def":"Menanggung kesakitan atau kesusaha","src":"mswikt"}],"en":[{"def":"to suffer, pine, languish","src":"manual"}],"pri":7}
 {"id":"ms_meranapkan","k":"meranapkan","pos":["verb"],"root":"ranap","ms":[{"def":"Merobohkan sehingga rata dengan tanah.","src":"manual"}],"en":[{"def":"to flatten; to level to the ground; to destroy","src":"enwikt"}],"pri":7}
 {"id":"ms_merancakkan","k":"merancakkan","pos":["verb"],"root":"rancak","ms":[{"def":"Menjadikan rancak.","src":"manual"}],"en":[{"def":"to enliven; to boost; to make lively","src":"enwikt"}],"syn":["menghidupkan"],"pri":14}
@@ -5672,7 +5672,7 @@
 {"id":"ms_mereka","k":"mereka","pos":["pron","verb"],"ipa":"/mərekə/","root":"reka","ms":[{"def":"Kata ganti nama diri ketiga (dalam bentuk jamak).","src":"mswikt","pos":"pron"},{"def":"Menyusun (mengatur, mengarang) baik-baik.","src":"mswikt","pos":"verb"},{"def":"Memikir-mikirkan sesuatu; membayangkan dalam fikiran; mencari akal; mencari ikhtiar.","src":"mswikt","pos":"verb"},{"def":"Memikir-mikirkan dan mencipta sesuatu.","src":"mswikt","pos":"verb"},{"def":"Membayangkan (dalam angan-angan), mencita-citakan.","src":"mswikt","pos":"verb"},{"def":"Menduga, mengagak-agakkan, mengira-ngirakan.","src":"mswikt","pos":"verb"}],"en":[{"def":"Third person plural pronoun; they, them","tag":["formal"],"src":"enwikt","pos":"pron"},{"def":"active of reka","of":"reka","src":"enwikt","pos":"verb"}],"syn":["dia orang","depa"],"ex":[{"ms":"Mereka diberi amaran sahaja.","en":"They were only given a warning.","src":"enwikt"}],"pri":73}
 {"id":"ms_mereka_bentuk","k":"mereka bentuk","pos":["verb"],"en":[{"def":"to design","src":"manual"}],"syn":["reka bentuk"],"pri":3}
 {"id":"ms_merekah","k":"merekah","pos":["verb"],"en":[{"def":"to crack, split open","src":"manual"},{"def":"to bloom","src":"manual"}],"pri":5}
-{"id":"ms_merekam","k":"merekam","pos":["verb"],"en":[{"def":"to record","tag":["Indonesian"],"src":"manual"},{"def":"to imprint","tag":["Indonesian"],"src":"manual"}],"pri":6}
+{"id":"ms_merekam","k":"merekam","pos":["verb"],"ms":[{"def":"Merakam.","src":"manual"}],"en":[{"def":"to record","tag":["Indonesian"],"src":"manual"},{"def":"to imprint","tag":["Indonesian"],"src":"manual"}],"pri":6}
 {"id":"ms_mereka-reka","k":"mereka-reka","pos":["verb"],"root":"reka","ms":[{"def":"Membuat cerita yang tidak benar.","src":"manual"}],"en":[{"def":"to make up, invent","src":"manual"},{"def":"to guess","src":"manual"}],"pri":6}
 {"id":"ms_mereka_semua","k":"mereka semua","pos":["verb","pron"],"ms":[{"def":"Semua orang yang diperkatakan.","src":"manual","pos":"pron"}],"en":[{"def":"they all; all of them","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_merekat","k":"merekat","pos":["verb"],"en":[{"def":"to stick, glue","src":"manual"}],"syn":["merekatkan"],"pri":2}
@@ -5701,7 +5701,7 @@
 {"id":"ms_merembukkan","k":"merembukkan","pos":["verb"],"en":[{"def":"to discuss","tag":["Indonesian"],"src":"manual"}],"syn":["membicarakan","merundingkan","berbeka-beka"],"pri":1}
 {"id":"ms_meremehkan","k":"meremehkan","pos":["verb"],"en":[{"def":"to belittle, underestimate","src":"manual"}],"pri":4}
 {"id":"ms_merempahi","k":"merempahi","pos":["verb"],"root":"rempah","en":[{"def":"to spice","src":"manual"}],"syn":["membumbui"],"pri":1}
-{"id":"ms_merempuh","k":"merempuh","pos":["verb"],"en":[{"def":"to ram, crash into, charge at","src":"manual"}],"pri":6}
+{"id":"ms_merempuh","k":"merempuh","pos":["verb"],"ms":[{"def":"Melanggar dengan kuat.","src":"manual"}],"en":[{"def":"to ram, crash into, charge at","src":"manual"}],"pri":6}
 {"id":"ms_meremukkan","k":"meremukkan","pos":["verb"],"en":[{"def":"to crush, shatter","src":"manual"}],"syn":["menumbuk"],"pri":2}
 {"id":"ms_meremut","k":"meremut","pos":["verb"],"en":[{"def":"to swarm","src":"manual"}],"pri":1}
 {"id":"ms_merencanakan","k":"merencanakan","pos":["verb"],"root":"rencana","ms":[{"def":"Merancang.","src":"manual"}],"en":[{"def":"to plan","src":"manual"}],"pri":6}
@@ -5714,7 +5714,7 @@
 {"id":"ms_merendam","k":"merendam","pos":["verb"],"root":"rendam","ms":[{"def":"Meletakkan di dalam air.","src":"manual"}],"en":[{"def":"to soak; to submerge","src":"enwikt"}],"pri":13}
 {"id":"ms_merendamkan","k":"merendamkan","pos":["verb"],"root":"rendam","ms":[{"def":"Meletakkan di dalam air.","src":"manual"}],"en":[{"def":"to soak something","src":"enwikt"}],"pri":7}
 {"id":"ms_merendang","k":"merendang","pos":["verb"],"root":"rendang","en":[{"def":"to cook rendang, fry until dry","src":"manual"}],"pri":1}
-{"id":"ms_merengat","k":"merengat","pos":["verb"],"en":[{"def":"to crack","src":"manual"}],"pri":6}
+{"id":"ms_merengat","k":"merengat","pos":["verb"],"ms":[{"def":"Meretak.","src":"manual"}],"en":[{"def":"to crack","src":"manual"}],"pri":6}
 {"id":"ms_merengek","k":"merengek","pos":["verb"],"en":[{"def":"to whine, whimper","src":"manual"}],"syn":["merengek-rengek"],"pri":3}
 {"id":"ms_merengek-rengek","k":"merengek-rengek","pos":["verb"],"en":[{"def":"to whine, whimper","src":"manual"}],"syn":["merengek"],"pri":2}
 {"id":"ms_merenggang","k":"merenggang","pos":["verb"],"root":"renggang","ms":[{"def":"Menjadi tidak rapat.","src":"manual"}],"en":[{"def":"to become wide apart; to drift apart","src":"enwikt"}],"pri":6}
@@ -5740,7 +5740,7 @@
 {"id":"ms_merenungi","k":"merenungi","pos":["verb"],"ipa":"/mə.rə.nu.ŋi/","root":"renung","ms":[{"def":"Memandang atau memikirkan dengan mendalam.","src":"manual"}],"en":[{"def":"active of renung","of":"renung","src":"enwikt"}],"ex":[{"ms":"Dia sedang merenungi masalah yang dihadapinya.","en":"He is contemplating the problems he faces.","src":"enwikt"},{"ms":"Mereka merenungi makna kehidupan.","en":"They are reflecting on the meaning of life.","src":"enwikt"}],"pri":8}
 {"id":"ms_merenungkan","k":"merenungkan","pos":["verb"],"root":"renung","en":[{"def":"to think deeply about, reflect on","src":"manual"}],"pri":3}
 {"id":"ms_merenyuk","k":"merenyuk","pos":["verb"],"en":[{"def":"to crumple","src":"manual"}],"pri":1}
-{"id":"ms_merenyukkan","k":"merenyukkan","pos":["verb"],"en":[{"def":"to crumple","src":"manual"}],"pri":6}
+{"id":"ms_merenyukkan","k":"merenyukkan","pos":["verb"],"ms":[{"def":"Menjadikan renyuk.","src":"manual"}],"en":[{"def":"to crumple","src":"manual"}],"pri":6}
 {"id":"ms_mereparasi","k":"mereparasi","pos":["verb"],"en":[{"def":"to repair","tag":["Indonesian"],"src":"manual"}],"pri":3}
 {"id":"ms_merepek","k":"merepek","pos":["verb","noun"],"root":"repek","ms":[{"def":"Bercakap perkara yang bukan-bukan.","src":"manual","pos":"verb"}],"en":[{"def":"to talk nonsense","src":"manual","pos":"verb"},{"def":"nonsense","src":"manual","pos":"noun"}],"syn":["bukan-bukan"],"pri":23}
 {"id":"ms_merepet","k":"merepet","pos":["verb"],"ipa":"/mə.re.pet/","root":"repet","alt":["merepek"],"ms":[{"def":"Berbicara terus menerus tanpa jeda seakan akan tak mahu berhenti, sering kali dengan cepat dan lancar tanpa memberi kesempatan orang lain menyela.; mencela atau marah marah","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"to talk incessantly and frivolously; to babble, to prattle, to chatter","src":"enwikt"}],"syn":["meronyeh","menggericau","merepek","berkicau"],"ex":[{"ms":"Merepet teghus budak tu?.","src":"mswikt","s":0}],"pri":24}
@@ -5797,7 +5797,7 @@
 {"id":"ms_meristem","k":"meristem","pos":["noun"],"en":[{"def":"meristem","src":"wn"}],"pri":1}
 {"id":"ms_merit","k":"merit","pos":["noun"],"en":[{"def":"merit","src":"manual"}],"syn":["jasa"],"pri":1}
 {"id":"ms_meritokrasi","k":"meritokrasi","pos":["noun"],"ipa":"/meritokrasi/","ms":[{"def":"Sistem sosial yang menyanjung tinggi kedudukan seseorang kerana kebolehannya (bukan kerana keturun­an atau kekayaan).","src":"mswikt"}],"en":[{"def":"meritocracy","tag":["politics"],"src":"enwikt"}],"pri":26}
-{"id":"ms_meritokratik","k":"meritokratik","pos":["adj"],"ipa":"/meritokratik/","en":[{"def":"meritocratic","src":"enwikt"}],"pri":6}
+{"id":"ms_meritokratik","k":"meritokratik","pos":["adj"],"ipa":"/meritokratik/","ms":[{"def":"Berdasarkan kebolehan dan pencapaian.","src":"manual"}],"en":[{"def":"meritocratic","src":"enwikt"}],"pri":6}
 {"id":"ms_meriwayatkan","k":"meriwayatkan","pos":["verb"],"en":[{"def":"to narrate, relate","src":"manual"}],"pri":5}
 {"id":"ms_merkantilisme","k":"merkantilisme","pos":["noun"],"ms":[{"def":"Dasar mengumpulkan kekayaan negara melalui perdagangan.","src":"manual"}],"en":[{"def":"mercantilism","src":"enwikt"}],"pri":8}
 {"id":"ms_merkuri","k":"merkuri","pos":["noun"],"ms":[{"def":"Logam cair berwarna perak.","src":"manual"}],"en":[{"def":"mercury (element)","src":"enwikt"}],"syn":["perak cergas","raksa"],"pri":8}
@@ -5852,9 +5852,9 @@
 {"id":"ms_meruncing","k":"meruncing","pos":["verb","adj"],"root":"runcing","en":[{"def":"to become critical, sharpen","src":"manual","pos":"verb"},{"def":"critical, pointed","src":"manual","pos":"adj"}],"syn":["tajam"],"pri":2}
 {"id":"ms_meruncingkan","k":"meruncingkan","pos":["verb"],"root":"runcing","en":[{"def":"to sharpen","src":"manual"},{"def":"to aggravate","src":"manual"}],"pri":2}
 {"id":"ms_merundingkan","k":"merundingkan","pos":["verb"],"ms":[{"def":"Membincangkan untuk mencapai persetujuan.","src":"manual"}],"en":[{"def":"to discuss, negotiate","src":"manual"}],"pri":10}
-{"id":"ms_merunduk","k":"merunduk","pos":["verb"],"en":[{"def":"to bend down, droop","src":"manual"}],"pri":6}
+{"id":"ms_merunduk","k":"merunduk","pos":["verb"],"ms":[{"def":"Membongkok atau terkulai ke bawah.","src":"manual"}],"en":[{"def":"to bend down, droop","src":"manual"}],"pri":6}
 {"id":"ms_merundung","k":"merundung","pos":["verb"],"en":[{"def":"to afflict","src":"manual"},{"def":"to bully","src":"manual"}],"pri":5}
-{"id":"ms_merunggai","k":"merunggai","pos":["noun"],"en":[{"def":"moringa, drumstick, horseradish tree","src":"enwikt"}],"syn":["kelur"],"pri":6}
+{"id":"ms_merunggai","k":"merunggai","pos":["noun"],"ms":[{"def":"Pokok yang daun dan buahnya dimakan sebagai sayur.","src":"manual"}],"en":[{"def":"moringa, drumstick, horseradish tree","src":"enwikt"}],"syn":["kelur"],"pri":6}
 {"id":"ms_merungguhkan","k":"merungguhkan","pos":["verb"],"en":[{"def":"to pawn, pledge","src":"manual"}],"pri":1}
 {"id":"ms_merungut","k":"merungut","pos":["verb"],"root":"rungut","ms":[{"def":"Bersungut tanda tidak puas hati.","src":"manual"}],"en":[{"def":"active of rungut","of":"rungut","src":"enwikt"},{"def":"to complain","src":"enwikt"},{"def":"to grumble","src":"enwikt"}],"syn":["mengomel","bersungut","mencomel","menggerutu","merungut-rungut","berungut","memberengut"],"pri":9}
 {"id":"ms_merungutkan","k":"merungutkan","pos":["verb"],"root":"rungut","en":[{"def":"to grumble about","src":"manual"}],"pri":2}
@@ -6022,7 +6022,7 @@
 {"id":"ms_migrasi","k":"migrasi","pos":["noun"],"forms":["transmigrasi"],"ms":[{"def":"Perpindahan penduduk atau haiwan.","src":"manual"}],"en":[{"def":"migration","note":"moving a place to live to another","src":"enwikt"}],"syn":["penghijrahan"],"pri":10}
 {"id":"ms_mika","k":"mika","pos":["pron","noun"],"ms":[{"def":"Kata ganti nama diri kedua, digunakan untuk menerangkan tentang orang yang sedang bercakap atau berdekatan diri.","tag":["Perak"],"src":"mswikt","pos":"pron"},{"def":"Bahan galian silikat yang merangkumi beberapa batu berkait rapat yang memiliki ira dasar yang hampir sempurna.","src":"mswikt","pos":"pron"}],"en":[{"def":"you","src":"manual","pos":"pron"},{"def":"mica","src":"manual","pos":"noun"}],"syn":["batu cermin","abrak"],"pri":13}
 {"id":"ms_mikado","k":"mikado","pos":["noun"],"ms":[{"def":"Gelaran lama maharaja Jepun.","src":"manual"}],"en":[{"def":"mikado","note":"emperor of Japan","src":"enwikt"}],"pri":8}
-{"id":"ms_Mikail","k":"Mikail","pos":["name"],"en":[{"def":"Michael","note":"male given name","src":"enwikt"}],"pri":6}
+{"id":"ms_Mikail","k":"Mikail","pos":["name"],"ms":[{"def":"Malaikat yang mengurus rezeki dan hujan.","src":"manual"}],"en":[{"def":"Michael","note":"male given name","src":"enwikt"}],"pri":6}
 {"id":"ms_mike","k":"mike","pos":["noun"],"ms":[{"def":"Kalian, anda (ramai)","tag":["Indragiri Hilir"],"src":"mswikt"}],"ex":[{"ms":"Mike nak kemane tu?","src":"mswikt","s":0}],"pri":20}
 {"id":"ms_Mikha","k":"Mikha","pos":["name"],"en":[{"def":"Micah","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_miko","k":"miko","pos":["pron"],"ms":[{"def":"Kalian","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Miko kat mano","src":"mswikt","s":0}],"pri":10}
@@ -6102,7 +6102,7 @@
 {"id":"ms_mina","k":"mina","pos":["noun"],"ms":[{"def":"Ikan paus.","src":"manual"}],"en":[{"def":"whale","note":"large sea mammal","src":"enwikt"}],"pri":18}
 {"id":"ms_minah","k":"minah","pos":["noun"],"comp":["Minah Salleh","minah rempit"],"ms":[{"def":"Perempuan.","src":"manual"}],"en":[{"def":"a female person, a girl","tag":["colloquial"],"src":"enwikt"}],"syn":["mamat"],"pri":24}
 {"id":"ms_Minangkabau","k":"Minangkabau","pos":["name"],"ms":[{"def":"Bangsa yang berasal dari Sumatera Barat dan mengamalkan adat perpatih.","src":"manual"}],"en":[{"def":"Minangkabau","note":"Malayo-Polynesian language","src":"enwikt"}],"pri":19}
-{"id":"ms_minarkisme","k":"minarkisme","pos":["noun"],"en":[{"def":"minarchism: Belief in the desirability and practicality of minimum government","tag":["politics"],"src":"enwikt"}],"pri":6}
+{"id":"ms_minarkisme","k":"minarkisme","pos":["noun"],"ms":[{"def":"Fahaman bahawa kuasa kerajaan patut sekecil mungkin.","src":"manual"}],"en":[{"def":"minarchism: Belief in the desirability and practicality of minimum government","tag":["politics"],"src":"enwikt"}],"pri":6}
 {"id":"ms_minas","k":"minas","pos":["noun"],"ms":[{"def":"Akronim bagi mie campur nasi goreng; hidangan khas kuliner Pekanbaru yang menggabungkan mi goreng dan nasi goreng dalam satu sajian.","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Sedap betul makan minas hangat-hangat malam ni.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_minat","k":"minat","pos":["noun"],"ipa":"/minat/","forms":["peminat","kepeminatan","meminati","berminat","diminati"],"ms":[{"def":"Kecenderungan atau keinginan terhadap sesuatu.","src":"mswikt"}],"en":[{"def":"interest","src":"enwikt"},{"def":"desire","src":"enwikt"}],"ex":[{"ms":"Dia mempunyai minat yang mendalam terhadap bidang seni","src":"mswikt","s":0}],"pri":49}
 {"id":"ms_minda","k":"minda","pos":["noun"],"forms":["meminda","memindai"],"ms":[{"def":"Akal dan fikiran.","src":"manual"}],"en":[{"def":"mind","src":"enwikt"}],"pri":28}
@@ -6142,7 +6142,7 @@
 {"id":"ms_minta_maaf","k":"minta maaf","pos":["verb","phrase"],"ms":[{"def":"Memohon ampun.","src":"manual","pos":"verb"}],"en":[{"def":"to apologize","src":"enwikt","pos":"verb"},{"def":"I'm sorry","src":"enwikt","pos":"phrase"}],"syn":["maaf"],"pri":7}
 {"id":"ms_minta_maaf,_maaf","k":"minta maaf, maaf","pos":["intj"],"ms":[{"def":"Ucapan memohon ampun.","src":"manual"}],"en":[{"def":"sorry","note":"request to repeat","src":"enwikt"}],"pri":8}
 {"id":"ms_minta-minta","k":"minta-minta","pos":["verb"],"root":"minta","ms":[{"def":"Mengemis.","src":"manual"}],"en":[{"def":"to beg","note":"to request the help of someone, often in the form of money","src":"enwikt"}],"pri":8}
-{"id":"ms_mintuna","k":"mintuna","pos":["noun","name"],"en":[{"def":"sea cucumber","tag":["archaic"],"src":"enwikt","pos":"noun"},{"def":"Gemini (constellation)","src":"enwikt","pos":"name"}],"pri":6}
+{"id":"ms_mintuna","k":"mintuna","pos":["noun","name"],"ms":[{"def":"Timun laut.","src":"manual","pos":"noun"},{"def":"Buruj Gemini.","src":"manual","pos":"name"}],"en":[{"def":"sea cucumber","tag":["archaic"],"src":"enwikt","pos":"noun"},{"def":"Gemini (constellation)","src":"enwikt","pos":"name"}],"pri":6}
 {"id":"ms_mintuo","k":"mintuo","pos":["pron"],"ms":[{"def":"Kata dasar yang berarti mertua, yang juga berakar dari pengaruh bahasa Minangkabau dan Melayu daratan di wilayah Riau; Orang tua pasangan. Makna paling umum dari mintuo adalah sebutan untuk ayah dan ibu dari suami atau istri","tag":["Siak"],"src":"mswikt"},{"def":"Istri dari mamak (paman). Dalam pengaruh adat dan bahasa Minangkabau yang juga banyak digunakan oleh masyarakat di Riau, mintuo juga dipakai untuk menyebut istri dari saudara laki-laki ibu (mamak).","src":"mswikt"}],"pri":16}
 {"id":"ms_minum","k":"minum","pos":["verb"],"ipa":"/minom/","forms":["minuman","meminum","diminum","peminum","terminum","berminum","minum-minum","minumi","minumkan","perminum"],"ms":[{"def":"Perbuatan menelan atau memasukkan cecair ke dalam badan melalui mulut.","src":"mswikt"}],"en":[{"def":"to drink (to consume liquid through the mouth)","src":"enwikt"}],"syn":["mereguk","reguk","meminum","menghabiskan","menelan","melalap","memakan"],"pri":52}
 {"id":"ms_minuman","k":"minuman","pos":["noun"],"root":"minum","comp":["penyedut minuman"],"ms":[{"def":"Benda cair yang diminum.","src":"mswikt"}],"en":[{"def":"drink, beverage","src":"enwikt"}],"pri":53}
@@ -6210,13 +6210,13 @@
 {"id":"ms_misi","k":"misi","pos":["noun"],"comp":["misi penyelamatan","misi bunuh diri","misi diplomatik"],"ms":[{"def":"Tugas khusus yang dilakukan sebagai tanggungjawab.","src":"mswikt"},{"def":"Perwakilan asing di sebuah negara.","src":"mswikt"},{"def":"Urusan berkaitan penyebaran agama Kristian.","tag":["Kristian"],"src":"mswikt"},{"def":"Jururawat","src":"mswikt"}],"en":[{"def":"mission","src":"enwikt"}],"syn":["matlamat","misyen"],"pri":17}
 {"id":"ms_misi_bunuh_diri","k":"misi bunuh diri","ms":[{"def":"Tugas yang menyebabkan pelakunya mati.","src":"manual"}],"en":[{"def":"suicide mission","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_misi_diplomatik","k":"misi diplomatik","ms":[{"def":"Kumpulan wakil negara di negara asing.","src":"manual"}],"en":[{"def":"diplomatic mission","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_misigit","k":"misigit","pos":["noun"],"en":[{"def":"mosque","tag":["dialect"],"src":"enwikt"}],"syn":["masjid"],"pri":6}
+{"id":"ms_misigit","k":"misigit","pos":["noun"],"ms":[{"def":"Masjid.","src":"manual"}],"en":[{"def":"mosque","tag":["dialect"],"src":"enwikt"}],"syn":["masjid"],"pri":6}
 {"id":"ms_misil","k":"misil","pos":["noun"],"ms":[{"def":"Peluru berpandu (senjata roket)","src":"mswikt"}],"en":[{"def":"missile","src":"wn"}],"pri":7}
 {"id":"ms_misi_penyelamatan","k":"misi penyelamatan","pos":["noun"],"ms":[{"def":"Tugas untuk menyelamatkan orang.","src":"manual"}],"en":[{"def":"rescue mission","src":"enwikt"}],"pri":8}
-{"id":"ms_miskal","k":"miskal","pos":["noun"],"en":[{"def":"mithqal, a unit of measure for weighing gold or silver, equivalent to around 4,2 grams","src":"enwikt"}],"pri":6}
+{"id":"ms_miskal","k":"miskal","pos":["noun"],"ms":[{"def":"Ukuran berat emas zaman dahulu.","src":"manual"}],"en":[{"def":"mithqal, a unit of measure for weighing gold or silver, equivalent to around 4,2 grams","src":"enwikt"}],"pri":6}
 {"id":"ms_miskin","k":"miskin","pos":["adj"],"forms":["kemiskinan","memiskinkan","termiskin","dimiskinkan","pemiskinan"],"alt":["kismin"],"ms":[{"def":"Keadaan diri memiliki sedikit harta atau wang.","src":"mswikt"}],"en":[{"def":"poor, needy, unfortunate, impoverished; indigent","src":"enwikt"}],"syn":["fakir"],"ant":["kaya"],"pri":45}
 {"id":"ms_miso","k":"miso","pos":["noun"],"ms":[{"def":"Mie Soto; olahan mie, bihun, suiran ayam dipadukan dengan kuah soto","tag":["Siak"],"src":"mswikt"}],"pri":2}
-{"id":"ms_misoa","k":"misoa","pos":["noun"],"alt":["misoi"],"en":[{"def":"Misua; a very thin variety of salted Chinese noodles made from wheat flour","src":"enwikt"}],"pri":6}
+{"id":"ms_misoa","k":"misoa","pos":["noun"],"alt":["misoi"],"ms":[{"def":"Mi gandum Cina yang sangat halus.","src":"manual"}],"en":[{"def":"Misua; a very thin variety of salted Chinese noodles made from wheat flour","src":"enwikt"}],"pri":6}
 {"id":"ms_misogini","k":"misogini","pos":["noun"],"ms":[{"def":"Kebencian terhadap wanita.","src":"manual"}],"en":[{"def":"misogyny","note":"hatred or contempt for women","src":"enwikt"}],"pri":8}
 {"id":"ms_misoginis","k":"misoginis","pos":["noun"],"ms":[{"def":"Orang yang membenci wanita.","src":"manual"}],"en":[{"def":"misogynist","src":"enwikt"}],"pri":8}
 {"id":"ms_Mississippi","k":"Mississippi","pos":["name"],"en":[{"def":"Mississippi","note":"river","src":"enwikt"}],"pri":5}
@@ -6237,7 +6237,7 @@
 {"id":"ms_mizan","k":"mizan","pos":["noun"],"ms":[{"def":"Alat timbangan; neraca.","src":"manual"}],"en":[{"def":"scales","src":"enwikt"}],"syn":["neraca"],"pri":17}
 {"id":"ms_mkn","k":"mkn","pos":["verb"],"ms":[{"def":"Singkatan bagi makan","tag":["informal","mesej","slanga Internet"],"of":"makan","src":"mswikt"}],"pri":5}
 {"id":"ms_mlm","k":"mlm","pos":["noun"],"ms":[{"def":"Singkatan bagi malam.","of":"malam","src":"mswikt"}],"pri":2}
-{"id":"ms_mmber","k":"mmber","pos":["noun"],"en":[{"def":"abbreviation of member","tag":["Internet","texting"],"src":"enwikt","of":"member"}],"pri":6}
+{"id":"ms_mmber","k":"mmber","pos":["noun","abbrev"],"ms":[{"def":"Singkatan bagi \"member\".","src":"manual","pos":"abbrev"}],"en":[{"def":"abbreviation of member","tag":["Internet","texting"],"src":"enwikt","of":"member","pos":"noun"}],"pri":6}
 {"id":"ms_mmg","k":"mmg","pos":["adv"],"ms":[{"def":"Singkatan bagi memang.","tag":["slanga"],"of":"memang","src":"mswikt"}],"en":[{"def":"abbreviation of memang (indeed; really)","tag":["Internet slang","texting"],"src":"enwikt","of":"memang"}],"pri":12}
 {"id":"ms_mnum","k":"mnum","pos":["verb"],"ms":[{"def":"Singkatan bagi minum","tag":["mesej"],"of":"minum","src":"mswikt"}],"pri":2}
 {"id":"ms_mobil","k":"mobil","pos":["noun","adj"],"en":[{"def":"car","tag":["Indonesian"],"src":"manual","pos":"noun"},{"def":"mobile","tag":["Indonesian"],"src":"manual","pos":"adj"}],"syn":["kereta"],"pri":1}
@@ -6314,7 +6314,7 @@
 {"id":"ms_monogami","k":"monogami","pos":["noun"],"ipa":"/monoɡami/","ms":[{"def":"Perkahwinan dengan seorang sahaja pada satu masa.","src":"manual"}],"en":[{"def":"monogamy","src":"enwikt"}],"pri":7}
 {"id":"ms_monograf","k":"monograf","pos":["noun"],"en":[{"def":"monograph","src":"wn"}],"pri":1}
 {"id":"ms_monokotiledon","k":"monokotiledon","pos":["noun"],"en":[{"def":"monocotyledon","src":"manual"}],"pri":1}
-{"id":"ms_monokrasi","k":"monokrasi","pos":["noun"],"en":[{"def":"monocracy","src":"enwikt"}],"pri":6}
+{"id":"ms_monokrasi","k":"monokrasi","pos":["noun"],"ms":[{"def":"Pemerintahan oleh seorang sahaja.","src":"manual"}],"en":[{"def":"monocracy","src":"enwikt"}],"pri":6}
 {"id":"ms_monokrom","k":"monokrom","pos":["noun"],"en":[{"def":"monochrome","src":"manual"}],"syn":["hitam putih"],"pri":1}
 {"id":"ms_monoksida","k":"monoksida","pos":["noun"],"root":"oksida","ms":[{"def":"Sebatian kimia dengan satu ion oksida pada setiap molekul.","src":"mswikt"}],"en":[{"def":"monoxide","note":"oxide containing a single oxygen atom","src":"enwikt"}],"pri":14}
 {"id":"ms_monokultur","k":"monokultur","pos":["noun"],"en":[{"def":"monoculture","src":"wn"}],"pri":1}
@@ -6348,7 +6348,7 @@
 {"id":"ms_morat-marit","k":"morat-marit","pos":["adj"],"en":[{"def":"in disarray, in a mess","src":"manual"}],"syn":["berantakan"],"pri":1}
 {"id":"ms_moratorium","k":"moratorium","pos":["noun"],"en":[{"def":"moratorium","src":"wn"}],"syn":["penundaan"],"pri":1}
 {"id":"ms_Moravia","k":"Moravia","pos":["name"],"en":[{"def":"Moravia","note":"historical region","src":"enwikt"}],"pri":5}
-{"id":"ms_morbiditi","k":"morbiditi","pos":["noun"],"en":[{"def":"morbidity","src":"enwikt"}],"pri":6}
+{"id":"ms_morbiditi","k":"morbiditi","pos":["noun"],"ms":[{"def":"Kadar atau keadaan berpenyakit.","src":"manual"}],"en":[{"def":"morbidity","src":"enwikt"}],"pri":6}
 {"id":"ms_moreh","k":"moreh","pos":["noun"],"forms":["bermoreh"],"ms":[{"def":"Suatu upacara jamuan ringkas selepas solat tarawih pada bulan Ramadan.","src":"mswikt"}],"en":[{"def":"a supper eaten after tarawih prayers on Ramadan","tag":["Islam"],"src":"enwikt"}],"pri":12}
 {"id":"ms_morfem","k":"morfem","pos":["noun"],"ipa":"/morfem/","comp":["morfem bebas","morfem penghubung","morfem terikat"],"ms":[{"def":"Unit terkecil bahasa yang mempunyai makna.","src":"manual"}],"en":[{"def":"morpheme","tag":["linguistics"],"src":"enwikt"}],"pri":18}
 {"id":"ms_morfin","k":"morfin","pos":["noun"],"ms":[{"def":"Ubat penahan sakit yang kuat daripada candu.","src":"manual"}],"en":[{"def":"morphine","src":"manual"}],"syn":["morfina"],"pri":7}
@@ -6513,8 +6513,8 @@
 {"id":"ms_muncung","k":"muncung","pos":["noun"],"forms":["memuncungkan"],"ms":[{"def":"Mulut","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"nozzle","note":"short tube","src":"enwikt"},{"def":"muzzle","note":"part of animal's head","src":"enwikt"},{"def":"spout","note":"a tube through which liquid is poured or discharged","src":"enwikt"}],"ex":[{"ms":"Muncung miko ni megha betol.","src":"mswikt","s":0}],"pri":36}
 {"id":"ms_mundar-mandir","k":"mundar-mandir","pos":["verb"],"ms":[{"def":"Berjalan atau bergerak berulang-alik ke sana sini, terutama dalam kawasan yang sama, tanpa tujuan perjalanan yang tetap.","src":"mswikt"}],"pri":12}
 {"id":"ms_mundur","k":"mundur","pos":["verb","adj"],"ms":[{"def":"Bergerak ke arah belakang.","src":"mswikt","pos":"verb"},{"def":"Keadaan tidak maju; terbelakang daripada sifat yang disifatkan ideal.","src":"mswikt","pos":"adj"}],"en":[{"def":"to retreat, move backwards, decline","src":"manual","pos":"verb"},{"def":"backward","src":"manual","pos":"adj"}],"pri":16}
-{"id":"ms_mŭng-","k":"mŭng-","pos":["prefix"],"en":[{"def":"obsolete spelling of meng-","tag":["KPAK"],"src":"enwikt","of":"meng-"}],"pri":6}
-{"id":"ms_mŭng-ikut","k":"mŭng-ikut","pos":["adv"],"en":[{"def":"obsolete spelling of mengikut","tag":["KPAK"],"src":"enwikt","of":"mengikut"}],"pri":6}
+{"id":"ms_mŭng-","k":"mŭng-","pos":["prefix"],"ms":[{"def":"Ejaan lama bagi \"meng-\".","src":"manual"}],"en":[{"def":"obsolete spelling of meng-","tag":["KPAK"],"src":"enwikt","of":"meng-"}],"pri":6}
+{"id":"ms_mŭng-ikut","k":"mŭng-ikut","pos":["adv","verb"],"ms":[{"def":"Ejaan lama bagi \"mengikut\".","src":"manual","pos":"verb"}],"en":[{"def":"obsolete spelling of mengikut","tag":["KPAK"],"src":"enwikt","of":"mengikut","pos":"adv"}],"pri":6}
 {"id":"ms_mungil","k":"mungil","pos":["adj"],"en":[{"def":"tiny and cute","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_mungkin","k":"mungkin","pos":["adj","adv"],"forms":["kemungkinan","berkemungkinan","memungkinkan","ketidakmungkinan","mungkinkan"],"comp":["secepat mungkin","sedapat mungkin","selekas mungkin","mana mungkin"],"ms":[{"def":"Sifat sesuatu perkara yang boleh berlaku.","src":"mswikt","pos":"adj"}],"en":[{"def":"maybe, perhaps, possibly","src":"enwikt","pos":"adv"},{"def":"able but not certain to happen; possible","src":"enwikt","pos":"adj"}],"syn":["boleh jadi","harus","barangkali","mengkali"],"ant":["mustahil"],"pri":51}
 {"id":"ms_mungkinkan","k":"mungkinkan","pos":["verb"],"root":"mungkin","en":[{"def":"infinitive of memungkinkan","of":"memungkinkan","src":"enwikt"}],"pri":2}
@@ -6523,7 +6523,7 @@
 {"id":"ms_muntah","k":"muntah","pos":["verb"],"ipa":"/mun.tah/","forms":["muntahan","memuntahkan","dimuntahkan","memuntahi","muntah-muntah","pemuntah","pemuntahan"],"ms":[{"def":"Keluar kembali daripada mulut (barang yang dimakan dan lain-lain).","src":"mswikt"},{"def":"Turun atau luntur (warna kain).","src":"mswikt"},{"def":"Apa-apa yang keluar kembali melalui mulut.","src":"mswikt"}],"en":[{"def":"to vomit","tag":["intransitive"],"src":"enwikt"}],"syn":["muak","benci","memuntahkan"],"pri":36}
 {"id":"ms_muntahan","k":"muntahan","pos":["noun"],"root":"muntah","ms":[{"def":"Benda yang dimuntahkan.","src":"manual"}],"en":[{"def":"vomit","note":"regurgitated former contents of a stomach","src":"enwikt"}],"syn":["muntah"],"pri":8}
 {"id":"ms_mur","k":"mur","pos":["adj"],"ms":[{"def":"Damar harum daripada sejenis pokok.","src":"manual"}],"en":[{"def":"alternative form of murah","tag":["slang"],"src":"enwikt","of":"murah"}],"pri":7}
-{"id":"ms_murabahah","k":"murabahah","pos":["noun"],"en":[{"def":"murabaha","tag":["Islamic finance"],"src":"enwikt"}],"pri":6}
+{"id":"ms_murabahah","k":"murabahah","pos":["noun"],"ms":[{"def":"Jual beli Islam dengan keuntungan yang dipersetujui.","src":"manual"}],"en":[{"def":"murabaha","tag":["Islamic finance"],"src":"enwikt"}],"pri":6}
 {"id":"ms_murad","k":"murad","pos":["noun"],"ms":[{"def":"Tumbuhan harum berbunga putih.","src":"manual"},{"def":"Kehendak.","src":"manual"}],"en":[{"def":"myrtle","src":"enwikt"}],"syn":["as"],"pri":8}
 {"id":"ms_muradif","k":"muradif","pos":["noun"],"ms":[{"def":"Kata yang sama maknanya.","src":"manual"}],"en":[{"def":"synonym","note":"word with same meaning as another","src":"enwikt"}],"pri":8}
 {"id":"ms_murah","k":"murah","pos":["adj"],"ipa":"/murah/","forms":["pemurah","termurah","memurahkan","kemurahan"],"ms":[{"def":"Memiliki harga yang rendah.","src":"mswikt"}],"en":[{"def":"cheap (inexpensive)","src":"enwikt"}],"pri":38}
@@ -6545,7 +6545,7 @@
 {"id":"ms_murung","k":"murung","pos":["adj"],"forms":["kemurungan"],"ms":[{"def":"Sedih dan tidak bersemangat.","src":"manual"}],"en":[{"def":"down","note":"depressed","src":"enwikt"}],"pri":25}
 {"id":"ms_Musa","k":"Musa","pos":["name"],"ms":[{"def":"Nabi yang menerima kitab Taurat.","src":"manual"},{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"Moses","tag":["Islam","Christianity","Judaism"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":16}
 {"id":"ms_musafir","k":"musafir","pos":["noun"],"forms":["pemusafir"],"ms":[{"def":"Suatu perjalanan atau kembara yang dibuat ke suatu tempat yang agak jauh.","src":"mswikt"},{"def":"Perjalanan bertujuan elok ke suatu tempat yang berjarak melebihi dua marhalah, membolehkan seseorang memperoleh kelonggaran dalam amalan ibadah tertentu.","tag":["Islam"],"src":"mswikt"},{"def":"Orang yang melakukan musafir.","src":"mswikt"}],"en":[{"def":"traveller, wayfarer","src":"manual"},{"def":"journey","src":"manual"}],"pri":19}
-{"id":"ms_musahaqah","k":"musahaqah","pos":["noun"],"en":[{"def":"lesbianism; sapphism","tag":["law"],"src":"enwikt"}],"pri":6}
+{"id":"ms_musahaqah","k":"musahaqah","pos":["noun"],"ms":[{"def":"Hubungan seks sesama perempuan.","src":"manual"}],"en":[{"def":"lesbianism; sapphism","tag":["law"],"src":"enwikt"}],"pri":6}
 {"id":"ms_musala","k":"musala","pos":["noun"],"ms":[{"def":"Tempat solat; surau.","src":"manual"}],"en":[{"def":"chapel","note":"place of worship","src":"enwikt"},{"def":"musalla","note":"(Islam) a place for praying","src":"enwikt"}],"pri":15}
 {"id":"ms_musang","k":"musang","pos":["noun"],"ipa":"/musaŋ/","ms":[{"def":"Sejenis mamalia omnivor yang hidup di hutan tropika Asia dan Afrika, sebahagian besarnya dari keluarga Viverridae. Ia sejenis binatang yang hidup secara liar tetapi tidak buas, sangat licik dan suka bersembunyi.","src":"mswikt"}],"en":[{"def":"civet (cat-like animal)","src":"enwikt"},{"def":"fox (Vulpes vulpes)","src":"enwikt"}],"syn":["rubah"],"pri":36}
 {"id":"ms_musang_akar","k":"musang akar","pos":["noun"],"ms":[{"def":"Sejenis mamalia omnivor yang boleh ditemui di Asia Tenggara; nama saintifiknya Artogalidia trivirgata","src":"mswikt"}],"pri":6}
@@ -6567,7 +6567,7 @@
 {"id":"ms_Muscat","k":"Muscat","pos":["name"],"en":[{"def":"Muscat","note":"capital city","src":"enwikt"}],"pri":5}
 {"id":"ms_museum","k":"museum","pos":["noun"],"alt":["muzium"],"ms":[{"def":"Muzium.","src":"manual"}],"en":[{"def":"museum: a building or institution dedicated to the acquisition, conservation, study, exhibition, and educational interpretation of objects having scientific, historical, cultural or artistic value","tag":["Indonesia"],"src":"enwikt"}],"syn":["muzium","ajaibkhanah"],"pri":8}
 {"id":"ms_musibah","k":"musibah","pos":["noun"],"en":[{"def":"misfortune, calamity, disaster","src":"manual"}],"syn":["bala","malapetaka","bencana"],"pri":3}
-{"id":"ms_musik","k":"musik","pos":["noun"],"alt":["muzik"],"en":[{"def":"music","tag":["Indonesian"],"src":"enwikt"}],"pri":6}
+{"id":"ms_musik","k":"musik","pos":["noun"],"alt":["muzik"],"ms":[{"def":"Muzik.","src":"manual"}],"en":[{"def":"music","tag":["Indonesian"],"src":"enwikt"}],"pri":6}
 {"id":"ms_musim","k":"musim","pos":["noun"],"ipa":"/ˈmu.sen/","forms":["bermusim","kebermusiman","musiman","semusim"],"comp":["musim panas","musim bunga","musim luruh","musim sejuk","musim hujan","musim kemarau","musim buah","musim tengkujuh"],"ms":[{"def":"Masa khusus tiap tahun mengikut perubahan iklim.","src":"mswikt"},{"def":"Masa tertentu tiap tahun.","src":"mswikt"},{"def":"Masa berlakunya sesuatu atau beberapa peristiwa yang serupa.","src":"mswikt"}],"en":[{"def":"season (quarter of a year)","src":"enwikt"},{"def":"monsoon","tag":["obsolete"],"src":"enwikt"}],"syn":["masa","waktu","tempoh","zaman","era","penggal","semester"],"ex":[{"ms":"Musim tengkujuh","src":"mswikt","s":0},{"ms":"Musim buah","src":"mswikt","s":1},{"ms":"Musim perang","src":"mswikt","s":2}],"pri":51}
 {"id":"ms_musiman","k":"musiman","pos":["adj"],"root":"musim","ms":[{"def":"Mengikut musim tertentu.","src":"mswikt"}],"en":[{"def":"seasonal","src":"manual"}],"syn":["bermusim"],"pri":7}
 {"id":"ms_musim_bunga","k":"musim bunga","pos":["noun"],"ms":[{"def":"Suatu musim geografi bermula dari akhirnya musim sejuk hingga mulanya musim panas, dicirikan dengan tumbuhnya semula tumbuhan selepas musim sejuk.","src":"mswikt"}],"en":[{"def":"spring (season)","src":"enwikt"}],"pri":14}
@@ -6601,7 +6601,7 @@
 {"id":"ms_musuh_ketat","k":"musuh ketat","pos":["noun"],"ms":[{"def":"Musuh yang utama.","src":"manual"}],"en":[{"def":"archenemy","src":"enwikt"}],"pri":8}
 {"id":"ms_musuh_negara","k":"musuh negara","pos":["noun"],"ms":[{"def":"Orang yang dianggap mengancam negara.","src":"manual"}],"en":[{"def":"enemy of the state","note":"person accused of crimes against the state","src":"enwikt"}],"pri":8}
 {"id":"ms_musykil","k":"musykil","pos":["adj"],"forms":["kemusykilan","memusykilkan"],"ms":[{"def":"Sukar difahami atau berasa ragu.","src":"manual"}],"en":[{"def":"hard; difficult","src":"enwikt"},{"def":"dissatisfied","src":"enwikt"}],"pri":6}
-{"id":"ms_musyrik","k":"musyrik","pos":["noun"],"en":[{"def":"idolater, polytheist, pagan","tag":["Islam"],"src":"enwikt"}],"pri":6}
+{"id":"ms_musyrik","k":"musyrik","pos":["noun"],"ms":[{"def":"Orang yang menyekutukan Allah.","src":"manual"}],"en":[{"def":"idolater, polytheist, pagan","tag":["Islam"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Musytari","k":"Musytari","pos":["name"],"ipa":"/muʃˈtaˈri/","ms":[{"def":"Planet kelima terdekat dengan Matahari dalam Sistem Suria, antara Marikh dan Zuhal.","src":"mswikt"}],"en":[{"def":"Jupiter (planet)","src":"enwikt"}],"pri":20}
 {"id":"ms_mutagen","k":"mutagen","pos":["noun"],"ms":[{"def":"Bahan yang menyebabkan perubahan genetik.","src":"manual"}],"en":[{"def":"mutagen","note":"agent or substance that can cause genetic mutation","src":"enwikt"}],"pri":8}
 {"id":"ms_mutakhir","k":"mutakhir","pos":["adj"],"ms":[{"def":"Terbaharu.","src":"manual"}],"en":[{"def":"up-to-date, modern","src":"enwikt"},{"def":"latest","src":"enwikt"},{"def":"newest","src":"enwikt"}],"pri":8}

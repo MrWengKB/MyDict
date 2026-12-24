@@ -18,46 +18,46 @@
 {"id":"ms_zakat","k":"zakat","pos":["noun"],"forms":["berzakat","menzakatkan"],"comp":["zakat fitrah","zakat harta"],"ms":[{"def":"Suatu bayaran sebahagian harta diri yang dilakukan sebagai suatu ibadat asas dalam agama Islam apabila syarat-syarat berzakat dipenuhi (bergantung kepada jenis).","tag":["Islam"],"src":"mswikt"},{"def":"Melakukan bayaran zakat.","src":"mswikt"}],"en":[{"def":"zakat","src":"enwikt"}],"pri":34}
 {"id":"ms_zakat_fitrah","k":"zakat fitrah","pos":["noun"],"ms":[{"def":"Jenis zakat pada bulan Ramadan yang wajib dibayar dan tertakluk kepada semua Muslim yang hidup, sama ada secara sendiri atau melalui wakil (seperti bapa).","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_zakat_harta","k":"zakat harta","pos":["noun"],"ms":[{"def":"Jenis zakat lazim yang wajib dibuat oleh seseorang Muslim apabila nilai hartanya cukup syarat.","tag":["Islam"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Zakharia","k":"Zakharia","pos":["name"],"en":[{"def":"Zechariah","note":"king of Israel","src":"enwikt"}],"pri":6}
+{"id":"ms_Zakharia","k":"Zakharia","pos":["name"],"ms":[{"def":"Nama seorang nabi dan kitab dalam Alkitab.","src":"manual"}],"en":[{"def":"Zechariah","note":"king of Israel","src":"enwikt"}],"pri":6}
 {"id":"ms_zakiah","k":"zakiah","pos":["adj"],"en":[{"def":"pure","src":"manual"}],"syn":["bersih","suci","khalis","safi","tahir"],"pri":2}
 {"id":"ms_Zaleha","k":"Zaleha","pos":["name"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_zalim","k":"zalim","pos":["adj"],"ipa":"/za.lim/","forms":["kezaliman","menzalimi"],"ms":[{"def":"Tidak mempunyai belas kasihan; tidak berlaku adil; kejam: Rakyat sangat benci kpd raja yg zalim.","tag":["sifat"],"src":"mswikt"},{"def":"Menzalimi berlaku zalim terhadap: Berdosa besar jika kamu zalim anak-anak yatim.","tag":["perbuatan"],"src":"mswikt"},{"def":"Kezaliman, hal atau sifat zalim","src":"mswikt"}],"en":[{"def":"cruel","src":"enwikt"}],"syn":["tidak berperikemanusiaan","tidak adil","bengis","kejam","buas","tiada belas kasihan","tidak berhati perut","buta hati"],"ant":["berhati baik"],"pri":38}
 {"id":"ms_zaman","k":"zaman","pos":["noun"],"ipa":"/zaman/","forms":["berzaman","sezaman","berzaman-zaman","zaman-berzaman"],"comp":["akhir zaman","zaman purba","zaman batu","zaman dahulu","zaman perunggu","zaman ais","zaman besi","zaman kini","zaman moden","zaman penjajahan","zaman prasejarah","zaman silam","zaman pendudukan Jepun","zaman batu baru","zaman batu tua","zaman keemasan"],"ms":[{"def":"Umur (jangka masa dalam sejarah)","src":"mswikt"}],"en":[{"def":"era; age; epoch; period; time (a distinct period of time in history or a person's life)","src":"enwikt"}],"syn":["masa","waktu","era","epok"],"ex":[{"ms":"Kita sekarang hidup pada zaman moden.","en":"We now live in the modern era.","src":"enwikt"},{"ms":"Muzium itu menyimpan artifak dari zaman batu.","en":"The museum keeps artifacts from the stone age.","src":"enwikt"},{"ms":"Dia teringat kenangan pada zaman kanak-kanaknya.","en":"He remembered memories from his childhood time.","src":"enwikt"}],"pri":59}
 {"id":"ms_zaman_air_batu","k":"zaman air batu","pos":["noun"],"ms":[{"def":"Zaman ketika ais menutupi banyak bahagian bumi.","src":"manual"}],"en":[{"def":"ice age","note":"any of several glacial periods","src":"enwikt"}],"pri":8}
-{"id":"ms_zaman_ais","k":"zaman ais","en":[{"def":"ice age","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_ais","k":"zaman ais","ms":[{"def":"Zaman bumi diliputi ais.","src":"manual"}],"en":[{"def":"ice age","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Batu","k":"Zaman Batu","pos":["name"],"en":[{"def":"Stone Age","src":"enwikt"}],"pri":5}
 {"id":"ms_zaman_batu","k":"zaman batu","ms":[{"def":"Zaman manusia menggunakan alat batu.","src":"manual"}],"en":[{"def":"stone age","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Batu_Kapur","k":"Zaman Batu Kapur","pos":["noun"],"en":[{"def":"Cretaceous period","src":"manual"}],"syn":["Usia Kapur"],"pri":0}
 {"id":"ms_zaman-berzaman","k":"zaman-berzaman","pos":["adv"],"root":"zaman","alt":["berzaman-zaman"],"en":[{"def":"alternative form of berzaman-zaman","of":"berzaman-zaman","src":"enwikt"}],"pri":2}
-{"id":"ms_Zaman_Besi","k":"Zaman Besi","pos":["name"],"en":[{"def":"Iron Age","note":"archaeology","src":"enwikt"}],"pri":6}
-{"id":"ms_zaman_besi","k":"zaman besi","en":[{"def":"Iron Age","src":"enwikt"}],"pri":6}
+{"id":"ms_Zaman_Besi","k":"Zaman Besi","pos":["name"],"ms":[{"def":"Zaman manusia mula menggunakan alat besi.","src":"manual"}],"en":[{"def":"Iron Age","note":"archaeology","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_besi","k":"zaman besi","ms":[{"def":"Zaman manusia mula menggunakan alat besi.","src":"manual"}],"en":[{"def":"Iron Age","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_zaman_dahulu","k":"zaman dahulu","ms":[{"def":"Masa yang sudah lama berlalu.","src":"manual"}],"en":[{"def":"olden days; the past","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Devon","k":"Zaman Devon","pos":["noun"],"en":[{"def":"Devonian period","src":"manual"}],"pri":0}
-{"id":"ms_zaman_dulu","k":"zaman dulu","en":[{"def":"olden times; bygone era","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_dulu","k":"zaman dulu","ms":[{"def":"Masa yang lama berlalu.","src":"manual"}],"en":[{"def":"olden times; bygone era","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Gangsa","k":"Zaman Gangsa","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
 {"id":"ms_Zaman_Gelap","k":"Zaman Gelap","pos":["noun"],"en":[{"def":"Dark Ages","src":"manual"}],"syn":["Zaman Kelam"],"pri":0}
 {"id":"ms_zaman_gemilang","k":"zaman gemilang","pos":["noun"],"en":[{"def":"golden age, heyday","src":"manual"}],"pri":1}
 {"id":"ms_Zaman_Kelam","k":"Zaman Kelam","pos":["name"],"ms":[{"def":"Awal Zaman Pertengahan di Eropah.","src":"manual"}],"en":[{"def":"Dark Ages","note":"historic period","src":"enwikt"}],"pri":6}
-{"id":"ms_zaman_kini","k":"zaman kini","en":[{"def":"modern times, present day","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_kini","k":"zaman kini","ms":[{"def":"Masa sekarang.","src":"manual"}],"en":[{"def":"modern times, present day","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["kepurbaan"],"pri":2}
 {"id":"ms_Zaman_Mesolitik","k":"Zaman Mesolitik","pos":["noun"],"en":[{"def":"Mesolithic","src":"manual"}],"pri":0}
-{"id":"ms_zaman_moden","k":"zaman moden","en":[{"def":"modern times","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_moden","k":"zaman moden","ms":[{"def":"Zaman yang maju dan terkini.","src":"manual"}],"en":[{"def":"modern times","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Neolitik","k":"Zaman Neolitik","pos":["noun"],"en":[{"def":"Neolithic, New Stone Age","src":"manual"}],"pri":0}
 {"id":"ms_Zaman_Ordovisi","k":"Zaman Ordovisi","pos":["noun"],"en":[{"def":"Ordovician period","src":"manual"}],"pri":0}
 {"id":"ms_Zaman_Paleolitik","k":"Zaman Paleolitik","pos":["noun"],"en":[{"def":"Palaeolithic, Old Stone Age","src":"manual"}],"syn":["paleolitik"],"pri":0}
 {"id":"ms_Zaman_Paleolitik_Akhir","k":"Zaman Paleolitik Akhir","pos":["noun"],"en":[{"def":"Upper Palaeolithic","src":"manual"}],"pri":0}
 {"id":"ms_Zaman_Paleolitik_Awal","k":"Zaman Paleolitik Awal","pos":["noun"],"en":[{"def":"Lower Palaeolithic","src":"manual"}],"pri":0}
 {"id":"ms_zaman_pendudukan_Jepun","k":"zaman pendudukan Jepun","en":[{"def":"Japanese occupation period","src":"enwikt"}],"pri":4}
-{"id":"ms_zaman_penjajahan","k":"zaman penjajahan","pos":["noun"],"en":[{"def":"colonial era","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_penjajahan","k":"zaman penjajahan","pos":["noun"],"ms":[{"def":"Zaman negara diperintah penjajah.","src":"manual"}],"en":[{"def":"colonial era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Pertengahan","k":"Zaman Pertengahan","pos":["name"],"ms":[{"def":"Zaman di Eropah dari abad ke-5 hingga ke-15.","src":"manual"}],"en":[{"def":"Middle Ages","note":"historical period","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Perunggu","k":"Zaman Perunggu","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
 {"id":"ms_zaman_perunggu","k":"zaman perunggu","ms":[{"def":"Zaman manusia menggunakan alat gangsa.","src":"manual"}],"en":[{"def":"Bronze Age","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene epoch","src":"manual"}],"pri":0}
-{"id":"ms_zaman_prasejarah","k":"zaman prasejarah","en":[{"def":"historical period","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_prasejarah","k":"zaman prasejarah","ms":[{"def":"Zaman sebelum ada catatan bertulis.","src":"manual"}],"en":[{"def":"historical period","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_zaman_purba","k":"zaman purba","ms":[{"def":"Masa yang sangat lama dahulu.","src":"manual"}],"en":[{"def":"ancient times","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["zaman kuno"],"pri":1}
 {"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"the present day, nowadays","src":"manual"}],"pri":1}
-{"id":"ms_zaman_silam","k":"zaman silam","en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6}
+{"id":"ms_zaman_silam","k":"zaman silam","ms":[{"def":"Masa yang telah berlalu.","src":"manual"}],"en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian period","src":"manual"}],"pri":0}
 {"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambia","src":"manual"}],"pri":9}
 {"id":"ms_zamin","k":"zamin","pos":["noun"],"ms":[{"def":"Tanah; negeri.","src":"manual"}],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
@@ -161,8 +161,8 @@
 {"id":"ms_Zulhijjah","k":"Zulhijjah","pos":["name"],"ms":[{"def":"Ejaan alternatif bagi Zulhijah","src":"mswikt"}],"en":[{"def":"Dhu al-Hijjah, twelfth month of the Islamic calendar","src":"manual"}],"pri":11}
 {"id":"ms_Zulkaedah","k":"Zulkaedah","pos":["name"],"ms":[{"def":"Bulan kesebelas dalam tahun Hijrah.","src":"mswikt"}],"en":[{"def":"Dhu al-Qi'dah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"pri":9}
 {"id":"ms_zum","k":"zum","pos":["noun"],"forms":["pengezuman","zumkan","dizumkan","mengezumkan"],"comp":["kanta zum","lensa zum","zum dekat","zum jauh"],"ms":[{"def":"Pembesaran imej kamera.","src":"manual"}],"en":[{"def":"zoom","tag":["photography"],"src":"enwikt"}],"pri":8}
-{"id":"ms_zum_dekat","k":"zum dekat","pos":["noun"],"en":[{"def":"zoom in","src":"enwikt"}],"ant":["zum jauh"],"pri":6}
-{"id":"ms_zum_jauh","k":"zum jauh","pos":["noun"],"en":[{"def":"zoom out","src":"enwikt"}],"ant":["zum dekat"],"pri":6}
-{"id":"ms_zumkan","k":"zumkan","pos":["verb"],"root":"zum","en":[{"def":"to zoom","src":"enwikt"}],"pri":6}
+{"id":"ms_zum_dekat","k":"zum dekat","pos":["noun"],"ms":[{"def":"Pembesaran gambar supaya kelihatan dekat.","src":"manual"}],"en":[{"def":"zoom in","src":"enwikt"}],"ant":["zum jauh"],"pri":6}
+{"id":"ms_zum_jauh","k":"zum jauh","pos":["noun"],"ms":[{"def":"Pengecilan gambar supaya kelihatan jauh.","src":"manual"}],"en":[{"def":"zoom out","src":"enwikt"}],"ant":["zum dekat"],"pri":6}
+{"id":"ms_zumkan","k":"zumkan","pos":["verb"],"root":"zum","ms":[{"def":"Besarkan atau kecilkan gambar.","src":"manual"}],"en":[{"def":"to zoom","src":"enwikt"}],"pri":6}
 {"id":"ms_zuriah","k":"zuriah","pos":["noun"],"ms":[{"def":"Golongan keturunan atau ahli waris kepada raja-raja; bangsawan, ningrat, zuriat","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"... Kosongkan atau isi contoh kalimat dialek Pekanbaru di sini ...","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_zuriat","k":"zuriat","pos":["noun"],"ipa":"/zuˈriˈat/","forms":["berzuriat","sezuriat"],"comp":["meninggalkan zuriat","menurunkan zuriat"],"alt":["duriat","zuriah"],"ms":[{"def":"Keturunan.","src":"manual"}],"en":[{"def":"descent, descendant, offspring, lineage","src":"enwikt"}],"syn":["keturunan","waris","garis keturunan"],"pri":25}
