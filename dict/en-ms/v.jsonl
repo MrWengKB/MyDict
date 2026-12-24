@@ -4,7 +4,7 @@
 {"en":"v","pos":"adj","gloss":"being one more than four","ms":[["lima"]],"src":"wn"}
 {"en":"VA","pos":"noun","gloss":"a state in the eastern United States","ms":[["Old Dominion"]],"src":"wn"}
 {"en":"vacancy","pos":"noun","gloss":"being unoccupied","ms":[["lowongan"],["kekosongan"]],"src":"wn"}
-{"en":"vacancy","pos":"noun","gloss":"an empty area or space","ms":[["lohong"],["vakum"]],"src":"wn"}
+{"en":"vacancy","pos":"noun","gloss":"an empty area or space","ms":[["vakum"]],"src":"wn"}
 {"en":"vacant","pos":"adj","gloss":"void of thought or knowledge","ms":[["melamun"],["lowong"],["kosong"]],"src":"wn"}
 {"en":"vacant","pos":"adj","gloss":"without an occupant or incumbent","ms":[["lowong"]],"src":"wn"}
 {"en":"vacate","pos":"verb","gloss":"leave (a job, post, or position) voluntarily","ms":[["melowongkan"],["mengosongkan"],["menarik diri"]],"src":"wn"}
@@ -38,16 +38,16 @@
 {"en":"vade mecum","pos":"noun","gloss":"a concise reference book providing specific information about a subject or location","ms":[["buku panduan"]],"src":"wn"}
 {"en":"Vaduz","pos":"name","gloss":"capital of Liechtenstein","ms":[["Vaduz"]],"src":"enwikt"}
 {"en":"Vaduz","pos":"noun","gloss":"the capital and largest city of Liechtenstein","ms":[["Vaduz"]],"src":"wn"}
-{"en":"vagabond","pos":"adj","gloss":"continually changing especially as from one abode or occupation to another","ms":[["pengembara"],["bergelandangan"],["terapung"]],"src":"wn"}
+{"en":"vagabond","pos":"adj","gloss":"continually changing especially as from one abode or occupation to another","ms":[["bergelandangan"],["terapung"]],"src":"wn"}
 {"en":"vagabond","pos":"verb","gloss":"move about aimlessly or without any destination, often in search of food or employment","ms":[["mengeluyur"],["berkeliaran"]],"src":"wn"}
-{"en":"vagabond","pos":"noun","gloss":"anything that resembles a vagabond in having no fixed place","ms":[["pengembara"],["gelandangan"]],"src":"wn"}
+{"en":"vagabond","pos":"noun","gloss":"anything that resembles a vagabond in having no fixed place","ms":[["gelandangan"]],"src":"wn"}
 {"en":"vagabond","pos":"noun","gloss":"a wanderer who has no established residence or visible means of support","ms":[["berkelana"]],"src":"wn"}
 {"en":"vagabondage","pos":"noun","gloss":"travelling about without any clear destination","ms":[["pengembaraan"]],"src":"wn"}
 {"en":"vagina","pos":"noun","gloss":"anatomical sense","ms":[["faraj"],["vagina"],["liang peranakan"]],"src":"enwikt"}
 {"en":"vaginal","pos":"adj","gloss":"of or relating to the vagina","ms":[["faraj"],["vagina"]],"src":"wn"}
 {"en":"vaginal birth","pos":"noun","gloss":"the parturition process in human beings","ms":[["melahirkan"],["persalinan"]],"src":"wn"}
 {"en":"vaginitis","pos":"noun","gloss":"inflammation of the vagina (usually associated with candidiasis)","ms":[["vaginitis"]],"src":"wn"}
-{"en":"vagrant","pos":"adj","gloss":"continually changing especially as from one abode or occupation to another","ms":[["pengembara"],["bergelandangan"],["terapung"]],"src":"wn"}
+{"en":"vagrant","pos":"adj","gloss":"continually changing especially as from one abode or occupation to another","ms":[["bergelandangan"],["terapung"]],"src":"wn"}
 {"en":"vagrant","pos":"noun","gloss":"a wanderer who has no established residence or visible means of support","ms":[["berkelana"]],"src":"wn"}
 {"en":"vague","pos":"adj","gloss":"not clearly understood or expressed","ms":[["kabur"]],"src":"wn"}
 {"en":"vague","pos":"adj","gloss":"not precisely limited, determined, or distinguished","ms":[["kabus"],["samar"]],"src":"wn"}
@@ -65,8 +65,8 @@
 {"en":"Valencia","pos":"noun","gloss":"a city in eastern Spain on the Mediterranean","ms":[["Valencia"]],"src":"wn"}
 {"en":"Valenciennes","pos":"noun","gloss":"a town in northeastern France long noted for its lace industry","ms":[["Valenciennes"]],"src":"wn"}
 {"en":"valency","pos":"noun","gloss":"the phenomenon of forming chemical bonds","ms":[["valensi"]],"src":"wn"}
-{"en":"Valentine Day","pos":"noun","gloss":"a day for the exchange of tokens of affection","ms":[["Hari Kekasih"],["Hari Memperingati Kekasih"]],"src":"wn"}
-{"en":"Valentine's Day","pos":"noun","gloss":"a day for the exchange of tokens of affection","ms":[["Hari Kekasih"],["Hari Memperingati Kekasih"]],"src":"wn"}
+{"en":"Valentine Day","pos":"noun","gloss":"a day for the exchange of tokens of affection","ms":[["Hari Memperingati Kekasih"]],"src":"wn"}
+{"en":"Valentine's Day","pos":"noun","gloss":"a day for the exchange of tokens of affection","ms":[["Hari Memperingati Kekasih"]],"src":"wn"}
 {"en":"valet","pos":"noun","gloss":"a manservant who acts as a personal attendant to his employer","ms":[["bujang"]],"src":"wn"}
 {"en":"valet de chambre","pos":"noun","gloss":"a manservant who acts as a personal attendant to his employer","ms":[["bujang"]],"src":"wn"}
 {"en":"Valetta","pos":"noun","gloss":"the capital of Malta","ms":[["Valetta"],["Valletta"]],"src":"wn"}
@@ -114,7 +114,6 @@
 {"en":"valve","pos":"noun","gloss":"device in an internal combustion engine","ms":[["injap"]],"src":"enwikt"}
 {"en":"valve","pos":"noun","gloss":"in anatomy","ms":[["injap"]],"src":"enwikt"}
 {"en":"valvulitis","pos":"noun","gloss":"inflammation of a valve (especially of a cardiac valve as a consequence of rheumatic fever)","ms":[["valvulitis"]],"src":"wn"}
-{"en":"vamoose","pos":"verb","gloss":"leave suddenly","ms":[["lesap"]],"src":"wn"}
 {"en":"vamp","pos":"verb","gloss":"provide (a shoe) with a new vamp","ms":[["membaharui"]],"src":"wn"}
 {"en":"vampire","pos":"noun","gloss":"mythological creature","ms":[["puntianak"]],"src":"enwikt"}
 {"en":"vampire bat","pos":"noun","gloss":"bat of the subfamily Desmodontinae","ms":[["kelawar langsuir"]],"src":"enwikt"}
@@ -128,9 +127,8 @@
 {"en":"Vandal","pos":"noun","gloss":"member of an ancient east Germanic tribe","ms":[["Andalus"]],"src":"enwikt"}
 {"en":"vandalism","pos":"noun","gloss":"needless damage or destruction of property","ms":[["vandalisme"]],"src":"enwikt"}
 {"en":"vane","pos":"noun","gloss":"mechanical device attached to an elevated structure","ms":[["baling-baling"]],"src":"wn"}
-{"en":"vanguard","pos":"noun","gloss":"the leading units moving at the head of an army","ms":[["barisan depan"],["perintis"]],"src":"wn"}
+{"en":"vanguard","pos":"noun","gloss":"the leading units moving at the head of an army","ms":[["perintis"]],"src":"wn"}
 {"en":"vanguard","pos":"noun","gloss":"any creative group active in the innovation and application of new concepts and techniques in a given field …","ms":[["avant-garde"],["perintis"]],"src":"wn"}
-{"en":"vanguard","pos":"noun","gloss":"the position of greatest importance or advancement","ms":[["barisan depan"]],"src":"wn"}
 {"en":"vanilla","pos":"noun","gloss":"fruit","ms":[["vanila"]],"src":"enwikt"}
 {"en":"vanilla extract","pos":"noun","gloss":"a flavoring prepared from vanilla beans macerated in alcohol (or imitating vanilla beans)","ms":[["vanila"]],"src":"wn"}
 {"en":"vanillin","pos":"noun","gloss":"primary constituent of vanilla","ms":[["vanilin"]],"src":"enwikt"}
@@ -147,19 +145,17 @@
 {"en":"vapor","pos":"noun","gloss":"the gaseous state of a substance that is normally a solid or liquid","ms":[["wap"]],"src":"enwikt"}
 {"en":"vaporing","pos":"noun","gloss":"an instance of boastful talk","ms":[["bualan"]],"src":"wn"}
 {"en":"vaporisation","pos":"noun","gloss":"the process of becoming a vapor","ms":[["pengewapan"],["penyejatan"],["wap"]],"src":"wn"}
-{"en":"vaporise","pos":"verb","gloss":"cause to change into a vapor","ms":[["menguap"]],"src":"wn"}
-{"en":"vaporise","pos":"verb","gloss":"turn into gas","ms":[["mengewap"],["mengewapkan"],["menguap"]],"src":"wn"}
-{"en":"vaporise","pos":"verb","gloss":"lose or cause to lose liquid by vaporization leaving a more concentrated residue","ms":[["menyejatkan"],["sejat"],["menguap"]],"src":"wn"}
+{"en":"vaporise","pos":"verb","gloss":"turn into gas","ms":[["mengewap"],["mengewapkan"]],"src":"wn"}
+{"en":"vaporise","pos":"verb","gloss":"lose or cause to lose liquid by vaporization leaving a more concentrated residue","ms":[["menyejatkan"],["sejat"]],"src":"wn"}
 {"en":"vaporization","pos":"noun","gloss":"the process of becoming a vapor","ms":[["pengewapan"],["penyejatan"],["wap"]],"src":"wn"}
-{"en":"vaporize","pos":"verb","gloss":"kill with or as if with a burst of gunfire or electric current or as if by shooting","ms":[["menguap"]],"src":"wn"}
-{"en":"vaporize","pos":"verb","gloss":"turn into gas","ms":[["mengewap"],["mengewapkan"],["menguap"]],"src":"wn"}
-{"en":"vaporize","pos":"verb","gloss":"lose or cause to lose liquid by vaporization leaving a more concentrated residue","ms":[["menyejatkan"],["sejat"],["menguap"]],"src":"wn"}
+{"en":"vaporize","pos":"verb","gloss":"turn into gas","ms":[["mengewap"],["mengewapkan"]],"src":"wn"}
+{"en":"vaporize","pos":"verb","gloss":"lose or cause to lose liquid by vaporization leaving a more concentrated residue","ms":[["menyejatkan"],["sejat"]],"src":"wn"}
 {"en":"vaporous","pos":"adj","gloss":"so thin as to transmit light","ms":[["jernih"],["nipis"]],"src":"wn"}
-{"en":"vapors","pos":"noun","gloss":"a state of depression","ms":[["sedih"],["lesu"]],"src":"wn"}
+{"en":"vapors","pos":"noun","gloss":"a state of depression","ms":[["sedih"]],"src":"wn"}
 {"en":"vapour","pos":"noun","gloss":"a visible suspension in the air of particles of some substance","ms":[["wap"],["kabus"],["asap"]],"src":"wn"}
 {"en":"vapour","pos":"noun","gloss":"the process of becoming a vapor","ms":[["pengewapan"],["penyejatan"],["wap"]],"src":"wn"}
 {"en":"vapourous","pos":"adj","gloss":"so thin as to transmit light","ms":[["jernih"],["nipis"]],"src":"wn"}
-{"en":"vapours","pos":"noun","gloss":"a state of depression","ms":[["sedih"],["lesu"]],"src":"wn"}
+{"en":"vapours","pos":"noun","gloss":"a state of depression","ms":[["sedih"]],"src":"wn"}
 {"en":"varan","pos":"noun","gloss":"any of various large tropical carnivorous lizards of Africa and Asia and Australia","ms":[["biawak"]],"src":"wn"}
 {"en":"Varanus komodoensis","pos":"noun","gloss":"the largest lizard in the world (10 feet)","ms":[["komodo"]],"src":"wn"}
 {"en":"variability","pos":"noun","gloss":"state","ms":[["variabiliti"]],"src":"enwikt"}
@@ -167,10 +163,8 @@
 {"en":"variable","pos":"noun","gloss":"a quantity that can assume any of a set of values","ms":[["variabel"]],"src":"wn"}
 {"en":"variable","pos":"noun","gloss":"a symbol (like x or y) that is used in mathematical or logical expressions to represent a variable quantity","ms":[["variabel"]],"src":"wn"}
 {"en":"variable cost","pos":"noun","gloss":"cost that changes with volume of production","ms":[["kos berubah"]],"src":"enwikt"}
-{"en":"variable quantity","pos":"noun","gloss":"a quantity that can assume any of a set of values","ms":[["variabel"]],"src":"wn"}
 {"en":"variance","pos":"noun","gloss":"second central moment in probability (statistics)","ms":[["varians"]],"src":"enwikt"}
 {"en":"variant","pos":"noun","gloss":"something slightly different","ms":[["varian"]],"src":"enwikt"}
-{"en":"variate","pos":"noun","gloss":"a variable quantity that is random","ms":[["variabel"]],"src":"wn"}
 {"en":"variation","pos":"noun","gloss":"the act or state of varying","ms":[["kesenjangan"]],"src":"enwikt"}
 {"en":"varicella","pos":"noun","gloss":"an acute contagious disease caused by herpes varicella zoster virus","ms":[["cacar air"]],"src":"wn"}
 {"en":"varicolored","pos":"adj","gloss":"having sections or patches colored differently and usually brightly","ms":[["berwarna-warni"]],"src":"wn"}
@@ -196,12 +190,11 @@
 {"en":"varnish","pos":"verb","gloss":"cover with varnish","ms":[["menyampang"],["memvarnis"]],"src":"wn"}
 {"en":"varnish tree","pos":"noun","gloss":"large tree native to southeastern Asia","ms":[["buah keras"],["kemiri"]],"src":"wn"}
 {"en":"varsity","pos":"noun","gloss":"a British abbreviation of `university'","ms":[["universiti"]],"src":"wn"}
-{"en":"vary","pos":"verb","gloss":"become different in some particular way, without permanently losing one's or its former characteristics or …","ms":[["variasi"],["berbeza-beza"],["bervariasi"],["berbeza"]],"src":"wn"}
+{"en":"vary","pos":"verb","gloss":"become different in some particular way, without permanently losing one's or its former characteristics or …","ms":[["berbeza-beza"],["bervariasi"],["berbeza"]],"src":"wn"}
 {"en":"vary","pos":"verb","gloss":"be at variance with","ms":[["bervariasi"],["berbeza"],["menyimpang"]],"src":"wn"}
 {"en":"vary","pos":"verb","gloss":"be subject to change in accordance with a variable","ms":[["bervariasi"],["berbeza"]],"src":"wn"}
 {"en":"vary","pos":"verb","gloss":"make something more diverse and varied","ms":[["mempelbagaikan"]],"src":"wn"}
 {"en":"vas","pos":"noun","gloss":"a tube in which a body fluid circulates","ms":[["pembuluh darah"],["kapal"]],"src":"wn"}
-{"en":"vascular","pos":"adj","gloss":"of or relating to or having vessels that conduct and circulate fluids","ms":[["pembuluh"]],"src":"wn"}
 {"en":"vasculitis","pos":"noun","gloss":"group of diseases featuring inflammation of the wall of blood vessels","ms":[["radang pembuluh darah"],["vaskulitis"]],"src":"enwikt"}
 {"en":"vase","pos":"noun","gloss":"container used mainly for displaying flowers","ms":[["pasu"]],"src":"enwikt"}
 {"en":"vasectomy","pos":"noun","gloss":"surgical procedure that removes all or part of the vas deferens (usually as a means of sterilization)","ms":[["vasektomi"]],"src":"wn"}
@@ -283,9 +276,7 @@
 {"en":"veneering","pos":"noun","gloss":"coating consisting of a thin layer of superior wood glued to a base of inferior wood","ms":[["papan lapis"]],"src":"wn"}
 {"en":"venerable","pos":"adj","gloss":"profoundly honored","ms":[["agung"]],"src":"wn"}
 {"en":"the Venerable Bede","pos":"noun","gloss":"(Roman Catholic Church) English monk and scholar (672-735)","ms":[["Baeda"],["Bede"],["Saint Baeda"],["Saint Beda"],["Saint Bede"],["St. Baeda"]],"src":"wn"}
-{"en":"venerate","pos":"verb","gloss":"regard with feelings of respect and reverence","ms":[["penghormatan"]],"src":"wn"}
 {"en":"venerating","pos":"adj","gloss":"feeling or manifesting veneration","ms":[["hormat"]],"src":"wn"}
-{"en":"veneration","pos":"noun","gloss":"religious zeal","ms":[["ketaatan"]],"src":"wn"}
 {"en":"venereal disease","pos":"noun","gloss":"a communicable infection transmitted by sexual intercourse or genital contact","ms":[["penyakit kelamin"],["VD"]],"src":"wn"}
 {"en":"venereal infection","pos":"noun","gloss":"a communicable infection transmitted by sexual intercourse or genital contact","ms":[["penyakit kelamin"],["VD"]],"src":"wn"}
 {"en":"Venetia","pos":"noun","gloss":"a region of northeastern Italy on the Adriatic","ms":[["Venetia"],["Veneto"],["Venezia-Euganea"]],"src":"wn"}
@@ -309,8 +300,7 @@
 {"en":"vent","pos":"verb","gloss":"give expression or utterance to","ms":[["menyuarakan"]],"src":"wn"}
 {"en":"vent","pos":"verb","gloss":"expose to cool or cold air so as to cool or freshen","ms":[["menganginkan"]],"src":"wn"}
 {"en":"vent","pos":"noun","gloss":"a hole for the escape of gas or air","ms":[["bolong"]],"src":"wn"}
-{"en":"vent","pos":"noun","gloss":"external opening of urinary or genital system of a lower vertebrate","ms":[["lohong"]],"src":"wn"}
-{"en":"vent","pos":"noun","gloss":"a fissure in the earth's crust (or in the surface of some other planet) through which molten lava and gases …","ms":[["kawah"],["lohong"]],"src":"wn"}
+{"en":"vent","pos":"noun","gloss":"a fissure in the earth's crust (or in the surface of some other planet) through which molten lava and gases …","ms":[["kawah"]],"src":"wn"}
 {"en":"vent-hole","pos":"noun","gloss":"a hole for the escape of gas or air","ms":[["bolong"]],"src":"wn"}
 {"en":"venter","pos":"noun","gloss":"the region of the body of a vertebrate between the thorax and the pelvis","ms":[["abdomen"],["perut"]],"src":"wn"}
 {"en":"venthole","pos":"noun","gloss":"a hole for the escape of gas or air","ms":[["bolong"]],"src":"wn"}
@@ -322,7 +312,6 @@
 {"en":"ventilation","pos":"noun","gloss":"the bodily process of inhalation and exhalation","ms":[["pernafasan"]],"src":"wn"}
 {"en":"ventilation system","pos":"noun","gloss":"a mechanical system in a building that provides fresh air","ms":[["pengudaraan"]],"src":"wn"}
 {"en":"ventilator","pos":"noun","gloss":"device that circulates fresh air and expels stale or noxious air","ms":[["kipas"]],"src":"enwikt"}
-{"en":"venting","pos":"noun","gloss":"the act of venting","ms":[["pembuangan"]],"src":"wn"}
 {"en":"ventricle","pos":"noun","gloss":"one of two lower chambers of the heart","ms":[["bilik jantung"],["ventrikel"]],"src":"enwikt"}
 {"en":"ventriculus","pos":"noun","gloss":"thick-walled muscular pouch below the crop in many birds and reptiles for grinding food","ms":[["ampela"],["hempedal"]],"src":"wn"}
 {"en":"ventriloquism","pos":"noun","gloss":"the art of projecting your voice so that it seems to come from another source (as from a ventriloquist's …","ms":[["ventrilokuisme"]],"src":"wn"}
@@ -332,7 +321,7 @@
 {"en":"venture","pos":"verb","gloss":"put at risk","ms":[["mengharungi"]],"src":"wn"}
 {"en":"venture","pos":"noun","gloss":"any venturesome undertaking especially one with an uncertain outcome","ms":[["penjelajahan"],["usaha"]],"src":"wn"}
 {"en":"venture","pos":"noun","gloss":"an investment that is very risky but could yield great profits","ms":[["agakan"]],"src":"wn"}
-{"en":"venturer","pos":"noun","gloss":"a person who enjoys taking risks","ms":[["petualang"],["perantau"],["pengembara"],["penipu"]],"src":"wn"}
+{"en":"venturer","pos":"noun","gloss":"a person who enjoys taking risks","ms":[["petualang"],["perantau"],["penipu"]],"src":"wn"}
 {"en":"venturesome","pos":"adj","gloss":"disposed to venture or take risks","ms":[["berani"]],"src":"wn"}
 {"en":"venturous","pos":"adj","gloss":"disposed to venture or take risks","ms":[["berani"]],"src":"wn"}
 {"en":"venue","pos":"noun","gloss":"the scene of any event or action (especially the place of a meeting)","ms":[["lokus"]],"src":"wn"}
@@ -349,12 +338,12 @@
 {"en":"verbal","pos":"adj","gloss":"of or relating to or formed from a verb","ms":[["verbal"]],"src":"wn"}
 {"en":"verbal description","pos":"noun","gloss":"a statement that represents something in words","ms":[["deskripsi"],["pemerian"],["penghuraian"]],"src":"wn"}
 {"en":"verbal diarrhea","pos":"noun","gloss":"logorrhea","ms":[["Orang yang kuat bercakap tanpa berhenti"]],"src":"enwikt"}
-{"en":"verbal expression","pos":"noun","gloss":"the communication (in speech or writing) of your beliefs or opinions","ms":[["cetusan"],["ucapan"],["ungkapan"]],"src":"wn"}
-{"en":"verbalise","pos":"verb","gloss":"express in speech","ms":[["berkira-kira"],["berbincang-bincang"]],"src":"wn"}
-{"en":"verbalise","pos":"verb","gloss":"articulate","ms":[["mengujarkan"],["melisankan"],["meluahkan"],["mengatakan"]],"src":"wn"}
-{"en":"verbalism","pos":"noun","gloss":"the communication (in speech or writing) of your beliefs or opinions","ms":[["cetusan"],["ucapan"],["ungkapan"]],"src":"wn"}
-{"en":"verbalize","pos":"verb","gloss":"express in speech","ms":[["berkira-kira"],["berbincang-bincang"]],"src":"wn"}
-{"en":"verbalize","pos":"verb","gloss":"articulate","ms":[["mengujarkan"],["melisankan"],["meluahkan"],["mengatakan"]],"src":"wn"}
+{"en":"verbal expression","pos":"noun","gloss":"the communication (in speech or writing) of your beliefs or opinions","ms":[["ucapan"],["ungkapan"]],"src":"wn"}
+{"en":"verbalise","pos":"verb","gloss":"express in speech","ms":[["berbincang-bincang"]],"src":"wn"}
+{"en":"verbalise","pos":"verb","gloss":"articulate","ms":[["mengujarkan"],["melisankan"],["mengatakan"]],"src":"wn"}
+{"en":"verbalism","pos":"noun","gloss":"the communication (in speech or writing) of your beliefs or opinions","ms":[["ucapan"],["ungkapan"]],"src":"wn"}
+{"en":"verbalize","pos":"verb","gloss":"express in speech","ms":[["berbincang-bincang"]],"src":"wn"}
+{"en":"verbalize","pos":"verb","gloss":"articulate","ms":[["mengujarkan"],["melisankan"],["mengatakan"]],"src":"wn"}
 {"en":"verbatim","pos":"adj","gloss":"in precisely the same words used by a writer or speaker","ms":[["verbatim"]],"src":"wn"}
 {"en":"verbatim","pos":"adv","gloss":"using exactly the same words","ms":[["verbatim"]],"src":"wn"}
 {"en":"verbose","pos":"adj","gloss":"containing or using more words than necessary","ms":[["berjela-jela"]],"src":"enwikt"}
@@ -387,19 +376,17 @@
 {"en":"verruca","pos":"noun","gloss":"(pathology) a firm abnormal elevated blemish on the skin","ms":[["kutil"]],"src":"wn"}
 {"en":"Versailles","pos":"noun","gloss":"a city in north central France near Paris","ms":[["Versailles"]],"src":"wn"}
 {"en":"Versailles","pos":"noun","gloss":"a palace built in the 17th century for Louis XIV southwest of Paris near the city of Versailles","ms":[["Istana Versailles"]],"src":"wn"}
-{"en":"versant","pos":"noun","gloss":"the side or slope of a mountain","ms":[["kaki gunung"]],"src":"wn"}
 {"en":"versatile","pos":"adj","gloss":"having great diversity or variety","ms":[["serba guna"]],"src":"wn"}
 {"en":"versatile","pos":"adj","gloss":"able to move freely in all directions","ms":[["versatil"]],"src":"wn"}
-{"en":"verse","pos":"noun","gloss":"literature in metrical form","ms":[["syair"],["bait"],["puisi"],["sajak"]],"src":"wn"}
-{"en":"verse","pos":"noun","gloss":"a piece of poetry","ms":[["rima"],["rangkap"],["sajak"]],"src":"wn"}
-{"en":"verse form","pos":"noun","gloss":"a composition written in metrical feet forming rhythmical lines","ms":[["syair"],["puisi"],["sajak"]],"src":"wn"}
-{"en":"versed","pos":"adj","gloss":"thoroughly acquainted through study or experience","ms":[["berpengetahuan"],["mendalam"]],"src":"wn"}
+{"en":"verse","pos":"noun","gloss":"literature in metrical form","ms":[["syair"],["bait"],["puisi"]],"src":"wn"}
+{"en":"verse","pos":"noun","gloss":"a piece of poetry","ms":[["rima"],["rangkap"]],"src":"wn"}
+{"en":"verse form","pos":"noun","gloss":"a composition written in metrical feet forming rhythmical lines","ms":[["syair"],["puisi"]],"src":"wn"}
+{"en":"versed","pos":"adj","gloss":"thoroughly acquainted through study or experience","ms":[["mendalam"]],"src":"wn"}
 {"en":"version","pos":"noun","gloss":"a specific form or variation of something","ms":[["versi"]],"src":"enwikt"}
 {"en":"version","pos":"noun","gloss":"computing: particular revision","ms":[["versi"]],"src":"enwikt"}
 {"en":"verso","pos":"noun","gloss":"left-hand page","ms":[["verso"]],"src":"wn"}
 {"en":"versus","pos":"prep","gloss":"in opposition to","ms":[["lawan"]],"src":"enwikt"}
 {"en":"vertebra","pos":"noun","gloss":"one of the bony segments of the spinal column","ms":[["vertebra"],["tulang punggung"]],"src":"wn"}
-{"en":"vertebral","pos":"adj","gloss":"of or relating to or constituting vertebrae","ms":[["vertebra"]],"src":"wn"}
 {"en":"vertebral column","pos":"noun","gloss":"the series of vertebrae forming the axis of the skeleton and protecting the spinal cord","ms":[["tulang punggung"],["tulang belakang"]],"src":"wn"}
 {"en":"Vertebrata","pos":"noun","gloss":"fishes","ms":[["vertebrat"]],"src":"wn"}
 {"en":"vertebrate","pos":"adj","gloss":"having a backbone","ms":[["bertulang belakang"],["vertebrat"]],"src":"enwikt"}
@@ -465,7 +452,7 @@
 {"en":"vibrate","pos":"verb","gloss":"move or swing from side to side regularly","ms":[["bergetar"]],"src":"wn"}
 {"en":"vibrate","pos":"verb","gloss":"be undecided about something","ms":[["berbayang-bayang"]],"src":"wn"}
 {"en":"vibration","pos":"noun","gloss":"the act of vibrating","ms":[["getaran"],["gegaran"]],"src":"wn"}
-{"en":"vibration","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"],["denyutan"],["getaran"],["gegaran"]],"src":"wn"}
+{"en":"vibration","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"],["getaran"],["gegaran"]],"src":"wn"}
 {"en":"vibration","pos":"noun","gloss":"(physics) a regular periodic variation in value about a mean","ms":[["getaran"],["gegaran"]],"src":"wn"}
 {"en":"vibrissa","pos":"noun","gloss":"a long stiff hair growing from the snout or brow of most mammals as e.g. a cat","ms":[["misai"]],"src":"wn"}
 {"en":"Vicar of Christ","pos":"noun","gloss":"the head of the Roman Catholic Church","ms":[["paus"]],"src":"wn"}
@@ -477,10 +464,10 @@
 {"en":"viceroy","pos":"noun","gloss":"governor of a country","ms":[["wizurai"],["uparaja","of Majapahit etc."]],"src":"enwikt"}
 {"en":"Vichy","pos":"noun","gloss":"a town in central France (south of Paris) noted for hot mineral springs","ms":[["Vichy"]],"src":"wn"}
 {"en":"vicinity","pos":"noun","gloss":"a surrounding or nearby region","ms":[["berhampiran"],["sekeliling"],["sekitar"]],"src":"wn"}
-{"en":"vicious","pos":"adj","gloss":"(of persons or their actions) able or disposed to inflict pain or suffering","ms":[["menyayat hati"],["azab"],["buas"],["zalim"],["bengis"],["kejam"]],"src":"wn"}
+{"en":"vicious","pos":"adj","gloss":"(of persons or their actions) able or disposed to inflict pain or suffering","ms":[["azab"],["buas"],["zalim"],["bengis"],["kejam"]],"src":"wn"}
 {"en":"vicious","pos":"adj","gloss":"marked by deep ill will","ms":[["bisa"]],"src":"wn"}
 {"en":"vicious circle","pos":"noun","gloss":"situation in which the response to a problem creates another problem","ms":[["putaran ganas"]],"src":"enwikt"}
-{"en":"viciousness","pos":"noun","gloss":"the trait of extreme cruelty","ms":[["kekasaran"],["keganasan"],["kekejaman"],["kezaliman"]],"src":"wn"}
+{"en":"viciousness","pos":"noun","gloss":"the trait of extreme cruelty","ms":[["keganasan"],["kekejaman"]],"src":"wn"}
 {"en":"Vicksburg","pos":"noun","gloss":"a town in western Mississippi on bluffs above the Mississippi River to the west of Jackson","ms":[["Vicksburg"]],"src":"wn"}
 {"en":"victim","pos":"noun","gloss":"one who is harmed","ms":[["mangsa"]],"src":"enwikt"}
 {"en":"victim","pos":"noun","gloss":"one who is harmed by a crime","ms":[["mangsa"]],"src":"enwikt"}
@@ -516,7 +503,6 @@
 {"en":"videocassette recorder","pos":"noun","gloss":"recording device","ms":[["perakam kaset video"]],"src":"enwikt"}
 {"en":"videographic","pos":"noun","gloss":"video recording","ms":[["videografik"]],"src":"enwikt"}
 {"en":"videotape","pos":"noun","gloss":"a relatively wide magnetic tape for use in recording visual images and associated sound","ms":[["pita video"]],"src":"wn"}
-{"en":"vie","pos":"verb","gloss":"compete for something","ms":[["tanding"]],"src":"wn"}
 {"en":"Vienna","pos":"name","gloss":"capital of Austria","ms":[["Vienna"]],"src":"enwikt"}
 {"en":"Vienna","pos":"noun","gloss":"the capital and largest city of Austria","ms":[["Vienna"]],"src":"wn"}
 {"en":"Vienne","pos":"noun","gloss":"a town in south central France where is 1311-1313 the Roman Catholic Church held one of its councils","ms":[["Vienne"]],"src":"wn"}
@@ -532,7 +518,7 @@
 {"en":"view","pos":"noun","gloss":"a way of regarding situations or topics etc.","ms":[["pandangan"],["pemandangan"],["pendapat"]],"src":"wn"}
 {"en":"view","pos":"noun","gloss":"the visual percept of a region","ms":[["panorama"],["pemandangan"]],"src":"wn"}
 {"en":"view","pos":"noun","gloss":"the act of looking or seeing or observing","ms":[["memandang"],["pandangan"],["pemandangan"]],"src":"wn"}
-{"en":"view","pos":"verb","gloss":"deem to be","ms":[["menimbangkan"],["membilangkan"],["mempertimbangkan"]],"src":"wn"}
+{"en":"view","pos":"verb","gloss":"deem to be","ms":[["menimbangkan"],["mempertimbangkan"]],"src":"wn"}
 {"en":"view","pos":"verb","gloss":"see or watch","ms":[["menengok"],["menyaksikan"]],"src":"wn"}
 {"en":"view as","pos":"verb","gloss":"keep in mind or convey as a conviction or view","ms":[["berfikir"]],"src":"wn"}
 {"en":"viewer","pos":"noun","gloss":"someone who views a spectacle","ms":[["penonton"]],"src":"enwikt"}
@@ -556,9 +542,9 @@
 {"en":"viii","pos":"adj","gloss":"being one more than seven","ms":[["lapan"]],"src":"wn"}
 {"en":"Vila","pos":"noun","gloss":"capital of Vanuatu","ms":[["Port Vila"]],"src":"wn"}
 {"en":"vilayet","pos":"noun","gloss":"one of the chief administrative divisions or provinces of the Ottoman Empire","ms":[["vilayet"]],"src":"enwikt"}
-{"en":"vile","pos":"adj","gloss":"morally reprehensible","ms":[["keji"],["jelik"]],"src":"wn"}
+{"en":"vile","pos":"adj","gloss":"morally reprehensible","ms":[["keji"]],"src":"wn"}
 {"en":"vile","pos":"adj","gloss":"causing or able to cause nausea","ms":[["memuakkan"],["memualkan"],["keji"]],"src":"wn"}
-{"en":"vilification","pos":"noun","gloss":"a rude expression intended to offend or hurt","ms":[["makian"],["cacian"],["hina"],["hinaan"],["penghinaan"]],"src":"wn"}
+{"en":"vilification","pos":"noun","gloss":"a rude expression intended to offend or hurt","ms":[["makian"],["cacian"],["hina"],["penghinaan"]],"src":"wn"}
 {"en":"vilifier","pos":"noun","gloss":"one who attacks the reputation of another by slander or libel","ms":[["pemfitnah"]],"src":"wn"}
 {"en":"villa","pos":"noun","gloss":"a house used as a retreat","ms":[["vila"]],"src":"enwikt"}
 {"en":"Villa Hermosa","pos":"noun","gloss":"a city in southeastern Mexico","ms":[["Villa Hermosa"],["Villahermosa"]],"src":"wn"}
@@ -669,8 +655,8 @@
 {"en":"Vishnu","pos":"name","gloss":"the god","ms":[["Vishnu"]],"src":"enwikt"}
 {"en":"visible","pos":"adj","gloss":"capable of being seen","ms":[["kelihatan"],["nampak"],["tampak"],["ketara"]],"src":"wn"}
 {"en":"visible horizon","pos":"noun","gloss":"the line at which the sky and Earth appear to meet","ms":[["kaki langit"],["ufuk"],["horizon"]],"src":"wn"}
-{"en":"visible light","pos":"noun","gloss":"(physics) electromagnetic radiation that can produce a visual sensation","ms":[["lampu"],["buah fikiran"],["sinar"],["keperibadian"],["cahaya"],["gambaran"]],"src":"wn"}
-{"en":"visible radiation","pos":"noun","gloss":"(physics) electromagnetic radiation that can produce a visual sensation","ms":[["lampu"],["buah fikiran"],["sinar"],["keperibadian"],["cahaya"],["gambaran"]],"src":"wn"}
+{"en":"visible light","pos":"noun","gloss":"(physics) electromagnetic radiation that can produce a visual sensation","ms":[["lampu"],["buah fikiran"],["sinar"],["cahaya"],["gambaran"]],"src":"wn"}
+{"en":"visible radiation","pos":"noun","gloss":"(physics) electromagnetic radiation that can produce a visual sensation","ms":[["lampu"],["buah fikiran"],["sinar"],["cahaya"],["gambaran"]],"src":"wn"}
 {"en":"visibly","pos":"adv","gloss":"in a visible manner","ms":[["ternyata"],["nyata"],["jelas"]],"src":"wn"}
 {"en":"vision","pos":"noun","gloss":"ideal or goal","ms":[["wawasan"]],"src":"enwikt"}
 {"en":"visionary","pos":"noun","gloss":"a person with unusual powers of foresight","ms":[["kasyaf"],["peramal"]],"src":"wn"}
@@ -678,7 +664,7 @@
 {"en":"visit","pos":"noun","gloss":"the act of going to see some person or place or thing for a short time","ms":[["penziarahan"],["perkunjungan"],["kunjungan"],["lawatan"]],"src":"wn"}
 {"en":"visit","pos":"noun","gloss":"a meeting arranged by the visitor to see someone (such as a doctor or lawyer) for treatment or advice","ms":[["lawatan"]],"src":"wn"}
 {"en":"visitant","pos":"noun","gloss":"someone who visits","ms":[["penziarah"],["pengunjung"],["pelawat"],["tetamu"],["pelancong"],["tamu"]],"src":"wn"}
-{"en":"visitation","pos":"noun","gloss":"an annoying or frustrating or catastrophic event","ms":[["cubaan"],["kesengsaraan"],["bala"]],"src":"wn"}
+{"en":"visitation","pos":"noun","gloss":"an annoying or frustrating or catastrophic event","ms":[["cubaan"],["bala"]],"src":"wn"}
 {"en":"visitation","pos":"noun","gloss":"an official visit for inspection or supervision","ms":[["inspeksi"]],"src":"wn"}
 {"en":"visitor","pos":"noun","gloss":"someone who visits","ms":[["penziarah"],["pengunjung"],["pelawat"],["tetamu"],["pelancong"],["tamu"]],"src":"wn"}
 {"en":"visor","pos":"noun","gloss":"a brim that projects to the front to shade the eyes","ms":[["perisai"],["ujung"]],"src":"wn"}
@@ -718,12 +704,10 @@
 {"en":"vitreous humour","pos":"noun","gloss":"clear gel","ms":[["gelemaca"]],"src":"enwikt"}
 {"en":"vitreous silica","pos":"noun","gloss":"colorless glass made of almost pure silica","ms":[["kuarza"]],"src":"wn"}
 {"en":"vitriol","pos":"noun","gloss":"(H2SO4) a highly corrosive acid made from sulfur dioxide","ms":[["asid sulfurik"]],"src":"wn"}
-{"en":"vitriol","pos":"noun","gloss":"abusive or venomous language used to express blame or censure or bitter deep-seated ill will","ms":[["nistaan"]],"src":"wn"}
 {"en":"vitriolic","pos":"adj","gloss":"harsh or corrosive in tone","ms":[["asid"],["pedas"],["pahit"]],"src":"wn"}
-{"en":"vituperation","pos":"noun","gloss":"abusive or venomous language used to express blame or censure or bitter deep-seated ill will","ms":[["nistaan"]],"src":"wn"}
 {"en":"vituperative","pos":"adj","gloss":"marked by harshly abusive criticism","ms":[["pedas"]],"src":"wn"}
-{"en":"viva","pos":"noun","gloss":"an examination conducted by spoken communication","ms":[["ujian lisan"],["lisan"]],"src":"wn"}
-{"en":"viva voce","pos":"noun","gloss":"an examination conducted by spoken communication","ms":[["ujian lisan"],["lisan"]],"src":"wn"}
+{"en":"viva","pos":"noun","gloss":"an examination conducted by spoken communication","ms":[["lisan"]],"src":"wn"}
+{"en":"viva voce","pos":"noun","gloss":"an examination conducted by spoken communication","ms":[["lisan"]],"src":"wn"}
 {"en":"vivacious","pos":"adj","gloss":"vigorous and animated","ms":[["tahan"]],"src":"wn"}
 {"en":"vivid","pos":"adj","gloss":"having striking color","ms":[["terang"]],"src":"wn"}
 {"en":"vivify","pos":"verb","gloss":"give new life or energy to","ms":[["merancakkan"],["menyedarkan"],["menghidupkan"]],"src":"wn"}
@@ -750,7 +734,7 @@
 {"en":"vocalization","pos":"noun","gloss":"the use of uttered sounds for auditory communication","ms":[["ujaran"],["ucapan"],["pernyataan"],["sebutan"]],"src":"wn"}
 {"en":"vocalize","pos":"verb","gloss":"utter with vibrating vocal chords","ms":[["bunyi"],["suara"]],"src":"wn"}
 {"en":"vocalizer","pos":"noun","gloss":"a person who sings","ms":[["biduan"],["biduanita"],["penyanyi"],["vokalis"]],"src":"wn"}
-{"en":"vocation","pos":"noun","gloss":"the particular occupation for which you are trained","ms":[["memanggil"],["kerjaya"],["pertukangan"],["kemahiran"],["pekerjaan"]],"src":"wn"}
+{"en":"vocation","pos":"noun","gloss":"the particular occupation for which you are trained","ms":[["memanggil"],["kerjaya"],["kemahiran"],["pekerjaan"]],"src":"wn"}
 {"en":"vocational","pos":"adj","gloss":"of or relating to a vocation or occupation","ms":[["vokasional"],["pekerjaan"]],"src":"wn"}
 {"en":"vociferate","pos":"verb","gloss":"utter in a very loud voice","ms":[["berteriak"]],"src":"wn"}
 {"en":"vociferation","pos":"noun","gloss":"a loud utterance","ms":[["tangisan"],["laung"],["menjerit"]],"src":"wn"}
@@ -764,17 +748,16 @@
 {"en":"voice","pos":"noun","gloss":"sound uttered by the mouth","ms":[["suara"]],"src":"enwikt"}
 {"en":"voice","pos":"verb","gloss":"to give utterance or expression to","ms":[["bersuara"]],"src":"enwikt"}
 {"en":"voice actor","pos":"noun","gloss":"an actor who provides voices for animations, dubbed films","ms":[["pelakon suara"]],"src":"enwikt"}
-{"en":"voice communication","pos":"noun","gloss":"(language) communication by word of mouth","ms":[["bahasa lisan"],["lisan"],["pertuturan"],["percakapan"],["bahasa"]],"src":"wn"}
+{"en":"voice communication","pos":"noun","gloss":"(language) communication by word of mouth","ms":[["bahasa lisan"],["lisan"],["percakapan"],["bahasa"]],"src":"wn"}
 {"en":"voice mail","pos":"noun","gloss":"a computerized system for answering and routing telephone calls","ms":[["mel suara"]],"src":"wn"}
 {"en":"voiced","pos":"adj","gloss":"produced with vibration of the vocal cords","ms":[["bersuara"]],"src":"wn"}
 {"en":"voicelessness","pos":"noun","gloss":"a disorder of the vocal organs that results in the loss of voice","ms":[["afonia"]],"src":"wn"}
 {"en":"voicelessness","pos":"noun","gloss":"speaking softly without vibration of the vocal cords","ms":[["bisikan"]],"src":"wn"}
 {"en":"voicemail","pos":"noun","gloss":"system","ms":[["mel suara"]],"src":"enwikt"}
 {"en":"void","pos":"verb","gloss":"declare invalid","ms":[["membatalkan"]],"src":"wn"}
-{"en":"void","pos":"noun","gloss":"the state of nonexistence","ms":[["ketiadaan"],["kekosongan"]],"src":"wn"}
-{"en":"void","pos":"noun","gloss":"an empty area or space","ms":[["lohong"],["vakum"]],"src":"wn"}
+{"en":"void","pos":"noun","gloss":"the state of nonexistence","ms":[["kekosongan"]],"src":"wn"}
+{"en":"void","pos":"noun","gloss":"an empty area or space","ms":[["vakum"]],"src":"wn"}
 {"en":"void","pos":"adj","gloss":"lacking any legal or binding force","ms":[["batal"]],"src":"wn"}
-{"en":"void","pos":"adj","gloss":"containing nothing","ms":[["lompang"]],"src":"wn"}
 {"en":"voivodeship","pos":"noun","gloss":"jurisdiction of a voivode","ms":[["kevoivodaan"]],"src":"enwikt"}
 {"en":"voivodeship","pos":"noun","gloss":"highest-level administrative subdivision of Poland","ms":[["kevoivodaan"]],"src":"enwikt"}
 {"en":"volaille","pos":"noun","gloss":"the flesh of a chicken used for food","ms":[["ayam"]],"src":"wn"}
@@ -798,7 +781,7 @@
 {"en":"volt","pos":"noun","gloss":"unit of measure","ms":[["volt"]],"src":"enwikt"}
 {"en":"voltage","pos":"noun","gloss":"difference in electrostatic potential","ms":[["voltan"],["voltase","Indonesia"]],"src":"enwikt"}
 {"en":"voltmeter","pos":"noun","gloss":"instrument for measuring electric potential","ms":[["meter volt"],["voltmeter"]],"src":"enwikt"}
-{"en":"volubility","pos":"noun","gloss":"the quality of being facile in speech and writing","ms":[["kefasihan"],["kepetahan"],["kelancaran"]],"src":"wn"}
+{"en":"volubility","pos":"noun","gloss":"the quality of being facile in speech and writing","ms":[["kefasihan"],["kepetahan"]],"src":"wn"}
 {"en":"voluble","pos":"adj","gloss":"marked by a ready flow of speech","ms":[["berjela-jela"],["becok"]],"src":"wn"}
 {"en":"volume","pos":"noun","gloss":"three-dimensional measure of space","ms":[["isipadu"]],"src":"enwikt"}
 {"en":"volume","pos":"noun","gloss":"strength of sound","ms":[["kelantangan"]],"src":"enwikt"}
@@ -808,7 +791,7 @@
 {"en":"voluntary","pos":"noun","gloss":"(military) a person who freely enlists for service","ms":[["sukarelawan"]],"src":"wn"}
 {"en":"voluntary","pos":"adj","gloss":"of your own free will or design","ms":[["sukarela"]],"src":"wn"}
 {"en":"volunteer","pos":"noun","gloss":"one who voluntarily offers themselves for service","ms":[["sukarelawan"],["volenter"]],"src":"enwikt"}
-{"en":"volunteer","pos":"verb","gloss":"agree freely","ms":[["sukarelawan"],["sumbangan"],["bersukarela"],["memasyarakatkan"],["menawarkan"]],"src":"wn"}
+{"en":"volunteer","pos":"verb","gloss":"agree freely","ms":[["sukarelawan"],["sumbangan"],["bersukarela"],["menawarkan"]],"src":"wn"}
 {"en":"Volunteer State","pos":"noun","gloss":"a state in east central United States","ms":[["Tennessee"],["Volunteer State"]],"src":"wn"}
 {"en":"volunteering","pos":"noun","gloss":"act of volunteering","ms":[["kesukarelawanan"]],"src":"enwikt"}
 {"en":"voluptuary","pos":"adj","gloss":"displaying luxury and furnishing gratification to the senses","ms":[["puas"]],"src":"wn"}
@@ -816,7 +799,7 @@
 {"en":"voluptuous","pos":"adj","gloss":"displaying luxury and furnishing gratification to the senses","ms":[["puas"]],"src":"wn"}
 {"en":"voluptuousness","pos":"noun","gloss":"the property of being lush and abundant and a pleasure to the senses","ms":[["kesuburan"]],"src":"wn"}
 {"en":"volute","pos":"noun","gloss":"ornament consisting of a curve on a plane that winds around a center with an increasing distance from the …","ms":[["pilin"]],"src":"wn"}
-{"en":"volute","pos":"noun","gloss":"a structure consisting of something wound in a continuous series of loops","ms":[["lingkaran"],["pusaran"],["gelung"]],"src":"wn"}
+{"en":"volute","pos":"noun","gloss":"a structure consisting of something wound in a continuous series of loops","ms":[["lingkaran"],["gelung"]],"src":"wn"}
 {"en":"volute","pos":"adj","gloss":"in the shape of a coil","ms":[["berlingkar"]],"src":"wn"}
 {"en":"voluted","pos":"adj","gloss":"in the shape of a coil","ms":[["berlingkar"]],"src":"wn"}
 {"en":"volva","pos":"noun","gloss":"cuplike structure around the base of the stalk of certain fungi","ms":[["vulva"]],"src":"wn"}
@@ -834,7 +817,7 @@
 {"en":"voodoo","pos":"noun","gloss":"a charm superstitiously believed to embody magical powers","ms":[["fetisy"]],"src":"wn"}
 {"en":"voodoo","pos":"noun","gloss":"a religious cult practiced chiefly in Caribbean countries (especially Haiti)","ms":[["voodoo"]],"src":"wn"}
 {"en":"voodooism","pos":"noun","gloss":"a religious cult practiced chiefly in Caribbean countries (especially Haiti)","ms":[["voodoo"]],"src":"wn"}
-{"en":"voracious","pos":"adj","gloss":"excessively greedy and grasping","ms":[["gelojoh"],["haloba"],["rakus"],["tamak"]],"src":"wn"}
+{"en":"voracious","pos":"adj","gloss":"excessively greedy and grasping","ms":[["gelojoh"],["rakus"],["tamak"]],"src":"wn"}
 {"en":"voracious","pos":"adj","gloss":"devouring or craving food in great quantities","ms":[["rakus"]],"src":"wn"}
 {"en":"vortex","pos":"noun","gloss":"the shape of something rotating rapidly","ms":[["olakan"],["pusar"],["pusaran"],["lingkaran"]],"src":"wn"}
 {"en":"vortex","pos":"noun","gloss":"a powerful circular current of water (usually the result of conflicting tides)","ms":[["pusaran"]],"src":"wn"}

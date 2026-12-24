@@ -33,14 +33,14 @@
 {"en":"quagmire","pos":"noun","gloss":"a soft wet area of low-lying land that sinks underfoot","ms":[["rawang"],["selut"],["lumpur"],["paya"]],"src":"wn"}
 {"en":"quail","pos":"noun","gloss":"any of several small game birds","ms":[["puyuh"]],"src":"enwikt"}
 {"en":"quail","pos":"verb","gloss":"draw back, as with fear or pain","ms":[["merangkak-rangkak"],["menyentak"],["tersentak"]],"src":"wn"}
-{"en":"quake","pos":"noun","gloss":"shaking and vibration at the surface of the earth resulting from underground movement along a fault plane of …","ms":[["gempa bumi"],["gempa"],["gegaran"]],"src":"wn"}
+{"en":"quake","pos":"noun","gloss":"shaking and vibration at the surface of the earth resulting from underground movement along a fault plane of …","ms":[["gempa bumi"],["gempa"]],"src":"wn"}
 {"en":"quake","pos":"verb","gloss":"shake with fast, tremulous movements","ms":[["gentar"],["bergetar"]],"src":"wn"}
 {"en":"qualification","pos":"noun","gloss":"certificate, diploma, degree","ms":[["kelayakan"]],"src":"enwikt"}
 {"en":"qualified","pos":"adj","gloss":"meeting requirements","ms":[["layak"]],"src":"enwikt"}
 {"en":"qualifier","pos":"noun","gloss":"a content word that qualifies the meaning of a noun or verb","ms":[["penerang"]],"src":"wn"}
 {"en":"qualify","pos":"verb","gloss":"prove capable or fit","ms":[["layak"],["lulus"]],"src":"wn"}
 {"en":"qualify","pos":"verb","gloss":"pronounce fit or able","ms":[["memilih"],["lulus"]],"src":"wn"}
-{"en":"qualifying","pos":"noun","gloss":"the grammatical relation that exists when a word qualifies the meaning of the phrase","ms":[["modifikasi"],["pindaan"]],"src":"wn"}
+{"en":"qualifying","pos":"noun","gloss":"the grammatical relation that exists when a word qualifies the meaning of the phrase","ms":[["modifikasi"]],"src":"wn"}
 {"en":"qualifying","pos":"noun","gloss":"success in satisfying a test or requirement","ms":[["lulus"]],"src":"wn"}
 {"en":"qualitative","pos":"adj","gloss":"involving distinctions based on qualities","ms":[["kualitatif"]],"src":"wn"}
 {"en":"qualitative","pos":"adj","gloss":"relating to or involving comparisons based on qualities","ms":[["kualitatif"]],"src":"wn"}
@@ -94,7 +94,7 @@
 {"en":"quattuordecillion","pos":"num","gloss":"1045","ms":[["kuatordesilion"]],"src":"enwikt"}
 {"en":"quaver","pos":"noun","gloss":"(music) an eighth note","ms":[["kuaver"]],"src":"enwikt"}
 {"en":"quay","pos":"noun","gloss":"structure for loading and unloading vessels","ms":[["dermaga"],["jeti"]],"src":"enwikt"}
-{"en":"queasy","pos":"adj","gloss":"causing or able to cause nausea","ms":[["memuakkan"],["memualkan"],["keji"]],"src":"wn"}
+{"en":"queasy","pos":"adj","gloss":"causing or able to cause nausea","ms":[["memuakkan"],["memualkan"]],"src":"wn"}
 {"en":"queasy","pos":"adj","gloss":"feeling nausea","ms":[["loya"],["mual"]],"src":"wn"}
 {"en":"queasy","pos":"adj","gloss":"causing or fraught with or showing anxiety","ms":[["mencemaskan"],["runsing"],["bimbang"],["resah"],["membimbangkan"]],"src":"wn"}
 {"en":"Quebec","pos":"noun","gloss":"the French-speaking capital of the province of Quebec","ms":[["Quebec City"],["Bandaraya Quebec"],["Quebec"]],"src":"wn"}
@@ -119,7 +119,6 @@
 {"en":"queer","pos":"verb","gloss":"hinder or prevent (the efforts, plans, or desires) of","ms":[["kecewa"]],"src":"wn"}
 {"en":"queer","pos":"noun","gloss":"offensive term for an openly homosexual man","ms":[["bapuk"],["pondan"],["banci"]],"src":"wn"}
 {"en":"queerly","pos":"adv","gloss":"in a strange manner","ms":[["aneh"],["ganjil"],["pelik"]],"src":"wn"}
-{"en":"queerness","pos":"noun","gloss":"a strange attitude or habit","ms":[["keanehan"]],"src":"wn"}
 {"en":"queerness","pos":"noun","gloss":"a sexual attraction to (or sexual relations with) persons of the same sex","ms":[["kehomoseksualan"]],"src":"wn"}
 {"en":"quell","pos":"verb","gloss":"suppress or crush completely","ms":[["menggencet"]],"src":"wn"}
 {"en":"quelling","pos":"noun","gloss":"forceful prevention","ms":[["sekatan"]],"src":"wn"}
@@ -141,7 +140,7 @@
 {"en":"question","pos":"verb","gloss":"ask questions of","ms":[["bertanya"],["whakaui"]],"src":"enwikt"}
 {"en":"question mark","pos":"noun","gloss":"punctuation mark","ms":[["tanda soal"]],"src":"enwikt"}
 {"en":"questioner","pos":"noun","gloss":"someone who asks a question","ms":[["penanya"],["penyiasat"]],"src":"wn"}
-{"en":"questioning","pos":"noun","gloss":"a request for information","ms":[["soal siasat"],["siasatan"],["pertanyaan"],["soalan"]],"src":"wn"}
+{"en":"questioning","pos":"noun","gloss":"a request for information","ms":[["soal siasat"],["pertanyaan"],["soalan"]],"src":"wn"}
 {"en":"questioning","pos":"adj","gloss":"perplexed (as if being expected to know something that you do not know)","ms":[["mengusik"]],"src":"wn"}
 {"en":"questionnaire","pos":"noun","gloss":"form containing a list of questions","ms":[["daftar pertanyaan"],["soal selidik"]],"src":"enwikt"}
 {"en":"quetch","pos":"verb","gloss":"express complaints, discontent, displeasure, or unhappiness","ms":[["mengeluh"],["merungut"]],"src":"wn"}
@@ -153,7 +152,7 @@
 {"en":"quibble","pos":"verb","gloss":"argue over petty things","ms":[["bergaduh"]],"src":"wn"}
 {"en":"quick","pos":"adj","gloss":"accomplished rapidly and without delay","ms":[["cepat"]],"src":"wn"}
 {"en":"quick","pos":"adj","gloss":"hurried and brief","ms":[["sekejap"],["cepat"]],"src":"wn"}
-{"en":"quick","pos":"adj","gloss":"moving quickly and lightly","ms":[["gancang"],["lajak"],["cedas"],["gesit"],["pantas"],["lincah"]],"src":"wn"}
+{"en":"quick","pos":"adj","gloss":"moving quickly and lightly","ms":[["gancang"],["lajak"],["gesit"],["pantas"],["lincah"]],"src":"wn"}
 {"en":"quick","pos":"adj","gloss":"apprehending and responding with speed and sensitivity","ms":[["cepat-cepat"],["serta-merta"]],"src":"wn"}
 {"en":"quick","pos":"adv","gloss":"with little or no delay","ms":[["cepat"],["segera"]],"src":"wn"}
 {"en":"quick","pos":"noun","gloss":"any area of the body that is highly sensitive to pain (as the flesh underneath the skin or a fingernail or …","ms":[["cepat"]],"src":"wn"}
@@ -190,7 +189,7 @@
 {"en":"quietly","pos":"adv","gloss":"in a restful manner","ms":[["diam-diam"]],"src":"wn"}
 {"en":"quietus","pos":"noun","gloss":"euphemisms for death (based on an analogy between lying in a bed and in a tomb)","ms":[["rehat"]],"src":"wn"}
 {"en":"quiff","pos":"noun","gloss":"a prominent forelock (especially one brushed upward from the forehead)","ms":[["jambul"]],"src":"wn"}
-{"en":"quilt","pos":"noun","gloss":"bedding made of two layers of cloth filled with stuffing and stitched together","ms":[["kuilt"],["cadar"]],"src":"wn"}
+{"en":"quilt","pos":"noun","gloss":"bedding made of two layers of cloth filled with stuffing and stitched together","ms":[["kuilt"]],"src":"wn"}
 {"en":"quince","pos":"noun","gloss":"fruit","ms":[["safarjal"]],"src":"enwikt"}
 {"en":"quindecillion","pos":"num","gloss":"1048","ms":[["kuindesilion"]],"src":"enwikt"}
 {"en":"quinine","pos":"noun","gloss":"a bitter alkaloid extracted from chinchona bark","ms":[["kuinina"],["kuinin"]],"src":"wn"}
@@ -201,22 +200,17 @@
 {"en":"quintuplet","pos":"noun","gloss":"the cardinal number that is the sum of four and one","ms":[["lima"],["panca"]],"src":"wn"}
 {"en":"quip","pos":"noun","gloss":"a witty saying","ms":[["epigram"],["seloroh"],["usikan"]],"src":"wn"}
 {"en":"quip","pos":"noun","gloss":"witty remark","ms":[["lucu"],["kelakar"],["seloroh"],["usikan"]],"src":"wn"}
-{"en":"quip","pos":"verb","gloss":"make jokes or quips","ms":[["berseloroh"]],"src":"wn"}
-{"en":"quirk","pos":"noun","gloss":"a strange attitude or habit","ms":[["keanehan"]],"src":"wn"}
-{"en":"quirkiness","pos":"noun","gloss":"a strange attitude or habit","ms":[["keanehan"]],"src":"wn"}
 {"en":"quisling","pos":"noun","gloss":"someone who collaborates with an enemy occupying force","ms":[["subahat"]],"src":"wn"}
 {"en":"quislingism","pos":"noun","gloss":"act of cooperating traitorously with an enemy that is occupying your country","ms":[["kolaborasi"],["persubahatan"],["pakatan"]],"src":"wn"}
 {"en":"quit","pos":"verb","gloss":"put an end to a state or an activity","ms":[["jangan"],["berhenti"],["menyumbat"],["mogok"]],"src":"wn"}
 {"en":"quit","pos":"verb","gloss":"go away or leave","ms":[["berlepas"]],"src":"wn"}
 {"en":"quite","pos":"adv","gloss":"to the greatest extent; completely","ms":[["agak"]],"src":"enwikt"}
-{"en":"quite a little","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["lot"],["sungguh"]],"src":"wn"}
+{"en":"quite a little","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["sungguh"]],"src":"wn"}
 {"en":"Quito","pos":"noun","gloss":"the capital of Ecuador","ms":[["Quito"]],"src":"wn"}
 {"en":"quits","pos":"adj","gloss":"on equal terms by payment or requital","ms":[["seri"]],"src":"wn"}
 {"en":"quiver","pos":"verb","gloss":"shake with fast, tremulous movements","ms":[["gentar"],["bergetar"]],"src":"wn"}
-{"en":"quiver","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"],["denyutan"],["getaran"],["gegaran"]],"src":"wn"}
-{"en":"quiver","pos":"noun","gloss":"the act of vibrating","ms":[["getaran"],["gegaran"]],"src":"wn"}
-{"en":"quivering","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"],["denyutan"],["getaran"],["gegaran"]],"src":"wn"}
-{"en":"quivering","pos":"noun","gloss":"the act of vibrating","ms":[["getaran"],["gegaran"]],"src":"wn"}
+{"en":"quiver","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"]],"src":"wn"}
+{"en":"quivering","pos":"noun","gloss":"a shaky motion","ms":[["kegentaran"],["goyangan"],["kegoyahan"]],"src":"wn"}
 {"en":"quiz","pos":"noun","gloss":"competition in the answering of questions","ms":[["duga akal"],["kuiz"]],"src":"enwikt"}
 {"en":"quiz","pos":"noun","gloss":"a school examination of less importance","ms":[["kuiz"]],"src":"enwikt"}
 {"en":"quiz","pos":"verb","gloss":"examine someone's knowledge of something","ms":[["menyelidiki"]],"src":"wn"}

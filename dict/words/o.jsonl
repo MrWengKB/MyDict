@@ -138,7 +138,7 @@
 {"id":"ms_On","k":"On","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":4}
 {"id":"ms_onam","k":"onam","pos":["num"],"ms":[{"def":"Enam","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
 {"id":"ms_onang-aning","k":"onang-aning","pos":["noun"],"en":[{"def":"great-great-great-great-great-grandchild (the child of one's great-great-great-great-grandchild)","src":"enwikt"}],"pri":6}
-{"id":"ms_onani","k":"onani","pos":["noun"],"ipa":"/o.na.ni/","forms":["beronani"],"ms":[{"def":"Perbuatan mengeluarkan air mani menggunakan tangan.","src":"mswikt"}],"en":[{"def":"onanism, masturbation","src":"wn"}],"syn":["rancap"],"ex":[{"ms":"Perbuatan onani adalah dikira melanggar batasan.","src":"mswikt","s":0}],"pri":20}
+{"id":"ms_onani","k":"onani","pos":["noun"],"ipa":"/o.na.ni/","forms":["beronani"],"ms":[{"def":"Perbuatan mengeluarkan air mani menggunakan tangan.","src":"mswikt"}],"en":[{"def":"masturbation","src":"manual"}],"ex":[{"ms":"Perbuatan onani adalah dikira melanggar batasan.","src":"mswikt","s":0}],"pri":20}
 {"id":"ms_ondak","k":"ondak","pos":["adj","adv"],"ms":[{"def":"Mau","tag":["Riau"],"src":"mswikt","pos":"adj"}],"ex":[{"ms":"Aku ondak poi.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_onderdil","k":"onderdil","pos":["noun"],"en":[{"def":"spare, spare part","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_oneng-oneng","k":"oneng-oneng","pos":["noun"],"ms":[{"def":"Anak piut.","src":"mswikt"}],"en":[{"def":"great-great-great-grandchild (the child of one's great-great-grandchild)","src":"enwikt"}],"pri":12}
@@ -285,7 +285,7 @@
 {"id":"ms_orang_Nazi","k":"orang Nazi","pos":["noun"],"en":[{"def":"Nazi","note":"member of the Nazi party","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Norman_Inggeris","k":"orang Norman Inggeris","pos":["adj"],"en":[{"def":"Anglo-Norman","note":"pertaining to Normans in England after the Norman Conquest","src":"enwikt"}],"pri":6}
 {"id":"ms_orang-orang","k":"orang-orang","pos":["noun"],"root":"orang","alt":["orang-orangan"],"en":[{"def":"puppet, doll","src":"enwikt"},{"def":"scarecrow","src":"enwikt"}],"pri":36}
-{"id":"ms_orang-orangan","k":"orang-orangan","pos":["noun"],"root":"orang","ms":[{"def":"Patung, boneka, seperti orang","src":"mswikt"},{"def":"Patung untuk menakutkan burung.","src":"mswikt"}],"en":[{"def":"bird-scarer, scarecrow, scarer","src":"wn"}],"syn":["orang-orang"],"pri":7}
+{"id":"ms_orang-orangan","k":"orang-orangan","pos":["noun"],"root":"orang","ms":[{"def":"Patung, boneka, seperti orang","src":"mswikt"},{"def":"Patung untuk menakutkan burung.","src":"mswikt"}],"en":[{"def":"scarecrow","src":"manual"},{"def":"dummy","src":"manual"}],"syn":["orang-orang"],"pri":7}
 {"id":"ms_orang_Palestin","k":"orang Palestin","pos":["noun"],"en":[{"def":"Palestinian","note":"inhabitant of Palestine or Arab of Palestinian descent","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_pandai-pandai","k":"orang pandai-pandai","pos":["noun"],"en":[{"def":"learned people","src":"manual"}],"pri":1}
 {"id":"ms_orang_pelarian_dalaman","k":"orang pelarian dalaman","pos":["noun"],"en":[{"def":"internally displaced person","src":"enwikt"}],"pri":8}

@@ -20,17 +20,17 @@
 {"id":"ms_van_jenazah","k":"van jenazah","pos":["noun"],"en":[{"def":"hearse","note":"vehicle for transporting dead","src":"enwikt"}],"pri":8}
 {"id":"ms_Vanuatu","k":"Vanuatu","pos":["name"],"en":[{"def":"Vanuatu","note":"Republic of Vanuatu","src":"enwikt"}],"pri":5}
 {"id":"ms_vap","k":"vap","pos":["noun"],"en":[{"def":"electronic cigarette","src":"enwikt"}],"pri":8}
-{"id":"ms_variabel","k":"variabel","pos":["noun"],"ms":[{"def":"Sesuatu faktor (unsur, ciri, angka dan sebagainya) yang tidak tetap (yang perlu diambil kira dalam sesuatu perhitungan).","src":"mswikt"}],"en":[{"def":"variable, variable quantity","src":"wn"},{"def":"variant, variate, chance variable","src":"wn"},{"def":"variable","src":"wn"}],"syn":["berubah-ubah"],"pri":8}
+{"id":"ms_variabel","k":"variabel","pos":["noun"],"ms":[{"def":"Sesuatu faktor (unsur, ciri, angka dan sebagainya) yang tidak tetap (yang perlu diambil kira dalam sesuatu perhitungan).","src":"mswikt"}],"en":[{"def":"variable","src":"manual"}],"pri":8}
 {"id":"ms_variabiliti","k":"variabiliti","pos":["noun"],"en":[{"def":"variability","note":"state","src":"enwikt"}],"pri":8}
 {"id":"ms_varian","k":"varian","pos":["noun"],"ms":[{"def":"Sesuatu yang menyimpang atau bermacam-macam.","src":"mswikt"},{"def":"Bentuk atau ejaan yang berlainan bagi perkataan yang sama.","src":"mswikt"}],"en":[{"def":"variant","note":"something slightly different","src":"enwikt"}],"syn":["versi"],"pri":20}
 {"id":"ms_varians","k":"varians","pos":["noun"],"en":[{"def":"variance","note":"second central moment in probability (statistics)","src":"enwikt"}],"pri":21}
-{"id":"ms_variasi","k":"variasi","pos":["noun"],"ms":[{"def":"Kelainan daripada bentuk biasa.","src":"mswikt"}],"en":[{"def":"variation, fluctuation","src":"wn"},{"def":"to change, vary, alter","src":"wn"}],"pri":24}
-{"id":"ms_variola","k":"variola","pos":["noun"],"ms":[{"def":"Cacar.","src":"mswikt"}],"en":[{"def":"smallpox, variola, variola major","src":"wn"}],"syn":["cacar"],"pri":13}
+{"id":"ms_variasi","k":"variasi","pos":["noun"],"ms":[{"def":"Kelainan daripada bentuk biasa.","src":"mswikt"}],"en":[{"def":"variation, fluctuation","src":"wn"}],"pri":24}
+{"id":"ms_variola","k":"variola","pos":["noun"],"ms":[{"def":"Cacar.","src":"mswikt"}],"en":[{"def":"smallpox, variola","src":"manual"}],"syn":["cacar"],"pri":13}
 {"id":"ms_variometer","k":"variometer","pos":["noun"],"ms":[{"def":"Sejenis alat untuk mengukur perubahan dalam medan magnet dan terutamanya untuk mengkaji medan magnet bumi.","tag":["fizik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_varnis","k":"varnis","pos":["noun"],"forms":["memvarnis"],"ms":[{"def":"Sejenis cat berminyak yang terdiri daripada campuran pelarut dan bahan perekat (digunakan untuk memelihara dan mengilatkan perabot kayu dan rotan.","src":"mswikt"}],"en":[{"def":"varnish","note":"transparent paint","src":"enwikt"}],"syn":["syelek"],"pri":21}
 {"id":"ms_vas","k":"vas","pos":["noun"],"ms":[{"def":"Bekas yang digunakan untuk mengisi bunga sebagai hiasan dan dipamerkan sebagai barang perhiasan, jambangan.","src":"mswikt"}],"en":[{"def":"vase","src":"wn"}],"syn":["pasu","jambangan"],"pri":7}
 {"id":"ms_vasektomi","k":"vasektomi","pos":["noun"],"ms":[{"def":"Pembedahan untuk membuang sebahagian atau seluruh salur mani sebagai satu cara perancangan keluarga.","src":"mswikt"}],"en":[{"def":"vasectomy","src":"wn"}],"pri":7}
-{"id":"ms_vaselin","k":"vaselin","pos":["noun"],"ms":[{"def":"Bahan seperti lemak (kuning) yang dibuat daripada minyak tanah dan tar.","src":"mswikt"}],"en":[{"def":"petrolatum, mineral jelly, petroleum jelly","src":"wn"}],"pri":7}
+{"id":"ms_vaselin","k":"vaselin","pos":["noun"],"ms":[{"def":"Bahan seperti lemak (kuning) yang dibuat daripada minyak tanah dan tar.","src":"mswikt"}],"en":[{"def":"petroleum jelly, Vaseline","src":"manual"}],"pri":7}
 {"id":"ms_vaskulitis","k":"vaskulitis","pos":["noun"],"en":[{"def":"vasculitis","note":"group of diseases featuring inflammation of the wall of blood vessels","src":"enwikt"}],"pri":8}
 {"id":"ms_Vatikan","k":"Vatikan","pos":["name"],"en":[{"def":"Vatican City","note":"state","src":"enwikt"},{"def":"Vatican","note":"state","src":"enwikt"}],"pri":6}
 {"id":"ms_vatikan","k":"vatikan","pos":["noun"],"en":[{"def":"Vatican","src":"manual"}],"pri":1}
@@ -57,11 +57,11 @@
 {"id":"ms_verifikasi","k":"verifikasi","pos":["noun"],"ipa":"[vɛ.ri.fi.ka.si]","en":[{"def":"verification","src":"enwikt"}],"syn":["pengesahan","penentusahan"],"pri":6}
 {"id":"ms_vernakular","k":"vernakular","pos":["adj","noun"],"en":[{"def":"vernacular","src":"manual","pos":"adj"},{"def":"vernacular","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_vernier","k":"vernier","pos":["noun"],"ms":[{"def":"Alat untuk mengukur dengan tepat pecahan senggatan skala seperti jangka tekanan, barometer dan lain-lain.","tag":["fizik"],"src":"mswikt"}],"pri":6}
-{"id":"ms_versatil","k":"versatil","pos":["noun"],"ms":[{"def":"Berkeupayaan untuk dapat disesuaikan dengan pelbagai kegunaan (tujuan, fungsi dan lain-lain), serba boleh.","src":"mswikt"}],"en":[{"def":"versatile","src":"wn"}],"pri":7}
+{"id":"ms_versatil","k":"versatil","pos":["adj"],"ms":[{"def":"Berkeupayaan untuk dapat disesuaikan dengan pelbagai kegunaan (tujuan, fungsi dan lain-lain), serba boleh.","src":"mswikt"}],"en":[{"def":"versatile","src":"manual"}],"pri":7}
 {"id":"ms_versi","k":"versi","pos":["noun"],"ms":[{"def":"Buku dan lain-lain yang diterjemahkan ke dalam bahasa lain; terjemahan.","src":"mswikt"},{"def":"Corak atau bentuk tertentu (sesuatu karya, cerita dan lain-lain).","src":"mswikt"}],"en":[{"def":"version","note":"a specific form or variation of something","src":"enwikt"}],"pri":29}
 {"id":"ms_versi_alfa","k":"versi alfa","pos":["noun"],"en":[{"def":"alpha version","note":"software in an early status","src":"enwikt"}],"pri":8}
 {"id":"ms_verso","k":"verso","pos":["noun"],"ms":[{"def":"Belah kiri halaman dalam buku bertulisan kiri-ke-kanan.","tag":["percetakan"],"src":"mswikt"}],"en":[{"def":"verso","src":"wn"}],"syn":["rekto"],"pri":7}
-{"id":"ms_vertebra","k":"vertebra","pos":["noun"],"ms":[{"def":"Bahagian-bahagian atau ruas yang membentuk tulang belakang.","src":"mswikt"}],"en":[{"def":"vertebral","src":"wn"},{"def":"vertebra","src":"wn"}],"syn":["tulang punggung"],"pri":7}
+{"id":"ms_vertebra","k":"vertebra","pos":["noun"],"ms":[{"def":"Bahagian-bahagian atau ruas yang membentuk tulang belakang.","src":"mswikt"}],"en":[{"def":"vertebra","src":"wn"}],"pri":7}
 {"id":"ms_vertebra_koksiks","k":"vertebra koksiks","pos":["noun"],"en":[{"def":"coccygeal vertebra","note":"vertebra found in the human coccyx","src":"enwikt"}],"pri":8}
 {"id":"ms_vertebra_serviks","k":"vertebra serviks","pos":["noun"],"en":[{"def":"cervical vertebra","note":"any of the seven vertebrae of the neck","src":"enwikt"}],"pri":8}
 {"id":"ms_vertebrat","k":"vertebrat","pos":["noun"],"ms":[{"def":"Haiwan yang memiliki tulang belakang (atau struktur serupa).","src":"mswikt"}],"en":[{"def":"vertebrate","note":"having a backbone","src":"enwikt"}],"pri":28}

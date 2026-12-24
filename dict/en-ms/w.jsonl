@@ -7,7 +7,7 @@
 {"en":"wacky","pos":"adj","gloss":"informal or slang terms for mentally irregular","ms":[["sasau"],["gila"]],"src":"wn"}
 {"en":"Waco","pos":"noun","gloss":"a city in east central Texas","ms":[["Waco"]],"src":"wn"}
 {"en":"wad","pos":"noun","gloss":"a small mass of soft material","ms":[["gumpal"]],"src":"wn"}
-{"en":"wad","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["lot"],["sungguh"]],"src":"wn"}
+{"en":"wad","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["sungguh"]],"src":"wn"}
 {"en":"wad","pos":"noun","gloss":"a wad of something chewable as tobacco","ms":[["songel"]],"src":"wn"}
 {"en":"wad","pos":"verb","gloss":"compress into a wad","ms":[["menggumpalkan"],["menggemal"]],"src":"wn"}
 {"en":"wad","pos":"verb","gloss":"crowd or pack to capacity","ms":[["menyumbatkan"]],"src":"wn"}
@@ -30,7 +30,7 @@
 {"en":"wager","pos":"noun","gloss":"the money risked on a gamble","ms":[["petaruhan"],["taruh"],["petaruh"],["pertaruhan"],["taruhan"]],"src":"wn"}
 {"en":"wager","pos":"verb","gloss":"stake on the outcome of an issue","ms":[["bertaruh"]],"src":"wn"}
 {"en":"wager","pos":"verb","gloss":"maintain with or as if with a bet","ms":[["bertaruhan"],["bertaruh"]],"src":"wn"}
-{"en":"wagerer","pos":"noun","gloss":"someone who bets","ms":[["petaruh"],["atasan"]],"src":"wn"}
+{"en":"wagerer","pos":"noun","gloss":"someone who bets","ms":[["petaruh"]],"src":"wn"}
 {"en":"wages","pos":"noun","gloss":"a recompense for worthy acts or retribution for wrongdoing","ms":[["ganjaran"],["hadiah"]],"src":"wn"}
 {"en":"Wagga Wagga","pos":"noun","gloss":"a town on the Murrumbidgee River in New South Wales","ms":[["Wagga Wagga"]],"src":"wn"}
 {"en":"waggery","pos":"noun","gloss":"waggish behavior","ms":[["jenaka"]],"src":"wn"}
@@ -44,14 +44,14 @@
 {"en":"Waikiki","pos":"noun","gloss":"a well-known beach and resort area on Oahu Island to the southeast of Honolulu","ms":[["Waikiki"]],"src":"wn"}
 {"en":"wail","pos":"verb","gloss":"emit long loud cries","ms":[["meraung"],["mengaum"]],"src":"wn"}
 {"en":"wail","pos":"verb","gloss":"cry weakly or softly","ms":[["menangis"]],"src":"wn"}
-{"en":"wail","pos":"noun","gloss":"a cry of sorrow and grief","ms":[["ratap"],["raungan"]],"src":"wn"}
+{"en":"wail","pos":"noun","gloss":"a cry of sorrow and grief","ms":[["raungan"]],"src":"wn"}
 {"en":"waist","pos":"noun","gloss":"part of the body","ms":[["pinggang"]],"src":"enwikt"}
 {"en":"waistband","pos":"noun","gloss":"a band of material around the waist that strengthens a skirt or trousers","ms":[["tali pinggang"],["bengkung"]],"src":"wn"}
 {"en":"waistcloth","pos":"noun","gloss":"a band of material around the waist that strengthens a skirt or trousers","ms":[["tali pinggang"],["bengkung"]],"src":"wn"}
 {"en":"waistcoat","pos":"noun","gloss":"a sleeveless, collarless garment","ms":[["rompi"],["weskot"]],"src":"enwikt"}
 {"en":"waistline","pos":"noun","gloss":"the narrowing of the body between the ribs and hips","ms":[["pinggang"]],"src":"wn"}
 {"en":"wait","pos":"verb","gloss":"delay until some event","ms":[["menunggu"]],"src":"enwikt"}
-{"en":"wait","pos":"noun","gloss":"time during which some action is awaited","ms":[["penantian"],["kelewatan"],["penundaan"],["penangguhan"]],"src":"wn"}
+{"en":"wait","pos":"noun","gloss":"time during which some action is awaited","ms":[["penantian"],["penundaan"],["penangguhan"]],"src":"wn"}
 {"en":"wait","pos":"noun","gloss":"the act of waiting (remaining inactive in one place while expecting something)","ms":[["menunggu"],["penantian"]],"src":"wn"}
 {"en":"waiter","pos":"noun","gloss":"a server in a restaurant or similar","ms":[["pelayan"]],"src":"enwikt"}
 {"en":"waiting","pos":"adj","gloss":"being and remaining ready and available for use","ms":[["menunggu"]],"src":"wn"}
@@ -122,10 +122,8 @@
 {"en":"waltz","pos":"noun","gloss":"music composed in triple time for waltzing","ms":[["waltz"]],"src":"wn"}
 {"en":"waltz","pos":"noun","gloss":"a ballroom dance in triple time with a strong accent on the first beat","ms":[["waltz"]],"src":"wn"}
 {"en":"wampum","pos":"noun","gloss":"informal terms for money","ms":[["fulus"],["doh"],["roti"],["kubis"]],"src":"wn"}
-{"en":"wan","pos":"adj","gloss":"(of light) lacking in intensity or brightness","ms":[["malap"]],"src":"wn"}
 {"en":"wan","pos":"adj","gloss":"abnormally deficient in color as suggesting physical or emotional distress","ms":[["pudar"],["pucat"]],"src":"wn"}
 {"en":"wan","pos":"adj","gloss":"lacking vitality as from weariness or illness or unhappiness","ms":[["pucat"]],"src":"wn"}
-{"en":"wan","pos":"verb","gloss":"become pale and sickly","ms":[["lesu"]],"src":"wn"}
 {"en":"wand","pos":"noun","gloss":"a ceremonial or emblematic staff","ms":[["cogan alam"]],"src":"wn"}
 {"en":"wander","pos":"verb","gloss":"move about aimlessly or without any destination, often in search of food or employment","ms":[["mengeluyur"],["berkeliaran"]],"src":"wn"}
 {"en":"wander","pos":"verb","gloss":"be sexually unfaithful to one's partner in marriage","ms":[["berkelana"]],"src":"wn"}
@@ -137,8 +135,7 @@
 {"en":"wandering","pos":"noun","gloss":"travelling about without any clear destination","ms":[["pengembaraan"]],"src":"wn"}
 {"en":"wandering whistling duck","pos":"noun","gloss":"Dendrocygna arcuata","ms":[["burung belibis kembang"]],"src":"enwikt"}
 {"en":"Wanderwort","pos":"noun","gloss":"loanword that has spread to many different languages, often through trade or the adoption of foreign cultural practices","ms":[["kata kembara"]],"src":"enwikt"}
-{"en":"wane","pos":"verb","gloss":"grow smaller","ms":[["surut"],["turun"]],"src":"wn"}
-{"en":"wane","pos":"verb","gloss":"become smaller","ms":[["surut"]],"src":"wn"}
+{"en":"wane","pos":"verb","gloss":"grow smaller","ms":[["turun"]],"src":"wn"}
 {"en":"wane","pos":"noun","gloss":"a gradual decline (in size or strength or power or number)","ms":[["penyusutan"]],"src":"wn"}
 {"en":"wangle","pos":"verb","gloss":"tamper, with the purpose of deception","ms":[["pemalsuan"],["tiruan"],["pura-pura"]],"src":"wn"}
 {"en":"wank","pos":"verb","gloss":"intransitive: to masturbate (oneself)","ms":[["melancap"],["main sabun"]],"src":"enwikt"}
@@ -178,7 +175,7 @@
 {"en":"ward off","pos":"verb","gloss":"prevent the occurrence of","ms":[["mencegah"],["menangkal"],["merenggangi"]],"src":"wn"}
 {"en":"wardrobe","pos":"noun","gloss":"movable furniture for storing clothes","ms":[["almari"]],"src":"enwikt"}
 {"en":"-ware","pos":"suffix","gloss":"denoting specific classes of computer software","ms":[["perisian"]],"src":"enwikt"}
-{"en":"ware","pos":"noun","gloss":"commodities offered for sale","ms":[["dagangan"],["barang dagangan"],["produk"],["keluaran"],["hasil"]],"src":"wn"}
+{"en":"ware","pos":"noun","gloss":"commodities offered for sale","ms":[["barang dagangan"],["produk"],["keluaran"],["hasil"]],"src":"wn"}
 {"en":"warehouse","pos":"noun","gloss":"a place for storing large amounts of products","ms":[["gudang"]],"src":"enwikt"}
 {"en":"warehousing","pos":"noun","gloss":"depositing in a warehouse","ms":[["storan"],["gudang"]],"src":"wn"}
 {"en":"warfare","pos":"noun","gloss":"the waging of armed conflict against an enemy","ms":[["perang"],["peperangan"]],"src":"wn"}
@@ -198,7 +195,7 @@
 {"en":"warming","pos":"noun","gloss":"the process of becoming warmer","ms":[["pemanasan"]],"src":"wn"}
 {"en":"warming","pos":"noun","gloss":"warm weather following a freeze","ms":[["mencair"]],"src":"wn"}
 {"en":"warmness","pos":"noun","gloss":"a positive feeling of liking","ms":[["penyakit"],["kasih"],["kasih sayang"],["sayang"]],"src":"wn"}
-{"en":"warmness","pos":"noun","gloss":"the quality of having a moderate degree of heat","ms":[["hangat"],["kehangatan"],["panas"],["kepanasan"],["kemesraan"]],"src":"wn"}
+{"en":"warmness","pos":"noun","gloss":"the quality of having a moderate degree of heat","ms":[["hangat"],["panas"],["kepanasan"],["kemesraan"]],"src":"wn"}
 {"en":"warmth","pos":"noun","gloss":"the sensation caused by heat energy","ms":[["bahang"],["kehangatan"],["panas"],["kepanasan"],["kemesraan"],["haba"]],"src":"wn"}
 {"en":"warmth","pos":"noun","gloss":"a warmhearted feeling","ms":[["kemesraan"]],"src":"wn"}
 {"en":"warmth","pos":"noun","gloss":"the quality of having a moderate degree of heat","ms":[["hangat"],["kehangatan"],["panas"],["kepanasan"],["kemesraan"]],"src":"wn"}
@@ -241,11 +238,11 @@
 {"en":"warthog","pos":"noun","gloss":"a species of wild pig","ms":[["babi hutan"]],"src":"enwikt"}
 {"en":"wary","pos":"adj","gloss":"cautious of danger; timorously or suspiciously prudent; circumspect; scrupulous","ms":[["hati-hati"],["waspada"]],"src":"enwikt"}
 {"en":"wash","pos":"verb","gloss":"to clean with water","ms":[["mencuci"]],"src":"enwikt"}
-{"en":"wash","pos":"noun","gloss":"the work of cleansing (usually with soap and water)","ms":[["basuh"],["membasuh"],["pembasuhan"],["cucian"]],"src":"wn"}
+{"en":"wash","pos":"noun","gloss":"the work of cleansing (usually with soap and water)","ms":[["basuh"],["membasuh"],["pembasuhan"]],"src":"wn"}
 {"en":"wash away","pos":"verb","gloss":"eliminate","ms":[["hanyut"]],"src":"wn"}
 {"en":"wash one's hands","pos":"verb","gloss":"to absolve oneself of responsibility or future blame for","ms":[["cuci tangan"]],"src":"enwikt"}
 {"en":"wash room","pos":"noun","gloss":"a toilet that is available to the public","ms":[["tandas"]],"src":"wn"}
-{"en":"washables","pos":"noun","gloss":"garments or white goods that can be cleaned by laundering","ms":[["basuhan"],["cucian"]],"src":"wn"}
+{"en":"washables","pos":"noun","gloss":"garments or white goods that can be cleaned by laundering","ms":[["basuhan"]],"src":"wn"}
 {"en":"washbasin","pos":"noun","gloss":"basin used for washing, sink","ms":[["sinki"]],"src":"enwikt"}
 {"en":"washbowl","pos":"noun","gloss":"a bathroom sink that is permanently installed and connected to a water supply and drainpipe","ms":[["bak"]],"src":"wn"}
 {"en":"washed-out","pos":"adj","gloss":"having lost freshness or brilliance of color","ms":[["luntur"],["pudar"],["kabur"]],"src":"wn"}
@@ -271,17 +268,13 @@
 {"en":"wassail","pos":"verb","gloss":"celebrate noisily, often indulging in drinking","ms":[["berpesta pora"],["bertemasya"]],"src":"wn"}
 {"en":"wassail","pos":"verb","gloss":"propose a toast to","ms":[["berjanji"]],"src":"wn"}
 {"en":"wassail","pos":"noun","gloss":"a punch made of sweetened ale or wine heated with spices and roasted apples","ms":[["anggur"]],"src":"wn"}
-{"en":"waste","pos":"noun","gloss":"any materials unused and rejected as worthless or unwanted","ms":[["limbah"]],"src":"wn"}
 {"en":"waste","pos":"noun","gloss":"useless or profitless activity","ms":[["pembaziran"]],"src":"wn"}
 {"en":"waste","pos":"noun","gloss":"an uninhabited wilderness that is worthless for cultivation","ms":[["tandus"]],"src":"wn"}
 {"en":"waste","pos":"verb","gloss":"spend thoughtlessly","ms":[["membazir"],["mensia-siakan"],["membazirkan"]],"src":"wn"}
 {"en":"waste","pos":"verb","gloss":"use inefficiently or inappropriately","ms":[["membazirkan"],["memboroskan"],["mengabur"]],"src":"wn"}
 {"en":"waste","pos":"adj","gloss":"located in a dismal or remote area","ms":[["gurun"],["padang pasir"]],"src":"wn"}
-{"en":"waste material","pos":"noun","gloss":"any materials unused and rejected as worthless or unwanted","ms":[["limbah"]],"src":"wn"}
-{"en":"waste matter","pos":"noun","gloss":"any materials unused and rejected as worthless or unwanted","ms":[["limbah"]],"src":"wn"}
 {"en":"waste one's time","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["melepak"],["menganggur"]],"src":"wn"}
 {"en":"waste pipe","pos":"noun","gloss":"a pipe through which liquid is carried away","ms":[["longkang"],["parit"]],"src":"wn"}
-{"en":"waste product","pos":"noun","gloss":"any materials unused and rejected as worthless or unwanted","ms":[["limbah"]],"src":"wn"}
 {"en":"wastebin","pos":"noun","gloss":"a bin that holds rubbish until it is collected","ms":[["tong sampah"]],"src":"wn"}
 {"en":"wasted","pos":"adj","gloss":"very thin especially from disease or hunger or cold","ms":[["kurus kering"],["rangka"]],"src":"wn"}
 {"en":"wasteful","pos":"adj","gloss":"inefficient in use of time and effort and materials","ms":[["membazir"]],"src":"wn"}
@@ -297,7 +290,7 @@
 {"en":"watch crystal","pos":"noun","gloss":"a protective cover that protects the face of a watch","ms":[["cermin"]],"src":"wn"}
 {"en":"watch glass","pos":"noun","gloss":"a protective cover that protects the face of a watch","ms":[["cermin"]],"src":"wn"}
 {"en":"watch out","pos":"intj","gloss":"proceed with caution","ms":[["awas!"]],"src":"enwikt"}
-{"en":"watch over","pos":"verb","gloss":"follow with the eyes or the mind","ms":[["mengekori"],["mengawasi"],["menonton"]],"src":"wn"}
+{"en":"watch over","pos":"verb","gloss":"follow with the eyes or the mind","ms":[["mengawasi"],["menonton"]],"src":"wn"}
 {"en":"watcher","pos":"noun","gloss":"a close observer","ms":[["penonton"],["pemerhati"],["saksi"]],"src":"wn"}
 {"en":"watcher","pos":"noun","gloss":"a guard who keeps watch","ms":[["pengintai"],["pengawal"]],"src":"wn"}
 {"en":"watchful","pos":"adj","gloss":"engaged in or accustomed to close observation","ms":[["siaga"],["waspada"],["cepat"]],"src":"wn"}
@@ -330,7 +323,7 @@
 {"en":"water sport","pos":"noun","gloss":"sports that involve bodies of water","ms":[["akuatik"]],"src":"wn"}
 {"en":"water tap","pos":"noun","gloss":"a faucet for drawing water from a pipe or cask","ms":[["pili"],["paip"]],"src":"wn"}
 {"en":"water tower","pos":"noun","gloss":"tank of water","ms":[["menara air"]],"src":"enwikt"}
-{"en":"water under the bridge","pos":"noun","gloss":"past events to be put aside","ms":[["silam"],["masa lampau"]],"src":"wn"}
+{"en":"water under the bridge","pos":"noun","gloss":"past events to be put aside","ms":[["masa lampau"]],"src":"wn"}
 {"en":"water vapor","pos":"noun","gloss":"water in a gaseous state","ms":[["wap air"]],"src":"enwikt"}
 {"en":"water-color","pos":"noun","gloss":"a water-base paint (with water-soluble pigments)","ms":[["cat air"]],"src":"wn"}
 {"en":"water-color","pos":"noun","gloss":"a painting produced with watercolors","ms":[["cat air"]],"src":"wn"}
@@ -383,7 +376,7 @@
 {"en":"wavelet","pos":"noun","gloss":"a small wave on the surface of a liquid","ms":[["riak"]],"src":"wn"}
 {"en":"wavelike","pos":"adj","gloss":"uneven by virtue of having wrinkles or waves","ms":[["beralun"],["ikal"]],"src":"wn"}
 {"en":"waver","pos":"noun","gloss":"the act of pausing uncertainly","ms":[["bergoyang"],["keraguan"]],"src":"wn"}
-{"en":"waver","pos":"noun","gloss":"the act of moving back and forth","ms":[["bergoyang"],["kelipan"],["kedipan"],["getaran"]],"src":"wn"}
+{"en":"waver","pos":"noun","gloss":"the act of moving back and forth","ms":[["bergoyang"],["kelipan"],["kedipan"]],"src":"wn"}
 {"en":"waver","pos":"verb","gloss":"pause or hold back in uncertainty or unwillingness","ms":[["teragak-agak"]],"src":"wn"}
 {"en":"waver","pos":"verb","gloss":"be unsure or weak","ms":[["terhuyung-huyung"],["goyang"],["teragak-agak"]],"src":"wn"}
 {"en":"waver","pos":"verb","gloss":"move hesitatingly, as if about to give way","ms":[["terhuyung-hayang"]],"src":"wn"}
@@ -449,7 +442,7 @@
 {"en":"wearisome","pos":"adj","gloss":"so lacking in interest as to cause mental weariness","ms":[["membosankan"],["rumit"]],"src":"wn"}
 {"en":"weary","pos":"adj","gloss":"physically and mentally fatigued","ms":[["letih"]],"src":"wn"}
 {"en":"weary","pos":"verb","gloss":"exhaust or get tired through overuse or great strain or stress","ms":[["keletihan"],["haus"],["letih"],["penat"]],"src":"wn"}
-{"en":"weary","pos":"verb","gloss":"lose interest or become bored with something or somebody","ms":[["jemu"],["letih"],["penat"],["bosan"]],"src":"wn"}
+{"en":"weary","pos":"verb","gloss":"lose interest or become bored with something or somebody","ms":[["letih"],["penat"],["bosan"]],"src":"wn"}
 {"en":"wearying","pos":"adj","gloss":"producing exhaustion","ms":[["meletihkan"],["memenatkan"]],"src":"wn"}
 {"en":"weasel","pos":"noun","gloss":"least weasel, Mustela nivalis","ms":[["wesel"]],"src":"enwikt"}
 {"en":"weather","pos":"noun","gloss":"state of the atmosphere","ms":[["cuaca"],["hawa"]],"src":"enwikt"}
@@ -484,8 +477,8 @@
 {"en":"wedlock","pos":"noun","gloss":"the state of being a married couple voluntarily joined for life (or until divorce)","ms":[["berkahwin"],["kesatuan"],["nikah"],["pernikahan"],["perkahwinan"]],"src":"wn"}
 {"en":"Wednesday","pos":"noun","gloss":"day of the week","ms":[["Rabu"],["Arbaa"],["Hari Tiga"]],"src":"enwikt"}
 {"en":"wee","pos":"adj","gloss":"(used informally) very small","ms":[["sikit"],["kenit"]],"src":"wn"}
-{"en":"wee","pos":"verb","gloss":"eliminate urine","ms":[["ke belakang"],["kencing"],["buang air kecil"]],"src":"wn"}
-{"en":"wee-wee","pos":"verb","gloss":"eliminate urine","ms":[["ke belakang"],["kencing"],["buang air kecil"]],"src":"wn"}
+{"en":"wee","pos":"verb","gloss":"eliminate urine","ms":[["ke belakang"],["kencing"]],"src":"wn"}
+{"en":"wee-wee","pos":"verb","gloss":"eliminate urine","ms":[["ke belakang"],["kencing"]],"src":"wn"}
 {"en":"weeaboo","pos":"noun","ms":[["wibu"]],"src":"enwikt"}
 {"en":"weed","pos":"noun","gloss":"unwanted plant","ms":[["rumpai"]],"src":"enwikt"}
 {"en":"weed","pos":"verb","gloss":"clear of weeds","ms":[["merumput"],["mencabut"]],"src":"wn"}
@@ -521,7 +514,6 @@
 {"en":"Weimar","pos":"noun","gloss":"a German city near Leipzig","ms":[["Weimar"]],"src":"wn"}
 {"en":"Weimar Republic","pos":"noun","gloss":"the German republic founded at Weimar in 1919","ms":[["Republik Weimar"]],"src":"wn"}
 {"en":"weir","pos":"noun","gloss":"a low dam built across a stream to raise its level or divert its flow","ms":[["tebat"]],"src":"wn"}
-{"en":"weird","pos":"adj","gloss":"suggesting the operation of supernatural influences","ms":[["ghaib"]],"src":"wn"}
 {"en":"weirdly","pos":"adv","gloss":"in a weird manner","ms":[["ganjil"],["pelik"]],"src":"wn"}
 {"en":"welcome","pos":"adj","gloss":"whose arrival is a cause of joy","ms":[["selamat datang"]],"src":"enwikt"}
 {"en":"welcome","pos":"intj","gloss":"greeting given upon someone's arrival","ms":[["selamat datang"]],"src":"enwikt"}
@@ -529,7 +521,6 @@
 {"en":"welcome","pos":"verb","gloss":"bid welcome to","ms":[["mengalu-alukan"]],"src":"wn"}
 {"en":"welcome back","pos":"phrase","gloss":"welcome back","ms":[["selamat kembali"]],"src":"enwikt"}
 {"en":"welcome home","pos":"phrase","gloss":"welcome home","ms":[["selamat pulang"]],"src":"enwikt"}
-{"en":"welcoming","pos":"adj","gloss":"very cordial","ms":[["peramah"]],"src":"wn"}
 {"en":"weld","pos":"verb","gloss":"to join materials (especially metals) by applying heat","ms":[["mengimpal"]],"src":"enwikt"}
 {"en":"welder","pos":"noun","gloss":"joins pieces of metal by welding them together","ms":[["pengimpal"]],"src":"wn"}
 {"en":"welding","pos":"noun","gloss":"the action or process of welding: joining two materials (especially two metals) together by applying heat, pressure and filler","ms":[["pengimpalan"]],"src":"enwikt"}
@@ -545,7 +536,7 @@
 {"en":"well done","pos":"intj","gloss":"exclamation of praise","ms":[["syabas"]],"src":"enwikt"}
 {"en":"well over","pos":"verb","gloss":"flow or run over (a limit or brim)","ms":[["tumpah"],["banjir"]],"src":"wn"}
 {"en":"well-being","pos":"noun","gloss":"state of health, happiness or prosperity","ms":[["kesejahteraan"]],"src":"enwikt"}
-{"en":"well-educated","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"well-educated","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"well-endowed","pos":"adj","gloss":"(of a woman's body) having a large bosom and pleasing curves","ms":[["montok"]],"src":"wn"}
 {"en":"well-favored","pos":"adj","gloss":"pleasing in appearance especially by reason of conformity to ideals of form and proportion","ms":[["lawa"],["kacak"],["tampan"]],"src":"wn"}
 {"en":"well-favoured","pos":"adj","gloss":"pleasing in appearance especially by reason of conformity to ideals of form and proportion","ms":[["lawa"],["kacak"],["tampan"]],"src":"wn"}
@@ -555,7 +546,7 @@
 {"en":"well-kept","pos":"adj","gloss":"of places","ms":[["kemas"]],"src":"wn"}
 {"en":"well-nigh","pos":"adv","gloss":"(of actions or states) slightly short of or not quite accomplished","ms":[["dekat"],["hampir-hampir"],["rapat"],["hampir"]],"src":"wn"}
 {"en":"well-off","pos":"adj","gloss":"in fortunate circumstances financially","ms":[["berharta"],["berjaya"],["makmur"],["maju"],["mewah"],["berada"]],"src":"wn"}
-{"en":"well-read","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"well-read","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"well-situated","pos":"adj","gloss":"in fortunate circumstances financially","ms":[["berharta"],["berjaya"],["makmur"],["maju"],["mewah"],["berada"]],"src":"wn"}
 {"en":"well-to-do","pos":"adj","gloss":"in fortunate circumstances financially","ms":[["berharta"],["berjaya"],["makmur"],["maju"],["mewah"],["berada"]],"src":"wn"}
 {"en":"well-worn","pos":"adj","gloss":"repeated too often","ms":[["basi"],["lapuk"]],"src":"wn"}
@@ -638,7 +629,7 @@
 {"en":"wet-nurse","pos":"verb","gloss":"give suck to","ms":[["menyusui"]],"src":"wn"}
 {"en":"wetland","pos":"noun","gloss":"land that is covered mostly with water, with occasional marshy and soggy areas","ms":[["tanah basah"]],"src":"enwikt"}
 {"en":"wetness","pos":"noun","gloss":"the condition of containing or being covered by a liquid (especially water)","ms":[["kebasahan"]],"src":"wn"}
-{"en":"wetting","pos":"noun","gloss":"a euphemism for urination","ms":[["buang air kecil"],["kencing"]],"src":"wn"}
+{"en":"wetting","pos":"noun","gloss":"a euphemism for urination","ms":[["kencing"]],"src":"wn"}
 {"en":"whack","pos":"noun","gloss":"the act of hitting vigorously","ms":[["paluan"],["tamparan"],["pukul"]],"src":"wn"}
 {"en":"whack","pos":"verb","gloss":"hit hard","ms":[["pukul"],["membantai"]],"src":"wn"}
 {"en":"whacking","pos":"noun","gloss":"the act of inflicting corporal punishment with repeated blows","ms":[["hukuman"]],"src":"wn"}
@@ -677,7 +668,7 @@
 {"en":"wheat","pos":"noun","gloss":"grain","ms":[["gandum"],["terigu"]],"src":"enwikt"}
 {"en":"wheat berry","pos":"noun","gloss":"grains of common wheat","ms":[["gandum"]],"src":"wn"}
 {"en":"wheat flour","pos":"noun","gloss":"flour from wheat","ms":[["tepung gandum"]],"src":"enwikt"}
-{"en":"wheedle","pos":"verb","gloss":"influence or urge by gentle urging, caressing, or flattering","ms":[["pujuk"],["merayu"],["tipu"]],"src":"wn"}
+{"en":"wheedle","pos":"verb","gloss":"influence or urge by gentle urging, caressing, or flattering","ms":[["merayu"],["tipu"]],"src":"wn"}
 {"en":"wheedling","pos":"noun","gloss":"the act of urging by means of teasing or flattery","ms":[["rayuan"]],"src":"wn"}
 {"en":"wheel","pos":"noun","gloss":"a circular device facilitating movement or transportation","ms":[["roda"],["lereng","Singapore"],["liring","Kedah"]],"src":"enwikt"}
 {"en":"wheel","pos":"verb","gloss":"move along on or as if on wheels or a wheeled vehicle","ms":[["menggolek"],["mengguling"],["beralun"]],"src":"wn"}
@@ -722,8 +713,8 @@
 {"en":"which","pos":"pron","gloss":"(interrogative) what one or ones","ms":[["yang mana"]],"src":"enwikt"}
 {"en":"whicker","pos":"noun","gloss":"the characteristic sounds made by a horse","ms":[["meringkik"],["ringkik"],["ringkikan"]],"src":"wn"}
 {"en":"whicker","pos":"verb","gloss":"make a characteristic sound, of a horse","ms":[["meringkik"]],"src":"wn"}
-{"en":"whiff","pos":"noun","gloss":"a short light gust of air","ms":[["hembusan"],["tiupan"]],"src":"wn"}
-{"en":"whiff","pos":"verb","gloss":"perceive by inhaling through the nose","ms":[["bercium"],["mencium"],["mengendus"],["menghidu"]],"src":"wn"}
+{"en":"whiff","pos":"noun","gloss":"a short light gust of air","ms":[["hembusan"]],"src":"wn"}
+{"en":"whiff","pos":"verb","gloss":"perceive by inhaling through the nose","ms":[["mencium"],["mengendus"],["menghidu"]],"src":"wn"}
 {"en":"whiff","pos":"verb","gloss":"smoke and exhale strongly","ms":[["menghembuskan"]],"src":"wn"}
 {"en":"while","pos":"conj","gloss":"during the same time that","ms":[["sambil"],["semasa"],["sementara"]],"src":"enwikt"}
 {"en":"while","pos":"noun","gloss":"a period of indeterminate length (usually short) marked by some action or condition","ms":[["kala"],["selama"],["jangka masa"]],"src":"wn"}
@@ -731,7 +722,6 @@
 {"en":"whim","pos":"noun","gloss":"an odd or fanciful or capricious idea","ms":[["tahu"]],"src":"wn"}
 {"en":"whimper","pos":"verb","gloss":"cry weakly or softly","ms":[["menangis"],["merengek"]],"src":"wn"}
 {"en":"whimsey","pos":"noun","gloss":"an odd or fanciful or capricious idea","ms":[["tahu"]],"src":"wn"}
-{"en":"whimsical","pos":"adj","gloss":"determined by chance or impulse or whim rather than by necessity or reason","ms":[["desakan"]],"src":"wn"}
 {"en":"whimsy","pos":"noun","gloss":"an odd or fanciful or capricious idea","ms":[["tahu"]],"src":"wn"}
 {"en":"whine","pos":"verb","gloss":"move with a whining sound","ms":[["merengek-rengek"],["merengek"]],"src":"wn"}
 {"en":"whine","pos":"verb","gloss":"talk in a tearful manner","ms":[["merengek-rengek"],["merengek"]],"src":"wn"}
@@ -749,7 +739,7 @@
 {"en":"whipping","pos":"noun","gloss":"a sound defeat","ms":[["kekalahan"]],"src":"wn"}
 {"en":"whipping boy","pos":"noun","gloss":"someone who is punished for the errors of others","ms":[["kambing hitam"]],"src":"wn"}
 {"en":"whirl","pos":"verb","gloss":"to make something whirl around","ms":[["baling-baling"],["pusing-pusing"]],"src":"enwikt"}
-{"en":"whirl","pos":"noun","gloss":"the shape of something rotating rapidly","ms":[["olakan"],["pusar"],["pusaran"],["lingkaran"]],"src":"wn"}
+{"en":"whirl","pos":"noun","gloss":"the shape of something rotating rapidly","ms":[["olakan"],["pusar"],["lingkaran"]],"src":"wn"}
 {"en":"whirl","pos":"noun","gloss":"a usually brief attempt","ms":[["sekilas"],["cubaan"],["sebentar"]],"src":"wn"}
 {"en":"whirl","pos":"noun","gloss":"the act of rotating rapidly","ms":[["putar"]],"src":"wn"}
 {"en":"whirligig","pos":"noun","gloss":"a conical child's plaything tapering to a steel point on which it can be made to spin","ms":[["gasing"]],"src":"wn"}
@@ -823,10 +813,10 @@
 {"en":"whiten","pos":"verb","gloss":"to become white or whiter; to bleach or blanch","ms":[["memutih"]],"src":"enwikt"}
 {"en":"whitener","pos":"noun","gloss":"an agent that makes things white or colorless","ms":[["peluntur"]],"src":"wn"}
 {"en":"whiteness","pos":"noun","gloss":"the quality or state of the achromatic color of greatest lightness (bearing the least resemblance to black)","ms":[["keputihan"],["kulit putih"],["pucat"],["putih"]],"src":"wn"}
-{"en":"whiteness","pos":"noun","gloss":"the state of being unsullied by sin or moral wrong","ms":[["ketulenan"],["kecerahan"]],"src":"wn"}
+{"en":"whiteness","pos":"noun","gloss":"the state of being unsullied by sin or moral wrong","ms":[["kecerahan"]],"src":"wn"}
 {"en":"whitethorn","pos":"noun","gloss":"thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red …","ms":[["Mei"]],"src":"wn"}
 {"en":"whitewash","pos":"verb","gloss":"cover up a misdemeanor, fault, or error","ms":[["mengapuri"]],"src":"wn"}
-{"en":"whitish","pos":"adj","gloss":"resembling milk in color not clear","ms":[["keputih-putihan"],["keruh"]],"src":"wn"}
+{"en":"whitish","pos":"adj","gloss":"resembling milk in color not clear","ms":[["keputih-putihan"]],"src":"wn"}
 {"en":"whittle","pos":"verb","gloss":"cut small bits or pare shavings from","ms":[["meraut"]],"src":"wn"}
 {"en":"whiz","pos":"noun","gloss":"someone who is dazzlingly skilled in any field","ms":[["pintar"],["pakar"],["bintang"],["jaguh"]],"src":"wn"}
 {"en":"whizz","pos":"noun","gloss":"someone who is dazzlingly skilled in any field","ms":[["pintar"],["pakar"],["bintang"],["jaguh"]],"src":"wn"}
@@ -838,7 +828,7 @@
 {"en":"whoa","pos":"intj","gloss":"expression of surprise","ms":[["hoi"]],"src":"enwikt"}
 {"en":"whodunit","pos":"noun","gloss":"a story about a crime (usually murder) presented as a novel or play or movie","ms":[["misteri"]],"src":"wn"}
 {"en":"whole","pos":"adj","gloss":"entire","ms":[["seluruh"]],"src":"enwikt"}
-{"en":"whole","pos":"adv","gloss":"to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')","ms":[["keseluruhan"],["bulat-bulat"],["kesemuanya"],["sama sekali"],["sehabis"]],"src":"wn"}
+{"en":"whole","pos":"adv","gloss":"to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')","ms":[["bulat-bulat"],["kesemuanya"],["sama sekali"],["sehabis"]],"src":"wn"}
 {"en":"whole","pos":"noun","gloss":"all of something including all its component elements or parts","ms":[["semuanya"],["keseluruhan"]],"src":"wn"}
 {"en":"whole","pos":"noun","gloss":"an assemblage of parts that is regarded as a single entity","ms":[["semuanya"]],"src":"wn"}
 {"en":"whole meal flour","pos":"noun","gloss":"flour made by grinding the entire wheat berry including the bran","ms":[["tepung gandum"]],"src":"wn"}
@@ -849,9 +839,8 @@
 {"en":"wholeheartedly","pos":"adv","gloss":"in a wholehearted manner","ms":[["khusyuk"]],"src":"enwikt"}
 {"en":"wholeness","pos":"noun","gloss":"an undivided or unbroken completeness or totality with nothing wanting","ms":[["kesatuan"],["keutuhan"],["perpaduan"]],"src":"wn"}
 {"en":"wholesale","pos":"adj","gloss":"ignoring distinctions","ms":[["borongan"]],"src":"wn"}
-{"en":"wholesale","pos":"noun","gloss":"the selling of goods to merchants","ms":[["borong"],["pasar borong"]],"src":"wn"}
 {"en":"wholesaler","pos":"noun","gloss":"person or company that sells goods wholesale to retailers","ms":[["pemborong"]],"src":"enwikt"}
-{"en":"wholly","pos":"adv","gloss":"to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')","ms":[["keseluruhan"],["bulat-bulat"],["kesemuanya"],["sama sekali"],["sehabis"]],"src":"wn"}
+{"en":"wholly","pos":"adv","gloss":"to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')","ms":[["bulat-bulat"],["kesemuanya"],["sama sekali"],["sehabis"]],"src":"wn"}
 {"en":"whoop","pos":"verb","gloss":"cough spasmodically","ms":[["batuk"]],"src":"wn"}
 {"en":"whoop","pos":"noun","gloss":"a loud hooting cry of exultation or excitement","ms":[["sorak"]],"src":"wn"}
 {"en":"whoop it up","pos":"verb","gloss":"celebrate noisily, often indulging in drinking","ms":[["berpesta pora"],["bertemasya"]],"src":"wn"}
@@ -866,7 +855,7 @@
 {"en":"whoreson","pos":"noun","gloss":"the illegitimate offspring of unmarried parents","ms":[["anak gampang"],["anak luar nikah"],["haram jadah"],["haram"],["anak haram"]],"src":"wn"}
 {"en":"whoreson","pos":"noun","gloss":"insulting terms of address for people who are stupid or irritating or ridiculous","ms":[["gampang"],["celaka"],["anak luar nikah"],["haram jadah"],["anak haram"]],"src":"wn"}
 {"en":"whorl","pos":"noun","gloss":"a round shape formed by a series of concentric circles (as formed by leaves or flower petals)","ms":[["belitan"],["belit"],["kerinting"],["pusar"],["gelungan"]],"src":"wn"}
-{"en":"whorl","pos":"noun","gloss":"a strand or cluster of hair","ms":[["kerinting"],["tocang"],["keriting"]],"src":"wn"}
+{"en":"whorl","pos":"noun","gloss":"a strand or cluster of hair","ms":[["kerinting"],["keriting"]],"src":"wn"}
 {"en":"whorl","pos":"noun","gloss":"a structure consisting of something wound in a continuous series of loops","ms":[["lingkaran"],["pusaran"],["gelung"]],"src":"wn"}
 {"en":"whorled","pos":"adj","gloss":"in the shape of a coil","ms":[["berlingkar"]],"src":"wn"}
 {"en":"whose","pos":"det","gloss":"of whom (interrogative)","ms":[["milik siapa"],["kepunyaan siapa"]],"src":"enwikt"}
@@ -893,7 +882,7 @@
 {"en":"widely","pos":"adv","gloss":"to or over a great extent or range","ms":[["luas"],["banyak"]],"src":"wn"}
 {"en":"widely distributed","pos":"adj","gloss":"growing or occurring in many parts of the world","ms":[["kosmopolitan"],["internasional"]],"src":"wn"}
 {"en":"widen","pos":"verb","gloss":"become broader or wider or more extensive","ms":[["melebar"],["memperlebar"],["melebarkan"],["meruak"],["memperluas"],["meluaskan"]],"src":"wn"}
-{"en":"widen","pos":"verb","gloss":"extend in scope or range or area","ms":[["memperlebar"],["melebarkan"],["memperluas"],["memperpanjang"],["memperbesar"]],"src":"wn"}
+{"en":"widen","pos":"verb","gloss":"extend in scope or range or area","ms":[["memperlebar"],["melebarkan"],["memperluas"],["memperpanjang"]],"src":"wn"}
 {"en":"wideness","pos":"noun","gloss":"unusual largeness in size or extent or number","ms":[["kebesaran"],["keluasan"]],"src":"wn"}
 {"en":"widening","pos":"noun","gloss":"an increase in width","ms":[["pelebaran"],["pembebasan"]],"src":"wn"}
 {"en":"widening","pos":"noun","gloss":"the act of making something wider","ms":[["pembebasan"]],"src":"wn"}
@@ -929,7 +918,6 @@
 {"en":"wild horse","pos":"noun","gloss":"undomesticated or feral domestic horse","ms":[["kuda liar"]],"src":"wn"}
 {"en":"wild ox","pos":"noun","gloss":"any of various wild bovines especially of the genera Bos or closely related Bibos","ms":[["lembu"]],"src":"wn"}
 {"en":"wild turkey","pos":"noun","gloss":"Meleagris gallopavo","ms":[["Ayam Piru"],["Ayam Belanda"]],"src":"enwikt"}
-{"en":"wild water lemon","pos":"noun","gloss":"tropical American passion flower with finely dissected bracts","ms":[["letup-letup"]],"src":"wn"}
 {"en":"wild wilkworm","pos":"noun","gloss":"larva of a saturniid moth","ms":[["ulat sutera"]],"src":"wn"}
 {"en":"wildcat","pos":"noun","gloss":"a cruelly rapacious person","ms":[["bengis"],["buas"],["kejam"],["ganas"]],"src":"wn"}
 {"en":"wildcat strike","pos":"noun","gloss":"labour strike not authorized by the leaders of a trade union","ms":[["mogok liar"]],"src":"enwikt"}
@@ -939,7 +927,7 @@
 {"en":"wildness","pos":"noun","gloss":"the property of being wild or turbulent","ms":[["kencang"],["kemarakan"],["keterlaluan"],["kuat"],["keradangan"]],"src":"wn"}
 {"en":"wildness","pos":"noun","gloss":"an intractably barbarous or uncultivated state of nature","ms":[["keliaran"]],"src":"wn"}
 {"en":"wilful","pos":"adj","gloss":"habitually disposed to disobedience and opposition","ms":[["degil"]],"src":"wn"}
-{"en":"wiliness","pos":"noun","gloss":"shrewdness as demonstrated by being skilled in deception","ms":[["kelicikan"],["licik"],["dalih"],["kecerdikan"],["penipuan"]],"src":"wn"}
+{"en":"wiliness","pos":"noun","gloss":"shrewdness as demonstrated by being skilled in deception","ms":[["kelicikan"],["licik"],["dalih"],["penipuan"]],"src":"wn"}
 {"en":"Wilkes Land","pos":"noun","gloss":"a coastal region of Antarctica on the Indian Ocean to the south of Australia","ms":[["Wilkes Land"]],"src":"wn"}
 {"en":"will","pos":"verb","gloss":"indicating future action","ms":[["akan"]],"src":"enwikt"}
 {"en":"will","pos":"noun","gloss":"the capability of conscious choice and decision and intention","ms":[["kehendak"],["hajat"]],"src":"wn"}
@@ -972,14 +960,13 @@
 {"en":"wilting","pos":"noun","gloss":"causing to become limp or drooping","ms":[["layu"]],"src":"wn"}
 {"en":"wily","pos":"adj","gloss":"marked by skill in deception","ms":[["munafik"],["licik"],["cerdik"]],"src":"wn"}
 {"en":"Wimbledon","pos":"noun","gloss":"a suburb of London and the headquarters of the club where annual international tennis championships are …","ms":[["Wimbledon"]],"src":"wn"}
-{"en":"wimp","pos":"noun","gloss":"a person who lacks confidence, is irresolute and wishy-washy","ms":[["bacul"],["pengecut"],["penakut"]],"src":"wn"}
+{"en":"wimp","pos":"noun","gloss":"a person who lacks confidence, is irresolute and wishy-washy","ms":[["pengecut"],["penakut"]],"src":"wn"}
 {"en":"win","pos":"verb","gloss":"transitive: achieve victory in","ms":[["menangi"]],"src":"enwikt"}
 {"en":"win","pos":"verb","gloss":"intransitive: achieve by winning","ms":[["menang"]],"src":"enwikt"}
 {"en":"win","pos":"noun","gloss":"a victory (as in a race or other competition)","ms":[["kemenangan"]],"src":"wn"}
 {"en":"win","pos":"noun","gloss":"something won (especially money)","ms":[["keuntungan"]],"src":"wn"}
 {"en":"win over","pos":"verb","gloss":"make (someone) agree, understand, or realize the truth or validity of something","ms":[["yakin"],["meyakinkan"]],"src":"wn"}
 {"en":"wince","pos":"verb","gloss":"draw back, as with fear or pain","ms":[["merangkak-rangkak"],["menyentak"],["tersentak"]],"src":"wn"}
-{"en":"winch","pos":"noun","gloss":"lifting device consisting of a horizontal cylinder turned by a crank on which a cable or rope winds","ms":[["takal"]],"src":"wn"}
 {"en":"Winchester","pos":"noun","gloss":"a city in southern England","ms":[["Winchester"]],"src":"wn"}
 {"en":"wind","pos":"noun","gloss":"movement of air","ms":[["angin"],["bad"],["bayu"],["pawana"],["rih"]],"src":"enwikt"}
 {"en":"wind","pos":"verb","gloss":"to move or cause to move in a sinuous, spiral, or circular course","ms":[["berbelok-belok"],["berkelok-kelok"],["berliku-liku"]],"src":"wn"}
@@ -999,7 +986,6 @@
 {"en":"winding","pos":"adj","gloss":"marked by repeated turns and bends","ms":[["berpilin-pilin"],["berbelok-belok"],["berliku-liku"]],"src":"wn"}
 {"en":"winding","pos":"adj","gloss":"of a path e.g.","ms":[["berkelok-kelok"]],"src":"wn"}
 {"en":"winding","pos":"noun","gloss":"the act of winding or twisting","ms":[["putaran"]],"src":"wn"}
-{"en":"windlass","pos":"noun","gloss":"lifting device consisting of a horizontal cylinder turned by a crank on which a cable or rope winds","ms":[["takal"]],"src":"wn"}
 {"en":"windmill","pos":"noun","gloss":"machine","ms":[["kincir angin"]],"src":"enwikt"}
 {"en":"window","pos":"noun","gloss":"opening for light and air","ms":[["tingkap"],["jendela"]],"src":"enwikt"}
 {"en":"window","pos":"noun","gloss":"area on a computer screen","ms":[["tetingkap"]],"src":"enwikt"}
@@ -1041,7 +1027,7 @@
 {"en":"winnow","pos":"verb","gloss":"to separate the heavier and lighter with a current of air","ms":[["tampi"]],"src":"enwikt"}
 {"en":"winnow out","pos":"verb","gloss":"dismiss from consideration or a contest","ms":[["mengetepikan"]],"src":"wn"}
 {"en":"winnowing basket","pos":"noun","gloss":"basket used to winnow","ms":[["tampi"]],"src":"enwikt"}
-{"en":"wino","pos":"noun","gloss":"a chronic drinker","ms":[["peminum"],["pemabuk"],["kaki botol"]],"src":"wn"}
+{"en":"wino","pos":"noun","gloss":"a chronic drinker","ms":[["pemabuk"],["kaki botol"]],"src":"wn"}
 {"en":"winsome","pos":"adj","gloss":"charming in a childlike or naive way","ms":[["menarik hati"],["memikat"],["menarik"]],"src":"wn"}
 {"en":"Winston-Salem","pos":"noun","gloss":"a city of north central North Carolina","ms":[["Winston-Salem"]],"src":"wn"}
 {"en":"winter","pos":"noun","gloss":"fourth season, marked by short days and the lowest temperatures","ms":[["musim dingin"],["musim salji"],["musim sejuk"]],"src":"enwikt"}
@@ -1075,7 +1061,7 @@
 {"en":"wise","pos":"noun","gloss":"a way of doing or being","ms":[["metode"],["kaedah"]],"src":"wn"}
 {"en":"wise man","pos":"noun","gloss":"a wise and trusted guide and advisor","ms":[["mentor"],["penasihat"]],"src":"wn"}
 {"en":"wisecrack","pos":"noun","gloss":"witty remark","ms":[["lucu"],["kelakar"],["seloroh"],["usikan"]],"src":"wn"}
-{"en":"wiseness","pos":"noun","gloss":"the quality of being prudent and sensible","ms":[["kewajaran"],["kebijaksanaan"]],"src":"wn"}
+{"en":"wiseness","pos":"noun","gloss":"the quality of being prudent and sensible","ms":[["kebijaksanaan"]],"src":"wn"}
 {"en":"wiseness","pos":"noun","gloss":"the trait of utilizing knowledge and experience with common sense and insight","ms":[["kebijaksanaan"]],"src":"wn"}
 {"en":"wish","pos":"verb","gloss":"hope for","ms":[["harap"],["berkehendak"],["ingin"],["berhasrat"],["menginginkan"],["mahu"]],"src":"wn"}
 {"en":"wish","pos":"verb","gloss":"prefer or wish to do something","ms":[["bagai"],["bagaikan"],["laksana"]],"src":"wn"}
@@ -1084,7 +1070,6 @@
 {"en":"wish","pos":"noun","gloss":"an expression of some desire or inclination","ms":[["hajat"],["hasrat"]],"src":"wn"}
 {"en":"wish","pos":"noun","gloss":"(usually plural) a polite expression of desire for someone's welfare","ms":[["salam"],["penghargaan"]],"src":"wn"}
 {"en":"wish well","pos":"verb","gloss":"feel or express a desire or hope concerning the future or fortune of","ms":[["berkehendak"],["menginginkan"]],"src":"wn"}
-{"en":"wish-wash","pos":"noun","gloss":"nonsensical talk or writing","ms":[["karut"]],"src":"wn"}
 {"en":"wishful","pos":"adj","gloss":"having or expressing desire for something","ms":[["ingin"]],"src":"wn"}
 {"en":"wishing","pos":"noun","gloss":"a specific feeling of desire","ms":[["kemahuan"],["hajat"],["hasrat"],["kehendak"],["keinginan"],["harap"]],"src":"wn"}
 {"en":"wisp","pos":"noun","gloss":"a small tuft or lock","ms":[["fius"]],"src":"wn"}
@@ -1092,7 +1077,7 @@
 {"en":"wistful","pos":"adj","gloss":"showing pensive sadness","ms":[["hiba"]],"src":"wn"}
 {"en":"to wit","pos":"adv","gloss":"as follows","ms":[["iaitu"],["yakni"]],"src":"wn"}
 {"en":"wit","pos":"noun","gloss":"a message whose ingenuity or verbal skill or incongruity has the power to evoke laughter","ms":[["humor"],["kejenakaan"],["kelucuan"],["kebijakan"],["akal"],["jenaka"]],"src":"wn"}
-{"en":"wit","pos":"noun","gloss":"mental ability","ms":[["kebijakan"],["otak"],["kepintaran"],["akal"],["kecerdikan"]],"src":"wn"}
+{"en":"wit","pos":"noun","gloss":"mental ability","ms":[["kebijakan"],["otak"],["kepintaran"],["akal"]],"src":"wn"}
 {"en":"witch","pos":"noun","gloss":"person who uses magic","ms":[["ahli sihir"],["penyihir"],["sahir"]],"src":"enwikt"}
 {"en":"witch","pos":"verb","gloss":"cast a spell over someone or something","ms":[["menyihir"],["menarik hati"],["mengancam"]],"src":"wn"}
 {"en":"witch doctor","pos":"noun","gloss":"person believed to ward off witchcraft and heal through magic","ms":[["bomoh"],["dukun"],["pawang"]],"src":"enwikt"}
@@ -1114,7 +1099,6 @@
 {"en":"withdraw","pos":"verb","gloss":"to take away or take back (something previously given or permitted)","ms":[["tarik balik"]],"src":"enwikt"}
 {"en":"withdrawal","pos":"noun","gloss":"a retraction of a previously held position","ms":[["pengunduran"]],"src":"wn"}
 {"en":"withdrawal","pos":"noun","gloss":"the act of withdrawing","ms":[["penarikan"],["pengunduran"]],"src":"wn"}
-{"en":"withdrawn","pos":"adj","gloss":"withdrawn from society","ms":[["penyingkiran"]],"src":"wn"}
 {"en":"wither","pos":"verb","gloss":"wither, as with a loss of moisture","ms":[["mengkeret"],["layu"],["mengecut"]],"src":"wn"}
 {"en":"wither","pos":"verb","gloss":"lose freshness, vigor, or vitality","ms":[["pudar"],["layu"]],"src":"wn"}
 {"en":"withered","pos":"adj","gloss":"lean and wrinkled by shrinkage as from age or illness","ms":[["berkerepot"],["kecut"]],"src":"wn"}
@@ -1125,8 +1109,8 @@
 {"en":"within","pos":"prep","gloss":"in the scope or range of","ms":[["dalam"]],"src":"enwikt"}
 {"en":"within","pos":"prep","gloss":"before the specified duration ends","ms":[["dalam"]],"src":"enwikt"}
 {"en":"without","pos":"prep","gloss":"not having","ms":[["tanpa"],["tidak ada"],["tidak ber-","followed by noun"],["sonder"]],"src":"enwikt"}
-{"en":"withstand","pos":"verb","gloss":"resist or confront with resistance","ms":[["bertahan"],["menantang"],["menentang"],["melawan"]],"src":"wn"}
-{"en":"withstand","pos":"verb","gloss":"stand up or offer resistance to somebody or something","ms":[["bertahan"],["tahan"]],"src":"wn"}
+{"en":"withstand","pos":"verb","gloss":"resist or confront with resistance","ms":[["menantang"],["menentang"],["melawan"]],"src":"wn"}
+{"en":"withstand","pos":"verb","gloss":"stand up or offer resistance to somebody or something","ms":[["tahan"]],"src":"wn"}
 {"en":"withstander","pos":"noun","gloss":"a fighter who holds out against attack","ms":[["penjaga"]],"src":"wn"}
 {"en":"witness","pos":"noun","gloss":"someone called to give evidence in a court","ms":[["saksi"]],"src":"enwikt"}
 {"en":"witness","pos":"verb","gloss":"be a witness to","ms":[["menyaksikan"]],"src":"wn"}
@@ -1144,7 +1128,6 @@
 {"en":"wizened","pos":"adj","gloss":"lean and wrinkled by shrinkage as from age or illness","ms":[["berkerepot"],["kecut"]],"src":"wn"}
 {"en":"WMO","pos":"noun","gloss":"the United Nations agency concerned with the international collection of meteorological data","ms":[["Pertubuhan Meteorologi Sedunia"]],"src":"wn"}
 {"en":"wobble","pos":"verb","gloss":"move unsteadily","ms":[["terhuyung-hayang"],["bergoyang"]],"src":"wn"}
-{"en":"wobble","pos":"noun","gloss":"an unsteady rocking motion","ms":[["gegaran"]],"src":"wn"}
 {"en":"wobbly","pos":"adj","gloss":"inclined to shake as from weakness or defect","ms":[["bergoyang"],["goyang"],["goyah"],["lemah"]],"src":"wn"}
 {"en":"woe","pos":"intj","gloss":"exclamation of grief","ms":[["alahai"],["aduh"],["aduhai"]],"src":"enwikt"}
 {"en":"woe","pos":"noun","gloss":"misery resulting from affliction","ms":[["kesakitan"],["penderitaan"],["kesedihan"]],"src":"wn"}
@@ -1165,10 +1148,8 @@
 {"en":"woman of the street","pos":"noun","gloss":"a woman who engages in sexual intercourse for money","ms":[["pelacur"]],"src":"wn"}
 {"en":"womanhood","pos":"noun","gloss":"the state of being an adult woman","ms":[["kewanitaan"]],"src":"wn"}
 {"en":"womanhood","pos":"noun","gloss":"the status of a woman","ms":[["kewanitaan"]],"src":"wn"}
-{"en":"womanise","pos":"verb","gloss":"have amorous affairs","ms":[["kaki perempuan"]],"src":"wn"}
-{"en":"womanize","pos":"verb","gloss":"have amorous affairs","ms":[["kaki perempuan"]],"src":"wn"}
 {"en":"womankind","pos":"noun","gloss":"women as distinguished from men","ms":[["kaum wanita"]],"src":"wn"}
-{"en":"womanly","pos":"adj","gloss":"befitting or characteristic of a woman especially a mature woman","ms":[["keperempuanan"],["feminin"],["kewanitaan"]],"src":"wn"}
+{"en":"womanly","pos":"adj","gloss":"befitting or characteristic of a woman especially a mature woman","ms":[["feminin"],["kewanitaan"]],"src":"wn"}
 {"en":"womb","pos":"noun","gloss":"uterus","ms":[["rahim"],["peranakan"],["kandung"],["kandungan"],["uterus"]],"src":"enwikt"}
 {"en":"womb-to-tomb","pos":"adj","gloss":"continuing through life","ms":[["seumur hidup"]],"src":"wn"}
 {"en":"wombat","pos":"noun","gloss":"marsupial","ms":[["wombat"]],"src":"enwikt"}
@@ -1190,7 +1171,6 @@
 {"en":"wont","pos":"noun","gloss":"an established custom","ms":[["tabiat"],["kebiasaan"]],"src":"wn"}
 {"en":"wonted","pos":"adj","gloss":"commonly used or practiced","ms":[["kelaziman"],["kebiasaan"],["selalu"],["lazim"]],"src":"wn"}
 {"en":"wonton","pos":"noun","gloss":"a Chinese dumpling filled with spiced minced pork","ms":[["pangsit"]],"src":"wn"}
-{"en":"woo","pos":"verb","gloss":"make amorous advances towards","ms":[["bermanja-manja"]],"src":"wn"}
 {"en":"wood","pos":"noun","gloss":"substance","ms":[["kayu"]],"src":"enwikt"}
 {"en":"wood","pos":"noun","gloss":"wood from a particular species","ms":[["kayu"]],"src":"enwikt"}
 {"en":"wood alcohol","pos":"noun","gloss":"a light volatile flammable poisonous liquid alcohol","ms":[["metanol"]],"src":"wn"}
@@ -1202,10 +1182,10 @@
 {"en":"wood spirit","pos":"noun","gloss":"a light volatile flammable poisonous liquid alcohol","ms":[["metanol"]],"src":"wn"}
 {"en":"wood sugar","pos":"noun","gloss":"a sugar extracted from wood or straw","ms":[["xilosa"]],"src":"wn"}
 {"en":"wooden","pos":"adj","gloss":"made or consisting of (entirely or in part) or employing wood","ms":[["kayu"]],"src":"wn"}
-{"en":"woodland","pos":"noun","gloss":"land that is covered with trees and shrubs","ms":[["belantara"],["rimba"],["hutan"]],"src":"wn"}
-{"en":"woodlet","pos":"noun","gloss":"garden consisting of a small cultivated wood without undergrowth","ms":[["dusun"],["berkebun"],["belukar"],["kebun"]],"src":"wn"}
+{"en":"woodland","pos":"noun","gloss":"land that is covered with trees and shrubs","ms":[["rimba"],["hutan"]],"src":"wn"}
+{"en":"woodlet","pos":"noun","gloss":"garden consisting of a small cultivated wood without undergrowth","ms":[["dusun"],["belukar"],["kebun"]],"src":"wn"}
 {"en":"woodpecker","pos":"noun","gloss":"bird in Picidae","ms":[["belatuk"],["pelatuk"]],"src":"enwikt"}
-{"en":"woods","pos":"noun","gloss":"the trees and other plants in a large densely wooded area","ms":[["belantara"],["rimba"],["hutan"],["kayu"]],"src":"wn"}
+{"en":"woods","pos":"noun","gloss":"the trees and other plants in a large densely wooded area","ms":[["rimba"],["hutan"],["kayu"]],"src":"wn"}
 {"en":"woodwork","pos":"noun","gloss":"work made of wood","ms":[["kerja kayu"]],"src":"wn"}
 {"en":"woodwork","pos":"noun","gloss":"the craft of a carpenter: making things out of wood","ms":[["tukang kayu"]],"src":"wn"}
 {"en":"woodworking","pos":"noun","gloss":"the craft of a carpenter: making things out of wood","ms":[["tukang kayu"]],"src":"wn"}
@@ -1219,7 +1199,6 @@
 {"en":"wool fat","pos":"noun","gloss":"a yellow viscous animal oil extracted from wool","ms":[["lanolin"]],"src":"wn"}
 {"en":"wool grease","pos":"noun","gloss":"a yellow viscous animal oil extracted from wool","ms":[["lanolin"]],"src":"wn"}
 {"en":"woolgather","pos":"verb","gloss":"have a daydream","ms":[["bermimpi"],["melamun"]],"src":"wn"}
-{"en":"woolgathering","pos":"adj","gloss":"dreamy in mood or nature","ms":[["jemu"]],"src":"wn"}
 {"en":"woozy","pos":"adj","gloss":"having or causing a whirling sensation","ms":[["pening"],["pitam"]],"src":"wn"}
 {"en":"Worcester","pos":"noun","gloss":"an industrial and university city in central Massachusetts to the west of Boston","ms":[["Worcester"]],"src":"wn"}
 {"en":"Worcester","pos":"noun","gloss":"a cathedral city in west central England on the River Severn","ms":[["Worcester"]],"src":"wn"}
@@ -1258,9 +1237,9 @@
 {"en":"work over","pos":"verb","gloss":"give a beating to","ms":[["menyesah"]],"src":"wn"}
 {"en":"work party","pos":"noun","gloss":"An organized group of workmen.","ms":[["kumpulan kerja"]],"src":"enwikt"}
 {"en":"work shift","pos":"noun","gloss":"the time period during which you are at work","ms":[["syif"]],"src":"wn"}
-{"en":"work stoppage","pos":"noun","gloss":"a group's refusal to work in protest against low pay or bad work conditions","ms":[["pemogokan"],["mogok"],["pemberhentian"]],"src":"wn"}
+{"en":"work stoppage","pos":"noun","gloss":"a group's refusal to work in protest against low pay or bad work conditions","ms":[["pemogokan"],["mogok"]],"src":"wn"}
 {"en":"work time","pos":"noun","gloss":"a time period when you are required to work","ms":[["jam kerja"]],"src":"wn"}
-{"en":"work-shy","pos":"adj","gloss":"disinclined to work or exertion","ms":[["berat tulang"],["culas"],["malas"],["lengah"]],"src":"wn"}
+{"en":"work-shy","pos":"adj","gloss":"disinclined to work or exertion","ms":[["berat tulang"],["malas"],["lengah"]],"src":"wn"}
 {"en":"workaday","pos":"adj","gloss":"found in the ordinary course of events","ms":[["rutin"]],"src":"wn"}
 {"en":"workbench","pos":"noun","gloss":"a strong worktable for a carpenter or mechanic","ms":[["bangku"]],"src":"wn"}
 {"en":"workbook","pos":"noun","gloss":"a student's book or booklet containing problems with spaces for solving them","ms":[["buku panduan"]],"src":"wn"}
@@ -1280,8 +1259,8 @@
 {"en":"working group","pos":"noun","gloss":"any more or less formal team working for joint purpose","ms":[["kumpulan kerja"]],"src":"enwikt"}
 {"en":"working time","pos":"noun","gloss":"law: time spent at occupational labor","ms":[["waktu kerja"]],"src":"enwikt"}
 {"en":"workings","pos":"noun","gloss":"a mine or quarry that is being or has been worked","ms":[["kuari"],["lombong"]],"src":"wn"}
-{"en":"workmanship","pos":"noun","gloss":"skill in an occupation or trade","ms":[["ketukangan"],["keahlian"],["pertukangan"],["kerajinan"]],"src":"wn"}
-{"en":"workout","pos":"noun","gloss":"the activity of exerting your muscles in various ways to keep fit","ms":[["latih"],["senaman"],["latihan"],["riadah"]],"src":"wn"}
+{"en":"workmanship","pos":"noun","gloss":"skill in an occupation or trade","ms":[["ketukangan"],["keahlian"],["pertukangan"]],"src":"wn"}
+{"en":"workout","pos":"noun","gloss":"the activity of exerting your muscles in various ways to keep fit","ms":[["latih"],["senaman"],["latihan"]],"src":"wn"}
 {"en":"workplace","pos":"noun","gloss":"place where someone works","ms":[["tempat kerja"]],"src":"enwikt"}
 {"en":"works","pos":"noun","gloss":"buildings for carrying on industrial labor","ms":[["loji"],["kilang"]],"src":"wn"}
 {"en":"worksheet","pos":"noun","gloss":"sheet on which problems are worked out","ms":[["lembaran kerja"]],"src":"enwikt"}
@@ -1335,7 +1314,7 @@
 {"en":"worry","pos":"noun","gloss":"something or someone that causes anxiety","ms":[["kekhuatiran"],["kebimbangan"],["kerisauan"],["kecemasan"]],"src":"wn"}
 {"en":"worry","pos":"noun","gloss":"a strong feeling of anxiety","ms":[["kerunsingan"]],"src":"wn"}
 {"en":"worrying","pos":"adj","gloss":"causing distress or worry or anxiety","ms":[["membimbangkan"],["merisaukan"]],"src":"wn"}
-{"en":"worsen","pos":"verb","gloss":"grow worse","ms":[["menjadi-jadi"],["merosot"],["menurun"],["mundur"]],"src":"wn"}
+{"en":"worsen","pos":"verb","gloss":"grow worse","ms":[["menjadi-jadi"],["menurun"],["mundur"]],"src":"wn"}
 {"en":"worsen","pos":"verb","gloss":"make worse","ms":[["mempertajam"],["menjadi-jadi"],["memperhebat"],["menghebatkan"]],"src":"wn"}
 {"en":"worsening","pos":"noun","gloss":"process of changing to an inferior state","ms":[["pencemaran"]],"src":"wn"}
 {"en":"worship","pos":"noun","gloss":"devotion accorded to a deity or to a sacred object","ms":[["sembah"]],"src":"enwikt"}
@@ -1349,7 +1328,7 @@
 {"en":"worth","pos":"noun","gloss":"an indefinite quantity of something having a specified value","ms":[["berkebolehan"],["bermutu"]],"src":"wn"}
 {"en":"worthful","pos":"adj","gloss":"having worth or merit or value","ms":[["berharga"]],"src":"wn"}
 {"en":"worthiness","pos":"noun","gloss":"worthiness","ms":[["kebolehpercayaan"]],"src":"enwikt"}
-{"en":"worthless","pos":"adj","gloss":"morally reprehensible","ms":[["keji"],["jelik"]],"src":"wn"}
+{"en":"worthless","pos":"adj","gloss":"morally reprehensible","ms":[["keji"]],"src":"wn"}
 {"en":"worthy","pos":"adj","gloss":"having worth or merit or value","ms":[["patut"]],"src":"wn"}
 {"en":"worthy","pos":"adj","gloss":"worthy of being chosen especially as a spouse","ms":[["cocok"]],"src":"wn"}
 {"en":"worthy","pos":"noun","gloss":"an important, honorable person (word is often used humorously)","ms":[["orang besar"]],"src":"wn"}
@@ -1368,7 +1347,6 @@
 {"en":"wrangling","pos":"noun","gloss":"an instance of intense argument (as in bargaining)","ms":[["tawar-menawar"]],"src":"wn"}
 {"en":"wrap","pos":"verb","gloss":"to enclose completely in fabric, paper, etc","ms":[["balut"],["bungkus"]],"src":"enwikt"}
 {"en":"wrap","pos":"noun","gloss":"paper or sheeting wrapped around something","ms":[["bungkus"]],"src":"enwikt"}
-{"en":"wrap up","pos":"verb","gloss":"arrange or fold as a cover or protection","ms":[["bersarung"]],"src":"wn"}
 {"en":"wrap up","pos":"verb","gloss":"finish a task completely","ms":[["selesai"]],"src":"wn"}
 {"en":"wrapped","pos":"adj","gloss":"covered with or as if with clothes or a wrap or cloak","ms":[["berpakaian"]],"src":"wn"}
 {"en":"wrapped","pos":"adj","gloss":"giving or marked by complete attention to","ms":[["khusyuk"],["asyik"]],"src":"wn"}
@@ -1376,12 +1354,10 @@
 {"en":"wrapping","pos":"noun","gloss":"the covering (usually paper or cellophane) in which something is wrapped","ms":[["balutan"],["pembalut"],["pembungkus"],["sarung"]],"src":"wn"}
 {"en":"wrapping paper","pos":"noun","gloss":"paper used for wrapping parcels or presents","ms":[["kertas pembungkus"]],"src":"enwikt"}
 {"en":"wrath","pos":"noun","gloss":"great anger; an instance of this","ms":[["kemarahan"],["kemurkaan"]],"src":"enwikt"}
-{"en":"wrawl","pos":"verb","gloss":"cry loudly, as of animals","ms":[["meraung"]],"src":"wn"}
-{"en":"wreak","pos":"verb","gloss":"cause to happen or to occur as a consequence","ms":[["mendatangkan"]],"src":"wn"}
 {"en":"wreathe","pos":"verb","gloss":"move with slow, sinuous movements","ms":[["melingkari"]],"src":"wn"}
 {"en":"wreck","pos":"verb","gloss":"smash or break forcefully","ms":[["meranapkan"]],"src":"wn"}
-{"en":"wreck","pos":"noun","gloss":"something or someone that has suffered ruin or dilapidation","ms":[["karam"],["bangkai"],["runtuhan"]],"src":"wn"}
-{"en":"wreck","pos":"noun","gloss":"an accident that destroys a ship at sea","ms":[["tenggelam"],["karam"]],"src":"wn"}
+{"en":"wreck","pos":"noun","gloss":"something or someone that has suffered ruin or dilapidation","ms":[["bangkai"],["runtuhan"]],"src":"wn"}
+{"en":"wreck","pos":"noun","gloss":"an accident that destroys a ship at sea","ms":[["tenggelam"]],"src":"wn"}
 {"en":"wreck","pos":"noun","gloss":"a serious accident (usually involving one or more vehicles)","ms":[["nahas"]],"src":"wn"}
 {"en":"wreck","pos":"noun","gloss":"a ship that has been destroyed at sea","ms":[["ranap"]],"src":"wn"}
 {"en":"wreckage","pos":"noun","gloss":"the remaining parts of something that has been wrecked","ms":[["bangkai"]],"src":"wn"}
@@ -1396,9 +1372,9 @@
 {"en":"wrestling","pos":"verb","gloss":"sport","ms":[["gusti"]],"src":"enwikt"}
 {"en":"wrestling","pos":"noun","gloss":"the act of engaging in close hand-to-hand combat","ms":[["gelut"],["gusti"],["pencegahan"]],"src":"wn"}
 {"en":"wrestling","pos":"noun","gloss":"the sport of hand-to-hand struggle between unarmed contestants who try to throw each other down","ms":[["gusti"]],"src":"wn"}
-{"en":"wretched","pos":"adj","gloss":"very unhappy","ms":[["sugul"],["penderitaan"],["dukacita"]],"src":"wn"}
-{"en":"wretched","pos":"adj","gloss":"morally reprehensible","ms":[["keji"],["jelik"]],"src":"wn"}
-{"en":"wretchedness","pos":"noun","gloss":"a state of ill-being due to affliction or misfortune","ms":[["kemelaratan"],["kesengsaraan"]],"src":"wn"}
+{"en":"wretched","pos":"adj","gloss":"very unhappy","ms":[["sugul"],["penderitaan"]],"src":"wn"}
+{"en":"wretched","pos":"adj","gloss":"morally reprehensible","ms":[["keji"]],"src":"wn"}
+{"en":"wretchedness","pos":"noun","gloss":"a state of ill-being due to affliction or misfortune","ms":[["kemelaratan"]],"src":"wn"}
 {"en":"wretchedness","pos":"noun","gloss":"the character of being uncomfortable and unpleasant","ms":[["kemelaratan"]],"src":"wn"}
 {"en":"wrick","pos":"verb","gloss":"twist suddenly so as to sprain","ms":[["terseliuh"]],"src":"wn"}
 {"en":"wriggle","pos":"verb","gloss":"to move in a twisting or contorted motion, (especially when struggling)","ms":[["meliuk"],["geliang"],["keruit"],["gelut"]],"src":"wn"}
@@ -1412,9 +1388,9 @@
 {"en":"wrinkle","pos":"verb","gloss":"make wrinkles or creases on a smooth surface","ms":[["mengedutkan"],["berkerut"],["mengerutkan"],["mengerut"]],"src":"wn"}
 {"en":"wrinkle","pos":"verb","gloss":"make wrinkled or creased","ms":[["kedut"],["mengedutkan"],["berkedut"],["berkerut"]],"src":"wn"}
 {"en":"wrinkle","pos":"verb","gloss":"become wrinkled or crumpled or creased","ms":[["renyuk"],["kedut"]],"src":"wn"}
-{"en":"wrinkled","pos":"adj","gloss":"marked by wrinkles","ms":[["berkerut"],["kisut"],["lisut"],["berkedut"],["kecut"]],"src":"wn"}
-{"en":"wrinkled","pos":"adj","gloss":"(of linens or clothes) not ironed","ms":[["kisut"],["lisut"],["berkedut"],["kecut"]],"src":"wn"}
-{"en":"wrinkly","pos":"adj","gloss":"marked by wrinkles","ms":[["berkerut"],["berkedut"],["kecut"]],"src":"wn"}
+{"en":"wrinkled","pos":"adj","gloss":"marked by wrinkles","ms":[["berkerut"],["kisut"],["lisut"],["berkedut"]],"src":"wn"}
+{"en":"wrinkled","pos":"adj","gloss":"(of linens or clothes) not ironed","ms":[["kisut"],["lisut"],["berkedut"]],"src":"wn"}
+{"en":"wrinkly","pos":"adj","gloss":"marked by wrinkles","ms":[["berkerut"],["berkedut"]],"src":"wn"}
 {"en":"wrist","pos":"noun","gloss":"joint where the hand is attached to the arm","ms":[["pergelangan tangan"],["karpus"]],"src":"enwikt"}
 {"en":"wrist joint","pos":"noun","gloss":"a joint between the distal end of the radius and the proximal row of carpal bones","ms":[["pergelangan tangan"]],"src":"wn"}
 {"en":"wristwatch","pos":"noun","gloss":"watch worn on the wrist","ms":[["jam tangan"]],"src":"enwikt"}
@@ -1425,8 +1401,6 @@
 {"en":"write up","pos":"noun","gloss":"a short account of the news","ms":[["huraian"],["laporan"]],"src":"wn"}
 {"en":"writer","pos":"noun","gloss":"person who writes; an author","ms":[["penulis"],["pengarang"],["mualif"],["katib"]],"src":"enwikt"}
 {"en":"writhe","pos":"verb","gloss":"to move in a twisting or contorted motion, (especially when struggling)","ms":[["meliuk"],["geliang"],["keruit"],["gelut"]],"src":"wn"}
-{"en":"writhed","pos":"adj","gloss":"twisted (especially as in pain or struggle)","ms":[["herot"]],"src":"wn"}
-{"en":"writhen","pos":"adj","gloss":"twisted (especially as in pain or struggle)","ms":[["herot"]],"src":"wn"}
 {"en":"writing","pos":"noun","gloss":"written letters or symbols","ms":[["tulisan"],["penulisan"]],"src":"enwikt"}
 {"en":"writing","pos":"noun","gloss":"something written","ms":[["tulisan"]],"src":"enwikt"}
 {"en":"writing system","pos":"noun","gloss":"a method of representing the sounds of a language by written or printed symbols","ms":[["ortografi"],["aksara"]],"src":"wn"}
@@ -1435,7 +1409,7 @@
 {"en":"written document","pos":"noun","gloss":"writing that provides information (especially information of an official nature)","ms":[["dokumen"],["dokumentasi"]],"src":"wn"}
 {"en":"written material","pos":"noun","gloss":"the work of a writer","ms":[["tulisan"]],"src":"wn"}
 {"en":"written matter","pos":"noun","gloss":"matter to be printed","ms":[["salinan"]],"src":"wn"}
-{"en":"written report","pos":"noun","gloss":"a written document describing the findings of some individual or group","ms":[["laporan"],["kajian"],["pengajian"]],"src":"wn"}
+{"en":"written report","pos":"noun","gloss":"a written document describing the findings of some individual or group","ms":[["laporan"],["pengajian"]],"src":"wn"}
 {"en":"written text","pos":"noun","gloss":"something written, especially copied from one medium to another, as a typewritten version of dictation","ms":[["transkripsi"],["salinan"]],"src":"wn"}
 {"en":"Wroclaw","pos":"noun","gloss":"a city in southwestern Poland on the Oder","ms":[["Breslau"],["Wroclaw"]],"src":"wn"}
 {"en":"Wrocław","pos":"name","gloss":"a city in southwestern Poland","ms":[["Wrocław"]],"src":"enwikt"}
@@ -1448,7 +1422,7 @@
 {"en":"wrongly","pos":"adv","gloss":"in an inaccurate manner","ms":[["salah"]],"src":"wn"}
 {"en":"wrought","pos":"adj","gloss":"shaped to fit by or as if by altering the contours of a pliable mass (as by work or effort)","ms":[["potongan"],["tempawan"],["tempaan"]],"src":"wn"}
 {"en":"wry","pos":"adj","gloss":"humorously sarcastic or mocking","ms":[["selamba"],["sinis"]],"src":"wn"}
-{"en":"wry","pos":"adj","gloss":"bent to one side","ms":[["berot"],["teleng"],["herot"]],"src":"wn"}
+{"en":"wry","pos":"adj","gloss":"bent to one side","ms":[["berot"]],"src":"wn"}
 {"en":"wry face","pos":"noun","gloss":"a disdainful grimace","ms":[["muncung"]],"src":"wn"}
 {"en":"WTC","pos":"noun","gloss":"twin skyscrapers 110 stories high in New York City","ms":[["World Trade Center"]],"src":"wn"}
 {"en":"WTO","pos":"noun","gloss":"an international organization based in Geneva that monitors and enforces rules governing global trade","ms":[["Pertubuhan Perdagangan Sedunia"],["WTO"]],"src":"wn"}

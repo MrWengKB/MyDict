@@ -18,7 +18,6 @@
 {"en":"labialise","pos":"verb","gloss":"pronounce with rounded lips","ms":[["membundarkan"]],"src":"wn"}
 {"en":"labialize","pos":"verb","gloss":"pronounce with rounded lips","ms":[["membundarkan"]],"src":"wn"}
 {"en":"Labiatae","pos":"noun","gloss":"a large family of aromatic herbs and shrubs having flowers resembling the lips of a mouth and four-lobed …","ms":[["Lamiaceae"]],"src":"wn"}
-{"en":"Lablab purpureus","pos":"noun","gloss":"perennial twining vine of Old World tropics having trifoliate leaves and racemes of fragrant purple pea-like …","ms":[["komak"]],"src":"wn"}
 {"en":"labor","pos":"noun","gloss":"a social class comprising those who do manual labor or work for wages","ms":[["proletariat"],["kaum buruh"],["karyawan"],["buruh"]],"src":"wn"}
 {"en":"labor","pos":"noun","gloss":"productive work (especially physical work done for wages)","ms":[["buruh"]],"src":"wn"}
 {"en":"labor","pos":"noun","gloss":"concluding state of pregnancy","ms":[["pelahiran"],["buruh"]],"src":"wn"}
@@ -54,8 +53,7 @@
 {"en":"lachrymator","pos":"noun","gloss":"a gas that makes the eyes fill with tears but does not damage them","ms":[["gas air mata"],["gas pemedih mata"]],"src":"wn"}
 {"en":"lacing","pos":"noun","gloss":"the act of inflicting corporal punishment with repeated blows","ms":[["hukuman"]],"src":"wn"}
 {"en":"lack","pos":"noun","gloss":"the state of needing something that is absent or unavailable","ms":[["kurang"],["ketidakcukupan"],["ketiadaan"],["defisit"],["kekurangan"]],"src":"wn"}
-{"en":"lack","pos":"verb","gloss":"be without","ms":[["kekurangan"],["ketiadaan"]],"src":"wn"}
-{"en":"lackadaisical","pos":"adj","gloss":"lacking spirit or liveliness","ms":[["lesu"]],"src":"wn"}
+{"en":"lack","pos":"verb","gloss":"be without","ms":[["kekurangan"]],"src":"wn"}
 {"en":"lackey","pos":"noun","gloss":"a person who tries to please someone in order to gain a personal advantage","ms":[["pengampu"],["pembodek"]],"src":"wn"}
 {"en":"lacking","pos":"adj","gloss":"inadequate in amount or degree","ms":[["kurang"]],"src":"wn"}
 {"en":"Laconia","pos":"noun","gloss":"an ancient region of southern Greece in the southeastern Peloponnesus","ms":[["Laconia"]],"src":"wn"}
@@ -76,11 +74,10 @@
 {"en":"lactosuria","pos":"noun","gloss":"presence of lactose in the urine","ms":[["laktosuria"]],"src":"wn"}
 {"en":"Lactuca sativa","pos":"noun","gloss":"annual or perennial garden plant having succulent leaves used in salads","ms":[["selada"],["salad"]],"src":"wn"}
 {"en":"lacuna","pos":"noun","gloss":"a blank gap or missing part","ms":[["celah"]],"src":"wn"}
-{"en":"lad","pos":"noun","gloss":"a boy or man","ms":[["sesama"],["laki-laki"],["pemuda"],["muda"],["budak"],["kawan"]],"src":"wn"}
-{"en":"lad","pos":"noun","gloss":"a male child (a familiar term of address to a boy)","ms":[["nak"],["pemuda"],["muda"],["anak muda"],["pemula"],["budak"]],"src":"wn"}
+{"en":"lad","pos":"noun","gloss":"a boy or man","ms":[["sesama"],["laki-laki"],["muda"],["budak"],["kawan"]],"src":"wn"}
+{"en":"lad","pos":"noun","gloss":"a male child (a familiar term of address to a boy)","ms":[["nak"],["muda"],["anak muda"],["pemula"],["budak"]],"src":"wn"}
 {"en":"ladder","pos":"noun","gloss":"climbing tool","ms":[["tangga"]],"src":"enwikt"}
-{"en":"ladder","pos":"verb","gloss":"come unraveled or undone as if by snagging","ms":[["carik"]],"src":"wn"}
-{"en":"laddie","pos":"noun","gloss":"a male child (a familiar term of address to a boy)","ms":[["nak"],["pemuda"],["muda"],["anak muda"],["pemula"],["budak"]],"src":"wn"}
+{"en":"laddie","pos":"noun","gloss":"a male child (a familiar term of address to a boy)","ms":[["nak"],["muda"],["anak muda"],["pemula"],["budak"]],"src":"wn"}
 {"en":"lade","pos":"verb","gloss":"fill or place a load on","ms":[["muatan"],["beban"],["memuati"],["membebani"]],"src":"wn"}
 {"en":"laden","pos":"verb","gloss":"fill or place a load on","ms":[["muatan"],["beban"],["memuati"],["membebani"]],"src":"wn"}
 {"en":"laden","pos":"adj","gloss":"filled with a great quantity","ms":[["bermuatan"],["sarat"],["berisi"]],"src":"wn"}
@@ -152,7 +149,7 @@
 {"en":"lambaste","pos":"verb","gloss":"censure severely or angrily","ms":[["hentam"]],"src":"wn"}
 {"en":"lambda","pos":"noun","gloss":"name of the Greek letter","ms":[["lambda"]],"src":"enwikt"}
 {"en":"lambency","pos":"noun","gloss":"an appearance of reflected light","ms":[["bahang"],["pijar"],["kilat"]],"src":"wn"}
-{"en":"lambent","pos":"adj","gloss":"softly bright or radiant","ms":[["bercahaya"],["cemerlang"],["terang"]],"src":"wn"}
+{"en":"lambent","pos":"adj","gloss":"softly bright or radiant","ms":[["cemerlang"],["terang"]],"src":"wn"}
 {"en":"lambskin","pos":"noun","gloss":"skin of a sheep or goat prepared for writing on","ms":[["kertas kulit"]],"src":"wn"}
 {"en":"lame","pos":"verb","gloss":"deprive of the use of a limb, especially a leg","ms":[["memincangkan"],["menempangkan"]],"src":"wn"}
 {"en":"lame","pos":"adj","gloss":"pathetically lacking in force or effectiveness","ms":[["lemah"]],"src":"wn"}
@@ -163,9 +160,7 @@
 {"en":"lameness","pos":"noun","gloss":"an imperfection or defectiveness","ms":[["kepincangan"]],"src":"wn"}
 {"en":"lament","pos":"verb","gloss":"express grief verbally","ms":[["mengaduh"],["ratap"],["meratapi"],["meratap"]],"src":"wn"}
 {"en":"lament","pos":"verb","gloss":"regret strongly","ms":[["meratapi"],["meratap"],["menyesal"],["menyesalkan"]],"src":"wn"}
-{"en":"lament","pos":"noun","gloss":"a cry of sorrow and grief","ms":[["ratap"],["raungan"]],"src":"wn"}
 {"en":"lamentable","pos":"adj","gloss":"bad","ms":[["teruk"]],"src":"wn"}
-{"en":"lamentation","pos":"noun","gloss":"a cry of sorrow and grief","ms":[["ratap"],["raungan"]],"src":"wn"}
 {"en":"Lamentations","pos":"name","gloss":"book of the Bible","ms":[["Ratapan"]],"src":"enwikt"}
 {"en":"lamia","pos":"noun","gloss":"(folklore) a corpse that rises at night to drink the blood of the living","ms":[["puntianak"]],"src":"wn"}
 {"en":"Lamiaceae","pos":"noun","gloss":"a large family of aromatic herbs and shrubs having flowers resembling the lips of a mouth and four-lobed …","ms":[["Lamiaceae"]],"src":"wn"}
@@ -227,14 +222,10 @@
 {"en":"language","pos":"noun","gloss":"computer language","ms":[["bahasa"]],"src":"enwikt"}
 {"en":"language school","pos":"noun","gloss":"school where foreign languages are taught","ms":[["sekolah bahasa"]],"src":"enwikt"}
 {"en":"Languedoc-Roussillon","pos":"noun","gloss":"a region in south central France","ms":[["Languedoc-Roussillon"]],"src":"wn"}
-{"en":"languid","pos":"adj","gloss":"lacking spirit or liveliness","ms":[["lesu"]],"src":"wn"}
 {"en":"languish","pos":"verb","gloss":"have a desire for something or someone who is not present","ms":[["lemah"],["berkeinginan"],["teringin"],["mengingini"]],"src":"wn"}
 {"en":"languish","pos":"verb","gloss":"become feeble","ms":[["pudar"]],"src":"wn"}
 {"en":"languor","pos":"noun","gloss":"a feeling of lack of interest or energy","ms":[["kelesuan"]],"src":"wn"}
-{"en":"languorous","pos":"adj","gloss":"lacking spirit or liveliness","ms":[["lesu"]],"src":"wn"}
 {"en":"laniary","pos":"adj","gloss":"of or relating to a pointed conical tooth","ms":[["taring"]],"src":"wn"}
-{"en":"lanky","pos":"adj","gloss":"tall and thin and having long slender limbs","ms":[["tungkai"]],"src":"wn"}
-{"en":"lanky","pos":"adj","gloss":"tall and thin","ms":[["tungkai"]],"src":"wn"}
 {"en":"lanolin","pos":"noun","gloss":"a yellow viscous animal oil extracted from wool","ms":[["lanolin"]],"src":"wn"}
 {"en":"lanseh tree","pos":"noun","gloss":"East Indian tree bearing an edible yellow berry","ms":[["duku"],["langsat"]],"src":"wn"}
 {"en":"Lansing","pos":"noun","gloss":"capital of the state of Michigan","ms":[["Lansing"]],"src":"wn"}
@@ -255,13 +246,12 @@
 {"en":"lap dog","pos":"noun","gloss":"small dog suited to resting in its master's lap","ms":[["anjing riba"]],"src":"enwikt"}
 {"en":"lapel","pos":"noun","gloss":"lap at the front of a coat","ms":[["lapel"],["kelepak baju"]],"src":"wn"}
 {"en":"lapidation","pos":"noun","gloss":"the act of pelting with stones","ms":[["rejam"]],"src":"wn"}
-{"en":"lapidify","pos":"verb","gloss":"change into stone","ms":[["membatu"]],"src":"wn"}
 {"en":"lapin","pos":"noun","gloss":"the fur of a rabbit","ms":[["kelinci"]],"src":"wn"}
 {"en":"lapis lazuli","pos":"noun","gloss":"precious blue stone","ms":[["lazuardi"]],"src":"enwikt"}
 {"en":"Lapland","pos":"noun","gloss":"a region in northmost Europe inhabited by Lapps","ms":[["Lapland"],["Lappland"]],"src":"wn"}
 {"en":"lappet","pos":"noun","gloss":"a fleshy wrinkled and often brightly colored fold of skin hanging from the neck or throat of certain birds …","ms":[["pial"],["balung"]],"src":"wn"}
 {"en":"Lappland","pos":"noun","gloss":"a region in northmost Europe inhabited by Lapps","ms":[["Lapland"],["Lappland"]],"src":"wn"}
-{"en":"lapse","pos":"verb","gloss":"pass into a specified state or condition","ms":[["karam"],["tenggelam"]],"src":"wn"}
+{"en":"lapse","pos":"verb","gloss":"pass into a specified state or condition","ms":[["tenggelam"]],"src":"wn"}
 {"en":"lapse","pos":"verb","gloss":"end, at least for a long time","ms":[["lelap"]],"src":"wn"}
 {"en":"lapse","pos":"noun","gloss":"a mistake resulting from inattention","ms":[["cuai"],["kekhilafan"],["kekeliruan"],["kealpaan"]],"src":"wn"}
 {"en":"lapse","pos":"noun","gloss":"a break or intermission in the occurrence of something","ms":[["lupa"],["selang"]],"src":"wn"}
@@ -297,7 +287,7 @@
 {"en":"lark","pos":"verb","gloss":"play boisterously","ms":[["lincah"]],"src":"wn"}
 {"en":"lark","pos":"noun","gloss":"a songbird that lives mainly on the ground in open country","ms":[["apung"]],"src":"wn"}
 {"en":"lark about","pos":"verb","gloss":"play boisterously","ms":[["lincah"]],"src":"wn"}
-{"en":"larn","pos":"verb","gloss":"gain knowledge or skills","ms":[["belajar"],["mempelajari"]],"src":"wn"}
+{"en":"larn","pos":"verb","gloss":"gain knowledge or skills","ms":[["belajar"]],"src":"wn"}
 {"en":"larva","pos":"noun","gloss":"a stage of growth","ms":[["larva"]],"src":"enwikt"}
 {"en":"larvacean","pos":"noun","gloss":"any member of the class Larvacea","ms":[["larva"]],"src":"wn"}
 {"en":"laryngitis","pos":"noun","gloss":"inflammation of the mucous membrane of the larynx","ms":[["laringitis"]],"src":"wn"}
@@ -319,10 +309,10 @@
 {"en":"lassitude","pos":"noun","gloss":"weakness characterized by a lack of vitality or energy","ms":[["kemalasan"],["keletihan"],["kelesuan"]],"src":"wn"}
 {"en":"lasso","pos":"noun","gloss":"a long noosed rope used to catch animals","ms":[["laso"],["jerat"]],"src":"wn"}
 {"en":"last","pos":"adj","gloss":"final","ms":[["terakhir"]],"src":"enwikt"}
-{"en":"last","pos":"noun","gloss":"the temporal end","ms":[["menamatkan"],["berakhir"],["pemberhentian"],["penutupan"],["penutup"],["kesimpulan"]],"src":"wn"}
+{"en":"last","pos":"noun","gloss":"the temporal end","ms":[["menamatkan"],["berakhir"],["penutupan"],["penutup"],["kesimpulan"]],"src":"wn"}
 {"en":"last","pos":"noun","gloss":"the last or lowest in an ordering or series","ms":[["terakhir"]],"src":"wn"}
 {"en":"last","pos":"noun","gloss":"a person's dying act","ms":[["terakhir"]],"src":"wn"}
-{"en":"last","pos":"noun","gloss":"the time at which life ends","ms":[["kemangkatan"],["mati"],["kewafatan"]],"src":"wn"}
+{"en":"last","pos":"noun","gloss":"the time at which life ends","ms":[["mati"]],"src":"wn"}
 {"en":"last","pos":"verb","gloss":"persist for a specified period of time","ms":[["kekal"]],"src":"wn"}
 {"en":"last","pos":"verb","gloss":"continue to live through hardship or adversity","ms":[["mandiri"],["wujud"],["kekal"]],"src":"wn"}
 {"en":"last","pos":"adv","gloss":"the item at the end","ms":[["akhirulkalam"],["akhir sekali"],["lama-lama"],["akhirnya"]],"src":"wn"}
@@ -351,7 +341,6 @@
 {"en":"late","pos":"adv","gloss":"in the recent past","ms":[["baru-baru ini"],["akhir-akhir"],["akhir-akhir ini"],["baru"],["belakangan"]],"src":"wn"}
 {"en":"lately","pos":"adv","gloss":"in the recent past","ms":[["baru-baru ini"],["akhir-akhir"],["akhir-akhir ini"],["baru"],["belakangan"]],"src":"wn"}
 {"en":"latent heat","pos":"noun","gloss":"heat that is released or absorbed accompanying a change of state or of phase","ms":[["haba pendam"]],"src":"enwikt"}
-{"en":"latent hostility","pos":"noun","gloss":"feelings of hostility that are not manifest","ms":[["kegentingan"]],"src":"wn"}
 {"en":"later","pos":"adv","gloss":"more late","ms":[["nanti"]],"src":"enwikt"}
 {"en":"later","pos":"adv","gloss":"at some unspecified time in the future","ms":[["nanti"]],"src":"enwikt"}
 {"en":"later","pos":"adj","gloss":"coming at a subsequent time or stage","ms":[["selanjutnya"],["kemudian"]],"src":"wn"}
@@ -368,7 +357,6 @@
 {"en":"lath","pos":"noun","gloss":"a narrow thin strip of wood used as backing for plaster or to make latticework","ms":[["papan"]],"src":"wn"}
 {"en":"lathe","pos":"noun","gloss":"machine tool for shaping metal or wood","ms":[["bindu"],["mesin bubut"],["pelarik"]],"src":"wn"}
 {"en":"lather","pos":"verb","gloss":"beat severely with a whip or rod","ms":[["menyabat"],["mencemeti"],["melibas"]],"src":"wn"}
-{"en":"lather","pos":"verb","gloss":"form a lather","ms":[["menyabun"]],"src":"wn"}
 {"en":"lather","pos":"verb","gloss":"exude sweat or lather","ms":[["berkeringat"]],"src":"wn"}
 {"en":"lather","pos":"verb","gloss":"rub soap all over, usually with the purpose of cleaning","ms":[["menyabun"]],"src":"wn"}
 {"en":"lather","pos":"noun","gloss":"the froth produced by soaps or detergents","ms":[["busa"]],"src":"wn"}
@@ -417,12 +405,12 @@
 {"en":"laundry","pos":"noun","gloss":"that which needs to be laundered","ms":[["dobi"]],"src":"enwikt"}
 {"en":"laundryman","pos":"noun","gloss":"man in the business of laundering","ms":[["tukang dobi"]],"src":"enwikt"}
 {"en":"laurel wreath","pos":"noun","gloss":"an award for winning a championship or commemorating some other event","ms":[["medali"],["medalion"],["pingat"],["dekorasi"]],"src":"wn"}
-{"en":"laurels","pos":"noun","gloss":"a tangible symbol signifying approval or distinction","ms":[["harga diri"],["penghormatan"],["kehormatan"],["penghargaan"]],"src":"wn"}
-{"en":"laurels","pos":"noun","gloss":"the state of being honored","ms":[["harga diri"],["penghormatan"],["kehormatan"],["penghargaan"]],"src":"wn"}
+{"en":"laurels","pos":"noun","gloss":"a tangible symbol signifying approval or distinction","ms":[["harga diri"],["penghargaan"]],"src":"wn"}
+{"en":"laurels","pos":"noun","gloss":"the state of being honored","ms":[["harga diri"],["penghargaan"]],"src":"wn"}
 {"en":"Lausanne","pos":"noun","gloss":"a city in western Switzerland","ms":[["Lausanne"]],"src":"wn"}
 {"en":"lav","pos":"noun","gloss":"a room or building equipped with one or more toilets","ms":[["bilik air"],["John"],["jamban"],["tandas"]],"src":"wn"}
 {"en":"lava","pos":"noun","gloss":"molten rock","ms":[["lava"]],"src":"enwikt"}
-{"en":"lavation","pos":"noun","gloss":"the work of cleansing (usually with soap and water)","ms":[["basuh"],["membasuh"],["pembasuhan"],["cucian"]],"src":"wn"}
+{"en":"lavation","pos":"noun","gloss":"the work of cleansing (usually with soap and water)","ms":[["basuh"],["membasuh"],["pembasuhan"]],"src":"wn"}
 {"en":"lavatory","pos":"noun","gloss":"a room or building equipped with one or more toilets","ms":[["bilik air"],["John"],["jamban"],["tandas"]],"src":"wn"}
 {"en":"lavatory","pos":"noun","gloss":"a bathroom sink that is permanently installed and connected to a water supply and drainpipe","ms":[["bak"]],"src":"wn"}
 {"en":"lavatory","pos":"noun","gloss":"a toilet that is cleaned of waste by the flow of water through it","ms":[["tandas"]],"src":"wn"}
@@ -459,7 +447,7 @@
 {"en":"Lawton","pos":"noun","gloss":"a town in southwest Oklahoma","ms":[["Lawton"]],"src":"wn"}
 {"en":"lawyer","pos":"noun","gloss":"professional person with a graduate law degree that qualifies for legal work","ms":[["peguam"],["loyar"],["muhami"]],"src":"enwikt"}
 {"en":"lax","pos":"adj","gloss":"emptying easily or excessively","ms":[["cirit-birit"]],"src":"wn"}
-{"en":"laxation","pos":"noun","gloss":"the elimination of fecal waste through the anus","ms":[["buang air besar"],["berak"]],"src":"wn"}
+{"en":"laxation","pos":"noun","gloss":"the elimination of fecal waste through the anus","ms":[["berak"]],"src":"wn"}
 {"en":"laxative","pos":"adj","gloss":"causing movement of the bowels","ms":[["julap"],["pelawas"]],"src":"enwikt"}
 {"en":"laxative","pos":"noun","gloss":"a mild cathartic","ms":[["laksatif"]],"src":"wn"}
 {"en":"lay","pos":"noun","gloss":"a narrative song with a recurrent refrain","ms":[["balada"]],"src":"wn"}
@@ -488,7 +476,7 @@
 {"en":"layman","pos":"noun","gloss":"someone who is not a clergyman or a professional person","ms":[["bebas"],["keduniaan"],["sekular"],["duniawi"]],"src":"wn"}
 {"en":"layout","pos":"noun","gloss":"a plan or design of something that is laid out","ms":[["reka letak"],["susun atur"],["pelan"]],"src":"wn"}
 {"en":"layout","pos":"noun","gloss":"the act of laying out (as by making plans for something)","ms":[["susun atur"]],"src":"wn"}
-{"en":"layover","pos":"noun","gloss":"a brief stay in the course of a journey","ms":[["hentian"],["perhentian"]],"src":"wn"}
+{"en":"layover","pos":"noun","gloss":"a brief stay in the course of a journey","ms":[["perhentian"]],"src":"wn"}
 {"en":"layperson","pos":"noun","gloss":"someone who is not a clergyman or a professional person","ms":[["bebas"],["keduniaan"],["sekular"],["duniawi"]],"src":"wn"}
 {"en":"Lazarus Island","pos":"name","gloss":"an island in Singapore","ms":[["Sekijang Pelepah"]],"src":"enwikt"}
 {"en":"laze","pos":"verb","gloss":"be idle","ms":[["menganggur"]],"src":"wn"}
@@ -524,7 +512,7 @@
 {"en":"leadership","pos":"noun","gloss":"capacity to lead","ms":[["kepimpinan"]],"src":"enwikt"}
 {"en":"leading","pos":"adj","gloss":"having the leading position or higher score in a contest","ms":[["memimpin"]],"src":"wn"}
 {"en":"leading","pos":"noun","gloss":"thin strip of metal used to separate lines of type in printing","ms":[["memimpin"],["pimpin"]],"src":"wn"}
-{"en":"leading","pos":"noun","gloss":"the activity of leading","ms":[["kepemimpinan"],["pimpinan"]],"src":"wn"}
+{"en":"leading","pos":"noun","gloss":"the activity of leading","ms":[["pimpinan"]],"src":"wn"}
 {"en":"leading light","pos":"noun","gloss":"a celebrity who is an inspiration to others","ms":[["pembesar"],["tokoh"]],"src":"wn"}
 {"en":"leaf","pos":"noun","gloss":"part of a plant","ms":[["daun"]],"src":"enwikt"}
 {"en":"leaf","pos":"noun","gloss":"anything resembling the leaf of a plant","ms":[["dedaun"]],"src":"enwikt"}
@@ -544,7 +532,7 @@
 {"en":"Leah","pos":"name","gloss":"elder daughter of Laban","ms":[["Lea"]],"src":"enwikt"}
 {"en":"leak","pos":"verb","gloss":"(of a container) to allow fluid to escape or enter","ms":[["bocor"]],"src":"enwikt"}
 {"en":"leak","pos":"noun","gloss":"an accidental hole that allows something (fluid or light etc.) to enter or escape","ms":[["bocor"]],"src":"wn"}
-{"en":"leak","pos":"noun","gloss":"a euphemism for urination","ms":[["buang air kecil"],["kencing"]],"src":"wn"}
+{"en":"leak","pos":"noun","gloss":"a euphemism for urination","ms":[["kencing"]],"src":"wn"}
 {"en":"leak","pos":"noun","gloss":"the discharge of a fluid from some container","ms":[["bocoran"],["keluar"],["limpahan"]],"src":"wn"}
 {"en":"leak out","pos":"verb","gloss":"be leaked","ms":[["tiris"],["bocor"]],"src":"wn"}
 {"en":"leakage","pos":"noun","gloss":"the discharge of a fluid from some container","ms":[["bocoran"],["keluar"],["limpahan"]],"src":"wn"}
@@ -558,8 +546,8 @@
 {"en":"lean","pos":"adj","gloss":"containing little excess","ms":[["kurang"]],"src":"wn"}
 {"en":"lean against","pos":"verb","gloss":"rest on for support","ms":[["bertumpu"]],"src":"wn"}
 {"en":"lean on","pos":"verb","gloss":"rest on for support","ms":[["bertumpu"]],"src":"wn"}
-{"en":"leaning","pos":"noun","gloss":"an inclination to do something","ms":[["cenderung"],["kecenderungan"],["kecondongan"]],"src":"wn"}
-{"en":"leaning","pos":"noun","gloss":"a natural inclination","ms":[["kecenderungan"],["kecondongan"]],"src":"wn"}
+{"en":"leaning","pos":"noun","gloss":"an inclination to do something","ms":[["cenderung"],["kecenderungan"]],"src":"wn"}
+{"en":"leaning","pos":"noun","gloss":"a natural inclination","ms":[["kecenderungan"]],"src":"wn"}
 {"en":"leaning","pos":"noun","gloss":"the property possessed by a line or surface that departs from the vertical","ms":[["senget"]],"src":"wn"}
 {"en":"Leaning Tower","pos":"noun","gloss":"a tall round marble campanile in Pisa that is not perpendicular","ms":[["Menara Condong Pisa"]],"src":"wn"}
 {"en":"Leaning Tower of Pisa","pos":"name","gloss":"the leaning bell tower in the Italian town of Pisa","ms":[["Menara Pisa"],["Menara Condong Pisa"]],"src":"enwikt"}
@@ -567,24 +555,22 @@
 {"en":"leap","pos":"noun","gloss":"a light, self-propelled movement upwards or forwards","ms":[["lonjakan"],["spring"],["lompat"],["lompatan"],["loncatan"]],"src":"wn"}
 {"en":"leap","pos":"noun","gloss":"an abrupt transition","ms":[["lompat"],["lompatan"],["loncatan"]],"src":"wn"}
 {"en":"leap","pos":"noun","gloss":"a sudden and decisive increase","ms":[["melompat"],["lompat"],["lompatan"],["loncatan"]],"src":"wn"}
-{"en":"leap","pos":"verb","gloss":"move forward by leaps and bounds","ms":[["bingkas"],["terberkas"],["merejuk"]],"src":"wn"}
+{"en":"leap","pos":"verb","gloss":"move forward by leaps and bounds","ms":[["bingkas"],["merejuk"]],"src":"wn"}
 {"en":"leap","pos":"verb","gloss":"pass abruptly from one state or topic to another","ms":[["mencolot"],["lompat"]],"src":"wn"}
 {"en":"leap","pos":"verb","gloss":"jump down from an elevated point","ms":[["mencolot"]],"src":"wn"}
 {"en":"leap out","pos":"verb","gloss":"be highly noticeable","ms":[["menonjol"],["menjerojol"],["terjerojol"]],"src":"wn"}
 {"en":"leap year","pos":"noun","gloss":"year in the Julian or Gregorian calendars with an intercalary day added to February","ms":[["tahun lompat"]],"src":"enwikt"}
-{"en":"leaper","pos":"noun","gloss":"someone who bounds or leaps (as in competition)","ms":[["pelompat"]],"src":"wn"}
-{"en":"leaping","pos":"noun","gloss":"a light, self-propelled movement upwards or forwards","ms":[["lonjakan"],["spring"],["lompat"],["lompatan"]],"src":"wn"}
+{"en":"leaping","pos":"noun","gloss":"a light, self-propelled movement upwards or forwards","ms":[["lonjakan"],["spring"],["lompat"]],"src":"wn"}
 {"en":"learn","pos":"verb","gloss":"to acquire knowledge or ability","ms":[["belajar"]],"src":"enwikt"}
-{"en":"learned","pos":"adj","gloss":"having or showing profound knowledge","ms":[["berilmu"],["alim"],["berpengetahuan"]],"src":"wn"}
-{"en":"learned","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"learned","pos":"adj","gloss":"having or showing profound knowledge","ms":[["berilmu"],["alim"]],"src":"wn"}
+{"en":"learned","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"learned","pos":"adj","gloss":"established by conditioning or learning","ms":[["cendekia"],["terpelajar"],["alim"]],"src":"wn"}
-{"en":"learnedly","pos":"adv","gloss":"with erudition","ms":[["berilmu"]],"src":"wn"}
 {"en":"learnedness","pos":"noun","gloss":"profound scholarly knowledge","ms":[["ilmu"]],"src":"wn"}
 {"en":"learner","pos":"noun","gloss":"someone (especially a child) who learns (as from a teacher) or takes up knowledge or beliefs","ms":[["penuntut"],["murid"],["pelajar"]],"src":"wn"}
 {"en":"learner","pos":"noun","gloss":"works for an expert to learn a trade","ms":[["perantis"],["pelatih"]],"src":"wn"}
 {"en":"learning","pos":"noun","gloss":"action of the verb","ms":[["belajar"]],"src":"enwikt"}
 {"en":"learning","pos":"noun","gloss":"accumulated knowledge","ms":[["pembelajaran"]],"src":"enwikt"}
-{"en":"learning ability","pos":"noun","gloss":"mental ability","ms":[["kebijakan"],["otak"],["kepintaran"],["akal"],["kecerdikan"]],"src":"wn"}
+{"en":"learning ability","pos":"noun","gloss":"mental ability","ms":[["kebijakan"],["otak"],["kepintaran"],["akal"]],"src":"wn"}
 {"en":"learning curve","pos":"noun","gloss":"visualization of learning as a function of experience","ms":[["lengkung pembelajaran"],["keluk pembelajaran"]],"src":"enwikt"}
 {"en":"learning curve","pos":"noun","gloss":"measure of how much there is to learn in a restricted amount of time","ms":[["lengkung pembelajaran"],["keluk pembelajaran"]],"src":"enwikt"}
 {"en":"lease","pos":"verb","gloss":"let for money","ms":[["menyewa"],["menyewakan"]],"src":"wn"}
@@ -608,7 +594,7 @@
 {"en":"leaven","pos":"noun","gloss":"any agent used to make dough rise","ms":[["bahan penaik"]],"src":"enwikt"}
 {"en":"leavening","pos":"noun","gloss":"an influence that works subtly to lighten or modify something","ms":[["yis"]],"src":"wn"}
 {"en":"leavening","pos":"noun","gloss":"a substance used to produce fermentation in dough or a liquid","ms":[["bahan penaik"],["yis"],["ragi"]],"src":"wn"}
-{"en":"leaving","pos":"noun","gloss":"the act of departing","ms":[["pergi"],["berangkat"],["bertolak"],["keberangkatan"],["kepergian"],["tinggal"]],"src":"wn"}
+{"en":"leaving","pos":"noun","gloss":"the act of departing","ms":[["pergi"],["berangkat"],["bertolak"],["keberangkatan"],["tinggal"]],"src":"wn"}
 {"en":"Lebanese","pos":"adj","gloss":"of or relating to or characteristic of Lebanon or its people","ms":[["Lubnan"]],"src":"wn"}
 {"en":"Lebanese Hizballah","pos":"noun","gloss":"a Shiite terrorist organization with strong ties to Iran","ms":[["Hizbullah"],["Hezbollah"]],"src":"wn"}
 {"en":"Lebanese Republic","pos":"noun","gloss":"an Asian republic at east end of Mediterranean","ms":[["Lebanese Republic"],["Lebanon"],["Lubnan"]],"src":"wn"}
@@ -618,13 +604,12 @@
 {"en":"lecherousness","pos":"noun","gloss":"a strong sexual desire","ms":[["nafsu"]],"src":"wn"}
 {"en":"lecithin","pos":"noun","gloss":"a yellow phospholipid essential for the metabolism of fats","ms":[["lesitin"]],"src":"wn"}
 {"en":"lector","pos":"noun","gloss":"a public lecturer at certain universities","ms":[["pensyarah"]],"src":"wn"}
-{"en":"lecture","pos":"verb","gloss":"deliver a lecture or talk","ms":[["syarahan"]],"src":"wn"}
 {"en":"lecture","pos":"verb","gloss":"censure severely or angrily","ms":[["hentam"]],"src":"wn"}
 {"en":"lecture","pos":"noun","gloss":"a speech that is open to the public","ms":[["pidato"],["ceramah"],["syarahan"]],"src":"wn"}
 {"en":"lecture","pos":"noun","gloss":"a lengthy rebuke","ms":[["nasihat"],["khutbah"]],"src":"wn"}
 {"en":"lecture","pos":"noun","gloss":"teaching by giving a discourse on some subject (typically to a class)","ms":[["kuliah"],["ceramah"],["syarahan"]],"src":"wn"}
 {"en":"lecturer","pos":"noun","gloss":"person who gives lectures","ms":[["pensyarah"]],"src":"enwikt"}
-{"en":"lecturing","pos":"noun","gloss":"teaching by giving a discourse on some subject (typically to a class)","ms":[["kuliah"],["ceramah"],["syarahan"]],"src":"wn"}
+{"en":"lecturing","pos":"noun","gloss":"teaching by giving a discourse on some subject (typically to a class)","ms":[["kuliah"],["ceramah"]],"src":"wn"}
 {"en":"ledger","pos":"noun","gloss":"book or other scheme for keeping accounting records","ms":[["lejar"]],"src":"enwikt"}
 {"en":"ledger entry","pos":"noun","gloss":"a written record of a commercial transaction","ms":[["penyertaan"]],"src":"wn"}
 {"en":"ledger line","pos":"noun","gloss":"notation to inscribe notes outside the musical staffs","ms":[["garisan lejar"]],"src":"enwikt"}
@@ -700,7 +685,7 @@
 {"en":"legislative body","pos":"noun","gloss":"A political institution which holds the legislative power in a state","ms":[["badan perundangan"]],"src":"enwikt"}
 {"en":"legislator","pos":"noun","gloss":"someone who makes or enacts laws","ms":[["penggubal undang-undang"]],"src":"wn"}
 {"en":"legitimacy","pos":"noun","gloss":"lawfulness by virtue of being authorized or in accordance with law","ms":[["kesahan"]],"src":"wn"}
-{"en":"legitimacy","pos":"noun","gloss":"undisputed credibility","ms":[["kesahihan"],["kewajaran"],["ketulenan"],["keaslian"]],"src":"wn"}
+{"en":"legitimacy","pos":"noun","gloss":"undisputed credibility","ms":[["kesahihan"],["ketulenan"],["keaslian"]],"src":"wn"}
 {"en":"legitimate","pos":"adj","gloss":"based on known statements or events or conditions","ms":[["logik"],["lojik"]],"src":"wn"}
 {"en":"legitimation","pos":"noun","gloss":"process of legitimizing","ms":[["pengesahan"],["keabsahan"],["pengesahtarafan"]],"src":"enwikt"}
 {"en":"legume","pos":"noun","gloss":"member of Fabaceae (Leguminosae) family","ms":[["merbau"]],"src":"enwikt"}
@@ -731,26 +716,23 @@
 {"en":"length","pos":"noun","gloss":"distance along the longest dimension","ms":[["panjang"],["kepanjangan"]],"src":"enwikt"}
 {"en":"lengthen","pos":"verb","gloss":"make longer","ms":[["melabuhkan"],["memanjang"]],"src":"wn"}
 {"en":"lengthen","pos":"verb","gloss":"become long or longer","ms":[["melabuhkan"],["memanjang"]],"src":"wn"}
-{"en":"lengthened","pos":"adj","gloss":"drawn out or made longer spatially","ms":[["memperpanjang"],["berlanjut-lanjut"],["memanjang"],["membujur"],["berlanjutan"],["berpanjangan"]],"src":"wn"}
+{"en":"lengthened","pos":"adj","gloss":"drawn out or made longer spatially","ms":[["memperpanjang"],["berlanjut-lanjut"],["memanjang"],["membujur"],["berlanjutan"]],"src":"wn"}
 {"en":"lengthiness","pos":"noun","gloss":"amount or degree or range to which something extends","ms":[["sambungan"]],"src":"wn"}
 {"en":"lengthiness","pos":"noun","gloss":"the consequence of being lengthened in duration","ms":[["lanjutan"]],"src":"wn"}
-{"en":"lengthy","pos":"adj","gloss":"relatively long in duration","ms":[["berlanjutan"],["berpanjangan"],["lama"]],"src":"wn"}
-{"en":"lenience","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"],["penyayang"]],"src":"wn"}
-{"en":"lenience","pos":"noun","gloss":"a disposition to yield to the wishes of someone","ms":[["kemanjaan"]],"src":"wn"}
-{"en":"lenience","pos":"noun","gloss":"lightening a penalty or excusing from a chore by judges or parents or teachers","ms":[["pengasih"],["penyayang"]],"src":"wn"}
-{"en":"leniency","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"],["penyayang"]],"src":"wn"}
-{"en":"leniency","pos":"noun","gloss":"a disposition to yield to the wishes of someone","ms":[["kemanjaan"]],"src":"wn"}
-{"en":"leniency","pos":"noun","gloss":"lightening a penalty or excusing from a chore by judges or parents or teachers","ms":[["pengasih"],["penyayang"]],"src":"wn"}
-{"en":"lenient","pos":"adj","gloss":"tolerant or lenient","ms":[["manja"],["memanjakan"]],"src":"wn"}
+{"en":"lengthy","pos":"adj","gloss":"relatively long in duration","ms":[["berlanjutan"],["lama"]],"src":"wn"}
+{"en":"lenience","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"]],"src":"wn"}
+{"en":"lenience","pos":"noun","gloss":"lightening a penalty or excusing from a chore by judges or parents or teachers","ms":[["pengasih"]],"src":"wn"}
+{"en":"leniency","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"]],"src":"wn"}
+{"en":"leniency","pos":"noun","gloss":"lightening a penalty or excusing from a chore by judges or parents or teachers","ms":[["pengasih"]],"src":"wn"}
+{"en":"lenient","pos":"adj","gloss":"tolerant or lenient","ms":[["manja"]],"src":"wn"}
 {"en":"Leningrad","pos":"name","gloss":"name of Saint Petersburg, 1924-1991","ms":[["Leningrad"]],"src":"enwikt"}
 {"en":"Leningrad","pos":"noun","gloss":"a city in the European part of Russia","ms":[["Leningrad"],["Peterburg"],["Petrograd"],["Saint Petersburg"],["St. Petersburg"]],"src":"wn"}
 {"en":"Leninism","pos":"noun","gloss":"political philosophy","ms":[["Leninisme"]],"src":"enwikt"}
-{"en":"lenity","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"],["penyayang"]],"src":"wn"}
+{"en":"lenity","pos":"noun","gloss":"mercifulness as a consequence of being lenient or tolerant","ms":[["pengasih"]],"src":"wn"}
 {"en":"lens","pos":"noun","gloss":"object focusing or defocusing the light passing through it","ms":[["kanta"],["lensa"]],"src":"enwikt"}
 {"en":"lens of the eye","pos":"noun","gloss":"biconvex transparent body situated behind the iris in the eye","ms":[["kanta"],["lensa"],["cermin mata"]],"src":"wn"}
 {"en":"lens system","pos":"noun","gloss":"a transparent optical device used to converge or diverge transmitted light and to form images","ms":[["kanta"],["lensa"],["cermin mata"]],"src":"wn"}
 {"en":"lense","pos":"noun","gloss":"a transparent optical device used to converge or diverge transmitted light and to form images","ms":[["kanta"],["lensa"],["cermin mata"]],"src":"wn"}
-{"en":"lensman","pos":"noun","gloss":"someone who takes photographs professionally","ms":[["jurugambar"]],"src":"wn"}
 {"en":"Lent","pos":"noun","gloss":"Christian period of penitence before Easter","ms":[["Pra-Paskah"]],"src":"enwikt"}
 {"en":"Lentia","pos":"noun","gloss":"city in northern Austria on the Danube","ms":[["Lentia"],["Linz"]],"src":"wn"}
 {"en":"lenticular","pos":"adj","gloss":"convex on both sides","ms":[["dwicembung"]],"src":"wn"}
@@ -791,7 +773,6 @@
 {"en":"-less","pos":"suffix","gloss":"lacking","ms":[["nir-"],["nis-","preceding vowels and letters k, t and c"]],"src":"enwikt"}
 {"en":"less","pos":"adv","gloss":"to a smaller extent or degree","ms":[["kurang"]],"src":"enwikt"}
 {"en":"lessen","pos":"verb","gloss":"decrease in size, extent, or range","ms":[["pengurangan"],["meluakkan"]],"src":"wn"}
-{"en":"lessen","pos":"verb","gloss":"make smaller","ms":[["meluaki"],["meluakkan"]],"src":"wn"}
 {"en":"lessen","pos":"verb","gloss":"wear off or die down","ms":[["berkurang"]],"src":"wn"}
 {"en":"lessening","pos":"noun","gloss":"a change downward","ms":[["kesusutan"],["penurunan"],["kejatuhan"]],"src":"wn"}
 {"en":"Lesser Sunda Islands","pos":"noun","gloss":"a chain of islands forming a province of Indonesia to the east of Java","ms":[["Kepulauan Sunda Kecil"]],"src":"wn"}
@@ -802,7 +783,7 @@
 {"en":"let","pos":"verb","gloss":"actively cause something to happen","ms":[["mari"],["biar"],["menyewakan"],["membiarkan"]],"src":"wn"}
 {"en":"let","pos":"verb","gloss":"consent to, give permission","ms":[["memungkinkan"]],"src":"wn"}
 {"en":"let","pos":"verb","gloss":"cause to move","ms":[["dapat"],["memperoleh"],["mendapat"]],"src":"wn"}
-{"en":"let down","pos":"verb","gloss":"move something or somebody to a lower position","ms":[["surut"],["merendahkan"]],"src":"wn"}
+{"en":"let down","pos":"verb","gloss":"move something or somebody to a lower position","ms":[["merendahkan"]],"src":"wn"}
 {"en":"let down","pos":"verb","gloss":"fail to meet the hopes or expectations of","ms":[["hampa"],["hambar"],["kecewa"],["menghampakan"],["mengecewakan"]],"src":"wn"}
 {"en":"let go","pos":"verb","gloss":"release, as from one's grip","ms":[["meluputkan"],["melepaskan"],["membebaskan"]],"src":"wn"}
 {"en":"let go of","pos":"verb","gloss":"release, as from one's grip","ms":[["meluputkan"],["melepaskan"],["membebaskan"]],"src":"wn"}
@@ -818,7 +799,7 @@
 {"en":"let's go","pos":"phrase","gloss":"expression of encouragement, cheer","ms":[["ayuh"],["mari"]],"src":"enwikt"}
 {"en":"letdown","pos":"noun","gloss":"a feeling of dissatisfaction that results when your expectations are not realized","ms":[["kekecewaan"]],"src":"wn"}
 {"en":"lethal","pos":"adj","gloss":"of an instrument of certain death","ms":[["letal"]],"src":"wn"}
-{"en":"lethargic","pos":"adj","gloss":"deficient in alertness or activity","ms":[["lesu"],["letih"]],"src":"wn"}
+{"en":"lethargic","pos":"adj","gloss":"deficient in alertness or activity","ms":[["letih"]],"src":"wn"}
 {"en":"lethargic encephalitis","pos":"noun","gloss":"an encephalitis that was epidemic between 1915 and 1926","ms":[["penyakit tidur"]],"src":"wn"}
 {"en":"lethargy","pos":"noun","gloss":"pathological state of fatigue","ms":[["kelesuan"],["letargi"]],"src":"enwikt"}
 {"en":"letter","pos":"noun","gloss":"a symbol in an alphabet","ms":[["huruf"]],"src":"enwikt"}
@@ -829,7 +810,7 @@
 {"en":"letter of the alphabet","pos":"noun","gloss":"the conventional characters of the alphabet used to represent speech","ms":[["abjad"],["aksara"],["huruf"]],"src":"wn"}
 {"en":"letter writer","pos":"noun","gloss":"someone who communicates by means of letters","ms":[["koresponden"],["wartawan"]],"src":"wn"}
 {"en":"letterbox","pos":"noun","gloss":"collection point for mail","ms":[["peti pos"]],"src":"enwikt"}
-{"en":"lettered","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"lettered","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"lettering","pos":"noun","gloss":"letters inscribed (especially words engraved or carved) on something","ms":[["prasasti"],["inskripsi"],["suratan"]],"src":"wn"}
 {"en":"letters","pos":"noun","gloss":"the literary culture","ms":[["persuratan"]],"src":"wn"}
 {"en":"letters patent","pos":"noun","gloss":"type of legal document in the form of an open letter issued by an authority","ms":[["surat paten"]],"src":"enwikt"}
@@ -925,8 +906,7 @@
 {"en":"Liberation Tigers of Tamil Eelam","pos":"noun","gloss":"a terrorist organization in Sri Lanka that began in 1970 as a student protest over the limited university …","ms":[["Harimau Pembebasan Tamil Eelam"],["Pembebasan Harimau Tamil Eelam"]],"src":"wn"}
 {"en":"Liberia","pos":"noun","gloss":"a republic in West Africa","ms":[["Liberia"]],"src":"wn"}
 {"en":"Liberian capital","pos":"noun","gloss":"the capital and chief port and largest city of Liberia","ms":[["Monrovia"]],"src":"wn"}
-{"en":"libertine","pos":"noun","gloss":"a dissolute person","ms":[["buaya darat"]],"src":"wn"}
-{"en":"liberty","pos":"noun","gloss":"immunity from arbitrary exercise of authority: political independence","ms":[["autonomi"],["kemerdekaan"],["kebebasan"]],"src":"wn"}
+{"en":"liberty","pos":"noun","gloss":"immunity from arbitrary exercise of authority: political independence","ms":[["kemerdekaan"],["kebebasan"]],"src":"wn"}
 {"en":"liberty","pos":"noun","gloss":"freedom of choice","ms":[["kemerdekaan"],["kebebasan"]],"src":"wn"}
 {"en":"liberty","pos":"noun","gloss":"leave granted to a sailor or naval officer","ms":[["cuti"]],"src":"wn"}
 {"en":"liberty chit","pos":"noun","gloss":"a permit to enter or leave a military installation","ms":[["pas"]],"src":"wn"}
@@ -997,13 +977,13 @@
 {"en":"life cycle","pos":"noun","gloss":"course of stages through which an organism passes","ms":[["kitaran hayat"]],"src":"enwikt"}
 {"en":"life expectancy","pos":"noun","gloss":"the amount of time one is expected to live","ms":[["jangka hayat"]],"src":"enwikt"}
 {"en":"life expectancy","pos":"noun","gloss":"the amount of time something is expected to last","ms":[["jangka hayat"]],"src":"enwikt"}
-{"en":"life history","pos":"noun","gloss":"an account of the series of events making up a person's life","ms":[["biodata"],["biografi"],["riwayat hidup"]],"src":"wn"}
+{"en":"life history","pos":"noun","gloss":"an account of the series of events making up a person's life","ms":[["biografi"],["riwayat hidup"]],"src":"wn"}
 {"en":"life history","pos":"noun","gloss":"the general progression of your working or professional life","ms":[["kerjaya"]],"src":"wn"}
 {"en":"life imprisonment","pos":"noun","gloss":"a sentence of imprisonment until death","ms":[["hukuman penjara seumur hidup"]],"src":"wn"}
 {"en":"life insurance","pos":"noun","gloss":"form of insurance","ms":[["insurans hayat"]],"src":"enwikt"}
 {"en":"life preserver","pos":"noun","gloss":"buoyant ring or vest","ms":[["boya keselamatan"],["pemelihara keselamatan"]],"src":"enwikt"}
 {"en":"life sentence","pos":"noun","gloss":"a prison term lasting as long as the prisoner lives","ms":[["seumur hidup"]],"src":"wn"}
-{"en":"life story","pos":"noun","gloss":"an account of the series of events making up a person's life","ms":[["biodata"],["biografi"],["riwayat hidup"]],"src":"wn"}
+{"en":"life story","pos":"noun","gloss":"an account of the series of events making up a person's life","ms":[["biografi"],["riwayat hidup"]],"src":"wn"}
 {"en":"life style","pos":"noun","gloss":"a manner of living that reflects the person's values and attitudes","ms":[["gaya hidup"]],"src":"wn"}
 {"en":"life-style","pos":"noun","gloss":"a manner of living that reflects the person's values and attitudes","ms":[["gaya hidup"]],"src":"wn"}
 {"en":"life-time","pos":"noun","gloss":"the period during which something is functional (as between birth and death)","ms":[["hayat"]],"src":"wn"}
@@ -1017,8 +997,7 @@
 {"en":"lift","pos":"noun","gloss":"mechanical device for vertically transporting goods or people","ms":[["lif"]],"src":"enwikt"}
 {"en":"lift bridge","pos":"noun","gloss":"a bridge that can be raised to block passage or to allow boats or ships to pass beneath it","ms":[["jambatan angkat-angkat"]],"src":"wn"}
 {"en":"lift out","pos":"verb","gloss":"take out or up with or as if with a scoop","ms":[["menyauk"],["mengaut"],["menyendok"],["mencedok"]],"src":"wn"}
-{"en":"lift up","pos":"verb","gloss":"take and lift upward","ms":[["mengataskan"]],"src":"wn"}
-{"en":"lift up","pos":"verb","gloss":"fill with high spirits","ms":[["mabuk"],["mengataskan"]],"src":"wn"}
+{"en":"lift up","pos":"verb","gloss":"fill with high spirits","ms":[["mabuk"]],"src":"wn"}
 {"en":"lifter","pos":"noun","gloss":"a thief who steals goods that are in a store","ms":[["pencuri"],["penggerak"],["pendorong"]],"src":"wn"}
 {"en":"ligament","pos":"noun","gloss":"band of strong tissue that holds the bones of an animal in position","ms":[["ligamen"]],"src":"enwikt"}
 {"en":"ligand","pos":"noun","gloss":"something that binds to another chemical entity","ms":[["ligan"]],"src":"enwikt"}
@@ -1038,7 +1017,7 @@
 {"en":"light source","pos":"noun","gloss":"any device serving as a source of illumination","ms":[["lampu"],["sinar"],["cahaya"]],"src":"wn"}
 {"en":"light up","pos":"verb","gloss":"start to burn with a bright flame","ms":[["mencahayai"]],"src":"wn"}
 {"en":"light up","pos":"verb","gloss":"make lighter or brighter","ms":[["mencerahkan"],["menyerikan"],["menerangi"]],"src":"wn"}
-{"en":"light upon","pos":"verb","gloss":"find unexpectedly","ms":[["terjumpa"],["terdapat"],["berjumpa"],["menemui"]],"src":"wn"}
+{"en":"light upon","pos":"verb","gloss":"find unexpectedly","ms":[["terjumpa"],["berjumpa"],["menemui"]],"src":"wn"}
 {"en":"Light Within","pos":"noun","gloss":"a divine presence believed by Quakers to enlighten and guide the soul","ms":[["muda"]],"src":"wn"}
 {"en":"light year","pos":"noun","gloss":"unit of astronomical distance","ms":[["tahun cahaya"]],"src":"enwikt"}
 {"en":"light-colored","pos":"adj","gloss":"(used of color) having a relatively small amount of coloring agent","ms":[["cahaya"],["pucat"],["muda"]],"src":"wn"}
@@ -1046,7 +1025,7 @@
 {"en":"light-green","pos":"adj","gloss":"of the color between blue and yellow in the color spectrum","ms":[["kehijau-hijauan"],["kehijauan"],["hijau"]],"src":"wn"}
 {"en":"light-haired","pos":"adj","gloss":"being or having light colored skin and hair and usually blue or grey eyes","ms":[["perang"]],"src":"wn"}
 {"en":"light-headed","pos":"adj","gloss":"weak and likely to lose consciousness","ms":[["gayang"],["pening-pening lalat"],["pengsan"]],"src":"wn"}
-{"en":"light-headed","pos":"adj","gloss":"lacking seriousness","ms":[["mengarut"],["bukan-bukan"],["gila-gila"]],"src":"wn"}
+{"en":"light-headed","pos":"adj","gloss":"lacking seriousness","ms":[["mengarut"],["gila-gila"]],"src":"wn"}
 {"en":"light-hearted","pos":"adj","gloss":"carefree and happy and lighthearted","ms":[["bahagia"],["seronok"]],"src":"wn"}
 {"en":"light-year","pos":"noun","gloss":"the distance that light travels in a vacuum in 1 year","ms":[["tahun cahaya"]],"src":"wn"}
 {"en":"lightbulb","pos":"noun","gloss":"electric lamp consisting of a transparent or translucent glass housing containing a wire filament (usually …","ms":[["bohlam"],["lampu pijar"],["bal lampu"],["mentol"]],"src":"wn"}
@@ -1058,7 +1037,7 @@
 {"en":"lighten up","pos":"verb","gloss":"become lighter","ms":[["ringan"]],"src":"wn"}
 {"en":"lighter","pos":"noun","gloss":"electrical or mechanical device, usually handheld and reusable, used to light things","ms":[["pemetik api"]],"src":"enwikt"}
 {"en":"lightheaded","pos":"adj","gloss":"weak and likely to lose consciousness","ms":[["gayang"],["pening-pening lalat"],["pengsan"]],"src":"wn"}
-{"en":"lightheaded","pos":"adj","gloss":"lacking seriousness","ms":[["mengarut"],["bukan-bukan"],["gila-gila"]],"src":"wn"}
+{"en":"lightheaded","pos":"adj","gloss":"lacking seriousness","ms":[["mengarut"],["gila-gila"]],"src":"wn"}
 {"en":"lightheadedness","pos":"noun","gloss":"a reeling sensation","ms":[["kepeningan"],["pening"]],"src":"wn"}
 {"en":"lighthearted","pos":"adj","gloss":"carefree and happy and lighthearted","ms":[["bahagia"],["seronok"]],"src":"wn"}
 {"en":"lighthouse","pos":"noun","gloss":"building containing a light to warn or guide ships","ms":[["rumah api"]],"src":"enwikt"}
@@ -1079,7 +1058,7 @@
 {"en":"lignin","pos":"noun","gloss":"a complex polymer","ms":[["lignin"]],"src":"wn"}
 {"en":"lignite","pos":"noun","gloss":"intermediate between peat and bituminous coal","ms":[["lignit"]],"src":"wn"}
 {"en":"Liguria","pos":"noun","gloss":"region of northwestern Italy on the Ligurian Sea","ms":[["Liguria"]],"src":"wn"}
-{"en":"likable","pos":"adj","gloss":"(of characters in literature or drama) evoking empathic or sympathetic feelings","ms":[["kasihan"],["bersimpati"],["penyayang"]],"src":"wn"}
+{"en":"likable","pos":"adj","gloss":"(of characters in literature or drama) evoking empathic or sympathetic feelings","ms":[["kasihan"],["bersimpati"]],"src":"wn"}
 {"en":"like","pos":"verb","gloss":"to enjoy","ms":[["suka"]],"src":"enwikt"}
 {"en":"like","pos":"verb","gloss":"to find attractive","ms":[["suka"]],"src":"enwikt"}
 {"en":"like","pos":"noun","gloss":"something that a person likes","ms":[["kesukaan"]],"src":"enwikt"}
@@ -1091,7 +1070,7 @@
 {"en":"like rats from a sinking ship","pos":"phrase","gloss":"quickly but futilely","ms":[["rumah terbakar, tikus habis keluar"],["rumah terbakar tikus habis lari"]],"src":"enwikt"}
 {"en":"like that","pos":"phrase","gloss":"in that particular manner","ms":[["begitu"]],"src":"enwikt"}
 {"en":"like water off a duck's back","pos":"phrase","gloss":"without effects; in a manner having no effect","ms":[["bagai mencurah air ke daun keladi"]],"src":"enwikt"}
-{"en":"likeable","pos":"adj","gloss":"(of characters in literature or drama) evoking empathic or sympathetic feelings","ms":[["kasihan"],["bersimpati"],["penyayang"]],"src":"wn"}
+{"en":"likeable","pos":"adj","gloss":"(of characters in literature or drama) evoking empathic or sympathetic feelings","ms":[["kasihan"],["bersimpati"]],"src":"wn"}
 {"en":"likelihood","pos":"noun","gloss":"the probability of a specified outcome","ms":[["kemungkinan"]],"src":"wn"}
 {"en":"likeliness","pos":"noun","gloss":"the probability of a specified outcome","ms":[["kemungkinan"]],"src":"wn"}
 {"en":"likely","pos":"adv","gloss":"with considerable certainty","ms":[["kemungkinan"],["agaknya"],["barangkali"],["mungkin"]],"src":"wn"}
@@ -1115,7 +1094,7 @@
 {"en":"Limeira","pos":"noun","gloss":"a city of southeastern Brazil (northwest of Sao Paulo)","ms":[["Limeira"]],"src":"wn"}
 {"en":"limelight","pos":"noun","gloss":"a focus of public attention","ms":[["publisiti"],["tumpuan"]],"src":"wn"}
 {"en":"Limerick","pos":"noun","gloss":"port city in southwestern Ireland","ms":[["Limerick"]],"src":"wn"}
-{"en":"limerick","pos":"noun","gloss":"a humorous verse form of 5 anapestic lines with a rhyme scheme aabba","ms":[["seloka"],["limerik"]],"src":"wn"}
+{"en":"limerick","pos":"noun","gloss":"a humorous verse form of 5 anapestic lines with a rhyme scheme aabba","ms":[["limerik"]],"src":"wn"}
 {"en":"limestone","pos":"noun","gloss":"abundant rock of marine and fresh-water sediments","ms":[["batu kapur"]],"src":"enwikt"}
 {"en":"limit","pos":"noun","gloss":"restriction; bound beyond which one may not go","ms":[["had"],["batas"],["hinggan","archaic"]],"src":"enwikt"}
 {"en":"limit","pos":"noun","gloss":"mathematics: value to which a sequence converges","ms":[["had"]],"src":"enwikt"}
@@ -1130,7 +1109,7 @@
 {"en":"limited atonement","pos":"noun","gloss":"Calvinist doctrine","ms":[["penebusan terhad"]],"src":"enwikt"}
 {"en":"limited company","pos":"noun","gloss":"a company that is organized to give its owners limited liability","ms":[["syarikat berhad"]],"src":"wn"}
 {"en":"limited liability company","pos":"noun","gloss":"type of company","ms":[["syarikat liabiliti terhad"]],"src":"enwikt"}
-{"en":"limiting","pos":"noun","gloss":"the grammatical relation that exists when a word qualifies the meaning of the phrase","ms":[["modifikasi"],["pindaan"]],"src":"wn"}
+{"en":"limiting","pos":"noun","gloss":"the grammatical relation that exists when a word qualifies the meaning of the phrase","ms":[["modifikasi"]],"src":"wn"}
 {"en":"limn","pos":"verb","gloss":"make a portrait of","ms":[["bercerita"],["melukiskan"]],"src":"wn"}
 {"en":"limning","pos":"noun","gloss":"a drawing of the outlines of forms or objects","ms":[["penggambaran"]],"src":"wn"}
 {"en":"limnology","pos":"noun","gloss":"the scientific study of bodies of fresh water for their biological and physical and geological properties","ms":[["limnologi"]],"src":"wn"}
@@ -1140,7 +1119,7 @@
 {"en":"limp","pos":"noun","gloss":"the uneven manner of walking that results from an injured leg","ms":[["ketempangan"]],"src":"wn"}
 {"en":"limp","pos":"adj","gloss":"not firm","ms":[["terkulai"],["terkelepai"],["layu"]],"src":"wn"}
 {"en":"limp","pos":"adj","gloss":"lacking in strength or firmness or resilience","ms":[["terkulai"],["terkelepai"],["layu"]],"src":"wn"}
-{"en":"limpid","pos":"adj","gloss":"clear and bright","ms":[["bersinar"],["bercahaya"]],"src":"wn"}
+{"en":"limpid","pos":"adj","gloss":"clear and bright","ms":[["bersinar"]],"src":"wn"}
 {"en":"limpid","pos":"adj","gloss":"transmitting light","ms":[["jernih"],["jarang"],["bersinar"]],"src":"wn"}
 {"en":"limpid","pos":"adj","gloss":"(of language) transparently clear","ms":[["jelas"]],"src":"wn"}
 {"en":"limpidity","pos":"noun","gloss":"free from obscurity and easy to understand","ms":[["kebeningan"],["kejelasan"],["kejernihan"],["keterangan"]],"src":"wn"}
@@ -1260,8 +1239,8 @@
 {"en":"Lisbon","pos":"noun","gloss":"capital and largest city and economic and cultural center of Portugal","ms":[["Lisboa"],["Lisbon"]],"src":"wn"}
 {"en":"lisp","pos":"noun","gloss":"a speech defect that involves pronouncing `s' like voiceless `th' and `z' like voiced `th'","ms":[["pelat"]],"src":"wn"}
 {"en":"lisp","pos":"verb","gloss":"speak with a lisp","ms":[["pelat"]],"src":"wn"}
-{"en":"lissom","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"],["lampai"]],"src":"wn"}
-{"en":"lissome","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"],["lampai"]],"src":"wn"}
+{"en":"lissom","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"]],"src":"wn"}
+{"en":"lissome","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"]],"src":"wn"}
 {"en":"list","pos":"noun","gloss":"enumeration or compilation of items","ms":[["senarai"]],"src":"enwikt"}
 {"en":"list","pos":"verb","gloss":"to create or recite a list","ms":[["senaraikan"]],"src":"enwikt"}
 {"en":"listen","pos":"verb","gloss":"to pay attention to a sound","ms":[["dengar"]],"src":"enwikt"}
@@ -1289,8 +1268,8 @@
 {"en":"literate","pos":"adj","gloss":"knowledgeable and educated in one or several fields","ms":[["celik huruf"],["kenal huruf"]],"src":"wn"}
 {"en":"literature","pos":"noun","gloss":"body of all written works","ms":[["kesusasteraan"],["sastera"],["persuratan"]],"src":"enwikt"}
 {"en":"literature review","pos":"noun","gloss":"scholarly paper","ms":[["sorotan kajian"],["ulasan tulisan"]],"src":"enwikt"}
-{"en":"lithe","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"],["lampai"]],"src":"wn"}
-{"en":"lithesome","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"],["lampai"]],"src":"wn"}
+{"en":"lithe","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"]],"src":"wn"}
+{"en":"lithesome","pos":"adj","gloss":"moving and bending with ease","ms":[["ramping"],["lentur"],["runcing"]],"src":"wn"}
 {"en":"lithium","pos":"noun","gloss":"chemical element","ms":[["litium"]],"src":"enwikt"}
 {"en":"lithography","pos":"noun","gloss":"printing method","ms":[["litografi"]],"src":"enwikt"}
 {"en":"lithology","pos":"noun","gloss":"the branch of geology that studies rocks: their origin and formation and mineral composition and …","ms":[["petrologi"]],"src":"wn"}
@@ -1302,7 +1281,7 @@
 {"en":"litigate","pos":"verb","gloss":"engage in legal proceedings","ms":[["berdakwa"],["berperkara"]],"src":"wn"}
 {"en":"litigate","pos":"verb","gloss":"institute legal proceedings against","ms":[["dakwa"]],"src":"wn"}
 {"en":"litigation","pos":"noun","gloss":"conduct of a lawsuit","ms":[["litigasi"]],"src":"enwikt"}
-{"en":"litigator","pos":"noun","gloss":"(law) a party to a lawsuit","ms":[["litigan"],["pendakwa"]],"src":"wn"}
+{"en":"litigator","pos":"noun","gloss":"(law) a party to a lawsuit","ms":[["litigan"]],"src":"wn"}
 {"en":"litmus","pos":"noun","gloss":"a coloring material (obtained from lichens) that turns red in acid solutions and blue in alkaline solutions","ms":[["litmus"]],"src":"wn"}
 {"en":"litmus paper","pos":"noun","ms":[["kertas litmus"]],"src":"enwikt"}
 {"en":"litmus test","pos":"noun","gloss":"a coloring material (obtained from lichens) that turns red in acid solutions and blue in alkaline solutions","ms":[["litmus"]],"src":"wn"}
@@ -1380,7 +1359,7 @@
 {"en":"loading","pos":"noun","gloss":"a quantity that can be processed or transported at one time","ms":[["penuh"],["pengisian"],["beban"]],"src":"wn"}
 {"en":"loading","pos":"noun","gloss":"the ratio of the gross weight of an airplane to some factor determining its lift","ms":[["pengisian"]],"src":"wn"}
 {"en":"loading","pos":"noun","gloss":"goods carried by a large vehicle","ms":[["kargo"],["kiriman"],["hantaran"],["tambang"],["pengisian"]],"src":"wn"}
-{"en":"loadstar","pos":"noun","gloss":"guiding star","ms":[["bintang utara"],["bintang kutub"]],"src":"wn"}
+{"en":"loadstar","pos":"noun","gloss":"guiding star","ms":[["bintang kutub"]],"src":"wn"}
 {"en":"loaf","pos":"noun","gloss":"block of bread","ms":[["buku"]],"src":"enwikt"}
 {"en":"loaf","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["mencuri tulang"],["melepak"],["menganggur"]],"src":"wn"}
 {"en":"loaf","pos":"verb","gloss":"be about","ms":[["lepak"],["mencuri tulang"],["melepak"],["menanti"]],"src":"wn"}
@@ -1401,7 +1380,7 @@
 {"en":"loathe","pos":"verb","gloss":"find repugnant","ms":[["menyampah"],["membenci"],["meluat"],["benci"]],"src":"wn"}
 {"en":"loathing","pos":"noun","gloss":"hate coupled with disgust","ms":[["kengerian"]],"src":"wn"}
 {"en":"loathly","pos":"adj","gloss":"highly offensive","ms":[["menyampah"],["menjijikkan"],["busuk"],["jijik"]],"src":"wn"}
-{"en":"loathsome","pos":"adj","gloss":"causing or able to cause nausea","ms":[["memuakkan"],["memualkan"],["keji"]],"src":"wn"}
+{"en":"loathsome","pos":"adj","gloss":"causing or able to cause nausea","ms":[["memuakkan"],["memualkan"]],"src":"wn"}
 {"en":"loathsome","pos":"adj","gloss":"highly offensive","ms":[["menyampah"],["menjijikkan"],["busuk"],["jijik"]],"src":"wn"}
 {"en":"lobby","pos":"noun","gloss":"a large entrance or reception room or area","ms":[["lobi"],["dewan"]],"src":"wn"}
 {"en":"lobbyist","pos":"noun","gloss":"someone who is employed to persuade legislators to vote for legislation that favors the lobbyist's employer","ms":[["pelobi"]],"src":"wn"}
@@ -1424,7 +1403,7 @@
 {"en":"localize","pos":"verb","gloss":"restrict something to a particular area","ms":[["menyetempatkan"]],"src":"wn"}
 {"en":"locate","pos":"verb","gloss":"discover the location of","ms":[["menongol"]],"src":"wn"}
 {"en":"locate","pos":"verb","gloss":"assign a location to","ms":[["tempat"],["terletak"]],"src":"wn"}
-{"en":"locate","pos":"verb","gloss":"take up residence and become established","ms":[["menetap"],["bermastautin"],["menenangkan"]],"src":"wn"}
+{"en":"locate","pos":"verb","gloss":"take up residence and become established","ms":[["menetap"],["menenangkan"]],"src":"wn"}
 {"en":"located","pos":"adj","gloss":"situated in a particular spot or position","ms":[["bertempat"],["terletak"]],"src":"wn"}
 {"en":"locating","pos":"noun","gloss":"the act of putting something in a certain place","ms":[["posisi"],["penempatan"],["lokasi"]],"src":"wn"}
 {"en":"locating","pos":"noun","gloss":"a determination of the place where something is","ms":[["lokasi"]],"src":"wn"}
@@ -1457,7 +1436,7 @@
 {"en":"Locustidae","pos":"noun","gloss":"short-horned grasshoppers","ms":[["Acrididae"]],"src":"wn"}
 {"en":"locution","pos":"noun","gloss":"a word or phrase that particular people use in particular situations","ms":[["peribahasa"],["pepatah"]],"src":"wn"}
 {"en":"lode","pos":"noun","gloss":"a deposit of valuable ore occurring within definite boundaries separating it from surrounding rocks","ms":[["telerang"]],"src":"wn"}
-{"en":"lodestar","pos":"noun","gloss":"guiding star","ms":[["bintang utara"],["bintang kutub"]],"src":"wn"}
+{"en":"lodestar","pos":"noun","gloss":"guiding star","ms":[["bintang kutub"]],"src":"wn"}
 {"en":"lodge","pos":"verb","gloss":"be a lodger","ms":[["memondok"],["menginap"],["menumpang"]],"src":"wn"}
 {"en":"lodge","pos":"verb","gloss":"put, fix, force, or implant","ms":[["tertanam"],["menyendal"],["terlekat"]],"src":"wn"}
 {"en":"lodge","pos":"noun","gloss":"a formal association of people with similar interests","ms":[["kelab"]],"src":"wn"}
@@ -1471,7 +1450,7 @@
 {"en":"loess","pos":"noun","gloss":"sediment of eolian origin","ms":[["loes"]],"src":"enwikt"}
 {"en":"loft","pos":"noun","gloss":"floor consisting of open space at the top of a house just below roof","ms":[["pagu"],["peran"],["loteng"],["para"]],"src":"wn"}
 {"en":"loftiness","pos":"noun","gloss":"the quality of being high or lofty","ms":[["ketinggian"]],"src":"wn"}
-{"en":"loftiness","pos":"noun","gloss":"impressiveness in scale or proportion","ms":[["martabat"],["kebesaran"],["keagungan"]],"src":"wn"}
+{"en":"loftiness","pos":"noun","gloss":"impressiveness in scale or proportion","ms":[["martabat"],["kebesaran"]],"src":"wn"}
 {"en":"lofty","pos":"adj","gloss":"of high moral or intellectual value","ms":[["tinggi"],["suci"]],"src":"wn"}
 {"en":"lofty","pos":"adj","gloss":"of imposing height","ms":[["menjulang"]],"src":"wn"}
 {"en":"lofty","pos":"adj","gloss":"having or displaying great dignity or nobility","ms":[["bangga"]],"src":"wn"}
@@ -1486,7 +1465,7 @@
 {"en":"logging","pos":"noun","gloss":"the work of cutting down trees for timber","ms":[["pembalakan"]],"src":"wn"}
 {"en":"logic","pos":"noun","gloss":"method of human thought","ms":[["mantik"],["logika"],["logik"]],"src":"enwikt"}
 {"en":"logic gate","pos":"noun","gloss":"physical Boolean device","ms":[["get logik"]],"src":"enwikt"}
-{"en":"logical","pos":"adj","gloss":"capable of or reflecting the capability for correct and valid reasoning","ms":[["logis"],["logik"],["lojik"],["wajar"]],"src":"wn"}
+{"en":"logical","pos":"adj","gloss":"capable of or reflecting the capability for correct and valid reasoning","ms":[["logis"],["logik"],["lojik"]],"src":"wn"}
 {"en":"logical","pos":"adj","gloss":"based on known statements or events or conditions","ms":[["logik"],["lojik"]],"src":"wn"}
 {"en":"logical","pos":"adj","gloss":"marked by an orderly, logical, and aesthetically consistent relation of parts","ms":[["koheren"],["logik"]],"src":"wn"}
 {"en":"logical implication","pos":"noun","gloss":"a logical relation between propositions p and q of the form `if p then q'","ms":[["implikasi"]],"src":"wn"}
@@ -1506,7 +1485,6 @@
 {"en":"Logrono","pos":"noun","gloss":"a city in northern Spain on the Ebro River","ms":[["Logrono"]],"src":"wn"}
 {"en":"-logy","pos":"suffix","gloss":"branch of learning","ms":[["-logi"],["kaji"]],"src":"enwikt"}
 {"en":"logy","pos":"adj","gloss":"stunned or confused and slow to react (as from blows or drunkenness or exhaustion)","ms":[["bingung"]],"src":"wn"}
-{"en":"loin","pos":"noun","gloss":"a cut of meat taken from the side and back of an animal between the ribs and the rump","ms":[["daging batang pinang"]],"src":"wn"}
 {"en":"Loire","pos":"name","gloss":"river","ms":[["Loire"]],"src":"enwikt"}
 {"en":"Loire","pos":"noun","gloss":"the longest French river","ms":[["Loire"]],"src":"wn"}
 {"en":"Loire River","pos":"noun","gloss":"the longest French river","ms":[["Loire"]],"src":"wn"}
@@ -1525,7 +1503,7 @@
 {"en":"Lome","pos":"noun","gloss":"capital and largest city of Togo","ms":[["Lome"]],"src":"wn"}
 {"en":"London","pos":"name","gloss":"capital of England and United Kingdom","ms":[["London"]],"src":"enwikt"}
 {"en":"London","pos":"noun","gloss":"the capital and largest city of England","ms":[["Greater London"],["London Raya"],["London"]],"src":"wn"}
-{"en":"lone","pos":"adj","gloss":"lacking companions or companionship","ms":[["sorang"],["sendirian"],["berseorangan"]],"src":"wn"}
+{"en":"lone","pos":"adj","gloss":"lacking companions or companionship","ms":[["sorang"]],"src":"wn"}
 {"en":"lone","pos":"adj","gloss":"characterized by or preferring solitude","ms":[["keseorangan"]],"src":"wn"}
 {"en":"lone","pos":"adj","gloss":"being the only one","ms":[["sahaja"]],"src":"wn"}
 {"en":"lone hand","pos":"noun","gloss":"a person who avoids the company or assistance of others","ms":[["penyendiri"]],"src":"wn"}
@@ -1549,18 +1527,18 @@
 {"en":"long live","pos":"verb","gloss":"prosper","ms":[["dirgahayu"],["panjang umur"],["daulat"]],"src":"enwikt"}
 {"en":"long pillow","pos":"noun","gloss":"a pillow that is often put across a bed underneath the regular pillows","ms":[["bantal golek"],["bantal guling"],["bantal peluk"],["guling"]],"src":"wn"}
 {"en":"long story short","pos":"adv","gloss":"Introducing a short version of, or simply the conclusion of, an involved story","ms":[["pendek cerita"],["pendek kata"]],"src":"enwikt"}
-{"en":"long suit","pos":"noun","gloss":"an asset of special worth or utility","ms":[["keistimewaan"],["kelebihan"],["keunggulan"],["keupayaan"]],"src":"wn"}
+{"en":"long suit","pos":"noun","gloss":"an asset of special worth or utility","ms":[["kelebihan"],["keupayaan"]],"src":"wn"}
 {"en":"long time","pos":"noun","gloss":"a prolonged period of time","ms":[["kurun"],["abad"]],"src":"wn"}
 {"en":"long time no see","pos":"intj","gloss":"idiomatic: I (or we) have not seen you for a long time","ms":[["lama tak jumpa"]],"src":"enwikt"}
 {"en":"long ton","pos":"noun","gloss":"a British unit of weight equivalent to 2240 pounds","ms":[["tan"],["ton"]],"src":"wn"}
 {"en":"long wave","pos":"noun","gloss":"a radio wave with a wavelength longer than a kilometer (a frequency below 300 kilohertz)","ms":[["gelombang panjang"]],"src":"wn"}
 {"en":"long-eared owl","pos":"noun","gloss":"Asio otus","ms":[["burung hantu telinga panjang"]],"src":"enwikt"}
-{"en":"long-lasting","pos":"adj","gloss":"existing for a long time","ms":[["tahan lama"],["tahan"],["berpanjangan"],["abadi"],["kekal"],["mendalam"]],"src":"wn"}
-{"en":"long-lived","pos":"adj","gloss":"existing for a long time","ms":[["tahan lama"],["tahan"],["berpanjangan"],["abadi"],["kekal"],["mendalam"]],"src":"wn"}
+{"en":"long-lasting","pos":"adj","gloss":"existing for a long time","ms":[["tahan lama"],["tahan"],["abadi"],["kekal"],["mendalam"]],"src":"wn"}
+{"en":"long-lived","pos":"adj","gloss":"existing for a long time","ms":[["tahan lama"],["tahan"],["abadi"],["kekal"],["mendalam"]],"src":"wn"}
 {"en":"long-winded","pos":"adj","gloss":"using or containing too many words","ms":[["meleret-leret"],["berjela-jela"],["membosankan"]],"src":"wn"}
 {"en":"longan","pos":"noun","gloss":"tree of southeastern Asia to Australia grown primarily for its sweet edible fruit resembling litchi nuts","ms":[["lengkeng"],["longan"],["kelengkeng"]],"src":"wn"}
 {"en":"longanberry","pos":"noun","gloss":"tree of southeastern Asia to Australia grown primarily for its sweet edible fruit resembling litchi nuts","ms":[["lengkeng"],["longan"],["kelengkeng"]],"src":"wn"}
-{"en":"longanimity","pos":"noun","gloss":"good-natured tolerance of delay or incompetence","ms":[["kesabaran"],["ketabahan"]],"src":"wn"}
+{"en":"longanimity","pos":"noun","gloss":"good-natured tolerance of delay or incompetence","ms":[["kesabaran"]],"src":"wn"}
 {"en":"longar palm","pos":"noun","gloss":"tall fan palm of Africa and India and Malaysia yielding a hard wood and sweet sap that is a source of palm …","ms":[["siwalan"]],"src":"wn"}
 {"en":"longhand","pos":"noun","gloss":"rapid handwriting in which letters are set down in full and are cursively connected within words without …","ms":[["tulisan kursif"]],"src":"wn"}
 {"en":"longhouse","pos":"noun","gloss":"communal dwelling","ms":[["rumah panjang"]],"src":"enwikt"}
@@ -1574,19 +1552,19 @@
 {"en":"loofah","pos":"noun","gloss":"tropical vine","ms":[["petola"]],"src":"enwikt"}
 {"en":"look","pos":"verb","gloss":"perceive with attention","ms":[["menengok"],["kelihatan"]],"src":"wn"}
 {"en":"look","pos":"verb","gloss":"give a certain impression or have a certain outward aspect","ms":[["merupa"],["seolah-olah"],["lagak"],["nampaknya"]],"src":"wn"}
-{"en":"look","pos":"verb","gloss":"search or seek","ms":[["cari"],["mengacar"],["merisik"]],"src":"wn"}
+{"en":"look","pos":"verb","gloss":"search or seek","ms":[["cari"],["mengacar"]],"src":"wn"}
 {"en":"look","pos":"noun","gloss":"the feelings expressed on a person's face","ms":[["roman"],["nampaknya"],["kelihatan"],["ungkapan"],["air muka"]],"src":"wn"}
 {"en":"look","pos":"noun","gloss":"physical appearance","ms":[["kelihatan"]],"src":"wn"}
 {"en":"look","pos":"noun","gloss":"the general atmosphere of a place or situation and the effect that it has on people","ms":[["semangat"]],"src":"wn"}
-{"en":"look at","pos":"verb","gloss":"take into consideration for exemplifying purposes","ms":[["menimbangkan"],["membilangkan"],["mempertimbangkan"],["membilang"]],"src":"wn"}
+{"en":"look at","pos":"verb","gloss":"take into consideration for exemplifying purposes","ms":[["menimbangkan"],["mempertimbangkan"]],"src":"wn"}
 {"en":"look for","pos":"verb","gloss":"search for; seek","ms":[["mencari"]],"src":"enwikt"}
-{"en":"look into","pos":"verb","gloss":"investigate scientifically","ms":[["mengulik"],["mengusut"],["menyelidiki"]],"src":"wn"}
+{"en":"look into","pos":"verb","gloss":"investigate scientifically","ms":[["mengulik"],["menyelidiki"]],"src":"wn"}
 {"en":"look into","pos":"verb","gloss":"examine so as to determine accuracy, quality, or condition","ms":[["periksa"],["mengecek"]],"src":"wn"}
 {"en":"look like","pos":"verb","gloss":"to resemble, to seem to be","ms":[["sebiji"],["sebijik"],["serupa"],["macam"],["nampak"],["tampak"]],"src":"enwikt"}
 {"en":"look on","pos":"verb","gloss":"observe with attention","ms":[["lihat"]],"src":"wn"}
 {"en":"look sharp","pos":"verb","gloss":"act or move at high speed","ms":[["bergegas-gegas"],["berkejar"],["sibuk"],["cepat"]],"src":"wn"}
 {"en":"look up","pos":"verb","gloss":"used other than as an idiom","ms":[["dongak"]],"src":"enwikt"}
-{"en":"look up to","pos":"verb","gloss":"feel admiration for","ms":[["mencandui"],["mengagumi"]],"src":"wn"}
+{"en":"look up to","pos":"verb","gloss":"feel admiration for","ms":[["mengagumi"]],"src":"wn"}
 {"en":"looker","pos":"noun","gloss":"a close observer","ms":[["penonton"],["pemerhati"],["saksi"]],"src":"wn"}
 {"en":"looker","pos":"noun","gloss":"a very attractive or seductive looking woman","ms":[["jelita"],["cantik"],["jelitawan"],["lawa"]],"src":"wn"}
 {"en":"looker-on","pos":"noun","gloss":"someone who looks on","ms":[["penonton"],["pemerhati"]],"src":"wn"}
@@ -1598,7 +1576,6 @@
 {"en":"loom","pos":"verb","gloss":"come into view indistinctly, often threateningly","ms":[["menjelma"]],"src":"wn"}
 {"en":"loom","pos":"verb","gloss":"appear very large or occupy a commanding position","ms":[["membimbangkan"]],"src":"wn"}
 {"en":"loom","pos":"verb","gloss":"hang over, as of something threatening, dark, or menacing","ms":[["merintih"]],"src":"wn"}
-{"en":"loon","pos":"noun","gloss":"large somewhat primitive fish-eating diving bird of the northern hemisphere having webbed feet placed far back","ms":[["penyelam"]],"src":"wn"}
 {"en":"loonie","pos":"noun","gloss":"the basic unit of money in Canada","ms":[["Dolar Kanada"]],"src":"wn"}
 {"en":"loony","pos":"adj","gloss":"informal or slang terms for mentally irregular","ms":[["sasau"],["gila"]],"src":"wn"}
 {"en":"loony bin","pos":"noun","gloss":"pejorative terms for an insane asylum","ms":[["Madhouse"]],"src":"wn"}
@@ -1642,7 +1619,6 @@
 {"en":"Lord's Prayer","pos":"noun","gloss":"the prayer that Christ gave his disciples in the Sermon on the Mount (Matthew 6:9-13)","ms":[["Doa Bapa Kami"]],"src":"wn"}
 {"en":"Lord's Supper","pos":"noun","gloss":"a Christian sacrament commemorating the Last Supper by consecrating bread and wine","ms":[["Eukaris"],["Perjamuan Tuhan"]],"src":"wn"}
 {"en":"Lord's Supper","pos":"noun","gloss":"the traditional Passover supper of Jesus with his disciples on the eve of his crucifixion","ms":[["Santapan Terakhir"]],"src":"wn"}
-{"en":"Lord's table","pos":"noun","gloss":"the table in Christian churches where communion is given","ms":[["altar"]],"src":"wn"}
 {"en":"lordliness","pos":"noun","gloss":"overbearing pride evidenced by a superior manner toward inferiors","ms":[["ketakburan"],["kebongkakan"]],"src":"wn"}
 {"en":"lordly","pos":"adj","gloss":"of or befitting a lord","ms":[["mulia"],["agung"]],"src":"wn"}
 {"en":"lordly","pos":"adj","gloss":"having or showing arrogant superiority to and disdain of those one views as unworthy","ms":[["bongkak"],["angkuh"]],"src":"wn"}
@@ -1658,8 +1634,8 @@
 {"en":"lose face","pos":"verb","gloss":"lose respect of others","ms":[["jatuh air muka"]],"src":"enwikt"}
 {"en":"lose one's mind","pos":"verb","gloss":"to become insane","ms":[["hilang akal"]],"src":"enwikt"}
 {"en":"lose weight","pos":"verb","gloss":"take off weight","ms":[["merampingkan"]],"src":"wn"}
-{"en":"loser","pos":"noun","gloss":"a contestant who loses the contest","ms":[["kalah"],["tewas"]],"src":"wn"}
-{"en":"loser","pos":"noun","gloss":"a gambler who loses a bet","ms":[["kalah"],["tewas"]],"src":"wn"}
+{"en":"loser","pos":"noun","gloss":"a contestant who loses the contest","ms":[["kalah"]],"src":"wn"}
+{"en":"loser","pos":"noun","gloss":"a gambler who loses a bet","ms":[["kalah"]],"src":"wn"}
 {"en":"loss","pos":"noun","gloss":"something that is lost","ms":[["kehilangan"],["kerugian"]],"src":"wn"}
 {"en":"loss","pos":"noun","gloss":"gradual decline in amount or activity","ms":[["keguguran"],["kehilangan"],["kerugian"]],"src":"wn"}
 {"en":"loss","pos":"noun","gloss":"the act of losing someone or something","ms":[["keguguran"],["kehilangan"]],"src":"wn"}
@@ -1673,7 +1649,7 @@
 {"en":"lot","pos":"verb","gloss":"administer or bestow, as in small portions","ms":[["mengagihkan"]],"src":"wn"}
 {"en":"lot","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["lot"],["sungguh"]],"src":"wn"}
 {"en":"lot","pos":"noun","gloss":"a parcel of land having fixed boundaries","ms":[["lot"]],"src":"wn"}
-{"en":"lot","pos":"noun","gloss":"an unofficial association of people or groups","ms":[["kelompok"],["gerombolan"],["gelombang"],["bulatan"]],"src":"wn"}
+{"en":"lot","pos":"noun","gloss":"an unofficial association of people or groups","ms":[["kelompok"],["gelombang"],["bulatan"]],"src":"wn"}
 {"en":"lot","pos":"noun","gloss":"your overall circumstances or condition in life (including everything that happens to you)","ms":[["kismet"],["kemujuran"],["habuan"],["rezeki"]],"src":"wn"}
 {"en":"loth","pos":"adj","gloss":"unwillingness to do something contrary to your custom","ms":[["enggan"]],"src":"wn"}
 {"en":"Lothian Region","pos":"noun","gloss":"a district in southeast central Scotland (south side of the Firth of Forth) and the location of Edinburgh","ms":[["Lothian Region"]],"src":"wn"}
@@ -1681,7 +1657,7 @@
 {"en":"lotion","pos":"noun","gloss":"ointment that one rubs on the skin","ms":[["losen","Brunei, Malaysia, Singapore"],["losion","Riau and Sumatra"]],"src":"enwikt"}
 {"en":"lots","pos":"adv","gloss":"to a very great degree or extent","ms":[["banyak"]],"src":"wn"}
 {"en":"lottery","pos":"noun","gloss":"scheme for the distribution of prizes by lot or chance","ms":[["loteri"]],"src":"enwikt"}
-{"en":"lotto","pos":"noun","gloss":"a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards","ms":[["bingo"],["loto"]],"src":"wn"}
+{"en":"lotto","pos":"noun","gloss":"a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards","ms":[["bingo"]],"src":"wn"}
 {"en":"lotus","pos":"noun","gloss":"plant of the genus Nelumbo","ms":[["teratai"],["seroja"]],"src":"enwikt"}
 {"en":"loud","pos":"adj","gloss":"of a sound","ms":[["kuat"],["lantang","voice"]],"src":"enwikt"}
 {"en":"loud","pos":"adv","gloss":"with relatively high volume","ms":[["kuat-kuat"],["lantang"],["kuat"]],"src":"wn"}
@@ -1701,9 +1677,9 @@
 {"en":"lounge around","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["melepak"],["menganggur"]],"src":"wn"}
 {"en":"lour","pos":"verb","gloss":"look angry or sullen, wrinkle one's forehead, as if to signal disapproval","ms":[["kernyit"],["mengernyitkan"]],"src":"wn"}
 {"en":"louse","pos":"noun","gloss":"an insect of the order Psocodea","ms":[["kutu"]],"src":"enwikt"}
-{"en":"louse up","pos":"verb","gloss":"make a mess of, destroy or ruin","ms":[["mengaduk-aduk"],["silap"],["rosak"],["memanjakan"]],"src":"wn"}
+{"en":"louse up","pos":"verb","gloss":"make a mess of, destroy or ruin","ms":[["silap"],["rosak"]],"src":"wn"}
 {"en":"lousy","pos":"adj","gloss":"infested with lice","ms":[["berkutu"]],"src":"wn"}
-{"en":"lout","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"],["tongkol"]],"src":"wn"}
+{"en":"lout","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"]],"src":"wn"}
 {"en":"louver","pos":"noun","gloss":"one of a set of parallel slats in a door or window to admit air and reject rain","ms":[["ram"]],"src":"wn"}
 {"en":"louvre","pos":"noun","gloss":"one of a set of parallel slats in a door or window to admit air and reject rain","ms":[["ram"]],"src":"wn"}
 {"en":"love","pos":"noun","gloss":"strong affection","ms":[["cinta","romantic"],["sayang","familial, platonic"]],"src":"enwikt"}
@@ -1714,13 +1690,12 @@
 {"en":"love handle","pos":"noun","gloss":"protruding area of fat on the side of the body","ms":[["geleber pinggang"]],"src":"enwikt"}
 {"en":"love letter","pos":"noun","gloss":"letter about the author's love","ms":[["surat cinta"]],"src":"enwikt"}
 {"en":"love story","pos":"noun","gloss":"a story dealing with love","ms":[["hikayat"]],"src":"wn"}
-{"en":"love-in-a-mist","pos":"noun","gloss":"tropical American passion flower with finely dissected bracts","ms":[["letup-letup"]],"src":"wn"}
 {"en":"loveliness","pos":"noun","gloss":"the quality of being good looking and attractive","ms":[["kecantikan"]],"src":"wn"}
-{"en":"lovelorn","pos":"adj","gloss":"unhappy in love","ms":[["merana"],["patah hati"],["kecewa"]],"src":"wn"}
+{"en":"lovelorn","pos":"adj","gloss":"unhappy in love","ms":[["patah hati"],["kecewa"]],"src":"wn"}
 {"en":"lovely","pos":"adj","gloss":"appealing to the emotions as well as the eye","ms":[["jelita"],["cantik"]],"src":"wn"}
 {"en":"lover","pos":"noun","gloss":"one who loves another person","ms":[["kekasih"]],"src":"enwikt"}
 {"en":"lovesick","pos":"adj","gloss":"having an aching desire for one's beloved","ms":[["angau"]],"src":"enwikt"}
-{"en":"lovesome","pos":"adj","gloss":"having or displaying warmth or affection","ms":[["menyayangi"],["sayang"],["pengasih"],["penyayang"],["manis"]],"src":"wn"}
+{"en":"lovesome","pos":"adj","gloss":"having or displaying warmth or affection","ms":[["sayang"],["pengasih"],["penyayang"],["manis"]],"src":"wn"}
 {"en":"loving cup","pos":"noun","gloss":"a large metal vessel with two handles that is awarded as a trophy to the winner of a competition","ms":[["piala"]],"src":"wn"}
 {"en":"low","pos":"adj","gloss":"close to the ground","ms":[["rendah"]],"src":"enwikt"}
 {"en":"low","pos":"noun","gloss":"a low level or position or degree","ms":[["rendah"]],"src":"wn"}
@@ -1730,18 +1705,18 @@
 {"en":"Low German","pos":"noun","gloss":"a German dialect spoken in northern Germany","ms":[["Jerman Rendah"]],"src":"wn"}
 {"en":"low temperature","pos":"noun","gloss":"the absence of heat","ms":[["dingin"],["kesejukan"],["sejuk"],["kedinginan"]],"src":"wn"}
 {"en":"low-cost","pos":"adj","gloss":"that you have the financial means for","ms":[["terjangkau"]],"src":"wn"}
-{"en":"low-down","pos":"adj","gloss":"of the most contemptible kind","ms":[["bangsat"],["hina"],["keji"],["jelik"]],"src":"wn"}
+{"en":"low-down","pos":"adj","gloss":"of the most contemptible kind","ms":[["bangsat"],["hina"]],"src":"wn"}
 {"en":"low-key","pos":"adj","gloss":"restrained in style or quality","ms":[["tertahan"]],"src":"wn"}
 {"en":"low-keyed","pos":"adj","gloss":"restrained in style or quality","ms":[["tertahan"]],"src":"wn"}
 {"en":"low-level","pos":"adj","gloss":"lower in rank or importance","ms":[["bawahan"],["subordinat"]],"src":"wn"}
 {"en":"low-priced","pos":"adj","gloss":"that you have the financial means for","ms":[["terjangkau"]],"src":"wn"}
 {"en":"low-set","pos":"adj","gloss":"short and thick","ms":[["kompot"],["kontot"]],"src":"wn"}
-{"en":"low-spirited","pos":"adj","gloss":"filled with melancholy and despondency","ms":[["bermuram"],["kilan"],["lemah semangat"]],"src":"wn"}
+{"en":"low-spirited","pos":"adj","gloss":"filled with melancholy and despondency","ms":[["bermuram"],["lemah semangat"]],"src":"wn"}
 {"en":"low-toned","pos":"adj","gloss":"very low in volume","ms":[["perlahan"],["rendah"]],"src":"wn"}
 {"en":"low-water mark","pos":"noun","gloss":"an extreme state of adversity","ms":[["nadir"]],"src":"wn"}
 {"en":"lowbred","pos":"adj","gloss":"(of persons) lacking in refinement or grace","ms":[["kurang ajar"],["biadab"]],"src":"wn"}
 {"en":"Löwchen","pos":"noun","gloss":"Löwchen","ms":[["anjing singa kecil"]],"src":"enwikt"}
-{"en":"lower","pos":"verb","gloss":"move something or somebody to a lower position","ms":[["melorotkan"],["surut"],["merendahkan"]],"src":"wn"}
+{"en":"lower","pos":"verb","gloss":"move something or somebody to a lower position","ms":[["melorotkan"],["merendahkan"]],"src":"wn"}
 {"en":"lower","pos":"verb","gloss":"set lower","ms":[["melorotkan"]],"src":"wn"}
 {"en":"lower","pos":"verb","gloss":"make lower or quieter","ms":[["melorotkan"]],"src":"wn"}
 {"en":"lower","pos":"noun","gloss":"the lower of two berths","ms":[["bawah"]],"src":"wn"}
@@ -1750,16 +1725,13 @@
 {"en":"Lower Egypt","pos":"noun","gloss":"one of the two main administrative districts of Egypt","ms":[["Lower Egypt"],["Mesir Bawah"],["Mesir Hilir"]],"src":"wn"}
 {"en":"lower jaw","pos":"noun","gloss":"the jaw in vertebrates that is hinged to open the mouth","ms":[["mandibel"],["tulang rahang"]],"src":"wn"}
 {"en":"lower jawbone","pos":"noun","gloss":"the jaw in vertebrates that is hinged to open the mouth","ms":[["mandibel"],["tulang rahang"]],"src":"wn"}
-{"en":"lower limit","pos":"noun","gloss":"the smallest possible quantity","ms":[["minimum"]],"src":"wn"}
 {"en":"Lower Saxony","pos":"noun","gloss":"a state in northwestern Germany","ms":[["Lower Saxony"],["Sachsen Hilir"],["Saxony Bawah"]],"src":"wn"}
 {"en":"Lower-Normandy","pos":"noun","gloss":"a division of Normandy","ms":[["Basse-Normandie"],["Lower-Normandy"]],"src":"wn"}
-{"en":"lower-ranking","pos":"adj","gloss":"inferior in rank or status","ms":[["bawahan"]],"src":"wn"}
 {"en":"lowest common multiple","pos":"noun","gloss":"the smallest multiple that is exactly divisible by every member of a set of numbers","ms":[["kelipatan persekutuan terkecil"]],"src":"wn"}
 {"en":"lowland","pos":"noun","gloss":"area which is lower than surroundings","ms":[["tanah pamah"],["tanah rendah"]],"src":"enwikt"}
 {"en":"lowland","pos":"adj","gloss":"of relatively low or level country","ms":[["tanah pamah"]],"src":"wn"}
 {"en":"lowlife","pos":"noun","gloss":"a person who is deemed to be despicable or contemptible","ms":[["anjing"],["gelandangan"],["cacat"]],"src":"wn"}
-{"en":"lowly","pos":"adj","gloss":"low or inferior in station or quality","ms":[["daif"],["hina"],["malap"]],"src":"wn"}
-{"en":"lowly","pos":"adj","gloss":"inferior in rank or status","ms":[["bawahan"]],"src":"wn"}
+{"en":"lowly","pos":"adj","gloss":"low or inferior in station or quality","ms":[["hina"]],"src":"wn"}
 {"en":"Loxodonta","pos":"noun","gloss":"a genus of Elephantidae","ms":[["Loxodonta"]],"src":"wn"}
 {"en":"Loxodonta africana","pos":"noun","gloss":"an elephant native to Africa having enormous flapping ears and ivory tusks","ms":[["Gajah Afrika"]],"src":"wn"}
 {"en":"loyal","pos":"adj","gloss":"firm in allegiance to a person or institution","ms":[["setia"],["loyal"]],"src":"enwikt"}
@@ -1773,7 +1745,7 @@
 {"en":"Lu","pos":"noun","gloss":"a trivalent metallic element of the rare earth group","ms":[["lu"],["lutetium"]],"src":"wn"}
 {"en":"Luanda","pos":"noun","gloss":"port city on Atlantic coast","ms":[["Luanda"]],"src":"wn"}
 {"en":"Lubavitch","pos":"noun","gloss":"a town in Belarus that was the center of the Chabad movement for a brief period during the 19th century","ms":[["Lubavitch"]],"src":"wn"}
-{"en":"lubber","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"],["tongkol"]],"src":"wn"}
+{"en":"lubber","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"]],"src":"wn"}
 {"en":"Lubbock","pos":"noun","gloss":"a city in northwest Texas to the south of Amarillo","ms":[["Lubbock"]],"src":"wn"}
 {"en":"lube","pos":"noun","gloss":"a substance capable of reducing friction by making surfaces smooth or slippery","ms":[["pelincir"]],"src":"wn"}
 {"en":"lube","pos":"verb","gloss":"apply a lubricant to","ms":[["melincirkan"]],"src":"wn"}
@@ -1788,14 +1760,13 @@
 {"en":"lubricious","pos":"adj","gloss":"characterized by lust","ms":[["gasang"]],"src":"wn"}
 {"en":"Lubumbashi","pos":"noun","gloss":"a city in southeastern Congo near the border with Zambia","ms":[["Elisabethville"],["Lubumbashi"]],"src":"wn"}
 {"en":"Lucania","pos":"noun","gloss":"a region of southern Italy (forming the instep of the Italian `boot')","ms":[["Basilicata"],["Lucania"]],"src":"wn"}
-{"en":"lucent","pos":"adj","gloss":"softly bright or radiant","ms":[["bercahaya"],["cemerlang"],["terang"]],"src":"wn"}
+{"en":"lucent","pos":"adj","gloss":"softly bright or radiant","ms":[["cemerlang"],["terang"]],"src":"wn"}
 {"en":"lucerne","pos":"noun","gloss":"important European leguminous forage plant with trifoliate leaves and blue-violet flowers grown widely as a …","ms":[["alfalfa"]],"src":"wn"}
 {"en":"lucid","pos":"adj","gloss":"(of language) transparently clear","ms":[["jelas"]],"src":"wn"}
 {"en":"lucid","pos":"adj","gloss":"having a clear mind","ms":[["waras"]],"src":"wn"}
 {"en":"lucid","pos":"adj","gloss":"transmitting light","ms":[["jernih"],["jarang"],["bersinar"]],"src":"wn"}
 {"en":"lucid dream","pos":"noun","gloss":"lucid dream","ms":[["mimpi waras"]],"src":"enwikt"}
 {"en":"lucidity","pos":"noun","gloss":"free from obscurity and easy to understand","ms":[["kebeningan"],["kejelasan"],["kejernihan"],["keterangan"]],"src":"wn"}
-{"en":"lucidity","pos":"noun","gloss":"a lucid state of mind","ms":[["kewarasan"]],"src":"wn"}
 {"en":"lucidness","pos":"noun","gloss":"free from obscurity and easy to understand","ms":[["kebeningan"],["kejelasan"],["kejernihan"],["keterangan"]],"src":"wn"}
 {"en":"Lucifer","pos":"noun","gloss":"(Judeo-Christian and Islamic religions) chief spirit of evil and adversary of God","ms":[["Beelzebub"],["syaitan"],["setan"],["hantu"]],"src":"wn"}
 {"en":"Lucifer","pos":"noun","gloss":"a planet (usually Venus) seen just before sunrise in the eastern sky","ms":[["bintang kejora"],["fosforus"]],"src":"wn"}
@@ -1845,16 +1816,15 @@
 {"en":"lumen","pos":"noun","gloss":"SI-unit for luminous flux","ms":[["lumen"]],"src":"enwikt"}
 {"en":"luminance","pos":"noun","gloss":"the quality of being luminous","ms":[["terang"],["cerah"],["kecerahan"]],"src":"wn"}
 {"en":"luminary","pos":"noun","gloss":"a celebrity who is an inspiration to others","ms":[["pembesar"],["tokoh"]],"src":"wn"}
-{"en":"luminescence","pos":"noun","gloss":"light from nonthermal sources","ms":[["bercahaya"]],"src":"wn"}
 {"en":"luminosity","pos":"noun","gloss":"the quality of being luminous","ms":[["terang"],["cerah"],["kecerahan"]],"src":"wn"}
 {"en":"luminous","pos":"adj","gloss":"emitting light; glowing brightly","ms":[["berkilau"]],"src":"enwikt"}
 {"en":"luminous intensity","pos":"noun","gloss":"measure of light","ms":[["keamatan berluminositi"]],"src":"enwikt"}
 {"en":"luminousness","pos":"noun","gloss":"the quality of being luminous","ms":[["terang"],["cerah"],["kecerahan"]],"src":"wn"}
-{"en":"lummox","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"],["tongkol"]],"src":"wn"}
+{"en":"lummox","pos":"noun","gloss":"an awkward stupid person","ms":[["bongok"]],"src":"wn"}
 {"en":"lump","pos":"noun","gloss":"something that protrudes, sticks out, or sticks together; a cluster or blob; a mound, hill, or group","ms":[["ketul"],["ketulan","of food"]],"src":"enwikt"}
 {"en":"lumpenproletariat","pos":"noun","gloss":"in Marxism: the lowest stratum of the proletariat","ms":[["proletar hina"]],"src":"enwikt"}
 {"en":"lumpy","pos":"adj","gloss":"like or containing small sticky lumps","ms":[["bergumpal"],["berketul-ketul"]],"src":"wn"}
-{"en":"lunacy","pos":"noun","gloss":"obsolete terms for legal insanity","ms":[["sakit jiwa"],["kegilaan"],["gila"]],"src":"wn"}
+{"en":"lunacy","pos":"noun","gloss":"obsolete terms for legal insanity","ms":[["kegilaan"],["gila"]],"src":"wn"}
 {"en":"lunar","pos":"adj","gloss":"of, pertaining to, or resembling the Moon","ms":[["bulan"],["cendera"],["kebulanan"],["qamari"]],"src":"enwikt"}
 {"en":"lunar calendar","pos":"noun","gloss":"a calendar that measures the passage of the year according to the phases of the moon","ms":[["takwim qamari"]],"src":"enwikt"}
 {"en":"lunar eclipse","pos":"noun","gloss":"when the Earth casts its shadow over the Moon","ms":[["gerhana bulan"]],"src":"enwikt"}
@@ -1906,7 +1876,7 @@
 {"en":"lustiness","pos":"noun","gloss":"the property of being strong and healthy in constitution","ms":[["lasak"]],"src":"wn"}
 {"en":"lustre","pos":"noun","gloss":"a surface coating for ceramics or porcelain","ms":[["kilauan"]],"src":"wn"}
 {"en":"lustre","pos":"noun","gloss":"a quality that outshines the usual","ms":[["keindahan"]],"src":"wn"}
-{"en":"lustrous","pos":"adj","gloss":"made smooth and bright by or as if by rubbing","ms":[["gemerlap"],["bergilap"]],"src":"wn"}
+{"en":"lustrous","pos":"adj","gloss":"made smooth and bright by or as if by rubbing","ms":[["bergilap"]],"src":"wn"}
 {"en":"lustrous","pos":"adj","gloss":"reflecting light","ms":[["berkilau"],["berkilat"],["bersinar"]],"src":"wn"}
 {"en":"lusty","pos":"adj","gloss":"endowed with or exhibiting great bodily or mental health","ms":[["semangat"]],"src":"wn"}
 {"en":"lusus naturae","pos":"noun","gloss":"a person or animal that is markedly unusual or deformed","ms":[["ganjil"]],"src":"wn"}
@@ -1956,7 +1926,7 @@
 {"en":"Lycia","pos":"noun","gloss":"an ancient region on the coast of southwest Asia Minor","ms":[["Lycia"]],"src":"wn"}
 {"en":"Lycopersicon esculentum","pos":"noun","gloss":"native to South America","ms":[["tomato"]],"src":"wn"}
 {"en":"Lydia","pos":"noun","gloss":"an ancient region on the coast of western Asia Minor","ms":[["Lydia"]],"src":"wn"}
-{"en":"lying","pos":"noun","gloss":"the deliberate act of deviating from the truth","ms":[["pendustaan"],["pembohongan"],["dongeng"],["rekaan"]],"src":"wn"}
+{"en":"lying","pos":"noun","gloss":"the deliberate act of deviating from the truth","ms":[["pendustaan"],["pembohongan"],["dongeng"]],"src":"wn"}
 {"en":"lying in wait","pos":"noun","gloss":"the act of concealing yourself and lying in wait to attack by surprise","ms":[["serang hendap"],["jerat"]],"src":"wn"}
 {"en":"lying under oath","pos":"noun","gloss":"criminal offense of making false statements under oath","ms":[["sumpah bohong"]],"src":"wn"}
 {"en":"lying-in","pos":"noun","gloss":"concluding state of pregnancy","ms":[["pelahiran"],["buruh"]],"src":"wn"}

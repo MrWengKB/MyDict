@@ -6,7 +6,7 @@
 {"id":"ms_gabenor","k":"gabenor","pos":["noun"],"en":[{"def":"governor","src":"enwikt"}],"pri":14}
 {"id":"ms_gabenor_jeneral","k":"gabenor jeneral","pos":["noun"],"en":[{"def":"governor general","tag":["history","politics"],"src":"enwikt"}],"pri":11}
 {"id":"ms_gabir","k":"gabir","pos":["adj"],"en":[{"def":"awkward, clumsy","src":"manual"}],"pri":1}
-{"id":"ms_Gabon","k":"Gabon","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Gabonese","src":"wn"}],"pri":5}
+{"id":"ms_Gabon","k":"Gabon","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Gabon","src":"manual"}],"pri":5}
 {"id":"ms_gabung","k":"gabung","pos":["verb"],"forms":["gabungan","penggabungan","menggabungkan","bergabung","menggabung"],"ms":[{"def":"Membentuk satu benda atau kumpulan besar bersama-sama daripada dua atau lebih kumpulan kecil.","src":"mswikt"},{"def":"Menuruti atau menyertai suatu kelompok.","src":"mswikt"}],"en":[{"def":"to combine","src":"enwikt"}],"pri":34}
 {"id":"ms_gabungan","k":"gabungan","pos":["noun"],"root":"gabung","ms":[{"def":"Dua atau lebih benda atau perkara yang bergabung dalam kumpulan.","src":"mswikt"}],"en":[{"def":"combination","note":"mathematics: one or more elements selected without regard of the order","src":"enwikt"},{"def":"coalition","note":"group of organizations","src":"enwikt"},{"def":"confederation","note":"union or alliance","src":"enwikt"}],"pri":53}
 {"id":"ms_Gabungan_Switzerland","k":"Gabungan Switzerland","pos":["name"],"en":[{"def":"Swiss Confederation","note":"official name of Switzerland","src":"enwikt"}],"pri":5}
@@ -59,7 +59,7 @@
 {"id":"ms_gajih","k":"gajih","pos":["noun"],"en":[{"def":"fat, lard","src":"manual"}],"pri":1}
 {"id":"ms_gaji_hari","k":"gaji hari","ms":[{"def":"Gaji berdasarkan bilangan hari seseorang itu sebenarnya bekerja.","src":"mswikt"}],"pri":6}
 {"id":"ms_gaji_minimum","k":"gaji minimum","pos":["noun"],"en":[{"def":"minimum wage","note":"lowest rate at which an employer must legally pay an employee","src":"enwikt"}],"pri":8}
-{"id":"ms_gajul","k":"gajul","pos":["adj"],"ms":[{"def":"Degil","tag":["Kepulauan Riau"],"src":"mswikt"}],"en":[{"def":"criminal, crook, outlaw","src":"wn"}],"ex":[{"ms":"Budak ni gajul sangat lah.","src":"mswikt","s":0}],"pri":16}
+{"id":"ms_gajul","k":"gajul","pos":["adj"],"ms":[{"def":"Degil","tag":["Kepulauan Riau"],"src":"mswikt"}],"en":[{"def":"stubborn, rascally","src":"manual"}],"ex":[{"ms":"Budak ni gajul sangat lah.","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_gajus","k":"gajus","pos":["noun"],"forms":["jagus","janggus"],"en":[{"def":"cashew (tree)","src":"enwikt"},{"def":"cashew apple","src":"enwikt"},{"def":"cashew nut","src":"enwikt"}],"syn":["jambu golok","jambu monyet","janggus","jagus"],"pri":20}
 {"id":"ms_gak","k":"gak","pos":["adv","noun"],"ms":[{"def":"Bentuk alternatif bagi juga","tag":["bahasa basahan","Semenanjung Malaysia"],"of":"juga","src":"mswikt","pos":"adv"}],"en":[{"def":"alternative form of juga","tag":["colloquial"],"src":"enwikt","of":"juga","pos":"adv"},{"def":"the sound that a crow makes","tag":["onomatopoeia"],"src":"enwikt","pos":"noun"},{"def":"a masonry oven","tag":["Kelantan-Pattani"],"src":"enwikt","pos":"noun"}],"ex":[{"ms":"Aku nak gi gak!","en":"I wanna go too!","src":"enwikt"}],"pri":24}
 {"id":"ms_gala","k":"gala","pos":["noun"],"en":[{"def":"resin, pitch","src":"manual"}],"pri":1}
@@ -70,7 +70,7 @@
 {"id":"ms_galaksi","k":"galaksi","pos":["noun"],"en":[{"def":"galaxy","tag":["astronomy"],"src":"enwikt"}],"pri":9}
 {"id":"ms_Galaksi_Andromeda","k":"Galaksi Andromeda","pos":["noun"],"en":[{"def":"Andromeda galaxy","src":"wn"}],"pri":0}
 {"id":"ms_galaksi_tak_nalar","k":"galaksi tak nalar","pos":["noun"],"en":[{"def":"irregular galaxy","note":"galaxy which has no spiral and is not elliptical","src":"enwikt"}],"pri":8}
-{"id":"ms_galaktosa","k":"galaktosa","pos":["noun"],"ms":[{"def":"Sejenis gula ringkas (monosakarida) yang biasanya dijumpai dalam susu dan produk berkaitan.","tag":["karbohidrat"],"src":"mswikt"}],"en":[{"def":"galactose, brain sugar","src":"wn"}],"pri":13}
+{"id":"ms_galaktosa","k":"galaktosa","pos":["noun"],"ms":[{"def":"Sejenis gula ringkas (monosakarida) yang biasanya dijumpai dalam susu dan produk berkaitan.","tag":["karbohidrat"],"src":"mswikt"}],"en":[{"def":"galactose","src":"manual"}],"pri":13}
 {"id":"ms_galang","k":"galang","pos":["noun"],"en":[{"def":"beam","note":"large piece of timber or iron","src":"enwikt"},{"def":"girder","note":"main horizontal support in a building","src":"enwikt"}],"pri":12}
 {"id":"ms_galangan","k":"galangan","pos":["noun"],"en":[{"def":"slipway","note":"sloping surface","src":"enwikt"}],"pri":9}
 {"id":"ms_galei","k":"galei","pos":["noun"],"en":[{"def":"galley","src":"manual"}],"pri":1}
@@ -258,7 +258,7 @@
 {"id":"ms_gawang","k":"gawang","pos":["noun"],"ms":[{"def":"Sepasang batang atau tiang yang disambung dengan palang.","src":"mswikt"},{"def":"Tempat cubaan memasukkan objek (seperti bola) oleh para pemain untuk memperoleh kemenangan.","tag":["sukan"],"src":"mswikt"}],"en":[{"def":"goalpost","note":"vertical side pole of a goal","src":"enwikt"}],"syn":["pagar"],"pri":34}
 {"id":"ms_gawar","k":"gawar","pos":["noun"],"ipa":"/ɡawar/","forms":["gawar-gawar","gegawar"],"ms":[{"def":"Suatu tanda larangan atau rintangan diperbuat daripada tali atau seumpamanya.","src":"mswikt"}],"pri":6}
 {"id":"ms_gawar-gawar","k":"gawar-gawar","pos":["noun"],"root":"gawar","ms":[{"def":"Tali rotan atau yang seumpamanya digantung bagi mencegah gerak masuk kerana penyakit berjangkit yang menular dan lain-lain; kuarantin.","src":"mswikt"}],"pri":6}
-{"id":"ms_gawat","k":"gawat","pos":["adj"],"forms":["kegawatan"],"ms":[{"def":"Suatu keadaan yang membawa bahaya; genting.","src":"mswikt"}],"en":[{"def":"vital, critical","src":"wn"}],"syn":["genting"],"pri":8}
+{"id":"ms_gawat","k":"gawat","pos":["adj"],"forms":["kegawatan"],"ms":[{"def":"Suatu keadaan yang membawa bahaya; genting.","src":"mswikt"}],"en":[{"def":"critical, grave","src":"manual"}],"pri":8}
 {"id":"ms_gay","k":"gay","pos":["noun"],"en":[{"def":"gay","note":"homosexual person, especially male","src":"enwikt"}],"syn":["homo","homoseksual"],"pri":18}
 {"id":"ms_gaya","k":"gaya","pos":["noun"],"forms":["penggayaan","bergaya","mengayakan","menggayakan"],"comp":["gaya bahasa","gaya hidup","gaya rambut","gaya menurun"],"ms":[{"def":"Cara sesuatu perkara dilakukan; kaedah, cara.","src":"mswikt"},{"def":"Rupa asal suatu benda yang diikuti.","src":"mswikt"},{"def":"Rupa atau ciri-ciri irama muzik.","tag":["muzik"],"src":"mswikt"},{"def":"Sikap atau ciri-ciri perwatakan seseorang.","src":"mswikt"}],"en":[{"def":"style; fashion","src":"enwikt"},{"def":"manner; way; posture","src":"enwikt"}],"syn":["fasyen","cara"],"ex":[{"ms":"Dia mempunyai gaya pemakaian yang sangat unik.","en":"She has a very unique dressing style.","src":"enwikt"}],"pri":66}
 {"id":"ms_gaya_bahasa","k":"gaya bahasa","pos":["noun"],"ms":[{"def":"Gaya, teknik atau pengolahan bahasa yang digunakan untuk menguatkan sesuatu karya.","tag":["sastera"],"src":"mswikt"}],"en":[{"def":"figure of speech; style of language or writing","src":"enwikt"}],"pri":13}
@@ -302,8 +302,8 @@
 {"id":"ms_gegancu","k":"gegancu","pos":["noun"],"en":[{"def":"sprocket","note":"toothed wheel","src":"enwikt"}],"pri":9}
 {"id":"ms_gegantung","k":"gegantung","pos":["noun"],"ms":[{"def":"Suatu kain yang dibentang atau digantung di tempat awam untuk menyiarkan suatu maklumat atau sebagai iklan.","src":"mswikt"}],"en":[{"def":"bunting (strips of material hung as decoration)","src":"enwikt"}],"syn":["pepanji","umbul-umbul"],"pri":14}
 {"id":"ms_gegap_gempita","k":"gegap gempita","pos":["adj"],"en":[{"def":"lively; boisterous; noisy","src":"enwikt"}],"syn":["riuh-rendah"],"pri":7}
-{"id":"ms_gegar","k":"gegar","pos":["verb"],"forms":["gegaran"],"ms":[{"def":"Bergerak ke pelbagai arah di tempat tetap dengan kadar yang pantas.","tag":["tak transitif"],"src":"mswikt"},{"def":"Menggerakkan ke pelbagai arah dengan kadar yang pantas.","tag":["transitif"],"src":"mswikt"},{"def":"Menyebabkan sesuatu meriah (cth. acara, tempat)","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"to rock, sway, shake","src":"wn"},{"def":"to tremble","src":"wn"}],"syn":["bergegar"],"pri":13}
-{"id":"ms_gegaran","k":"gegaran","pos":["noun"],"root":"gegar","ms":[{"def":"Perbuatan atau kejadian gegar.","src":"mswikt"}],"en":[{"def":"vibration, quiver, quivering","src":"wn"},{"def":"jar, jolt, jounce","src":"wn"},{"def":"oscillation","src":"wn"},{"def":"wobble","src":"wn"}],"pri":10}
+{"id":"ms_gegar","k":"gegar","pos":["verb"],"forms":["gegaran"],"ms":[{"def":"Bergerak ke pelbagai arah di tempat tetap dengan kadar yang pantas.","tag":["tak transitif"],"src":"mswikt"},{"def":"Menggerakkan ke pelbagai arah dengan kadar yang pantas.","tag":["transitif"],"src":"mswikt"},{"def":"Menyebabkan sesuatu meriah (cth. acara, tempat)","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"to shake, tremble","src":"manual"}],"syn":["bergegar"],"pri":13}
+{"id":"ms_gegaran","k":"gegaran","pos":["noun"],"root":"gegar","ms":[{"def":"Perbuatan atau kejadian gegar.","src":"mswikt"}],"en":[{"def":"vibration, tremor","src":"manual"}],"pri":10}
 {"id":"ms_gegasing","k":"gegasing","pos":["noun"],"en":[{"def":"gyroscope","note":"apparatus","src":"enwikt"}],"pri":8}
 {"id":"ms_gegat","k":"gegat","pos":["noun"],"ipa":"/ɡəɡat/","en":[{"def":"silverfish (type of bristletail)","src":"enwikt"}],"pri":8}
 {"id":"ms_gegeh","k":"gegeh","pos":["adj"],"ms":[{"def":"Merasa mampu padahal tidak mampu; cakap besar","tag":["kualo bangko"],"src":"mswikt"}],"pri":6}
@@ -349,7 +349,7 @@
 {"id":"ms_gelap_gguguk","k":"gelap gguguk","pos":["adj"],"ms":[{"def":"Gelap sangat (lebih kepada penggunaan cuaca)","tag":["Terengganu"],"src":"mswikt"}],"ex":[{"ms":"Doksoh gi maing bola lah petang ni, nung awang gelap gguguk doh tu, macang nok hujang lebak","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_gelap_mata","k":"gelap mata","en":[{"def":"blinded (by greed or rage)","src":"enwikt"}],"pri":6}
 {"id":"ms_gelar","k":"gelar","pos":["verb","noun"],"forms":["gelaran","digelar","menggelar","bergelar","gelari","menggelari"],"comp":["gelaran kiasan"],"alt":["gĕlar","galar"],"ms":[{"def":"Memberi suatu nama panggilan lazim kepada seseorang.","src":"mswikt","pos":"verb"}],"en":[{"def":"title (of a name)","src":"enwikt","pos":"noun"},{"def":"nickname that relates to one's characteristics or condition","src":"enwikt","pos":"noun"},{"def":"reason","tag":["dialectal","Pahang"],"src":"enwikt","pos":"noun"}],"syn":["sebab"],"pri":36}
-{"id":"ms_gelaran","k":"gelaran","pos":["noun"],"root":"gelar","ms":[{"def":"Suatu nama yang diterapkan terhadap seseorang.","src":"mswikt"},{"def":"Suatu nama yang diberi berdasarkan sikap seseorang.","src":"mswikt"}],"en":[{"def":"appellative, designation, appellation","src":"wn"},{"def":"appointment, naming","src":"wn"},{"def":"identification","src":"wn"},{"def":"nickname, cognomen, byname","src":"wn"}],"syn":["nama","sebutan"],"pri":42}
+{"id":"ms_gelaran","k":"gelaran","pos":["noun"],"root":"gelar","ms":[{"def":"Suatu nama yang diterapkan terhadap seseorang.","src":"mswikt"},{"def":"Suatu nama yang diberi berdasarkan sikap seseorang.","src":"mswikt"}],"en":[{"def":"title","src":"manual"},{"def":"nickname","src":"manual"}],"syn":["nama"],"pri":42}
 {"id":"ms_gelaran_kiasan","k":"gelaran kiasan","pos":["noun"],"en":[{"def":"sobriquet","src":"enwikt"}],"pri":6}
 {"id":"ms_gelar_kehormatan","k":"gelar kehormatan","pos":["noun"],"en":[{"def":"honorary degree, honoris causa","src":"wn"}],"pri":1}
 {"id":"ms_gelas","k":"gelas","pos":["noun"],"ipa":"/ɡəlas/","forms":["menggelas"],"ms":[{"def":"Suatu bekas tak bertangkai, lazim diperbuat daripada kaca yang digunakan sebagai tempat letak minuman.","src":"mswikt"}],"en":[{"def":"glass (drinking vessel)","src":"enwikt"}],"pri":37}
@@ -369,7 +369,7 @@
 {"id":"ms_gelembung","k":"gelembung","pos":["noun"],"en":[{"def":"balloon","note":"inflatable and buoyant object","src":"enwikt"}],"syn":["belon","buih"],"pri":16}
 {"id":"ms_gelembungan","k":"gelembungan","pos":["noun"],"en":[{"def":"balloon","note":"inflatable and buoyant object","src":"enwikt"}],"pri":8}
 {"id":"ms_gelen","k":"gelen","pos":["noun"],"ipa":"/ɡelen/","forms":["bergelen-gelen","segelen"],"en":[{"def":"exactly 4.54609 litres; an imperial gallon","src":"enwikt"}],"ex":[{"ms":"4 gelen air","en":"4 gallons of water","src":"enwikt"}],"pri":19}
-{"id":"ms_gelendong","k":"gelendong","pos":["noun"],"ms":[{"def":"Suatu batang atau silinder yang digunakan sebagai tempat gulung benang.","src":"mswikt"}],"en":[{"def":"reel","src":"wn"}],"syn":["kili-kili"],"pri":9}
+{"id":"ms_gelendong","k":"gelendong","pos":["noun"],"ms":[{"def":"Suatu batang atau silinder yang digunakan sebagai tempat gulung benang.","src":"mswikt"}],"en":[{"def":"spool, reel","src":"manual"}],"syn":["kili-kili"],"pri":9}
 {"id":"ms_geleng","k":"geleng","pos":["noun","verb"],"forms":["menggeleng","gelengan","digelengkan","menggeleng-geleng","menggelengkan","tergeleng-geleng"],"en":[{"def":"headshake","src":"enwikt","pos":"noun"},{"def":"to shake (to move the head from side to side to indicate refusal, denial, or disbelief)","src":"enwikt","pos":"verb"}],"ant":["angguk"],"ex":[{"ms":"Dia geleng kepala tanda tidak setuju.","en":"He shook his head as a sign of disagreement.","src":"enwikt"},{"ms":"Budak itu geleng bila disuruh makan ubat.","en":"The boy shook his head when told to take medicine.","src":"enwikt"}],"pri":23}
 {"id":"ms_gelengan","k":"gelengan","pos":["noun"],"root":"geleng","en":[{"def":"a shake of the head","src":"enwikt"}],"pri":7}
 {"id":"ms_gelenggang","k":"gelenggang","pos":["noun"],"ipa":"/ɡəleŋɡaŋ/","alt":["gelinggang"],"en":[{"def":"Cassia alata (a kind tree)","src":"enwikt"}],"syn":["daun kurap","daun kupang"],"pri":6}
@@ -450,7 +450,7 @@
 {"id":"ms_gemelugut","k":"gemelugut","pos":["verb"],"en":[{"def":"to shiver","src":"manual"}],"syn":["menggeletar","menggigil","bergidik","gementar","meligih","tergigil"],"pri":1}
 {"id":"ms_gementar","k":"gementar","pos":["verb"],"en":[{"def":"to tremble, shiver","src":"manual"}],"syn":["menggeletar","menggigil","bergidik","meligih","gemelugut","tergigil"],"pri":8}
 {"id":"ms_gemerencang","k":"gemerencang","pos":["noun"],"en":[{"def":"clatter, clang","src":"manual"}],"pri":1}
-{"id":"ms_gemerlap","k":"gemerlap","pos":["adj"],"ipa":"/ɡəmərlap/","ms":[{"def":"Berkilat-kilat, berkilauan.","src":"mswikt"}],"en":[{"def":"sparkle, spark, twinkle","src":"wn"},{"def":"glitter, glisten","src":"wn"},{"def":"bright, lustrous, shining","src":"wn"}],"syn":["sinaran","kilauan","kilau","kerlipan"],"pri":7}
+{"id":"ms_gemerlap","k":"gemerlap","pos":["adj","verb"],"ipa":"/ɡəmərlap/","ms":[{"def":"Berkilat-kilat, berkilauan.","src":"mswikt","pos":"adj"}],"en":[{"def":"sparkling, glittering","src":"manual","pos":"adj"},{"def":"to sparkle, glitter","src":"manual","pos":"verb"}],"syn":["kilauan","kilau","kerlipan"],"pri":7}
 {"id":"ms_gemerlapan","k":"gemerlapan","pos":["adj"],"en":[{"def":"glittering, sparkling","src":"manual"}],"pri":1}
 {"id":"ms_gemilang","k":"gemilang","pos":["adj"],"ipa":"/ɡəˈmilaŋ/","forms":["kegemilangan"],"comp":["Jalur Gemilang"],"ms":[{"def":"Keadaan cahaya yang begitu terang.","src":"mswikt"},{"def":"Keadaan sesuatu yang begitu baik atau berjaya.","src":"mswikt"}],"en":[{"def":"glorious; magnificent; brilliant; resplendent","src":"enwikt"}],"syn":["cerah","cemerlang"],"pri":26}
 {"id":"ms_geming","k":"geming","pos":["verb"],"forms":["bergeming"],"en":[{"def":"to not budge; to not move; to remain motionless","tag":["dialectal","Asahan","Bilah Panai","Langkat"],"src":"enwikt"},{"def":"to budge; to move slightly","tag":["dialectal","Betawi"],"src":"enwikt"}],"pri":6}
@@ -530,7 +530,7 @@
 {"id":"ms_genyeh-genyeh","k":"genyeh-genyeh","pos":["verb"],"root":"genyeh","en":[{"def":"to rub casually or repeatedly","src":"enwikt"}],"pri":6}
 {"id":"ms_geo-","k":"geo-","pos":["prefix"],"ms":[{"def":"Bumi","src":"mswikt"}],"en":[{"def":"geo-","note":"Earth","src":"enwikt"}],"pri":14}
 {"id":"ms_geodesi","k":"geodesi","pos":["noun"],"en":[{"def":"geodesy","src":"wn"}],"pri":1}
-{"id":"ms_geofizik","k":"geofizik","pos":["noun"],"root":"fizik","ms":[{"def":"Bidang kajian berkenaan sifat-sifat dan perubahan fizik dalam geologi Bumi.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"geophysical","src":"wn"},{"def":"geophysics, geophysical science","src":"wn"}],"pri":7}
+{"id":"ms_geofizik","k":"geofizik","pos":["noun"],"root":"fizik","ms":[{"def":"Bidang kajian berkenaan sifat-sifat dan perubahan fizik dalam geologi Bumi.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"geophysics, geophysical science","src":"wn"}],"pri":7}
 {"id":"ms_geografi","k":"geografi","pos":["noun"],"ipa":"/ɡeoɡrafi/","forms":["biogeografi"],"ms":[{"def":"Bidang ilmu berkenaan struktur fizikal, iklim dan penduduk Bumi secara amnya.","src":"mswikt"}],"en":[{"def":"geography (study of physical structure and inhabitants of the Earth)","src":"enwikt"}],"syn":["ilmu alam"],"pri":41}
 {"id":"ms_geokimia","k":"geokimia","pos":["noun"],"root":"kimia","ms":[{"def":"Bidang yang menerapkan konsep kimia dalam kajian-kajian berkenaan aktiviti geologi.","tag":["kimia","geologi"],"src":"mswikt"}],"en":[{"def":"geochemistry","src":"wn"}],"pri":7}
 {"id":"ms_geokimia_hayat","k":"geokimia hayat","pos":["noun"],"en":[{"def":"biogeochemistry","src":"enwikt"}],"pri":8}
@@ -539,7 +539,7 @@
 {"id":"ms_geometri","k":"geometri","pos":["noun"],"ms":[{"def":"Bidang matematik yang dikhususkan kepada garisan, sudut dan bentuk.","tag":["matematik"],"src":"mswikt"}],"en":[{"def":"geometry","note":"branch of mathematics","src":"enwikt"}],"pri":20}
 {"id":"ms_geomorfologi","k":"geomorfologi","pos":["noun"],"root":"morfologi","ms":[{"def":"Bidang geologi berkenaan pembentukan dan ciri-ciri bentuk muka bumi.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"geomorphology","note":"the study of landforms","src":"enwikt"}],"pri":24}
 {"id":"ms_geopegun","k":"geopegun","pos":["adj"],"en":[{"def":"geostationary","note":"fixed distance orbit","src":"enwikt"}],"pri":8}
-{"id":"ms_geopolitik","k":"geopolitik","pos":["noun"],"root":"politik","ms":[{"def":"Bidang politik berkenaan kajian kesan geografi terhadap keadaan politik suatu tempat.","src":"mswikt"}],"en":[{"def":"geopolitical","src":"wn"},{"def":"geopolitics","src":"wn"}],"pri":7}
+{"id":"ms_geopolitik","k":"geopolitik","pos":["noun"],"root":"politik","ms":[{"def":"Bidang politik berkenaan kajian kesan geografi terhadap keadaan politik suatu tempat.","src":"mswikt"}],"en":[{"def":"geopolitics","src":"wn"}],"pri":7}
 {"id":"ms_George_Town","k":"George Town","pos":["name"],"en":[{"def":"George Town, a capital in Penang, Malaysia","src":"enwikt"},{"def":"George Town, a capital in Cayman Islands","src":"enwikt"}],"pri":5}
 {"id":"ms_Georgia","k":"Georgia","pos":["name"],"ms":[{"def":"Sebuah negara di kawasan Kaukasus Eropah.","src":"mswikt"},{"def":"Sebuah negeri di Amerika Syarikat.","src":"mswikt"}],"en":[{"def":"Georgian","note":"pertaining to the country, people or language of Georgia","src":"enwikt"},{"def":"Georgia","note":"country of the Caucasus","src":"enwikt"}],"pri":16}
 {"id":"ms_Georgia,_Amerika_Syarikat","k":"Georgia, Amerika Syarikat","pos":["noun"],"en":[{"def":"Georgia (US state)","src":"manual"}],"syn":["Georgia","Republik Georgia"],"pri":0}
@@ -607,7 +607,7 @@
 {"id":"ms_germanium","k":"germanium","pos":["noun"],"ipa":"[ɡə(r)maniom]","en":[{"def":"germanium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_gerobok","k":"gerobok","pos":["noun"],"forms":["bergerobok","menggerobok"],"en":[{"def":"cupboard","tag":["Singapore","Malaysia (Johor)"],"src":"enwikt"}],"syn":["lemari"],"pri":19}
 {"id":"ms_geroda","k":"geroda","pos":["noun"],"en":[{"def":"garuda; the winged mount of the Hindu divinity Vishnu","tag":["classical"],"src":"enwikt"},{"def":"griffin","tag":["by extension","fantasy"],"src":"enwikt"}],"pri":6}
-{"id":"ms_gerombolan","k":"gerombolan","pos":["noun"],"ms":[{"def":"Ramai orang yang bersama-sama; kumpulan.","src":"mswikt"}],"en":[{"def":"gang, pack, ring","src":"wn"},{"def":"band, circle, lot","src":"wn"},{"def":"crowd, bunch","src":"wn"},{"def":"crew, work party","src":"wn"}],"syn":["kelompok"],"pri":19}
+{"id":"ms_gerombolan","k":"gerombolan","pos":["noun"],"ms":[{"def":"Ramai orang yang bersama-sama; kumpulan.","src":"mswikt"}],"en":[{"def":"gang, band, group","src":"manual"}],"syn":["kelompok"],"pri":19}
 {"id":"ms_gerongga","k":"gerongga","pos":["adj"],"en":[{"def":"hollow","src":"wn"}],"pri":1}
 {"id":"ms_gerontokrasi","k":"gerontokrasi","pos":["noun"],"en":[{"def":"gerontocracy","note":"government by elders","src":"enwikt"}],"pri":8}
 {"id":"ms_gerontologi","k":"gerontologi","pos":["noun"],"en":[{"def":"gerontology","src":"manual"}],"pri":1}
@@ -626,9 +626,9 @@
 {"id":"ms_gerutu","k":"gerutu","pos":["adj","verb"],"forms":["menggerutu","bergerutu","gerutuan"],"en":[{"def":"rough; bumpy; knobby (having an uneven surface, like a toad's skin or tree bark)","src":"enwikt","pos":"adj"},{"def":"to grumble; to complain; to mutter (to express annoyance or dissatisfaction in a low voice)","src":"enwikt","pos":"verb"}],"syn":["kasar","kesat","rungut","bebel","leter"],"ant":["licin","halus"],"ex":[{"ms":"Kulit katak puru itu nampak gerutu.","en":"The toad's skin looks bumpy.","src":"enwikt"},{"ms":"Pekerja itu gerutu apabila disuruh kerja lebih masa.","en":"The worker grumbled when told to work overtime.","src":"enwikt"},{"ms":"Jangan gerutu di hadapan rezeki.","en":"Do not complain in front of food (blessings).","src":"enwikt"}],"pri":27}
 {"id":"ms_gerutuan","k":"gerutuan","pos":["noun"],"root":"gerutu","en":[{"def":"a grumble; a complaint","src":"enwikt"}],"pri":6}
 {"id":"ms_gesa","k":"gesa","pos":["verb"],"forms":["gesaan"],"ms":[{"def":"Menyuruh untuk melakukan satu benda secepat mungkin.","src":"mswikt"},{"def":"Menyuruh secara bersungguh-sungguh, terutamanya berkenaan sesuatu yang penting.","src":"mswikt"}],"pri":12}
-{"id":"ms_gesaan","k":"gesaan","pos":["noun"],"root":"gesa","ms":[{"def":"Perbuatan gesa.","src":"mswikt"},{"def":"Perkara yang digesa.","src":"mswikt"}],"en":[{"def":"spur, prod, goad","src":"wn"}],"pri":7}
+{"id":"ms_gesaan","k":"gesaan","pos":["noun"],"root":"gesa","ms":[{"def":"Perbuatan gesa.","src":"mswikt"},{"def":"Perkara yang digesa.","src":"mswikt"}],"en":[{"def":"urging, call, prompting","src":"manual"}],"pri":7}
 {"id":"ms_gesek","k":"gesek","pos":["verb"],"forms":["gesekan","menggesek","bergesek","penggesek"],"en":[{"def":"to rub one surface against another","src":"enwikt"},{"def":"to play stringed instruments, e.g. violins with a bow","src":"enwikt"},{"def":"to scrape off something","src":"enwikt"},{"def":"to grind with a pestle and mortar into a paste","src":"enwikt"}],"syn":["gosok","kikis","kisar"],"ex":[{"ms":"Kalau tak dapat kacang sanubar, kacang gajus pun kita boleh gesek jadi pesto.","en":"We can also grind cashew nuts into pesto if we can't get pine nuts.","src":"enwikt"}],"pri":26}
-{"id":"ms_gesekan","k":"gesekan","pos":["noun"],"root":"gesek","ms":[{"def":"Perbuatan gesek.","src":"mswikt"}],"en":[{"def":"clash, friction","src":"wn"},{"def":"rubbing","src":"wn"}],"pri":8}
+{"id":"ms_gesekan","k":"gesekan","pos":["noun"],"root":"gesek","ms":[{"def":"Perbuatan gesek.","src":"mswikt"}],"en":[{"def":"friction, rubbing","src":"manual"}],"pri":8}
 {"id":"ms_geselan","k":"geselan","pos":["noun"],"en":[{"def":"friction, rubbing","src":"manual"}],"pri":1}
 {"id":"ms_geseran","k":"geseran","pos":["noun"],"ms":[{"def":"Perihal dan gaya geser.","src":"mswikt"},{"def":"Suatu daya yang menentang objek yang bergerak, dan bertindak memperlahankan atau menghentikan objek.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"friction","src":"enwikt"}],"pri":29}
 {"id":"ms_gesit","k":"gesit","pos":["adj"],"en":[{"def":"quick, agile, nimble","tag":["Indonesian"],"src":"manual"}],"syn":["tangkas"],"pri":2}
@@ -643,7 +643,7 @@
 {"id":"ms_getah_taban","k":"getah taban","pos":["noun"],"ipa":"/ɡətah taban/","en":[{"def":"gutta-percha (a latex)","src":"enwikt"}],"syn":["getah perca"],"pri":8}
 {"id":"ms_getak","k":"getak","pos":["verb"],"ms":[{"def":"Jatuh, luruh","src":"mswikt"}],"ex":[{"ms":"Manenye getak syiling aoknye","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_getar","k":"getar","pos":["verb","noun"],"forms":["getaran"],"en":[{"def":"to tremble, vibrate","src":"manual","pos":"verb"},{"def":"vibration","src":"manual","pos":"noun"}],"pri":10}
-{"id":"ms_getaran","k":"getaran","pos":["noun"],"root":"getar","ms":[{"def":"Perihal dan gaya getar.","src":"mswikt"}],"en":[{"def":"vibration, quiver, quivering","src":"wn"},{"def":"flutter, waver, flicker","src":"wn"},{"def":"shiver, shake, tremble","src":"wn"},{"def":"oscillation","src":"wn"}],"pri":22}
+{"id":"ms_getaran","k":"getaran","pos":["noun"],"root":"getar","ms":[{"def":"Perihal dan gaya getar.","src":"mswikt"}],"en":[{"def":"vibration, tremor","src":"manual"}],"pri":22}
 {"id":"ms_getas","k":"getas","pos":["adj"],"en":[{"def":"brittle, fragile","src":"manual"}],"syn":["rapuh"],"pri":3}
 {"id":"ms_gete","k":"gete","pos":["noun"],"ms":[{"def":"Gedik","src":"mswikt"}],"pri":6}
 {"id":"ms_getek","k":"getek","pos":["noun"],"en":[{"def":"raft","src":"wn"}],"syn":["rakit"],"pri":1}
@@ -660,7 +660,7 @@
 {"id":"ms_Geylang","k":"Geylang","pos":["name"],"en":[{"def":"Geylang","note":"town in Singapore","src":"enwikt"}],"pri":5}
 {"id":"ms_ghagam","k":"ghagam","pos":["noun"],"ms":[{"def":"Tingkah laku, pelbagai jenis, atau tingkah yang bukan-bukan; ragam","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Banyak betul ghagam budak tu hari ni.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_ghago","k":"ghago","pos":["noun"],"ms":[{"def":"Keranjang; biasanya dibuat dari daun rotan","tag":["Siak"],"src":"mswikt"}],"pri":2}
-{"id":"ms_ghaib","k":"ghaib","pos":["adj"],"ms":[{"def":"Tiada atau hilang di penglihatan mata.","src":"mswikt"}],"en":[{"def":"spiritual, unearthly","src":"wn"},{"def":"occult, mystic, mysterious","src":"wn"},{"def":"to vanish, disappear, go away","src":"wn"},{"def":"occult, supernatural","src":"wn"}],"syn":["hilang","hirap","lenyap","menghilang"],"pri":30}
+{"id":"ms_ghaib","k":"ghaib","pos":["adj","verb"],"ms":[{"def":"Tiada atau hilang di penglihatan mata.","src":"mswikt","pos":"adj"}],"en":[{"def":"invisible, unseen, supernatural","src":"manual","pos":"adj"},{"def":"to vanish, disappear","src":"manual","pos":"verb"}],"syn":["hilang","hirap","menghilang"],"pri":30}
 {"id":"ms_ghairah","k":"ghairah","pos":["noun"],"forms":["keghairahan","mengghairahkan"],"en":[{"def":"passion, strong desire","src":"enwikt"}],"syn":["berahi"],"pri":22}
 {"id":"ms_ghalib","k":"ghalib","pos":["adj"],"en":[{"def":"usual, common","src":"manual"}],"pri":1}
 {"id":"ms_ghamai","k":"ghamai","pos":["verb"],"ms":[{"def":"Ramai","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Ghamai betul tempat ni.","src":"mswikt","s":0}],"pri":5}
@@ -713,7 +713,7 @@
 {"id":"ms_gilap","k":"gilap","pos":["adj","verb"],"en":[{"def":"shiny, polished","src":"manual","pos":"adj"},{"def":"to polish","src":"manual","pos":"verb"}],"syn":["memoles","mengupam","menggilap"],"pri":1}
 {"id":"ms_giling","k":"giling","pos":["verb","adj"],"forms":["tenggiling","menggiling","penggiling","penggilingan","giling-giling","gilingan","ketergilingan","tergiling"],"comp":["batu giling"],"en":[{"def":"to roll","src":"enwikt","pos":"verb"},{"def":"to revolve or tumble in motion on a surface","src":"enwikt","pos":"verb"},{"def":"(of sails, fabric, paper) to wind or furl up sth; to wrap sth around itself","tag":["rare"],"src":"enwikt","pos":"verb"},{"def":"to grind (of spices)","src":"enwikt","pos":"verb"},{"def":"ground especially to a paste","src":"enwikt","pos":"adj"}],"syn":["guling","golek","gelek","gulung","kisar","boh"],"pri":17}
 {"id":"ms_gilir","k":"gilir","pos":["verb"],"forms":["giliran"],"ms":[{"def":"Menukar atau mengambil tempat sesuatu yang berlalu; ganti.","src":"mswikt"}],"pri":19}
-{"id":"ms_giliran","k":"giliran","pos":["noun"],"root":"gilir","ms":[{"def":"Perbuatan gilir; perbuatan ganti.","src":"mswikt"}],"en":[{"def":"turn, turning","src":"wn"},{"def":"stroke, shot","src":"wn"},{"def":"throw, cam stroke","src":"wn"}],"pri":36}
+{"id":"ms_giliran","k":"giliran","pos":["noun"],"root":"gilir","ms":[{"def":"Perbuatan gilir; perbuatan ganti.","src":"mswikt"}],"en":[{"def":"turn","src":"manual"}],"pri":36}
 {"id":"ms_gilotin","k":"gilotin","pos":["noun"],"en":[{"def":"guillotine","note":"machine used for the application of capital punishment by decapitation","src":"enwikt"}],"pri":8}
 {"id":"ms_gim","k":"gim","pos":["noun"],"en":[{"def":"game","src":"manual"},{"def":"gym","src":"manual"}],"pri":1}
 {"id":"ms_gimam","k":"gimam","pos":["verb","intj"],"en":[{"def":"syllabic abbreviation of pergi mampus","tag":["Malaysia","slang","vulgar","also"],"src":"enwikt","of":"pergi mampus","pos":"verb"}],"pri":6}
@@ -753,7 +753,7 @@
 {"id":"ms_gitar_tenor","k":"gitar tenor","pos":["noun"],"en":[{"def":"tenor guitar","src":"enwikt"}],"pri":6}
 {"id":"ms_gitau","k":"gitau","pos":["verb"],"en":[{"def":"alternative spelling of bagitau","tag":["colloquial"],"src":"enwikt","of":"bagitau"}],"pri":6}
 {"id":"ms_giur","k":"giur","pos":["adj"],"forms":["menggiurkan","tergiur"],"en":[{"def":"sensual","src":"enwikt"}],"pri":6}
-{"id":"ms_gizi","k":"gizi","pos":["noun"],"ms":[{"def":"Zat makanan; nutrien","src":"mswikt"}],"en":[{"def":"food, nutrient","src":"wn"}],"pri":7}
+{"id":"ms_gizi","k":"gizi","pos":["noun"],"ms":[{"def":"Zat makanan; nutrien","src":"mswikt"}],"en":[{"def":"nutrient, nutrition","src":"manual"}],"pri":7}
 {"id":"ms_glaciologi","k":"glaciologi","pos":["noun"],"en":[{"def":"glaciology","note":"study of ice and its effect on the landscape","src":"enwikt"}],"pri":8}
 {"id":"ms_gladiator","k":"gladiator","pos":["noun"],"en":[{"def":"gladiator","src":"enwikt"}],"pri":8}
 {"id":"ms_glamor","k":"glamor","pos":["adj","noun"],"en":[{"def":"glamorous","src":"manual","pos":"adj"},{"def":"glamour","src":"manual","pos":"noun"}],"pri":1}
@@ -802,7 +802,7 @@
 {"id":"ms_gohek","k":"gohek","pos":["noun"],"ms":[{"def":"Menghidupkan enjin atau menjalankan kereta","src":"mswikt"}],"pri":6}
 {"id":"ms_goiter","k":"goiter","pos":["noun"],"en":[{"def":"goitre, goiter","src":"manual"}],"syn":["beguk","gondok"],"pri":1}
 {"id":"ms_go-kart","k":"go-kart","pos":["noun"],"en":[{"def":"go-cart","note":"a racing vehicle","src":"enwikt"}],"pri":8}
-{"id":"ms_gol","k":"gol","pos":["noun"],"ms":[{"def":"Suatu ruang atau tempat sasaran menghantar bola untuk memperoleh mata pertandingan; gawang.","tag":["sukan"],"src":"mswikt"},{"def":"Mata yang diperoleh apabila memasukkan bola ke gol.","src":"mswikt"}],"en":[{"def":"finish, destination, goal","src":"wn"}],"pri":31}
+{"id":"ms_gol","k":"gol","pos":["noun"],"ms":[{"def":"Suatu ruang atau tempat sasaran menghantar bola untuk memperoleh mata pertandingan; gawang.","tag":["sukan"],"src":"mswikt"},{"def":"Mata yang diperoleh apabila memasukkan bola ke gol.","src":"mswikt"}],"en":[{"def":"goal","src":"manual"}],"pri":31}
 {"id":"ms_Golaghat","k":"Golaghat","pos":["name"],"en":[{"def":"Golaghat","note":"city","src":"enwikt"}],"pri":5}
 {"id":"ms_golak","k":"golak","pos":["verb","adj"],"forms":["pergolakan"],"ms":[{"def":"Menjadi kacau-bilau apabila dipanaskan.","tag":["tak transitif"],"src":"mswikt","pos":"verb"},{"def":"Menjadi kacau-bilau; menjadi tidak tenang.","tag":["kiasan","tak transitif"],"src":"mswikt","pos":"verb"},{"def":"Ketawa","tag":["Riau"],"src":"mswikt","pos":"adj"}],"pri":12}
 {"id":"ms_golang","k":"golang","pos":["noun"],"ms":[{"def":"Gelang","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
@@ -815,7 +815,7 @@
 {"id":"ms_Golok","k":"Golok","pos":["name"],"en":[{"def":"Golok River, a river Malaysia and in Thailand that flows north-eastwards on the border of both countries","src":"enwikt"}],"pri":9}
 {"id":"ms_golok","k":"golok","pos":["noun"],"forms":["menggolok","bergolok"],"ms":[{"def":"Sejenis parang.","src":"mswikt"}],"en":[{"def":"a cutting tool, similar to a machete, used in agriculture and as a weapon","src":"enwikt"}],"pri":19}
 {"id":"ms_golong","k":"golong","pos":["verb"],"forms":["golongan"],"ms":[{"def":"Menyusun atau bahagi sebahagian benda menjadi beberapa kumpulan berdasarkan ciri tertentu.","src":"mswikt"}],"pri":34}
-{"id":"ms_golongan","k":"golongan","pos":["noun"],"root":"golong","ms":[{"def":"Berbilang benda yang dikumpul berdasarkan ciri tertentu; kumpulan, kelompok.","src":"mswikt"}],"en":[{"def":"class, family, category","src":"wn"},{"def":"group, grouping","src":"wn"},{"def":"radical, chemical group","src":"wn"}],"pri":52}
+{"id":"ms_golongan","k":"golongan","pos":["noun"],"root":"golong","ms":[{"def":"Berbilang benda yang dikumpul berdasarkan ciri tertentu; kumpulan, kelompok.","src":"mswikt"}],"en":[{"def":"group, class, category","src":"manual"}],"pri":52}
 {"id":"ms_Golongan_Anglikan","k":"Golongan Anglikan","pos":["name"],"en":[{"def":"Anglican Communion","note":"worldwide network of churches","src":"enwikt"}],"pri":6}
 {"id":"ms_golongan_kata","k":"golongan kata","pos":["noun"],"ms":[{"def":"Kumpulan perkataan berdasarkan sifat tatabahasanya.","tag":["tatabahasa"],"src":"mswikt"}],"en":[{"def":"part of speech","src":"enwikt"}],"pri":14}
 {"id":"ms_golongan_pemerintah","k":"golongan pemerintah","pos":["noun"],"en":[{"def":"ruling class","note":"social class","src":"enwikt"}],"pri":8}
@@ -827,7 +827,7 @@
 {"id":"ms_-gon","k":"-gon","pos":["suffix"],"en":[{"def":"-gon","note":"having a given number of internal angles","src":"enwikt"}],"pri":8}
 {"id":"ms_gonad","k":"gonad","pos":["noun"],"en":[{"def":"gonad","src":"manual"}],"pri":1}
 {"id":"ms_goncang","k":"goncang","pos":["verb"],"forms":["goncangan","menggoncang","menggoncangkan","bergoncang","penggoncang"],"alt":["guncang"],"ms":[{"def":"Mengerakkan suatu objek secara cepat-cepat ke kiri kanan atau mana-mana arah.","tag":["transitif"],"src":"mswikt"},{"def":"Tergeraknya suatu objek secara cepat-cepat.","tag":["tak transitif"],"src":"mswikt"}],"en":[{"def":"to shake","src":"enwikt"}],"syn":["bergoyang","bergegar","kocak","bergoncang"],"pri":25}
-{"id":"ms_goncangan","k":"goncangan","pos":["noun"],"root":"goncang","ms":[{"def":"Perbuatan atau kejadian goncang.","src":"mswikt"}],"en":[{"def":"jar, jolt, jounce","src":"wn"},{"def":"jerk, jerking","src":"wn"},{"def":"waggle, wag","src":"wn"}],"pri":17}
+{"id":"ms_goncangan","k":"goncangan","pos":["noun"],"root":"goncang","ms":[{"def":"Perbuatan atau kejadian goncang.","src":"mswikt"}],"en":[{"def":"shaking, jolt, shock","src":"manual"}],"pri":17}
 {"id":"ms_gondok","k":"gondok","pos":["noun"],"en":[{"def":"goitre, goiter","tag":["Indonesian"],"src":"manual"},{"def":"mumps","tag":["Indonesian"],"src":"manual"}],"syn":["beguk","gondong"],"pri":1}
 {"id":"ms_gondol","k":"gondol","pos":["adj"],"en":[{"def":"bald, bare","src":"manual"}],"pri":4}
 {"id":"ms_gondola","k":"gondola","pos":["noun"],"en":[{"def":"gondola","src":"wn"}],"pri":1}
@@ -852,10 +852,10 @@
 {"id":"ms_goreng_jeluk","k":"goreng jeluk","pos":["verb"],"en":[{"def":"to deep-fry","src":"enwikt"}],"pri":6}
 {"id":"ms_goreng_kilas","k":"goreng kilas","pos":["verb"],"en":[{"def":"to stir-fry","src":"enwikt"}],"pri":8}
 {"id":"ms_goreng_tohor","k":"goreng tohor","pos":["verb"],"en":[{"def":"to pan-fry, to shallow-fry","src":"enwikt"}],"pri":6}
-{"id":"ms_gores","k":"gores","pos":["verb"],"forms":["goresan"],"comp":["gores dan menang"],"ms":[{"def":"Mengenakan tekanan terhadap suatu permukaan hingga mengubah rupa permukaan.","src":"mswikt"}],"en":[{"def":"scratch, scrape, abrasion","src":"wn"},{"def":"prick, slit","src":"wn"},{"def":"to scratch, scrape, scratch up","src":"wn"}],"syn":["calar","goresan"],"pri":20}
+{"id":"ms_gores","k":"gores","pos":["verb","noun"],"forms":["goresan"],"comp":["gores dan menang"],"ms":[{"def":"Mengenakan tekanan terhadap suatu permukaan hingga mengubah rupa permukaan.","src":"mswikt","pos":"verb"}],"en":[{"def":"to scratch","src":"manual","pos":"verb"},{"def":"scratch, line","src":"manual","pos":"noun"}],"syn":["calar","goresan"],"pri":20}
 {"id":"ms_goresan","k":"goresan","pos":["noun"],"root":"gores","en":[{"def":"scratch, stroke","src":"manual"}],"syn":["calar","gores"],"pri":1}
 {"id":"ms_gores_api","k":"gores api","pos":["noun"],"en":[{"def":"match, friction match, lucifer","src":"wn"}],"syn":["macis","mancis"],"pri":1}
-{"id":"ms_gorila","k":"gorila","pos":["noun"],"ms":[{"def":"Suatu jenis mawas besar yang hidup di benua Afrika.","src":"mswikt"}],"en":[{"def":"gorilla, Gorilla gorilla","src":"wn"}],"pri":7}
+{"id":"ms_gorila","k":"gorila","pos":["noun"],"ms":[{"def":"Suatu jenis mawas besar yang hidup di benua Afrika.","src":"mswikt"}],"en":[{"def":"gorilla","src":"manual"}],"pri":7}
 {"id":"ms_gosip","k":"gosip","pos":["noun"],"en":[{"def":"gossip","note":"idle talk","src":"enwikt"}],"syn":["fitnah","umpatan","desas-desus"],"pri":16}
 {"id":"ms_gosok","k":"gosok","pos":["verb"],"ipa":"[ɡo.soʔ]","forms":["menggosok","menggosokkan","menggosok-gosok","digosok","gosokan","penggosokan","bergosok","gosok-gosokan","mempergosokkan","penggosok"],"comp":["abu gosok","ubat gosok"],"ms":[{"def":"Menyentuh suatu objek sambil bergesel dengan daya.","src":"mswikt"},{"def":"Melinickan suatu objek.","src":"mswikt"}],"en":[{"def":"to brush, to scour, to rub","src":"enwikt"},{"def":"to iron","src":"enwikt"},{"def":"to instigate (someone)","src":"enwikt"},{"def":"to polish, to burnish","src":"enwikt"},{"def":"to scratch on turntables; to perform turntablism","tag":["music"],"src":"enwikt"}],"syn":["sental","seterika","hasut","gilap"],"pri":31}
 {"id":"ms_gosokan","k":"gosokan","pos":["noun"],"root":"gosok","en":[{"def":"rubbing, polishing","src":"manual"}],"syn":["penggosokan"],"pri":1}
@@ -936,7 +936,7 @@
 {"id":"ms_guguran","k":"guguran","pos":["noun"],"root":"gugur","ms":[{"def":"Benda yang gugur.","src":"mswikt"}],"pri":6}
 {"id":"ms_guideline","k":"guideline","pos":["noun"],"ms":[{"def":"Garis panduan","src":"mswikt"}],"pri":6}
 {"id":"ms_guilder","k":"guilder","pos":["noun"],"en":[{"def":"guilder","note":"unit of currency","src":"enwikt"}],"pri":9}
-{"id":"ms_Guinea","k":"Guinea","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Guinean","src":"wn"}],"pri":5}
+{"id":"ms_Guinea","k":"Guinea","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Guinea","src":"manual"}],"pri":5}
 {"id":"ms_Guinea_Bissau","k":"Guinea Bissau","pos":["noun"],"en":[{"def":"Guinea-Bissau","src":"manual"}],"pri":0}
 {"id":"ms_Guinea-Bissau","k":"Guinea-Bissau","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"pri":4}
 {"id":"ms_Guinea_Khatulistiwa","k":"Guinea Khatulistiwa","pos":["name"],"ipa":"[ɡini katulisˈtiwa]","ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Equatorial Guinea","src":"enwikt"}],"pri":10}
@@ -978,18 +978,18 @@
 {"id":"ms_gumuk","k":"gumuk","pos":["noun"],"en":[{"def":"dune","note":"a ridge or hill of sand piled up by the wind","src":"enwikt"}],"pri":8}
 {"id":"ms_guna","k":"guna","pos":["noun","verb","prep"],"forms":["menggunakan","pengguna","penggunaan","berguna","kegunaan","mempergunakan","gunaan","guna-guna","kepenggunaan","kebergunaan","pergunaan"],"ms":[{"def":"Sebarang faedah yang tertakluk pada suatu barang atau perkara.","src":"mswikt","pos":"noun"},{"def":"Menerbitkan atau mengekspresikan faedah yang ada pada suatu barang atau perkara.","src":"mswikt","pos":"verb"}],"en":[{"def":"benefit","src":"enwikt","pos":"noun"},{"def":"function, use","src":"enwikt","pos":"noun"},{"def":"goodness, kindness","src":"enwikt","pos":"noun"},{"def":"for","src":"enwikt","pos":"prep"},{"def":"to use","tag":["informal"],"src":"enwikt","pos":"verb"}],"syn":["faedah","manfaat","fungsi","peranan","budi baik","kebaikan","bagi","untuk"],"ex":[{"ms":"Aku guna fon aku ni hanya untuk menelefon mak ayah aku selalunya.","en":"I usually use my phone here just to call my parents.","src":"enwikt"}],"pri":55}
 {"id":"ms_gunaan","k":"gunaan","pos":["noun"],"root":"guna","ms":[{"def":"Cabang keilmuan yang terarah kepada penggunaan di dunia nyata, berbanding ilmu teori.","src":"mswikt"}],"en":[{"def":"use","note":"function","src":"enwikt"}],"pri":14}
-{"id":"ms_guna-guna","k":"guna-guna","pos":["noun"],"root":"guna","ms":[{"def":"Sejenis jampi pemikat","src":"mswikt"}],"en":[{"def":"potion","src":"wn"}],"syn":["posyen"],"pri":13}
+{"id":"ms_guna-guna","k":"guna-guna","pos":["noun"],"root":"guna","ms":[{"def":"Sejenis jampi pemikat","src":"mswikt"}],"en":[{"def":"love charm, black magic","src":"manual"}],"pri":13}
 {"id":"ms_guna_pakai","k":"guna pakai","pos":["verb"],"en":[{"def":"to adopt; to apply","src":"enwikt"}],"pri":6}
 {"id":"ms_guna_semula","k":"guna semula","pos":["verb"],"ms":[{"def":"Menggunakan suatu barang lama atau memulihkannya menjadi suatu barang yang dapat dipakai secara normal.","src":"mswikt"}],"pri":6}
 {"id":"ms_guna_tenaga","k":"guna tenaga","pos":["noun","verb"],"en":[{"def":"employment, manpower use","src":"manual","pos":"noun"},{"def":"to employ","src":"manual","pos":"verb"}],"syn":["penggajian"],"pri":1}
 {"id":"ms_gunawan","k":"gunawan","pos":["adj"],"en":[{"def":"virtuous, noble","src":"manual"}],"pri":1}
 {"id":"ms_gundah","k":"gundah","pos":["adj"],"en":[{"def":"sad, dejected, troubled","src":"manual"}],"syn":["sedih","kuyu","sendu","bersedih hati"],"pri":2}
 {"id":"ms_gundal","k":"gundal","pos":["noun"],"en":[{"def":"tally, notch","src":"manual"}],"pri":1}
-{"id":"ms_gundik","k":"gundik","pos":["adj"],"ms":[{"def":"Anting anting; istri nikah sirih","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"concubinage","src":"wn"}],"syn":["pergundikan","selir"],"pri":16}
+{"id":"ms_gundik","k":"gundik","pos":["noun"],"ms":[{"def":"Anting anting; istri nikah sirih","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"concubine, mistress","src":"manual"}],"syn":["selir"],"pri":16}
 {"id":"ms_gundu","k":"gundu","pos":["noun"],"en":[{"def":"marble","note":"spherical ball","src":"enwikt"}],"syn":["cip","pembilang","tagan"],"pri":8}
 {"id":"ms_gundukan","k":"gundukan","pos":["noun"],"en":[{"def":"mound, heap","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_gune","k":"gune","pos":["noun"],"ms":[{"def":"Manfaat, faedah, kepentingan, atau keuntungan; guna.","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Tak ade gune.","src":"mswikt","s":0}],"pri":6}
-{"id":"ms_gunggung","k":"gunggung","pos":["noun"],"ipa":"/ɡuŋ.ɡuŋ/","forms":["menggunggung"],"ms":[{"def":"Jumlah","src":"mswikt"}],"en":[{"def":"aggregate, total, sum","src":"wn"}],"syn":["jumlah"],"pri":7}
+{"id":"ms_gunggung","k":"gunggung","pos":["noun"],"ipa":"/ɡuŋ.ɡuŋ/","forms":["menggunggung"],"ms":[{"def":"Jumlah","src":"mswikt"}],"en":[{"def":"total, sum","src":"manual"}],"syn":["jumlah"],"pri":7}
 {"id":"ms_guni","k":"guni","pos":["noun"],"ipa":"/ɡuni/","ms":[{"def":"Sejenis beg atau karung diperbuat daripada serat pokok yang digunakan sebagai tempat simpan barangan.","src":"mswikt"},{"def":"Serat yang digunakan untuk menghasilkan beg guni.","src":"mswikt"}],"en":[{"def":"sack made from natural fibre","src":"enwikt"}],"syn":["kantung","karung","menggeledah"],"pri":29}
 {"id":"ms_gunong","k":"gunong","pos":["noun"],"ms":[{"def":"Bukit yang sangat besar dan tinggi; gunung","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Tinggi betul gunong tu kalau dipandang dari jauh.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_gunting","k":"gunting","pos":["noun"],"forms":["menggunting","guntingan","bergunting","mengguntingkan","penggunting"],"comp":["tukang gunting","gunting babi","gunting pokok","gunting tiket","mata gunting"],"ms":[{"def":"Alat memotong yang berbilah dua","src":"mswikt"}],"en":[{"def":"scissors (tool used for cutting)","src":"enwikt"}],"pri":22}
@@ -1039,7 +1039,7 @@
 {"id":"ms_Gurun_Sahara","k":"Gurun Sahara","pos":["name"],"en":[{"def":"Sahara","note":"desert","src":"enwikt"}],"pri":6}
 {"id":"ms_Gurun_Taklamakan","k":"Gurun Taklamakan","pos":["noun"],"en":[{"def":"Taklamakan Desert, Taklimakan Desert","src":"wn"}],"syn":["Taklamakan Desert","Taklimakan Desert"],"pri":0}
 {"id":"ms_gus","k":"gus","pos":["adv"],"en":[{"def":"simultaneously","src":"enwikt"}],"pri":12}
-{"id":"ms_gusar","k":"gusar","pos":["noun"],"ms":[{"def":"Bimbang; risau","src":"mswikt"}],"en":[{"def":"angry","src":"wn"},{"def":"tempestuous, furious","src":"wn"},{"def":"anger, ire, choler","src":"wn"},{"def":"angriness","src":"wn"}],"syn":["berang","meradang","marah","murka"],"pri":14}
+{"id":"ms_gusar","k":"gusar","pos":["adj"],"ms":[{"def":"Bimbang; risau","src":"mswikt"}],"en":[{"def":"angry, annoyed","src":"manual"},{"def":"worried","src":"manual"}],"syn":["berang","marah"],"pri":14}
 {"id":"ms_gusi","k":"gusi","pos":["noun"],"ms":[{"def":"Bahagian daging di sekitar gigi.","src":"mswikt"}],"en":[{"def":"gum","tag":["anatomy"],"src":"enwikt"}],"pri":26}
 {"id":"ms_gusti","k":"gusti","pos":["noun"],"forms":["bergusti"],"en":[{"def":"wrestling","src":"enwikt"}],"pri":10}
 {"id":"ms_Guyana","k":"Guyana","pos":["name"],"en":[{"def":"Guyana","note":"country","src":"enwikt"}],"pri":5}

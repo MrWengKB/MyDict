@@ -87,7 +87,6 @@
 {"en":"Katmandu","pos":"noun","gloss":"the capital and largest city of Nepal","ms":[["Kathmandu"],["Katmandu"]],"src":"wn"}
 {"en":"Katowice","pos":"noun","gloss":"an industrial city of southern Poland","ms":[["Katowice"]],"src":"wn"}
 {"en":"Katsina","pos":"noun","gloss":"a city in northern Nigeria","ms":[["Katsina"]],"src":"wn"}
-{"en":"katzenjammer","pos":"noun","gloss":"loud confused noise from many sources","ms":[["kebisingan"]],"src":"wn"}
 {"en":"Kauai","pos":"noun","gloss":"an island of Hawaii to the northwest of Oahu","ms":[["Kauai"]],"src":"wn"}
 {"en":"Kauai Island","pos":"noun","gloss":"an island of Hawaii to the northwest of Oahu","ms":[["Kauai"]],"src":"wn"}
 {"en":"Kaunas","pos":"noun","gloss":"a city in central Lithuania","ms":[["Kaunas"],["Kovna"],["Kovno"]],"src":"wn"}
@@ -120,7 +119,7 @@
 {"en":"keep","pos":"verb","gloss":"keep in a certain state, position, or activity","ms":[["menegakkan"],["jaga"]],"src":"wn"}
 {"en":"keep","pos":"verb","gloss":"continue a certain state, condition, or activity","ms":[["berlangsung"],["berlanjutan"],["meneruskan"],["melestarikan"]],"src":"wn"}
 {"en":"keep","pos":"verb","gloss":"retain possession of","ms":[["menyimpan"],["menjaga"],["memelihara"]],"src":"wn"}
-{"en":"keep an eye on","pos":"verb","gloss":"follow with the eyes or the mind","ms":[["mengekori"],["mengawasi"],["menonton"]],"src":"wn"}
+{"en":"keep an eye on","pos":"verb","gloss":"follow with the eyes or the mind","ms":[["mengawasi"],["menonton"]],"src":"wn"}
 {"en":"keep apart","pos":"verb","gloss":"set apart from others","ms":[["memulaukan"]],"src":"wn"}
 {"en":"keep back","pos":"verb","gloss":"keep under control","ms":[["tahan"],["membendung"]],"src":"wn"}
 {"en":"keep back","pos":"verb","gloss":"secure and keep for possible future use or application","ms":[["menempah"]],"src":"wn"}
@@ -132,8 +131,8 @@
 {"en":"keeper","pos":"noun","gloss":"someone in charge of other people","ms":[["penjaga"],["waris"]],"src":"wn"}
 {"en":"keeper","pos":"noun","gloss":"one having charge of buildings or grounds or animals","ms":[["penjaga"],["pengawas"]],"src":"wn"}
 {"en":"keeping","pos":"noun","gloss":"the responsibility of a guardian or keeper","ms":[["perwalian"],["penjagaan"]],"src":"wn"}
-{"en":"keeping","pos":"noun","gloss":"the act of retaining something","ms":[["pengekalan"],["penahanan"],["pemilikan"]],"src":"wn"}
-{"en":"keepsake","pos":"noun","gloss":"something of sentimental value","ms":[["tanda mata"],["tanda kenangan"],["cenderamata"],["kenang-kenangan"],["peringatan"],["tinggalan"]],"src":"wn"}
+{"en":"keeping","pos":"noun","gloss":"the act of retaining something","ms":[["penahanan"],["pemilikan"]],"src":"wn"}
+{"en":"keepsake","pos":"noun","gloss":"something of sentimental value","ms":[["tanda mata"],["tanda kenangan"],["cenderamata"],["kenang-kenangan"],["peringatan"]],"src":"wn"}
 {"en":"keister","pos":"noun","gloss":"the fleshy part of the human body that you sit on","ms":[["bokong"],["burit"],["pantat"],["buntut"],["punggung"]],"src":"wn"}
 {"en":"kek lapis","pos":"noun","gloss":"layered cake","ms":[["kek lapis"]],"src":"enwikt"}
 {"en":"Kelantan","pos":"name","gloss":"state in Malaysia","ms":[["Kelantan"]],"src":"enwikt"}
@@ -150,7 +149,7 @@
 {"en":"kennel","pos":"noun","gloss":"shelter","ms":[["rumah anjing"],["rumah asu"]],"src":"enwikt"}
 {"en":"kennel","pos":"noun","gloss":"facility","ms":[["tempat perlindungan anjing"]],"src":"enwikt"}
 {"en":"Kennewick","pos":"noun","gloss":"a town in southern Washington on the Columbia River","ms":[["Kennewick"]],"src":"wn"}
-{"en":"keno","pos":"noun","gloss":"a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards","ms":[["bingo"],["loto"]],"src":"wn"}
+{"en":"keno","pos":"noun","gloss":"a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards","ms":[["bingo"]],"src":"wn"}
 {"en":"Kentucky","pos":"noun","gloss":"a state in east central United States","ms":[["Bluegrass State"],["Kentucky"]],"src":"wn"}
 {"en":"Kentucky wonder","pos":"noun","gloss":"flat-podded green bean","ms":[["kacang buncis"]],"src":"wn"}
 {"en":"Kentucky wonder bean","pos":"noun","gloss":"flat-podded green bean","ms":[["kacang buncis"]],"src":"wn"}
@@ -167,9 +166,7 @@
 {"en":"kerosene","pos":"noun","gloss":"thin, colorless fuel","ms":[["minyak tanah"]],"src":"enwikt"}
 {"en":"kerosine","pos":"noun","gloss":"a flammable hydrocarbon oil used as fuel in lamps and heaters","ms":[["kerosin"],["minyak tanah"]],"src":"wn"}
 {"en":"ketchup","pos":"noun","gloss":"tomato-vinegar based sauce","ms":[["sos tomato","Malay Peninsula, Singapore"],["saus tomat","Sumatra, Riau"]],"src":"enwikt"}
-{"en":"ketoaciduria","pos":"noun","gloss":"excessive amounts of ketone bodies in the urine as in diabetes mellitus or starvation","ms":[["kelaparan"]],"src":"wn"}
 {"en":"ketone","pos":"noun","gloss":"organic chemicals with the >CO functional group","ms":[["keton"]],"src":"enwikt"}
-{"en":"ketonuria","pos":"noun","gloss":"excessive amounts of ketone bodies in the urine as in diabetes mellitus or starvation","ms":[["kelaparan"]],"src":"wn"}
 {"en":"kettle","pos":"noun","gloss":"vessel for boiling a liquid or cooking food","ms":[["ketel"]],"src":"enwikt"}
 {"en":"kettle of fish","pos":"noun","gloss":"informal terms for a difficult situation","ms":[["kecelaruan"],["kacau-bilau"],["kekeliruan"]],"src":"wn"}
 {"en":"key","pos":"noun","gloss":"device designed to open and close a lock","ms":[["kunci"]],"src":"enwikt"}
@@ -215,7 +212,7 @@
 {"en":"kick","pos":"noun","gloss":"hit or strike with the leg or foot","ms":[["sepakan"],["tendangan"]],"src":"enwikt"}
 {"en":"kick in","pos":"verb","gloss":"contribute to some cause","ms":[["derma"]],"src":"wn"}
 {"en":"kick the bucket","pos":"verb","gloss":"pass from physical life and lose all bodily attributes and functions necessary to sustain life","ms":[["kojol"],["maut"],["mendiang"]],"src":"wn"}
-{"en":"kick up","pos":"verb","gloss":"evoke or provoke to appear or occur","ms":[["mendatangkan"],["menimbulkan"]],"src":"wn"}
+{"en":"kick up","pos":"verb","gloss":"evoke or provoke to appear or occur","ms":[["menimbulkan"]],"src":"wn"}
 {"en":"kick upstairs","pos":"verb","gloss":"give a promotion to or assign to a higher position","ms":[["pendahuluan"],["tingkat"],["menaikkan"]],"src":"wn"}
 {"en":"kickboxing","pos":"noun","gloss":"sport","ms":[["kickboxing"]],"src":"enwikt"}
 {"en":"kicking","pos":"noun","gloss":"a rhythmic thrusting movement of the legs as in swimming or calisthenics","ms":[["tendang"]],"src":"wn"}
@@ -227,7 +224,7 @@
 {"en":"kid","pos":"noun","gloss":"a young person of either sex","ms":[["anak-anak"],["kecil"],["kanak-kanak"],["budak"],["anak"]],"src":"wn"}
 {"en":"kid","pos":"noun","gloss":"a human offspring (son or daughter) of any age","ms":[["kanak-kanak"],["budak"],["anak"]],"src":"wn"}
 {"en":"kid-glove","pos":"adj","gloss":"showing skill and sensitivity in dealing with people","ms":[["bijaksana"]],"src":"wn"}
-{"en":"kidnap","pos":"verb","gloss":"take away to an undisclosed location against their will and usually in order to extract a ransom","ms":[["melarikan"],["menculik"],["culik"]],"src":"wn"}
+{"en":"kidnap","pos":"verb","gloss":"take away to an undisclosed location against their will and usually in order to extract a ransom","ms":[["menculik"],["culik"]],"src":"wn"}
 {"en":"kidnaper","pos":"noun","gloss":"someone who unlawfully seizes and detains a victim (usually for ransom)","ms":[["penculik"]],"src":"wn"}
 {"en":"kidnapper","pos":"noun","gloss":"someone who unlawfully seizes and detains a victim (usually for ransom)","ms":[["penculik"]],"src":"wn"}
 {"en":"kidnapping","pos":"noun","gloss":"the crime of taking a person against their will, sometimes for ransom","ms":[["penculikan"]],"src":"enwikt"}
@@ -263,8 +260,8 @@
 {"en":"Kinarut","pos":"name","gloss":"town in Sabah, Malaysia","ms":[["Kinarut"]],"src":"enwikt"}
 {"en":"Kinchinjunga","pos":"noun","gloss":"a mountain the Himalayas on the border between Nepal and Tibet (28,208 feet high)","ms":[["Kangchenjunga"],["Kangchengjunga"]],"src":"wn"}
 {"en":"kind","pos":"noun","gloss":"type, race, category","ms":[["jenis"]],"src":"enwikt"}
-{"en":"kind","pos":"adj","gloss":"having or showing a tender and considerate and helpful nature","ms":[["pengasih"],["penyayang"],["baik hati"]],"src":"wn"}
-{"en":"kind","pos":"adj","gloss":"agreeable, conducive to comfort","ms":[["pengasih"],["penyayang"]],"src":"wn"}
+{"en":"kind","pos":"adj","gloss":"having or showing a tender and considerate and helpful nature","ms":[["pengasih"],["baik hati"]],"src":"wn"}
+{"en":"kind","pos":"adj","gloss":"agreeable, conducive to comfort","ms":[["pengasih"]],"src":"wn"}
 {"en":"kind of","pos":"adv","gloss":"to some (great or small) extent","ms":[["sebaik-baiknya"],["seelok-eloknya"],["sebaliknya"],["juga"],["agak"]],"src":"wn"}
 {"en":"kinda","pos":"adv","gloss":"to some (great or small) extent","ms":[["sebaik-baiknya"],["seelok-eloknya"],["sebaliknya"],["juga"],["agak"]],"src":"wn"}
 {"en":"kindergarten","pos":"noun","gloss":"educational institution for young children, usually between ages 4 and 6","ms":[["tadika"],["taman didikan kanak-kanak"],["tabika"],["taman bimbingan kanak-kanak"],["kindergarten"]],"src":"enwikt"}
@@ -273,7 +270,6 @@
 {"en":"kindling","pos":"noun","gloss":"material for starting a fire","ms":[["umpan api"]],"src":"wn"}
 {"en":"kindling","pos":"noun","gloss":"the act of setting something on fire","ms":[["penyalaan"]],"src":"wn"}
 {"en":"kindly","pos":"adj","gloss":"showing or motivated by sympathy and understanding and generosity","ms":[["simpati"],["bersimpati"]],"src":"wn"}
-{"en":"kindly","pos":"adv","gloss":"in a kind manner or out of kindness","ms":[["kiranya"]],"src":"wn"}
 {"en":"kindness","pos":"noun","gloss":"the quality of being warmhearted and considerate and humane and sympathetic","ms":[["kebaikan"]],"src":"wn"}
 {"en":"kindred","pos":"noun","gloss":"group of people related by blood or marriage","ms":[["kaum"],["puak"],["suku"]],"src":"wn"}
 {"en":"kine","pos":"noun","gloss":"domesticated bovine animals as a group regardless of sex or age","ms":[["sapi"],["lembu"]],"src":"wn"}
@@ -342,7 +338,7 @@
 {"en":"kiosk","pos":"noun","gloss":"enclosed structure where cigarettes, magazines, etc are sold","ms":[["kiosk"],["kios","Indonesia"]],"src":"enwikt"}
 {"en":"kip","pos":"verb","gloss":"be asleep","ms":[["molor"],["tidur"]],"src":"wn"}
 {"en":"kip","pos":"noun","gloss":"sleep","ms":[["tidur"]],"src":"wn"}
-{"en":"kip down","pos":"verb","gloss":"prepare for sleep","ms":[["menidurkan"],["tidur"]],"src":"wn"}
+{"en":"kip down","pos":"verb","gloss":"prepare for sleep","ms":[["tidur"]],"src":"wn"}
 {"en":"Kirghiz","pos":"noun","gloss":"a landlocked republic in west central Asia bordering on northwestern China","ms":[["Kirghiz"],["Kirghizia"],["Kirghizstan"],["Kirgiz"],["Kirgizia"],["Kirgizstan"]],"src":"wn"}
 {"en":"Kirghizia","pos":"noun","gloss":"a landlocked republic in west central Asia bordering on northwestern China","ms":[["Kirghiz"],["Kirghizia"],["Kirghizstan"],["Kirgiz"],["Kirgizia"],["Kirgizstan"]],"src":"wn"}
 {"en":"Kirghizstan","pos":"noun","gloss":"a landlocked republic in west central Asia bordering on northwestern China","ms":[["Kirghiz"],["Kirghizia"],["Kirghizstan"],["Kirgiz"],["Kirgizia"],["Kirgizstan"]],"src":"wn"}
@@ -405,7 +401,7 @@
 {"en":"knickers","pos":"noun","gloss":"underpants worn by women","ms":[["seluar"],["seluar dalam"]],"src":"wn"}
 {"en":"knife","pos":"noun","gloss":"utensil or tool designed for cutting","ms":[["pisau"]],"src":"enwikt"}
 {"en":"knife","pos":"verb","gloss":"use a knife on","ms":[["mencamuk"],["tusuk"]],"src":"wn"}
-{"en":"knife thrust","pos":"noun","gloss":"a strong blow with a knife or other sharp pointed instrument","ms":[["tikaman"],["cucukan"],["tolakan"]],"src":"wn"}
+{"en":"knife thrust","pos":"noun","gloss":"a strong blow with a knife or other sharp pointed instrument","ms":[["tikaman"]],"src":"wn"}
 {"en":"knifelike","pos":"adj","gloss":"having or demonstrating ability to recognize or draw fine distinctions","ms":[["tajam"],["pedih"]],"src":"wn"}
 {"en":"knifelike","pos":"adj","gloss":"painful as if caused by a sharp instrument","ms":[["menikam"],["menusuk-nusuk"],["menusuk"],["lantang"]],"src":"wn"}
 {"en":"knight","pos":"noun","gloss":"warrior, especially of the Middle Ages","ms":[["kesatria"]],"src":"enwikt"}
@@ -422,8 +418,6 @@
 {"en":"knobbed","pos":"adj","gloss":"used of old persons or old trees","ms":[["berbonggol"],["berbonggol-bonggol"]],"src":"wn"}
 {"en":"knock","pos":"verb","gloss":"to rap one's knuckles against something","ms":[["ketuk"]],"src":"enwikt"}
 {"en":"knock","pos":"noun","gloss":"the sound of knocking (as on a door or in an engine or bearing)","ms":[["ketukan"]],"src":"wn"}
-{"en":"knock","pos":"noun","gloss":"negative criticism","ms":[["hentaman"]],"src":"wn"}
-{"en":"knock","pos":"noun","gloss":"a vigorous blow","ms":[["hentaman"]],"src":"wn"}
 {"en":"knock down","pos":"verb","gloss":"knock down with force","ms":[["merebahkan"],["menumbangkan"]],"src":"wn"}
 {"en":"knock off","pos":"verb","gloss":"take by theft","ms":[["kebas"]],"src":"wn"}
 {"en":"knock on wood","pos":"intj","gloss":"hopefully; used when undertaking such a customary action","ms":[["choi"]],"src":"enwikt"}
@@ -436,7 +430,7 @@
 {"en":"knoll","pos":"noun","gloss":"a small natural hill","ms":[["guar"],["anak bukit"],["busut"],["gundukan"]],"src":"wn"}
 {"en":"Knossos","pos":"noun","gloss":"an ancient town on Crete where Bronze Age culture flourished from about 2000 BC to 1400 BC","ms":[["Cnossos"],["Cnossus"],["Knossos"]],"src":"wn"}
 {"en":"knot","pos":"noun","gloss":"looping","ms":[["simpul"]],"src":"enwikt"}
-{"en":"knot","pos":"verb","gloss":"tangle or complicate","ms":[["kusut"],["menyulitkan"]],"src":"wn"}
+{"en":"knot","pos":"verb","gloss":"tangle or complicate","ms":[["kusut"]],"src":"wn"}
 {"en":"knotted","pos":"adj","gloss":"used of old persons or old trees","ms":[["berbonggol"],["berbonggol-bonggol"]],"src":"wn"}
 {"en":"knottiness","pos":"noun","gloss":"puzzling complexity","ms":[["kerumitan"],["masalah"]],"src":"wn"}
 {"en":"knotty","pos":"adj","gloss":"making great mental demands","ms":[["rumit"],["payah"],["sukar"],["susah"]],"src":"wn"}
@@ -451,13 +445,12 @@
 {"en":"know-how","pos":"noun","gloss":"the (technical) knowledge and skill required to do something","ms":[["kepandaian"]],"src":"wn"}
 {"en":"know-it-all","pos":"noun","gloss":"one who obnoxiously claims to be knowledgeable on a subject","ms":[["palatao","slang"]],"src":"enwikt"}
 {"en":"knowing","pos":"adj","gloss":"characterized by conscious design or purpose","ms":[["sengaja"]],"src":"wn"}
-{"en":"knowing","pos":"adj","gloss":"alert and fully informed","ms":[["berpengetahuan"]],"src":"wn"}
-{"en":"knowing","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"knowing","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"knowingness","pos":"noun","gloss":"having knowledge of","ms":[["keinsafan"],["ilmu"],["kesedaran"],["pengetahuan"]],"src":"wn"}
 {"en":"knowledge","pos":"noun","gloss":"fact of knowing about something; understanding, familiarity with information","ms":[["pengetahuan"],["ilmu"]],"src":"enwikt"}
 {"en":"knowledge","pos":"noun","gloss":"total of what is known, product of learning","ms":[["pengetahuan"],["ilmu"]],"src":"enwikt"}
 {"en":"knowledge base","pos":"noun","gloss":"database","ms":[["pangkalan pengetahuan"]],"src":"enwikt"}
-{"en":"knowledgeable","pos":"adj","gloss":"highly educated","ms":[["ilmiah"],["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
+{"en":"knowledgeable","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berpengetahuan"],["berilmu"]],"src":"wn"}
 {"en":"knowledgeable","pos":"adj","gloss":"alert and fully informed","ms":[["berpengetahuan"]],"src":"wn"}
 {"en":"knowledgeable","pos":"adj","gloss":"thoroughly acquainted through study or experience","ms":[["berpengetahuan"],["mendalam"]],"src":"wn"}
 {"en":"Knoxville","pos":"noun","gloss":"a city in eastern Tennessee on the Tennessee River","ms":[["Knoxville"]],"src":"wn"}

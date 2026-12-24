@@ -8,7 +8,7 @@
 {"id":"ms_zadah","k":"zadah","pos":["noun"],"alt":["jadah"],"en":[{"def":"bastard","tag":["formal","very rare"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Zagreb","k":"Zagreb","pos":["name"],"en":[{"def":"Zagreb","note":"capital city of Croatia","src":"enwikt"}],"pri":5}
 {"id":"ms_zahid","k":"zahid","pos":["noun"],"en":[{"def":"ascetic","note":"devotee to the practice of self-denial","src":"enwikt"}],"pri":8}
-{"id":"ms_zahir","k":"zahir","pos":["adj"],"ms":[{"def":"Kelihatan di luar, tampak dari luar.","src":"mswikt"},{"def":"Wujud luar yang kelihatan, nyata, atau dapat dilihat oleh pancaindera (lawan daripada batin); lahir, nyata, tampak","tag":["Pekanbaru"],"src":"mswikt"}],"en":[{"def":"surface","src":"wn"}],"syn":["lahir","luaran"],"ex":[{"ms":"Kemerdekaan jiwa ragamu di atas kemelaratan terbuhullah jiwa luhur kerana, kebebasan zahir pudar di bawah payong kebesaranMu.","src":"mswikt","s":0},{"ms":"Masa tengok dari zahir elok je, tak tahu lah batinnya.","src":"mswikt","s":1}],"pri":27}
+{"id":"ms_zahir","k":"zahir","pos":["adj"],"ms":[{"def":"Kelihatan di luar, tampak dari luar.","src":"mswikt"},{"def":"Wujud luar yang kelihatan, nyata, atau dapat dilihat oleh pancaindera (lawan daripada batin); lahir, nyata, tampak","tag":["Pekanbaru"],"src":"mswikt"}],"en":[{"def":"outward, visible, external","src":"manual"}],"syn":["lahir","luaran"],"ex":[{"ms":"Kemerdekaan jiwa ragamu di atas kemelaratan terbuhullah jiwa luhur kerana, kebebasan zahir pudar di bawah payong kebesaranMu.","src":"mswikt","s":0},{"ms":"Masa tengok dari zahir elok je, tak tahu lah batinnya.","src":"mswikt","s":1}],"pri":27}
 {"id":"ms_zahirnya","k":"zahirnya","pos":["noun"],"en":[{"def":"facade","note":"deceptive outward appearance","src":"enwikt"}],"pri":8}
 {"id":"ms_zair","k":"zair","pos":["noun"],"ms":[{"def":"Bahan atau bahan cecair yang mengalir dan tidak berpejal; cecair, zat air.","tag":["Siak"],"src":"mswikt"}],"syn":["cecair","zat air"],"ex":[{"ms":"Minyak tu dah berubah jadi zair.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_Zaire","k":"Zaire","pos":["name"],"en":[{"def":"Zaire","src":"enwikt"}],"pri":14}
@@ -59,14 +59,14 @@
 {"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"the present day, nowadays","src":"manual"}],"pri":1}
 {"id":"ms_zaman_silam","k":"zaman silam","en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian period","src":"manual"}],"pri":0}
-{"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambian","src":"wn"}],"pri":9}
+{"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambia","src":"manual"}],"pri":9}
 {"id":"ms_zamin","k":"zamin","pos":["noun"],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
 {"id":"ms_zamindar","k":"zamindar","pos":["noun"],"en":[{"def":"zamindar","tag":["historical"],"src":"enwikt"}],"pri":6}
 {"id":"ms_zamrud","k":"zamrud","pos":["noun"],"ipa":"[zamɾud̚]","en":[{"def":"emerald","src":"enwikt"}],"syn":["jumantan","jumanten"],"pri":9}
 {"id":"ms_zan","k":"zan","pos":["noun"],"en":[{"def":"doubt, suspicion","tag":["Islam","very rare or obsolete"],"src":"enwikt"}],"syn":["keraguan","kesangsian","kewas-wasan"],"pri":2}
 {"id":"ms_zanggi","k":"zanggi","pos":["noun"],"alt":["janggi","zenggi"],"en":[{"def":"(orang~) a black person from Africa; specifically, an Ethiopian","tag":["chiefly","classical"],"src":"enwikt"},{"def":"genie, giant","tag":["classical","loosely"],"src":"enwikt"}],"syn":["Habsyi"],"pri":6}
 {"id":"ms_zapin","k":"zapin","pos":["noun"],"ms":[{"def":"Sejenis tarian Melayu.","src":"mswikt"}],"pri":6}
-{"id":"ms_zarah","k":"zarah","pos":["noun"],"forms":["zarahan","sezarah"],"ms":[{"def":"Habuk yang halus sekali, hama.","src":"mswikt"},{"def":"Bahagian kecil sesuatu jirim.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"particle, speck, corpuscle","src":"wn"},{"def":"subatomic particle","src":"wn"}],"syn":["partikel"],"pri":34}
+{"id":"ms_zarah","k":"zarah","pos":["noun"],"forms":["zarahan","sezarah"],"ms":[{"def":"Habuk yang halus sekali, hama.","src":"mswikt"},{"def":"Bahagian kecil sesuatu jirim.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"particle, speck","src":"manual"}],"syn":["partikel"],"pri":34}
 {"id":"ms_zarah_alfa","k":"zarah alfa","pos":["noun"],"en":[{"def":"alpha particle","note":"positively charged nucleus","src":"enwikt"}],"pri":8}
 {"id":"ms_zarahan","k":"zarahan","pos":["noun"],"root":"zarah","ms":[{"def":"Suatu zarah atau benda halus yang wujud dalam udara sebagai bahan pencemar.","src":"mswikt"}],"pri":16}
 {"id":"ms_zarah_beta","k":"zarah beta","pos":["noun"],"en":[{"def":"beta particle","note":"energetic electron or positron","src":"enwikt"}],"pri":8}
@@ -158,7 +158,7 @@
 {"id":"ms_zuhur","k":"zuhur","pos":["noun"],"ipa":"[zu.ho(r)]","comp":["sembahyang","solat zuhur"],"alt":["zohor","lohor"],"en":[{"def":"midday, noon","tag":["uncommon"],"src":"enwikt"},{"def":"dhuhr (midday Islamic prayer)","tag":["Islam"],"src":"enwikt"}],"syn":["tengah hari"],"pri":16}
 {"id":"ms_zukini","k":"zukini","pos":["noun"],"ipa":"/zuːˈkiːniː/","ms":[{"def":"Salah satu jenis labu, Cucurbita pepo, yang menghasilkan buah yang boleh dimakan","src":"mswikt"}],"en":[{"def":"courgette","note":"a small marrow/squash","src":"enwikt"}],"pri":14}
 {"id":"ms_Zulhijah","k":"Zulhijah","pos":["name"],"ms":[{"def":"Bulan kedua belas dalam tahun Hijrah, antara Zulkaedah dan Muharam.","src":"mswikt"}],"en":[{"def":"Dhul Hijjah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"syn":["bulan haji"],"pri":18}
-{"id":"ms_Zulhijjah","k":"Zulhijjah","pos":["name"],"ms":[{"def":"Ejaan alternatif bagi Zulhijah","src":"mswikt"}],"en":[{"def":"Dhu'l-Hijja, Dhu'l-Hijjah, Dhu al-Hijja","src":"wn"}],"syn":["Zulhijah"],"pri":11}
+{"id":"ms_Zulhijjah","k":"Zulhijjah","pos":["name"],"ms":[{"def":"Ejaan alternatif bagi Zulhijah","src":"mswikt"}],"en":[{"def":"Dhu al-Hijjah, twelfth month of the Islamic calendar","src":"manual"}],"pri":11}
 {"id":"ms_Zulkaedah","k":"Zulkaedah","pos":["name"],"ms":[{"def":"Bulan kesebelas dalam tahun Hijrah.","src":"mswikt"}],"en":[{"def":"Dhu al-Qi'dah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"pri":9}
 {"id":"ms_zum","k":"zum","pos":["noun"],"forms":["pengezuman","zumkan","dizumkan","mengezumkan"],"comp":["kanta zum","lensa zum","zum dekat","zum jauh"],"en":[{"def":"zoom","tag":["photography"],"src":"enwikt"}],"pri":8}
 {"id":"ms_zum_dekat","k":"zum dekat","pos":["noun"],"en":[{"def":"zoom in","src":"enwikt"}],"ant":["zum jauh"],"pri":6}
