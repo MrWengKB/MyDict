@@ -53,7 +53,7 @@
 {"id":"ms_Caesar","k":"Caesar","pos":["name"],"ms":[{"def":"Gelaran maharaja Rom.","src":"manual"}],"en":[{"def":"Caesar","note":"ancient Roman family name","src":"enwikt"}],"pri":5}
 {"id":"ms_cagak","k":"cagak","pos":["noun"],"ms":[{"def":"Batang bercabang untuk menyokong.","src":"manual"}],"en":[{"def":"branch","src":"enwikt"},{"def":"pole","src":"enwikt"}],"syn":["penggembur"],"pri":8}
 {"id":"ms_cagar","k":"cagar","pos":["noun"],"en":[{"def":"deposit, pledge","src":"manual"}],"pri":1}
-{"id":"ms_cagaran","k":"cagaran","pos":["noun"],"en":[{"def":"security, collateral","src":"manual"},{"def":"deposit","src":"manual"}],"pri":4}
+{"id":"ms_cagaran","k":"cagaran","pos":["noun"],"ms":[{"def":"Barang atau wang sebagai jaminan.","src":"manual"}],"en":[{"def":"security, collateral","src":"manual"},{"def":"deposit","src":"manual"}],"pri":4}
 {"id":"ms_caghi","k":"caghi","pos":["verb"],"ms":[{"def":"Cari","tag":["Riau"],"src":"mswikt"}],"pri":2}
 {"id":"ms_cagu","k":"cagu","pos":["noun"],"ipa":"/ˈt͡ʃaɡu/ [ˈt͡ʃa.ɡu]","ms":[{"def":"Sejenis penyakit bernanah pada kuku jari.","src":"mswikt"}],"en":[{"def":"an ingrown nail","src":"enwikt"}],"syn":["cekam","kaki sebayam","kuku sebayam"],"pri":18}
 {"id":"ms_cagut","k":"cagut","pos":["verb"],"ms":[{"def":"Patuk.","src":"manual"}],"en":[{"def":"to peck","note":"to strike or pierce with the beak or similar","src":"enwikt"}],"pri":8}
@@ -231,7 +231,7 @@
 {"id":"ms_caturan","k":"caturan","pos":["noun"],"root":"catur","ms":[{"def":"Sulaman yang berpetak-petak.","src":"mswikt"}],"pri":6}
 {"id":"ms_catur_gajah","k":"catur gajah","ms":[{"def":"Permainan catur tradisional Melayu.","src":"manual"}],"en":[{"def":"elephant chess, a traditional Malay chess game","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_catur_harimau","k":"catur harimau","ms":[{"def":"Permainan catur tradisional Melayu.","src":"manual"}],"en":[{"def":"tiger chess, a traditional Malay chess game","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_catur_Jawa","k":"catur Jawa","en":[{"def":"Javanese chess, a traditional Malay chess game","src":"enwikt"}],"pri":4}
+{"id":"ms_catur_Jawa","k":"catur Jawa","ms":[{"def":"Permainan papan tradisional orang Melayu.","src":"manual"}],"en":[{"def":"Javanese chess, a traditional Malay chess game","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_caturkona","k":"caturkona","pos":["noun"],"ms":[{"def":"Rajah bersisi empat.","src":"manual"}],"en":[{"def":"quadrilateral","note":"polygon having four sides","src":"enwikt"}],"pri":8}
 {"id":"ms_catur_perang","k":"catur perang","ms":[{"def":"Permainan catur tradisional Melayu.","src":"manual"}],"en":[{"def":"war chess, a traditional Malay chess game","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_catur_sembilan","k":"catur sembilan","pos":["noun"],"ms":[{"def":"Permainan catur tradisional Melayu.","src":"manual"}],"en":[{"def":"ninefold chess, a traditional Malay chess game","src":"enwikt"}],"pri":6}
@@ -515,7 +515,7 @@
 {"id":"ms_Changi","k":"Changi","pos":["name"],"ms":[{"def":"Kawasan lapangan terbang di timur Singapura.","src":"manual"}],"en":[{"def":"Changi","note":"planning area","src":"enwikt"}],"pri":5}
 {"id":"ms_Changlun","k":"Changlun","pos":["name"],"ms":[{"def":"Pekan di Kubang Pasu, Kedah.","src":"manual"}],"en":[{"def":"Changlun, a town in Kubang Pasu, Kedah, Malaysia","src":"enwikt"}],"pri":5}
 {"id":"ms_channel","k":"channel","pos":["noun"],"ms":[{"def":"Saluran (televisyen, video, dll.)","src":"mswikt"}],"pri":6}
-{"id":"ms_chantek","k":"chantek","pos":["adj"],"en":[{"def":"obsolete spelling of cantik","tag":["pre-1972"],"src":"enwikt","of":"cantik"}],"pri":5}
+{"id":"ms_chantek","k":"chantek","pos":["adj"],"ms":[{"def":"Ejaan lama bagi \"cantik\".","src":"manual"}],"en":[{"def":"obsolete spelling of cantik","tag":["pre-1972"],"src":"enwikt","of":"cantik"}],"pri":5}
 {"id":"ms_chapel","k":"chapel","pos":["noun"],"ms":[{"def":"Gereja kecil","src":"mswikt"}],"pri":6}
 {"id":"ms_chara","k":"chara","pos":["noun"],"ms":[{"def":"Ejaan usang bagi cara","tag":["ejaan 1924–1972"],"of":"cara","src":"mswikt"}],"pri":2}
 {"id":"ms_chator","k":"chator","pos":["noun","num"],"ms":[{"def":"Ejaan usang bagi catur","tag":["ejaan 1924–1972"],"of":"catur","src":"mswikt","pos":"noun"}],"en":[{"def":"obsolete spelling of catur","tag":["pre-1972"],"src":"enwikt","of":"catur","pos":"num"}],"ex":[{"ms":"Ali bĕrmain chator.","src":"mswikt","s":0},{"ms":"Měgat Nira tělah pěrgi měmbawa diri ka-něgeri Masulipatam sĕbab malu alah bĕrmain chator dengan sa-orang hulubalang","src":"mswikt","s":0}],"pri":8}

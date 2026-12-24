@@ -1,6 +1,6 @@
 {"id":"ms_Q","k":"Q","pos":["character"],"ipa":"[kiu]","ms":[{"def":"Huruf ketujuh belas dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 17 of the Malay alphabet","src":"enwikt"}],"pri":13}
 {"id":"ms_q","k":"q","pos":["character"],"ms":[{"def":"Huruf ketujuh belas dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 17 of the Malay alphabet","src":"enwikt"}],"pri":18}
-{"id":"ms_Qabil","k":"Qabil","pos":["name"],"en":[{"def":"Cain","note":"son of Adam and Eve","src":"enwikt"}],"pri":5}
+{"id":"ms_Qabil","k":"Qabil","pos":["name"],"ms":[{"def":"Anak Nabi Adam yang membunuh saudaranya.","src":"manual"}],"en":[{"def":"Cain","note":"son of Adam and Eve","src":"enwikt"}],"pri":5}
 {"id":"ms_qada","k":"qada","pos":["verb"],"forms":["mengqada"],"comp":["qada hajat","qada puasa","qada sembahyang"],"ms":[{"def":"Menggantikan (mencukupkan,membayar) fardu yang ketinggalan.","src":"mswikt"}],"pri":12}
 {"id":"ms_qada_hajat","k":"qada hajat","ms":[{"def":"Buang air.","src":"mswikt"}],"pri":6}
 {"id":"ms_qadak","k":"qadak","pos":["noun"],"ms":[{"def":"Hukum atau takdir Allah.","tag":["Islam"],"src":"mswikt"}],"pri":12}
@@ -21,14 +21,14 @@
 {"id":"ms_Qatar","k":"Qatar","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Qatar","note":"country in West Asia","src":"enwikt"}],"pri":9}
 {"id":"ms_qazaf","k":"qazaf","pos":["noun"],"ms":[{"def":"Perbuatan mendakwa seseorang individu melakukan zina (seks luar nikah) tanpa bukti yang mencukupi dengan tujuan fitnah.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"qazf","note":"Menuduh seseorang melakukan zina","src":"mswikt"}],"pri":6}
 {"id":"ms_qiamullail","k":"qiamullail","pos":["noun"],"ms":[{"def":"Berjaga pada waktu malam untuk beribadat (seperti bersolat sunat, berzikir, berdoa).","tag":["Islam"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Qibti","k":"Qibti","pos":["adj"],"en":[{"def":"Coptic","src":"enwikt"}],"pri":5}
+{"id":"ms_Qibti","k":"Qibti","pos":["adj"],"ms":[{"def":"Berkaitan dengan orang Kristian asli Mesir.","src":"manual"}],"en":[{"def":"Coptic","src":"enwikt"}],"pri":5}
 {"id":"ms_qidam","k":"qidam","pos":["noun"],"ms":[{"def":"(sifat Allah) tiada permulaan dan tiada pengakhiran.","src":"mswikt"}],"pri":6}
 {"id":"ms_qiraah","k":"qiraah","pos":["noun"],"ms":[{"def":"Bacaan.","src":"mswikt"}],"syn":["qiraat"],"pri":6}
 {"id":"ms_qiraat","k":"qiraat","pos":["noun"],"ms":[{"def":"Bacaan.","src":"mswikt"}],"syn":["qiraah"],"pri":6}
 {"id":"ms_qiran","k":"qiran","pos":["noun"],"ms":[{"def":"Sejenis ibadah haji dan umrah yang dikerjakan serentak dan dikenakan dam.","src":"mswikt"}],"pri":6}
 {"id":"ms_qisas","k":"qisas","pos":["noun"],"ms":[{"def":"Jenis hukuman jenayah Islam (syariah), yakni penjenayah dihukum dengan cara sama jenayah asal dilakukan; lazim merujuk kepada hukuman mati (sebagai pembalasan terhadap jenayah pembunuhan).","tag":["Islam","undang-undang"],"src":"mswikt"}],"pri":12}
 {"id":"ms_qitabullah","k":"qitabullah","pos":["noun"],"ms":[{"def":"Kitab suci Allah (merujuk khusus kepada Al-Qur'an); kitab Allah, Al-Qur'an","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Segalo hukum dan petunjuk dah ado dalam qitabullah.","src":"mswikt","s":0}],"pri":6}
-{"id":"ms_Queensland","k":"Queensland","pos":["name"],"en":[{"def":"Queensland","note":"Australian state","src":"enwikt"}],"pri":5}
+{"id":"ms_Queensland","k":"Queensland","pos":["name"],"ms":[{"def":"Negeri di timur laut Australia.","src":"manual"}],"en":[{"def":"Queensland","note":"Australian state","src":"enwikt"}],"pri":5}
 {"id":"ms_qunut","k":"qunut","pos":["noun"],"ms":[{"def":"Doa supaya dijauhkan sesuatu bala atau memohon sesuatu pertolongan daripada Allah yang dibaca pada waktu tertentu (misalnya rakaat kedua solat Subuh dan bermula malam ke-15 bertarawih bulan Ramadan).","src":"mswikt"}],"pri":6}
 {"id":"ms_Quraisy","k":"Quraisy","pos":["noun"],"ms":[{"def":"Suku bangsa Arab.","src":"mswikt"}],"pri":4}
 {"id":"ms_Qur'an","k":"Qur'an","pos":["name"],"en":[{"def":"alternative form of Quran (Qur'an) (the Islamic holy book)","src":"enwikt","of":"Quran"}],"pri":4}

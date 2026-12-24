@@ -4,7 +4,7 @@
 {"id":"ms_Ba'a","k":"Ba'a","pos":["adj"],"ms":[{"def":"Bagaimana","tag":["Pekanbaru"],"src":"mswikt"}],"pri":1}
 {"id":"ms_Ba'athisme","k":"Ba'athisme","pos":["noun"],"ms":[{"def":"Fahaman kebangsaan Arab dan sosialisme.","src":"manual"}],"en":[{"def":"Baathism","note":"ideology","src":"enwikt"}],"pri":5}
 {"id":"ms_bab","k":"bab","pos":["noun"],"ipa":"/bap/","forms":["babak"],"ms":[{"def":"Bahagian dalam sesebuah buku.","src":"mswikt"},{"def":"Fasal, mengenai sesuatu.","src":"mswikt"}],"en":[{"def":"chapter (section in a book)","src":"enwikt"}],"syn":["artikel","babak","bahagian","ceraian","cerita","fasal","hal","isu","jilid","juz","kes","masalah","perkara","seksyen","subjek"],"pri":35}
-{"id":"ms_Baba","k":"Baba","pos":["noun"],"en":[{"def":"a male Peranakan (mostly found in Malacca, who speak Baba Malay, and historically descend from colonial Straits-born Chinese)","src":"enwikt"},{"def":"a male descendant of Peranakans (Baba Nyonya)","src":"enwikt"}],"pri":4}
+{"id":"ms_Baba","k":"Baba","pos":["noun"],"ms":[{"def":"Lelaki Cina Peranakan.","src":"manual"}],"en":[{"def":"a male Peranakan (mostly found in Malacca, who speak Baba Malay, and historically descend from colonial Straits-born Chinese)","src":"enwikt"},{"def":"a male descendant of Peranakans (Baba Nyonya)","src":"enwikt"}],"pri":4}
 {"id":"ms_baba","k":"baba","pos":["noun"],"alt":["babah"],"ms":[{"def":"Lelaki Cina kelahiran Negeri Selat.","src":"manual"},{"def":"Bapa.","src":"manual"}],"en":[{"def":"father (male parent)","src":"enwikt"},{"def":"a colonial Straits-born European, Eurasian, or Chinese man (as opposed to immigrant Chinese or European males)","src":"enwikt"},{"def":"Respectful term of address for a Portuguese gentleman","tag":["archaic"],"src":"enwikt"}],"syn":["bapa","bapanda","bapai","bapak","bapang","papa","ayah","ayahanda","aya","yah","abah","aba","bah","rama"],"pri":6}
 {"id":"ms_babad","k":"babad","pos":["noun"],"forms":["pembabad"],"ms":[{"def":"Cerita sejarah.","src":"manual"}],"en":[{"def":"history; chronicle","src":"enwikt"}],"syn":["riwayat"],"pri":9}
 {"id":"ms_babak","k":"babak","pos":["noun"],"ipa":"/babaʔ/","forms":["membabakkan"],"ms":[{"def":"Bahagian dalam sesuatu lakonan, adegan.","src":"mswikt"},{"def":"Menahan darah daripada mengalir keluar.","src":"mswikt"},{"def":"Bahagian atau adegan dari lakonan.","src":"mswikt"}],"en":[{"def":"chapter","src":"enwikt"}],"pri":31}
@@ -175,86 +175,86 @@
 {"id":"ms_baharui","k":"baharui","pos":["verb"],"ipa":"/ba.ha.ru.i/","root":"baharu","ms":[{"def":"Jadikan baharu semula.","src":"manual"}],"en":[{"def":"to repair, to reform","src":"enwikt"},{"def":"to repeat","src":"enwikt"},{"def":"to restart, to start over","src":"enwikt"},{"def":"to renew, to replace something with a newer version of itself","src":"enwikt"}],"syn":["baiki","reformasi","ulangi"],"ex":[{"ms":"baharui jalan","en":"to repair the road","src":"enwikt"},{"ms":"baharui pertanyaan","en":"to repeat a question","src":"enwikt"},{"ms":"baharui kehidupan","en":"to start over life","src":"enwikt"},{"ms":"baharui lesen","en":"to renew a license","src":"enwikt"}],"pri":28}
 {"id":"ms_bahas","k":"bahas","pos":["noun","verb"],"ipa":"/bahas/","forms":["perbahasan","bahaskan","dibahas","membahaskan","berbahas","dibahaskan","membahas","pembahasan","bahasan","berbahas-bahasan","pembahas"],"comp":["ilmu bahas"],"alt":["bahath"],"ms":[{"def":"Berhujah tentang sesuatu tajuk.","src":"manual","pos":"verb"},{"def":"Perbincangan dengan berhujah.","src":"manual","pos":"noun"}],"en":[{"def":"an investigation, an inspection","src":"enwikt","pos":"noun"},{"def":"a discussion","src":"enwikt","pos":"noun"},{"def":"a debate","src":"enwikt","pos":"noun"},{"def":"to debate something","tag":["transitive"],"src":"enwikt","pos":"verb"},{"def":"to examine, to investigate","tag":["transitive"],"src":"enwikt","pos":"verb"}],"syn":["penyelidikan","pemeriksaan","perbincangan","pengupasan","debat"],"ex":[{"ms":"Isu ini dibahas di parlimen minggu lepas.","en":"This issue was debated in parliament last week.","src":"enwikt"}],"pri":27}
 {"id":"ms_bahasa","k":"bahasa","pos":["noun"],"ipa":"/ba.ha.sa/","forms":["tatabahasa","berbahasa","dwibahasa","ekabahasa","tribahasa","jurubahasa","membahasakan","kebahasaan","memperbahasakan","multibahasa","perbahasa","perbahasaan","bahasakan","pembahasaan","perbahasakan"],"comp":["tatabahasa","bahasa asing","bahasa baku","bahasa ibunda","bahasa isyarat","jurubahasa","bahasa basahan","bahasa halus","bahasa kasar","bahasa pengaturcaraan","bahasa rasmi","bahasa sasaran","bahasa standard","bahasa tubuh","bahasa alamiah","bahasa buatan","bahasa dalam","bahasa hari-hari","bahasa kebangsaan","bahasa pasar","bahasa persuratan","bahasa sukuan","bahasa sumber","bahasa tabii","kurang bahasa","tidak tahu bahasa","bahasa daerah","bahasa gerak-geri","bahasa kiasan","bahasa komputer","bahasa lisan","bahasa percakapan","bahasa badan","bahasa besar","bahasa bumiputera","bahasa dagang","bahasa dunia","bahasa hidup","bahasa ibu","bahasa ilmu","bahasa kacuk-kacukan","bahasa kacukan","bahasa kedua","bahasa kesat","bahasa mati","bahasa moden","bahasa nadaan","bahasa pengantar","bahasa penghantar","bahasa penyatu","bahasa peraga","bahasa perantaraan","bahasa perdagangan","bahasa peribumi","bahasa persatuan","bahasa rekaan","bahasa rojak","ilmu bahasa"],"ms":[{"def":"Sistem lambang bunyi suara yang dipakai sebagai alat perhubungan dalam lingkungan satu kelompok manusia (antara seorang individu dengan individu yang lain).","src":"mswikt"},{"def":"Komunikasi fikiran dan perasaan melalui sistem isyarat sewenang-wenangnya, seperti bunyi suara, gerak isyarat, atau simbol bertulis.","src":"mswikt"},{"def":"Percakapan yang baik, tingkah laku yang baik, sopan santun.","src":"mswikt"}],"en":[{"def":"language (system of communication using words or symbols)","src":"enwikt"},{"def":"speech","src":"enwikt"},{"def":"good manners","src":"enwikt"}],"syn":["tuturan","cakapan","percakapan","sopan santun","adab","basa"],"ex":[{"ms":"Bahasa Melayu","src":"mswikt","s":1}],"pri":67}
-{"id":"ms_bahasa_Abai_Sungai","k":"bahasa Abai Sungai","pos":["name"],"en":[{"def":"Abai Sungai","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Abkhaz","k":"bahasa Abkhaz","pos":["name"],"en":[{"def":"Abkhaz","note":"a Northwest Caucasian language spoken in Abkhazia","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Aceh","k":"bahasa Aceh","pos":["name"],"en":[{"def":"Acehnese","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Afar","k":"bahasa Afar","pos":["name"],"en":[{"def":"Afar","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Abai_Sungai","k":"bahasa Abai Sungai","pos":["name"],"ms":[{"def":"Bahasa kaum Abai Sungai di Sabah.","src":"manual"}],"en":[{"def":"Abai Sungai","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Abkhaz","k":"bahasa Abkhaz","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Abkhazia.","src":"manual"}],"en":[{"def":"Abkhaz","note":"a Northwest Caucasian language spoken in Abkhazia","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Aceh","k":"bahasa Aceh","pos":["name"],"ms":[{"def":"Bahasa kaum Aceh di Sumatera.","src":"manual"}],"en":[{"def":"Acehnese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Afar","k":"bahasa Afar","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Ethiopia dan Djibouti.","src":"manual"}],"en":[{"def":"Afar","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Afrikaans","k":"Bahasa Afrikaans","pos":["noun"],"en":[{"def":"Afrikaans, Taal, South African Dutch","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Ainu","k":"bahasa Ainu","pos":["name"],"en":[{"def":"Ainu","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Ainu","k":"bahasa Ainu","pos":["name"],"ms":[{"def":"Bahasa kaum asli Hokkaido.","src":"manual"}],"en":[{"def":"Ainu","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Akan","k":"bahasa Akan","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Ghana.","src":"manual"}],"en":[{"def":"Akan","note":"Niger-Congo language","src":"enwikt"}],"pri":6}
-{"id":"ms_bahasa_Aklan","k":"bahasa Aklan","pos":["name"],"en":[{"def":"Aklanon","note":"An Austronesian (Visayan) language spoken in the Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Aklan","k":"bahasa Aklan","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Aklan, Filipina.","src":"manual"}],"en":[{"def":"Aklanon","note":"An Austronesian (Visayan) language spoken in the Philippines","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_alamiah","k":"bahasa alamiah","ms":[{"def":"Bahasa yang digunakan manusia secara semula jadi.","src":"manual"}],"en":[{"def":"natural language","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_bahasa_Albania","k":"bahasa Albania","pos":["name"],"en":[{"def":"Albanian","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Albania","k":"bahasa Albania","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Albania.","src":"manual"}],"en":[{"def":"Albanian","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Alemanik","k":"bahasa Alemanik","pos":["name"],"ms":[{"def":"Kumpulan dialek Jerman di Switzerland dan kawasan sekitarnya.","src":"manual"}],"en":[{"def":"Alemannic","note":"High German language or dialect group","src":"enwikt"}],"pri":6}
 {"id":"ms_Bahasa_Amhara","k":"Bahasa Amhara","pos":["noun"],"en":[{"def":"Amharic, Ethiopian language","src":"wn"}],"pri":0}
 {"id":"ms_Bahasa_Anglo-Saxon","k":"Bahasa Anglo-Saxon","pos":["noun"],"en":[{"def":"Anglo-Saxon, Old English","src":"wn"}],"syn":["Bahasa Inggeris Kuno","Bahasa Inggeris Tua"],"pri":0}
 {"id":"ms_bahasa_apa_anda_tutur?","k":"bahasa apa anda tutur?","pos":["phrase"],"ms":[{"def":"Soalan tentang bahasa yang diketahui seseorang.","src":"manual"}],"en":[{"def":"what languages do you speak","src":"enwikt"}],"pri":8}
 {"id":"ms_Bahasa_Arab","k":"Bahasa Arab","pos":["noun"],"en":[{"def":"Arabic, Arabic language","src":"wn"}],"pri":0}
 {"id":"ms_bahasa_Arab","k":"bahasa Arab","pos":["name"],"ms":[{"def":"Bahasa al-Quran dan bahasa bangsa Arab.","src":"manual"}],"en":[{"def":"Arabic","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_al-Quran","k":"bahasa Arab al-Quran","pos":["name"],"en":[{"def":"Classical Arabic","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_Andalusia","k":"bahasa Arab Andalusia","pos":["name"],"en":[{"def":"Andalusian Arabic","note":"variety of the Arabic language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_Bahrain","k":"bahasa Arab Bahrain","pos":["name"],"en":[{"def":"Baharna Arabic","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_Cyprus","k":"bahasa Arab Cyprus","pos":["name"],"en":[{"def":"Cypriot Arabic","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_Klasik","k":"bahasa Arab Klasik","pos":["name"],"en":[{"def":"Classical Arabic","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Arab_Sahara_Algeria","k":"bahasa Arab Sahara Algeria","pos":["name"],"en":[{"def":"Algerian Saharan","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_al-Quran","k":"bahasa Arab al-Quran","pos":["name"],"ms":[{"def":"Bahasa Arab yang digunakan dalam al-Quran.","src":"manual"}],"en":[{"def":"Classical Arabic","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_Andalusia","k":"bahasa Arab Andalusia","pos":["name"],"ms":[{"def":"Dialek Arab lama di Sepanyol.","src":"manual"}],"en":[{"def":"Andalusian Arabic","note":"variety of the Arabic language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_Bahrain","k":"bahasa Arab Bahrain","pos":["name"],"ms":[{"def":"Dialek Arab yang dituturkan di Bahrain.","src":"manual"}],"en":[{"def":"Baharna Arabic","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_Cyprus","k":"bahasa Arab Cyprus","pos":["name"],"ms":[{"def":"Dialek Arab yang dituturkan di Cyprus.","src":"manual"}],"en":[{"def":"Cypriot Arabic","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_Klasik","k":"bahasa Arab Klasik","pos":["name"],"ms":[{"def":"Bahasa Arab al-Quran dan sastera lama.","src":"manual"}],"en":[{"def":"Classical Arabic","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Arab_Sahara_Algeria","k":"bahasa Arab Sahara Algeria","pos":["name"],"ms":[{"def":"Dialek Arab di padang pasir Algeria.","src":"manual"}],"en":[{"def":"Algerian Saharan","note":"the language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Arab_Tajiki","k":"Bahasa Arab Tajiki","pos":["name"],"ms":[{"def":"Dialek Arab yang dituturkan di Tajikistan.","src":"manual"}],"en":[{"def":"Tajiki Arabic","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Aragones","k":"bahasa Aragones","pos":["name"],"en":[{"def":"Aragonese","note":"the language of Aragon","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Aragones","k":"bahasa Aragones","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Aragon, Sepanyol.","src":"manual"}],"en":[{"def":"Aragonese","note":"the language of Aragon","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Armenia","k":"Bahasa Armenia","pos":["noun"],"en":[{"def":"Armenian, Armenian language","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Armenia","k":"bahasa Armenia","pos":["name"],"en":[{"def":"Armenian","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Armenia","k":"bahasa Armenia","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Armenia.","src":"manual"}],"en":[{"def":"Armenian","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_asing","k":"bahasa asing","pos":["noun"],"ms":[{"def":"Bahasa yang bukan ibunda bagi diri seseorang.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"foreign language","note":"any language other than that spoken by the people of a specific place","src":"enwikt"}],"ant":["bahasa ibunda"],"pri":14}
 {"id":"ms_bahasa_asli","k":"bahasa asli","pos":["noun"],"ms":[{"def":"Bahasa asal seseorang.","src":"manual"}],"en":[{"def":"native language","src":"enwikt"}],"syn":["bahasa natif","bahasa ibunda"],"pri":8}
-{"id":"ms_bahasa_Avar","k":"bahasa Avar","pos":["name"],"en":[{"def":"Avar","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Aymara","k":"bahasa Aymara","pos":["name"],"en":[{"def":"Aymara","note":"language of South America","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Azerbaijan","k":"bahasa Azerbaijan","pos":["name"],"en":[{"def":"Azerbaijani","note":"language of Azerbaijan","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Azeri","k":"bahasa Azeri","pos":["name"],"en":[{"def":"Azerbaijani","note":"language of Azerbaijan","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Avar","k":"bahasa Avar","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Dagestan, Rusia.","src":"manual"}],"en":[{"def":"Avar","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Aymara","k":"bahasa Aymara","pos":["name"],"ms":[{"def":"Bahasa kaum asli di Bolivia dan Peru.","src":"manual"}],"en":[{"def":"Aymara","note":"language of South America","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Azerbaijan","k":"bahasa Azerbaijan","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Azerbaijan.","src":"manual"}],"en":[{"def":"Azerbaijani","note":"language of Azerbaijan","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Azeri","k":"bahasa Azeri","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Azerbaijan.","src":"manual"}],"en":[{"def":"Azerbaijani","note":"language of Azerbaijan","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_baku","k":"bahasa baku","pos":["noun"],"ipa":"[ba.ha.sə ba.ku]","ms":[{"def":"Bahasa yang teratur dan mantap pelbagai aspeknya (seperti ejaan, bentuk kata, tatabahasa) dan diterima oleh masyarakat sebagai norma penggunaan yang betul atau sahih, bahasa standard.","src":"mswikt"}],"en":[{"def":"the form of a language that is often seen as correct in all aspects; standard language","src":"enwikt"},{"def":"the standard form of the Malay or Malaysian language","src":"enwikt"}],"syn":["bahasa standard"],"pri":14}
-{"id":"ms_bahasa_Bali","k":"bahasa Bali","pos":["name"],"en":[{"def":"Balinese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Bali","k":"bahasa Bali","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Pulau Bali.","src":"manual"}],"en":[{"def":"Balinese","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Bangla","k":"Bahasa Bangla","pos":["noun"],"en":[{"def":"Bengali, Bangla","src":"wn"}],"syn":["Bahasa Benggali"],"pri":0}
 {"id":"ms_bahasa_basahan","k":"bahasa basahan","pos":["noun"],"ms":[{"def":"Bahasa yang digunakan dalam percakapan sehari-hari.","src":"mswikt"}],"en":[{"def":"informal language","src":"enwikt"}],"syn":["bahasa percakapan"],"pri":13}
-{"id":"ms_bahasa_Bashkir","k":"bahasa Bashkir","pos":["name"],"en":[{"def":"Bashkir","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Bashkir","k":"bahasa Bashkir","pos":["name"],"ms":[{"def":"Bahasa kaum Bashkir di Rusia.","src":"manual"}],"en":[{"def":"Bashkir","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Belanda","k":"bahasa Belanda","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Belanda.","src":"manual"}],"en":[{"def":"Dutch","note":"the Dutch language","src":"enwikt"}],"pri":6}
-{"id":"ms_bahasa_Belanda_Belgium","k":"bahasa Belanda Belgium","pos":["name"],"en":[{"def":"Flemish","note":"the Dutch language as it is spoken in Flanders","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Belarus","k":"bahasa Belarus","pos":["noun"],"en":[{"def":"Belarusian","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Belarusian","k":"bahasa Belarusian","pos":["noun"],"en":[{"def":"Belarusian","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Belanda_Belgium","k":"bahasa Belanda Belgium","pos":["name"],"ms":[{"def":"Bahasa Belanda yang dituturkan di Belgium.","src":"manual"}],"en":[{"def":"Flemish","note":"the Dutch language as it is spoken in Flanders","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Belarus","k":"bahasa Belarus","pos":["noun","name"],"ms":[{"def":"Bahasa kebangsaan Belarus.","src":"manual","pos":"name"}],"en":[{"def":"Belarusian","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Belarusian","k":"bahasa Belarusian","pos":["noun","name"],"ms":[{"def":"Bahasa kebangsaan Belarus.","src":"manual","pos":"name"}],"en":[{"def":"Belarusian","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_Bahasa_Benggali","k":"Bahasa Benggali","pos":["noun"],"en":[{"def":"Bengali, Bangla","src":"wn"}],"syn":["Bahasa Bangla"],"pri":0}
 {"id":"ms_bahasa_Benggali","k":"bahasa Benggali","pos":["name"],"ms":[{"def":"Bahasa rasmi Bangladesh.","src":"manual"}],"en":[{"def":"Bengali","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Betawi","k":"bahasa Betawi","pos":["name"],"en":[{"def":"Betawi","note":"Language spoken by the Betawi ethnic group","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Bislama","k":"bahasa Bislama","pos":["name"],"en":[{"def":"Bislama","note":"a creole spoken on the South Pacific island-nation of Vanuatu","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Bosnia","k":"bahasa Bosnia","pos":["name"],"en":[{"def":"Bosnian","note":"the standardized variety of Serbo-Croatian","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Betawi","k":"bahasa Betawi","pos":["name"],"ms":[{"def":"Bahasa Melayu yang dituturkan di Jakarta.","src":"manual"}],"en":[{"def":"Betawi","note":"Language spoken by the Betawi ethnic group","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Bislama","k":"bahasa Bislama","pos":["name"],"ms":[{"def":"Bahasa kebangsaan Vanuatu.","src":"manual"}],"en":[{"def":"Bislama","note":"a creole spoken on the South Pacific island-nation of Vanuatu","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Bosnia","k":"bahasa Bosnia","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Bosnia dan Herzegovina.","src":"manual"}],"en":[{"def":"Bosnian","note":"the standardized variety of Serbo-Croatian","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_buatan","k":"bahasa buatan","pos":["noun"],"ms":[{"def":"Bahasa yang direka oleh individu atau kelompok tertentu berbanding melalui perkembangan semula jadi.","tag":["linguistik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Bahasa_Bugis","k":"Bahasa Bugis","pos":["name"],"ms":[{"def":"Bahasa kaum Bugis di Sulawesi.","src":"manual"}],"en":[{"def":"Buginese","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Bulgaria","k":"bahasa Bulgaria","pos":["noun"],"en":[{"def":"Bulgarian","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Catalan","k":"bahasa Catalan","pos":["name"],"en":[{"def":"Catalan","note":"language of Catalonia","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Cebuano","k":"bahasa Cebuano","pos":["name"],"en":[{"def":"Cebuano","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Bulgaria","k":"bahasa Bulgaria","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Bulgaria.","src":"manual","pos":"name"}],"en":[{"def":"Bulgarian","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Catalan","k":"bahasa Catalan","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Catalonia.","src":"manual"}],"en":[{"def":"Catalan","note":"language of Catalonia","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Cebuano","k":"bahasa Cebuano","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Cebu dan selatan Filipina.","src":"manual"}],"en":[{"def":"Cebuano","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Chukchi","k":"Bahasa Chukchi","pos":["noun"],"en":[{"def":"Chukchi, Chukchi language","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Cia-Cia","k":"bahasa Cia-Cia","pos":["name"],"en":[{"def":"Cia-Cia","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Cia-Cia","k":"bahasa Cia-Cia","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Pulau Buton, Sulawesi.","src":"manual"}],"en":[{"def":"Cia-Cia","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Cina","k":"bahasa Cina","pos":["name"],"ms":[{"def":"Bahasa orang Cina, terutama Mandarin.","src":"manual"}],"en":[{"def":"Chinese","note":"the standard language of China","src":"enwikt"},{"def":"Mandarin","note":"Standard Mandarin","src":"enwikt"}],"pri":6}
-{"id":"ms_bahasa_Cina_Klasik","k":"bahasa Cina Klasik","pos":["name"],"en":[{"def":"Classical Chinese","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Croatia","k":"bahasa Croatia","pos":["name"],"en":[{"def":"Croatian","note":"the standardized variety of Serbo-Croatian","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Czech","k":"bahasa Czech","pos":["name"],"en":[{"def":"Czech","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Cina_Klasik","k":"bahasa Cina Klasik","pos":["name"],"ms":[{"def":"Bahasa tulisan Cina zaman dahulu.","src":"manual"}],"en":[{"def":"Classical Chinese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Croatia","k":"bahasa Croatia","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Croatia.","src":"manual"}],"en":[{"def":"Croatian","note":"the standardized variety of Serbo-Croatian","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Czech","k":"bahasa Czech","pos":["name"],"ms":[{"def":"Bahasa rasmi Republik Czech.","src":"manual"}],"en":[{"def":"Czech","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_daerah","k":"bahasa daerah","pos":["noun"],"en":[{"def":"regional language","src":"manual"},{"def":"dialect","src":"manual"}],"pri":1}
 {"id":"ms_bahasa_dalam","k":"bahasa dalam","pos":["noun"],"ms":[{"def":"Laras bahasa yang dipakai ketika berkata-kata tentang kerabat raja; bahasa istana.","tag":["linguistik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_bahasa_Dalmatia","k":"bahasa Dalmatia","pos":["name"],"ms":[{"def":"Bahasa di pantai Croatia yang sudah pupus.","src":"manual"}],"en":[{"def":"Dalmatian","note":"extinct Romance language of Croatia","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_diraja","k":"bahasa diraja","pos":["noun"],"ms":[{"def":"Laras bahasa yang dipakai ketika berkata-kata tentang kerabat raja.","tag":["linguistik"],"src":"mswikt"}],"syn":["bahasa dalam","bahasa istana"],"pri":6}
-{"id":"ms_bahasa_Divehi","k":"bahasa Divehi","pos":["noun"],"en":[{"def":"Dhivehi","note":"an Indo-Aryan language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Divehi","k":"bahasa Divehi","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Maldives.","src":"manual","pos":"name"}],"en":[{"def":"Dhivehi","note":"an Indo-Aryan language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_bahasa_Dravidia","k":"bahasa Dravidia","pos":["name"],"ms":[{"def":"Keluarga bahasa di selatan India, seperti Tamil.","src":"manual"}],"en":[{"def":"Dravidian","note":"family of languages","src":"enwikt"}],"pri":6}
 {"id":"ms_Bahasa_Esperanto","k":"Bahasa Esperanto","pos":["noun"],"en":[{"def":"Esperanto","src":"wn"}],"syn":["Esperanto"],"pri":0}
-{"id":"ms_bahasa_Finland","k":"bahasa Finland","pos":["noun"],"en":[{"def":"Finnish","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Flemish","k":"bahasa Flemish","pos":["name"],"en":[{"def":"Flemish","note":"the Dutch language as it is spoken in Flanders","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Finland","k":"bahasa Finland","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Finland.","src":"manual","pos":"name"}],"en":[{"def":"Finnish","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Flemish","k":"bahasa Flemish","pos":["name"],"ms":[{"def":"Bahasa Belanda yang dituturkan di Belgium.","src":"manual"}],"en":[{"def":"Flemish","note":"the Dutch language as it is spoken in Flanders","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_gerak-geri","k":"bahasa gerak-geri","pos":["noun"],"en":[{"def":"body language","src":"wn"}],"syn":["bahasa tubuh"],"pri":1}
-{"id":"ms_bahasa_Greece_Klasik","k":"bahasa Greece Klasik","pos":["noun"],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Greece_Klasik","k":"bahasa Greece Klasik","pos":["noun","name"],"ms":[{"def":"Bahasa Yunani zaman purba.","src":"manual","pos":"name"}],"en":[{"def":"Classical Greek","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_Bahasa_Gujarat","k":"Bahasa Gujarat","pos":["noun"],"en":[{"def":"Gujarati, Gujerati","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Hakka","k":"bahasa Hakka","pos":["name"],"en":[{"def":"Hakka","note":"Hakka (Kejia) language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hakka","k":"bahasa Hakka","pos":["name"],"ms":[{"def":"Bahasa Cina kaum Hakka.","src":"manual"}],"en":[{"def":"Hakka","note":"Hakka (Kejia) language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_halus","k":"bahasa halus","ms":[{"def":"Bahasa yang sopan.","src":"manual"}],"en":[{"def":"polite language; refined speech","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_bahasa_hantu","k":"bahasa hantu","ms":[{"def":"Bahasa makhluk halus dalam kepercayaan orang.","src":"manual"}],"en":[{"def":"language of the dead","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bahasa_hari-hari","k":"bahasa hari-hari","ms":[{"def":"Bahasa yang digunakan dalam percakapan sehari-hari.","src":"mswikt"}],"pri":6}
-{"id":"ms_bahasa_Hawaii","k":"bahasa Hawaii","pos":["name"],"en":[{"def":"Hawaiian","note":"Hawaiian language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hawaii","k":"bahasa Hawaii","pos":["name"],"ms":[{"def":"Bahasa kaum asli Hawaii.","src":"manual"}],"en":[{"def":"Hawaiian","note":"Hawaiian language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_hina","k":"bahasa hina","pos":["noun"],"ms":[{"def":"Kata-kata yang menghina sesuatu golongan.","src":"manual"}],"en":[{"def":"hate speech","note":"offensive speech","src":"enwikt"}],"pri":8}
 {"id":"ms_Bahasa_Hindi","k":"Bahasa Hindi","pos":["noun"],"en":[{"def":"Hindi","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Hindi","k":"bahasa Hindi","pos":["name"],"en":[{"def":"Hindi","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Hmong","k":"bahasa Hmong","pos":["name"],"en":[{"def":"Hmong","note":"lect","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Hokkien","k":"bahasa Hokkien","pos":["name"],"en":[{"def":"Hokkien","note":"dialect of the Chinese language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Hungary","k":"bahasa Hungary","pos":["noun"],"en":[{"def":"Hungarian","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hindi","k":"bahasa Hindi","pos":["name"],"ms":[{"def":"Bahasa rasmi India yang paling ramai penuturnya.","src":"manual"}],"en":[{"def":"Hindi","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hmong","k":"bahasa Hmong","pos":["name"],"ms":[{"def":"Bahasa kaum Hmong.","src":"manual"}],"en":[{"def":"Hmong","note":"lect","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hokkien","k":"bahasa Hokkien","pos":["name"],"ms":[{"def":"Bahasa Cina yang berasal dari selatan Fujian.","src":"manual"}],"en":[{"def":"Hokkien","note":"dialect of the Chinese language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Hungary","k":"bahasa Hungary","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Hungary.","src":"manual","pos":"name"}],"en":[{"def":"Hungarian","note":"the language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_bahasa_Ibrani","k":"bahasa Ibrani","pos":["adj","noun"],"ms":[{"def":"Bahasa orang Yahudi.","src":"manual","pos":"noun"}],"en":[{"def":"Hebrew","note":"pertaining to the language","src":"enwikt","pos":"adj"}],"pri":7}
 {"id":"ms_bahasa_ibunda","k":"bahasa ibunda","pos":["noun"],"ms":[{"def":"Bahasa yang dipelajari secara sendiri diri seseorang sejak kecil.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"mother tongue, native language","src":"enwikt"}],"ant":["bahasa asing"],"pri":14}
 {"id":"ms_Bahasa_Ido","k":"Bahasa Ido","pos":["noun"],"en":[{"def":"Ido","src":"wn"}],"syn":["Ido"],"pri":0}
@@ -262,31 +262,31 @@
 {"id":"ms_bahasa_Indonesia","k":"bahasa Indonesia","pos":["noun"],"ms":[{"def":"Bahasa rasmi negara Indonesia.","src":"manual"}],"en":[{"def":"Indonesian","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Inggeris","k":"Bahasa Inggeris","pos":["noun"],"en":[{"def":"English, English language","src":"wn"}],"syn":["Inggeris"],"pri":0}
 {"id":"ms_bahasa_Inggeris","k":"bahasa Inggeris","ms":[{"def":"Bahasa yang berasal dari England.","src":"manual"}],"en":[{"def":"English language","src":"enwikt"}],"syn":["Inggeris"],"pri":7,"pos":["noun"]}
-{"id":"ms_bahasa_Inggeris_Amerika","k":"bahasa Inggeris Amerika","pos":["name"],"en":[{"def":"American English","note":"English of the United States","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Inggeris_Amerika","k":"bahasa Inggeris Amerika","pos":["name"],"ms":[{"def":"Bahasa Inggeris yang digunakan di Amerika Syarikat.","src":"manual"}],"en":[{"def":"American English","note":"English of the United States","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Inggeris_Amerika_Afrika","k":"Bahasa Inggeris Amerika Afrika","pos":["noun"],"en":[{"def":"AAVE, Ebonics, African American English","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Inggeris_British","k":"bahasa Inggeris British","pos":["noun"],"en":[{"def":"British English","note":"English language as in Britain, especially in England","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Inggeris_British","k":"bahasa Inggeris British","pos":["noun","name"],"ms":[{"def":"Bahasa Inggeris yang digunakan di Britain.","src":"manual","pos":"name"}],"en":[{"def":"British English","note":"English language as in Britain, especially in England","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_Bahasa_Inggeris_Kuno","k":"Bahasa Inggeris Kuno","pos":["noun"],"en":[{"def":"Anglo-Saxon, Old English","src":"wn"}],"syn":["Bahasa Anglo-Saxon","Bahasa Inggeris Tua"],"pri":0}
-{"id":"ms_bahasa_Inggeris_Kuno","k":"bahasa Inggeris Kuno","pos":["name"],"en":[{"def":"Old English","note":"ancestor language of modern English","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Inggeris_Kuno","k":"bahasa Inggeris Kuno","pos":["name"],"ms":[{"def":"Bahasa Inggeris sebelum tahun 1100.","src":"manual"}],"en":[{"def":"Old English","note":"ancestor language of modern English","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Inggeris_Pertengahan","k":"Bahasa Inggeris Pertengahan","pos":["noun"],"en":[{"def":"Middle English","src":"wn"}],"pri":0}
 {"id":"ms_Bahasa_Inggeris_Tua","k":"Bahasa Inggeris Tua","pos":["noun"],"en":[{"def":"Anglo-Saxon, Old English","src":"wn"}],"syn":["Bahasa Anglo-Saxon","Bahasa Inggeris Kuno"],"pri":0}
 {"id":"ms_bahasa_istana","k":"bahasa istana","pos":["noun"],"ms":[{"def":"Laras bahasa yang dipakai ketika berkata-kata tentang kerabat raja.","tag":["linguistik"],"src":"mswikt"}],"syn":["bahasa dalam","bahasa diraja"],"pri":6}
 {"id":"ms_bahasa_isyarat","k":"bahasa isyarat","pos":["noun"],"ms":[{"def":"Cara berkomunikasi yang tidak menggunakan ucapan atau tulisan tetapi menggunakan gerakan isyarat anggota badan.","tag":["linguistik"],"src":"mswikt"}],"en":[{"def":"sign language","src":"enwikt"}],"pri":14}
 {"id":"ms_Bahasa_Isyarat_Malaysia","k":"Bahasa Isyarat Malaysia","pos":["name"],"ms":[{"def":"Sejenis bahasa isyarat yang digunakan di oleh warga cacat pendengaran di Malaysia.","src":"mswikt"}],"en":[{"def":"Malaysian Sign Language","note":"sign language","src":"enwikt"}],"pri":9}
 {"id":"ms_bahasa_Itali","k":"bahasa Itali","pos":["adj","name"],"ms":[{"def":"Bahasa rasmi negara Itali.","src":"manual","pos":"name"}],"en":[{"def":"Italian","note":"of or pertaining to the Italian language","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_bahasa_Jawa","k":"bahasa Jawa","pos":["name"],"en":[{"def":"Javanese","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Jepang","k":"bahasa Jepang","en":[{"def":"Japanese language","src":"enwikt"}],"pri":4}
+{"id":"ms_bahasa_Jawa","k":"bahasa Jawa","pos":["name"],"ms":[{"def":"Bahasa kaum Jawa.","src":"manual"}],"en":[{"def":"Javanese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Jepang","k":"bahasa Jepang","ms":[{"def":"Bahasa bangsa Jepun.","src":"manual"}],"en":[{"def":"Japanese language","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_bahasa_Jepun","k":"bahasa Jepun","pos":["noun"],"ms":[{"def":"Bahasa yang dituturkan oleh orang Jepun.","src":"mswikt"}],"en":[{"def":"Japanese","note":"Japanese language","src":"enwikt"}],"pri":9}
 {"id":"ms_Bahasa_Jerman","k":"Bahasa Jerman","pos":["noun"],"en":[{"def":"German, German language, High German","src":"wn"}],"syn":["Jerman"],"pri":0}
 {"id":"ms_bahasa_Jerman","k":"bahasa Jerman","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Jerman.","src":"manual"}],"en":[{"def":"German","note":"the German language","src":"enwikt"}],"pri":6}
-{"id":"ms_bahasa_Jerman_Halus","k":"bahasa Jerman Halus","pos":["noun"],"en":[{"def":"High German","note":"Standard High German","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Jerman_Selatan","k":"bahasa Jerman Selatan","pos":["noun"],"en":[{"def":"High German","note":"Standard High German","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Jerman_Halus","k":"bahasa Jerman Halus","pos":["noun","name"],"ms":[{"def":"Kumpulan dialek di selatan dan tengah Jerman.","src":"manual","pos":"name"}],"en":[{"def":"High German","note":"Standard High German","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Jerman_Selatan","k":"bahasa Jerman Selatan","pos":["noun","name"],"ms":[{"def":"Kumpulan dialek di selatan dan tengah Jerman.","src":"manual","pos":"name"}],"en":[{"def":"High German","note":"Standard High German","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_bahasa_Kadazandusun","k":"bahasa Kadazandusun","pos":["noun"],"ms":[{"def":"Bahasa yang dituturkan sebahagian besarnya oleh orang Kadazandusun.","src":"mswikt"}],"pri":4}
 {"id":"ms_bahasa_Kanton","k":"bahasa Kanton","pos":["adj","name"],"ms":[{"def":"Bahasa Cina yang dituturkan di Guangdong dan Hong Kong.","src":"manual","pos":"name"}],"en":[{"def":"Cantonese","note":"relating to the Cantonese language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_Bahasa_Kantonis","k":"Bahasa Kantonis","pos":["noun"],"en":[{"def":"Cantonese, Yue, Cantonese dialect","src":"wn"}],"syn":["Dialek Kantonis"],"pri":0}
 {"id":"ms_bahasa_Kantonis","k":"bahasa Kantonis","pos":["adj","name"],"ms":[{"def":"Bahasa Cina yang dituturkan di Guangdong dan Hong Kong.","src":"manual","pos":"name"}],"en":[{"def":"Cantonese","note":"relating to the Cantonese language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_bahasa_kasar","k":"bahasa kasar","pos":["noun"],"ms":[{"def":"Bahasa yang tidak sopan.","src":"manual"}],"en":[{"def":"dysphemism","note":"use of a derogatory or vulgar word to replace a neutral one","src":"enwikt"}],"pri":8}
 {"id":"ms_bahasa_kebangsaan","k":"bahasa kebangsaan","pos":["noun"],"ms":[{"def":"Bahasa rasmi yang melambangkan negara.","src":"manual"}],"en":[{"def":"national language, a language afforded an elevated status in a particular country, state, or other jurisdiction","tag":["linguistics"],"src":"enwikt"}],"pri":6}
-{"id":"ms_bahasa_Khmer","k":"bahasa Khmer","pos":["noun"],"en":[{"def":"Khmer","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Khmer","k":"bahasa Khmer","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Kemboja.","src":"manual","pos":"name"}],"en":[{"def":"Khmer","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_bahasa_kiasan","k":"bahasa kiasan","pos":["noun"],"en":[{"def":"figurative language","src":"manual"}],"pri":1}
 {"id":"ms_Bahasa_Kinyarwanda","k":"Bahasa Kinyarwanda","pos":["noun"],"en":[{"def":"Kinyarwanda","src":"wn"}],"pri":0}
 {"id":"ms_bahasa_komputer","k":"bahasa komputer","pos":["noun"],"en":[{"def":"machine language, computer-oriented language, computer language","src":"wn"}],"pri":1}
@@ -295,35 +295,35 @@
 {"id":"ms_Bahasa_Lao","k":"Bahasa Lao","pos":["noun"],"ms":[{"def":"Bahasa rasmi negara Laos.","src":"manual"}],"en":[{"def":"Lao","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Latin","k":"Bahasa Latin","pos":["noun"],"en":[{"def":"Latin","src":"wn"}],"pri":0}
 {"id":"ms_bahasa_Latin","k":"bahasa Latin","pos":["adj","noun"],"ms":[{"def":"Bahasa orang Rom purba.","src":"manual","pos":"noun"}],"en":[{"def":"Latin","note":"of the language","src":"enwikt","pos":"adj"}],"pri":7}
-{"id":"ms_bahasa_Latin_Klasik","k":"bahasa Latin Klasik","pos":["name"],"en":[{"def":"Classical Latin","note":"Latin language as spoken and written formally","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Latin_Klasik","k":"bahasa Latin Klasik","pos":["name"],"ms":[{"def":"Bahasa Latin pada zaman Rom purba.","src":"manual"}],"en":[{"def":"Classical Latin","note":"Latin language as spoken and written formally","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_lisan","k":"bahasa lisan","pos":["noun"],"en":[{"def":"spoken language","src":"manual"}],"pri":1}
-{"id":"ms_bahasa_Madura","k":"bahasa Madura","pos":["noun"],"en":[{"def":"Madurese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Madura","k":"bahasa Madura","pos":["noun","name"],"ms":[{"def":"Bahasa kaum Madura.","src":"manual","pos":"name"}],"en":[{"def":"Madurese","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_Bahasa_Malayalam","k":"Bahasa Malayalam","pos":["noun"],"en":[{"def":"Malayalam","src":"wn"}],"syn":["Malayalam"],"pri":0}
-{"id":"ms_bahasa_Malayalam","k":"bahasa Malayalam","pos":["name"],"en":[{"def":"Malayalam","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_Bahasa_Malaysia","k":"Bahasa Malaysia","en":[{"def":"Malaysian language, Malay","src":"enwikt"}],"pri":4}
+{"id":"ms_bahasa_Malayalam","k":"bahasa Malayalam","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Kerala, India.","src":"manual"}],"en":[{"def":"Malayalam","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_Bahasa_Malaysia","k":"Bahasa Malaysia","ms":[{"def":"Bahasa kebangsaan Malaysia.","src":"manual"}],"en":[{"def":"Malaysian language, Malay","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_Bahasa_Malta","k":"Bahasa Malta","pos":["noun"],"en":[{"def":"Maltese, Malti, Maltese language","src":"wn"}],"pri":0}
 {"id":"ms_Bahasa_Manchu","k":"Bahasa Manchu","pos":["noun"],"en":[{"def":"Manchu","src":"wn"}],"pri":0}
 {"id":"ms_Bahasa_Mancu","k":"Bahasa Mancu","pos":["name"],"ms":[{"def":"Bahasa orang Manchu di timur laut China.","src":"manual"}],"en":[{"def":"Manchu","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Mandarin","k":"Bahasa Mandarin","pos":["noun"],"en":[{"def":"Beijing dialect, Mandarin Chinese, Mandarin dialect","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Mandarin","k":"bahasa Mandarin","pos":["name"],"en":[{"def":"Mandarin","note":"Standard Mandarin","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Mandarin_Baku","k":"bahasa Mandarin Baku","pos":["name"],"en":[{"def":"Mandarin","note":"Standard Mandarin","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Mandarin","k":"bahasa Mandarin","pos":["name"],"ms":[{"def":"Bahasa rasmi negara China.","src":"manual"}],"en":[{"def":"Mandarin","note":"Standard Mandarin","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Mandarin_Baku","k":"bahasa Mandarin Baku","pos":["name"],"ms":[{"def":"Bahasa rasmi negara China.","src":"manual"}],"en":[{"def":"Mandarin","note":"Standard Mandarin","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Melayu","k":"Bahasa Melayu","pos":["noun"],"en":[{"def":"Malay, Malay language","src":"manual"}],"pri":1}
 {"id":"ms_bahasa_Melayu","k":"bahasa Melayu","pos":["adj","noun"],"ms":[{"def":"Bahasa orang Melayu dan bahasa kebangsaan Malaysia.","src":"manual","pos":"noun"}],"en":[{"def":"Malay","note":"in, of or otherwise pertaining to the Malay language","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_bahasa_Melayu_Ambon","k":"bahasa Melayu Ambon","pos":["name"],"en":[{"def":"Ambonese Malay","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Melayu_Klasik","k":"bahasa Melayu Klasik","pos":["name"],"en":[{"def":"Classical Malay","note":"Classical Malay language; Classical Malay","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Melayu_Kuno","k":"bahasa Melayu Kuno","pos":["name"],"en":[{"def":"Old Malay","note":"Ancient Malay language; Proto-Malay","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Mesir","k":"bahasa Mesir","pos":["name"],"en":[{"def":"Egyptian","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Minangkabau","k":"bahasa Minangkabau","pos":["name"],"en":[{"def":"Minangkabau","note":"Malayo-Polynesian language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Mongolia","k":"bahasa Mongolia","pos":["noun"],"en":[{"def":"Mongolian","note":"language of Mongolia","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Nahuatl_Klasik","k":"bahasa Nahuatl Klasik","pos":["name"],"en":[{"def":"Classical Nahuatl","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Melayu_Ambon","k":"bahasa Melayu Ambon","pos":["name"],"ms":[{"def":"Bahasa Melayu yang dituturkan di Ambon.","src":"manual"}],"en":[{"def":"Ambonese Malay","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Melayu_Klasik","k":"bahasa Melayu Klasik","pos":["name"],"ms":[{"def":"Bahasa Melayu zaman kesultanan lama.","src":"manual"}],"en":[{"def":"Classical Malay","note":"Classical Malay language; Classical Malay","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Melayu_Kuno","k":"bahasa Melayu Kuno","pos":["name"],"ms":[{"def":"Bahasa Melayu pada zaman Srivijaya.","src":"manual"}],"en":[{"def":"Old Malay","note":"Ancient Malay language; Proto-Malay","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Mesir","k":"bahasa Mesir","pos":["name"],"ms":[{"def":"Bahasa orang Mesir purba.","src":"manual"}],"en":[{"def":"Egyptian","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Minangkabau","k":"bahasa Minangkabau","pos":["name"],"ms":[{"def":"Bahasa kaum Minangkabau.","src":"manual"}],"en":[{"def":"Minangkabau","note":"Malayo-Polynesian language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Mongolia","k":"bahasa Mongolia","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Mongolia.","src":"manual","pos":"name"}],"en":[{"def":"Mongolian","note":"language of Mongolia","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Nahuatl_Klasik","k":"bahasa Nahuatl Klasik","pos":["name"],"ms":[{"def":"Bahasa orang Aztec.","src":"manual"}],"en":[{"def":"Classical Nahuatl","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_natif","k":"bahasa natif","pos":["noun"],"ms":[{"def":"Bahasa yang dikuasai sejak kecil.","src":"manual"}],"en":[{"def":"native language","src":"enwikt"}],"syn":["bahasa asli","bahasa ibunda","bahasa ibu"],"pri":8}
-{"id":"ms_bahasa_N'Ko","k":"bahasa N'Ko","pos":["name"],"en":[{"def":"N'ko","note":"West African literary language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_N'Ko","k":"bahasa N'Ko","pos":["name"],"ms":[{"def":"Bahasa tulisan bagi kaum Manding di Afrika Barat.","src":"manual"}],"en":[{"def":"N'ko","note":"West African literary language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Norman_Inggeris","k":"bahasa Norman Inggeris","pos":["adj","name"],"ms":[{"def":"Bahasa Perancis lama yang digunakan di England.","src":"manual","pos":"name"}],"en":[{"def":"Anglo-Norman","note":"relating to the Anglo-Norman language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_Bahasa_Occitan","k":"Bahasa Occitan","pos":["noun"],"en":[{"def":"Occitan, Provencal","src":"wn"}],"pri":0}
 {"id":"ms_Bahasa_Okinawa","k":"Bahasa Okinawa","pos":["name"],"ms":[{"def":"Bahasa di Kepulauan Okinawa, Jepun.","src":"manual"}],"en":[{"def":"Okinawan","note":"Okinawan language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_orang_putih","k":"bahasa orang putih","pos":["name"],"ms":[{"def":"Bahasa Inggeris.","src":"manual"}],"en":[{"def":"English language","tag":["slang"],"src":"enwikt"}],"pri":6}
 {"id":"ms_Bahasa_Panjabi","k":"Bahasa Panjabi","pos":["noun"],"en":[{"def":"Panjabi, Punjabi","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Parsi","k":"bahasa Parsi","pos":["name"],"en":[{"def":"Persian","note":"Persian language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Parsi","k":"bahasa Parsi","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Iran.","src":"manual"}],"en":[{"def":"Persian","note":"Persian language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_pasar","k":"bahasa pasar","pos":["noun"],"ipa":"[ba.ha.sə pa.sa(r)]","ms":[{"def":"Bahasa campuran yang mudah untuk berjual beli.","src":"manual"}],"en":[{"def":"a trade language","tag":["linguistics"],"src":"enwikt"},{"def":"Pidgin or trade language Malay that arose from contact between Malays and non-Malays","src":"enwikt"}],"syn":["bahasa dagang","bahasa perdagangan","bahasa perantara","lingua franca"],"pri":6}
 {"id":"ms_bahasa_pengaturcaraan","k":"bahasa pengaturcaraan","pos":["noun"],"ms":[{"def":"Bahasa untuk menulis program komputer.","src":"manual"}],"en":[{"def":"programming language","note":"code of reserved words and symbols","src":"enwikt"}],"pri":8}
 {"id":"ms_bahasa_Perancis","k":"bahasa Perancis","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Perancis.","src":"manual"}],"en":[{"def":"French","note":"principal language of France and other related countries","src":"enwikt"}],"pri":6}
@@ -331,17 +331,17 @@
 {"id":"ms_bahasa_percakapan","k":"bahasa percakapan","pos":["noun"],"en":[{"def":"spoken language, colloquial language","src":"manual"}],"pri":1}
 {"id":"ms_bahasa_persuratan","k":"bahasa persuratan","pos":["noun"],"ms":[{"def":"Bahasa yang digunakan dalam tulisan.","src":"manual"}],"en":[{"def":"written/literary language","src":"enwikt"}],"pri":6}
 {"id":"ms_bahasa_piawai","k":"bahasa piawai","pos":["noun"],"ms":[{"def":"Bahasa yang dianggap baku.","src":"manual"}],"en":[{"def":"standard language","note":"standard variety","src":"enwikt"}],"pri":8}
-{"id":"ms_bahasa_Poland","k":"bahasa Poland","pos":["noun"],"en":[{"def":"Polish","note":"the language of Poland","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Poland","k":"bahasa Poland","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Poland.","src":"manual","pos":"name"}],"en":[{"def":"Polish","note":"the language of Poland","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_Bahasa_Portugal","k":"Bahasa Portugal","pos":["noun"],"en":[{"def":"Portuguese","src":"wn"}],"pri":0}
 {"id":"ms_bahasa_Portugis","k":"bahasa Portugis","pos":["adj","name"],"ms":[{"def":"Bahasa rasmi Portugal dan Brazil.","src":"manual","pos":"name"}],"en":[{"def":"Portuguese","note":"of or relating to the Portuguese language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_bahasa_proto","k":"bahasa proto","pos":["noun"],"ms":[{"def":"Bahasa purba yang menjadi asal beberapa bahasa.","src":"manual"}],"en":[{"def":"proto-language","tag":["linguistics"],"src":"enwikt"}],"syn":["bahasa purba"],"pri":8}
-{"id":"ms_bahasa_Punjabi","k":"bahasa Punjabi","pos":["name"],"en":[{"def":"Punjabi","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Punjabi","k":"bahasa Punjabi","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Punjab.","src":"manual"}],"en":[{"def":"Punjabi","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_purba","k":"bahasa purba","pos":["noun"],"ms":[{"def":"Bahasa lama yang menjadi asal bahasa lain.","src":"manual"}],"en":[{"def":"proto-language","tag":["linguistics"],"src":"enwikt"}],"syn":["bahasa proto"],"pri":8}
 {"id":"ms_bahasa_rasmi","k":"bahasa rasmi","pos":["noun"],"ms":[{"def":"Bahasa yang digunakan dalam urusan kerajaan.","src":"manual"}],"en":[{"def":"official language","note":"language","src":"enwikt"}],"pri":8}
 {"id":"ms_bahasa_Rejang","k":"bahasa Rejang","pos":["name","adj"],"ms":[{"def":"Bahasa yang dituturkan di Bengkulu, Sumatera.","src":"manual","pos":"name"}],"en":[{"def":"Rejang","note":"language","src":"enwikt","pos":"name"},{"def":"Rejangese","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_bahasa_Romania","k":"bahasa Romania","pos":["name"],"en":[{"def":"Romanian","note":"official language of Romania","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Romania","k":"bahasa Romania","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Romania.","src":"manual"}],"en":[{"def":"Romanian","note":"official language of Romania","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Rumawi","k":"bahasa Rumawi","pos":["adj","name"],"ms":[{"def":"Bahasa Latin.","src":"manual","pos":"name"}],"en":[{"def":"Latin","note":"of the language","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_bahasa_Rusia","k":"bahasa Rusia","pos":["noun"],"en":[{"def":"Russian","note":"Russian (language)","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Rusia","k":"bahasa Rusia","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Rusia.","src":"manual","pos":"name"}],"en":[{"def":"Russian","note":"Russian (language)","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_bahasa_sasaran","k":"bahasa sasaran","pos":["noun"],"ms":[{"def":"Bahasa hasil terjemahan.","src":"manual"}],"en":[{"def":"target language","note":"language into which a translation is done","src":"enwikt"}],"pri":8}
 {"id":"ms_bahasa_Sepanyol","k":"bahasa Sepanyol","pos":["adj","name"],"ms":[{"def":"Bahasa rasmi Sepanyol dan kebanyakan negara Amerika Latin.","src":"manual","pos":"name"}],"en":[{"def":"Spanish","note":"of or pertaining to the Spanish language","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_bahasa_Serbia","k":"bahasa Serbia","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Serbia.","src":"manual","pos":"name"}],"en":[{"def":"Serbian","note":"the standardized variety of Serbo-Croatian","src":"enwikt","pos":"noun"}],"pri":6}
@@ -356,30 +356,30 @@
 {"id":"ms_bahasa_sukuan","k":"bahasa sukuan","pos":["noun"],"ms":[{"def":"Bahasa warga peribumi atau etnik tertentu.","src":"mswikt"}],"pri":6}
 {"id":"ms_Bahasa_Suluk","k":"Bahasa Suluk","pos":["name"],"ms":[{"def":"Bahasa kaum Suluk di Sulu dan Sabah.","src":"manual"}],"en":[{"def":"Tausug","note":"A Visayan language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_sumber","k":"bahasa sumber","ms":[{"def":"Bahasa asal yang diterjemahkan.","src":"manual"}],"en":[{"def":"source language","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_bahasa_Sunda","k":"bahasa Sunda","pos":["name"],"en":[{"def":"Sundanese","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Suryani","k":"bahasa Suryani","pos":["name"],"en":[{"def":"Syriac","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Sunda","k":"bahasa Sunda","pos":["name"],"ms":[{"def":"Bahasa kaum Sunda di Jawa Barat.","src":"manual"}],"en":[{"def":"Sundanese","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Suryani","k":"bahasa Suryani","pos":["name"],"ms":[{"def":"Bahasa lama gereja Kristian Timur.","src":"manual"}],"en":[{"def":"Syriac","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Swati","k":"Bahasa Swati","pos":["noun"],"en":[{"def":"Swazi","src":"wn"}],"pri":0}
 {"id":"ms_bahasa_tabii","k":"bahasa tabii","ms":[{"def":"Bahasa yang digunakan manusia secara semula jadi.","src":"manual"}],"en":[{"def":"natural language","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_bahasa_Tagalog","k":"bahasa Tagalog","pos":["name"],"en":[{"def":"Tagalog","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Tamil","k":"bahasa Tamil","pos":["name"],"en":[{"def":"Tamil","note":"the language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Temiar","k":"bahasa Temiar","pos":["noun"],"en":[{"def":"Temiar","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Teochew","k":"bahasa Teochew","pos":["name"],"en":[{"def":"Teochew","note":"one of the divisions of the Chinese language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Tagalog","k":"bahasa Tagalog","pos":["name"],"ms":[{"def":"Bahasa asas bagi bahasa kebangsaan Filipina.","src":"manual"}],"en":[{"def":"Tagalog","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Tamil","k":"bahasa Tamil","pos":["name"],"ms":[{"def":"Bahasa kaum Tamil di India dan Sri Lanka.","src":"manual"}],"en":[{"def":"Tamil","note":"the language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Temiar","k":"bahasa Temiar","pos":["noun","name"],"ms":[{"def":"Bahasa kaum Temiar di Semenanjung Malaysia.","src":"manual","pos":"name"}],"en":[{"def":"Temiar","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Teochew","k":"bahasa Teochew","pos":["name"],"ms":[{"def":"Bahasa Cina yang berasal dari timur Guangdong.","src":"manual"}],"en":[{"def":"Teochew","note":"one of the divisions of the Chinese language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_tubuh","k":"bahasa tubuh","pos":["noun"],"ms":[{"def":"Isyarat melalui gerak badan.","src":"manual"}],"en":[{"def":"body language","src":"enwikt"}],"syn":["bahasa gerak-geri"],"pri":8}
-{"id":"ms_bahasa_Turki","k":"bahasa Turki","pos":["name"],"en":[{"def":"Turkish","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Turki","k":"bahasa Turki","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Turki.","src":"manual"}],"en":[{"def":"Turkish","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_turunan","k":"bahasa turunan","pos":["noun"],"ms":[{"def":"Bahasa yang berasal daripada bahasa lain.","src":"manual"}],"en":[{"def":"daughter language","tag":["linguistics"],"src":"enwikt"}],"syn":["bahasa warisan"],"pri":8}
-{"id":"ms_bahasa_Ukraine","k":"bahasa Ukraine","pos":["name"],"en":[{"def":"Ukrainian","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Ukrainia","k":"bahasa Ukrainia","pos":["name"],"en":[{"def":"Ukrainian","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Ukraine","k":"bahasa Ukraine","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Ukraine.","src":"manual"}],"en":[{"def":"Ukrainian","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Ukrainia","k":"bahasa Ukrainia","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Ukraine.","src":"manual"}],"en":[{"def":"Ukrainian","src":"enwikt"}],"pri":5}
 {"id":"ms_Bahasa_Urdu","k":"Bahasa Urdu","pos":["noun"],"en":[{"def":"Urdu","src":"wn"}],"pri":0}
-{"id":"ms_bahasa_Urdu","k":"bahasa Urdu","pos":["name"],"en":[{"def":"Urdu","note":"the Indo-Iranian language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Urdu","k":"bahasa Urdu","pos":["name"],"ms":[{"def":"Bahasa kebangsaan Pakistan.","src":"manual"}],"en":[{"def":"Urdu","note":"the Indo-Iranian language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_vernakular","k":"bahasa vernakular","pos":["noun"],"en":[{"def":"vernacular","src":"wn"}],"pri":1}
 {"id":"ms_bahasa_warisan","k":"bahasa warisan","pos":["noun"],"ms":[{"def":"Bahasa yang berasal daripada bahasa lain.","src":"manual"}],"en":[{"def":"daughter language","tag":["linguistics"],"src":"enwikt"}],"syn":["bahasa turunan"],"pri":8}
 {"id":"ms_bahasa_WeChat","k":"bahasa WeChat","pos":["noun"],"alt":["bahasa Wicet"],"ms":[{"def":"Satu bentuk slanga mesej yang digunakan secara meluas di WeChat tetapi juga di media sosial lain, mempunyai ciri kesilapan ejaan yang disengajakan dalam menaip.","tag":["Malaysia"],"src":"mswikt"}],"en":[{"def":"a form of chatspeak, mainly but (not exclusively) used on WeChat, characterised by numerous deliberate errors in typing, spelling, and syntax","tag":["Malaysia"],"src":"enwikt"}],"pri":8}
-{"id":"ms_bahasa_Wicet","k":"bahasa Wicet","pos":["noun"],"en":[{"def":"alternative spelling of bahasa WeChat","tag":["slang"],"src":"enwikt","of":"bahasa WeChat"}],"pri":4}
-{"id":"ms_bahasa_Yiddish","k":"bahasa Yiddish","pos":["name"],"en":[{"def":"Yiddish","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Yue","k":"bahasa Yue","pos":["name"],"en":[{"def":"Yue","note":"variety of Chinese","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Wicet","k":"bahasa Wicet","pos":["noun"],"ms":[{"def":"Ragam bahasa ringkas dalam mesej WeChat.","src":"manual"}],"en":[{"def":"alternative spelling of bahasa WeChat","tag":["slang"],"src":"enwikt","of":"bahasa WeChat"}],"pri":4}
+{"id":"ms_bahasa_Yiddish","k":"bahasa Yiddish","pos":["name"],"ms":[{"def":"Bahasa orang Yahudi Eropah yang berasal daripada bahasa Jerman.","src":"manual"}],"en":[{"def":"Yiddish","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Yue","k":"bahasa Yue","pos":["name"],"ms":[{"def":"Kumpulan bahasa Cina yang merangkumi bahasa Kantonis.","src":"manual"}],"en":[{"def":"Yue","note":"variety of Chinese","src":"enwikt"}],"pri":5}
 {"id":"ms_bahasa_Yunani","k":"bahasa Yunani","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Greece.","src":"manual"}],"en":[{"def":"Greek","note":"language of the Greek people","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Yunani_Klasik","k":"bahasa Yunani Klasik","pos":["noun"],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_bahasa_Zhuang","k":"bahasa Zhuang","pos":["name"],"en":[{"def":"Zhuang","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_bahasa_Yunani_Klasik","k":"bahasa Yunani Klasik","pos":["noun","name"],"ms":[{"def":"Bahasa Yunani zaman purba.","src":"manual","pos":"name"}],"en":[{"def":"Classical Greek","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
+{"id":"ms_bahasa_Zhuang","k":"bahasa Zhuang","pos":["name"],"ms":[{"def":"Bahasa kaum Zhuang di selatan China.","src":"manual"}],"en":[{"def":"Zhuang","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_bahaskan","k":"bahaskan","pos":["verb"],"ipa":"/bahaskan/","root":"bahas","ms":[{"def":"Bincangkan dengan hujah.","src":"manual"}],"en":[{"def":"to debate something","tag":["transitive"],"src":"enwikt"},{"def":"to discuss","tag":["transitive"],"src":"enwikt"},{"def":"to criticize","tag":["transitive"],"src":"enwikt"},{"def":"to examine, to investigate","tag":["transitive"],"src":"enwikt"}],"syn":["kritik","bantah"],"pri":6}
 {"id":"ms_Baha'u'lláh","k":"Baha'u'lláh","pos":["name"],"ms":[{"def":"Pengasas agama Baha'i.","src":"manual"}],"en":[{"def":"Baháʼu'lláh","note":"title for Mírzá Ḥusayn-ʻAlí Núrí, founder of the Baháʼí Faith","src":"enwikt"}],"pri":5}
 {"id":"ms_bahawa","k":"bahawa","pos":["conj"],"ms":[{"def":"Kata yang menghubungkan ayat dengan pernyataan yang menerangkannya.","src":"manual"}],"en":[{"def":"conjunctive that","tag":["formal"],"src":"enwikt"}],"syn":["yang"],"ex":[{"ms":"Saya tahu bahawa dialah orangnya.","en":"I know that he is the one.","src":"enwikt"}],"pri":44}
@@ -564,7 +564,7 @@
 {"id":"ms_Bandaraya_Quebec","k":"Bandaraya Quebec","pos":["noun"],"en":[{"def":"Quebec, Quebec City","src":"wn"}],"syn":["Quebec","Quebec City"],"pri":0}
 {"id":"ms_bandar_bijak","k":"bandar bijak","pos":["noun"],"ms":[{"def":"Bandar yang menggunakan teknologi untuk urusannya.","src":"manual"}],"en":[{"def":"smart city","note":"municipality","src":"enwikt"}],"pri":8}
 {"id":"ms_Bandar_Cebu","k":"Bandar Cebu","pos":["noun"],"en":[{"def":"Cebu, Cebu City","src":"wn"}],"syn":["Cebu","Cebu City"],"pri":0}
-{"id":"ms_bandar_Chihuahua","k":"bandar Chihuahua","pos":["name"],"en":[{"def":"Chihuahua","note":"capital city","src":"enwikt"}],"pri":5}
+{"id":"ms_bandar_Chihuahua","k":"bandar Chihuahua","pos":["name"],"ms":[{"def":"Ibu negeri Chihuahua di Mexico.","src":"manual"}],"en":[{"def":"Chihuahua","note":"capital city","src":"enwikt"}],"pri":5}
 {"id":"ms_bandarkan","k":"bandarkan","pos":["verb"],"ipa":"[ban.da.kan]","root":"bandar","ms":[{"def":"Jadikan bandar.","src":"manual"},{"def":"Alirkan air.","src":"manual"}],"en":[{"def":"to urbanize","src":"enwikt"},{"def":"to channel (water)","src":"enwikt"}],"syn":["alirkan"],"pri":6}
 {"id":"ms_bandar_kembar","k":"bandar kembar","pos":["noun"],"ms":[{"def":"Dua bandar yang menjalin hubungan persahabatan.","src":"manual"}],"en":[{"def":"twin city","note":"twinned city","src":"enwikt"}],"pri":8}
 {"id":"ms_Bandar_Kuwait","k":"Bandar Kuwait","pos":["noun"],"en":[{"def":"Koweit, Kuwait, Kuwait City","src":"wn"}],"pri":0}
@@ -652,8 +652,8 @@
 {"id":"ms_bank_data","k":"bank data","ms":[{"def":"Simpanan data yang besar.","src":"manual"}],"en":[{"def":"databank","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Bank_Dunia","k":"Bank Dunia","pos":["noun"],"en":[{"def":"World Bank","src":"manual"}],"pri":0}
 {"id":"ms_Bank_England","k":"Bank England","pos":["noun"],"en":[{"def":"Bank of England","src":"wn"}],"pri":0}
-{"id":"ms_Bank_Harimau","k":"Bank Harimau","pos":["name"],"en":[{"def":"Maybank","src":"enwikt"}],"pri":4}
-{"id":"ms_bank_Islam","k":"bank Islam","en":[{"def":"Islamic bank","src":"enwikt"}],"pri":4}
+{"id":"ms_Bank_Harimau","k":"Bank Harimau","pos":["name"],"ms":[{"def":"Gelaran bagi Maybank.","src":"manual"}],"en":[{"def":"Maybank","src":"enwikt"}],"pri":4}
+{"id":"ms_bank_Islam","k":"bank Islam","ms":[{"def":"Bank yang mengikut hukum Islam.","src":"manual"}],"en":[{"def":"Islamic bank","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_Bank_Jepun","k":"Bank Jepun","pos":["noun"],"en":[{"def":"Bank of Japan","src":"wn"}],"pri":0}
 {"id":"ms_bank_kuasa","k":"bank kuasa","pos":["noun"],"ms":[{"def":"Bateri mudah alih untuk mengecas telefon.","src":"manual"}],"en":[{"def":"powerbank","note":"portable battery device","src":"enwikt"}],"pri":8}
 {"id":"ms_bank_luar_pesisir","k":"bank luar pesisir","ms":[{"def":"Bank di negara asing yang berkhidmat kepada bukan pemastautin.","src":"manual"}],"en":[{"def":"offshore bank","src":"enwikt"}],"pri":6,"pos":["noun"]}
@@ -668,7 +668,7 @@
 {"id":"ms_bankrap","k":"bankrap","pos":["adj"],"ipa":"/bɛŋkrap/","forms":["kebankrapan","bankrapkan","dibankrapkan","membankrapkan"],"alt":["bangkrap","bengkerap"],"ms":[{"def":"Keadaan muflis (individu atau organisasi secara rasminya tidak berupaya melunaskan hutang)","src":"mswikt"},{"def":"Muflis.","src":"mswikt"}],"en":[{"def":"bankrupt (having been legally declared insolvent)","src":"enwikt"}],"syn":["muflis"],"pri":19}
 {"id":"ms_bank_rizab","k":"bank rizab","pos":["noun"],"ms":[{"def":"Bank yang mengawal kewangan negara.","src":"manual"}],"en":[{"def":"central bank","note":"principal monetary authority of a polity or monetary union","src":"enwikt"}],"pri":8}
 {"id":"ms_bank_simpanan","k":"bank simpanan","pos":["noun"],"ms":[{"def":"Bank untuk orang ramai menyimpan wang.","src":"manual"}],"en":[{"def":"savings bank","src":"enwikt"}],"pri":6}
-{"id":"ms_Bank_Sotong","k":"Bank Sotong","pos":["name"],"en":[{"def":"a CIMB bank","src":"enwikt"}],"pri":4}
+{"id":"ms_Bank_Sotong","k":"Bank Sotong","pos":["name"],"ms":[{"def":"Gelaran bagi bank CIMB.","src":"manual"}],"en":[{"def":"a CIMB bank","src":"enwikt"}],"pri":4}
 {"id":"ms_bankuet","k":"bankuet","pos":["noun"],"en":[{"def":"feast, banquet","src":"wn"}],"syn":["kenduri","jamuan","perjamuan"],"pri":1}
 {"id":"ms_banned","k":"banned","pos":["adj"],"ms":[{"def":"Dilarang, diharamkan","src":"mswikt"}],"pri":6}
 {"id":"ms_bantah","k":"bantah","pos":["verb"],"forms":["bantahan","membantah","berbantah","pembantah"],"ms":[{"def":"Menolak atau tidak menyokong sesuatu perkara.","src":"mswikt"}],"en":[{"def":"to protest","src":"enwikt"}],"pri":23}
@@ -723,7 +723,7 @@
 {"id":"ms_bapanda","k":"bapanda","pos":["noun"],"ms":[{"def":"Panggilan hormat bagi bapa.","src":"manual"}],"en":[{"def":"father (poetic for \"male parent\")","src":"enwikt"}],"syn":["bapa","bapai","bapak","bapang","baba","papa","ayah","ayahanda","aya","yah","abah","aba","bah","rama"],"pri":6}
 {"id":"ms_bapang","k":"bapang","pos":["noun"],"ipa":"/bapaŋ/","ms":[{"def":"Bapa.","src":"manual"}],"en":[{"def":"father (male parent)","src":"enwikt"}],"syn":["bapa","bapanda","bapai","bapak","baba","papa","ayah","ayahanda","aya","yah","abah","aba","bah","rama"],"pri":6}
 {"id":"ms_bapa_saudara","k":"bapa saudara","ms":[{"def":"Adik-beradik lelaki ibu atau bapa.","src":"manual"}],"en":[{"def":"uncle","src":"enwikt"}],"pri":8,"pos":["noun"]}
-{"id":"ms_bapa_Suci","k":"bapa Suci","en":[{"def":"pope","src":"enwikt"}],"pri":4}
+{"id":"ms_bapa_Suci","k":"bapa Suci","ms":[{"def":"Paus, ketua Gereja Katolik.","src":"manual"}],"en":[{"def":"pope","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_bapa_tiri","k":"bapa tiri","ms":[{"def":"Suami baharu kepada ibu.","src":"manual"}],"en":[{"def":"stepfather","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_bapa_tunggal","k":"bapa tunggal","ms":[{"def":"Bapa yang membesarkan anak seorang diri.","src":"manual"}],"en":[{"def":"single father","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bapok","k":"bapok","pos":["noun"],"ms":[{"def":"Orang lelaki yang berperwatakan atau mengisytiharkan diri sebagai wanita; wanita transgender.","tag":["kasar"],"src":"mswikt"}],"en":[{"def":"alternative spelling of bapuk","of":"bapuk","src":"enwikt"}],"pri":22}
@@ -964,13 +964,13 @@
 {"id":"ms_bawal","k":"bawal","pos":["noun"],"comp":["bawal putih","bawal bulan perak","bawal hutan","tudung bawal"],"ms":[{"def":"Ikan laut leper yang sedap dimakan.","src":"manual"}],"en":[{"def":"pomfret (a kind of fish)","src":"enwikt"},{"def":"a kind of herb endemic to Peninsular Malaysia, Sumatra, and Thailand (Phyllagathis rotun­difolia)","src":"enwikt"},{"def":"a type of square headscarf with pointy top usually worn by Southeast Asian Women","tag":["Islam"],"src":"enwikt"}],"pri":16}
 {"id":"ms_bawal_putih","k":"bawal putih","pos":["noun"],"ms":[{"def":"Ikan laut leper berwarna putih.","src":"manual"}],"en":[{"def":"pomfret","note":"fish of family Bramidae","src":"enwikt"}],"pri":8}
 {"id":"ms_bawang","k":"bawang","pos":["noun","verb"],"forms":["membawang","bebawang","pembawang"],"comp":["bawang merah","bawang putih","daun bawang","bawang Holland","bawang bombai","bawang besar","bawang besar kuning","bawang besar putih","bawang kecil","bawang merah besar","bawang merah kecil","bawang mutiara","bawang perai","bawang ros","geng bawang","mak cik bawang","tentera bawang","bawang Benggala","bawang Cina"],"ms":[{"def":"Suatu sayur dalam genus tumbuhan berbunga Allium yang sering digunakan dalam masakan.","src":"mswikt","pos":"noun"}],"en":[{"def":"a generic name for onion, include garlic, leek etc.","src":"enwikt","pos":"noun"},{"def":"a plant of the genus Allium","tag":["by extension"],"src":"enwikt","pos":"noun"},{"def":"to be angry; see membawang","tag":["Malaysia","figuratively"],"src":"enwikt","pos":"verb"},{"def":"to gossip","tag":["Malaysia","slang"],"src":"enwikt","pos":"verb"}],"ex":[{"ms":"Apa yang diorang bawangkan tu?","en":"What are they gossiping about?","src":"enwikt"}],"pri":46}
-{"id":"ms_bawang_Benggala","k":"bawang Benggala","en":[{"def":"Welsh onion","src":"enwikt"}],"pri":4}
+{"id":"ms_bawang_Benggala","k":"bawang Benggala","ms":[{"def":"Bawang yang daunnya panjang dan berongga.","src":"manual"}],"en":[{"def":"Welsh onion","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_bawang_benggala","k":"bawang benggala","pos":["noun"],"ms":[{"def":"Bawang yang dimakan daunnya.","src":"manual"}],"en":[{"def":"Welsh onion","src":"enwikt"}],"pri":8}
 {"id":"ms_bawang_besar","k":"bawang besar","ms":[{"def":"Bawang yang ubinya besar.","src":"manual"}],"en":[{"def":"sweet onion","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bawang_besar_kuning","k":"bawang besar kuning","ms":[{"def":"Bawang besar yang berkulit kuning.","src":"manual"}],"en":[{"def":"yellow onion","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bawang_besar_putih","k":"bawang besar putih","ms":[{"def":"Bawang besar yang berkulit putih.","src":"manual"}],"en":[{"def":"white onion","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bawang_bombai","k":"bawang bombai","ms":[{"def":"Bawang besar yang bulat.","src":"manual"}],"en":[{"def":"red onion","src":"enwikt"}],"syn":["bawang"],"pri":7,"pos":["noun"]}
-{"id":"ms_bawang_Cina","k":"bawang Cina","en":[{"def":"Welsh onion","src":"enwikt"}],"pri":4}
+{"id":"ms_bawang_Cina","k":"bawang Cina","ms":[{"def":"Bawang yang daunnya panjang dan berongga.","src":"manual"}],"en":[{"def":"Welsh onion","src":"enwikt"}],"pri":4,"pos":["noun"]}
 {"id":"ms_bawang_Holland","k":"bawang Holland","pos":["noun"],"ms":[{"def":"Sejenis bawang besar berwarna perang kekuningan.","src":"mswikt"}],"en":[{"def":"yellow onion","src":"enwikt"}],"pri":8}
 {"id":"ms_bawang_kecil","k":"bawang kecil","ms":[{"def":"Bawang merah yang ubinya kecil.","src":"manual"}],"en":[{"def":"shallot","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bawang_merah","k":"bawang merah","pos":["noun"],"ms":[{"def":"Sejenis bawang berwarna merah keungu-unguan, Allium cepa (serta beberapa spesies kultivar serupa) yang lazim digunakan dalam masakan.","src":"mswikt"}],"en":[{"def":"shallot","src":"enwikt"}],"pri":17}
@@ -1024,7 +1024,7 @@
 {"id":"ms_beagak","k":"beagak","pos":["adv"],"ms":[{"def":"Perkiraan","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Beagak ujan hai ko.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_bea_meterai","k":"bea meterai","pos":["noun"],"en":[{"def":"stamp duty, stamp tax","src":"wn"}],"pri":1}
 {"id":"ms_beaver","k":"beaver","pos":["noun"],"ms":[{"def":"Haiwan mengerat yang membina empangan.","src":"manual"}],"en":[{"def":"beaver","note":"semiaquatic rodent","src":"enwikt"}],"pri":8}
-{"id":"ms_beaver_Amerika","k":"beaver Amerika","pos":["noun"],"en":[{"def":"American beaver","src":"enwikt"}],"pri":5}
+{"id":"ms_beaver_Amerika","k":"beaver Amerika","pos":["noun"],"ms":[{"def":"Haiwan Amerika Utara yang membina empangan daripada kayu.","src":"manual"}],"en":[{"def":"American beaver","src":"enwikt"}],"pri":5}
 {"id":"ms_bebaghi","k":"bebaghi","pos":["noun"],"ms":[{"def":"Sejenis lalat kecil yang kerap menghurung buah-buahan yang sudah masak atau makanan manis; lalat buah","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Buah pisang yang dah masak sangat tu habis dihurung bebaghi.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_bebal","k":"bebal","pos":["adj"],"ipa":"/bəbal/","forms":["kebebalan"],"ms":[{"def":"Tidak pandai atau berilmu; bodoh.","src":"mswikt"}],"en":[{"def":"stupid (lacking in intelligence)","src":"enwikt"}],"syn":["tolol","dungu","pandir","dogol","beloh","tumpul","bodoh","ayam kampung"],"pri":26}
 {"id":"ms_bebaling","k":"bebaling","pos":["noun"],"ms":[{"def":"Kipas pemutar pada kapal atau pesawat.","src":"manual"}],"en":[{"def":"propeller","note":"mechanical device used to propel","src":"enwikt"}],"syn":["baling-baling","kipas","kitiran"],"pri":8}
@@ -1341,7 +1341,7 @@
 {"id":"ms_bengkok","k":"bengkok","pos":["adj"],"ipa":"/beŋkok/","forms":["membengkok","membengkok-bengkok","membengkokkan","pembengkokan","kebengkokan","memperbengkok","sebengkok","terbengkok"],"ms":[{"def":"Bersifat tidak lurus (batang dll), objek terubah arah daripada bentuk lurus.","src":"mswikt"},{"def":"Tidak bersifat jujur.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"bent; not straight (of a line)","src":"enwikt"},{"def":"dishonest","tag":["metaphor"],"src":"enwikt"}],"syn":["bongkok","belok","bengkong","mengot"],"ex":[{"ms":"Jalan bengkok","en":"A road that is not straight","src":"enwikt"},{"ms":"Hati bengkok","en":"Dishonest heart","src":"enwikt"}],"pri":38}
 {"id":"ms_bengkol","k":"bengkol","pos":["adj"],"en":[{"def":"bent, crooked","src":"manual"}],"pri":1}
 {"id":"ms_bengkong","k":"bengkong","pos":["adj"],"forms":["bengkang-bengkong"],"ms":[{"def":"Bengkok.","src":"manual"}],"en":[{"def":"bent; crooked; not straight","src":"enwikt"}],"syn":["bengkok"],"ant":["lurus"],"ex":[{"ms":"Besi tiang itu bengkong akibat kemalangan.","en":"The iron pillar is bent due to the accident.","src":"enwikt"},{"ms":"Tolong buang paku yang bengkong ini.","en":"Please throw away this crooked nail.","src":"enwikt"}],"pri":24}
-{"id":"ms_bengkuang","k":"bengkuang","pos":["noun"],"en":[{"def":"alternative form of mengkuang (Pandanus atrocarpus)","of":"mengkuang","src":"enwikt"},{"def":"alternative form of sengkuang (jicama)","of":"sengkuang","src":"enwikt"}],"pri":4}
+{"id":"ms_bengkuang","k":"bengkuang","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"mengkuang\" atau \"sengkuang\".","src":"manual"}],"en":[{"def":"alternative form of mengkuang (Pandanus atrocarpus)","of":"mengkuang","src":"enwikt"},{"def":"alternative form of sengkuang (jicama)","of":"sengkuang","src":"enwikt"}],"pri":4}
 {"id":"ms_bengkung","k":"bengkung","pos":["noun"],"en":[{"def":"waistband, sash, abdominal binder","src":"manual"}],"pri":1}
 {"id":"ms_bengot","k":"bengot","pos":["adj"],"en":[{"def":"awry, crooked (of the mouth)","src":"manual"}],"pri":1}
 {"id":"ms_benguk","k":"benguk","pos":["noun","adj"],"en":[{"def":"mumps","src":"manual","pos":"noun"},{"def":"gloomy, sullen","src":"manual","pos":"adj"}],"pri":1}
@@ -1352,7 +1352,7 @@
 {"id":"ms_bening","k":"bening","pos":["adj"],"en":[{"def":"clear, transparent","src":"manual"}],"syn":["jernih","hening","lut sinar"],"pri":2}
 {"id":"ms_benjol","k":"benjol","pos":["noun"],"ms":[{"def":"Bengkak kecil pada kepala atau badan.","src":"manual"}],"en":[{"def":"bump, swelling","src":"manual"}],"pri":12}
 {"id":"ms_bensin","k":"bensin","pos":["noun"],"ms":[{"def":"Petrol.","src":"manual"}],"en":[{"def":"gasoline","note":"motor fuel","src":"enwikt"}],"pri":20}
-{"id":"ms_Bentala","k":"Bentala","pos":["noun"],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Buana"],"pri":4}
+{"id":"ms_Bentala","k":"Bentala","pos":["noun"],"ms":[{"def":"Bumi.","src":"manual"}],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Buana"],"pri":4}
 {"id":"ms_bentala","k":"bentala","pos":["noun"],"en":[{"def":"earth; ground","tag":["chiefly","obsolete"],"src":"enwikt"}],"pri":2}
 {"id":"ms_bentang","k":"bentang","pos":["verb"],"forms":["terbentang","membentang","bentangan","membentangkan","pembentangan","pembentang"],"comp":["bentang alam"],"ms":[{"def":"Memberi taklimat, penerangan atau pendapat","src":"mswikt"},{"def":"Membuka sesuatu daripada gulungan atau lipatan seluas-luasnya; hampar.","src":"mswikt"}],"en":[{"def":"to lay out","src":"enwikt"},{"def":"to stretch out","src":"enwikt"},{"def":"to explain","src":"enwikt"}],"syn":["terang","jelas"],"pri":33}
 {"id":"ms_bentangan","k":"bentangan","pos":["noun"],"root":"bentang","ms":[{"def":"Sesuatu yang dihamparkan.","src":"manual"},{"def":"Penerangan yang dikemukakan.","src":"manual"}],"en":[{"def":"spread; expanse; something that is spread out","src":"enwikt"},{"def":"presentation; explanation; act of presenting","src":"enwikt"}],"ex":[{"ms":"Di hadapan kami terbentang bentangan padang rumput yang luas.","en":"Before us lay an expanse of wide grassland.","src":"enwikt"},{"ms":"Dia memberikan bentangan mengenai projek baru itu.","en":"He gave a presentation about the new project.","src":"enwikt"}],"pri":26}
@@ -1485,11 +1485,11 @@
 {"id":"ms_berapi-api","k":"berapi-api","pos":["adj"],"root":"api","en":[{"def":"fiery, passionate","src":"manual"}],"pri":3}
 {"id":"ms_berapungan","k":"berapungan","pos":["verb"],"en":[{"def":"to float about","src":"manual"}],"pri":1}
 {"id":"ms_berarah","k":"berarah","pos":["adj"],"root":"arah","ms":[{"def":"Mempunyai arah.","src":"manual"}],"en":[{"def":"directional","src":"wn"}],"pri":7}
-{"id":"ms_berarak","k":"berarak","pos":["verb"],"root":"arak","en":[{"def":"to march in procession, parade","src":"manual"},{"def":"to drift (of clouds)","src":"manual"}],"pri":4}
+{"id":"ms_berarak","k":"berarak","pos":["verb"],"root":"arak","ms":[{"def":"Berjalan beramai-ramai dalam barisan.","src":"manual"},{"def":"Bergerak perlahan (tentang awan).","src":"manual"}],"en":[{"def":"to march in procession, parade","src":"manual"},{"def":"to drift (of clouds)","src":"manual"}],"pri":4}
 {"id":"ms_beras","k":"beras","pos":["noun"],"ipa":"/bəras/","forms":["berberas"],"comp":["tepung beras","beras merah","bedak beras","beras basah","beras bersih","beras bertih","beras campur","beras cerah","beras dagang","beras giling","beras hitam","beras impor","beras jernih","beras kencur","beras kepala","beras ketan","beras ketas","beras kisar","beras kumbah","beras lembap","beras meja","beras organik","beras patah","beras pecah","beras pecah kulit","beras petas","beras pratanak","beras pulut","beras putih","beras recak","beras recak-recok","beras tumbuk","beras utuh"],"ms":[{"def":"Padi yang sudah dikupas kulitnya dan sedia untuk dimasak.","src":"mswikt"},{"def":"Buah yang berbutir-butir (gandum, jagung, kopi, dll), biji-bijian.","src":"mswikt"}],"en":[{"def":"uncooked rice","src":"enwikt"},{"def":"any grain (of plant pollen)","tag":["obsolete"],"src":"enwikt"}],"syn":["butir","biji","debu"],"ex":[{"ms":"Diambilnya beras dan ditanaknya nasi.","src":"mswikt","s":0}],"pri":48}
 {"id":"ms_berasa","k":"berasa","pos":["verb"],"root":"rasa","ms":[{"def":"Mengalami perasaan atau deria tertentu.","src":"manual"}],"en":[{"def":"to feel","note":"transitive: to experience an emotion or other mental state about","src":"enwikt"}],"pri":52}
 {"id":"ms_berasak","k":"berasak","pos":["verb"],"ms":[{"def":"Bergerak dalam keadaan sesak.","src":"manual"}],"en":[{"def":"to crowd, jostle","src":"manual"},{"def":"to shift","src":"manual"}],"pri":5}
-{"id":"ms_berasak-asak","k":"berasak-asak","pos":["verb"],"en":[{"def":"to crowd, jostle, push","src":"manual"}],"pri":4}
+{"id":"ms_berasak-asak","k":"berasak-asak","pos":["verb"],"ms":[{"def":"Bertolak-tolakan dalam keadaan sesak.","src":"manual"}],"en":[{"def":"to crowd, jostle, push","src":"manual"}],"pri":4}
 {"id":"ms_berasak-asakan","k":"berasak-asakan","pos":["verb"],"en":[{"def":"to crowd, jostle one another","src":"manual"}],"syn":["berjejal","berjejal-jejal","berasak","berasak-asak","berkerumun"],"pri":2}
 {"id":"ms_berasal","k":"berasal","pos":["verb"],"root":"asal","ms":[{"def":"Datang dari tempat, keturunan atau punca tertentu.","src":"manual"}],"en":[{"def":"to come from, to originate from","src":"enwikt"}],"pri":38}
 {"id":"ms_berasap","k":"berasap","pos":["adj","verb"],"root":"asap","ms":[{"def":"Menghasilkan asap.","src":"mswikt","pos":"adj"}],"en":[{"def":"to smoke, give off smoke","src":"manual","pos":"verb"},{"def":"smoky","src":"manual","pos":"adj"}],"syn":["merokok"],"pri":13}
@@ -1596,7 +1596,7 @@
 {"id":"ms_berbelakang-belakangan","k":"berbelakang-belakangan","pos":["verb"],"en":[{"def":"to be back to back","src":"manual"},{"def":"to be at odds","src":"manual"}],"pri":1}
 {"id":"ms_berbelang","k":"berbelang","pos":["adj"],"root":"belang","ms":[{"def":"Mempunyai belang.","src":"mswikt"}],"en":[{"def":"striped","note":"having stripes, decorated or marked with bands differing in color","src":"enwikt"}],"syn":["berbelang-belang","berjalur","berjalur-jalur"],"pri":14}
 {"id":"ms_berbelang-belang","k":"berbelang-belang","pos":["adj"],"root":"belang","ms":[{"def":"Mempunyai banyak belang.","src":"manual"}],"en":[{"def":"striped, stripy","src":"wn"}],"syn":["berjalur","berjalur-jalur","berbelang"],"pri":7}
-{"id":"ms_berbelanja","k":"berbelanja","pos":["verb","noun"],"root":"belanja","en":[{"def":"to shop","src":"wn","pos":"verb"},{"def":"to buy, purchase","src":"wn","pos":"verb"},{"def":"shopping","src":"wn","pos":"noun"}],"syn":["belanja","perbelanjaan","membeli-belah"],"pri":4}
+{"id":"ms_berbelanja","k":"berbelanja","pos":["verb","noun"],"root":"belanja","ms":[{"def":"Menggunakan wang untuk membeli.","src":"manual","pos":"verb"}],"en":[{"def":"to shop","src":"wn","pos":"verb"},{"def":"to buy, purchase","src":"wn","pos":"verb"},{"def":"shopping","src":"wn","pos":"noun"}],"syn":["belanja","perbelanjaan","membeli-belah"],"pri":4}
 {"id":"ms_berbelas","k":"berbelas","pos":["verb"],"root":"belas","ms":[{"def":"Antara sebelas hingga sembilan belas.","src":"manual"}],"en":[{"def":"in the teens","src":"enwikt"}],"pri":12}
 {"id":"ms_berbelas-belas","k":"berbelas-belas","pos":["verb","num"],"root":"belas","ms":[{"def":"Antara sebelas dengan sembilan belas atau lebih.","src":"manual","pos":"num"}],"en":[{"def":"dozens; in the teens","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_berbelit","k":"berbelit","pos":["verb"],"root":"belit","ms":[{"def":"Berlilit-lilit.","src":"manual"}],"en":[{"def":"to be coiled; to wind","src":"enwikt"}],"pri":13}
@@ -1608,7 +1608,7 @@
 {"id":"ms_berbentengkan","k":"berbentengkan","pos":["verb"],"root":"benteng","ms":[{"def":"Menggunakan sesuatu sebagai benteng.","src":"manual"}],"en":[{"def":"to use as a fortification","src":"enwikt"}],"pri":6}
 {"id":"ms_berbentrokan","k":"berbentrokan","pos":["verb"],"ms":[{"def":"Bertembung atau bercanggah.","src":"manual"}],"en":[{"def":"to clash, collide","tag":["Indonesian"],"src":"manual"}],"pri":8}
 {"id":"ms_berbenturan","k":"berbenturan","pos":["verb"],"en":[{"def":"to clash, collide","tag":["Indonesian"],"src":"wn"}],"syn":["berbentrokan","selisih"],"pri":2}
-{"id":"ms_berberaian","k":"berberaian","pos":["verb"],"root":"berai","en":[{"def":"to be scattered, dispersed","src":"manual"}],"pri":4}
+{"id":"ms_berberaian","k":"berberaian","pos":["verb"],"root":"berai","ms":[{"def":"Bertaburan ke sana sini.","src":"manual"}],"en":[{"def":"to be scattered, dispersed","src":"manual"}],"pri":4}
 {"id":"ms_berberas","k":"berberas","pos":["adj"],"ipa":"/bər.bə.ras/","root":"beras","ms":[{"def":"Mempunyai beras.","src":"mswikt"}],"pri":6}
 {"id":"ms_berbesar_hati","k":"berbesar hati","pos":["adj"],"en":[{"def":"proud","src":"manual"},{"def":"pleased","src":"manual"}],"pri":1}
 {"id":"ms_berbeta","k":"berbeta","pos":["verb"],"root":"beta","ms":[{"def":"Menggunakan beta (kalau bercakap dan lain-lain).","src":"mswikt"}],"pri":6}
@@ -1668,7 +1668,7 @@
 {"id":"ms_berbuyutan","k":"berbuyutan","pos":["verb"],"root":"buyut","ms":[{"def":"Turun-temurun sampai ke anak cucu.","src":"mswikt"}],"pri":6}
 {"id":"ms_bercabang","k":"bercabang","pos":["verb"],"root":"cabang","ms":[{"def":"Mempunyai cabang.","src":"manual"}],"en":[{"def":"to branch, fork","src":"manual"}],"pri":20}
 {"id":"ms_bercabang-cabang","k":"bercabang-cabang","pos":["verb","adj"],"root":"cabang","ms":[{"def":"Mempunyai banyak cabang.","src":"manual","pos":"adj"}],"en":[{"def":"to branch out","src":"manual","pos":"verb"},{"def":"with many branches","src":"manual","pos":"adj"}],"pri":13}
-{"id":"ms_bercabul","k":"bercabul","pos":["verb"],"root":"cabul","en":[{"def":"to rage, be rife (of disease, crime)","src":"manual"},{"def":"to behave indecently","src":"manual"}],"pri":4}
+{"id":"ms_bercabul","k":"bercabul","pos":["verb"],"root":"cabul","ms":[{"def":"Merebak dengan hebat.","src":"manual"},{"def":"Berkelakuan tidak senonoh.","src":"manual"}],"en":[{"def":"to rage, be rife (of disease, crime)","src":"manual"},{"def":"to behave indecently","src":"manual"}],"pri":4}
 {"id":"ms_bercabut","k":"bercabut","pos":["verb"],"root":"cabut","ms":[{"def":"Telah dicabut","src":"mswikt"}],"en":[{"def":"drawn (like a sword); unplugged","src":"enwikt"}],"syn":["terbantun","terhunus"],"pri":12}
 {"id":"ms_bercadang","k":"bercadang","pos":["verb"],"root":"cadang","ms":[{"def":"Mempunyai rancangan.","src":"manual"}],"en":[{"def":"to plan, intend","src":"manual"}],"pri":21}
 {"id":"ms_bercahaya","k":"bercahaya","pos":["verb","adj"],"ipa":"/bər.tʃa.ha.ja/","root":"cahaya","ms":[{"def":"Memancarkan cahaya.","src":"mswikt","pos":"verb"}],"en":[{"def":"to shine, glow","src":"manual","pos":"verb"},{"def":"bright, radiant","src":"manual","pos":"adj"}],"syn":["berkilat","berseri"],"pri":28}
@@ -1703,7 +1703,7 @@
 {"id":"ms_bercela","k":"bercela","pos":["adj"],"en":[{"def":"flawed, blemished","src":"manual"}],"pri":1}
 {"id":"ms_bercelah","k":"bercelah","pos":["verb"],"root":"celah","ms":[{"def":"Mempunyai celah.","src":"manual"}],"en":[{"def":"having gaps; fissured","src":"enwikt"}],"pri":6}
 {"id":"ms_bercelaru","k":"bercelaru","pos":["adj"],"ms":[{"def":"Tidak teratur.","src":"manual"}],"en":[{"def":"confused, disordered","src":"manual"}],"pri":8}
-{"id":"ms_berceloteh","k":"berceloteh","pos":["verb"],"en":[{"def":"to chatter, prattle","src":"manual"}],"pri":4}
+{"id":"ms_berceloteh","k":"berceloteh","pos":["verb"],"ms":[{"def":"Bercakap tentang pelbagai perkara dengan riang.","src":"manual"}],"en":[{"def":"to chatter, prattle","src":"manual"}],"pri":4}
 {"id":"ms_bercemar_duli","k":"bercemar duli","pos":["verb"],"en":[{"def":"to go, come, walk (of royalty)","src":"manual"}],"syn":["jalan","berjalan kaki"],"pri":1}
 {"id":"ms_bercemas","k":"bercemas","pos":["verb"],"root":"cemas","ms":[{"def":"Berasa cemas.","src":"manual"}],"en":[{"def":"to be worried or anxious","src":"enwikt"}],"pri":6}
 {"id":"ms_bercempera","k":"bercempera","pos":["verb"],"en":[{"def":"to scatter in all directions","src":"manual"}],"pri":1}
@@ -1775,7 +1775,7 @@
 {"id":"ms_berdayung","k":"berdayung","pos":["verb"],"root":"dayung","en":[{"def":"to row","src":"wn"}],"syn":["mendayung"],"pri":1}
 {"id":"ms_berdebar","k":"berdebar","pos":["verb"],"ms":[{"def":"Berdenyut cepat (tentang jantung).","src":"manual"}],"en":[{"def":"to throb, pound, beat fast (of the heart)","src":"manual"}],"pri":8}
 {"id":"ms_berdebar-debar","k":"berdebar-debar","pos":["verb"],"ms":[{"def":"Berdenyut cepat kerana takut atau gembira.","src":"manual"}],"en":[{"def":"to pound, beat fast (of the heart)","src":"manual"}],"pri":9}
-{"id":"ms_berdebat","k":"berdebat","pos":["verb"],"root":"debat","en":[{"def":"to debate, argue","src":"manual"}],"pri":4}
+{"id":"ms_berdebat","k":"berdebat","pos":["verb"],"root":"debat","ms":[{"def":"Bertukar hujah tentang sesuatu.","src":"manual"}],"en":[{"def":"to debate, argue","src":"manual"}],"pri":4}
 {"id":"ms_berdebik","k":"berdebik","pos":["verb"],"en":[{"def":"to thud softly","src":"manual"}],"pri":1}
 {"id":"ms_berdebu","k":"berdebu","pos":["adj"],"ipa":"/bər.də.bu/","root":"debu","ms":[{"def":"Dipenuhi debu.","src":"manual"}],"en":[{"def":"dusty; covered with dust","src":"enwikt"}],"syn":["berhabuk"],"ex":[{"ms":"Meja itu sangat berdebu kerana tidak dibersihkan.","en":"The table is very dusty because it was not cleaned.","src":"enwikt"},{"ms":"Jalan tanah merah itu berdebu pada musim panas.","en":"The dirt road is dusty in the dry season.","src":"enwikt"}],"pri":26}
 {"id":"ms_berdebum","k":"berdebum","pos":["verb"],"en":[{"def":"to thud, crash","src":"manual"}],"pri":1}
@@ -1803,7 +1803,7 @@
 {"id":"ms_berdengking","k":"berdengking","pos":["verb"],"en":[{"def":"to yelp, squeal (of a dog)","src":"manual"}],"syn":["mendengking","menciar-ciar"],"pri":3}
 {"id":"ms_berdengkur","k":"berdengkur","pos":["verb"],"root":"dengkur","ms":[{"def":"Mengeluarkan bunyi nafas kuat ketika tidur.","src":"manual"}],"en":[{"def":"to snore","note":"breathe during sleep with harsh noises","src":"enwikt"}],"pri":9}
 {"id":"ms_berdengkus","k":"berdengkus","pos":["verb"],"en":[{"def":"to snort, puff","src":"manual"}],"syn":["mendengkus"],"pri":2}
-{"id":"ms_berdengung","k":"berdengung","pos":["verb"],"en":[{"def":"to buzz, hum, drone","src":"manual"}],"syn":["dengung"],"pri":4}
+{"id":"ms_berdengung","k":"berdengung","pos":["verb"],"ms":[{"def":"Berbunyi seperti lebah.","src":"manual"}],"en":[{"def":"to buzz, hum, drone","src":"manual"}],"syn":["dengung"],"pri":4}
 {"id":"ms_berdengus","k":"berdengus","pos":["verb"],"root":"dengus","en":[{"def":"to snort","src":"wn"}],"syn":["mendengus"],"pri":1}
 {"id":"ms_berdengut","k":"berdengut","pos":["verb"],"en":[{"def":"to coo","src":"manual"},{"def":"to throb","src":"manual"}],"pri":4}
 {"id":"ms_berdentam","k":"berdentam","pos":["verb"],"en":[{"def":"to bang, slam","src":"wn"}],"syn":["membanting","menghempaskan"],"pri":2}
@@ -1953,13 +1953,13 @@
 {"id":"ms_bergaruk-garuk","k":"bergaruk-garuk","pos":["verb"],"en":[{"def":"to scratch oneself repeatedly","src":"manual"}],"pri":1}
 {"id":"ms_bergas","k":"bergas","pos":["adj"],"ipa":"/bər.ɡas/","root":"gas","comp":["air bergas"],"ms":[{"def":"Mengandungi gas.","src":"manual"}],"en":[{"def":"gaseous/gassy","src":"enwikt"}],"pri":13}
 {"id":"ms_bergaul","k":"bergaul","pos":["verb"],"root":"gaul","ms":[{"def":"Berkawan dan bercampur dengan orang.","src":"manual"}],"en":[{"def":"to mix, socialise","src":"manual"}],"syn":["berbaur"],"pri":9}
-{"id":"ms_bergaung","k":"bergaung","pos":["verb"],"root":"gaung","en":[{"def":"to echo, resound","src":"manual"}],"syn":["bergema"],"pri":4}
+{"id":"ms_bergaung","k":"bergaung","pos":["verb"],"root":"gaung","ms":[{"def":"Bergema.","src":"manual"}],"en":[{"def":"to echo, resound","src":"manual"}],"syn":["bergema"],"pri":4}
 {"id":"ms_bergaya","k":"bergaya","pos":["verb","adj"],"root":"gaya","ms":[{"def":"Mempunyai gaya yang menarik.","src":"manual","pos":"adj"}],"en":[{"def":"fashionable; stylish","src":"enwikt","pos":"verb"}],"syn":["menggayakan"],"pri":11}
 {"id":"ms_bergayut","k":"bergayut","pos":["verb"],"ms":[{"def":"Berpaut pada sesuatu sehingga terjuntai.","src":"manual"}],"en":[{"def":"to hang, dangle, swing","src":"manual"},{"def":"to depend (on)","src":"manual"}],"pri":19}
 {"id":"ms_bergayutan","k":"bergayutan","pos":["verb"],"ms":[{"def":"Bergantungan beramai-ramai.","src":"manual"}],"en":[{"def":"to hang, dangle (of many)","src":"manual"}],"pri":16}
 {"id":"ms_bergedel","k":"bergedel","pos":["noun"],"alt":["begedil"],"ms":[{"def":"Kentang lenyek yang dibulatkan dan digoreng.","src":"manual"}],"en":[{"def":"an oblate-spheroid deep fried potato patty of Javanese origin, derived from the Dutch meat based frikadel. Introduced to Singapore and Malaysia by Javanese immigrants","src":"enwikt"}],"pri":6}
 {"id":"ms_bergegar","k":"bergegar","pos":["verb"],"ms":[{"def":"Bergerak-gerak kerana goncangan.","src":"manual"}],"en":[{"def":"to shake, tremble, vibrate","src":"manual"}],"syn":["menggeletar","menggigil"],"pri":10}
-{"id":"ms_bergegas","k":"bergegas","pos":["verb"],"en":[{"def":"to hurry, speed, zip","src":"wn"}],"pri":4}
+{"id":"ms_bergegas","k":"bergegas","pos":["verb"],"ms":[{"def":"Berjalan atau bertindak cepat.","src":"manual"}],"en":[{"def":"to hurry, speed, zip","src":"wn"}],"pri":4}
 {"id":"ms_bergegas-gegas","k":"bergegas-gegas","pos":["verb","adv"],"en":[{"def":"to hurry, rush","src":"manual","pos":"verb"},{"def":"hastily","src":"manual","pos":"adv"}],"pri":1}
 {"id":"ms_bergeger","k":"bergeger","pos":["verb"],"en":[{"def":"to rock, sway, shake","src":"wn"}],"pri":1}
 {"id":"ms_bergejolak","k":"bergejolak","pos":["verb"],"en":[{"def":"to flare up","src":"manual"},{"def":"to be in turmoil","src":"manual"}],"pri":1}
@@ -1986,7 +1986,7 @@
 {"id":"ms_bergemerincing","k":"bergemerincing","pos":["verb"],"en":[{"def":"to jingle, jangle, jingle-jangle","src":"wn"}],"pri":1}
 {"id":"ms_bergemerlapan","k":"bergemerlapan","pos":["verb"],"en":[{"def":"to sparkle, scintillate, coruscate","src":"wn"}],"pri":1}
 {"id":"ms_bergeming","k":"bergeming","pos":["verb"],"root":"geming","ms":[{"def":"Tidak bergerak.","src":"manual"}],"en":[{"def":"to make a noise","tag":["dialectal","Sukadana","Pontianak"],"src":"enwikt"},{"def":"to not budge; to not move; to remain motionless","tag":["dialectal","Asahan","Bilah Panai","Langkat"],"src":"enwikt"},{"def":"to change or move slightly; to budge","tag":["dialectal","Betawi"],"src":"enwikt"}],"pri":7}
-{"id":"ms_bergemuruh","k":"bergemuruh","pos":["verb"],"en":[{"def":"to thunder, roar","src":"manual"}],"pri":4}
+{"id":"ms_bergemuruh","k":"bergemuruh","pos":["verb"],"ms":[{"def":"Berbunyi seperti guruh.","src":"manual"}],"en":[{"def":"to thunder, roar","src":"manual"}],"pri":4}
 {"id":"ms_bergenang","k":"bergenang","pos":["verb"],"root":"genang","en":[{"def":"to collect, form a pool","src":"manual"},{"def":"to brim (of tears)","src":"manual"}],"pri":1}
 {"id":"ms_bergendang","k":"bergendang","pos":["verb"],"root":"gendang","ms":[{"def":"Memukul gendang.","src":"manual"}],"en":[{"def":"to play the drum","src":"enwikt"}],"pri":8}
 {"id":"ms_bergentar","k":"bergentar","pos":["verb"],"root":"gentar","en":[{"def":"to tremble, vibrate","src":"manual"}],"syn":["bergegar"],"pri":1}
@@ -2014,7 +2014,7 @@
 {"id":"ms_bergirang-girang","k":"bergirang-girang","pos":["verb"],"root":"girang","ms":[{"def":"Bersuka ria.","src":"manual"}],"en":[{"def":"to rejoice together; to make merry","src":"enwikt"}],"pri":6}
 {"id":"ms_bergirang_hati","k":"bergirang hati","pos":["verb"],"ms":[{"def":"Berasa gembira.","src":"manual"}],"en":[{"def":"to be delighted; to feel cheerful at heart","src":"enwikt"}],"pri":7}
 {"id":"ms_bergocoh","k":"bergocoh","pos":["verb"],"en":[{"def":"to fight with fists","src":"manual"}],"pri":3}
-{"id":"ms_bergolak","k":"bergolak","pos":["verb"],"en":[{"def":"to boil, seethe","src":"manual"},{"def":"to be in turmoil","src":"manual"}],"pri":4}
+{"id":"ms_bergolak","k":"bergolak","pos":["verb"],"ms":[{"def":"Mendidih.","src":"manual"},{"def":"Tidak aman.","src":"manual"}],"en":[{"def":"to boil, seethe","src":"manual"},{"def":"to be in turmoil","src":"manual"}],"pri":4}
 {"id":"ms_bergolek","k":"bergolek","pos":["verb"],"en":[{"def":"to roll","src":"manual"}],"pri":2}
 {"id":"ms_bergolek-golek","k":"bergolek-golek","pos":["verb"],"en":[{"def":"to roll, turn over","src":"wn"}],"pri":1}
 {"id":"ms_bergomol","k":"bergomol","pos":["verb"],"root":"gomol","ms":[{"def":"Bergelut dan berpelukan.","src":"manual"}],"en":[{"def":"to wrestle; to grapple; to tussle","src":"enwikt"}],"pri":7}
@@ -2181,8 +2181,8 @@
 {"id":"ms_berjalan_mendada","k":"berjalan mendada","pos":["verb"],"en":[{"def":"to walk with the chest out, swagger","src":"manual"}],"pri":1}
 {"id":"ms_berjalan_rengkat","k":"berjalan rengkat","pos":["verb"],"en":[{"def":"to hitch, hobble, limp","src":"wn"}],"pri":1}
 {"id":"ms_berjalan_terhuyung-hayang","k":"berjalan terhuyung-hayang","pos":["verb"],"en":[{"def":"to stagger, reel, totter","src":"manual"}],"syn":["terhuyung-hayang","gelayaran"],"pri":3}
-{"id":"ms_berjalaran","k":"berjalaran","pos":["verb"],"en":[{"def":"to spread, creep in all directions","src":"manual"}],"pri":5}
-{"id":"ms_berjalar-jalar","k":"berjalar-jalar","pos":["verb"],"en":[{"def":"to creep, spread about","src":"manual"}],"pri":5}
+{"id":"ms_berjalaran","k":"berjalaran","pos":["verb"],"ms":[{"def":"Menjalar ke merata-rata.","src":"manual"}],"en":[{"def":"to spread, creep in all directions","src":"manual"}],"pri":5}
+{"id":"ms_berjalar-jalar","k":"berjalar-jalar","pos":["verb"],"ms":[{"def":"Menjalar ke merata-rata.","src":"manual"}],"en":[{"def":"to creep, spread about","src":"manual"}],"pri":5}
 {"id":"ms_berjalin","k":"berjalin","pos":["verb"],"en":[{"def":"to intertwine, be woven together","src":"manual"}],"pri":1}
 {"id":"ms_berjalur","k":"berjalur","pos":["adj"],"root":"jalur","ms":[{"def":"Mempunyai jalur.","src":"manual"}],"en":[{"def":"striped","src":"manual"}],"syn":["berbelang-belang","berjalur-jalur","berbelang"],"pri":7}
 {"id":"ms_berjalur-jalur","k":"berjalur-jalur","pos":["adj"],"root":"jalur","en":[{"def":"striped","src":"manual"}],"syn":["berbelang-belang","berjalur","berbelang"],"pri":1}
@@ -2219,7 +2219,7 @@
 {"id":"ms_berjilat","k":"berjilat","pos":["verb"],"root":"jilat","ms":[{"def":"Dijilat atau menggunakan lidah.","src":"manual"}],"en":[{"def":"to lick","src":"enwikt"}],"syn":["menjilat"],"pri":7}
 {"id":"ms_berjilid","k":"berjilid","pos":["adj"],"ms":[{"def":"Sudah dijilid.","src":"manual"}],"en":[{"def":"bound","src":"manual"},{"def":"in volumes","src":"manual"}],"pri":7}
 {"id":"ms_berjimak","k":"berjimak","pos":["verb"],"root":"jimak","en":[{"def":"to have sexual intercourse","src":"manual"}],"pri":1}
-{"id":"ms_berjimat","k":"berjimat","pos":["verb"],"root":"jimat","en":[{"def":"to save, be thrifty","src":"manual"}],"pri":4}
+{"id":"ms_berjimat","k":"berjimat","pos":["verb"],"root":"jimat","ms":[{"def":"Berbelanja dengan cermat.","src":"manual"}],"en":[{"def":"to save, be thrifty","src":"manual"}],"pri":4}
 {"id":"ms_berjimat_cermat","k":"berjimat cermat","pos":["verb","adj"],"en":[{"def":"to be thrifty","src":"manual","pos":"verb"},{"def":"thrifty","src":"manual","pos":"adj"}],"syn":["hemat"],"pri":1}
 {"id":"ms_berjingga","k":"berjingga","pos":["verb"],"root":"jingga","ms":[{"def":"Berwarna jingga.","src":"manual"}],"en":[{"def":"to have orange (colour)","tag":["intransitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_berjisim","k":"berjisim","pos":["verb"],"root":"jisim","ms":[{"def":"Mempunyai jisim.","src":"manual"}],"en":[{"def":"to have a mass of","src":"enwikt"}],"ex":[{"ms":"Sebiji bola kuning berjisim 500 gram, berapa daya tarikan graviti pada bola itu?","en":"A yellow ball has a mass of 500 grams, how much is the gravitational pull on the ball?","src":"enwikt"}],"pri":20}
@@ -2391,7 +2391,7 @@
 {"id":"ms_berkeruh","k":"berkeruh","pos":["verb"],"en":[{"def":"to snore","src":"manual"}],"syn":["berdengkur","dengkur","mengeruh"],"pri":1}
 {"id":"ms_berkeruit-keruit","k":"berkeruit-keruit","pos":["verb"],"ms":[{"def":"Bergerak-gerak pada hujung bagi cacing, ekor binatang dan seumpamanya.","src":"mswikt"}],"pri":6}
 {"id":"ms_berkerumun","k":"berkerumun","pos":["verb"],"root":"kerumun","ms":[{"def":"Berkumpul beramai-ramai.","src":"manual"}],"en":[{"def":"to crowd, throng","src":"manual"}],"pri":11}
-{"id":"ms_berkerut","k":"berkerut","pos":["verb","adj"],"en":[{"def":"to wrinkle, frown","src":"manual","pos":"verb"},{"def":"wrinkled","src":"manual","pos":"adj"}],"pri":4}
+{"id":"ms_berkerut","k":"berkerut","pos":["verb","adj"],"ms":[{"def":"Menjadi kerut.","src":"manual","pos":"verb"},{"def":"Mempunyai kerut.","src":"manual","pos":"adj"}],"en":[{"def":"to wrinkle, frown","src":"manual","pos":"verb"},{"def":"wrinkled","src":"manual","pos":"adj"}],"pri":4}
 {"id":"ms_berkerut-kerut","k":"berkerut-kerut","pos":["adj"],"ms":[{"def":"Mempunyai banyak kedut.","src":"manual"}],"en":[{"def":"wrinkled, full of creases","src":"manual"}],"syn":["berkerepot"],"pri":7}
 {"id":"ms_berkesan","k":"berkesan","pos":["adj"],"root":"kesan","ms":[{"def":"Mendatangkan hasil yang dikehendaki.","src":"manual"}],"en":[{"def":"effective","note":"having the power to produce a required effect or effects","src":"enwikt"}],"syn":["efektif","mujarab"],"pri":22}
 {"id":"ms_berketak","k":"berketak","pos":["verb"],"en":[{"def":"to cackle (of a hen)","src":"manual"}],"pri":2}
@@ -2426,7 +2426,7 @@
 {"id":"ms_berkilat-kilat","k":"berkilat-kilat","pos":["verb"],"root":"kilat","ms":[{"def":"Bercahaya berulang kali.","src":"manual"}],"en":[{"def":"to gleam, flash","src":"manual"}],"pri":7}
 {"id":"ms_berkilau","k":"berkilau","pos":["adj","verb"],"ms":[{"def":"Memancarkan cahaya yang bergemerlapan.","src":"manual","pos":"verb"}],"en":[{"def":"luminous","note":"emitting light; glowing brightly","src":"enwikt","pos":"adj"}],"syn":["berkilat","bersinar-sinar"],"pri":30}
 {"id":"ms_berkilau-kilauan","k":"berkilau-kilauan","pos":["verb"],"en":[{"def":"to sparkle, glitter","src":"manual"}],"syn":["merelap","merelap-relap"],"pri":2}
-{"id":"ms_berkipas","k":"berkipas","pos":["verb"],"root":"kipas","en":[{"def":"to fan oneself","src":"manual"}],"pri":4}
+{"id":"ms_berkipas","k":"berkipas","pos":["verb"],"root":"kipas","ms":[{"def":"Menyejukkan badan dengan kipas.","src":"manual"}],"en":[{"def":"to fan oneself","src":"manual"}],"pri":4}
 {"id":"ms_berkira-kira","k":"berkira-kira","pos":["verb"],"root":"kira","ms":[{"def":"Bercadang; berniat; bertujuan (membuat sesuatu).","src":"mswikt"},{"def":"Lama sudah dia berkira-kira hendak melanjutkan pelajarannya ke seberang laut.","src":"mswikt"},{"def":"Berfikir-fikir; menimbang.","src":"mswikt"},{"def":"Dia mengeluarkan kata-kata itu dengan tidak berkira-kira lagi.","src":"mswikt"}],"en":[{"def":"to intend, plan","src":"manual"},{"def":"to weigh up, calculate","src":"manual"}],"pri":13}
 {"id":"ms_berkisah","k":"berkisah","pos":["verb"],"root":"kisah","ms":[{"def":"Bercerita.","src":"manual"}],"en":[{"def":"to tell a story; to relate to","src":"enwikt"}],"pri":6}
 {"id":"ms_berkisar","k":"berkisar","pos":["verb"],"root":"kisar","ms":[{"def":"Berputar atau bertumpu pada sesuatu.","src":"manual"}],"en":[{"def":"to revolve, turn (around), centre on","src":"manual"},{"def":"to shift","src":"manual"}],"pri":16}
@@ -2440,7 +2440,7 @@
 {"id":"ms_berkocak-kocak","k":"berkocak-kocak","pos":["verb"],"root":"kocak","en":[{"def":"to ripple, splash about","src":"manual"}],"pri":1}
 {"id":"ms_berkocak_tanda_tak_penuh","k":"berkocak tanda tak penuh","pos":["phrase"],"ms":[{"def":"Orang yang banyak cakap biasanya kurang ilmunya.","src":"manual"}],"en":[{"def":"empty vessels make the most sound","note":"proverb","src":"enwikt"}],"pri":8}
 {"id":"ms_berkokok","k":"berkokok","pos":["verb"],"ms":[{"def":"Berbunyi (tentang ayam jantan).","src":"manual"}],"en":[{"def":"to crow","note":"to make the sound of a rooster","src":"enwikt"}],"pri":8}
-{"id":"ms_berkomplot","k":"berkomplot","pos":["verb"],"en":[{"def":"to conspire, plot","src":"manual"}],"syn":["komplot"],"pri":4}
+{"id":"ms_berkomplot","k":"berkomplot","pos":["verb"],"ms":[{"def":"Merancang kejahatan bersama-sama.","src":"manual"}],"en":[{"def":"to conspire, plot","src":"manual"}],"syn":["komplot"],"pri":4}
 {"id":"ms_berkompromi","k":"berkompromi","pos":["verb"],"en":[{"def":"to compromise","src":"wn"}],"syn":["kompromi","bertolak ansur"],"pri":1}
 {"id":"ms_berkomputer","k":"berkomputer","pos":["adj"],"root":"komputer","en":[{"def":"computerised","src":"manual"}],"pri":1}
 {"id":"ms_berkomunikasi","k":"berkomunikasi","pos":["verb"],"root":"komunikasi","ms":[{"def":"Bertukar-tukar maklumat.","src":"manual"}],"en":[{"def":"to communicate","note":"to impart information or knowledge of; to make known, to tell","src":"enwikt"}],"pri":17}
@@ -2536,7 +2536,7 @@
 {"id":"ms_berlawan","k":"berlawan","pos":["verb"],"root":"lawan","ms":[{"def":"Bertanding atau berkelahi.","src":"manual"}],"en":[{"def":"to compete; to fight","src":"enwikt"}],"syn":["berjuang","bertempur","melawan","bergaduh","berkelahi","bertarung","beradu","bercakar-cakaran"],"pri":17}
 {"id":"ms_berlawanan","k":"berlawanan","pos":["adj"],"root":"lawan","ms":[{"def":"Tidak sehaluan.","src":"mswikt"}],"en":[{"def":"opposite; contrary; conflicting","src":"enwikt"}],"pri":37}
 {"id":"ms_berlawat","k":"berlawat","pos":["verb"],"root":"lawat","ms":[{"def":"Pergi melawat.","src":"manual"}],"en":[{"def":"to visit; to go visiting","src":"enwikt"}],"pri":6}
-{"id":"ms_berlayapan","k":"berlayapan","pos":["verb"],"en":[{"def":"to skim, fly low (of many)","src":"manual"}],"pri":4}
+{"id":"ms_berlayapan","k":"berlayapan","pos":["verb"],"ms":[{"def":"Terbang rendah beramai-ramai.","src":"manual"}],"en":[{"def":"to skim, fly low (of many)","src":"manual"}],"pri":4}
 {"id":"ms_berlayap-layapan","k":"berlayap-layapan","pos":["verb"],"en":[{"def":"to skim, fly low (of many)","src":"manual"}],"syn":["berlayapan","melayap"],"pri":3}
 {"id":"ms_berlayar","k":"berlayar","pos":["verb"],"ipa":"[bə(r).la.ja(r)]","root":"layar","alt":["bŭr-layar"],"ms":[{"def":"Pergi dengan kapal.","src":"manual"}],"en":[{"def":"to sail","tag":["intransitive"],"src":"enwikt"},{"def":"to have or use a sail","tag":["transitive"],"src":"enwikt"}],"syn":["belayar"],"pri":18}
 {"id":"ms_berlebih","k":"berlebih","pos":["verb"],"ipa":"/bər.lə.beh/","root":"lebih","ms":[{"def":"Lebih daripada yang diperlukan.","src":"manual"}],"en":[{"def":"to be in excess; to be more than enough; to be surplus or abundant","src":"enwikt"}],"syn":["melimpah"],"ex":[{"ms":"Makanan yang disediakan berlebih untuk semua tetamu.","en":"The food prepared was more than enough for all the guests.","src":"enwikt"},{"ms":"Bajet tahun ini berlebih sebanyak sejuta ringgit.","en":"This year's budget has a surplus of one million ringgit.","src":"enwikt"}],"pri":25}
@@ -2658,7 +2658,7 @@
 {"id":"ms_bermudah-mudah","k":"bermudah-mudah","pos":["verb"],"ipa":"[bə(r).mu.dah mu.dah]","root":"mudah","ms":[{"def":"Menganggap sesuatu itu mudah.","src":"manual"}],"en":[{"def":"to be of the assumption that something is easy or simple","tag":["intransitive"],"src":"enwikt"},{"def":"to not work hard for something","tag":["intransitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_bermuka_dua","k":"bermuka dua","pos":["adj"],"ms":[{"def":"Tidak jujur kepada kedua-dua pihak.","src":"manual"}],"en":[{"def":"two-faced","src":"enwikt"}],"pri":6}
 {"id":"ms_bermuka-muka","k":"bermuka-muka","pos":["verb"],"root":"muka","en":[{"def":"to pretend, sham, dissemble","src":"wn"}],"syn":["berpura-pura","bersandiwara","berlagak"],"pri":1}
-{"id":"ms_bermukim","k":"bermukim","pos":["verb"],"root":"mukim","en":[{"def":"to reside, settle","src":"manual"}],"pri":4}
+{"id":"ms_bermukim","k":"bermukim","pos":["verb"],"root":"mukim","ms":[{"def":"Tinggal tetap di sesuatu tempat.","src":"manual"}],"en":[{"def":"to reside, settle","src":"manual"}],"pri":4}
 {"id":"ms_bermula","k":"bermula","pos":["verb"],"root":"mula","ms":[{"def":"Mula berlaku atau berjalan.","src":"manual"}],"en":[{"def":"to begin; to start","src":"enwikt"}],"pri":42}
 {"id":"ms_bermulut","k":"bermulut","pos":["verb"],"root":"mulut","ms":[{"def":"Mempunyai mulut.","src":"mswikt"}],"en":[{"def":"to have a mouth","src":"manual"}],"pri":7}
 {"id":"ms_bermunculan","k":"bermunculan","pos":["verb"],"root":"muncul","en":[{"def":"to appear, spring up (of many)","src":"manual"}],"pri":1}
@@ -2936,7 +2936,7 @@
 {"id":"ms_berseka","k":"berseka","pos":["verb"],"root":"seka","en":[{"def":"to wipe oneself, wash","src":"manual"}],"pri":1}
 {"id":"ms_bersekali","k":"bersekali","pos":["adv"],"root":"kali","en":[{"def":"together, at the same time","src":"manual"}],"pri":1}
 {"id":"ms_bersekedudukan","k":"bersekedudukan","pos":["verb"],"root":"duduk","ms":[{"def":"Tinggal bersama tanpa nikah.","src":"manual"}],"en":[{"def":"to have sex","src":"enwikt"},{"def":"to cohabit (live together without being married)","src":"enwikt"}],"pri":7}
-{"id":"ms_bersekongkol","k":"bersekongkol","pos":["verb"],"en":[{"def":"to conspire, be in league","src":"manual"}],"pri":4}
+{"id":"ms_bersekongkol","k":"bersekongkol","pos":["verb"],"ms":[{"def":"Bersepakat untuk membuat kejahatan.","src":"manual"}],"en":[{"def":"to conspire, be in league","src":"manual"}],"pri":4}
 {"id":"ms_bersekutu","k":"bersekutu","pos":["verb"],"root":"sekutu","comp":["bersekutu bertambah mutu"],"ms":[{"def":"Bergabung untuk tujuan bersama.","src":"manual"}],"en":[{"def":"unite; allied; team up; group up; to be in a partnership or federation","src":"enwikt"}],"ex":[{"ms":"Bersekutu bertambah mutu.","en":"Unity is Strenght","src":"enwikt"}],"pri":23}
 {"id":"ms_bersekutu_bertambah_mutu","k":"bersekutu bertambah mutu","pos":["phrase"],"ms":[{"def":"Bersatu menjadikan sesuatu lebih kuat.","src":"manual"}],"en":[{"def":"unity is strength","src":"enwikt"}],"pri":8}
 {"id":"ms_berselak","k":"berselak","pos":["adj"],"root":"selak","en":[{"def":"bolted, latched","src":"manual"}],"pri":1}
@@ -3082,11 +3082,11 @@
 {"id":"ms_bersumbat","k":"bersumbat","pos":["verb"],"root":"sumbat","ms":[{"def":"Mempunyai penyumbat.","src":"manual"}],"en":[{"def":"having a plug; plugged","src":"enwikt"}],"pri":6}
 {"id":"ms_bersumber","k":"bersumber","pos":["verb"],"root":"sumber","ms":[{"def":"Berasal daripada sesuatu sumber.","src":"manual"}],"en":[{"def":"to be sourced at","src":"enwikt"}],"pri":12}
 {"id":"ms_bersumberkan","k":"bersumberkan","pos":["verb"],"root":"sumber","ms":[{"def":"Menggunakan sesuatu sebagai sumber.","src":"manual"}],"en":[{"def":"to have as a source","src":"enwikt"}],"pri":6}
-{"id":"ms_bersumpah","k":"bersumpah","pos":["verb"],"root":"sumpah","en":[{"def":"to swear, take an oath","src":"manual"}],"pri":4}
+{"id":"ms_bersumpah","k":"bersumpah","pos":["verb"],"root":"sumpah","ms":[{"def":"Mengikrarkan sesuatu dengan nama Tuhan.","src":"manual"}],"en":[{"def":"to swear, take an oath","src":"manual"}],"pri":4}
 {"id":"ms_bersungguh","k":"bersungguh","pos":["adj"],"ipa":"/bər.su.ŋɡuh/","root":"sungguh","ms":[{"def":"Berbuat dengan sepenuh hati.","src":"manual"}],"en":[{"def":"earnest; serious; showing determination","src":"enwikt"}],"syn":["tekun","gigih"],"ant":["lalai","acuh tak acuh"],"ex":[{"ms":"Dia belajar dengan bersungguh untuk peperiksaan itu.","en":"He studied earnestly for the exam.","src":"enwikt"},{"ms":"Mereka bekerja bersungguh demi kejayaan projek tersebut.","en":"They worked earnestly for the success of the project.","src":"enwikt"}],"pri":23}
 {"id":"ms_bersungguh-sungguh","k":"bersungguh-sungguh","pos":["adv"],"ipa":"/bər.su.ŋɡuh su.ŋɡuh/","root":"sungguh","ms":[{"def":"Dengan sepenuh hati dan tenaga.","src":"manual"}],"en":[{"def":"earnestly; wholeheartedly; with full effort","src":"enwikt"}],"syn":["tekun","sepenuh hati","bukan main"],"ant":["acuh tak acuh","sambil lewa"],"ex":[{"ms":"Dia berjanji akan cuba bersungguh-sungguh mencapai cita-citanya.","en":"He promised to try wholeheartedly to achieve his ambitions.","src":"enwikt"},{"ms":"Mereka berjuang bersungguh-sungguh demi kebebasan negara.","en":"They fought earnestly for the freedom of the nation.","src":"enwikt"}],"pri":32}
 {"id":"ms_bersungkawa","k":"bersungkawa","pos":["verb"],"en":[{"def":"to mourn, be in grief","src":"manual"}],"pri":1}
-{"id":"ms_bersungut","k":"bersungut","pos":["verb","adj"],"root":"sungut","en":[{"def":"to grumble, grouse","src":"manual","pos":"verb"},{"def":"having antennae","src":"manual","pos":"adj"}],"pri":4}
+{"id":"ms_bersungut","k":"bersungut","pos":["verb","adj"],"root":"sungut","ms":[{"def":"Merungut.","src":"manual","pos":"verb"},{"def":"Mempunyai sesungut.","src":"manual","pos":"adj"}],"en":[{"def":"to grumble, grouse","src":"manual","pos":"verb"},{"def":"having antennae","src":"manual","pos":"adj"}],"pri":4}
 {"id":"ms_bersungut-sungut","k":"bersungut-sungut","pos":["verb"],"root":"sungut","ms":[{"def":"Merungut berulang kali.","src":"manual"}],"en":[{"def":"to grumble, complain","src":"manual"}],"pri":7}
 {"id":"ms_bersurai","k":"bersurai","pos":["verb"],"root":"surai","ms":[{"def":"Pergi dari sesuatu perhimpunan.","src":"manual"}],"en":[{"def":"to disperse, break up","src":"manual"}],"syn":["berpencaran","menyuraikan"],"pri":15}
 {"id":"ms_bersurat","k":"bersurat","pos":["verb"],"root":"surat","comp":["batu bersurat"],"ms":[{"def":"Mempunyai tulisan atau surat.","src":"manual"}],"en":[{"def":"to use letters","tag":["dynamic"],"src":"enwikt"},{"def":"to have writing","tag":["stative"],"src":"enwikt"}],"pri":6}
@@ -3146,7 +3146,7 @@
 {"id":"ms_bertanggungjawab","k":"bertanggungjawab","pos":["verb"],"root":"tanggungjawab","ms":[{"def":"Mempunyai kewajipan atas sesuatu.","src":"manual"},{"def":"Sanggup menerima akibat perbuatan sendiri.","src":"manual"}],"en":[{"def":"to take responsibility","src":"enwikt"}],"pri":38}
 {"id":"ms_bertani","k":"bertani","pos":["verb"],"root":"tani","ms":[{"def":"Bekerja sebagai petani.","src":"manual"}],"en":[{"def":"to farm","src":"enwikt"}],"syn":["berkebun","berladang"],"pri":13}
 {"id":"ms_bertanya","k":"bertanya","pos":["verb"],"root":"tanya","ms":[{"def":"Mengemukakan soalan.","src":"manual"}],"en":[{"def":"to ask (a question); to inquire","src":"enwikt"},{"def":"to question someone or something","src":"enwikt"}],"ex":[{"ms":"Dia bertanya tentang masa depan projek itu.","en":"He asked about the future of the project.","src":"enwikt"},{"ms":"Saya hanya bertanya, bukan menuduh.","en":"I was just asking, not accusing.","src":"enwikt"}],"pri":34}
-{"id":"ms_bertanyakan","k":"bertanyakan","pos":["verb"],"root":"tanya","en":[{"def":"to ask about, inquire about","src":"manual"}],"pri":4}
+{"id":"ms_bertanyakan","k":"bertanyakan","pos":["verb"],"root":"tanya","ms":[{"def":"Bertanya tentang.","src":"manual"}],"en":[{"def":"to ask about, inquire about","src":"manual"}],"pri":4}
 {"id":"ms_bertapak","k":"bertapak","pos":["verb","adj"],"root":"tapak","en":[{"def":"to gain a foothold, be established","src":"manual","pos":"verb"},{"def":"soled","src":"manual","pos":"adj"}],"pri":3}
 {"id":"ms_bertara","k":"bertara","pos":["adj"],"en":[{"def":"equal, comparable","src":"manual"}],"syn":["setanding","sebanding"],"pri":1}
 {"id":"ms_bertarah","k":"bertarah","pos":["adj"],"root":"tarah","en":[{"def":"planed, hewn smooth","src":"manual"}],"pri":1}
@@ -3189,7 +3189,7 @@
 {"id":"ms_bertempat","k":"bertempat","pos":["verb","adj"],"ipa":"/bərtəmpat/","root":"tempat","ms":[{"def":"Berlangsung atau berada di sesuatu tempat.","src":"manual","pos":"verb"},{"def":"Sesuai dengan keadaan.","src":"manual","pos":"adj"}],"en":[{"def":"to take place or be held at","tag":["intransitive"],"src":"enwikt","pos":"verb"},{"def":"to be located or live at","tag":["intransitive"],"src":"enwikt","pos":"verb"},{"def":"appropriate to the place (time, situation, etc.)","tag":["figurative"],"src":"enwikt","pos":"adj"}],"syn":["berpusat","menugasi","berpangkalan","terletak"],"ex":[{"ms":"Perlawanan itu akan bertempat di Stadium Sultan Ibrahim.","en":"That match will take place at the Sultan Ibrahim Stadium.","src":"enwikt"},{"ms":"Ibu pejabat syarikat ini bertempat di Singapura.","en":"This company's headquarters is located in Singapore.","src":"enwikt"},{"ms":"Kalau ingin mengkritik pun, buatlah pada masa bertempat.","en":"If you want to criticize, do it at the appropriate time.","src":"enwikt"}],"pri":26}
 {"id":"ms_bertemper","k":"bertemper","pos":["noun"],"ms":[{"def":"Kesalahan ejaan bagi bertempel (“ilmu berkenaan kiraan dengan nilai yang tak diketahui”).","src":"mswikt"}],"pri":6}
 {"id":"ms_bertempiaran","k":"bertempiaran","pos":["verb"],"en":[{"def":"to scatter in all directions, flee","src":"manual"}],"syn":["berbebar"],"pri":2}
-{"id":"ms_bertempik","k":"bertempik","pos":["verb"],"root":"tempik","en":[{"def":"to shout, yell","src":"manual"}],"pri":4}
+{"id":"ms_bertempik","k":"bertempik","pos":["verb"],"root":"tempik","ms":[{"def":"Menjerit dengan kuat.","src":"manual"}],"en":[{"def":"to shout, yell","src":"manual"}],"pri":4}
 {"id":"ms_bertempur","k":"bertempur","pos":["verb"],"ms":[{"def":"Berperang.","src":"manual"}],"en":[{"def":"to fight, battle","src":"manual"}],"syn":["pertarungan","perjuangan","pertempuran"],"pri":12}
 {"id":"ms_bertemu","k":"bertemu","pos":["verb"],"root":"temu","ms":[{"def":"Bersua atau berjumpa dengan seseorang.","src":"manual"},{"def":"Bersentuh atau bercantum pada satu titik.","src":"manual"}],"en":[{"def":"to meet","note":"to come face to face with by accident; to encounter","src":"enwikt"}],"pri":46}
 {"id":"ms_bertemu_buku_dengan_ruas","k":"bertemu buku dengan ruas","pos":["phrase"],"ms":[{"def":"Sesuai, seimbang, mendapat pasangan yang sepadan, mendapat lawan yang sama hebat; buku bertemu ruas","src":"mswikt"}],"pri":6}
@@ -3265,7 +3265,7 @@
 {"id":"ms_bertransformasi","k":"bertransformasi","pos":["verb"],"ipa":"/bərtransformasi/","root":"transformasi","ms":[{"def":"Berubah bentuk atau sifat.","src":"manual"}],"en":[{"def":"to transform","tag":["intransitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_bertranskrip","k":"bertranskrip","pos":["verb"],"root":"transkrip","ms":[{"def":"Mempunyai transkrip.","src":"manual"}],"en":[{"def":"to have a transcript","src":"enwikt"}],"pri":6}
 {"id":"ms_bertuah","k":"bertuah","pos":["adj"],"root":"tuah","ms":[{"def":"Bernasib baik.","src":"manual"}],"en":[{"def":"having luck","src":"enwikt"}],"syn":["beruntung","bernasib baik","langsar"],"pri":24}
-{"id":"ms_bertualang","k":"bertualang","pos":["verb"],"en":[{"def":"to wander, roam, go adventuring","src":"manual"}],"syn":["bergelandangan"],"pri":4}
+{"id":"ms_bertualang","k":"bertualang","pos":["verb"],"ms":[{"def":"Mengembara tanpa tempat tetap.","src":"manual"}],"en":[{"def":"to wander, roam, go adventuring","src":"manual"}],"syn":["bergelandangan"],"pri":4}
 {"id":"ms_bertubi-tubi","k":"bertubi-tubi","pos":["adv"],"en":[{"def":"repeatedly, in quick succession","src":"manual"}],"pri":1}
 {"id":"ms_bertugas","k":"bertugas","pos":["verb"],"root":"tugas","ms":[{"def":"Menjalankan tugas.","src":"manual"}],"en":[{"def":"to be on duty, work, serve","src":"manual"}],"pri":19}
 {"id":"ms_bertujuan","k":"bertujuan","pos":["noun","verb"],"root":"tuju","ms":[{"def":"Mempunyai maksud atau matlamat tertentu.","src":"manual","pos":"verb"}],"en":[{"def":"having the goal; aiming to","src":"enwikt","pos":"noun"}],"syn":["segera","dgn sengaja"],"pri":34}
@@ -3676,14 +3676,14 @@
 {"id":"ms_bintang_laut","k":"bintang laut","pos":["noun"],"ms":[{"def":"Haiwan laut yang berbentuk bintang.","src":"manual"}],"en":[{"def":"starfish, sea star","tag":["rare"],"src":"enwikt"}],"syn":["tapak sulaiman"],"pri":7}
 {"id":"ms_bintang-mintang","k":"bintang-mintang","root":"bintang","ms":[{"def":"Bintang-bintang yang bertaburan.","src":"manual"}],"en":[{"def":"scattering stars","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bintang_pagi","k":"bintang pagi","pos":["name"],"ms":[{"def":"Planet Zuhrah pada waktu subuh.","src":"manual"}],"en":[{"def":"morning star","note":"planet Venus as seen around dawn","src":"enwikt"}],"pri":8}
-{"id":"ms_bintang_Pari","k":"bintang Pari","en":[{"def":"Southern Cross","src":"enwikt"}],"pri":4}
+{"id":"ms_bintang_Pari","k":"bintang Pari","ms":[{"def":"Buruj berbentuk salib di langit selatan.","src":"manual"}],"en":[{"def":"Southern Cross","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_bintang_pari","k":"bintang pari","pos":["name"],"ms":[{"def":"Kumpulan bintang berbentuk salib di langit selatan.","src":"manual"}],"en":[{"def":"Southern Cross","note":"constellation","src":"enwikt"}],"pri":8}
 {"id":"ms_Bintang_Puyuh","k":"Bintang Puyuh","pos":["name"],"ms":[{"def":"Gugusan bintang dalam Buruj Taurus.","src":"manual"}],"en":[{"def":"Pleiades","note":"astronomy","src":"enwikt"}],"pri":5}
 {"id":"ms_bintang_siarah","k":"bintang siarah","pos":["noun"],"ms":[{"def":"Planet.","src":"manual"}],"en":[{"def":"planet","src":"enwikt"}],"pri":8}
 {"id":"ms_Bintang_Suraya","k":"Bintang Suraya","pos":["name"],"ms":[{"def":"Gugusan bintang dalam Buruj Taurus.","src":"manual"}],"en":[{"def":"Pleiades","note":"astronomy","src":"enwikt"}],"pri":5}
 {"id":"ms_Bintang_Temabur","k":"Bintang Temabur","pos":["name"],"ms":[{"def":"Galaksi Bima Sakti.","src":"manual"}],"en":[{"def":"Milky Way","note":"galaxy","src":"enwikt"}],"pri":5}
 {"id":"ms_bintang_temabur","k":"bintang temabur","ms":[{"def":"Hiasan kecil yang berkilau pada kain.","src":"manual"}],"en":[{"def":"spangle","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_Bintang_Tiga","k":"Bintang Tiga","en":[{"def":"Malayan Peoples' Anti-Japanese Army","src":"enwikt"}],"pri":4}
+{"id":"ms_Bintang_Tiga","k":"Bintang Tiga","ms":[{"def":"Tentera komunis yang menentang Jepun di Tanah Melayu.","src":"manual"}],"en":[{"def":"Malayan Peoples' Anti-Japanese Army","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_bintang_tiga_beradik","k":"bintang tiga beradik","pos":["name"],"ms":[{"def":"Tiga bintang sederet dalam buruj Orion.","src":"manual"}],"en":[{"def":"Orion","note":"constellation","src":"enwikt"}],"pri":8}
 {"id":"ms_bintang_timur","k":"bintang timur","pos":["name"],"ms":[{"def":"Bintang Zuhrah (Kejora).","src":"mswikt"}],"en":[{"def":"morning star","note":"planet Venus as seen around dawn","src":"enwikt"}],"pri":14}
 {"id":"ms_bintang_tohok","k":"bintang tohok","pos":["name"],"ms":[{"def":"Kumpulan bintang berbentuk salib di langit selatan.","src":"manual"}],"en":[{"def":"Southern Cross","note":"constellation","src":"enwikt"}],"pri":8}
@@ -3691,7 +3691,7 @@
 {"id":"ms_bintang_tujuh","k":"bintang tujuh","pos":["name"],"ms":[{"def":"Gugusan tujuh bintang.","src":"manual"}],"en":[{"def":"Pleiades","src":"enwikt"}],"syn":["kartika","bintang kartika"],"pri":6}
 {"id":"ms_bintangur","k":"bintangur","pos":["noun"],"ms":[{"def":"Pokok kayu keras daripada genus Calophyllum.","src":"manual"}],"en":[{"def":"hardwood trees of genus Calophyllum, of which the timber makes good masts","src":"enwikt"}],"syn":["penaga laut","bakakol"],"pri":12}
 {"id":"ms_bintang_utara","k":"bintang utara","pos":["noun"],"ms":[{"def":"Bintang kutub utara.","src":"mswikt"}],"en":[{"def":"North Star, pole star","src":"manual"}],"syn":["bintang kutub"],"pri":7}
-{"id":"ms_bintang_Zuhrah","k":"bintang Zuhrah","pos":["name"],"en":[{"def":"morning star","note":"planet Venus as seen around dawn","src":"enwikt"}],"pri":5}
+{"id":"ms_bintang_Zuhrah","k":"bintang Zuhrah","pos":["name"],"ms":[{"def":"Planet Venus yang kelihatan sebelum matahari terbit.","src":"manual"}],"en":[{"def":"morning star","note":"planet Venus as seen around dawn","src":"enwikt"}],"pri":5}
 {"id":"ms_binti","k":"binti","pos":["noun"],"ms":[{"def":"Anak perempuan kepada.","src":"manual"}],"en":[{"def":"daughter of (used in Malay patronymic names to indicate a female's father)","src":"enwikt"}],"ex":[{"ms":"Nama wanita itu Aminah binti Ali.","en":"That woman's name is Aminah, daughter of Ali.","src":"enwikt"}],"pri":18}
 {"id":"ms_bintik","k":"bintik","pos":["noun"],"forms":["berbintik-bintik","berbintik"],"ms":[{"def":"Suatu titik yang muncul di kulit.","src":"mswikt"},{"def":"Sebarang rupa titik yang muncul pada permukaan suatu objek.","src":"mswikt"}],"en":[{"def":"spot","src":"enwikt"}],"pri":24}
 {"id":"ms_bintil","k":"bintil","pos":["noun"],"en":[{"def":"small swelling, pimple, nodule","src":"manual"}],"syn":["jerawat"],"pri":1}
@@ -3891,7 +3891,7 @@
 {"id":"ms_bola_raga","k":"bola raga","ms":[{"def":"Bola daripada anyaman rotan.","src":"manual"}],"en":[{"def":"rattan ball","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bola_ragbi","k":"bola ragbi","ms":[{"def":"Bola bujur untuk permainan ragbi.","src":"manual"}],"en":[{"def":"rugby ball","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bola_sepak","k":"bola sepak","pos":["noun"],"ms":[{"def":"(kata benda) Sejenis permainan bola antara dua pasukan yang terdiri daripada 11 orang pemain, biasanya di padang segi empat bujur yang mempunyai tiang gol di kedua-dua hujungnya, terutamanya dengan menyepak menggunakan kaki.","src":"mswikt"}],"en":[{"def":"football, soccer","tag":["Malaysia","sport"],"src":"enwikt"}],"pri":16}
-{"id":"ms_bola_sepak_Amerika","k":"bola sepak Amerika","pos":["noun"],"en":[{"def":"American football","src":"enwikt"}],"pri":5}
+{"id":"ms_bola_sepak_Amerika","k":"bola sepak Amerika","pos":["noun"],"ms":[{"def":"Permainan dengan bola bujur yang dibawa atau dibaling.","src":"manual"}],"en":[{"def":"American football","src":"enwikt"}],"pri":5}
 {"id":"ms_bola_tampar","k":"bola tampar","pos":["noun"],"ms":[{"def":"Sejenis permainan sukan yang melibatkan dua buah pasukan yang terpisah oleh satu jaring tinggi menggunakan tangan atau serta anggota badan lain untuk memukul atau menampar sebiji bola melangkaui jaring kepada pasukan lawan.","tag":["sukan"],"src":"mswikt"}],"en":[{"def":"volleyball","src":"enwikt"}],"pri":15}
 {"id":"ms_bola_tampar_pantai","k":"bola tampar pantai","pos":["noun"],"ms":[{"def":"Bola tampar yang dimainkan di atas pasir.","src":"manual"}],"en":[{"def":"beach volleyball","note":"sport","src":"enwikt"}],"pri":8}
 {"id":"ms_bola_tangan","k":"bola tangan","pos":["noun"],"ms":[{"def":"Permainan bola yang menggunakan tangan.","src":"manual"}],"en":[{"def":"handball","src":"enwikt"}],"pri":7}
@@ -3899,18 +3899,18 @@
 {"id":"ms_boleh","k":"boleh","pos":["verb"],"ipa":"[bo.leh]","forms":["kebolehan","berkebolehan","membolehkan","bolehkan","seboleh-bolehnya"],"comp":["boleh jadi","boleh tahan","boleh juga","boleh terima","Bolehland","Malaysia Boleh","tak boleh niaga"],"alt":["bulih","blh","bole"],"ms":[{"def":"Mampu untuk melakukan sesuatu","src":"mswikt"}],"en":[{"def":"to be able to; can","tag":["auxiliary"],"src":"enwikt"},{"def":"to have permission to; may, can","tag":["auxiliary"],"src":"enwikt"},{"def":"to acquire","tag":["obsolete"],"src":"enwikt"}],"syn":["dapat","mampu","bisa","beroleh"],"ex":[{"ms":"Saya boleh menyanyi.","en":"I can sing.","src":"enwikt"},{"ms":"Bolehkah saya pergi ke tandas?","en":"May I go to the toilet?","src":"enwikt"},{"ms":"Titah raja, bolehkah keris itu?","en":"The king said, have you acquired the kris?.","src":"enwikt"}],"pri":72}
 {"id":"ms_boleh_aku_tolong_kamu?","k":"boleh aku tolong kamu?","pos":["phrase"],"ms":[{"def":"Soalan untuk menawarkan pertolongan.","src":"manual"}],"en":[{"def":"can I help you","note":"offering of assistance","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_anda_cakap_bahasa_Inggeris","k":"boleh anda cakap bahasa Inggeris","pos":["phrase"],"en":[{"def":"do you speak English?","src":"enwikt"}],"pri":4}
-{"id":"ms_boleh_anda_cakap_bahasa_Inggeris?","k":"boleh anda cakap bahasa Inggeris?","pos":["phrase"],"en":[{"def":"do you speak English","note":"do you speak English? (English specifically)","src":"enwikt"}],"pri":5}
-{"id":"ms_boleh_anda_cakap_bahasa_Melayu?","k":"boleh anda cakap bahasa Melayu?","pos":["phrase"],"en":[{"def":"do you speak English","note":"do you speak...? (fill with the name of the current foreign language)","src":"enwikt"}],"pri":5}
+{"id":"ms_boleh_anda_cakap_bahasa_Inggeris?","k":"boleh anda cakap bahasa Inggeris?","pos":["phrase"],"ms":[{"def":"Pertanyaan sama ada seseorang tahu berbahasa Inggeris.","src":"manual"}],"en":[{"def":"do you speak English","note":"do you speak English? (English specifically)","src":"enwikt"}],"pri":5}
+{"id":"ms_boleh_anda_cakap_bahasa_Melayu?","k":"boleh anda cakap bahasa Melayu?","pos":["phrase"],"ms":[{"def":"Pertanyaan sama ada seseorang tahu berbahasa Melayu.","src":"manual"}],"en":[{"def":"do you speak English","note":"do you speak...? (fill with the name of the current foreign language)","src":"enwikt"}],"pri":5}
 {"id":"ms_boleh_buang","k":"boleh buang","pos":["adj"],"ms":[{"def":"Dibuang selepas digunakan.","src":"manual"}],"en":[{"def":"disposable","note":"that is designed to be discarded rather than refilled or repaired","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_dikatakan","k":"boleh dikatakan","pos":["adv"],"en":[{"def":"practically, it can be said","src":"manual"}],"pri":1}
 {"id":"ms_boleh_dimaafkan","k":"boleh dimaafkan","pos":["adj"],"ms":[{"def":"Layak diberi maaf.","src":"manual"}],"en":[{"def":"pardonable","note":"capable of being pardoned","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_guna","k":"boleh guna","pos":["adj"],"ms":[{"def":"Dapat digunakan.","src":"manual"}],"en":[{"def":"disposable","note":"available to be used","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_jadi","k":"boleh jadi","ms":[{"def":"Mungkin.","src":"manual"}],"en":[{"def":"possible","src":"enwikt"}],"syn":["sampai akal","mungkin","harus"],"pri":9,"pos":["adv"]}
 {"id":"ms_boleh_juga","k":"boleh juga","ms":[{"def":"Ungkapan setuju atau agak memuaskan.","src":"manual"}],"en":[{"def":"also possible that; okay","src":"enwikt"}],"pri":6,"pos":["phrase"]}
-{"id":"ms_bolehkah_anda_cakap_bahasa_Inggeris?","k":"bolehkah anda cakap bahasa Inggeris?","pos":["phrase"],"en":[{"def":"does anyone here speak English","src":"enwikt"}],"pri":5}
+{"id":"ms_bolehkah_anda_cakap_bahasa_Inggeris?","k":"bolehkah anda cakap bahasa Inggeris?","pos":["phrase"],"ms":[{"def":"Pertanyaan sama ada seseorang tahu berbahasa Inggeris.","src":"manual"}],"en":[{"def":"does anyone here speak English","src":"enwikt"}],"pri":5}
 {"id":"ms_bolehkah_saya_gunakan_telefon_anda?","k":"bolehkah saya gunakan telefon anda?","pos":["phrase"],"ms":[{"def":"Permintaan untuk memakai telefon orang.","src":"manual"}],"en":[{"def":"can I use your phone","src":"enwikt"}],"pri":8}
 {"id":"ms_bolehkan","k":"bolehkan","pos":["verb"],"root":"boleh","ms":[{"def":"Benarkan.","src":"manual"}],"en":[{"def":"to allow","src":"enwikt"}],"pri":6}
-{"id":"ms_Bolehland","k":"Bolehland","en":[{"def":"derogatory term for Malaysia","src":"enwikt"}],"pri":4}
+{"id":"ms_Bolehland","k":"Bolehland","ms":[{"def":"Gelaran sindiran bagi Malaysia.","src":"manual"}],"en":[{"def":"derogatory term for Malaysia","src":"enwikt"}],"pri":4,"pos":["name"]}
 {"id":"ms_boleh_saya_tolong_anda?","k":"boleh saya tolong anda?","pos":["phrase"],"ms":[{"def":"Soalan sopan untuk menawarkan pertolongan.","src":"manual"}],"en":[{"def":"can I help you","note":"offering of assistance","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_skala","k":"boleh skala","pos":["noun"],"ms":[{"def":"Kemampuan sistem untuk dibesarkan.","src":"manual"}],"en":[{"def":"scalability","note":"property of being scalable","src":"enwikt"}],"pri":8}
 {"id":"ms_boleh_tahan","k":"boleh tahan","pos":["noun","adj"],"ms":[{"def":"Agak baik.","src":"manual","pos":"adj"}],"en":[{"def":"okay; quite good","src":"enwikt","pos":"noun"}],"pri":9}
@@ -4108,7 +4108,7 @@
 {"id":"ms_bualan","k":"bualan","pos":["noun"],"root":"bual","ms":[{"def":"Perbuatan bual.","src":"mswikt"}],"en":[{"def":"chatter; topic of conversation","src":"enwikt"}],"pri":23}
 {"id":"ms_bual_bicara","k":"bual bicara","ms":[{"def":"Rancangan berbincang di televisyen atau radio.","src":"manual"}],"en":[{"def":"talk show","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_bual_kosong","k":"bual kosong","ms":[{"def":"Percakapan yang tidak penting.","src":"manual"}],"en":[{"def":"chit-chat; empty talk","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_Buana","k":"Buana","pos":["noun"],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Bentala"],"pri":4}
+{"id":"ms_Buana","k":"Buana","pos":["noun"],"ms":[{"def":"Dunia.","src":"manual"}],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Bentala"],"pri":4}
 {"id":"ms_buana","k":"buana","pos":["noun"],"ms":[{"def":"Dunia.","src":"manual"}],"en":[{"def":"world","note":"collective/subjective human experience","src":"enwikt"}],"pri":9}
 {"id":"ms_buang","k":"buang","pos":["verb"],"forms":["membuang","buangan","pembuangan","membuangkan"],"ms":[{"def":"Membaling sesuatu ke udara.","src":"mswikt"},{"def":"Membaling sesuatu pergi kerana tidak lagi dipakai atau dianggap berguna.","src":"mswikt"},{"def":"Menghilangkan atau mentiadakan sesuatu.","src":"mswikt"},{"def":"Menggunakan secara sia-sia atau tanpa mendatangkan manfaat.","src":"mswikt"},{"def":"Menghukum dengan memindahkan seseorang daripada sesuatu tempat.","src":"mswikt"}],"en":[{"def":"to discard, reject, or throw away","src":"enwikt"}],"syn":["mengurungkan"],"pri":47}
 {"id":"ms_buang_air","k":"buang air","pos":["verb"],"ms":[{"def":"Mengeluarkan najis (air kencing dan tahi) dari badan.","src":"mswikt"}],"pri":6}
@@ -4273,7 +4273,7 @@
 {"id":"ms_bulan_lapan","k":"bulan lapan","pos":["noun"],"ipa":"/bulan lapan/","ms":[{"def":"Ogos.","src":"manual"}],"en":[{"def":"August","src":"enwikt"}],"syn":["Ogos"],"ex":[{"ms":"Hari jadi aku waktu bulan lapan.","en":"My birthday is in August.","src":"enwikt"}],"pri":6}
 {"id":"ms_bulan_lima","k":"bulan lima","pos":["noun"],"ipa":"/bulan lima/","ms":[{"def":"Mei.","src":"manual"}],"en":[{"def":"May","src":"enwikt"}],"syn":["Mei"],"ex":[{"ms":"Hari jadi aku waktu bulan lima.","en":"My birthday is in May.","src":"enwikt"}],"pri":6}
 {"id":"ms_bulan_madu","k":"bulan madu","pos":["noun"],"ms":[{"def":"Percutian selepas berkahwin.","src":"manual"}],"en":[{"def":"honeymoon","src":"enwikt"}],"pri":9}
-{"id":"ms_bulan_Mikraj","k":"bulan Mikraj","pos":["name"],"en":[{"def":"Rajab","note":"month","src":"enwikt"}],"pri":5}
+{"id":"ms_bulan_Mikraj","k":"bulan Mikraj","pos":["name"],"ms":[{"def":"Bulan Rejab.","src":"manual"}],"en":[{"def":"Rajab","note":"month","src":"enwikt"}],"pri":5}
 {"id":"ms_bulan_nahas","k":"bulan nahas","pos":["name"],"ms":[{"def":"Bulan Safar.","src":"manual"}],"en":[{"def":"Safar","note":"the second month of the Islamic calendar","src":"enwikt"}],"pri":8}
 {"id":"ms_bulan_puasa","k":"bulan puasa","pos":["noun"],"ipa":"/bu.lan.pua.sa/","ms":[{"def":"Ramadan.","src":"mswikt"}],"en":[{"def":"the ninth month on the Hijri calendar; Ramadan","tag":["Islam"],"src":"enwikt"}],"syn":["Ramadan","Ramadan al-Mubarak"],"ex":[{"ms":"BULAN Ramadan atau bulan puasa adalah bulan yang mulia.","src":"mswikt","s":0}],"pri":14}
 {"id":"ms_bulan_purnama","k":"bulan purnama","pos":["noun"],"en":[{"def":"full moon","src":"manual"}],"pri":1}
@@ -4306,7 +4306,7 @@
 {"id":"ms_bulir","k":"bulir","pos":["noun"],"en":[{"def":"spike, capitulum, ear","src":"wn"}],"syn":["tongkol"],"pri":1}
 {"id":"ms_buli_siber","k":"buli siber","pos":["noun"],"ms":[{"def":"Perbuatan buli atau serangan terhadap seseorang secara dalam talian.","tag":["Internet"],"src":"mswikt"}],"en":[{"def":"cyberbullying","note":"bullying online","src":"enwikt"}],"pri":14}
 {"id":"ms_bullet","k":"bullet","pos":["noun"],"ms":[{"def":"Tanda bulat dalam senarai.","src":"manual"},{"def":"Peluru.","src":"manual"}],"en":[{"def":"bullet","note":"projectile","src":"enwikt"}],"pri":8}
-{"id":"ms_buloh","k":"buloh","pos":["noun"],"en":[{"def":"obsolete spelling of buluh","tag":["pre-1972"],"src":"enwikt","of":"buluh"}],"pri":5}
+{"id":"ms_buloh","k":"buloh","pos":["noun"],"ms":[{"def":"Ejaan lama bagi \"buluh\".","src":"manual"}],"en":[{"def":"obsolete spelling of buluh","tag":["pre-1972"],"src":"enwikt","of":"buluh"}],"pri":5}
 {"id":"ms_bulor","k":"bulor","pos":["verb"],"ms":[{"def":"Lapar","src":"mswikt"}],"ex":[{"ms":"Deme ni tak masak ke? aok bulor ni","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_bulu","k":"bulu","pos":["noun"],"ipa":"/bulu/","forms":["berbulu","bulu-bulu"],"ms":[{"def":"Suatu lapisan rambut yang tumbuh dari kulit manusia dan haiwan.","tag":["anatomi"],"src":"mswikt"},{"def":"Suatu lapisan seperti rambut yang tumbuh dari kulit burung.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"body hair","src":"enwikt"},{"def":"fur","src":"enwikt"},{"def":"feather","src":"enwikt"}],"pri":48}
 {"id":"ms_bulu_ari-ari","k":"bulu ari-ari","pos":["noun"],"ms":[{"def":"Bulu di bahagian kemaluan.","src":"manual"}],"en":[{"def":"pubic hair","note":"collectively","src":"enwikt"}],"pri":8}
