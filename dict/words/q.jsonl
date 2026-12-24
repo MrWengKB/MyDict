@@ -1,12 +1,12 @@
 {"id":"ms_Q","k":"Q","pos":["character"],"ipa":"[kiu]","ms":[{"def":"Huruf ketujuh belas dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 17 of the Malay alphabet","src":"enwikt"}],"pri":13}
 {"id":"ms_q","k":"q","pos":["character"],"ms":[{"def":"Huruf ketujuh belas dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 17 of the Malay alphabet","src":"enwikt"}],"pri":18}
 {"id":"ms_Qabil","k":"Qabil","pos":["name"],"ms":[{"def":"Anak Nabi Adam yang membunuh saudaranya.","src":"manual"}],"en":[{"def":"Cain","note":"son of Adam and Eve","src":"enwikt"}],"pri":5}
-{"id":"ms_qada","k":"qada","pos":["verb"],"forms":["mengqada"],"comp":["qada hajat","qada puasa","qada sembahyang"],"ms":[{"def":"Menggantikan (mencukupkan,membayar) fardu yang ketinggalan.","src":"mswikt"}],"pri":12}
+{"id":"ms_qada","k":"qada","pos":["verb"],"forms":["mengqada"],"comp":["qada hajat","qada puasa","qada sembahyang"],"ms":[{"def":"Menunaikan semula ibadat wajib yang tertinggal.","src":"manual"}],"pri":12}
 {"id":"ms_qada_hajat","k":"qada hajat","ms":[{"def":"Buang air.","src":"mswikt"}],"pri":6}
 {"id":"ms_qadak","k":"qadak","pos":["noun"],"ms":[{"def":"Hukum atau takdir Allah.","tag":["Islam"],"src":"mswikt"}],"pri":12}
-{"id":"ms_qada_puasa","k":"qada puasa","ms":[{"def":"Berpuasa untuk mencukupkan (membayar) puasa yang tertinggal.","src":"mswikt"}],"pri":6}
+{"id":"ms_qada_puasa","k":"qada puasa","ms":[{"def":"Berpuasa untuk menggantikan puasa yang tertinggal.","src":"manual"}],"pri":6}
 {"id":"ms_qadar","k":"qadar","pos":["noun"],"ms":[{"def":"Keputusan (takdir) Tuhan, takdir, untung.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"fate, destiny","src":"wn"}],"syn":["takdir"],"pri":13}
-{"id":"ms_qada_sembahyang","k":"qada sembahyang","ms":[{"def":"Bersembahyang untuk mengganti (membayar) sembahyang yang tertinggal.","src":"mswikt"}],"pri":6}
+{"id":"ms_qada_sembahyang","k":"qada sembahyang","ms":[{"def":"Bersembahyang untuk menggantikan sembahyang yang tertinggal.","src":"manual"}],"pri":6}
 {"id":"ms_qadim","k":"qadim","pos":["noun"],"forms":["keqadiman","mengqadimkan"],"ms":[{"def":"Tiada permulaan dan tiada pengakhirannya.","src":"mswikt"},{"def":"Masa yang akan datang, kemudian hari.","src":"mswikt"}],"pri":6}
 {"id":"ms_qaf","k":"qaf","pos":["noun"],"ms":[{"def":"Huruf ke-21 abjad Arab (mempunyai nilai 100).","src":"mswikt"},{"def":"Huruf ke-24 abjad Jawi.","src":"mswikt"}],"en":[{"def":"qoph","note":"Semitic letter","src":"enwikt"}],"pri":24}
 {"id":"ms_qalqalah","k":"qalqalah","pos":["noun"],"ms":[{"def":"Pembunyian akhir huruf-huruf tertentu (qaf, ṭa, ba, jim, dal) dengan nyata dan \"melantunnya\" kembali ketika berhenti bacaan (wakaf).","src":"mswikt"}],"pri":6}

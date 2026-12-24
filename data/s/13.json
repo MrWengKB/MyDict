@@ -1,6 +1,4 @@
-[{"k":"beguk","pos":["noun"],"ms":[{"def":"Bengkak pada leher akibat keradangan kelenjar tiroid.","src":"mswikt"}],"en":[{"def":"mumps","src":"manual"},{"def":"goitre","src":"manual"}],"syn":["gondok","gondong"]},
-{"k":"begumpon","pos":["adj"],"ms":[{"def":"Amat sangat; melampaui; lebih lebih","tag":["Siak"],"src":"mswikt"}]},
-{"k":"begurau","pos":["verb"],"ms":[{"def":"Bercanda","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Budak tu tengah begurau","src":"mswikt","s":0}]},
+[{"k":"begurau","pos":["verb"],"ms":[{"def":"Bercanda","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Budak tu tengah begurau","src":"mswikt","s":0}]},
 {"k":"behavioris","pos":["noun"],"en":[{"def":"behaviorist, behaviourist","src":"wn"}]},
 {"k":"behaviorisme","pos":["noun"],"ms":[{"def":"Teori yang mengkaji tingkah laku manusia.","src":"manual"}],"en":[{"def":"behaviorism","note":"approach to psychology focusing on behavior","src":"enwikt"}]},
 {"k":"Beijing","pos":["noun","name"],"ms":[{"def":"Ibu negara China.","src":"manual","pos":"name"}],"en":[{"def":"Pekingese","note":"dog","src":"enwikt","pos":"noun"}]},
@@ -236,4 +234,7 @@
 {"k":"benih jantan","pos":["noun"],"ms":[{"def":"Sperma.","src":"manual"}],"en":[{"def":"sperm","note":"cell","src":"enwikt"}]},
 {"k":"Benin","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Benin","note":"country","src":"enwikt"}]},
 {"k":"bening","pos":["adj"],"ms":[{"def":"Jernih.","src":"manual"}],"en":[{"def":"clear, transparent","src":"manual"}],"syn":["jernih","hening","lut sinar"]},
-{"k":"benjol","pos":["noun"],"ms":[{"def":"Bengkak kecil pada kepala atau badan.","src":"manual"}],"en":[{"def":"bump, swelling","src":"manual"}]}]
+{"k":"benjol","pos":["noun"],"ms":[{"def":"Bengkak kecil pada kepala atau badan.","src":"manual"}],"en":[{"def":"bump, swelling","src":"manual"}]},
+{"k":"bensin","pos":["noun"],"ms":[{"def":"Petrol.","src":"manual"}],"en":[{"def":"gasoline","note":"motor fuel","src":"enwikt"}]},
+{"k":"Bentala","pos":["noun"],"ms":[{"def":"Bumi.","src":"manual"}],"en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Jagat","Buana"]},
+{"k":"bentala","pos":["noun"],"en":[{"def":"earth; ground","tag":["chiefly","obsolete"],"src":"enwikt"}]}]

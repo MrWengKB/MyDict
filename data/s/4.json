@@ -1,7 +1,4 @@
-[{"k":"amang","pos":["noun","verb"],"ipa":"/amaŋ/","forms":["mengamang"],"ms":[{"def":"Sisa yang terhasil daripada proses peleburan bijih timah.","src":"mswikt","pos":"noun"},{"def":"Melakukan gerak-geri untuk menakutkan seseorang; ancam seseorang.","src":"mswikt","pos":"verb"}],"en":[{"def":"defiance","tag":["archaic"],"src":"enwikt","pos":"noun"}]},
-{"k":"amang seksual","pos":["noun"],"ms":[{"def":"Perbuatan ancaman atau gangguan berbaur seksual terhadap seseorang; gangguan seksual.","src":"mswikt"}]},
-{"k":"amarah","pos":["noun"],"en":[{"def":"anger, wrath","src":"manual"}]},
-{"k":"amaran","pos":["noun"],"comp":["amaran awal","lampu amaran","sistem amaran","tanda amaran segitiga","tindak balas amaran"],"ms":[{"def":"Kenyataan atau pemberitahuan untuk memberitahu suatu bahaya atau ancaman.","src":"mswikt"}],"en":[{"def":"warning","src":"enwikt"}]},
+[{"k":"amaran","pos":["noun"],"comp":["amaran awal","lampu amaran","sistem amaran","tanda amaran segitiga","tindak balas amaran"],"ms":[{"def":"Kenyataan atau pemberitahuan untuk memberitahu suatu bahaya atau ancaman.","src":"mswikt"}],"en":[{"def":"warning","src":"enwikt"}]},
 {"k":"amaran awal","ms":[{"def":"Amaran sebelum bahaya berlaku.","src":"manual"}],"en":[{"def":"early-warning","src":"enwikt"}],"pos":["noun"]},
 {"k":"amat","pos":["adv","verb"],"forms":["keamatan","mengamati","diamati","pengamatan","berkeamatan"],"ms":[{"def":"Sangat; terlalu.","src":"manual","pos":"adv"},{"def":"Melihat dengan teliti.","src":"manual","pos":"verb"}],"en":[{"def":"very","src":"enwikt","pos":"adv"},{"def":"to observe, to watch closely, to scrutinize","tag":["literary"],"src":"enwikt","pos":"verb"}],"syn":["begitu","sangat","sungguh","sekali"],"ex":[{"ms":"Persembahan itu amat menakjubkan!","en":"That performance was [very] amazing!","src":"enwikt"}]},
 {"k":"amat sangat","pos":["adv"],"en":[{"def":"very much, extremely","src":"manual"}]},
@@ -282,4 +279,9 @@
 {"k":"andas","pos":["noun"],"ms":[{"def":"Landasan besi untuk menempa.","src":"manual"}],"en":[{"def":"anvil","note":"block used in blacksmithing","src":"enwikt"}],"syn":["paron"]},
 {"k":"anda semua","ms":[{"def":"Semua orang yang diajak bercakap.","src":"manual"}],"en":[{"def":"you all; all of you (formal)","src":"enwikt"}],"pos":["pron"]},
 {"k":"anda sudah kahwin?","pos":["phrase"],"ms":[{"def":"Soalan tentang taraf perkahwinan seseorang.","src":"manual"}],"en":[{"def":"are you married","note":"polite","src":"enwikt"}]},
-{"k":"anda tahu?","pos":["phrase"],"ms":[{"def":"Soalan untuk mengetahui sama ada seseorang tahu.","src":"manual"}],"en":[{"def":"do you know","note":"do you know? (of knowledge)","src":"enwikt"}]}]
+{"k":"anda tahu?","pos":["phrase"],"ms":[{"def":"Soalan untuk mengetahui sama ada seseorang tahu.","src":"manual"}],"en":[{"def":"do you know","note":"do you know? (of knowledge)","src":"enwikt"}]},
+{"k":"andau","pos":["adv"],"ipa":"/ɑndɑw/","ms":[{"def":"Sia-sia.","src":"manual"}],"en":[{"def":"in vain, wasteful, useless","tag":["dialectal"],"src":"enwikt"}],"syn":["sia-sia"]},
+{"k":"andesit","pos":["noun"],"en":[{"def":"andesite","src":"wn"}]},
+{"k":"andok","pos":["noun"],"ms":[{"def":"Tuala.","src":"manual"}],"en":[{"def":"towel","tag":["Pontianak"],"src":"enwikt"}],"syn":["tuala"]},
+{"k":"andong","pos":["noun"],"ms":[{"def":"Nenek","src":"mswikt"}]},
+{"k":"Andorra","pos":["name"],"ipa":"/andorra/","ms":[{"def":"Sebuah negara kecil di antara negara Perancis dan Sepanyol di benua Eropah","src":"mswikt"}],"en":[{"def":"Andorra","note":"country","src":"enwikt"}]}]
