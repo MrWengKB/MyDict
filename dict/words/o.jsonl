@@ -27,7 +27,7 @@
 {"id":"ms_obral","k":"obral","pos":["noun"],"en":[{"def":"clearance sale","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_obralan","k":"obralan","pos":["noun"],"en":[{"def":"sale","src":"wn","tag":["Indonesian"]}],"syn":["penjualan"],"pri":1}
 {"id":"ms_obrol","k":"obrol","pos":["verb"],"ms":[{"def":"Berbual kosong.","src":"manual"}],"en":[{"def":"to chat, to engage in idle talk, to engage in trivial conversation","src":"enwikt"}],"pri":6}
-{"id":"ms_obsesi","k":"obsesi","pos":["noun"],"en":[{"def":"obsession","src":"manual"}],"pri":3}
+{"id":"ms_obsesi","k":"obsesi","pos":["noun"],"ms":[{"def":"Fikiran yang terlalu tertumpu pada sesuatu.","src":"manual"}],"en":[{"def":"obsession","src":"manual"}],"pri":3}
 {"id":"ms_obsesif","k":"obsesif","pos":["adj"],"ms":[{"def":"Terlalu memikirkan sesuatu.","src":"manual"}],"en":[{"def":"obsessive","src":"enwikt"},{"def":"prone to cause obsession","src":"enwikt"},{"def":"having one thought or pursuing one activity to the absolute or nearly absolute exclusion of all others","src":"enwikt"}],"pri":6}
 {"id":"ms_obstetrik","k":"obstetrik","pos":["noun"],"ms":[{"def":"Cabang perubatan berkenaan penjagaan semasa dan selepas kehamilan.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"obstetrics","src":"enwikt"}],"pri":14}
 {"id":"ms_obvious","k":"obvious","pos":["adj"],"ms":[{"def":"Tidak perlu diterangkan lagi, jelas","src":"mswikt"}],"pri":6}
@@ -263,7 +263,7 @@
 {"id":"ms_orang_kebanyakan","k":"orang kebanyakan","pos":["noun"],"en":[{"def":"ordinary people, commoner","src":"manual"}],"pri":1}
 {"id":"ms_orang_kedua","k":"orang kedua","pos":["noun"],"ms":[{"def":"Orang yang diajak bercakap.","src":"manual"}],"en":[{"def":"second person","note":"the form of a verb used when the subject of a sentence is the audience","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_Kemboja","k":"orang Kemboja","pos":["noun"],"ms":[{"def":"Orang yang berasal dari Kemboja.","src":"manual"}],"en":[{"def":"Cambodian","note":"a person from Cambodia or of Cambodian descent","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_kenamaan","k":"orang kenamaan","pos":["noun"],"en":[{"def":"VIP, dignitary","src":"manual"}],"syn":["orang besar"],"pri":3}
+{"id":"ms_orang_kenamaan","k":"orang kenamaan","pos":["noun"],"ms":[{"def":"Orang yang terkenal atau berpangkat tinggi.","src":"manual"}],"en":[{"def":"VIP, dignitary","src":"manual"}],"syn":["orang besar"],"pri":3}
 {"id":"ms_Orang_Kena_Tuduh","k":"Orang Kena Tuduh","pos":["noun"],"ms":[{"def":"Bentuk alternatif jenis huruf besar bagi orang kena tuduh.","of":"orang kena tuduh","src":"mswikt"}],"pri":1}
 {"id":"ms_orang_kena_tuduh","k":"orang kena tuduh","pos":["noun"],"alt":["OKT"],"ms":[{"def":"Orang yang dituduh atas suatu kesalahan undang-undang, tetapi masih tidak dijatuhkan keputusan sama ada bersalah atau tidak.","tag":["undang-undang"],"src":"mswikt"}],"en":[{"def":"the accused (person charged with an offence)","src":"enwikt"}],"syn":["tertuduh"],"pri":14}
 {"id":"ms_orang_kenit","k":"orang kenit","ms":[{"def":"Orang yang sangat kecil tubuhnya.","src":"manual"}],"en":[{"def":"midget, dwarf, lilliputian","src":"enwikt"}],"pri":6,"pos":["noun"]}

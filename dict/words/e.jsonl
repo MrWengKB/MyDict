@@ -19,7 +19,7 @@
 {"id":"ms_ee","k":"ee","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan rasa jijik.","src":"manual"}],"en":[{"def":"ugh","note":"to express disgust","src":"enwikt"}],"pri":17}
 {"id":"ms_ef","k":"ef","pos":["noun"],"ms":[{"def":"Nama huruf F.","src":"manual"}],"en":[{"def":"name of the letter F","src":"enwikt"}],"pri":8}
 {"id":"ms_efek","k":"efek","pos":["noun"],"ms":[{"def":"Kesan.","src":"manual"}],"en":[{"def":"effect","note":"special effect in film","src":"enwikt"}],"pri":8}
-{"id":"ms_efektif","k":"efektif","pos":["adj"],"en":[{"def":"effective, effectual, efficacious","tag":["Indonesian"],"src":"wn"}],"syn":["berkesan","mujarab"],"pri":2}
+{"id":"ms_efektif","k":"efektif","pos":["adj"],"ms":[{"def":"Berkesan.","src":"manual"}],"en":[{"def":"effective, effectual, efficacious","tag":["Indonesian"],"src":"wn"}],"syn":["berkesan","mujarab"],"pri":2}
 {"id":"ms_eferen","k":"eferen","pos":["adj"],"ms":[{"def":"Membawa keluar dari pusat.","src":"manual"}],"en":[{"def":"efferent","note":"carrying away from","src":"enwikt"}],"pri":8}
 {"id":"ms_Efesus","k":"Efesus","pos":["name"],"ms":[{"def":"Kota Yunani lama di Turki.","src":"manual"}],"en":[{"def":"Ephesus","note":"ancient city","src":"enwikt"}],"pri":5}
 {"id":"ms_efisien","k":"efisien","pos":["adj"],"ms":[{"def":"Cekap.","src":"manual"}],"en":[{"def":"efficient","note":"making good use of resources","src":"enwikt"}],"syn":["cekap","pandai"],"pri":9}
@@ -122,7 +122,7 @@
 {"id":"ms_ekstasi","k":"ekstasi","pos":["noun"],"ms":[{"def":"Sejenis dadah psikoaktif perangsang yang biasanya berbentuk pil, terdiri daripada metilenadioksimetamfetamina (MDMA).","src":"mswikt"}],"en":[{"def":"ecstasy, MDMA","src":"manual"}],"pri":7}
 {"id":"ms_ekstensi","k":"ekstensi","pos":["noun"],"ms":[{"def":"Gerakan meluruskan sendi.","src":"manual"}],"en":[{"def":"extension: a movement at a joint that increases the angle between the two ends of the joint; the opposite of flexion","tag":["anatomy","sports"],"src":"enwikt"}],"pri":6}
 {"id":"ms_ekstensif","k":"ekstensif","pos":["adj"],"en":[{"def":"extensive","src":"wn"}],"syn":["besar-besaran"],"pri":1}
-{"id":"ms_ekstra","k":"ekstra","pos":["adj"],"en":[{"def":"extra","src":"manual"}],"pri":3}
+{"id":"ms_ekstra","k":"ekstra","pos":["adj"],"ms":[{"def":"Tambahan.","src":"manual"}],"en":[{"def":"extra","src":"manual"}],"pri":3}
 {"id":"ms_ekstradisi","k":"ekstradisi","pos":["noun"],"ms":[{"def":"Penyerahan penjenayah kepada negara lain.","src":"manual"}],"en":[{"def":"extradition","src":"enwikt"}],"pri":8}
 {"id":"ms_ekstrak","k":"ekstrak","pos":["noun"],"ms":[{"def":"Pati yang diambil daripada sesuatu bahan.","src":"manual"}],"en":[{"def":"extract","note":"something extracted","src":"enwikt"}],"syn":["sari","pati","seduhan"],"pri":10}
 {"id":"ms_ekstrapolasi","k":"ekstrapolasi","pos":["noun","verb"],"forms":["mengekstrapolasi"],"ms":[{"def":"Anggaran nilai di luar data yang ada.","src":"manual","pos":"noun"}],"en":[{"def":"extrapolation","src":"enwikt","pos":"noun"},{"def":"to extrapolate","src":"enwikt","pos":"verb"}],"pri":7}
@@ -315,7 +315,7 @@
 {"id":"ms_endah","k":"endah","pos":["verb"],"forms":["mengendahkan","diendahkan","pengendahan","perendahan"],"comp":["endah tak endah"],"ms":[{"def":"Hiraukan; ambil peduli.","src":"manual"}],"en":[{"def":"to care; to heed; to pay attention","tag":["chiefly in the negative"],"src":"enwikt"}],"syn":["peduli","hirau"],"ex":[{"ms":"Dia tidak endah akan nasihat gurunya.","en":"He does not care about his teacher's advice.","src":"enwikt"},{"ms":"Sikap tak endah boleh membawa padah.","en":"An uncaring attitude can bring disaster.","src":"enwikt"}],"pri":27}
 {"id":"ms_endah_tak_endah","k":"endah tak endah","ms":[{"def":"Tidak begitu mempedulikan.","src":"manual"}],"en":[{"def":"indifferent; half-hearted","src":"enwikt"}],"pri":7,"pos":["adj"]}
 {"id":"ms_endak","k":"endak","pos":["adv"],"ipa":"/əndaʔ/","ms":[{"def":"Tidak.","src":"manual"}],"en":[{"def":"not","tag":["Pontianak"],"src":"enwikt"}],"pri":16}
-{"id":"ms_endapan","k":"endapan","pos":["noun"],"en":[{"def":"sediment, deposit","src":"manual"}],"syn":["sedimen","mendapan"],"pri":3}
+{"id":"ms_endapan","k":"endapan","pos":["noun"],"ms":[{"def":"Benda yang mendap di dasar cecair.","src":"manual"}],"en":[{"def":"sediment, deposit","src":"manual"}],"syn":["sedimen","mendapan"],"pri":3}
 {"id":"ms_endemik","k":"endemik","pos":["adj"],"en":[{"def":"endemic","src":"manual"}],"pri":2}
 {"id":"ms_endogenik","k":"endogenik","pos":["adj"],"ms":[{"def":"Sifat pengaruh geologi yang datang dari luar permukaan tanah.","tag":["geologi"],"src":"mswikt"}],"ant":["eksogenik"],"pri":6}
 {"id":"ms_endokarditis","k":"endokarditis","pos":["noun"],"en":[{"def":"endocarditis","src":"wn"}],"pri":1}

@@ -78,8 +78,8 @@
 {"id":"ms_fardu_ain","k":"fardu ain","pos":["noun"],"ipa":"[fa(r).du ʔai̯n]","ms":[{"def":"Ibadat yang mesti dilakukan (wajib) oleh setiap orang Islam berkelayakan secara individu seperti solat.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"Personal duty of Muslims whereby every Muslim in the community has to fulfil it regardless of whether any other Muslim in the community has","tag":["Islam"],"src":"enwikt"}],"pri":12}
 {"id":"ms_fardukan","k":"fardukan","pos":["verb"],"ipa":"[fa(r).du.kan]","root":"fardu","ms":[{"def":"Jadikan wajib menurut agama.","src":"manual"}],"en":[{"def":"to make something obligatory for Muslims","tag":["Islam","transitive"],"src":"enwikt"}],"syn":["wajibkan"],"pri":6}
 {"id":"ms_fardu_kifayah","k":"fardu kifayah","pos":["noun"],"ipa":"[fa(r).du ki.fa.jah]","ms":[{"def":"Ibadat yang mesti dilakukan (wajib) oleh setiap orang Islam berkelayakan secara berkelompok.","tag":["Islam"],"src":"mswikt"},{"def":"Perihal wajib suatu amalan.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"Collective duty of Muslims whereby if one Muslim in the community has fulfilled it, it is no longer obligatory for the other Muslims in the community to do so","tag":["Islam"],"src":"enwikt"}],"pri":12}
-{"id":"ms_Farhana","k":"Farhana","pos":["name"],"alt":["Farhanah"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
-{"id":"ms_Farhanah","k":"Farhanah","pos":["name"],"alt":["Farhana"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
+{"id":"ms_Farhana","k":"Farhana","pos":["name"],"alt":["Farhanah"],"ms":[{"def":"Nama perempuan.","src":"manual"}],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
+{"id":"ms_Farhanah","k":"Farhanah","pos":["name"],"alt":["Farhana"],"ms":[{"def":"Nama perempuan.","src":"manual"}],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_faringitis","k":"faringitis","pos":["noun"],"ipa":"[fɛ.rin.d͡ʒai̯.tes]","ms":[{"def":"Radang tekak.","src":"manual"}],"en":[{"def":"pharyngitis","tag":["pathology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_farinks","k":"farinks","pos":["noun"],"ipa":"[fɛ.reŋks]","ms":[{"def":"Bahagian tekak di belakang mulut dan hidung.","src":"manual"}],"en":[{"def":"pharynx","tag":["anatomy","zootomy"],"src":"enwikt"}],"pri":8}
 {"id":"ms_Farisi","k":"Farisi","pos":["noun"],"ms":[{"def":"Ahli golongan agama Yahudi zaman dahulu.","src":"manual"}],"en":[{"def":"Pharisee","note":"member of an ancient Jewish political party, social movement, etc","src":"enwikt"}],"pri":5}
@@ -235,7 +235,7 @@
 {"id":"ms_flanel","k":"flanel","pos":["noun"],"en":[{"def":"flannel","src":"wn"}],"pri":1}
 {"id":"ms_flanur","k":"flanur","pos":["noun"],"ms":[{"def":"Orang yang bersiar-siar sambil memerhatikan bandar.","src":"manual"}],"en":[{"def":"flaneur","note":"one who wanders aimlessly","src":"enwikt"}],"pri":8}
 {"id":"ms_fleksi","k":"fleksi","pos":["noun"],"en":[{"def":"flexion, flexure, flection","src":"wn"}],"pri":1}
-{"id":"ms_fleksibel","k":"fleksibel","pos":["adj"],"en":[{"def":"flexible","src":"wn"}],"syn":["luwes","lentuk"],"pri":2}
+{"id":"ms_fleksibel","k":"fleksibel","pos":["adj"],"ms":[{"def":"Mudah disesuaikan.","src":"manual"}],"en":[{"def":"flexible","src":"wn"}],"syn":["luwes","lentuk"],"pri":2}
 {"id":"ms_flerovium","k":"flerovium","pos":["noun"],"ms":[{"def":"Unsur kimia radioaktif, lambangnya Fl.","src":"manual"}],"en":[{"def":"flerovium","note":"chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_floem","k":"floem","pos":["noun"],"ms":[{"def":"Sejenis tisu hidup berbentuk tiub yang dijadikan tempat saluran nutrien serta hasil fotosintesis dari kawasan daun ke seluruh tumbuhan.","tag":["botani"],"src":"mswikt"}],"en":[{"def":"phloem","note":"vascular tissue","src":"enwikt"}],"pri":14}
 {"id":"ms_flora","k":"flora","pos":["noun"],"en":[{"def":"flora, plant life","src":"manual"}],"pri":1}

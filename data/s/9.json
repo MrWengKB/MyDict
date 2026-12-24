@@ -1,4 +1,8 @@
-[{"k":"badwi","pos":["noun"],"ms":[{"def":"Orang Arab yang hidup di padang pasir.","src":"manual"}],"en":[{"def":"Bedouin","note":"desert-dweller","src":"enwikt"}]},
+[{"k":"badik","pos":["noun"],"ms":[{"def":"Senjata tajam pendek seperti keris.","src":"manual"}],"en":[{"def":"dagger","note":"a stabbing weapon","src":"enwikt"}],"syn":["kerambit","pisau","pisau belati"]},
+{"k":"badminton","pos":["noun"],"ms":[{"def":"Sukan memukul bulu tangkis dengan raket.","src":"manual"}],"en":[{"def":"the sport of badminton","src":"enwikt"}],"syn":["bulu tangkis","bola tangkis"]},
+{"k":"badut","pos":["noun"],"forms":["badut-badutkan","membadut","dibadut-badutkan","membadut-badutkan"],"comp":["ikan badut"],"ms":[{"def":"Orang yang berpakaian lucu untuk menghiburkan penonton.","src":"manual"}],"en":[{"def":"clown","src":"enwikt"},{"def":"jester","src":"enwikt"}],"syn":["alan-alan","pelawak"]},
+{"k":"badut-badutkan","pos":["verb"],"root":"badut","ms":[{"def":"Jadikan lucu.","src":"manual"}],"en":[{"def":"to make (something) funny","src":"enwikt"}]},
+{"k":"badwi","pos":["noun"],"ms":[{"def":"Orang Arab yang hidup di padang pasir.","src":"manual"}],"en":[{"def":"Bedouin","note":"desert-dweller","src":"enwikt"}]},
 {"k":"baek","pos":["adj"],"ms":[{"def":"Ejaan alternatif bagi baik.","tag":["dialek","slanga intenghnat"],"of":"baik","src":"mswikt"}]},
 {"k":"baeklah","pos":["intj"],"ms":[{"def":"Ungkapan tanda menyetujui, menerima, atau pasrah terhadap suatu keputusan mahupun konsekuensi; baiklah, ya sudahlah","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Kalo dah macam tu keputusan kau, baeklah, aku ikut ajo.","src":"mswikt","s":0}]},
 {"k":"bagai","pos":["conj","noun"],"forms":["sebagai","pelbagai","sebagainya","bagaikan","berbagai-bagai","kepelbagaian","sebagaimana","mempelbagaikan","berbagai"],"comp":["bagaimana","dan sebagainya"],"ms":[{"def":"Sama","src":"mswikt","pos":"conj"}],"en":[{"def":"like","src":"enwikt","pos":"conj"},{"def":"kind, type, variety","src":"enwikt","pos":"noun"},{"def":"equal, counterpart","src":"enwikt","pos":"noun"}],"syn":["seperti","macam","umpama","laksana","bagaikan","jenis","banding","persamaan","sama"],"ex":[{"ms":"Bagai anjing menyalak tidak menggigit","en":"All bark and no bite.","src":"enwikt"}]},
@@ -270,11 +274,4 @@
 {"k":"bahasa Sepanyol","pos":["adj","name"],"ms":[{"def":"Bahasa rasmi Sepanyol dan kebanyakan negara Amerika Latin.","src":"manual","pos":"name"}],"en":[{"def":"Spanish","note":"of or pertaining to the Spanish language","src":"enwikt","pos":"adj"}]},
 {"k":"bahasa Serbia","pos":["noun","name"],"ms":[{"def":"Bahasa rasmi negara Serbia.","src":"manual","pos":"name"}],"en":[{"def":"Serbian","note":"the standardized variety of Serbo-Croatian","src":"enwikt","pos":"noun"}]},
 {"k":"bahasa Serbo-Croat","pos":["name"],"ms":[{"def":"Bahasa yang dituturkan di Serbia, Croatia dan Bosnia.","src":"manual"}],"en":[{"def":"Serbo-Croatian","note":"South Slavic language","src":"enwikt"}]},
-{"k":"Bahasa Serbo-Croatia","pos":["noun"],"en":[{"def":"Serbo-Croat, Serbo-Croatian","src":"wn"}]},
-{"k":"bahasa seteng","ms":[{"def":"Bahasa rahsia dalam kalangan mak nyah.","src":"manual"}],"en":[{"def":"a cant used by the transgender community","src":"enwikt"}],"pos":["noun"]},
-{"k":"Bahasa Setswana","pos":["noun"],"en":[{"def":"Sechuana, Setswana, Tswana","src":"wn"}],"syn":["Tswana"]},
-{"k":"bahasa Siam","pos":["name"],"ms":[{"def":"Bahasa rasmi negara Thailand.","src":"manual"}],"en":[{"def":"Thai","note":"language","src":"enwikt"}]},
-{"k":"Bahasa Sindh","pos":["noun"],"en":[{"def":"Sindhi","src":"wn"}]},
-{"k":"Bahasa Slovene","pos":["noun"],"en":[{"def":"Slovene","src":"wn"}]},
-{"k":"bahasa standard","ms":[{"def":"Bahasa yang dianggap baku.","src":"manual"}],"en":[{"def":"standard language","src":"enwikt"}],"pos":["noun"]},
-{"k":"bahasa sukuan","pos":["noun"],"ms":[{"def":"Bahasa warga peribumi atau etnik tertentu.","src":"mswikt"}]}]
+{"k":"Bahasa Serbo-Croatia","pos":["noun"],"en":[{"def":"Serbo-Croat, Serbo-Croatian","src":"wn"}]}]
