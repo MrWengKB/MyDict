@@ -69,7 +69,7 @@
 {"id":"ms_cairan","k":"cairan","pos":["noun"],"root":"cair","alt":["cecair"],"ms":[{"def":"Bahan yang cair; cecair.","src":"mswikt"}],"en":[{"def":"alternative form of cecair","of":"cecair","src":"enwikt"}],"pri":27}
 {"id":"ms_cais","k":"cais","pos":["verb"],"en":[{"def":"to shove aside","src":"manual"}],"pri":1}
 {"id":"ms_caj","k":"caj","pos":["noun","verb"],"forms":["dicaj","mengecaj"],"ms":[{"def":"Suatu nilai yang perlu dibayar untuk suatu barang atau perkhidmatan.","src":"mswikt","pos":"noun"}],"en":[{"def":"charge (money levied for a service)","src":"enwikt","pos":"noun"},{"def":"to charge (demand payment for a service)","src":"enwikt","pos":"verb"}],"pri":22}
-{"id":"ms_cak","k":"cak","pos":["noun"],"en":[{"def":"hoe","note":"agricultural tool","src":"enwikt"},{"def":"peekaboo","note":"game for small children","src":"enwikt"}],"pri":9}
+{"id":"ms_cak","k":"cak","pos":["noun","intj"],"ms":[{"def":"Cangkul.","src":"manual","pos":"noun"},{"def":"Kata untuk bermain sorok muka dengan bayi.","src":"manual","pos":"intj"}],"en":[{"def":"hoe","note":"agricultural tool","src":"enwikt","pos":"noun"},{"def":"peekaboo","note":"game for small children","src":"enwikt","pos":"noun"}],"pri":9}
 {"id":"ms_caka","k":"caka","pos":["noun"],"ms":[{"def":"(Minangkabau) tadi.","src":"mswikt"}],"pri":6}
 {"id":"ms_cakah","k":"cakah","pos":["adj"],"ms":[{"def":"Lebih daripada 90 darjah (tentang sudut).","src":"manual"}],"en":[{"def":"obtuse","note":"geometry: larger than 90° but less than 180°","src":"enwikt"}],"pri":18}
 {"id":"ms_cakalang","k":"cakalang","pos":["noun"],"en":[{"def":"skipjack tuna","note":"Katsuwonus pelamis","src":"enwikt"}],"pri":8}
@@ -86,7 +86,7 @@
 {"id":"ms_cakcibo","k":"cakcibo","pos":["noun"],"ms":[{"def":"Pepatung","src":"mswikt"}],"pri":6}
 {"id":"ms_cakera","k":"cakera","pos":["noun"],"ipa":"/t͡ʃakəra/","comp":["lempar cakera","cakera liut","cakera padat"],"ms":[{"def":"Sebuah objek berbentuk bulat dan nipis secara am.","src":"mswikt"}],"en":[{"def":"disc (a thin, flat, circular plate)","src":"enwikt"}],"pri":37}
 {"id":"ms_cakera_keras","k":"cakera keras","pos":["noun"],"en":[{"def":"hard drive","note":"device used for storing large amounts of data","src":"enwikt"}],"pri":8}
-{"id":"ms_cakera_liut","k":"cakera liut","pos":["noun"],"en":[{"def":"floppy disk","note":"flexible disk used for storing digital data","src":"enwikt"}],"syn":["disket"],"pri":8}
+{"id":"ms_cakera_liut","k":"cakera liut","pos":["noun"],"ms":[{"def":"Cakera nipis untuk menyimpan data komputer.","src":"manual"}],"en":[{"def":"floppy disk","note":"flexible disk used for storing digital data","src":"enwikt"}],"syn":["disket"],"pri":8}
 {"id":"ms_cakera_optik","k":"cakera optik","pos":["noun"],"en":[{"def":"optical disc, optical disk","src":"wn"}],"pri":1}
 {"id":"ms_cakera_padat","k":"cakera padat","pos":["noun"],"en":[{"def":"compact disc","note":"optical disc used to store data","src":"enwikt"}],"pri":8}
 {"id":"ms_cakera_video_digital","k":"cakera video digital","pos":["noun"],"en":[{"def":"DVD","note":"digital video disc","src":"enwikt"}],"pri":8}
@@ -105,7 +105,7 @@
 {"id":"ms_calar-balar","k":"calar-balar","pos":["adj"],"root":"balar","ms":[{"def":"Penuh dengan calar.","src":"manual"}],"en":[{"def":"intensively scratched, having a lot of scratches","src":"enwikt"}],"pri":12}
 {"id":"ms_calau","k":"calau","pos":["adj"],"ms":[{"def":"Calar","tag":["Melaka"],"src":"mswikt"}],"pri":6}
 {"id":"ms_calau-balau","k":"calau-balau","pos":["adj"],"ms":[{"def":"Calar-balar, penuh dengan calar.","tag":["Melaka"],"src":"mswikt"}],"pri":6}
-{"id":"ms_calit","k":"calit","pos":["noun"],"en":[{"def":"tick","note":"checkmark","src":"enwikt"}],"pri":9}
+{"id":"ms_calit","k":"calit","pos":["noun"],"ms":[{"def":"Kesan kotoran yang melekat.","src":"manual"}],"en":[{"def":"tick","note":"checkmark","src":"enwikt"}],"pri":9}
 {"id":"ms_call","k":"call","pos":["verb"],"ms":[{"def":"Membuat panggilan telefon kepada, menghubungi, memanggil, menelefon","src":"mswikt"}],"pri":6}
 {"id":"ms_calon","k":"calon","pos":["noun"],"forms":["mencalonkan","pencalonan"],"ms":[{"def":"Orang yang dicadangkan atau bertanding untuk sesuatu jawatan.","src":"manual"},{"def":"Orang yang menduduki peperiksaan.","src":"manual"}],"en":[{"def":"candidate","src":"enwikt"}],"syn":["kandidat","bakal"],"pri":30}
 {"id":"ms_calon_bebas","k":"calon bebas","pos":["noun"],"en":[{"def":"independent candidate","src":"manual"}],"pri":1}
@@ -116,7 +116,7 @@
 {"id":"ms_cambah","k":"cambah","pos":["noun"],"en":[{"def":"bean sprout","note":"a sprout of the mung bean","src":"enwikt"}],"syn":["kecambah"],"pri":8}
 {"id":"ms_cambang","k":"cambang","pos":["noun"],"ms":[{"def":"Jambang","src":"mswikt"}],"en":[{"def":"beard, whiskers","src":"manual"}],"syn":["janggut"],"pri":7}
 {"id":"ms_cambok","k":"cambok","pos":["noun"],"en":[{"def":"whip","note":"rod or rope","src":"enwikt"}],"pri":8}
-{"id":"ms_cambuk","k":"cambuk","pos":["noun","verb"],"forms":["pencambukan","mencambuk"],"en":[{"def":"a cord with a handle used for whipping or driving animals, a whip","src":"enwikt","pos":"noun"},{"def":"an incentive, a stimulus","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"to strike with a whip","src":"enwikt","pos":"verb"},{"def":"to drive someone to comply (in work, etc.)","tag":["figurative"],"src":"enwikt","pos":"verb"}],"syn":["cemeti","sambuk"],"pri":9}
+{"id":"ms_cambuk","k":"cambuk","pos":["noun","verb"],"forms":["pencambukan","mencambuk"],"ms":[{"def":"Tali bertangkai untuk memukul haiwan.","src":"manual","pos":"noun"}],"en":[{"def":"a cord with a handle used for whipping or driving animals, a whip","src":"enwikt","pos":"noun"},{"def":"an incentive, a stimulus","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"to strike with a whip","src":"enwikt","pos":"verb"},{"def":"to drive someone to comply (in work, etc.)","tag":["figurative"],"src":"enwikt","pos":"verb"}],"syn":["cemeti","sambuk"],"pri":9}
 {"id":"ms_camca","k":"camca","pos":["noun"],"ms":[{"def":"Sudu","src":"mswikt"}],"en":[{"def":"spoon","src":"enwikt"}],"syn":["sudu"],"pri":19}
 {"id":"ms_Cameroon","k":"Cameroon","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Tengah.","src":"mswikt"}],"pri":4}
 {"id":"ms_camna","k":"camna","pos":["adv"],"ms":[{"def":"Singkatan bagi macam mana","of":"macam mana","src":"mswikt"}],"en":[{"def":"syllabic abbreviation of macam mana","tag":["colloquial"],"src":"enwikt","of":"macam mana"}],"pri":18}
@@ -126,7 +126,7 @@
 {"id":"ms_campak","k":"campak","pos":["verb","noun"],"forms":["mencampakkan","mencampak","tercampak"],"ms":[{"def":"Membaling suatu objek begitu saja pada jarak jauh.","src":"mswikt","pos":"verb"},{"def":"Suatu jenis jangkitan melibatkan demam yang ditandai bintik merah pada kulit.","src":"mswikt","pos":"noun"}],"en":[{"def":"measles","tag":["pathology"],"src":"enwikt","pos":"noun"}],"pri":22}
 {"id":"ms_campin","k":"campin","pos":["adj"],"en":[{"def":"skilled, capable","src":"manual"}],"pri":1}
 {"id":"ms_campur","k":"campur","pos":["verb","conj"],"forms":["campuran","bercampur","mencampurkan","mencampuri","pencampuran","mencampur","tercampur","bercampuran","campurkan","pencampur","percampuran"],"comp":["campur tangan","campur aduk","masuk campur","nasi campur","campur baur","campur bicara","campur gaul","campur mulut"],"ms":[{"def":"Menggabungkan beberapa perkara.","src":"mswikt","pos":"verb"},{"def":"Menggabungkan dua atau lebih nombor; tambah.","tag":["aritmetik"],"src":"mswikt","pos":"verb"},{"def":"Memasukkan sesuatu ke atau memasuki suatu kelompok.","src":"mswikt","pos":"verb"}],"en":[{"def":"to mix (combine multiple substances)","src":"enwikt","pos":"verb"},{"def":"to add (join or unite)","tag":["informal"],"src":"enwikt","pos":"verb"},{"def":"to add (sum up or put together mentally)","tag":["informal"],"src":"enwikt","pos":"verb"},{"def":"to add (perform addition)","tag":["informal"],"src":"enwikt","pos":"verb"},{"def":"plus (sum of the previous one and the following one)","tag":["informal"],"src":"enwikt","pos":"conj"}],"syn":["tambah"],"ex":[{"ms":"Empat campur tiga menjadi tujuh.","en":"Four plus three makes seven.","src":"enwikt"}],"pri":47}
-{"id":"ms_campur_aduk","k":"campur aduk","en":[{"def":"chaotic; to be jumbled or scrambled (often used for messy thoughts or disorganised things)","src":"enwikt"}],"syn":["membuncahkan","mengacau","mencemaskan"],"pri":9}
+{"id":"ms_campur_aduk","k":"campur aduk","ms":[{"def":"Bercampur dengan tidak teratur.","src":"manual"}],"en":[{"def":"chaotic; to be jumbled or scrambled (often used for messy thoughts or disorganised things)","src":"enwikt"}],"syn":["membuncahkan","mengacau","mencemaskan"],"pri":9,"pos":["adj"]}
 {"id":"ms_campuran","k":"campuran","pos":["noun"],"root":"campur","ms":[{"def":"Hasil dua atau lebih benda yang tercampur.","src":"mswikt"}],"en":[{"def":"mixture; blend","src":"enwikt"}],"pri":50}
 {"id":"ms_campurkan","k":"campurkan","pos":["verb"],"root":"campur","en":[{"def":"to mix (combine multiple substances)","src":"enwikt"}],"pri":6}
 {"id":"ms_campur_tangan","k":"campur tangan","pos":["verb","noun"],"ipa":"/t͡ʃam.pʊr taŋan/","ms":[{"def":"Memasuki atau turut serta dalam menanangi suatu isu atau perkara.","src":"mswikt","pos":"verb"},{"def":"Perbuatan campur tangan.","src":"mswikt","pos":"verb"}],"en":[{"def":"intervention","src":"enwikt","pos":"noun"}],"syn":["intervensi"],"pri":16}
@@ -154,10 +154,10 @@
 {"id":"ms_cangkang","k":"cangkang","pos":["noun"],"en":[{"def":"shell","src":"manual"}],"syn":["cangkerang"],"pri":1}
 {"id":"ms_cangkat","k":"cangkat","pos":["noun","adj"],"en":[{"def":"low hill, rising ground","src":"manual","pos":"noun"},{"def":"shallow","src":"manual","pos":"adj"}],"syn":["cetek","dangkal","tohor"],"pri":1}
 {"id":"ms_cangkerang","k":"cangkerang","pos":["noun"],"ms":[{"def":"Suatu bahagian keras sesetengah haiwan yang melindungi badan haiwan yang lembut.","src":"mswikt"}],"en":[{"def":"shell","note":"hard calcareous or chitinous external covering of many invertebrates","src":"enwikt"}],"pri":28}
-{"id":"ms_cangkir","k":"cangkir","pos":["noun","clf"],"alt":["changker","changkir"],"en":[{"def":"cup (vessel for drinking)","src":"enwikt","pos":"noun"},{"def":"spur (of birds, rooster)","tag":["anatomy"],"src":"enwikt","pos":"noun"},{"def":"classifier used for cups of beverage","src":"enwikt","pos":"clf"}],"syn":["cawan"],"pri":9}
+{"id":"ms_cangkir","k":"cangkir","pos":["noun","clf"],"alt":["changker","changkir"],"ms":[{"def":"Cawan kecil.","src":"manual","pos":"noun"}],"en":[{"def":"cup (vessel for drinking)","src":"enwikt","pos":"noun"},{"def":"spur (of birds, rooster)","tag":["anatomy"],"src":"enwikt","pos":"noun"},{"def":"classifier used for cups of beverage","src":"enwikt","pos":"clf"}],"syn":["cawan"],"pri":9}
 {"id":"ms_cangkuk","k":"cangkuk","pos":["noun"],"forms":["bercangkuk","mencangkuk","mencangkukkan"],"ms":[{"def":"Suatu alat berupakan batang bengkok untuk menyangkut sesuatu.","src":"mswikt"}],"en":[{"def":"hook","src":"enwikt"}],"pri":18}
 {"id":"ms_cangkul","k":"cangkul","pos":["noun"],"forms":["mencangkul"],"ms":[{"def":"Peralatan yang digunakan untuk memecahkan, meratakan atau menggembur tanah.","src":"mswikt"}],"en":[{"def":"hoe (agricultural tool)","src":"enwikt"}],"syn":["pacul"],"pri":28}
-{"id":"ms_canselor","k":"canselor","pos":["noun"],"en":[{"def":"chancellor","src":"enwikt"}],"pri":10}
+{"id":"ms_canselor","k":"canselor","pos":["noun"],"ms":[{"def":"Ketua universiti atau ketua kerajaan di negara tertentu.","src":"manual"}],"en":[{"def":"chancellor","src":"enwikt"}],"pri":10}
 {"id":"ms_cantek","k":"cantek","pos":["adj","intj"],"alt":["cntek"],"ms":[{"def":"Cantik","tag":["Langkat"],"src":"mswikt","pos":"adj"}],"en":[{"def":"pronunciation spelling of cantik","of":"cantik","src":"enwikt","pos":"adj"}],"pri":22}
 {"id":"ms_cantik","k":"cantik","pos":["adj","intj"],"forms":["kecantikan","mencantikkan","tercantik","mempercantik","pencantik","secantik","bercantik-cantik","cantikkan","dicantikkan","dipercantik","percantik"],"alt":["chantek","cntek","cntik"],"ms":[{"def":"Rupa suatu objek yang dilihat menarik atau sedap dilihat apabila dilihat.","src":"mswikt","pos":"adj"},{"def":"Suatu kata seru yang menunjukkan rasa teruja atau setuju.","src":"mswikt","pos":"intj"}],"en":[{"def":"beautiful, good-looking, pretty","src":"enwikt","pos":"adj"},{"def":"nice, awesome","src":"enwikt","pos":"intj"}],"syn":["lawa","molek","indah","gempak","terbaik"],"ex":[{"ms":"Cantiknya perempuan itu!","en":"That girl is so beautiful!","src":"enwikt"},{"ms":"\"Ok, cikgu cakap boleh main bola.\" - \"Cantik!\"","en":"\"Ok, so the teacher says that we can play football\" - \"Awesome!\"","src":"enwikt"}],"pri":62}
 {"id":"ms_cantum","k":"cantum","pos":["verb"],"ipa":"/t͡ʃan.tum/","forms":["mencantumkan","bercantum","mencantum","percantuman","cantuman","tercantum","dicantumkan"],"ms":[{"def":"Sambung menjadi satu.","src":"manual"}],"en":[{"def":"to join; to connect; to attach; to unite; to graft","src":"enwikt"}],"ex":[{"ms":"Sila cantum kepingan-kepingan ini menjadi satu.","en":"Please join these pieces into one.","src":"enwikt"}],"pri":22}
@@ -190,7 +190,7 @@
 {"id":"ms_carian","k":"carian","pos":["noun"],"root":"cari","ms":[{"def":"Perbuatan cari.","src":"mswikt"},{"def":"Benda atau perkara yang dicari.","src":"mswikt"}],"en":[{"def":"search","src":"enwikt"}],"pri":12}
 {"id":"ms_cari_gali","k":"cari gali","pos":["verb"],"ms":[{"def":"Pemerolehan bahan api fosil.","src":"mswikt"}],"pri":6}
 {"id":"ms_carik","k":"carik","pos":["verb","noun"],"ms":[{"def":"Koyak","src":"mswikt","pos":"verb"}],"en":[{"def":"to tear, rip","src":"manual","pos":"verb"},{"def":"torn piece, shred","src":"manual","pos":"noun"}],"syn":["cebis","koyak"],"pri":9}
-{"id":"ms_carikan","k":"carikan","pos":["noun"],"en":[{"def":"torn strip, shred","src":"manual"}],"pri":9}
+{"id":"ms_carikan","k":"carikan","pos":["noun"],"ms":[{"def":"Koyakan kain atau kertas.","src":"manual"}],"en":[{"def":"torn strip, shred","src":"manual"}],"pri":9}
 {"id":"ms_carilamat","k":"carilamat","pos":["noun"],"ipa":"/t͡ʃarilamat/","ms":[{"def":"Kegiatan dan usaha mencari dan menolong dan menyelamatkan nyawa orang yang hilang atau yang dikhuatiri hilang atau berada dalam satu kejadian yang membahayakan nyawa seseorang.","src":"mswikt"}],"pri":6}
 {"id":"ms_cari_pasal","k":"cari pasal","pos":["verb"],"en":[{"def":"asking for trouble; playing with fire","src":"enwikt"}],"pri":6}
 {"id":"ms_cari_suara","k":"cari suara","pos":["noun"],"en":[{"def":"campaign","note":"series of operations undertaken to achieve a set goal","src":"enwikt"}],"pri":8}
@@ -214,14 +214,14 @@
 {"id":"ms_cas_elektrik","k":"cas elektrik","pos":["noun"],"ms":[{"def":"Suatu sifat jirim yang menyebabkan dirinya bergerak apabila terdedah terhadap medan elektromagnet.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"charge","note":"electric charge","src":"enwikt"},{"def":"electric charge","note":"electric energy of a charged body","src":"enwikt"}],"pri":15}
 {"id":"ms_casis","k":"casis","pos":["noun"],"en":[{"def":"chassis","src":"wn"}],"pri":1}
 {"id":"ms_cat","k":"cat","pos":["noun"],"forms":["bercat","pengecat","mengecat","catan","pengecatan","dicat"],"ms":[{"def":"Bahan cecair yang digunakan untuk melindungi dan menambah warna kepada suatu objek atau permukaan dengan melitupnya dengan lapisan pigmen.","src":"mswikt"}],"en":[{"def":"paint (substance)","src":"enwikt"}],"pri":41}
-{"id":"ms_cat_air","k":"cat air","pos":["noun"],"en":[{"def":"watercolour","note":"pigment","src":"enwikt"}],"pri":9}
+{"id":"ms_cat_air","k":"cat air","pos":["noun"],"ms":[{"def":"Cat yang dicampur dengan air.","src":"manual"}],"en":[{"def":"watercolour","note":"pigment","src":"enwikt"}],"pri":9}
 {"id":"ms_Catalonia","k":"Catalonia","pos":["adj"],"en":[{"def":"Catalan","note":"of or pertaining to Catalonia","src":"enwikt"}],"pri":5}
 {"id":"ms_catan","k":"catan","pos":["noun"],"root":"cat","ms":[{"def":"Lukisan.","src":"mswikt"}],"pri":6}
 {"id":"ms_catat","k":"catat","pos":["verb"],"forms":["catatan","mencatat"],"ms":[{"def":"Menulis suatu benda untuk menyimpan maklumat.","src":"mswikt"}],"pri":19}
 {"id":"ms_catatan","k":"catatan","pos":["noun"],"root":"catat","ms":[{"def":"Perbuatan catat.","src":"mswikt"},{"def":"Perkara yang dicatat.","src":"mswikt"}],"en":[{"def":"note","src":"enwikt"},{"def":"remark","src":"enwikt"},{"def":"entry: a formal record that documents a transaction","tag":["accounting"],"src":"enwikt"}],"pri":38}
 {"id":"ms_catatan_harian","k":"catatan harian","pos":["noun"],"en":[{"def":"journal, diary","src":"wn","tag":["Indonesian"]}],"syn":["buku harian","jurnal"],"pri":1}
 {"id":"ms_catatan_kaki","k":"catatan kaki","pos":["noun"],"en":[{"def":"footnote","src":"manual"}],"pri":1}
-{"id":"ms_catatan_tambahan","k":"catatan tambahan","pos":["noun"],"en":[{"def":"postscript","note":"addendum to a letter","src":"enwikt"},{"def":"postscriptum","note":"something written afterward","src":"enwikt"}],"pri":9}
+{"id":"ms_catatan_tambahan","k":"catatan tambahan","pos":["noun"],"ms":[{"def":"Tulisan yang ditambah di akhir surat.","src":"manual"}],"en":[{"def":"postscript","note":"addendum to a letter","src":"enwikt"},{"def":"postscriptum","note":"something written afterward","src":"enwikt"}],"pri":9}
 {"id":"ms_cat_minyak","k":"cat minyak","pos":["noun"],"en":[{"def":"oil paint","src":"wn"}],"pri":1}
 {"id":"ms_catu","k":"catu","pos":["noun","verb"],"ms":[{"def":"Bahagian yang sudah ditentukan bilangannya","src":"mswikt","pos":"noun"},{"def":"Membuat bahagian mengikut bilangan yang sudah ditentukan","src":"mswikt","pos":"verb"}],"pri":6}
 {"id":"ms_catuan","k":"catuan","pos":["noun"],"en":[{"def":"ration","src":"wn"}],"syn":["rangsum"],"pri":1}
@@ -353,7 +353,7 @@
 {"id":"ms_cemerkap","k":"cemerkap","pos":["adj"],"en":[{"def":"careless, clumsy","src":"manual"}],"pri":1}
 {"id":"ms_cemerlang","k":"cemerlang","pos":["adj"],"ipa":"/t͡ʃəmərlaŋ/","forms":["kecemerlangan","mencemerlangkan"],"ms":[{"def":"Keadaan prestasi yang amat baik.","src":"mswikt"},{"def":"Keadaan orang dengan ilmu yang luas; pandai.","src":"mswikt"}],"en":[{"def":"smart; excellent","src":"enwikt"}],"syn":["hebat","pandai"],"ex":[{"ms":"Pelajar cemerlang","en":"Excellent student","src":"enwikt"}],"pri":41}
 {"id":"ms_cemeti","k":"cemeti","pos":["noun","verb"],"forms":["dicemeti","mencemeti"],"ms":[{"def":"Cambuk.","src":"manual","pos":"noun"}],"en":[{"def":"whip (a rope or rod used to create a sharp \"crack\" sound for directing or herding animals)","src":"enwikt","pos":"noun"},{"def":"to whip (to hit with a whip or any flexible object)","src":"enwikt","pos":"verb"}],"syn":["cambuk"],"pri":16}
-{"id":"ms_cemilan","k":"cemilan","pos":["noun"],"en":[{"def":"snack","note":"a light meal","src":"enwikt"}],"pri":8}
+{"id":"ms_cemilan","k":"cemilan","pos":["noun"],"ms":[{"def":"Makanan ringan.","src":"manual"}],"en":[{"def":"snack","note":"a light meal","src":"enwikt"}],"pri":8}
 {"id":"ms_cemomot","k":"cemomot","pos":["adj"],"en":[{"def":"dirty, unclean, soiled","src":"wn"}],"pri":1}
 {"id":"ms_cempaka","k":"cempaka","pos":["noun"],"ipa":"[t͡ʃəm.pa.kə]","comp":["cempaka biru","cempaka hutan"],"ms":[{"def":"Suatu pokok berbunga jingga atau putih, Magnolia champaca.","src":"mswikt"}],"en":[{"def":"champac (Magnolia champaca)","src":"enwikt"},{"def":"yellow-colored gem","src":"enwikt"}],"pri":20}
 {"id":"ms_cempana","k":"cempana","pos":["noun"],"ipa":"/t͡ʃəmˈpana/ [t͡ʃəmˈpa.na]","en":[{"def":"alternative form of jempana","of":"jempana","src":"enwikt"}],"pri":2}
@@ -373,7 +373,7 @@
 {"id":"ms_cendekia","k":"cendekia","pos":["adj"],"forms":["cendekiawan"],"en":[{"def":"learned, clever","src":"manual"}],"pri":3}
 {"id":"ms_cendekiawan","k":"cendekiawan","pos":["noun"],"root":"cendekia","forms":["kecendekiawanan"],"ms":[{"def":"Orang dengan keilmuan tinggi secara am.","src":"mswikt"}],"en":[{"def":"scholar","src":"enwikt"},{"def":"intellectuals","tag":["loosely"],"src":"enwikt"}],"syn":["intelektual","inteligensia"],"pri":22}
 {"id":"ms_cendekiawati","k":"cendekiawati","pos":["noun"],"en":[{"def":"thinker","note":"intellectual","src":"enwikt"}],"pri":8}
-{"id":"ms_cendera","k":"cendera","pos":["noun"],"en":[{"def":"moon","tag":["poetic"],"src":"enwikt"}],"syn":["bulan","purnama"],"ant":["matahari","suria"],"pri":9}
+{"id":"ms_cendera","k":"cendera","pos":["noun"],"ms":[{"def":"Bulan.","src":"manual"}],"en":[{"def":"moon","tag":["poetic"],"src":"enwikt"}],"syn":["bulan","purnama"],"ant":["matahari","suria"],"pri":9}
 {"id":"ms_cenderahati","k":"cenderahati","pos":["noun"],"en":[{"def":"souvenir, gift","src":"manual"}],"pri":1}
 {"id":"ms_cenderamata","k":"cenderamata","pos":["noun"],"ms":[{"def":"Barang kenang-kenangan.","src":"manual"}],"en":[{"def":"souvenir (an item of sentimental value to remember an event or location)","src":"enwikt"},{"def":"sweetheart; lover","src":"enwikt"}],"syn":["kenang-kenangan","tanda mata"],"pri":14}
 {"id":"ms_Cenderawasih","k":"Cenderawasih","pos":["name"],"en":[{"def":"Apus","note":"constellation","src":"enwikt"}],"pri":5}
@@ -445,14 +445,14 @@
 {"id":"ms_Ceres","k":"Ceres","pos":["name"],"en":[{"def":"Ceres","note":"asteroid","src":"enwikt"}],"pri":5}
 {"id":"ms_cerewet","k":"cerewet","pos":["adj"],"ms":[{"def":"Banyak kerenah dan sukar dipuaskan.","src":"manual"}],"en":[{"def":"fussy, fastidious, nagging","src":"manual"}],"pri":14}
 {"id":"ms_cergas","k":"cergas","pos":["adj"],"forms":["kecergasan"],"ms":[{"def":"Aktif dan bertenaga.","src":"manual"}],"en":[{"def":"active, energetic, lively","src":"manual"}],"pri":21}
-{"id":"ms_ceri","k":"ceri","pos":["noun"],"en":[{"def":"cherry","note":"fruit","src":"enwikt"}],"pri":9}
+{"id":"ms_ceri","k":"ceri","pos":["noun"],"ms":[{"def":"Buah merah kecil berbiji satu.","src":"manual"}],"en":[{"def":"cherry","note":"fruit","src":"enwikt"}],"pri":9}
 {"id":"ms_ceria","k":"ceria","pos":["adj"],"forms":["keceriaan","menceriakan"],"ms":[{"def":"Dalam keadaan gembira dan seronok (keadaan emosi).","src":"mswikt"},{"def":"Dalam keadaan bersih (kawasan).","src":"mswikt"},{"def":"Keadaan yang menarik atau membawa perasaan gembira.","src":"mswikt"}],"en":[{"def":"vibrant","note":"(of a colour) bright","src":"enwikt"}],"syn":["ria","sukacita","girang","gemirang","meriah"],"pri":28}
 {"id":"ms_cerita","k":"cerita","pos":["noun","verb"],"forms":["menceritakan","bercerita","penceritaan","pencerita","diceritakan"],"comp":["cerita rakyat","cerita ranting","cerita rekaan","cerita pokok","jalan cerita"],"ms":[{"def":"Suatu huraian tentang suatu kejadian, sama ada kejadian benar atau direka (cereka).","src":"mswikt","pos":"noun"},{"def":"Menyampaikan suatu cerita.","src":"mswikt","pos":"verb"}],"en":[{"def":"story","src":"enwikt","pos":"noun"},{"def":"any televised or screened show (movies, television etc)","tag":["Malaysia","informal"],"src":"enwikt","pos":"noun"}],"syn":["kisah","royat","riwayat"],"pri":57}
 {"id":"ms_cerita_ibarat","k":"cerita ibarat","pos":["noun"],"en":[{"def":"allegory, parable, fable","src":"wn"}],"syn":["ibarat"],"pri":1}
-{"id":"ms_cerita_pendek","k":"cerita pendek","pos":["noun"],"ipa":"[t͡ʃə.ri.tə pen.deʔ]","alt":["cerpen"],"en":[{"def":"a short story (work of fiction)","src":"enwikt"}],"syn":["cerpen"],"pri":8}
-{"id":"ms_cerita_rakyat","k":"cerita rakyat","pos":["noun"],"en":[{"def":"folktale; folk story","src":"enwikt"}],"syn":["dongeng","budaya rakyat"],"pri":8}
+{"id":"ms_cerita_pendek","k":"cerita pendek","pos":["noun"],"ipa":"[t͡ʃə.ri.tə pen.deʔ]","alt":["cerpen"],"ms":[{"def":"Cereka yang ringkas.","src":"manual"}],"en":[{"def":"a short story (work of fiction)","src":"enwikt"}],"syn":["cerpen"],"pri":8}
+{"id":"ms_cerita_rakyat","k":"cerita rakyat","pos":["noun"],"ms":[{"def":"Cerita turun-temurun dalam masyarakat.","src":"manual"}],"en":[{"def":"folktale; folk story","src":"enwikt"}],"syn":["dongeng","budaya rakyat"],"pri":8}
 {"id":"ms_cerita_ranting","k":"cerita ranting","pos":["noun"],"en":[{"def":"spin-off","note":"fictional work","src":"enwikt"}],"pri":8}
-{"id":"ms_cerita_rekaan","k":"cerita rekaan","pos":["noun"],"en":[{"def":"fiction","note":"literary type","src":"enwikt"}],"pri":8}
+{"id":"ms_cerita_rekaan","k":"cerita rekaan","pos":["noun"],"ms":[{"def":"Cerita yang tidak benar-benar berlaku.","src":"manual"}],"en":[{"def":"fiction","note":"literary type","src":"enwikt"}],"pri":8}
 {"id":"ms_cerita_seram","k":"cerita seram","en":[{"def":"horror story; ghost story","src":"enwikt"}],"pri":6}
 {"id":"ms_cerita_tamsilan","k":"cerita tamsilan","pos":["noun"],"en":[{"def":"allegory, parable, fable","src":"wn"}],"pri":1}
 {"id":"ms_ceritera","k":"ceritera","pos":["noun"],"alt":["chĕritĕra"],"en":[{"def":"story","src":"enwikt"}],"pri":6}
@@ -472,13 +472,13 @@
 {"id":"ms_cerna","k":"cerna","pos":["adj"],"forms":["pencernaan","mencerna","mencernakan"],"ms":[{"def":"Sudah hancur dan dapat diserap (tentang makanan).","src":"manual"}],"en":[{"def":"digested","src":"enwikt"}],"pri":15}
 {"id":"ms_ceroboh","k":"ceroboh","pos":["verb","adj"],"forms":["pencerobohan","menceroboh","penceroboh","mencerobohi","kecerobohan"],"ms":[{"def":"Memasuki suatu tempat tanpa kebenaran.","src":"mswikt","pos":"verb"},{"def":"Keadaan akhlak yang tidak elok atau baik.","src":"mswikt","pos":"adj"}],"en":[{"def":"clumsy","src":"enwikt","pos":"adj"},{"def":"careless","src":"enwikt","pos":"adj"},{"def":"impolite; rude","src":"enwikt","pos":"adj"}],"syn":["cuai"],"pri":25}
 {"id":"ms_cerobong","k":"cerobong","pos":["noun"],"ms":[{"def":"Suatu paip di beberapa struktur dan bangunan yang digunakan sebagai tempat keluar asap.","src":"mswikt"}],"en":[{"def":"chimney","src":"wn"},{"def":"stack, smokestack","src":"wn"}],"syn":["serombong","terobong"],"pri":13}
-{"id":"ms_cerpelai","k":"cerpelai","pos":["noun"],"en":[{"def":"mongoose","note":"small carnivore of the family Herpestidae","src":"enwikt"}],"pri":9}
+{"id":"ms_cerpelai","k":"cerpelai","pos":["noun"],"ms":[{"def":"Haiwan kecil yang memburu ular.","src":"manual"}],"en":[{"def":"mongoose","note":"small carnivore of the family Herpestidae","src":"enwikt"}],"pri":9}
 {"id":"ms_cerpen","k":"cerpen","pos":["noun"],"ipa":"/tʃərpen/","ms":[{"def":"Cerita rekaan pendek yang dibuat dalam bentuk prosa.","src":"mswikt"}],"en":[{"def":"syllabic abbreviation of cerita pendek (short story)","src":"enwikt","of":"cerita pendek"}],"syn":["cerita pendek"],"pri":28}
 {"id":"ms_cerucuk","k":"cerucuk","pos":["noun"],"en":[{"def":"pile, stake","src":"manual"}],"syn":["timbunan"],"pri":1}
 {"id":"ms_ceruk","k":"ceruk","pos":["noun"],"en":[{"def":"nook, corner, recess","src":"manual"}],"syn":["relung"],"pri":3}
 {"id":"ms_cerun","k":"cerun","pos":["adj"],"forms":["kecerunan"],"ms":[{"def":"Sifat permukaan yang menurun secara mendadak.","src":"mswikt"}],"en":[{"def":"slope","note":"area of ground that tends evenly upward or downward","src":"enwikt"},{"def":"steep","note":"near-vertical","src":"enwikt"}],"pri":31}
 {"id":"ms_cerut","k":"cerut","pos":["noun","verb"],"forms":["cerutan","mencerut"],"ms":[{"def":"Gulungan daun tembakau yang dihisap.","src":"manual","pos":"noun"},{"def":"Ikat ketat.","src":"manual","pos":"verb"}],"en":[{"def":"alternative form of cerutu","of":"cerutu","src":"enwikt","pos":"noun"},{"def":"to squirt","src":"enwikt","pos":"verb"},{"def":"to tighten or coil around, to strangle","src":"enwikt","pos":"verb"}],"syn":["pancut","jerut","cekik"],"pri":10}
-{"id":"ms_cerutan","k":"cerutan","pos":["noun"],"root":"cerut","en":[{"def":"bottleneck","note":"neck of a bottle","src":"enwikt"}],"pri":9}
+{"id":"ms_cerutan","k":"cerutan","pos":["noun"],"root":"cerut","ms":[{"def":"Bahagian yang sempit.","src":"manual"}],"en":[{"def":"bottleneck","note":"neck of a bottle","src":"enwikt"}],"pri":9}
 {"id":"ms_cerutu","k":"cerutu","pos":["noun"],"alt":["cerut"],"en":[{"def":"cigar","src":"enwikt"}],"syn":["cerut"],"pri":8}
 {"id":"ms_cervil","k":"cervil","pos":["noun"],"en":[{"def":"chervil","note":"herb","src":"enwikt"}],"pri":8}
 {"id":"ms_cetak","k":"cetak","pos":["noun"],"forms":["cetakan","mencetak","pencetak","pencetakan","bercetak"],"ms":[{"def":"Sebarang cap tulisan atau gambar pada kertas, kain atau helaian.","src":"mswikt"},{"def":"Mengecap tulisan atau gambar pada kertas atau sebarang helaian sebagai salinan.","tag":["tak transitif"],"src":"mswikt"},{"def":"Mencipta suatu peristiwa.","tag":["kiasan","tak transitif"],"src":"mswikt"}],"en":[{"def":"to print","src":"enwikt"}],"pri":30}
@@ -492,7 +492,7 @@
 {"id":"ms_cetekkan","k":"cetekkan","pos":["verb"],"ipa":"[t͡ʃe.teʔ.kan]","root":"cetek","en":[{"def":"infinitive of mencetekkan","of":"mencetekkan","src":"enwikt"}],"pri":2}
 {"id":"ms_cetera","k":"cetera","pos":["noun"],"en":[{"def":"story, tale","src":"manual"}],"syn":["cerita"],"pri":1}
 {"id":"ms_ceteri","k":"ceteri","pos":["noun"],"en":[{"def":"tent","note":"portable lodge","src":"enwikt"}],"pri":8}
-{"id":"ms_ceti","k":"ceti","pos":["noun"],"en":[{"def":"usurer","note":"one who loans money, particularly at exorbitant interest rates","src":"enwikt"}],"pri":9}
+{"id":"ms_ceti","k":"ceti","pos":["noun"],"ms":[{"def":"Orang yang meminjamkan wang dengan bunga.","src":"manual"}],"en":[{"def":"usurer","note":"one who loans money, particularly at exorbitant interest rates","src":"enwikt"}],"pri":9}
 {"id":"ms_ceti_haram","k":"ceti haram","pos":["noun"],"en":[{"def":"moneylender, shylock, usurer","src":"wn"}],"syn":["lintah darat"],"pri":1}
 {"id":"ms_cetus","k":"cetus","pos":["noun","verb"],"forms":["mencetuskan","cetusan","pencetus"],"ms":[{"def":"Bunyi besi yang digesek ke batu untuk mengeluarkan api.","src":"mswikt","pos":"noun"},{"def":"Menyebabkan sesuatu meletus.","src":"mswikt","pos":"verb"},{"def":"Menyebabkan sesuatu berlaku.","src":"mswikt","pos":"verb"}],"en":[{"def":"to strike (a spark)","src":"manual","pos":"verb"},{"def":"to spark off, trigger","src":"manual","pos":"verb"}],"pri":16}
 {"id":"ms_cetusan","k":"cetusan","pos":["noun"],"root":"cetus","ms":[{"def":"Perbuatan cetus","src":"mswikt"},{"def":"Benda atau perkara yang dicetus.","src":"mswikt"}],"en":[{"def":"spark","src":"manual"},{"def":"outburst","src":"manual"},{"def":"expression (of ideas)","src":"manual"}],"pri":8}
@@ -511,7 +511,7 @@
 {"id":"ms_chadar","k":"chadar","pos":["noun"],"ms":[{"def":"Ejaan usang bagi cadar","tag":["ejaan sekolah"],"of":"cadar","src":"mswikt"}],"pri":2}
 {"id":"ms_chalet","k":"chalet","pos":["noun"],"ipa":"/ʃale/","en":[{"def":"chalet (wooden house)","src":"enwikt"}],"pri":8}
 {"id":"ms_cham","k":"cham","pos":["noun"],"en":[{"def":"a drink that is a mixture of tea and coffee","src":"enwikt"}],"pri":6}
-{"id":"ms_champagne","k":"champagne","pos":["noun"],"ipa":"/ʃempen/","en":[{"def":"champagne (sparkling wine made in Champagne)","src":"enwikt"}],"pri":9}
+{"id":"ms_champagne","k":"champagne","pos":["noun"],"ipa":"/ʃempen/","ms":[{"def":"Wain berbuih dari Perancis.","src":"manual"}],"en":[{"def":"champagne (sparkling wine made in Champagne)","src":"enwikt"}],"pri":9}
 {"id":"ms_Changi","k":"Changi","pos":["name"],"en":[{"def":"Changi","note":"planning area","src":"enwikt"}],"pri":5}
 {"id":"ms_Changlun","k":"Changlun","pos":["name"],"en":[{"def":"Changlun, a town in Kubang Pasu, Kedah, Malaysia","src":"enwikt"}],"pri":5}
 {"id":"ms_channel","k":"channel","pos":["noun"],"ms":[{"def":"Saluran (televisyen, video, dll.)","src":"mswikt"}],"pri":6}
@@ -546,7 +546,7 @@
 {"id":"ms_ciap-ciap","k":"ciap-ciap","pos":["noun"],"root":"ciap","en":[{"def":"tweet","note":"sound","src":"enwikt"}],"pri":8}
 {"id":"ms_cicah","k":"cicah","pos":["verb"],"en":[{"def":"to dip","note":"to lower into a liquid","src":"enwikt"}],"pri":8}
 {"id":"ms_cicahan","k":"cicahan","pos":["noun"],"en":[{"def":"sauce","note":"liquid condiment","src":"enwikt"}],"pri":8}
-{"id":"ms_Cicak","k":"Cicak","pos":["name"],"en":[{"def":"Lacerta","note":"a constellation","src":"enwikt"}],"pri":9}
+{"id":"ms_Cicak","k":"Cicak","pos":["name"],"ms":[{"def":"Buruj Lacerta.","src":"manual"}],"en":[{"def":"Lacerta","note":"a constellation","src":"enwikt"}],"pri":9}
 {"id":"ms_cicak","k":"cicak","pos":["noun"],"ipa":"/t͡ʃi.t͡ʃaʔ/","alt":["chichak"],"ms":[{"def":"Suatu reptilia kecil berkaki empat di bawah keluarga Gekkonidae; lazimnya merujuk kepada cicak rumah lazim, Hemidactylus sp.","src":"mswikt"}],"en":[{"def":"lizard","src":"enwikt"},{"def":"common house gecko (Hemidactylus frenatus)","src":"enwikt"},{"def":"any legged reptile larger than a gecko and smaller than a monitor lizard","src":"enwikt"}],"pri":21}
 {"id":"ms_cicak_kepala_segi_besar","k":"cicak kepala segi besar","pos":["noun"],"ms":[{"def":"Sejenis reptilia berkaki empat di bawah keluarga Agamidae; nama saintifiknya Gonocephalus grandis","src":"mswikt"}],"pri":6}
 {"id":"ms_cicik","k":"cicik","pos":["adj"],"en":[{"def":"alternative form of jijik","of":"jijik","src":"enwikt"}],"pri":2}
@@ -556,10 +556,10 @@
 {"id":"ms_cicit","k":"cicit","pos":["noun"],"ipa":"/t͡ʃit͡ʃet/","forms":["cicit-cicit","mencicit"],"comp":["cicit lelaki","cicit perempuan"],"ms":[{"def":"Anak kepada cucu seseorang.","src":"mswikt"}],"en":[{"def":"great-grandchild (child of someone's grandchild)","src":"enwikt"}],"syn":["kicauan","ciap","kicau"],"pri":29}
 {"id":"ms_cicit-cicit","k":"cicit-cicit","pos":["noun","adj"],"ipa":"/tʃitʃit̚ tʃit̚/","root":"cicit","ms":[{"def":"Beberapa orang cicit.","src":"manual","pos":"noun"}],"en":[{"def":"Plural of cicit; great-grandchildren","src":"enwikt","pos":"noun"},{"def":"describing squeaking or chirping sounds, as of small birds or mice (onomatopoeic)","src":"enwikt","pos":"adj"}],"ex":[{"ms":"Dia dikelilingi oleh anak, cucu dan cicit-cicitnya.","en":"He was surrounded by his children, grandchildren and great-grandchildren.","src":"enwikt"},{"ms":"Kedengaran bunyi cicit-cicit tikus di dapur.","en":"The squeaking sound of mice could be heard in the kitchen.","src":"enwikt"}],"pri":18}
 {"id":"ms_cicit_laki-laki","k":"cicit laki-laki","pos":["noun"],"en":[{"def":"great-grandson","src":"enwikt"}],"syn":["cicit lelaki"],"pri":6}
-{"id":"ms_cicit_lelaki","k":"cicit lelaki","pos":["noun"],"en":[{"def":"great-grandson","src":"enwikt"}],"syn":["cicit laki-laki"],"pri":8}
+{"id":"ms_cicit_lelaki","k":"cicit lelaki","pos":["noun"],"ms":[{"def":"Anak lelaki kepada cucu.","src":"manual"}],"en":[{"def":"great-grandson","src":"enwikt"}],"syn":["cicit laki-laki"],"pri":8}
 {"id":"ms_cicit_perempuan","k":"cicit perempuan","pos":["noun"],"en":[{"def":"great-granddaughter","src":"enwikt"}],"pri":8}
 {"id":"ms_cicor","k":"cicor","pos":["verb"],"ms":[{"def":"Tercicir","src":"mswikt"}],"ex":[{"ms":"Aok rase daba aok tecicor le","src":"mswikt","s":0}],"pri":6}
-{"id":"ms_ciduk","k":"ciduk","pos":["noun"],"forms":["terciduk"],"en":[{"def":"diamonds","note":"one of the four suits of playing cards, marked with the symbol ♦","src":"enwikt"}],"pri":8}
+{"id":"ms_ciduk","k":"ciduk","pos":["noun"],"forms":["terciduk"],"ms":[{"def":"Daiman dalam daun terup.","src":"manual"}],"en":[{"def":"diamonds","note":"one of the four suits of playing cards, marked with the symbol ♦","src":"enwikt"}],"pri":8}
 {"id":"ms_cigak","k":"cigak","pos":["noun"],"en":[{"def":"monkey","src":"wn"}],"pri":1}
 {"id":"ms_cik","k":"cik","pos":["noun"],"ms":[{"def":"Imbuhan yang biasanya di letak setelah panggilan","tag":["Riau"],"src":"mswikt"}],"en":[{"def":"alternative form of pak cik","of":"bapa cik","src":"enwikt"},{"def":"missus","src":"enwikt"},{"def":"a form of address to an unfamiliar man or woman","src":"enwikt"},{"def":"a form of address to a woman who has not married","src":"enwikt"}],"pri":45}
 {"id":"ms_cikadung","k":"cikadung","pos":["noun"],"en":[{"def":"a girl wearing a veil","tag":["slang"],"src":"enwikt"}],"pri":6}
@@ -643,7 +643,7 @@
 {"id":"ms_cogan_kata","k":"cogan kata","pos":["noun"],"comp":["bercogan kata","bercogan katakan"],"ms":[{"def":"Kata-kata pendek yang menjadi pegangan atau seruan.","src":"manual"}],"en":[{"def":"slogan","src":"enwikt"}],"syn":["cogan","kata-kata keramat","kata-kata semboyan","moto","slogan"],"pri":10}
 {"id":"ms_cognac","k":"cognac","pos":["noun"],"en":[{"def":"cognac","note":"type of brandy","src":"enwikt"}],"pri":8}
 {"id":"ms_Coimbra","k":"Coimbra","pos":["name"],"en":[{"def":"Coimbra","note":"city and municipality in Coimbra, Portugal","src":"enwikt"}],"pri":5}
-{"id":"ms_cok","k":"cok","pos":["noun"],"en":[{"def":"penis","note":"male organ for copulation and urination","src":"enwikt"}],"pri":8}
+{"id":"ms_cok","k":"cok","pos":["noun"],"ms":[{"def":"Kata kasar bagi zakar.","src":"manual"}],"en":[{"def":"penis","note":"male organ for copulation and urination","src":"enwikt"}],"pri":8}
 {"id":"ms_cokak","k":"cokak","pos":["noun"],"ms":[{"def":"Tengkar","tag":["Riau"],"src":"mswikt"}],"pri":2}
 {"id":"ms_cokelat","k":"cokelat","pos":["noun"],"en":[{"def":"alternative form of coklat (chocolate)","of":"coklat","src":"enwikt"}],"pri":2}
 {"id":"ms_coker","k":"coker","pos":["noun"],"en":[{"def":"choker","note":"jewelry or accessory","src":"enwikt"}],"pri":8}
@@ -651,7 +651,7 @@
 {"id":"ms_coklat_gelap","k":"coklat gelap","pos":["noun"],"en":[{"def":"dark chocolate","note":"type of chocolate","src":"enwikt"}],"pri":8}
 {"id":"ms_coklat_panas","k":"coklat panas","pos":["noun"],"en":[{"def":"hot chocolate","note":"beverage","src":"enwikt"}],"pri":8}
 {"id":"ms_coklat_susu","k":"coklat susu","pos":["noun"],"en":[{"def":"milk chocolate","note":"chocolate that includes milk powder as one of its ingredients","src":"enwikt"}],"pri":8}
-{"id":"ms_cokmar","k":"cokmar","pos":["noun"],"en":[{"def":"mace","src":"enwikt"},{"def":"a heavy fighting club","src":"enwikt"},{"def":"a ceremonial form of this weapon","src":"enwikt"}],"syn":["gada"],"pri":10}
+{"id":"ms_cokmar","k":"cokmar","pos":["noun"],"ms":[{"def":"Kayu pemukul besar yang menjadi senjata atau lambang kebesaran.","src":"manual"}],"en":[{"def":"mace","src":"enwikt"},{"def":"a heavy fighting club","src":"enwikt"},{"def":"a ceremonial form of this weapon","src":"enwikt"}],"syn":["gada"],"pri":10}
 {"id":"ms_cola","k":"cola","pos":["noun"],"en":[{"def":"cola","src":"manual"}],"syn":["kola"],"pri":1}
 {"id":"ms_colek","k":"colek","pos":["verb","noun"],"ms":[{"def":"Ambil atau sentuh sedikit dengan jari.","src":"manual","pos":"verb"},{"def":"Cicah.","src":"manual","pos":"verb"}],"en":[{"def":"to pry out","src":"enwikt","pos":"verb"},{"def":"to scrape something off a surface","tag":["obsolete"],"src":"enwikt","pos":"verb"},{"def":"to scrape especially with a finger, rod etc","src":"enwikt","pos":"verb"},{"def":"to dip something lightly in a sauce, gravy, etc.","src":"enwikt","pos":"verb"},{"def":"sauce (esp. of rojak)","src":"enwikt","pos":"noun"},{"def":"match, device used to ignite a flame","tag":["obsolete"],"src":"enwikt","pos":"noun"}],"syn":["jolok","cungkil","kikis","kuis","gores","cicah","mancis","korek"],"ex":[{"ms":"Colek sedikit pelekat ini dengan span.","en":"Dip this paste lightly witg sponge.","src":"enwikt"}],"pri":20}
 {"id":"ms_coli","k":"coli","pos":["noun"],"comp":["coli ala korset","coli jeluk","coli sari"],"alt":["culi"],"ms":[{"def":"Sejenis pakaian dalam wanita yang dipakai untuk menahan payudara.","src":"mswikt"}],"en":[{"def":"bra; brassiere","src":"enwikt"}],"syn":["anak baju","baju dalam","bra","beha","kutang"],"pri":14}
@@ -677,8 +677,8 @@
 {"id":"ms_conek","k":"conek","pos":["noun"],"en":[{"def":"penis","note":"male organ for copulation and urination","src":"enwikt"}],"pri":8}
 {"id":"ms_conet","k":"conet","pos":["adj"],"ms":[{"def":"Sangat kecil","tag":["Kepulauan Riau"],"src":"mswikt"},{"def":"Mencuat sedikit","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Kecik conet biji durian ni.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_confuse","k":"confuse","pos":["adj"],"ms":[{"def":"Bingung, pening","src":"mswikt"}],"pri":6}
-{"id":"ms_congak","k":"congak","pos":["noun"],"en":[{"def":"mental calculation","src":"enwikt"}],"pri":8}
-{"id":"ms_congek","k":"congek","pos":["adj"],"en":[{"def":"deaf","src":"enwikt"}],"syn":["pekak","tuli"],"pri":8}
+{"id":"ms_congak","k":"congak","pos":["noun"],"ms":[{"def":"Kiraan dalam kepala.","src":"manual"}],"en":[{"def":"mental calculation","src":"enwikt"}],"pri":8}
+{"id":"ms_congek","k":"congek","pos":["adj"],"ms":[{"def":"Pekak.","src":"manual"}],"en":[{"def":"deaf","src":"enwikt"}],"syn":["pekak","tuli"],"pri":8}
 {"id":"ms_conggok","k":"conggok","pos":["verb","noun"],"en":[{"def":"to sit or stand upright","src":"manual","pos":"verb"},{"def":"heap","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_congkak","k":"congkak","pos":["noun","adj"],"ms":[{"def":"Sejenis permainan dalaman yang menggunakan kayu bujur berlubang atau lubang di tanah dan buah-buahnya daripada biji saga, guli dan lain-lain.","src":"mswikt","pos":"noun"},{"def":"Sombong, bongkak, pongah.","src":"mswikt","pos":"noun"},{"def":"Sejenis binatang seperti kerang atau lokan.","src":"mswikt","pos":"noun"}],"en":[{"def":"congkak, a mancala board game","src":"manual","pos":"noun"},{"def":"cowrie","src":"manual","pos":"noun"},{"def":"arrogant, conceited","src":"manual","pos":"adj"}],"syn":["angkuh"],"pri":13}
 {"id":"ms_congkak_baiduri","k":"congkak baiduri","en":[{"def":"cowrie shell","src":"enwikt"}],"pri":6}
@@ -710,7 +710,7 @@
 {"id":"ms_cota","k":"cota","pos":["noun"],"en":[{"def":"baton","note":"club of the police","src":"enwikt"}],"pri":8}
 {"id":"ms_Cotabato","k":"Cotabato","pos":["name"],"en":[{"def":"Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
 {"id":"ms_Cotabato_Selatan","k":"Cotabato Selatan","pos":["name"],"en":[{"def":"South Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
-{"id":"ms_cotok","k":"cotok","pos":["noun"],"en":[{"def":"beak","note":"structure projecting from a bird's face","src":"enwikt"}],"syn":["paruh"],"pri":9}
+{"id":"ms_cotok","k":"cotok","pos":["noun"],"ms":[{"def":"Paruh.","src":"manual"}],"en":[{"def":"beak","note":"structure projecting from a bird's face","src":"enwikt"}],"syn":["paruh"],"pri":9}
 {"id":"ms_coulomb","k":"coulomb","pos":["noun"],"en":[{"def":"coulomb","note":"unit of electrical charge","src":"enwikt"}],"pri":8}
 {"id":"ms_count","k":"count","pos":["noun"],"en":[{"def":"count","note":"ruler of a county (male)","src":"enwikt"}],"pri":8}
 {"id":"ms_cover","k":"cover","pos":["verb"],"ms":[{"def":"Melindungi","src":"mswikt"},{"def":"Mencukupi, memadai","src":"mswikt"},{"def":"Timbal balik","src":"mswikt"}],"pri":6}
@@ -728,7 +728,7 @@
 {"id":"ms_cubaan","k":"cubaan","pos":["noun"],"ipa":"/t͡ʃubäˈän/","root":"cuba","ms":[{"def":"Perbuatan cuba.","src":"mswikt"},{"def":"Suatu perkara buruk yang menimpa seseorang yang bersifat menguji orang itu; dugaan.","src":"mswikt"}],"en":[{"def":"an attempt to do a certain task","src":"enwikt"}],"pri":25}
 {"id":"ms_cuba_jaya","k":"cuba jaya","pos":["noun"],"ms":[{"def":"Kaedah penyelesaian masalah melibatkan penyelesaian dengan apa jua kaedah yang dapat difikirkan hingga masalah berjaya diselesaikan.","src":"mswikt"}],"pri":6}
 {"id":"ms_cuban","k":"cuban","pos":["noun"],"en":[{"def":"shuttle","src":"wn"}],"pri":1}
-{"id":"ms_cubit","k":"cubit","pos":["verb"],"forms":["mencubit","cubitan"],"en":[{"def":"to pinch (to squeeze a small amount of skin)","src":"enwikt"}],"pri":9}
+{"id":"ms_cubit","k":"cubit","pos":["verb"],"forms":["mencubit","cubitan"],"ms":[{"def":"Sepit kulit dengan jari.","src":"manual"}],"en":[{"def":"to pinch (to squeeze a small amount of skin)","src":"enwikt"}],"pri":9}
 {"id":"ms_cubitan","k":"cubitan","pos":["noun"],"root":"cubit","en":[{"def":"pinch","src":"manual"}],"syn":["cubit","jepitan"],"pri":1}
 {"id":"ms_cubo","k":"cubo","pos":["verb"],"ms":[{"def":"Cuba","tag":["Riau"],"src":"mswikt"}],"pri":5}
 {"id":"ms_cuci","k":"cuci","pos":["verb"],"forms":["mencuci","pencuci","cucian","pencucian","dicuci","tercuci"],"comp":["cuci tangan","cuci darah","cuci kereta","cuci mata","cuci otak","cuci pinggan","mencuci gambar"],"ms":[{"def":"Basuh sesuatu objek sehingga bersih.","src":"mswikt"}],"en":[{"def":"to develop (film)","src":"enwikt"},{"def":"to clean, to wash","src":"enwikt"}],"pri":33}
@@ -793,7 +793,7 @@
 {"id":"ms_cupu","k":"cupu","pos":["noun"],"ms":[{"def":"Lemah, tak berguna. Contoh: Cupu lah kau ni","src":"mswikt"}],"pri":12}
 {"id":"ms_Curaçao","k":"Curaçao","pos":["name"],"en":[{"def":"Curaçao","note":"Dutch island in the Caribbean","src":"enwikt"}],"pri":5}
 {"id":"ms_curah","k":"curah","pos":["verb"],"forms":["mencurahkan","curahan","mencurah","mencurah-curah","dicurahkan","tercurah","mencurahi"],"comp":["mencurah air ke daun keladi"],"ms":[{"def":"Tuang keluar dengan banyak.","src":"manual"}],"en":[{"def":"to pour; to spill; to empty out (to cause liquid or loose substance to flow in a steady stream)","src":"enwikt"},{"def":"to pour out; to devote; to lavish (of feelings, attention, wealth, or secrets)","tag":["figuratively"],"src":"enwikt"}],"syn":["tuang","simbah"],"ex":[{"ms":"Tolong curah air ini ke dalam baldi.","en":"Please pour this water into the bucket.","src":"enwikt"},{"ms":"Ibu bapa curah kasih sayang kepada anak mereka.","en":"Parents pour out love onto their children.","src":"enwikt"}],"pri":23}
-{"id":"ms_curahan","k":"curahan","pos":["noun"],"root":"curah","en":[{"def":"downpour; outpouring","src":"enwikt"}],"syn":["alir"],"pri":8}
+{"id":"ms_curahan","k":"curahan","pos":["noun"],"root":"curah","ms":[{"def":"Sesuatu yang dicurahkan.","src":"manual"}],"en":[{"def":"downpour; outpouring","src":"enwikt"}],"syn":["alir"],"pri":8}
 {"id":"ms_curah_pendapat","k":"curah pendapat","pos":["noun"],"en":[{"def":"brainstorming","note":"method of problem solving","src":"enwikt"}],"pri":8}
 {"id":"ms_curai","k":"curai","pos":["adj"],"en":[{"def":"loose, not tied together","src":"manual"}],"pri":1}
 {"id":"ms_curam","k":"curam","pos":["adj"],"ipa":"/t͡ʃuram/","forms":["kecuraman"],"ms":[{"def":"Permukaan yang hampir menegak seperti di lereng bukit.","src":"mswikt"}],"en":[{"def":"steep (of gradients)","src":"enwikt"}],"syn":["landai"],"pri":28}

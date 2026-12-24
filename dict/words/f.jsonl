@@ -18,7 +18,7 @@
 {"id":"ms_faham_ekstremis","k":"faham ekstremis","pos":["noun"],"en":[{"def":"extremism","note":"extreme ideas or actions","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_feminis","k":"faham feminis","pos":["noun"],"en":[{"def":"feminism","note":"the social theory or political movement","src":"enwikt"}],"pri":8}
 {"id":"ms_fahami","k":"fahami","pos":["verb"],"ipa":"/fahami/","root":"faham","forms":["memahami"],"ms":[{"def":"Tahu maksud sesuatu.","src":"manual"}],"en":[{"def":"to understand","src":"enwikt"},{"def":"to understand the meaning of something","src":"enwikt"},{"def":"to empathize","src":"enwikt"},{"def":"to regard","src":"enwikt"}],"syn":["mengerti","reti","pandang","anggap"],"pri":17}
-{"id":"ms_faham_kapitalis","k":"faham kapitalis","pos":["noun"],"en":[{"def":"capitalism","note":"socio-economic system based on private property rights","src":"enwikt"}],"pri":8}
+{"id":"ms_faham_kapitalis","k":"faham kapitalis","pos":["noun"],"ms":[{"def":"Sistem ekonomi berdasarkan modal persendirian.","src":"manual"}],"en":[{"def":"capitalism","note":"socio-economic system based on private property rights","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kebangsaan","k":"faham kebangsaan","pos":["adj"],"en":[{"def":"nationalist","note":"of or relating to nationalism","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kedaerahan","k":"faham kedaerahan","pos":["noun"],"en":[{"def":"provincialism","note":"quality of being provincial","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kesejagatan","k":"faham kesejagatan","pos":["noun"],"en":[{"def":"globalism","note":"doctrine of globalization","src":"enwikt"}],"pri":8}
@@ -27,7 +27,7 @@
 {"id":"ms_faham_ketimuran","k":"faham ketimuran","pos":["noun"],"en":[{"def":"orientalism","note":"the tendency to represent eastern subjects","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kewanitaan","k":"faham kewanitaan","pos":["noun"],"en":[{"def":"feminism","note":"the social theory or political movement","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kewujudan","k":"faham kewujudan","pos":["noun"],"en":[{"def":"existentialism","src":"enwikt"}],"pri":8}
-{"id":"ms_faham_komunis","k":"faham komunis","pos":["noun"],"ipa":"[fa.ham kɔ.m(j)u.nis]","en":[{"def":"Communism","src":"enwikt"}],"syn":["komunisme"],"pri":8}
+{"id":"ms_faham_komunis","k":"faham komunis","pos":["noun"],"ipa":"[fa.ham kɔ.m(j)u.nis]","ms":[{"def":"Fahaman bahawa harta dimiliki bersama.","src":"manual"}],"en":[{"def":"Communism","src":"enwikt"}],"syn":["komunisme"],"pri":8}
 {"id":"ms_faham_konservatif","k":"faham konservatif","pos":["noun"],"en":[{"def":"conservatism","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_orientalis","k":"faham orientalis","pos":["noun"],"en":[{"def":"orientalism","note":"the tendency to represent eastern subjects","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_pelampau","k":"faham pelampau","pos":["noun"],"en":[{"def":"extremism","note":"extreme ideas or actions","src":"enwikt"}],"pri":8}
@@ -55,7 +55,7 @@
 {"id":"ms_faktur","k":"faktur","pos":["noun"],"en":[{"def":"invoice","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_fakula","k":"fakula","pos":["noun"],"en":[{"def":"facula","src":"wn"}],"pri":1}
 {"id":"ms_fakultatif","k":"fakultatif","pos":["adj"],"en":[{"def":"optional, facultative","src":"manual"}],"pri":1}
-{"id":"ms_fakulti","k":"fakulti","pos":["noun"],"en":[{"def":"faculty","src":"enwikt"}],"pri":9}
+{"id":"ms_fakulti","k":"fakulti","pos":["noun"],"ms":[{"def":"Bahagian dalam universiti.","src":"manual"}],"en":[{"def":"faculty","src":"enwikt"}],"pri":9}
 {"id":"ms_falafel","k":"falafel","pos":["noun"],"en":[{"def":"falafel","note":"Middle Eastern food","src":"enwikt"}],"pri":8}
 {"id":"ms_falak","k":"falak","pos":["noun"],"en":[{"def":"celestial sphere","src":"enwikt"},{"def":"ellipsis of ilmu falak","src":"enwikt"},{"def":"universe; sky; heaven","src":"enwikt"}],"syn":["alam semesta","langit"],"pri":6}
 {"id":"ms_Falange","k":"Falange","pos":["noun"],"en":[{"def":"Falange","src":"manual"}],"pri":0}
@@ -123,7 +123,7 @@
 {"id":"ms_Feb","k":"Feb","pos":["name"],"ms":[{"def":"Singkatan bagi Februari.","of":"Februari","src":"mswikt"}],"en":[{"def":"abbreviation of Februari (February)","src":"enwikt","of":"Februari"}],"pri":9}
 {"id":"ms_Februari","k":"Februari","pos":["name"],"ipa":"[fɛbruari]","alt":["Feb"],"ms":[{"def":"Bulan kedua dalam tahun Masihi yang biasanya mengandungi 28 hari dan 29 hari pada tahun lompat, antara Januari dan Mac.","src":"mswikt"}],"en":[{"def":"February (second month of the Gregorian calendar)","src":"enwikt"}],"pri":25}
 {"id":"ms_federal","k":"federal","pos":["adj"],"en":[{"def":"federal","src":"wn"}],"pri":1}
-{"id":"ms_federasi","k":"federasi","pos":["noun"],"en":[{"def":"federation; federacy","tag":["government","politics"],"src":"enwikt"}],"syn":["persekutuan","federesyen"],"pri":9}
+{"id":"ms_federasi","k":"federasi","pos":["noun"],"ms":[{"def":"Gabungan negeri atau persatuan.","src":"manual"}],"en":[{"def":"federation; federacy","tag":["government","politics"],"src":"enwikt"}],"syn":["persekutuan","federesyen"],"pri":9}
 {"id":"ms_federesen","k":"federesen","pos":["noun"],"en":[{"def":"alternative form of federesyen (federation)","tag":["Malaysia"],"src":"enwikt","of":"federesyen"}],"pri":6}
 {"id":"ms_federesyen","k":"federesyen","pos":["noun"],"en":[{"def":"federation","tag":["Malaysia","obsolete"],"src":"enwikt"}],"syn":["persekutuan","federasi"],"pri":2}
 {"id":"ms_feedback","k":"feedback","pos":["noun"],"ms":[{"def":"Maklum balas","src":"mswikt"}],"pri":6}
@@ -153,7 +153,7 @@
 {"id":"ms_festival","k":"festival","pos":["noun"],"ms":[{"def":"Suatu acara keraian atau hiburan besar-besaran, biasanya dengan tema dan dianjurkan secara berkala.","src":"mswikt"},{"def":"Suatu perayaan untuk meraikan sesuatu peristiwa penting.","src":"mswikt"}],"en":[{"def":"festival","note":"event or community gathering","src":"enwikt"}],"syn":["perayaan","keramaian","pesta ria"],"pri":14}
 {"id":"ms_festival_muzik","k":"festival muzik","pos":["noun"],"ms":[{"def":"Suatu acara yang menghimpunkan pelbagai pemuzik yang melakukan persembahan secara langsung di khalayak ramai, dan lazimnya dianjurkan selama beberapa hari.","src":"mswikt"}],"pri":6}
 {"id":"ms_fesyen","k":"fesyen","pos":["noun"],"forms":["memfesyenkan"],"alt":["fesen","feshen"],"ms":[{"def":"Gaya pemakaian dan perhiasan seseorang.","src":"mswikt"}],"en":[{"def":"fashion","tag":["Brunei","Malaysia","Singapore"],"src":"enwikt"}],"syn":["mode"],"pri":40}
-{"id":"ms_fesyen_lama","k":"fesyen lama","pos":["adj"],"en":[{"def":"old-fashioned","note":"outdated or no longer in vogue","src":"enwikt"}],"pri":9}
+{"id":"ms_fesyen_lama","k":"fesyen lama","pos":["adj"],"ms":[{"def":"Tidak lagi mengikut gaya semasa.","src":"manual"}],"en":[{"def":"old-fashioned","note":"outdated or no longer in vogue","src":"enwikt"}],"pri":9}
 {"id":"ms_fetisy","k":"fetisy","pos":["noun"],"en":[{"def":"fetish","src":"manual"}],"pri":1}
 {"id":"ms_fetus","k":"fetus","pos":["noun"],"en":[{"def":"fetus","note":"an unborn or unhatched vertebrate showing signs of the mature animal","src":"enwikt"}],"syn":["janin"],"pri":8}
 {"id":"ms_feudal","k":"feudal","pos":["adj"],"en":[{"def":"feudal","note":"of, or relating to feudalism","src":"enwikt"}],"syn":["kebangsawanan"],"pri":8}
@@ -210,7 +210,7 @@
 {"id":"ms_Firdaus","k":"Firdaus","pos":["name"],"ipa":"[fe(r).da.(w)os]","ms":[{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"a male given name","src":"enwikt"}],"pri":15}
 {"id":"ms_firdaus","k":"firdaus","pos":["noun"],"ipa":"[fe(r).da.(w)os]","ms":[{"def":"Syurga yang paling tinggi.","src":"manual"}],"en":[{"def":"the highest level of heaven","tag":["Islam"],"src":"enwikt"},{"def":"the garden of Eden","src":"enwikt"}],"syn":["syurga"],"pri":24}
 {"id":"ms_firdausi","k":"firdausi","pos":["adj"],"en":[{"def":"heavenly, of paradise","src":"manual"}],"pri":2}
-{"id":"ms_firma","k":"firma","pos":["noun"],"en":[{"def":"firm, business","src":"manual"}],"syn":["dagang"],"pri":8}
+{"id":"ms_firma","k":"firma","pos":["noun"],"ms":[{"def":"Syarikat perniagaan.","src":"manual"}],"en":[{"def":"firm, business","src":"manual"}],"syn":["dagang"],"pri":8}
 {"id":"ms_firman","k":"firman","pos":["noun"],"ms":[{"def":"Kata-kata Tuhan.","src":"manual"}],"en":[{"def":"word","note":"the word of God","src":"enwikt"}],"pri":14}
 {"id":"ms_firus","k":"firus","pos":["noun"],"comp":["biru firus"],"ms":[{"def":"Suatu batuan berwarna biru muda yang digunakan dalam perhiasan.","src":"mswikt"}],"en":[{"def":"turquoise","src":"enwikt"}],"pri":21}
 {"id":"ms_fisiologi","k":"fisiologi","pos":["noun"],"ipa":"/fisioloɡi/","forms":["neurofisiologi"],"ms":[{"def":"Bidang ilmu berkenaan proses dan fungsi aktiviti-aktiviti yang menjamin kelangsungan hayat sesuatu makhluk (seperti pernafasan).","src":"mswikt"}],"en":[{"def":"physiology (branch of biology)","src":"enwikt"}],"syn":["kaji tugas organ"],"pri":27}
@@ -310,7 +310,7 @@
 {"id":"ms_fototerapi","k":"fototerapi","pos":["noun"],"root":"terapi","ms":[{"def":"Penggunaan cahaya dalam rawatan penyakit tertentu.","tag":["perubatan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_four_flat","k":"four flat","pos":["noun"],"en":[{"def":"a grade point average of 4.00","tag":["Malaysia","education"],"src":"enwikt"}],"pri":6}
 {"id":"ms_foyer","k":"foyer","pos":["noun"],"en":[{"def":"foyer, lobby","src":"manual"}],"syn":["ruang legar"],"pri":1}
-{"id":"ms_fragmen","k":"fragmen","pos":["noun"],"en":[{"def":"fragment","note":"portion or segment of an object","src":"enwikt"}],"syn":["pecahan","serpihan","nukilan"],"pri":9}
+{"id":"ms_fragmen","k":"fragmen","pos":["noun"],"ms":[{"def":"Serpihan.","src":"manual"}],"en":[{"def":"fragment","note":"portion or segment of an object","src":"enwikt"}],"syn":["pecahan","serpihan","nukilan"],"pri":9}
 {"id":"ms_fragmentasi","k":"fragmentasi","pos":["noun"],"en":[{"def":"fragmentation","src":"enwikt"}],"pri":8}
 {"id":"ms_fraktur","k":"fraktur","pos":["noun"],"ms":[{"def":"Kepatahan yang terdapat pada tulang akibat kemalangan atau kecederaan","src":"mswikt"}],"en":[{"def":"fracture","note":"(medicine) a break in a bone or cartilage","src":"enwikt"}],"syn":["patah tulang"],"pri":27}
 {"id":"ms_fraktur_enamel","k":"fraktur enamel","pos":["noun"],"ms":[{"def":"Enamel patah akibat kemalangan, karies atau gigitan yang terlampau kuat.","src":"mswikt"}],"pri":6}
@@ -333,9 +333,9 @@
 {"id":"ms_frekuensi_audio","k":"frekuensi audio","pos":["noun"],"en":[{"def":"audio, audio frequency","src":"wn"}],"syn":["audio"],"pri":1}
 {"id":"ms_frekuensi_radio","k":"frekuensi radio","pos":["noun"],"en":[{"def":"radio frequency","src":"wn"}],"pri":1}
 {"id":"ms_fresko","k":"fresko","pos":["noun"],"en":[{"def":"fresco","tag":["art"],"src":"enwikt"}],"pri":8}
-{"id":"ms_frigat","k":"frigat","pos":["noun"],"en":[{"def":"frigate","note":"type of sailing warship used for patrolling","src":"enwikt"}],"pri":9}
+{"id":"ms_frigat","k":"frigat","pos":["noun"],"ms":[{"def":"Kapal perang yang sederhana besar.","src":"manual"}],"en":[{"def":"frigate","note":"type of sailing warship used for patrolling","src":"enwikt"}],"pri":9}
 {"id":"ms_frikatif","k":"frikatif","pos":["noun"],"en":[{"def":"fricative, spirant, fricative consonant","src":"wn"}],"pri":1}
-{"id":"ms_fros","k":"fros","pos":["noun"],"forms":["nyahfros","berfros"],"en":[{"def":"frost","src":"enwikt"}],"pri":8}
+{"id":"ms_fros","k":"fros","pos":["noun"],"forms":["nyahfros","berfros"],"ms":[{"def":"Lapisan ais nipis.","src":"manual"}],"en":[{"def":"frost","src":"enwikt"}],"pri":8}
 {"id":"ms_frugivor","k":"frugivor","pos":["noun"],"en":[{"def":"frugivore","note":"animal that eats mostly fruit","src":"enwikt"}],"pri":8}
 {"id":"ms_fruktosa","k":"fruktosa","pos":["noun"],"ms":[{"def":"Sejenis gula ringkas atau monosakarida dengan formula kimia C₆H₁₂O₆.","tag":["karbohidrat"],"src":"mswikt"}],"en":[{"def":"fructose","src":"manual"}],"pri":16}
 {"id":"ms_ftalat","k":"ftalat","pos":["noun"],"en":[{"def":"phthalate","note":"salt or ester","src":"enwikt"}],"pri":8}
@@ -352,7 +352,7 @@
 {"id":"ms_fungsi","k":"fungsi","pos":["noun"],"ipa":"/foŋ.si/","forms":["berfungsi","fungsian"],"ms":[{"def":"Sebab apa suatu benda atau perkara dibina.","src":"mswikt"},{"def":"Hubungan antara suatu set dengan set yang lain.","tag":["matematik"],"src":"mswikt"},{"def":"Unit kelompok tulisan hujah yang dijalankan untuk memperoleh suatu output.","tag":["pengkomputeran"],"src":"mswikt"}],"en":[{"def":"function","src":"enwikt"},{"def":"role","src":"enwikt"},{"def":"function (a relation in which each element of the domain is associated with exactly one element of the codomain)","tag":["math"],"src":"enwikt"}],"syn":["peranan"],"pri":52}
 {"id":"ms_fungsian","k":"fungsian","pos":["noun"],"root":"fungsi","ms":[{"def":"Berkenaan atau perihal fungsi","src":"mswikt"}],"pri":12}
 {"id":"ms_fungsional","k":"fungsional","pos":["adj"],"en":[{"def":"functional","src":"wn"}],"syn":["fungsi"],"pri":1}
-{"id":"ms_fungsionalisme","k":"fungsionalisme","pos":["noun"],"en":[{"def":"functionalism","note":"architecture","src":"enwikt"}],"pri":9}
+{"id":"ms_fungsionalisme","k":"fungsionalisme","pos":["noun"],"ms":[{"def":"Fahaman yang mementingkan fungsi.","src":"manual"}],"en":[{"def":"functionalism","note":"architecture","src":"enwikt"}],"pri":9}
 {"id":"ms_fungus","k":"fungus","pos":["noun"],"en":[{"def":"fungus","src":"wn"}],"syn":["kulat"],"pri":1}
 {"id":"ms_Furat","k":"Furat","pos":["name"],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
 {"id":"ms_fusi","k":"fusi","pos":["noun"],"en":[{"def":"fusion","src":"manual"}],"pri":2}

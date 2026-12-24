@@ -62,7 +62,7 @@
 {"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambia","src":"manual"}],"pri":9}
 {"id":"ms_zamin","k":"zamin","pos":["noun"],"ms":[{"def":"Tanah; negeri.","src":"manual"}],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
 {"id":"ms_zamindar","k":"zamindar","pos":["noun"],"en":[{"def":"zamindar","tag":["historical"],"src":"enwikt"}],"pri":6}
-{"id":"ms_zamrud","k":"zamrud","pos":["noun"],"ipa":"[zamɾud̚]","en":[{"def":"emerald","src":"enwikt"}],"syn":["jumantan","jumanten"],"pri":9}
+{"id":"ms_zamrud","k":"zamrud","pos":["noun"],"ipa":"[zamɾud̚]","ms":[{"def":"Batu permata hijau.","src":"manual"}],"en":[{"def":"emerald","src":"enwikt"}],"syn":["jumantan","jumanten"],"pri":9}
 {"id":"ms_zan","k":"zan","pos":["noun"],"en":[{"def":"doubt, suspicion","tag":["Islam","very rare or obsolete"],"src":"enwikt"}],"syn":["keraguan","kesangsian","kewas-wasan"],"pri":2}
 {"id":"ms_zanggi","k":"zanggi","pos":["noun"],"alt":["janggi","zenggi"],"en":[{"def":"(orang~) a black person from Africa; specifically, an Ethiopian","tag":["chiefly","classical"],"src":"enwikt"},{"def":"genie, giant","tag":["classical","loosely"],"src":"enwikt"}],"syn":["Habsyi"],"pri":6}
 {"id":"ms_zapin","k":"zapin","pos":["noun"],"ms":[{"def":"Sejenis tarian Melayu.","src":"mswikt"}],"pri":6}
@@ -72,7 +72,7 @@
 {"id":"ms_zarah_beta","k":"zarah beta","pos":["noun"],"en":[{"def":"beta particle","note":"energetic electron or positron","src":"enwikt"}],"pri":8}
 {"id":"ms_zarah_subatom","k":"zarah subatom","pos":["noun"],"en":[{"def":"subatomic particle","src":"manual"}],"syn":["zarah"],"pri":1}
 {"id":"ms_zat","k":"zat","pos":["noun"],"ipa":"/zat̚/","forms":["berzat"],"ms":[{"def":"Sesuatu yang menyebabkan wujudnya sesuatu benda atau yang menjadi bahagian daripada sesuatu yang lain; unsur.","src":"mswikt"},{"def":"Pati atau inti daripada sesuatu.","src":"mswikt"}],"en":[{"def":"substance","note":"physical matter; material","src":"enwikt"},{"def":"essence","note":"inherent nature","src":"enwikt"}],"syn":["jirim","urusan"],"pri":43}
-{"id":"ms_zat_air","k":"zat air","pos":["noun"],"en":[{"def":"hydrogen","note":"lightest chemical element","src":"enwikt"}],"pri":8}
+{"id":"ms_zat_air","k":"zat air","pos":["noun"],"ms":[{"def":"Hidrogen.","src":"manual"}],"en":[{"def":"hydrogen","note":"lightest chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_hijau","k":"zat hijau","pos":["noun"],"en":[{"def":"chlorophyll","note":"green pigment","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_kapur","k":"zat kapur","pos":["noun"],"en":[{"def":"calcium (chemical element)","src":"enwikt"}],"syn":["kalsium"],"pri":8}
 {"id":"ms_zat_lemas","k":"zat lemas","pos":["noun"],"en":[{"def":"synonym of nitrogen","tag":["Indonesia","obsolete"],"src":"enwikt","of":"nitrogen"}],"pri":2}
@@ -88,8 +88,8 @@
 {"id":"ms_zenit","k":"zenit","pos":["noun"],"ms":[{"def":"Titik yang berada tegak di atas pemerhati atau kedudukan tertentu; bertentangan dengan nadir","tag":["astronomi"],"src":"mswikt"},{"def":"Titik tertinggi di langit yang dicapai oleh jasad samawi","tag":["astronomi"],"src":"mswikt"}],"en":[{"def":"zenith","note":"astronomy: point vertically above a position or observer","src":"enwikt"}],"pri":15}
 {"id":"ms_zeolit","k":"zeolit","pos":["noun"],"en":[{"def":"zeolite","note":"mineral","src":"enwikt"}],"pri":8}
 {"id":"ms_zepto-","k":"zepto-","pos":["prefix"],"en":[{"def":"zepto-","note":"10sup|−21","src":"enwikt"}],"pri":8}
-{"id":"ms_zeroks","k":"zeroks","pos":["noun","verb"],"forms":["dizeroks","menzeroks"],"en":[{"def":"xerography","src":"enwikt","pos":"noun"},{"def":"xerograph","src":"enwikt","pos":"noun"},{"def":"to xerox (to make a copy using a xerographer)","src":"enwikt","pos":"verb"}],"pri":8}
-{"id":"ms_zeta","k":"zeta","pos":["noun"],"en":[{"def":"zeta","note":"sixth letter of the Greek alphabet","src":"enwikt"}],"pri":10}
+{"id":"ms_zeroks","k":"zeroks","pos":["noun","verb"],"forms":["dizeroks","menzeroks"],"ms":[{"def":"Buat salinan dengan mesin fotostat.","src":"manual","pos":"verb"}],"en":[{"def":"xerography","src":"enwikt","pos":"noun"},{"def":"xerograph","src":"enwikt","pos":"noun"},{"def":"to xerox (to make a copy using a xerographer)","src":"enwikt","pos":"verb"}],"pri":8}
+{"id":"ms_zeta","k":"zeta","pos":["noun"],"ms":[{"def":"Huruf keenam dalam abjad Yunani.","src":"manual"}],"en":[{"def":"zeta","note":"sixth letter of the Greek alphabet","src":"enwikt"}],"pri":10}
 {"id":"ms_zeta-","k":"zeta-","pos":["prefix"],"en":[{"def":"zetta-","note":"10sup|21","src":"enwikt"}],"pri":8}
 {"id":"ms_zetabait","k":"zetabait","pos":["noun"],"en":[{"def":"zettabyte","note":"270 or 1021 bytes","src":"enwikt"}],"pri":8}
 {"id":"ms_ziarah","k":"ziarah","pos":["verb"],"ipa":"/ziˈaˈrah/","forms":["menziarahi","penziarah","penziarahan","berziarah","peziarahan","ziarahan"],"ms":[{"def":"Lawatan atau kunjungan ke tempat suci; perjalanan keagamaan (khususnya haji).","src":"mswikt"},{"def":"Lawatan atau kunjungan (ke mana-mana tempat).","src":"mswikt"}],"en":[{"def":"pilgrimage","note":"religious journey, or one to a sacred place","src":"enwikt"}],"syn":["kunjung","lawat","jenguk"],"pri":29}
@@ -160,7 +160,7 @@
 {"id":"ms_Zulhijah","k":"Zulhijah","pos":["name"],"ms":[{"def":"Bulan kedua belas dalam tahun Hijrah, antara Zulkaedah dan Muharam.","src":"mswikt"}],"en":[{"def":"Dhul Hijjah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"syn":["bulan haji"],"pri":18}
 {"id":"ms_Zulhijjah","k":"Zulhijjah","pos":["name"],"ms":[{"def":"Ejaan alternatif bagi Zulhijah","src":"mswikt"}],"en":[{"def":"Dhu al-Hijjah, twelfth month of the Islamic calendar","src":"manual"}],"pri":11}
 {"id":"ms_Zulkaedah","k":"Zulkaedah","pos":["name"],"ms":[{"def":"Bulan kesebelas dalam tahun Hijrah.","src":"mswikt"}],"en":[{"def":"Dhu al-Qi'dah","note":"Bulan kesebelas tahun Hijrah","src":"mswikt"}],"pri":9}
-{"id":"ms_zum","k":"zum","pos":["noun"],"forms":["pengezuman","zumkan","dizumkan","mengezumkan"],"comp":["kanta zum","lensa zum","zum dekat","zum jauh"],"en":[{"def":"zoom","tag":["photography"],"src":"enwikt"}],"pri":8}
+{"id":"ms_zum","k":"zum","pos":["noun"],"forms":["pengezuman","zumkan","dizumkan","mengezumkan"],"comp":["kanta zum","lensa zum","zum dekat","zum jauh"],"ms":[{"def":"Pembesaran imej kamera.","src":"manual"}],"en":[{"def":"zoom","tag":["photography"],"src":"enwikt"}],"pri":8}
 {"id":"ms_zum_dekat","k":"zum dekat","pos":["noun"],"en":[{"def":"zoom in","src":"enwikt"}],"ant":["zum jauh"],"pri":6}
 {"id":"ms_zum_jauh","k":"zum jauh","pos":["noun"],"en":[{"def":"zoom out","src":"enwikt"}],"ant":["zum dekat"],"pri":6}
 {"id":"ms_zumkan","k":"zumkan","pos":["verb"],"root":"zum","en":[{"def":"to zoom","src":"enwikt"}],"pri":6}

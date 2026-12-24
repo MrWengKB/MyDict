@@ -55,7 +55,7 @@
 {"id":"ms_abaka","k":"abaka","pos":["noun"],"ms":[{"def":"Sejenis tumbuhan yang seratnya boleh dibuat tali belati; Musa Textilis.","src":"mswikt"}],"en":[{"def":"abaca (plant)","src":"enwikt"}],"syn":["pisang benang","pisang manila","pisang tali","pisang Manila"],"pri":14}
 {"id":"ms_abak-abak","k":"abak-abak","pos":["verb"],"root":"abak","en":[{"def":"to pound (of heart)","tag":["Brunei"],"src":"enwikt"}],"pri":6}
 {"id":"ms_abaktinal","k":"abaktinal","pos":["adj"],"en":[{"def":"abactinal","tag":["biology"],"src":"enwikt"}],"pri":6}
-{"id":"ms_abakus","k":"abakus","pos":["noun"],"en":[{"def":"abacus (device for performing arithmetical calculations)","tag":["uncommon"],"src":"enwikt"}],"syn":["sempoa","dekak-dekak","sepua","cepua"],"pri":8}
+{"id":"ms_abakus","k":"abakus","pos":["noun"],"ms":[{"def":"Alat mengira dengan biji-biji.","src":"manual"}],"en":[{"def":"abacus (device for performing arithmetical calculations)","tag":["uncommon"],"src":"enwikt"}],"syn":["sempoa","dekak-dekak","sepua","cepua"],"pri":8}
 {"id":"ms_abal","k":"abal","pos":["noun"],"ipa":"/a.bal/","forms":["abal-abal"],"en":[{"def":"cloud","tag":["Ketapang"],"src":"enwikt"}],"pri":6}
 {"id":"ms_abal-abal","k":"abal-abal","pos":["adj"],"root":"abal","en":[{"def":"not full (of food)","tag":["Brunei"],"src":"enwikt"},{"def":"not enough (of food)","tag":["Brunei"],"src":"enwikt"}],"pri":6}
 {"id":"ms_abalon","k":"abalon","pos":["noun"],"ipa":"[a.ba.lon]","en":[{"def":"alternative form of abalone","of":"abalone","src":"enwikt"}],"pri":2}
@@ -75,7 +75,7 @@
 {"id":"ms_abang_pupu","k":"abang pupu","pos":["noun"],"en":[{"def":"older male cousin","src":"enwikt"}],"pri":6}
 {"id":"ms_abang_saudara","k":"abang saudara","pos":["noun"],"en":[{"def":"older male first cousin","src":"enwikt"}],"syn":["abang sepupu"],"pri":6}
 {"id":"ms_abang_sepupu","k":"abang sepupu","pos":["noun"],"en":[{"def":"older male first cousin","src":"enwikt"}],"syn":["abang saudara"],"pri":6}
-{"id":"ms_abang_tiri","k":"abang tiri","pos":["noun"],"en":[{"def":"older stepbrother","src":"enwikt"}],"syn":["adik","sebapa","saudara tiri"],"pri":8}
+{"id":"ms_abang_tiri","k":"abang tiri","pos":["noun"],"ms":[{"def":"Anak lelaki tiri ibu atau bapa yang lebih tua.","src":"manual"}],"en":[{"def":"older stepbrother","src":"enwikt"}],"syn":["adik","sebapa","saudara tiri"],"pri":8}
 {"id":"ms_abar","k":"abar","pos":["noun","verb"],"ipa":"/abar/","forms":["abar-abar","berabarkan","mengabar","diabar"],"ms":[{"def":"Kurangkan atau halang.","src":"manual","pos":"verb"},{"def":"Dinding penghalang.","src":"manual","pos":"noun"}],"en":[{"def":"a wall","src":"enwikt","pos":"noun"},{"def":"an obstruction","src":"enwikt","pos":"noun"},{"def":"to lessen, to alleviate","tag":["transitive"],"src":"enwikt","pos":"verb"},{"def":"to obstruct","tag":["transitive"],"src":"enwikt","pos":"verb"}],"syn":["dinding","penghalang","penyekat","kurangkan","redakan","halang","sekat"],"ex":[{"ms":"abar-abar merah","en":"red wall","src":"enwikt"}],"pri":19}
 {"id":"ms_abar-abar","k":"abar-abar","pos":["noun"],"ipa":"/abar abar/","root":"abar","ms":[{"def":"Dinding, penghalang.","src":"mswikt"}],"en":[{"def":"a wall","src":"enwikt"},{"def":"an obstruction","src":"enwikt"}],"syn":["dinding","penghalang","penyekat"],"ex":[{"ms":"abar-abar merah","en":"red wall","src":"enwikt"}],"pri":29}
 {"id":"ms_'Abasa","k":"'Abasa","pos":["name"],"en":[{"def":"Abasa (the 80th sura of the Qur'an)","src":"enwikt"}],"pri":4}
@@ -143,7 +143,7 @@
 {"id":"ms_absahkan","k":"absahkan","pos":["verb"],"ipa":"[ap.sah.kan]","root":"absah","en":[{"def":"to validate","src":"enwikt"}],"syn":["sahkan"],"pri":6}
 {"id":"ms_absen","k":"absen","pos":["verb","adj"],"forms":["mengabsen"],"ms":[{"def":"Tidak hadir (Di sekolah, di tempat kerja dan lain-lain).","tag":["bahasa basahan"],"src":"mswikt","pos":"verb"}],"en":[{"def":"absent (not attend school, work, etc.)","tag":["informal"],"src":"enwikt","pos":"adj"}],"ant":["hadir"],"pri":14}
 {"id":"ms_abses","k":"abses","pos":["noun"],"ipa":"/ab.ses/","ms":[{"def":"Bengkak yang bernanah.","src":"mswikt"}],"en":[{"def":"abscess","tag":["medicine"],"src":"enwikt"}],"ex":[{"ms":"Beliau berkata, hasil bedah siasat mendapati terdapat abses (tumpukan nanah) terbuka pada pinggul dan paru-paru kanan monyet itu.","src":"mswikt","s":0}],"pri":24}
-{"id":"ms_absisa","k":"absisa","pos":["noun"],"ipa":"/ab.si.sa/","en":[{"def":"abscissa","tag":["mathematics","except for Indonesia"],"src":"enwikt"}],"pri":9}
+{"id":"ms_absisa","k":"absisa","pos":["noun"],"ipa":"/ab.si.sa/","ms":[{"def":"Koordinat x pada graf.","src":"manual"}],"en":[{"def":"abscissa","tag":["mathematics","except for Indonesia"],"src":"enwikt"}],"pri":9}
 {"id":"ms_absolusi","k":"absolusi","pos":["noun"],"ms":[{"def":"Pengampunan dosa (dalam agama Roman Katolik).","src":"mswikt"}],"en":[{"def":"absolution, absolving or setting free from guilt, sin or penalty; forgiveness of an offense","tag":["Catholicism"],"src":"enwikt"}],"pri":13}
 {"id":"ms_absolutisme","k":"absolutisme","pos":["noun"],"ipa":"[ap.so.lu.tis.ma]","ms":[{"def":"Prinsip yang menekankan bahawa pemerintah mestilah mempunyai kuasa yang mutlak dan tidak terbatas.","src":"mswikt"}],"en":[{"def":"absolutism","tag":["political science","sociology"],"src":"enwikt"}],"syn":["kelaliman","despotisme","tirani"],"pri":13}
 {"id":"ms_absorpsi","k":"absorpsi","pos":["noun"],"ms":[{"def":"Penyerapan.","src":"manual"}],"en":[{"def":"absorption","note":"act or process of absorbing or sucking in anything","src":"enwikt"}],"pri":12}
@@ -176,7 +176,7 @@
 {"id":"ms_acahan","k":"acahan","pos":["noun"],"ipa":"[a.t͡ʃa.han]","root":"acah","en":[{"def":"act of feigning","src":"enwikt"}],"pri":6}
 {"id":"ms_acak","k":"acak","pos":["adj","verb"],"forms":["acak-acakan","acak-acak","mengacak","diacak"],"ms":[{"def":"Perkataan atau kenyataan yang tidak benar; bohong, dusta","tag":["Pekanbaru"],"src":"mswikt","pos":"adj"}],"en":[{"def":"random","tag":["statistics"],"src":"enwikt","pos":"adj"},{"def":"unpatterned","src":"enwikt","pos":"adj"},{"def":"1 and 2 passive of mengacak","of":"mengacak","src":"enwikt","pos":"verb"}],"syn":["rambang","rawak","sembarang"],"ex":[{"ms":"Cakap kau tu acak je, tak usah nak kelentong orang kat sini.","src":"mswikt","s":0}],"pri":22}
 {"id":"ms_acak-acak","k":"acak-acak","pos":["adv"],"ipa":"[a.t͡ʃaʔ at͡ʃaʔ]","root":"acak","en":[{"def":"hurriedly","src":"enwikt"}],"syn":["terburu-buru","tergesa-gesa"],"pri":6}
-{"id":"ms_acak-acakan","k":"acak-acakan","pos":["adv"],"root":"acak","en":[{"def":"randomly","src":"enwikt"}],"syn":["kacau-bilau"],"pri":8}
+{"id":"ms_acak-acakan","k":"acak-acakan","pos":["adv"],"root":"acak","ms":[{"def":"Tidak teratur.","src":"manual"}],"en":[{"def":"randomly","src":"enwikt"}],"syn":["kacau-bilau"],"pri":8}
 {"id":"ms_acan","k":"acan","pos":["verb"],"forms":["diacan","mengacan"],"en":[{"def":"to mislead (to confuse and throw off an opponent)","src":"enwikt"},{"def":"to hope","src":"enwikt"},{"def":"to interrupt someone (in a joking manner)","tag":["Kedah"],"src":"enwikt"}],"syn":["harapkan","cita-citakan"],"pri":6}
 {"id":"ms_acane","k":"acane","pos":["adv"],"en":[{"def":"alternative form of macam mana","tag":["colloquial"],"src":"enwikt","of":"macam mana"}],"pri":6}
 {"id":"ms_acang","k":"acang","pos":["noun"],"ipa":"[a.t͡ʃaŋ]","forms":["acang-acang"],"ms":[{"def":"Perkakas untuk mengukur keadaan air dalam dandang.","src":"mswikt"}],"en":[{"def":"a pigeon (bird of the pigeon and dove family Columbidae)","tag":["Brunei Malay"],"src":"enwikt"},{"def":"a messenger, errand-boy. See acang-acang","src":"enwikt"}],"syn":["merpati","pesuruh"],"pri":13}
@@ -194,7 +194,7 @@
 {"id":"ms_accident","k":"accident","pos":["noun"],"ms":[{"def":"Kemalangan","src":"mswikt"}],"pri":6}
 {"id":"ms_Accra","k":"Accra","pos":["name"],"en":[{"def":"Accra","note":"capital of Ghana","src":"enwikt"}],"pri":5}
 {"id":"ms_ace","k":"ace","pos":["verb"],"ms":[{"def":"Cuba","src":"mswikt"}],"ex":[{"ms":"Ace kome buat lain care","src":"mswikt","s":0}],"pri":23}
-{"id":"ms_Aceh","k":"Aceh","pos":["name"],"alt":["Acheh","Atjeh"],"en":[{"def":"Aceh","src":"enwikt"}],"pri":9}
+{"id":"ms_Aceh","k":"Aceh","pos":["name"],"alt":["Acheh","Atjeh"],"ms":[{"def":"Wilayah di hujung utara Sumatera, Indonesia.","src":"manual"}],"en":[{"def":"Aceh","src":"enwikt"}],"pri":9}
 {"id":"ms_achara","k":"achara","pos":["noun"],"en":[{"def":"obsolete spelling of acara","tag":["1924-1972"],"src":"enwikt","of":"acara"}],"pri":6}
 {"id":"ms_aci","k":"aci","pos":["noun"],"ms":[{"def":"Batang yang berputar dalam mesin.","src":"manual"}],"en":[{"def":"shaft, axle","src":"manual"}],"pri":11}
 {"id":"ms_aci-aci","k":"aci-aci","pos":["noun"],"en":[{"def":"reefing gear for rolling up sails; the lever by which the boom of a boat is turned round and round so as to fold up the sail","tag":["nautical"],"src":"enwikt"},{"def":"attempt","tag":["dialectal","Langkat"],"src":"enwikt"}],"pri":6}
@@ -238,14 +238,14 @@
 {"id":"ms_adang_lumpur","k":"adang lumpur","pos":["noun"],"en":[{"def":"mudguard","note":"a cover over, or a flap behind, the wheels of a vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_adanya","k":"adanya","pos":["noun"],"ms":[{"def":"Hal wujudnya sesuatu.","src":"manual"}],"en":[{"def":"existence, being, presence","src":"manual"}],"pri":18}
 {"id":"ms_ada_padi,_semua_kerja_jadi","k":"ada padi, semua kerja jadi","pos":["phrase"],"en":[{"def":"ellipsis of ada padi semua kerja jadi, ada beras semua kerja deras","src":"enwikt"}],"pri":6}
-{"id":"ms_ada_padi_semua_kerja_jadi,_ada_beras_semua_kerja_deras","k":"ada padi semua kerja jadi, ada beras semua kerja deras","pos":["phrase"],"alt":["ada padi, semua kerja jadi"],"en":[{"def":"where there is a will, there is a way","src":"enwikt"},{"def":"when there is a good beginning, work is smooth; a journey of a thousand miles begins with a single step","src":"enwikt"}],"pri":9}
+{"id":"ms_ada_padi_semua_kerja_jadi,_ada_beras_semua_kerja_deras","k":"ada padi semua kerja jadi, ada beras semua kerja deras","pos":["phrase"],"alt":["ada padi, semua kerja jadi"],"ms":[{"def":"Orang yang berharta mudah mencapai segala kehendaknya.","src":"manual"}],"en":[{"def":"where there is a will, there is a way","src":"enwikt"},{"def":"when there is a good beginning, work is smooth; a journey of a thousand miles begins with a single step","src":"enwikt"}],"pri":9}
 {"id":"ms_adaptasi","k":"adaptasi","pos":["noun"],"forms":["beradaptasi","mengadaptasi","pengadaptasian","pengadaptasi"],"ms":[{"def":"Penyesuaian dengan keadaan, dalam konteks orang dan benda.","src":"mswikt"},{"def":"Pemadanan, dalam konteks karya dan ilmu.","src":"mswikt"}],"en":[{"def":"adaptation","src":"enwikt"}],"syn":["penyesuaian"],"pri":14}
 {"id":"ms_adar","k":"adar","pos":["noun"],"en":[{"def":"Adar","src":"wn"}],"pri":1}
 {"id":"ms_adas","k":"adas","pos":["noun"],"ms":[{"def":"Adas landi = adas pedas: sejenis tumbuhan herba, spesies Foeniculum vulgare.","src":"mswikt"},{"def":"Adas cina = adas manis: sejenis tumbuhan herba, spesies Anethum graveolens.","src":"mswikt"}],"en":[{"def":"fennel","note":"Adas pedas","src":"mswikt"},{"def":"dill","note":"Adas manis","src":"mswikt"}],"pri":23}
 {"id":"ms_adas_cina","k":"adas cina","pos":["noun"],"en":[{"def":"dill","note":"herb of the species Anethum graveolens","src":"enwikt"}],"pri":8}
 {"id":"ms_adas_landi","k":"adas landi","pos":["noun"],"en":[{"def":"fennel (Foeniculum vulgare)","src":"enwikt"}],"syn":["adas pedas"],"pri":8}
 {"id":"ms_adas_manis","k":"adas manis","pos":["noun"],"en":[{"def":"dill (Anethum graveolens)","src":"enwikt"}],"pri":8}
-{"id":"ms_adas_pedas","k":"adas pedas","pos":["noun"],"en":[{"def":"fennel","note":"Foeniculum vulgare, the plant","src":"enwikt"}],"syn":["adas"],"pri":8}
+{"id":"ms_adas_pedas","k":"adas pedas","pos":["noun"],"ms":[{"def":"Tumbuhan harum yang bijinya menjadi rempah.","src":"manual"}],"en":[{"def":"fennel","note":"Foeniculum vulgare, the plant","src":"enwikt"}],"syn":["adas"],"pri":8}
 {"id":"ms_adat","k":"adat","pos":["noun"],"ipa":"/adat/","forms":["istiadat","beradat"],"ms":[{"def":"Peraturan atau tradisi yang sudah diamalkan turun-temurun.","src":"mswikt"},{"def":"Cara kebiasaan.","src":"mswikt"}],"en":[{"def":"custom (Frequent repetition of the same act)","src":"enwikt"}],"syn":["hukum","istiadat","kebiasaan","lembaga","norma","resam","tradisi","upacara"],"pri":50}
 {"id":"ms_adat_istiadat","k":"adat istiadat","pos":["noun"],"en":[{"def":"ceremony, observance, ceremonial","src":"wn"},{"def":"manner, personal manner","src":"wn"}],"syn":["upacara"],"pri":2}
 {"id":"ms_adat_resam","k":"adat resam","pos":["noun"],"en":[{"def":"custom, usage, usance","src":"wn"},{"def":"tradition","src":"wn"}],"syn":["kelaziman","adat","resam"],"pri":1}
@@ -279,12 +279,12 @@
 {"id":"ms_adik_ipar_lelaki","k":"adik ipar lelaki","pos":["noun"],"ms":[{"def":"Adik lelaki kepada suami atau isteri.","src":"manual"}],"en":[{"def":"brother-in-law","note":"brother of one's husband","src":"enwikt"}],"pri":14}
 {"id":"ms_adik_kandung","k":"adik kandung","pos":["noun"],"en":[{"def":"younger sibling (of the same parents)","src":"manual"}],"pri":1}
 {"id":"ms_adik_laki-laki","k":"adik laki-laki","pos":["noun"],"alt":["adik lelaki"],"en":[{"def":"alternative form of adik lelaki","of":"adik lelaki","src":"enwikt"}],"pri":2}
-{"id":"ms_adik_lelaki","k":"adik lelaki","pos":["noun"],"alt":["adik laki-laki"],"en":[{"def":"brother ((younger) male sibling)","src":"enwikt"}],"pri":9}
+{"id":"ms_adik_lelaki","k":"adik lelaki","pos":["noun"],"alt":["adik laki-laki"],"ms":[{"def":"Saudara lelaki yang lebih muda.","src":"manual"}],"en":[{"def":"brother ((younger) male sibling)","src":"enwikt"}],"pri":9}
 {"id":"ms_adikong","k":"adikong","pos":["noun"],"ms":[{"def":"Pembantu peribadi kepada pembesar.","src":"mswikt"}],"en":[{"def":"aide-de-camp","note":"military officer","src":"enwikt"}],"pri":14}
-{"id":"ms_adik_perempuan","k":"adik perempuan","pos":["noun"],"en":[{"def":"younger sister","src":"enwikt"}],"pri":8}
+{"id":"ms_adik_perempuan","k":"adik perempuan","pos":["noun"],"ms":[{"def":"Saudara perempuan yang lebih muda.","src":"manual"}],"en":[{"def":"younger sister","src":"enwikt"}],"pri":8}
 {"id":"ms_adik_seibu_sebapa","k":"adik seibu sebapa","pos":["noun"],"en":[{"def":"younger sibling (of the same parents)","src":"manual"}],"pri":1}
 {"id":"ms_adik_sepupu","k":"adik sepupu","pos":["noun"],"en":[{"def":"younger cousin","src":"manual"}],"pri":1}
-{"id":"ms_adik_tiri","k":"adik tiri","pos":["noun"],"en":[{"def":"half brother","note":"male half-sibling","src":"enwikt"}],"pri":8}
+{"id":"ms_adik_tiri","k":"adik tiri","pos":["noun"],"ms":[{"def":"Anak tiri ibu atau bapa yang lebih muda.","src":"manual"}],"en":[{"def":"half brother","note":"male half-sibling","src":"enwikt"}],"pri":8}
 {"id":"ms_adik_tiri_perempuan_(younger)","k":"adik tiri perempuan (younger)","pos":["noun"],"en":[{"def":"stepsister","note":"daughter from the previous marriage of a stepparent","src":"enwikt"}],"pri":8}
 {"id":"ms_adikuasa","k":"adikuasa","pos":["noun"],"root":"kuasa","ms":[{"def":"Kuasa utama atau tertinggi.","src":"mswikt"},{"def":"Negara atau kuasa dengan pengaruh besar terhadap sistem sedunia, terutamanya daripada aspek diplomasi, ketenteraan dsb.","src":"mswikt"}],"en":[{"def":"superpower","src":"enwikt"}],"pri":14}
 {"id":"ms_adikudrati","k":"adikudrati","pos":["noun"],"ms":[{"def":"Yang di luar kekuasaan alam.","src":"mswikt"}],"pri":6}
@@ -336,7 +336,7 @@
 {"id":"ms_aei","k":"aei","pos":["noun"],"ms":[{"def":"Air","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Bagi aei dikaw siket","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_aek","k":"aek","pos":["noun"],"ipa":"[aʲɛʔ]","ms":[{"def":"Air","tag":["Riau"],"src":"mswikt"}],"en":[{"def":"alternative spelling of air (water)","tag":["Pontianak"],"src":"enwikt","of":"air"}],"pri":26}
 {"id":"ms_aer","k":"aer","pos":["noun"],"en":[{"def":"alternative form of air (water)","tag":["Medan"],"src":"enwikt","of":"air"}],"pri":6}
-{"id":"ms_aerial","k":"aerial","pos":["adj"],"en":[{"def":"aerial","note":"taking place in the air","src":"enwikt"}],"pri":8}
+{"id":"ms_aerial","k":"aerial","pos":["adj","noun"],"ms":[{"def":"Alat menerima gelombang radio atau televisyen.","src":"manual","pos":"noun"}],"en":[{"def":"aerial","note":"taking place in the air","src":"enwikt","pos":"adj"}],"pri":8}
 {"id":"ms_aero-","k":"aero-","pos":["prefix"],"ms":[{"def":"Awalan berkenaan udara.","src":"mswikt"}],"pri":6}
 {"id":"ms_aeroangkasa","k":"aeroangkasa","en":[{"def":"aerospace","src":"enwikt"}],"pri":6}
 {"id":"ms_aerob","k":"aerob","pos":["noun","adj"],"en":[{"def":"aerobe","src":"wn","pos":"noun"},{"def":"aerobiosis","src":"wn","pos":"noun"},{"def":"aerobic","src":"wn","pos":"adj"}],"syn":["aerobik"],"pri":1}
@@ -379,7 +379,7 @@
 {"id":"ms_agak","k":"agak","pos":["verb","noun","adv"],"ipa":"/aɡaʔ/","forms":["agaknya","mengagak","mengagakkan","teragak-agak","agakan","agak-agak","beragak","beragak-agak","mengagak-agak","seagak"],"ms":[{"def":"Kira, sangka, rasa.","src":"mswikt","pos":"verb"},{"def":"Boleh dikatakan, dapat dianggap.","src":"mswikt","pos":"verb"},{"def":"Sejenis tumbuhan, Vitex peralata.","src":"mswikt","pos":"noun"}],"en":[{"def":"rather; quite; somewhat; fairly (to a moderate extent or degree)","src":"enwikt","pos":"adv"},{"def":"to guess; to estimate; to suppose","src":"enwikt","pos":"verb"}],"syn":["sedikit","lumayan","teka","kira","telah"],"ex":[{"ms":"Cuaca hari ini agak panas.","en":"The weather today is quite hot.","src":"enwikt"},{"ms":"Rumah baharunya agak besar.","en":"His new house is rather big.","src":"enwikt"},{"ms":"Boleh awak agak apa di dalam kotak ini?","en":"Can you guess what is inside this box?","src":"enwikt"},{"ms":"Saya agak dia tidak akan datang.","en":"I suppose he will not come.","src":"enwikt"}],"pri":56}
 {"id":"ms_agak-agak","k":"agak-agak","pos":["verb"],"root":"agak","en":[{"def":"to guess roughly; probably","src":"enwikt"}],"pri":7}
 {"id":"ms_agak-agaknya","k":"agak-agaknya","pos":["phrase"],"en":[{"def":"by any chance","note":"possibly; perhaps","src":"enwikt"}],"pri":8}
-{"id":"ms_agakan","k":"agakan","pos":["verb"],"root":"agak","en":[{"def":"a guess; an estimation","src":"enwikt"}],"pri":8}
+{"id":"ms_agakan","k":"agakan","pos":["verb","noun"],"root":"agak","ms":[{"def":"Anggaran atau tekaan.","src":"manual","pos":"noun"}],"en":[{"def":"a guess; an estimation","src":"enwikt","pos":"verb"}],"pri":8}
 {"id":"ms_agaknya","k":"agaknya","pos":["adv"],"ipa":"/a.ɡak.ɲa/","root":"agak","ms":[{"def":"Barangkali.","src":"manual"}],"en":[{"def":"perhaps; maybe; probably; I guess","src":"enwikt"}],"syn":["barangkali","mungkin"],"ex":[{"ms":"Agaknya hujan petang ini.","en":"Maybe it will rain this afternoon.","src":"enwikt"},{"ms":"Dia lambat, agaknya jalan sesak.","en":"He is late; probably the road is congested.","src":"enwikt"}],"pri":27}
 {"id":"ms_agal","k":"agal","pos":["noun"],"en":[{"def":"leatherback sea turtle, Dermochelys coriacea","tag":["dated"],"src":"enwikt"}],"syn":["penyu belimbing","kambar","kambau","katung"],"pri":7}
 {"id":"ms_agam","k":"agam","pos":["adj"],"en":[{"def":"sturdy, big and strong, imposing","src":"manual"}],"pri":4}
@@ -460,10 +460,10 @@
 {"id":"ms_Ahli_arkeologi","k":"Ahli arkeologi","ms":[{"def":"Orang yang pakar dalam bidang arkeologi.","src":"mswikt"}],"pri":4}
 {"id":"ms_ahli_arkeologi","k":"ahli arkeologi","pos":["noun"],"en":[{"def":"archaeologist, archeologist","src":"wn"}],"pri":1}
 {"id":"ms_ahli_bahasa","k":"ahli bahasa","pos":["noun"],"en":[{"def":"linguist, linguistic scientist","src":"wn"}],"syn":["ahli linguistik"],"pri":1}
-{"id":"ms_ahli_bedah","k":"ahli bedah","pos":["noun"],"en":[{"def":"a surgeon","src":"enwikt"}],"syn":["pembedah"],"pri":8}
+{"id":"ms_ahli_bedah","k":"ahli bedah","pos":["noun"],"ms":[{"def":"Doktor yang melakukan pembedahan.","src":"manual"}],"en":[{"def":"a surgeon","src":"enwikt"}],"syn":["pembedah"],"pri":8}
 {"id":"ms_ahli_bina_badan","k":"ahli bina badan","pos":["noun"],"en":[{"def":"bodybuilder","src":"enwikt"}],"pri":8}
 {"id":"ms_ahli_biologi","k":"ahli biologi","pos":["noun"],"ms":[{"def":"Orang yang pakar dalam bidang biologi.","src":"mswikt"}],"pri":6}
-{"id":"ms_ahli_bomba","k":"ahli bomba","pos":["noun"],"en":[{"def":"firefighter","src":"enwikt"}],"pri":9}
+{"id":"ms_ahli_bomba","k":"ahli bomba","pos":["noun"],"ms":[{"def":"Orang yang bertugas memadamkan kebakaran.","src":"manual"}],"en":[{"def":"firefighter","src":"enwikt"}],"pri":9}
 {"id":"ms_Ahli_Dewan_Undangan_Negeri","k":"Ahli Dewan Undangan Negeri","pos":["name"],"ms":[{"def":"Orang yang dilantik ke dalam dewan undangan negeri, badan perundangan negeri-negeri Malaysia.","tag":["Malaysia","politik"],"src":"mswikt"}],"pri":4}
 {"id":"ms_ahli_ekonomi","k":"ahli ekonomi","pos":["noun"],"en":[{"def":"economist, economic expert","src":"wn"}],"pri":1}
 {"id":"ms_ahli_falak","k":"ahli falak","pos":["noun"],"en":[{"def":"astronomer","src":"manual"}],"pri":1}
@@ -480,15 +480,15 @@
 {"id":"ms_ahli_linguistik","k":"ahli linguistik","pos":["noun"],"en":[{"def":"linguist, linguistic scientist","src":"wn"}],"syn":["ahli bahasa"],"pri":1}
 {"id":"ms_ahli_matematik","k":"ahli matematik","pos":["noun"],"ms":[{"def":"Orang yang pakar dalam bidang matematik.","src":"mswikt"}],"pri":6}
 {"id":"ms_ahli_negara","k":"ahli negara","ms":[{"def":"Pemerintah negara, negarawan.","src":"mswikt"}],"pri":6}
-{"id":"ms_ahli_nujum","k":"ahli nujum","pos":["noun"],"en":[{"def":"astrologer","note":"one who studies astrology","src":"enwikt"}],"syn":["peramal"],"pri":9}
+{"id":"ms_ahli_nujum","k":"ahli nujum","pos":["noun"],"ms":[{"def":"Orang yang meramal berdasarkan bintang.","src":"manual"}],"en":[{"def":"astrologer","note":"one who studies astrology","src":"enwikt"}],"syn":["peramal"],"pri":9}
 {"id":"ms_ahli_oftamologi","k":"ahli oftamologi","pos":["noun"],"en":[{"def":"ophthalmologist","note":"eye specialist","src":"enwikt"}],"pri":8}
-{"id":"ms_ahli_parlimen","k":"ahli parlimen","pos":["noun"],"en":[{"def":"Member of Parliament","note":"representative","src":"enwikt"}],"pri":9}
+{"id":"ms_ahli_parlimen","k":"ahli parlimen","pos":["noun"],"ms":[{"def":"Wakil rakyat di Parlimen.","src":"manual"}],"en":[{"def":"Member of Parliament","note":"representative","src":"enwikt"}],"pri":9}
 {"id":"ms_ahli_parlimen_bebas","k":"ahli parlimen bebas","pos":["noun"],"ms":[{"def":"Seseorang ahli parlimen yang tidak menyertai sebarang parti politik.","tag":["undang-undang"],"src":"mswikt"}],"pri":6}
 {"id":"ms_ahli_perniagaan","k":"ahli perniagaan","pos":["noun"],"en":[{"def":"businessman","note":"a man in business, one who works at a commercial institution","src":"enwikt"}],"pri":8}
 {"id":"ms_ahli_perubatan","k":"ahli perubatan","pos":["noun"],"ms":[{"def":"Mereka yang terbabit dalam bidang rawatan dan perubatan.","src":"mswikt"}],"syn":["tabib","doktor","pawang","dukun","bomoh"],"pri":6}
 {"id":"ms_ahli_politik","k":"ahli politik","pos":["noun"],"ms":[{"def":"Orang yang terlibat dalam bidang politik.","src":"mswikt"}],"en":[{"def":"politician","note":"one engaged in politics","src":"enwikt"}],"pri":14}
 {"id":"ms_ahli_sains","k":"ahli sains","pos":["noun"],"ms":[{"def":"Orang yang pakar atau berilmu dalam bidang sains.","src":"mswikt"}],"en":[{"def":"scientist","tag":["Malaysia"],"src":"enwikt"}],"syn":["ilmuwan"],"pri":14}
-{"id":"ms_ahli_sejarah","k":"ahli sejarah","pos":["noun"],"en":[{"def":"historian","note":"writer of history","src":"enwikt"}],"pri":8}
+{"id":"ms_ahli_sejarah","k":"ahli sejarah","pos":["noun"],"ms":[{"def":"Orang yang mengkaji sejarah.","src":"manual"}],"en":[{"def":"historian","note":"writer of history","src":"enwikt"}],"pri":8}
 {"id":"ms_ahli_sihir","k":"ahli sihir","pos":["noun"],"ms":[{"def":"Orang yang mengamalkan sihir.","src":"manual"}],"en":[{"def":"witch","note":"person who uses magic","src":"enwikt"},{"def":"wizard","note":"person skilled with magic","src":"enwikt"},{"def":"mage","note":"magician, wizard or sorcerer","src":"enwikt"}],"pri":11}
 {"id":"ms_ahli_silap_mata","k":"ahli silap mata","pos":["noun"],"en":[{"def":"magician","note":"performer of tricks","src":"enwikt"}],"pri":8}
 {"id":"ms_ahli_strategi","k":"ahli strategi","pos":["noun"],"en":[{"def":"strategist","note":"one who devises strategies","src":"enwikt"}],"pri":8}
@@ -521,9 +521,9 @@
 {"id":"ms_air_bah","k":"air bah","pos":["noun"],"ms":[{"def":"Air yang bertakung ketika banjir atau bah.","src":"mswikt"}],"en":[{"def":"floodwater (water of flood)","src":"enwikt"}],"pri":12}
 {"id":"ms_air_batu","k":"air batu","pos":["noun"],"comp":["Zaman Air Batu"],"ms":[{"def":"Air yang mengeras menjadi suatu pepejal; ais.","src":"mswikt"}],"en":[{"def":"ice","src":"enwikt"}],"syn":["ais","es"],"ex":[{"ms":"Satu air Milo ngan air batu.","en":"One Milo with ice.","src":"enwikt"}],"pri":15}
 {"id":"ms_air_batu_campur","k":"air batu campur","pos":["noun"],"en":[{"def":"a type of dessert that is made from a mixture shaved ice and various other things such as red bean as cendol","src":"enwikt"}],"pri":6}
-{"id":"ms_air_bawah_tanah","k":"air bawah tanah","pos":["noun"],"en":[{"def":"groundwater","src":"enwikt"}],"pri":8}
+{"id":"ms_air_bawah_tanah","k":"air bawah tanah","pos":["noun"],"ms":[{"def":"Air yang terkumpul di bawah permukaan tanah.","src":"manual"}],"en":[{"def":"groundwater","src":"enwikt"}],"pri":8}
 {"id":"ms_air_berat","k":"air berat","pos":["noun"],"en":[{"def":"deuterium oxide, heavy water","src":"wn"}],"pri":1}
-{"id":"ms_air_beriak_tanda_tak_dalam","k":"air beriak tanda tak dalam","pos":["phrase"],"alt":["air beriak tanda tidak dalam"],"en":[{"def":"empty vessels make the most sound","src":"enwikt"}],"pri":8}
+{"id":"ms_air_beriak_tanda_tak_dalam","k":"air beriak tanda tak dalam","pos":["phrase"],"alt":["air beriak tanda tidak dalam"],"ms":[{"def":"Orang yang banyak cakap biasanya kurang ilmunya.","src":"manual"}],"en":[{"def":"empty vessels make the most sound","src":"enwikt"}],"pri":8}
 {"id":"ms_air_berkarbonat","k":"air berkarbonat","pos":["noun"],"ms":[{"def":"Air yang dilarutkan karbon dioksida ke dalamnya.","src":"mswikt"}],"pri":6}
 {"id":"ms_air_besar","k":"air besar","pos":["noun"],"ms":[{"def":"Tahi; bahan kumuh yang keluar dari dubur.","src":"mswikt"}],"en":[{"def":"excrement, faeces, poop","tag":["informal"],"src":"enwikt"}],"pri":14}
 {"id":"ms_air_botol","k":"air botol","pos":["noun"],"ms":[{"def":"Air yang diproses lalu disimpan dalam botol sebagai minuman.","src":"mswikt"}],"en":[{"def":"bottled water","src":"enwikt"}],"pri":14}
@@ -539,27 +539,27 @@
 {"id":"ms_air_hujan","k":"air hujan","pos":["noun"],"ms":[{"def":"Air yang turun ketika hujan.","src":"mswikt"}],"pri":6}
 {"id":"ms_air_kecil","k":"air kecil","pos":["noun"],"ipa":"/air kət͡ʃil/","ms":[{"def":"Air kencing; bahan kumuh cecair yang dibuang dari badan.","src":"mswikt"}],"en":[{"def":"Urine (liquid excrement)","tag":["physiology","informal"],"src":"enwikt"}],"syn":["air kencing","air kemih","air seni","najis kecil","urin"],"pri":14}
 {"id":"ms_air_kelapa","k":"air kelapa","pos":["noun"],"en":[{"def":"coconut water","note":"clear liquid found inside immature coconuts","src":"enwikt"}],"pri":8}
-{"id":"ms_air_kelonyor","k":"air kelonyor","pos":["noun"],"en":[{"def":"cologne","note":"eau de Cologne","src":"enwikt"}],"pri":8}
+{"id":"ms_air_kelonyor","k":"air kelonyor","pos":["noun"],"ms":[{"def":"Minyak wangi yang cair.","src":"manual"}],"en":[{"def":"cologne","note":"eau de Cologne","src":"enwikt"}],"pri":8}
 {"id":"ms_air_kemih","k":"air kemih","pos":["noun"],"ipa":"/air.kəmih/","ms":[{"def":"Air kencing; bendalir kumuh yang dibuang dari badan.","src":"mswikt"}],"en":[{"def":"Urine (liquid excrement)","tag":["physiology"],"src":"enwikt"}],"syn":["air kecil","air kencing","air seni","najis kecil","urin"],"pri":14}
 {"id":"ms_air_kencing","k":"air kencing","pos":["noun"],"ipa":"/air.kənt͡ʃiŋ/","ms":[{"def":"Suatu air najis, lazimnya berwarna kuning yang dikeluarkan daripada badan.","src":"mswikt"}],"en":[{"def":"Urine (liquid excrement)","tag":["physiology"],"src":"enwikt"}],"syn":["air kecil","air kemih","air seni","najis kecil","urin"],"pri":15}
 {"id":"ms_air_ketul","k":"air ketul","pos":["noun"],"ms":[{"def":"Ais, air batu","src":"mswikt"}],"pri":6}
 {"id":"ms_air_kosong","k":"air kosong","en":[{"def":"plain water","src":"enwikt"}],"pri":6}
 {"id":"ms_air_laici","k":"air laici","pos":["noun"],"ms":[{"def":"Suatu air atau jus yang diperbuat daripada buah laici.","src":"mswikt"}],"pri":6}
 {"id":"ms_air_laut","k":"air laut","pos":["noun"],"ms":[{"def":"Air yang berasal dari laut.","src":"mswikt"}],"en":[{"def":"seawater","src":"enwikt"}],"pri":14}
-{"id":"ms_air_lebah","k":"air lebah","pos":["noun"],"en":[{"def":"honey","note":"sweet substance produced by bees","src":"enwikt"}],"pri":8}
+{"id":"ms_air_lebah","k":"air lebah","pos":["noun"],"ms":[{"def":"Madu.","src":"manual"}],"en":[{"def":"honey","note":"sweet substance produced by bees","src":"enwikt"}],"pri":8}
 {"id":"ms_air_lembut","k":"air lembut","pos":["noun"],"ipa":"[a.je(r) ləm.bot]","en":[{"def":"soft water","tag":["chemistry"],"src":"enwikt"}],"ant":["air liat"],"pri":8}
-{"id":"ms_air_liat","k":"air liat","pos":["noun"],"ipa":"[a.je(r) li.jat]","en":[{"def":"hard water","tag":["chemistry"],"src":"enwikt"}],"ant":["air lembut"],"pri":8}
+{"id":"ms_air_liat","k":"air liat","pos":["noun"],"ipa":"[a.je(r) li.jat]","ms":[{"def":"Air yang mengandungi banyak mineral.","src":"manual"}],"en":[{"def":"hard water","tag":["chemistry"],"src":"enwikt"}],"ant":["air lembut"],"pri":8}
 {"id":"ms_air_liur","k":"air liur","pos":["noun"],"en":[{"def":"spit, saliva, spittle","src":"wn"},{"def":"dribble, drool, slobber","src":"wn"}],"syn":["ludah"],"pri":1}
 {"id":"ms_air_ludah","k":"air ludah","pos":["noun"],"en":[{"def":"spit, saliva, spittle","src":"wn"}],"syn":["ludah","air liur","liur"],"pri":1}
 {"id":"ms_air_mani","k":"air mani","pos":["noun"],"ms":[{"def":"Sejenis bendalir badan yang mengandungi sperma, dan dipancut dari zakar dalam rangsangan seksual.","src":"mswikt"}],"en":[{"def":"semen","src":"enwikt"},{"def":"sperm","src":"enwikt"}],"syn":["sperma"],"pri":13}
 {"id":"ms_air_masin","k":"air masin","pos":["noun"],"ms":[{"def":"Sebarang air yang bersifat masin atau memiliki garam terlarut, terutamanya air di laut.","src":"mswikt"}],"en":[{"def":"saltwater, seawater","src":"enwikt"}],"ant":["air tawar"],"pri":13}
 {"id":"ms_air_mata","k":"air mata","pos":["noun"],"ms":[{"def":"Suatu cecair masin yang terbit dari mata ketika menangis.","src":"mswikt"}],"en":[{"def":"tear (drop of clear salty liquid from the eyes)","src":"enwikt"}],"pri":15}
-{"id":"ms_air_mata_buaya","k":"air mata buaya","pos":["noun"],"en":[{"def":"crocodile tear","note":"tear shed falsely","src":"enwikt"}],"pri":9}
+{"id":"ms_air_mata_buaya","k":"air mata buaya","pos":["noun"],"ms":[{"def":"Tangisan yang pura-pura.","src":"manual"}],"en":[{"def":"crocodile tear","note":"tear shed falsely","src":"enwikt"}],"pri":9}
 {"id":"ms_air_mawar","k":"air mawar","pos":["noun"],"ms":[{"def":"Air yang diperbuat daripada bunga mawar, dan berbau wangi.","src":"mswikt"}],"en":[{"def":"rosewater","src":"enwikt"}],"pri":14}
 {"id":"ms_air_memancur","k":"air memancur","pos":["noun"],"en":[{"def":"waterfall","note":"flow of water over the edge of a cliff","src":"enwikt"}],"pri":8}
 {"id":"ms_air_mineral","k":"air mineral","pos":["noun"],"ms":[{"def":"Air yang memiliki zat-zat diperlukan badan secara semula jadi; lazimnya sebagai minuman.","src":"mswikt"}],"en":[{"def":"mineral water","src":"enwikt"}],"syn":["air galian"],"pri":14}
 {"id":"ms_air_minum","k":"air minum","pos":["noun"],"ipa":"/air minum/","ms":[{"def":"Air untuk diminum.","src":"mswikt"}],"en":[{"def":"drinking water","src":"enwikt"}],"syn":["air minuman"],"pri":14}
-{"id":"ms_air_minuman","k":"air minuman","pos":["noun"],"en":[{"def":"drinking water","note":"water for human consumption","src":"enwikt"}],"pri":8}
+{"id":"ms_air_minuman","k":"air minuman","pos":["noun"],"ms":[{"def":"Air untuk diminum.","src":"manual"}],"en":[{"def":"drinking water","note":"water for human consumption","src":"enwikt"}],"pri":8}
 {"id":"ms_air_muka","k":"air muka","pos":["noun"],"ms":[{"def":"Rupa wajah yang menunjukkan perasaan.","src":"manual"}],"en":[{"def":"face","note":"public image","src":"enwikt"}],"syn":["rupa","wajah","paras","muka"],"pri":10}
 {"id":"ms_air_mutlak","k":"air mutlak","pos":["noun"],"ms":[{"def":"Beberapa jenis air semula jadi yang dikatakan suci dan oleh itu, layak digunakan dalam penyucian diri seperti wuduk dan mandi wajib.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_air_oren","k":"air oren","ms":[{"def":"Air perahan buah oren.","src":"mswikt"}],"pri":6}
@@ -576,15 +576,15 @@
 {"id":"ms_air_Serani","k":"air Serani","en":[{"def":"baptism water","src":"enwikt"}],"pri":4}
 {"id":"ms_air_setan","k":"air setan","pos":["noun"],"ms":[{"def":"Minuman yang memberi mabuk; minuman keras.","tag":["kiasan","bahasa basahan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_air_soda","k":"air soda","pos":["noun"],"en":[{"def":"seltzer, soda water, carbonated water","src":"wn"}],"pri":1}
-{"id":"ms_air_soya","k":"air soya","pos":["noun"],"en":[{"def":"soy milk","note":"beverage made from soybeans","src":"enwikt"}],"pri":8}
+{"id":"ms_air_soya","k":"air soya","pos":["noun"],"ms":[{"def":"Minuman daripada kacang soya.","src":"manual"}],"en":[{"def":"soy milk","note":"beverage made from soybeans","src":"enwikt"}],"pri":8}
 {"id":"ms_air_suam","k":"air suam","en":[{"def":"warm water for drinking","src":"enwikt"}],"pri":6}
 {"id":"ms_air_suci","k":"air suci","pos":["noun"],"ms":[{"def":"Air yang digunakan oleh paderi khusus dalam ibadah Kristian seperti pembaptisan.","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"holy water: In certain Christian churches, water that has been sanctified by a priest or bishop for the purpose of baptism or for the blessing of persons, places, or things","src":"enwikt"}],"syn":["air pawitera"],"pri":14}
 {"id":"ms_air_suling","k":"air suling","pos":["noun"],"ms":[{"def":"Air yang diproses agar tulen daripada sebarang bendasing melalui penyulingan, kadangkala termasuk bebas daripada zat-zat dan zarah selain molekul air.","src":"mswikt"}],"en":[{"def":"distilled water","note":"water that has been purified by distillation","src":"enwikt"}],"pri":14}
 {"id":"ms_air_surut","k":"air surut","pos":["noun"],"ms":[{"def":"Kejadian paras air di pesisir menurun.","src":"mswikt"}],"en":[{"def":"low tide, ebb tide","src":"manual"}],"ant":["air pasang"],"pri":7}
 {"id":"ms_air_susu","k":"air susu","pos":["noun"],"en":[{"def":"milk","src":"manual"}],"syn":["susu"],"pri":2}
-{"id":"ms_air_tanah","k":"air tanah","pos":["noun"],"en":[{"def":"groundwater","src":"enwikt"}],"pri":8}
+{"id":"ms_air_tanah","k":"air tanah","pos":["noun"],"ms":[{"def":"Air di bawah permukaan tanah.","src":"manual"}],"en":[{"def":"groundwater","src":"enwikt"}],"pri":8}
 {"id":"ms_air_tangan","k":"air tangan","pos":["noun"],"en":[{"def":"cooking or dish made by somebody's hard work","src":"enwikt"}],"pri":6}
-{"id":"ms_air_tauhu","k":"air tauhu","pos":["noun"],"en":[{"def":"soy milk (beverage extracted from soy beans)","tag":["Malay Peninsular"],"src":"enwikt"}],"syn":["air soya","susu soya"],"pri":8}
+{"id":"ms_air_tauhu","k":"air tauhu","pos":["noun"],"ms":[{"def":"Minuman daripada kacang soya.","src":"manual"}],"en":[{"def":"soy milk (beverage extracted from soy beans)","tag":["Malay Peninsular"],"src":"enwikt"}],"syn":["air soya","susu soya"],"pri":8}
 {"id":"ms_air_tawar","k":"air tawar","pos":["noun"],"ms":[{"def":"Air dengan kandungan garam yang amat sedikit dibandingkan dengan air masin.","src":"mswikt"}],"en":[{"def":"freshwater","note":"living in fresh water","src":"enwikt"}],"pri":16}
 {"id":"ms_air_terjun","k":"air terjun","pos":["noun"],"ms":[{"def":"Suatu ciri geografi berupakan sungai atau badan air yang jatuh dari tempat tinggi secara berterusan.","src":"mswikt"}],"en":[{"def":"waterfall (flow of water over the edge of a cliff)","src":"enwikt"}],"pri":15}
 {"id":"ms_Air_Terjun_Niagara","k":"Air Terjun Niagara","pos":["name"],"en":[{"def":"Niagara Falls","note":"waterfalls","src":"enwikt"}],"pri":6}
@@ -626,7 +626,7 @@
 {"id":"ms_ajuk","k":"ajuk","pos":["verb"],"ms":[{"def":"Meniru perbuatan dll. seseorang untuk ejek atau merendahkan orang lain.","src":"mswikt"}],"pri":6}
 {"id":"ms_ajukan","k":"ajukan","pos":["noun"],"en":[{"def":"imitation, mimicry","src":"manual"}],"pri":1}
 {"id":"ms_ajung","k":"ajung","pos":["noun"],"en":[{"def":"junk","note":"Chinese sailing vessel","src":"enwikt"}],"pri":8}
-{"id":"ms_ajutan","k":"ajutan","pos":["noun"],"en":[{"def":"adjutant","note":"lower-ranking officer","src":"enwikt"}],"pri":9}
+{"id":"ms_ajutan","k":"ajutan","pos":["noun"],"ms":[{"def":"Pegawai tentera yang membantu pegawai atasan.","src":"manual"}],"en":[{"def":"adjutant","note":"lower-ranking officer","src":"enwikt"}],"pri":9}
 {"id":"ms_a/k","k":"a/k","pos":["noun"],"en":[{"def":"abbreviation of anak kepada","src":"enwikt"}],"pri":6}
 {"id":"ms_akad","k":"akad","pos":["noun"],"ms":[{"def":"Suatu perkara yang disetujui secara rasmi antara pelbagai pihak.","src":"mswikt"}],"en":[{"def":"contract, agreement","src":"manual"}],"pri":7}
 {"id":"ms_akademi","k":"akademi","pos":["noun"],"ms":[{"def":"Tempat pengajian dalam bidang khusus.","src":"manual"}],"en":[{"def":"academy","src":"enwikt"}],"syn":["maktab"],"pri":13}
@@ -637,7 +637,7 @@
 {"id":"ms_akah","k":"akah","pos":["noun"],"en":[{"def":"turtle","note":"land or marine reptile with a shell","src":"enwikt"}],"pri":8}
 {"id":"ms_akak","k":"akak","pos":["noun"],"ipa":"/akaʔ/","ms":[{"def":"Kakak","src":"mswikt"},{"def":"Kata sapaan atau panggilan untuk saudara perempuan yang lebih tua; kakak.","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"older sister","src":"enwikt"},{"def":"older sibling (rare)","src":"enwikt"},{"def":"term of address for a female acquaintance who is a bit older","src":"enwikt"}],"syn":["kakak"],"ex":[{"ms":"Akak nak pegi ke pasar jam berapo?","src":"mswikt","s":1},{"ms":"Tolong bagi kue ko kat akak kau.","src":"mswikt","s":1}],"pri":31}
 {"id":"ms_akal","k":"akal","pos":["noun"],"forms":["berakal","mengakali","mengakalkan","seakal-akal"],"comp":["hilang akal","masuk akal","akal budi","akal bulus","akal kancil","habis akal","panjang akal"],"ms":[{"def":"Kebolehan berfikir dan memahami.","src":"manual"},{"def":"Cara untuk menyelesaikan masalah.","src":"manual"},{"def":"Tipu daya.","src":"manual"}],"en":[{"def":"mind; intellect; reason; logic (the faculty of reasoning and understanding)","src":"enwikt"},{"def":"idea, way, solution","src":"enwikt"},{"def":"trick, deception","src":"enwikt"}],"syn":["fikiran","minda","helah","muslihat","taktik","cara"],"ex":[{"ms":"Manusia ialah makhluk yang berakal.","en":"Humans are beings with minds.","src":"enwikt"},{"ms":"Aku ada satu akal.","en":"I have an idea.","src":"enwikt"},{"ms":"Sang Harimau terperdaya lagi oleh akal Sang Kancil.","en":"Tiger has yet again fallen for Mousedeer's tricks.","src":"enwikt"}],"pri":48}
-{"id":"ms_akal_budi","k":"akal budi","en":[{"def":"common sense; sound judgment","src":"enwikt"}],"pri":8}
+{"id":"ms_akal_budi","k":"akal budi","ms":[{"def":"Fikiran yang sihat.","src":"manual"}],"en":[{"def":"common sense; sound judgment","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_akal_bulus","k":"akal bulus","en":[{"def":"cunning trick; sly tactic","src":"enwikt"}],"pri":6}
 {"id":"ms_akal_halus","k":"akal halus","en":[{"def":"cunning; clever subtlety","src":"enwikt"}],"pri":6}
 {"id":"ms_akal_kancil","k":"akal kancil","en":[{"def":"cunning trick","src":"enwikt"}],"pri":6}
@@ -653,20 +653,20 @@
 {"id":"ms_akar_kayu_manis","k":"akar kayu manis","pos":["noun"],"en":[{"def":"licorice, liquorice root","src":"manual"}],"syn":["likuoris"],"pri":1}
 {"id":"ms_akar_kuasa_dua","k":"akar kuasa dua","en":[{"def":"square root","src":"enwikt"}],"pri":6}
 {"id":"ms_akar_kucing","k":"akar kucing","ms":[{"def":"Sejenis tumbuhan, Toddalia acuclata.","src":"mswikt"}],"pri":6}
-{"id":"ms_akar_manis","k":"akar manis","pos":["noun"],"en":[{"def":"licorice","note":"plant","src":"enwikt"}],"pri":8}
+{"id":"ms_akar_manis","k":"akar manis","pos":["noun"],"ms":[{"def":"Akar tumbuhan yang dibuat ubat atau gula-gula.","src":"manual"}],"en":[{"def":"licorice","note":"plant","src":"enwikt"}],"pri":8}
 {"id":"ms_akar_parsi","k":"akar parsi","pos":["noun"],"en":[{"def":"asparagus","note":"asparagus plant, Asparagus officinalis","src":"enwikt"}],"pri":8}
 {"id":"ms_akar_saderi","k":"akar saderi","pos":["noun"],"en":[{"def":"celeriac","note":"form of celery","src":"enwikt"}],"pri":8}
 {"id":"ms_akar_seladeri","k":"akar seladeri","pos":["noun"],"en":[{"def":"celeriac","note":"form of celery","src":"enwikt"}],"pri":8}
 {"id":"ms_akar_serabut","k":"akar serabut","pos":["noun"],"ms":[{"def":"Jenis akar pokok yang tidak memiliki satu batang akar tunjang.","src":"mswikt"}],"pri":6}
 {"id":"ms_akar_tiga_cabang","k":"akar tiga cabang","pos":["noun"],"ms":[{"def":"Sejenis buah-buahan liar seakan-akan timun yang ditemui di dalam hutan; nama saintifiknya Trichosanthes wawrae","src":"mswikt"}],"pri":6}
 {"id":"ms_akar_tunjang","k":"akar tunjang","pos":["noun"],"ms":[{"def":"Jenis akar pokok yang bercirikan adanya satu akar besar pusat.","src":"mswikt"}],"en":[{"def":"taproot","src":"enwikt"}],"pri":12}
-{"id":"ms_akar_umbi","k":"akar umbi","pos":["noun"],"en":[{"def":"grass roots","tag":["politics"],"src":"enwikt"}],"pri":8}
+{"id":"ms_akar_umbi","k":"akar umbi","pos":["noun"],"ms":[{"def":"Rakyat biasa dalam masyarakat.","src":"manual"}],"en":[{"def":"grass roots","tag":["politics"],"src":"enwikt"}],"pri":8}
 {"id":"ms_akas","k":"akas","pos":["noun","adj"],"ms":[{"def":"Perkara yang lawan dengan suatu perkara asal.","src":"mswikt","pos":"noun"},{"def":"Gaya gerakan atau perbuatan yang pantas atau cepat.","src":"mswikt","pos":"adj"}],"en":[{"def":"opposite, reverse","src":"manual","pos":"adj"},{"def":"nimble, deft","src":"manual","pos":"adj"}],"pri":7}
 {"id":"ms_akasia","k":"akasia","pos":["noun"],"en":[{"def":"acacia","note":"shrub or tree","src":"enwikt"}],"pri":8}
 {"id":"ms_akaun","k":"akaun","pos":["noun"],"forms":["perakaunan"],"comp":["akaun bank","akaun semasa","akaun beku","akaun simpanan","akaun T","akaun bersama","akaun lapuk","akaun luput","akaun pendapatan dan perbelanjaan","akaun penerima sahaja","akaun untung rugi"],"ms":[{"def":"Penyata tentang wang yang diterima","src":"mswikt"},{"def":"Simpanan wang di bank","src":"mswikt"}],"en":[{"def":"an account","src":"enwikt"},{"def":"a registry of pecuniary transactions; a written or printed statement of business dealings or debts and credits, and also of other things subjected to a reckoning or review","tag":["accounting"],"src":"enwikt"},{"def":"a bank account","tag":["banking"],"src":"enwikt"},{"def":"a user account","tag":["computing","internet"],"src":"enwikt"},{"def":"Savings stored in a bank and the records related with it","tag":["banking"],"src":"enwikt"},{"def":"the field or subject of accounting","tag":["informal"],"src":"enwikt"}],"syn":["perakaunan","kira-kira"],"ex":[{"ms":"akaun Maybank","en":"Maybank account","src":"enwikt"},{"ms":"akaun YouTube","en":"YouTube account","src":"enwikt"}],"pri":38}
-{"id":"ms_akaun_bank","k":"akaun bank","en":[{"def":"bank account","src":"enwikt"}],"pri":8}
+{"id":"ms_akaun_bank","k":"akaun bank","ms":[{"def":"Rekod simpanan wang di bank.","src":"manual"}],"en":[{"def":"bank account","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_akaun_beku","k":"akaun beku","en":[{"def":"frozen account","src":"enwikt"}],"pri":6}
-{"id":"ms_akaun_semasa","k":"akaun semasa","en":[{"def":"transaction account","src":"enwikt"}],"pri":8}
+{"id":"ms_akaun_semasa","k":"akaun semasa","ms":[{"def":"Akaun bank yang menggunakan cek.","src":"manual"}],"en":[{"def":"transaction account","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_akaun_simpanan","k":"akaun simpanan","pos":["noun"],"en":[{"def":"savings account","src":"enwikt"}],"pri":6}
 {"id":"ms_akauntabiliti","k":"akauntabiliti","pos":["noun"],"en":[{"def":"accountability: The state of being accountable; liability to be called on to render an account; accountableness; responsible for; answerable for","src":"enwikt"}],"pri":8}
 {"id":"ms_akauntan","k":"akauntan","pos":["noun"],"ms":[{"def":"Orang yang menyediakan atau memeriksa akaun.","src":"manual"}],"en":[{"def":"accountant","src":"enwikt"}],"syn":["pengawal","jurukira"],"pri":16}
@@ -692,9 +692,9 @@
 {"id":"ms_akhir_tahun","k":"akhir tahun","pos":["noun"],"ms":[{"def":"Waktu akhir atau sekitar sebelum tamat suatu tahun.","src":"mswikt"}],"en":[{"def":"year-end","note":"on the end of the year","src":"enwikt"}],"pri":14}
 {"id":"ms_akhirul_kalam","k":"akhirul kalam","pos":["adv"],"ms":[{"def":"Ejaan alternatif bagi akhirulkalam","of":"akhirulkalam","src":"mswikt"}],"pri":2}
 {"id":"ms_akhirulkalam","k":"akhirulkalam","pos":["adv"],"ms":[{"def":"Sebagai penutup, akhirnya (biasanya dipakai sebagai penutup surat, huraian dan lain-lain).","src":"mswikt"}],"en":[{"def":"finally, in conclusion","src":"manual"}],"syn":["akhirnya","akhir sekali"],"pri":13}
-{"id":"ms_akhir_zaman","k":"akhir zaman","pos":["noun"],"en":[{"def":"end of times","src":"enwikt"}],"pri":8}
+{"id":"ms_akhir_zaman","k":"akhir zaman","pos":["noun"],"ms":[{"def":"Masa hampir berlakunya kiamat.","src":"manual"}],"en":[{"def":"end of times","src":"enwikt"}],"pri":8}
 {"id":"ms_akhlak","k":"akhlak","pos":["noun"],"forms":["berakhlak"],"comp":["ilmu akhlak","pengawai akhlak"],"ms":[{"def":"Kelakuan atau tatasusila seseorang.","src":"mswikt"}],"en":[{"def":"character, morals, ethics","src":"enwikt"}],"syn":["budi pekerti","kelakuan"],"pri":35}
-{"id":"ms_aki","k":"aki","pos":["noun"],"forms":["aki-aki"],"en":[{"def":"grandfather","src":"enwikt"}],"syn":["datuk"],"pri":8}
+{"id":"ms_aki","k":"aki","pos":["noun"],"forms":["aki-aki"],"ms":[{"def":"Datuk.","src":"manual"}],"en":[{"def":"grandfather","src":"enwikt"}],"syn":["datuk"],"pri":8}
 {"id":"ms_akibat","k":"akibat","pos":["noun"],"forms":["mengakibatkan"],"ms":[{"def":"Kesudahan akhir yang terbit daripada suatu perbuatan atau perkara.","src":"mswikt"}],"en":[{"def":"result; consequence","src":"enwikt"}],"pri":66}
 {"id":"ms_akibatnya","k":"akibatnya","pos":["adv"],"en":[{"def":"as a result, consequently","src":"manual"}],"pri":1}
 {"id":"ms_akidah","k":"akidah","pos":["noun"],"ms":[{"def":"Asas ilmu Islam berkenaan keimanan dan kepercayaan kepada Allah.","tag":["Islam"],"src":"mswikt"},{"def":"Kepercayaan seseorang dalam agama.","tag":["agama"],"src":"mswikt"}],"en":[{"def":"faith, creed (in Islam)","src":"manual"}],"pri":7}
@@ -709,11 +709,11 @@
 {"id":"ms_akne","k":"akne","pos":["noun"],"en":[{"def":"acne","src":"wn","tag":["Indonesian"]}],"syn":["jerawat"],"pri":1}
 {"id":"ms_akolia","k":"akolia","pos":["noun"],"en":[{"def":"acholia","src":"manual"}],"pri":1}
 {"id":"ms_akolit","k":"akolit","pos":["noun"],"en":[{"def":"acolyte","src":"enwikt"}],"pri":8}
-{"id":"ms_akomodasi","k":"akomodasi","pos":["noun"],"en":[{"def":"accommodation","note":"lodging","src":"enwikt"}],"syn":["penyesuaian","pelarasan","pengubahsuaian"],"pri":9}
+{"id":"ms_akomodasi","k":"akomodasi","pos":["noun"],"ms":[{"def":"Tempat tinggal atau penyesuaian.","src":"manual"}],"en":[{"def":"accommodation","note":"lodging","src":"enwikt"}],"syn":["penyesuaian","pelarasan","pengubahsuaian"],"pri":9}
 {"id":"ms_akordion","k":"akordion","pos":["noun"],"en":[{"def":"accordion","src":"enwikt"}],"pri":8}
 {"id":"ms_Akrab","k":"Akrab","pos":["name"],"ms":[{"def":"Buruj dan zodiak Scorpio.","src":"manual"}],"en":[{"def":"Scorpio","note":"astrological sign","src":"enwikt"},{"def":"Scorpius","note":"constellation","src":"enwikt"}],"pri":13}
 {"id":"ms_akrab","k":"akrab","pos":["adj"],"forms":["keakraban"],"ms":[{"def":"Rapat dariapada aspek hubungan atau persahabatan.","src":"mswikt"}],"en":[{"def":"staunch","note":"dependable, loyal, reliable, trustworthy","src":"enwikt"}],"syn":["terkenal"],"pri":26}
-{"id":"ms_akreditasi","k":"akreditasi","pos":["noun"],"en":[{"def":"accreditation","note":"giving of credentials","src":"enwikt"}],"syn":["pentauliahan"],"pri":8}
+{"id":"ms_akreditasi","k":"akreditasi","pos":["noun"],"ms":[{"def":"Pengiktirafan rasmi.","src":"manual"}],"en":[{"def":"accreditation","note":"giving of credentials","src":"enwikt"}],"syn":["pentauliahan"],"pri":8}
 {"id":"ms_akrilat","k":"akrilat","pos":["noun"],"en":[{"def":"acrylate","note":"salt or ester of acrylic acid","src":"enwikt"}],"pri":8}
 {"id":"ms_akrilik","k":"akrilik","pos":["noun"],"en":[{"def":"acrylic, acrylate resin, acrylic resin","src":"wn"}],"pri":1}
 {"id":"ms_akrobat","k":"akrobat","pos":["noun"],"en":[{"def":"acrobat","src":"wn"},{"def":"tumbler","src":"wn"}],"pri":7}
@@ -762,16 +762,16 @@
 {"id":"ms_akuan_berkanun","k":"akuan berkanun","pos":["noun"],"en":[{"def":"statutory declaration","note":"legal document","src":"enwikt"}],"pri":8}
 {"id":"ms_akuaponik","k":"akuaponik","pos":["noun"],"en":[{"def":"aquaponics","note":"system that combines aquaculture with hydroponics","src":"enwikt"}],"pri":8}
 {"id":"ms_akua_regia","k":"akua regia","pos":["noun"],"en":[{"def":"aqua regia","note":"mixture of acids","src":"enwikt"}],"pri":8}
-{"id":"ms_akuarium","k":"akuarium","pos":["noun","adj"],"en":[{"def":"aquarium","src":"enwikt","pos":"noun"},{"def":"clear, not-tinted (of car glass)","tag":["slang"],"src":"enwikt","pos":"adj"}],"pri":10}
+{"id":"ms_akuarium","k":"akuarium","pos":["noun","adj"],"ms":[{"def":"Bekas kaca untuk memelihara ikan.","src":"manual","pos":"noun"}],"en":[{"def":"aquarium","src":"enwikt","pos":"noun"},{"def":"clear, not-tinted (of car glass)","tag":["slang"],"src":"enwikt","pos":"adj"}],"pri":10}
 {"id":"ms_Akuarius","k":"Akuarius","pos":["name"],"en":[{"def":"Aquarius","note":"constellation","src":"enwikt"}],"pri":7}
 {"id":"ms_akuatik","k":"akuatik","pos":["adj"],"ms":[{"def":"Tinggal atau membesar di dalam atau berdekatan air.","src":"mswikt"}],"en":[{"def":"aquatic","note":"Berkaitan dengan air","src":"mswikt"}],"syn":["air"],"pri":31}
 {"id":"ms_aku_benci_akan_engkau","k":"aku benci akan engkau","pos":["phrase"],"en":[{"def":"I hate you","note":"expression of intense dislike","src":"enwikt"}],"pri":8}
 {"id":"ms_aku_cinta_padamu","k":"aku cinta padamu","pos":["phrase"],"en":[{"def":"I love you","note":"affirmation of romantic feeling","src":"enwikt"}],"pri":8}
-{"id":"ms_akueduk","k":"akueduk","pos":["noun"],"en":[{"def":"aqueduct","note":"an artificial channel conveying water","src":"enwikt"}],"pri":9}
+{"id":"ms_akueduk","k":"akueduk","pos":["noun"],"ms":[{"def":"Saluran air di atas jambatan.","src":"manual"}],"en":[{"def":"aqueduct","note":"an artificial channel conveying water","src":"enwikt"}],"pri":9}
 {"id":"ms_akueus","k":"akueus","pos":["adj"],"en":[{"def":"aqueous","note":"consisting mainly of water","src":"enwikt"}],"pri":8}
 {"id":"ms_akuk","k":"akuk","pos":["noun"],"ms":[{"def":"Sejenis penyakit yang dihidapi oleh ayam","src":"mswikt"}],"pri":6}
 {"id":"ms_aku_(ku,_ku-)","k":"aku (ku, ku-)","pos":["pron"],"en":[{"def":"I","note":"personal pronoun","src":"enwikt"}],"pri":8}
-{"id":"ms_akulturasi","k":"akulturasi","pos":["noun"],"en":[{"def":"acculturation","note":"process by which the culture of an isolated society changes","src":"enwikt"}],"pri":9}
+{"id":"ms_akulturasi","k":"akulturasi","pos":["noun"],"ms":[{"def":"Percampuran unsur budaya yang berlainan.","src":"manual"}],"en":[{"def":"acculturation","note":"process by which the culture of an isolated society changes","src":"enwikt"}],"pri":9}
 {"id":"ms_akum","k":"akum","pos":["intj"],"ms":[{"def":"Singkatan bagi assalamualaikum","tag":["mesej"],"of":"assalamualaikum","src":"mswikt"}],"pri":2}
 {"id":"ms_akumulator","k":"akumulator","pos":["noun"],"ms":[{"def":"Sejenis bateri sel basah.","tag":["elektrik"],"src":"mswikt"},{"def":"Suatu bekas yang menyimpan cecair bagi tujuan penggunaan hidraulik.","tag":["kejuruteraan"],"src":"mswikt"}],"en":[{"def":"accumulator","note":"wet-cell storage battery","src":"enwikt"}],"syn":["bateri","pengumpul"],"pri":20}
 {"id":"ms_akupunktur","k":"akupunktur","pos":["noun"],"en":[{"def":"acupuncture","note":"insertion of needles for remedial purposes","src":"enwikt"}],"pri":8}
@@ -779,7 +779,7 @@
 {"id":"ms_aku_sayang_akan_engkau","k":"aku sayang akan engkau","pos":["phrase"],"en":[{"def":"I love you","note":"affirmation of affection or deep caring","src":"enwikt"}],"pri":8}
 {"id":"ms_akustik","k":"akustik","pos":["noun","adj"],"ms":[{"def":"Bidang fizik mengenai sifat-sifat bunyi dan gelombang bunyi.","tag":["fizik"],"src":"mswikt","pos":"noun"}],"en":[{"def":"acoustics","src":"enwikt","pos":"noun"},{"def":"acoustic (pertaining to hearing or the science of sounds)","src":"enwikt","pos":"adj"}],"pri":16}
 {"id":"ms_aku_suka_akan_engkau","k":"aku suka akan engkau","pos":["phrase"],"en":[{"def":"I like you","src":"enwikt"}],"pri":8}
-{"id":"ms_akut","k":"akut","pos":["adj"],"en":[{"def":"acute","note":"(medicine) of an abnormal condition of recent or sudden onset","src":"enwikt"}],"syn":["mendadak","tenat"],"pri":10}
+{"id":"ms_akut","k":"akut","pos":["adj"],"ms":[{"def":"Sangat teruk atau berlaku secara tiba-tiba.","src":"manual"}],"en":[{"def":"acute","note":"(medicine) of an abnormal condition of recent or sudden onset","src":"enwikt"}],"syn":["mendadak","tenat"],"pri":10}
 {"id":"ms_aku_tahu","k":"aku tahu","pos":["phrase"],"en":[{"def":"I know","note":"response indicating agreement with prior statement before it was made","src":"enwikt"}],"pri":8}
 {"id":"ms_aku_tidak_tahu","k":"aku tidak tahu","pos":["intj"],"en":[{"def":"I don't know","src":"enwikt"}],"pri":8}
 {"id":"ms_-al","k":"-al","pos":["suffix"],"ipa":"[-əl]","en":[{"def":"-al","src":"enwikt"}],"ex":[{"ms":"konvensional","en":"conventional","src":"enwikt"}],"pri":6}
@@ -788,7 +788,7 @@
 {"id":"ms_alabangka","k":"alabangka","pos":["noun"],"en":[{"def":"pry, crowbar, pry bar","src":"wn"}],"syn":["linggis"],"pri":1}
 {"id":"ms_alaf","k":"alaf","pos":["noun"],"comp":["pepijat alaf"],"ms":[{"def":"Seribu, alfu.","src":"mswikt"},{"def":"Tempoh masa seribu tahun, milenium.","src":"mswikt"}],"en":[{"def":"millennium","note":"thousand-year period","src":"enwikt"}],"pri":20}
 {"id":"ms_alah","k":"alah","pos":["adj","verb","intj"],"forms":["kalah","alahan","mengalahkan","mengalah","alah-mengalahi","alahi","alahkan","beralah","beralah-alah","beralah-alahan","beralahan","dialahi","dialahkan","kealahan","mengalahi","pengalahan","peralahan","sealahan","teralahkan"],"comp":["alah ku","alah susu"],"ms":[{"def":"Kalah.","src":"manual","pos":"adj"},{"def":"Mudah mendapat tindak balas badan terhadap sesuatu bahan.","src":"manual","pos":"adj"}],"en":[{"def":"allergic","tag":["medicine"],"src":"enwikt","pos":"adj"},{"def":"to be allergic","tag":["medicine"],"src":"enwikt","pos":"verb"},{"def":"defeated, lost","src":"enwikt","pos":"adj"},{"def":"to be worsted","src":"enwikt","pos":"verb"},{"def":"to lose, to be defeated (in battles, games)","src":"enwikt","pos":"verb"},{"def":"to dam, or drain a river (to catch fish)","src":"enwikt","pos":"verb"},{"def":"aw man, oh man; aw – used to express disappointment or annoyance","src":"enwikt","pos":"intj"},{"def":"used to comfort or persuade","src":"enwikt","pos":"intj"},{"def":"huh – used to express unconcerned chalence","src":"enwikt","pos":"intj"}],"syn":["alahan","kalah","tewas","tumpas","ala","alahai","lah"],"ant":["menang"],"ex":[{"ms":"Alah, esok-esok boleh cuba lagi.","en":"There, there, [you] can try it again next time.","src":"enwikt"}],"pri":31}
-{"id":"ms_alahai","k":"alahai","pos":["intj"],"en":[{"def":"woe","note":"exclamation of grief","src":"enwikt"},{"def":"aw","note":"(used to express disappointment or dismay)","src":"enwikt"}],"pri":9}
+{"id":"ms_alahai","k":"alahai","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan kasihan atau kecewa.","src":"manual"}],"en":[{"def":"woe","note":"exclamation of grief","src":"enwikt"},{"def":"aw","note":"(used to express disappointment or dismay)","src":"enwikt"}],"pri":9}
 {"id":"ms_alahan","k":"alahan","pos":["noun"],"root":"alah","ms":[{"def":"Suatu kejadian serta masalah kesihatan lazim akibat tindak balas sistem imun terhadap suatu bahan (alergen) yang lazimnya tak berbahanya; kejadian alah.","tag":["imunologi","patologi"],"src":"mswikt"},{"def":"Parit atau alur sungai yang menjadi kering.","src":"mswikt"},{"def":"Tempat pengumpulan air dengan menghalang aliran air; empangan.","src":"mswikt"}],"en":[{"def":"dam","note":"structure placed across a flowing body of water","src":"enwikt"},{"def":"allergy","note":"disorder of the immune system","src":"enwikt"}],"syn":["alergi"],"pri":26}
 {"id":"ms_alah_bisa,_tegal_biasa","k":"alah bisa, tegal biasa","pos":["phrase"],"en":[{"def":"practice makes perfect","src":"enwikt"}],"pri":8}
 {"id":"ms_alaihissalam","k":"alaihissalam","pos":["intj"],"ms":[{"def":"Ucapan hormat bagi orang beragama Islam kepada para nabi.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"peace be upon him","note":"Ucapan hormat kepada para nabi","src":"mswikt"},{"def":"PBUH","note":"Ucapan hormat kepada para nabi","src":"mswikt"}],"pri":8}
@@ -827,7 +827,7 @@
 {"id":"ms_alamat_tunggal","k":"alamat tunggal","en":[{"def":"single address","src":"enwikt"}],"pri":6}
 {"id":"ms_alamatulhayat","k":"alamatulhayat","pos":["noun"],"ms":[{"def":"Tanda hidup (dalam bentuk surat, cenderamata dan sebagainya).","src":"mswikt"}],"pri":6}
 {"id":"ms_alam_baka","k":"alam baka","en":[{"def":"the hereafter; the next world","src":"enwikt"}],"pri":6}
-{"id":"ms_alam_baqa","k":"alam baqa","en":[{"def":"afterlife","src":"enwikt"}],"syn":["akhirat"],"pri":8}
+{"id":"ms_alam_baqa","k":"alam baqa","ms":[{"def":"Alam akhirat yang kekal.","src":"manual"}],"en":[{"def":"afterlife","src":"enwikt"}],"syn":["akhirat"],"pri":8,"pos":["noun"]}
 {"id":"ms_alam_barzakh","k":"alam barzakh","en":[{"def":"the period between death and resurrection (Islam)","src":"enwikt"}],"pri":6}
 {"id":"ms_alam_bina","k":"alam bina","pos":["noun"],"ms":[{"def":"Persekitaran binaan atau kelompok bangunan buatan manusia secara am.","src":"mswikt"}],"en":[{"def":"built environment","note":"physical things constructed by humans as aids to living","src":"enwikt"}],"pri":14}
 {"id":"ms_alam_ghaib","k":"alam ghaib","pos":["noun"],"ms":[{"def":"Suatu alam yang tidak tampak atau dirasai oleh manusia, dan dihuni makhluk-mahkluk seperti hantu.","src":"mswikt"}],"en":[{"def":"the unseen world; supernatural realm","src":"enwikt"}],"pri":12}
@@ -848,12 +848,12 @@
 {"id":"ms_Aland","k":"Aland","pos":["name"],"ms":[{"def":"Sebuah bandar yang terletak di negeri Karnataka, India.","src":"mswikt"},{"def":"Ejaan alternatif bagi Åland.","src":"mswikt"}],"pri":13}
 {"id":"ms_Åland","k":"Åland","pos":["name"],"ms":[{"def":"Sebuah kepulauan di Laut Baltik.","src":"mswikt"},{"def":"Wilayah autonomi di negara Finland, yang terdiri daripada kepulauan Åland.","src":"mswikt"}],"pri":13}
 {"id":"ms_alang","k":"alang","pos":["noun","adj"],"forms":["alang-alang"],"ms":[{"def":"Panggilan bagi anak yang keempat atau ketiga.","src":"manual","pos":"noun"},{"def":"Kayu lintang pada bumbung rumah.","src":"manual","pos":"noun"}],"en":[{"def":"a form of address for the third child","src":"enwikt","pos":"noun"},{"def":"a form of address for a sibling that is neither the eldest nor the youngest","tag":["colloquial"],"src":"enwikt","pos":"noun"},{"def":"medium; half-and-half","src":"enwikt","pos":"adj"},{"def":"little (of account)","src":"enwikt","pos":"adj"}],"pri":12}
-{"id":"ms_alang-alang","k":"alang-alang","pos":["noun"],"root":"alang","en":[{"def":"cogon","note":"Imperata","src":"enwikt"}],"pri":8}
+{"id":"ms_alang-alang","k":"alang-alang","pos":["noun"],"root":"alang","ms":[{"def":"Lalang.","src":"manual"}],"en":[{"def":"cogon","note":"Imperata","src":"enwikt"}],"pri":8}
 {"id":"ms_alang-kepalang","k":"alang-kepalang","root":"kepalang","en":[{"def":"half-hearted; incomplete; insignificant","src":"enwikt"}],"pri":6}
 {"id":"ms_a/languages_M_to_Z","k":"a/languages M to Z","pos":["character","intj"],"ipa":"[e]","en":[{"def":"letter number 1 of the Malay alphabet","src":"enwikt","pos":"character"},{"def":"Used to show excitement or to show agreement","src":"enwikt","pos":"intj"},{"def":"Used to express hesitation; er, uh","src":"enwikt","pos":"intj"}],"syn":["er"],"ex":[{"ms":"A, macam itulah sepatutnya kaujawab!","en":"Yes, that's how you should answer!","src":"enwikt"},{"ms":"Dia ni, a, salah seorang Perdana Menteri Britain dulu.","en":"This guy is, er, one of Britain's Prime Ministers in the past.","src":"enwikt"}],"pri":4}
 {"id":"ms_Alania","k":"Alania","pos":["name"],"en":[{"def":"Alania","note":"medieval kingdom of Alans","src":"enwikt"}],"pri":5}
 {"id":"ms_alantoat","k":"alantoat","pos":["noun"],"en":[{"def":"allantoate","note":"any salt or ester of allantoic acid","src":"enwikt"}],"pri":8}
-{"id":"ms_alap","k":"alap","pos":["verb","adj"],"forms":["alap-alap","mengalap"],"en":[{"def":"to gather a fruit using pole (that attached with knife or hook)","tag":["colloquial","Kedah"],"src":"enwikt","pos":"verb"},{"def":"to take","tag":["obsolete"],"src":"enwikt","pos":"verb"},{"def":"slowly, calmly","src":"enwikt","pos":"adj"},{"def":"quite and gentle","tag":["colloquial"],"src":"enwikt","pos":"adj"},{"def":"unhurried","src":"enwikt","pos":"adj"},{"def":"within long intervals","src":"enwikt","pos":"adj"}],"syn":["manis"],"pri":10}
+{"id":"ms_alap","k":"alap","pos":["verb","adj"],"forms":["alap-alap","mengalap"],"ms":[{"def":"Petik buah dengan galah.","src":"manual","pos":"verb"}],"en":[{"def":"to gather a fruit using pole (that attached with knife or hook)","tag":["colloquial","Kedah"],"src":"enwikt","pos":"verb"},{"def":"to take","tag":["obsolete"],"src":"enwikt","pos":"verb"},{"def":"slowly, calmly","src":"enwikt","pos":"adj"},{"def":"quite and gentle","tag":["colloquial"],"src":"enwikt","pos":"adj"},{"def":"unhurried","src":"enwikt","pos":"adj"},{"def":"within long intervals","src":"enwikt","pos":"adj"}],"syn":["manis"],"pri":10}
 {"id":"ms_alas","k":"alas","pos":["noun"],"forms":["alasan","mengalas","beralas"],"comp":["alas perut","alas kaki","alas kubur","alas meja","alas baju","alas bantal","alas cawan","alas hukum","alas kata","alas tilam","alas muatan","alas peti","alas ternang"],"ms":[{"def":"Benda yang menjadi lapik tempat meletakkan suatu benda lain, asas, dasar.","src":"mswikt"},{"def":"Kain dan sebagainya yang digunakan untuk menutup sesuatu, lapik, tutup.","src":"mswikt"}],"en":[{"def":"base, framework, layer, pad, foundation","src":"enwikt"},{"def":"forest","tag":["archaic dialectal"],"src":"enwikt"}],"syn":["ganjal","landasan","lapik","lapisan","seperah","tikar","hutan","rimba"],"pri":46}
 {"id":"ms_alasa","k":"alasa","pos":["adj"],"ms":[{"def":"Sayang","src":"mswikt"}],"pri":6}
 {"id":"ms_alasan","k":"alasan","pos":["noun"],"root":"alas","ms":[{"def":"Sebab yang diberikan untuk menyokong atau membela sesuatu.","src":"manual"}],"en":[{"def":"reason","src":"enwikt"},{"def":"excuse","src":"enwikt"},{"def":"grounds (basis or justification for something)","tag":["law"],"src":"enwikt"}],"pri":30}
@@ -866,7 +866,7 @@
 {"id":"ms_alas_kata","k":"alas kata","en":[{"def":"foreword; preface","src":"enwikt"}],"pri":6}
 {"id":"ms_alas_kubur","k":"alas kubur","pos":["noun"],"ipa":"/a.las ku.bur/","ms":[{"def":"Orang yang memikul kesalahan atau kerugian orang lain.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"a person that carries other people's faults; scapegoat","tag":["figurative"],"src":"enwikt"}],"pri":12}
 {"id":"ms_alas_lantai","k":"alas lantai","pos":["noun"],"en":[{"def":"flooring","note":"floor","src":"enwikt"}],"pri":8}
-{"id":"ms_alas_meja","k":"alas meja","en":[{"def":"tablecloth","src":"enwikt"}],"pri":8}
+{"id":"ms_alas_meja","k":"alas meja","ms":[{"def":"Kain penutup meja.","src":"manual"}],"en":[{"def":"tablecloth","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_alas_perut","k":"alas perut","pos":["verb"],"ms":[{"def":"Makan atau minum secara sedikit sekadar untuk menghilangkan lapar.","src":"mswikt"}],"en":[{"def":"light snack","src":"enwikt"}],"pri":13}
 {"id":"ms_alas_tiang","k":"alas tiang","pos":["noun"],"en":[{"def":"plinth","note":"base for column, pedestal or statue","src":"enwikt"}],"pri":8}
 {"id":"ms_alas_tilam","k":"alas tilam","en":[{"def":"bedsheet","src":"enwikt"}],"pri":6}
@@ -900,15 +900,15 @@
 {"id":"ms_albedo","k":"albedo","pos":["noun"],"en":[{"def":"albedo","note":"fraction of incident light or radiation reflected by a surface or body","src":"enwikt"}],"pri":8}
 {"id":"ms_albedometer","k":"albedometer","pos":["noun"],"en":[{"def":"albedometer","note":"instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_albinisme","k":"albinisme","pos":["noun"],"root":"albino","ms":[{"def":"Suatu keadaan pada manusia dan sesetengah jenis haiwan yang menyebabkan kulit berwarna seakan-akan putih serta berlaku ciri-ciri lain akibat ketiadaan penghasilan melanin.","src":"mswikt"}],"pri":6}
-{"id":"ms_albino","k":"albino","pos":["noun"],"forms":["albinisme"],"en":[{"def":"albino","note":"one congenitally lacking melanin","src":"enwikt"}],"pri":9}
+{"id":"ms_albino","k":"albino","pos":["noun"],"forms":["albinisme"],"ms":[{"def":"Orang atau haiwan yang tidak mempunyai pigmen warna.","src":"manual"}],"en":[{"def":"albino","note":"one congenitally lacking melanin","src":"enwikt"}],"pri":9}
 {"id":"ms_album","k":"album","pos":["noun"],"ms":[{"def":"Buku tempat menaruh gambar, setem dsb.","src":"mswikt"},{"def":"Koleksi lagu yang terakam dalam piring hitam, kaset, cakera padat dsb.","src":"mswikt"}],"en":[{"def":"album","note":"book for photographs, stamps, or autographs","src":"enwikt"}],"pri":15}
-{"id":"ms_albumen","k":"albumen","pos":["noun"],"en":[{"def":"albumen","note":"egg white","src":"enwikt"},{"def":"egg white","src":"enwikt"}],"pri":9}
+{"id":"ms_albumen","k":"albumen","pos":["noun"],"ms":[{"def":"Putih telur.","src":"manual"}],"en":[{"def":"albumen","note":"egg white","src":"enwikt"},{"def":"egg white","src":"enwikt"}],"pri":9}
 {"id":"ms_albumin","k":"albumin","pos":["noun"],"en":[{"def":"albumen, albumin","src":"wn"}],"pri":1}
 {"id":"ms_album_konsep","k":"album konsep","pos":["noun"],"en":[{"def":"concept album","note":"album","src":"enwikt"}],"pri":8}
 {"id":"ms_Albuquerque,_New_Mexico","k":"Albuquerque, New Mexico","pos":["noun"],"en":[{"def":"Albuquerque","src":"wn"}],"syn":["Albuquerque"],"pri":0}
 {"id":"ms_Aldebaran","k":"Aldebaran","pos":["name"],"en":[{"def":"Aldebaran","note":"star","src":"enwikt"}],"pri":5}
 {"id":"ms_aldehid","k":"aldehid","pos":["noun"],"en":[{"def":"aldehyde","src":"wn"}],"pri":1}
-{"id":"ms_alegori","k":"alegori","pos":["noun"],"en":[{"def":"allegory","src":"enwikt"}],"pri":9}
+{"id":"ms_alegori","k":"alegori","pos":["noun"],"ms":[{"def":"Cerita yang mengandungi makna tersirat.","src":"manual"}],"en":[{"def":"allegory","src":"enwikt"}],"pri":9}
 {"id":"ms_alegro","k":"alegro","pos":["adv","adj"],"en":[{"def":"allegro","src":"wn","pos":"adv","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_aleh","k":"aleh","pos":["adj"],"ms":[{"def":"Alas","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_aleksia","k":"aleksia","pos":["noun"],"en":[{"def":"alexia, visual aphasia, word blindness","src":"wn"}],"pri":1}
@@ -966,15 +966,15 @@
 {"id":"ms_alkanoat","k":"alkanoat","pos":["noun"],"en":[{"def":"alkanoate","note":"any salt or ester from an alkanoic acid and an alkanol","src":"enwikt"}],"pri":8}
 {"id":"ms_alkena","k":"alkena","pos":["noun"],"ms":[{"def":"Sejenis hidrokarbon terdiri daripada sekurang-kurangnya satu ikatan ganda dua di antara atom karbon.","tag":["kimia organik"],"src":"mswikt"}],"en":[{"def":"alkene","src":"manual"}],"pri":13}
 {"id":"ms_alkhwarizmi","k":"alkhwarizmi","pos":["noun"],"en":[{"def":"algorithm","note":"well-defined procedure","src":"enwikt"}],"pri":8}
-{"id":"ms_alkimia","k":"alkimia","pos":["noun"],"en":[{"def":"alchemy","src":"enwikt"}],"pri":9}
+{"id":"ms_alkimia","k":"alkimia","pos":["noun"],"ms":[{"def":"Ilmu lama yang cuba menukar logam menjadi emas.","src":"manual"}],"en":[{"def":"alchemy","src":"enwikt"}],"pri":9}
 {"id":"ms_Alkitab","k":"Alkitab","pos":["name"],"alt":["Al-Kitab"],"ms":[{"def":"Kitab suci agama Kristian.","src":"manual"}],"en":[{"def":"the Christian Bible","tag":["Christianity"],"src":"enwikt"}],"pri":13}
 {"id":"ms_alkitab","k":"alkitab","pos":["name"],"ms":[{"def":"Kitab suci agama Kristian.","src":"manual"}],"en":[{"def":"Bible","note":"Christian holy book","src":"enwikt"}],"pri":17}
 {"id":"ms_alkohol","k":"alkohol","pos":["noun"],"forms":["beralkohol","alkoholisme"],"ms":[{"def":"Suatu cecair yang mudah terbakar dan memabukkan.","src":"mswikt"},{"def":"Minuman keras, arak","src":"mswikt"},{"def":"Sebatian kimia organik dengan kumpulan berfungsi hidroksil, -OH.","tag":["kimia organik"],"src":"mswikt"}],"en":[{"def":"alcohol (intoxicating beverage)","src":"enwikt"}],"pri":39}
 {"id":"ms_alkoholat","k":"alkoholat","pos":["noun"],"en":[{"def":"alcoholate","note":"an alkoxide","src":"enwikt"}],"pri":8}
 {"id":"ms_alkoholisme","k":"alkoholisme","pos":["noun"],"root":"alkohol","ms":[{"def":"Masalah ketagihan terhadap minuman beralkohol secara tak terkawal.","src":"mswikt"}],"en":[{"def":"alcoholism","src":"manual"}],"pri":7}
 {"id":"ms_alkoholometer","k":"alkoholometer","pos":["noun"],"en":[{"def":"alcoholometer","src":"enwikt"}],"pri":8}
-{"id":"ms_alku","k":"alku","pos":["noun"],"en":[{"def":"pimp","note":"prostitution solicitor","src":"enwikt"}],"pri":8}
-{"id":"ms_alkuna","k":"alkuna","pos":["noun"],"en":[{"def":"alkyne","note":"hydrocarbon containing at least one carbon-carbon triple bond","src":"enwikt"}],"syn":["asetilena"],"pri":8}
+{"id":"ms_alku","k":"alku","pos":["noun"],"ms":[{"def":"Barua pelacur.","src":"manual"}],"en":[{"def":"pimp","note":"prostitution solicitor","src":"enwikt"}],"pri":8}
+{"id":"ms_alkuna","k":"alkuna","pos":["noun"],"ms":[{"def":"Hidrokarbon dengan ikatan ganda tiga.","src":"manual"}],"en":[{"def":"alkyne","note":"hydrocarbon containing at least one carbon-carbon triple bond","src":"enwikt"}],"syn":["asetilena"],"pri":8}
 {"id":"ms_Allah","k":"Allah","pos":["name","noun"],"ipa":"/allah/","ms":[{"def":"Tuhan","tag":["Kristian"],"src":"mswikt","pos":"name"}],"en":[{"def":"Allah","tag":["Islam"],"src":"enwikt","pos":"name"},{"def":"God","tag":["Christianity"],"src":"enwikt","pos":"noun"},{"def":"day; sky","src":"enwikt","pos":"noun"}],"pri":37}
 {"id":"ms_Allah_maha_besar","k":"Allah maha besar","pos":["intj"],"en":[{"def":"Allahu akbar","note":"Muslim takbir (proclamation)","src":"enwikt"}],"pri":5}
 {"id":"ms_Allahu_akbar","k":"Allahu akbar","pos":["intj"],"en":[{"def":"Allahu akbar","note":"Muslim takbir (proclamation)","src":"enwikt"}],"pri":5}
@@ -984,7 +984,7 @@
 {"id":"ms_allamah","k":"allamah","pos":["noun"],"en":[{"def":"allamah","src":"enwikt"}],"pri":8}
 {"id":"ms_alleluia","k":"alleluia","pos":["intj"],"en":[{"def":"hallelujah","note":"exclamation to praise God","src":"enwikt"}],"pri":8}
 {"id":"ms_alma_mater","k":"alma mater","pos":["noun"],"ms":[{"def":"Tempat seseorang menerima pendidikan formal seperti universiti.","src":"mswikt"}],"en":[{"def":"alma mater","src":"wn"}],"pri":7}
-{"id":"ms_almanak","k":"almanak","pos":["noun"],"en":[{"def":"almanac","src":"enwikt"}],"syn":["penanggalan","takwim"],"pri":8}
+{"id":"ms_almanak","k":"almanak","pos":["noun"],"ms":[{"def":"Buku kalendar dengan maklumat tahunan.","src":"manual"}],"en":[{"def":"almanac","src":"enwikt"}],"syn":["penanggalan","takwim"],"pri":8}
 {"id":"ms_almandin","k":"almandin","pos":["noun"],"en":[{"def":"almandine","note":"mineral","src":"enwikt"}],"pri":8}
 {"id":"ms_Almarhum","k":"Almarhum","pos":["name"],"ms":[{"def":"Gelaran kepada kerabat diraja yang meninggal dunia.","tag":["bahasa dalam"],"src":"mswikt"}],"syn":["Allahyarham","Almarhumah"],"pri":8}
 {"id":"ms_Almarhumah","k":"Almarhumah","pos":["name"],"ms":[{"def":"Feminin bagi Almarhum","tag":["bahasa dalam"],"of":"Almarhum","src":"mswikt"}],"pri":1}
@@ -995,7 +995,7 @@
 {"id":"ms_al-Masih","k":"al-Masih","pos":["name"],"en":[{"def":"Christ","note":"title for Jesus of Nazareth","src":"enwikt"}],"pri":5}
 {"id":"ms_aloi","k":"aloi","pos":["noun"],"ms":[{"def":"Campuran dua atau lebih logam.","src":"manual"}],"en":[{"def":"alloy","note":"metal combined of more elements","src":"enwikt"}],"pri":22}
 {"id":"ms_alokasi","k":"alokasi","pos":["noun"],"en":[{"def":"allocation, allotment","src":"wn","tag":["Indonesian"]}],"syn":["peruntukan"],"pri":1}
-{"id":"ms_alongan","k":"alongan","pos":["noun"],"en":[{"def":"lake","note":"body of water","src":"enwikt"}],"pri":8}
+{"id":"ms_alongan","k":"alongan","pos":["noun"],"ms":[{"def":"Tasik.","src":"manual"}],"en":[{"def":"lake","note":"body of water","src":"enwikt"}],"pri":8}
 {"id":"ms_alonim","k":"alonim","pos":["noun"],"en":[{"def":"allonym, assumed name of another person","src":"manual"}],"pri":1}
 {"id":"ms_alopesia","k":"alopesia","pos":["noun"],"en":[{"def":"alopecia","src":"wn"}],"syn":["botak"],"pri":1}
 {"id":"ms_alor","k":"alor","pos":["noun"],"en":[{"def":"alternative spelling of alur","tag":["pre-1972 or dialectal"],"src":"enwikt","of":"alur"}],"pri":4}
@@ -1026,11 +1026,11 @@
 {"id":"ms_alu","k":"alu","pos":["noun"],"en":[{"def":"pestle (instrument used with a mortar to grind things)","src":"enwikt"}],"syn":["antan","lesung"],"pri":8}
 {"id":"ms_alu-alu","k":"alu-alu","pos":["noun"],"en":[{"def":"barracuda","src":"enwikt"}],"syn":["tenuk"],"pri":7}
 {"id":"ms_aluih","k":"aluih","pos":["adj"],"ms":[{"def":"Berukuran kecil, tidak kasar, atau lembut apabila disentuh; halus","tag":["Pekanbaru"],"src":"mswikt"},{"def":"Sangat rapi, mulus, atau cerdik cara menjalankan sesuatu strategi, tindakan, mahupun helat; mulus, rapi, halus","tag":["kiasan","Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Tepung ni keno ayak lagi biyo betul-betul aluih.","src":"mswikt","s":0},{"ms":"Aluih betul cara main dio, tak nampak langsung keno tipu.","src":"mswikt","s":1}],"pri":7}
-{"id":"ms_alum","k":"alum","pos":["noun"],"en":[{"def":"alum","note":"chemistry: double sulfate","src":"enwikt"}],"syn":["tawas"],"pri":9}
+{"id":"ms_alum","k":"alum","pos":["noun"],"ms":[{"def":"Tawas.","src":"manual"}],"en":[{"def":"alum","note":"chemistry: double sulfate","src":"enwikt"}],"syn":["tawas"],"pri":9}
 {"id":"ms_alumina","k":"alumina","pos":["noun"],"en":[{"def":"alumina, aluminium oxide, aluminum oxide","src":"wn"}],"pri":1}
 {"id":"ms_aluminium","k":"aluminium","pos":["noun"],"ipa":"/aluminiom/","comp":["aluminium oksida","aluminium klorida","aluminium silikat","aluminium sulfat","aluminium teranod","aluminium triklorida"],"ms":[{"def":"Suatu unsur kimia logam pepejal dengan nombor atom 13.","src":"mswikt"}],"en":[{"def":"aluminium (A silvery metal)","src":"enwikt"}],"pri":15}
 {"id":"ms_aluminium_klorida","k":"aluminium klorida","en":[{"def":"aluminium chloride","src":"enwikt"}],"pri":6}
-{"id":"ms_aluminium_oksida","k":"aluminium oksida","en":[{"def":"aluminium oxide","src":"enwikt"}],"pri":8}
+{"id":"ms_aluminium_oksida","k":"aluminium oksida","ms":[{"def":"Sebatian aluminium dengan oksigen.","src":"manual"}],"en":[{"def":"aluminium oxide","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_aluminium_silikat","k":"aluminium silikat","en":[{"def":"aluminium silicate","src":"enwikt"}],"pri":6}
 {"id":"ms_aluminium_sulfat","k":"aluminium sulfat","en":[{"def":"aluminium sulphate","src":"enwikt"}],"pri":6}
 {"id":"ms_aluminium_teranod","k":"aluminium teranod","en":[{"def":"anodized aluminium","src":"enwikt"}],"pri":6}
@@ -1072,7 +1072,7 @@
 {"id":"ms_Amazon","k":"Amazon","pos":["name"],"en":[{"def":"Amazon","note":"river","src":"enwikt"}],"pri":5}
 {"id":"ms_ambah","k":"ambah","pos":["verb"],"ipa":"/am.bah/","forms":["tambahan","ditambah","menambahkan","menambah"],"ms":[{"def":"Menjadikan lebih banyak.","src":"manual"}],"en":[{"def":"to add; to increase","src":"enwikt"},{"def":"to raise; to lift up (in some dialectal usage)","src":"enwikt"}],"ex":[{"ms":"Dia ambah garam ke dalam sup.","en":"He added salt into the soup.","src":"enwikt"}],"pri":35}
 {"id":"ms_ambai","k":"ambai","pos":["noun"],"ipa":"/ambaj/","forms":["ambai-ambai"],"en":[{"def":"Purse-net attached in a tideway or river; stake","src":"enwikt"}],"syn":["belat langgai","jermal","kelong"],"pri":6}
-{"id":"ms_ambai-ambai","k":"ambai-ambai","pos":["noun"],"root":"ambai","en":[{"def":"rafflesia","note":"plant of the genus Rafflesia","src":"enwikt"}],"pri":8}
+{"id":"ms_ambai-ambai","k":"ambai-ambai","pos":["noun"],"root":"ambai","ms":[{"def":"Bunga pakma.","src":"manual"}],"en":[{"def":"rafflesia","note":"plant of the genus Rafflesia","src":"enwikt"}],"pri":8}
 {"id":"ms_ambal","k":"ambal","pos":["noun"],"en":[{"def":"carpet, rug","src":"manual"}],"pri":1}
 {"id":"ms_ambang","k":"ambang","pos":["noun","verb"],"forms":["mengambang","mengambang-ambang","terambang-ambang","terambang"],"ms":[{"def":"Waktu sejurus sebelum suatu peristiwa.","src":"mswikt","pos":"noun"},{"def":"Terapung di udara.","src":"mswikt","pos":"verb"}],"en":[{"def":"brink, edge, verge","src":"enwikt","pos":"noun"},{"def":"eve, the time just before an event","src":"enwikt","pos":"noun"},{"def":"threshold","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"the outset of something; the point of entry, or the beginning of an action","src":"enwikt","pos":"noun"},{"def":"front, foremost end near the entrance of an area","src":"enwikt","pos":"noun"},{"def":"any beam or girder","src":"enwikt","pos":"noun"},{"def":"crossbeam","src":"enwikt","pos":"noun"},{"def":"level","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"in the same position or rank","src":"enwikt","pos":"noun"},{"def":"estuary","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"sleeper, railroad tie","tag":["rail transport"],"src":"enwikt","pos":"noun"},{"def":"range (the geographical area or zone where a species is normally naturally found)","tag":["ecology"],"src":"enwikt","pos":"noun"},{"def":"sill","src":"enwikt","pos":"noun"},{"def":"bar, shoal","tag":["geology"],"src":"enwikt","pos":"noun"},{"def":"square vent, venthole","tag":["Bengkulu dialect"],"src":"enwikt","pos":"noun"},{"def":"to float (drift gently through the air)","src":"enwikt","pos":"verb"},{"def":"to rise or emerge (of celestial bodies)","src":"enwikt","pos":"verb"},{"def":"to reach full moon phase","src":"enwikt","pos":"verb"},{"def":"to moor a boat away from shore","src":"enwikt","pos":"verb"},{"def":"to hinder or obstruct (of a ship's course etc)","src":"enwikt","pos":"verb"}],"syn":["hampir","dekat","menjelang","batas","hadapan","depan","muka","palang","sengkang","tahap","tingkat","peringkat","muara","terapung","terbit"],"ex":[{"ms":"Ambang Tahun Baharu","src":"mswikt","s":0},{"ms":"ambang kemenangan","en":"brink of victory","src":"enwikt"},{"ms":"Ambang Tahun Baru","en":"New Year's Eve","src":"enwikt"}],"pri":38}
 {"id":"ms_ambar","k":"ambar","pos":["noun"],"en":[{"def":"amber","note":"fossil resin","src":"enwikt"}],"pri":8}
@@ -1116,7 +1116,7 @@
 {"id":"ms_amenda","k":"amenda","pos":["pron"],"en":[{"def":"what","tag":["colloquial"],"src":"enwikt"}],"syn":["apakah"],"pri":6}
 {"id":"ms_amende","k":"amende","pos":["pron"],"en":[{"def":"pronunciation spelling of amenda","of":"amenda","src":"enwikt"}],"pri":2}
 {"id":"ms_Amerika","k":"Amerika","pos":["name"],"forms":["anti-Amerika","amerikakan","pengamerikaan"],"comp":["Amerika Syarikat","Amerika Selatan","Amerika Utara","Amerika Latin"],"alt":["Merikan"],"ms":[{"def":"Badan geografi terdiri daripada gabungan benua Amerika Utara (termasuk Amerika Tengah) dan Amerika Selatan.","src":"mswikt"},{"def":"Amerika Syarikat; negara di Amerika Utara","src":"mswikt"}],"en":[{"def":"America","src":"enwikt"}],"ex":[{"ms":"Bahasa Inggeris bahasa kebangsaan de facto Amerika.","en":"English is the de facto national language of America.","src":"enwikt"},{"ms":"Pertubuhan Negara-Negara Amerika","en":"Organization of American States","src":"enwikt"}],"pri":39}
-{"id":"ms_amerikakan","k":"amerikakan","pos":["verb"],"root":"Amerika","en":[{"def":"to Americanize","src":"enwikt"}],"pri":8}
+{"id":"ms_amerikakan","k":"amerikakan","pos":["verb"],"root":"Amerika","ms":[{"def":"Jadikan bersifat Amerika.","src":"manual"}],"en":[{"def":"to Americanize","src":"enwikt"}],"pri":8}
 {"id":"ms_Amerika_Latin","k":"Amerika Latin","en":[{"def":"Latin America","src":"enwikt"}],"syn":["Latin America"],"pri":6}
 {"id":"ms_amerikanisme","k":"amerikanisme","pos":["noun"],"en":[{"def":"Americanism","note":"custom","src":"enwikt"}],"pri":8}
 {"id":"ms_Amerika_Selatan","k":"Amerika Selatan","pos":["name"],"ms":[{"def":"Benua yang terdiri daripada selatan benua Amerika secara keseluruhan.","src":"mswikt"}],"en":[{"def":"South America","src":"enwikt"}],"pri":10}
@@ -1155,8 +1155,8 @@
 {"id":"ms_amorfus","k":"amorfus","pos":["adj"],"en":[{"def":"amorphous, unstructured","src":"wn"}],"pri":1}
 {"id":"ms_Amos","k":"Amos","pos":["name"],"en":[{"def":"Amos","note":"figure mentioned in the Old Testament","src":"enwikt"}],"pri":6}
 {"id":"ms_Ampai","k":"Ampai","pos":["verb"],"ms":[{"def":"Meletak","src":"mswikt"}],"pri":4}
-{"id":"ms_ampai-ampai","k":"ampai-ampai","pos":["noun"],"en":[{"def":"jellyfish","note":"aquatic animal","src":"enwikt"}],"pri":8}
-{"id":"ms_ampaian","k":"ampaian","pos":["noun"],"en":[{"def":"suspension","src":"enwikt"}],"syn":["penggantungan","suspensi","terampai"],"pri":9}
+{"id":"ms_ampai-ampai","k":"ampai-ampai","pos":["noun"],"ms":[{"def":"Ubur-ubur.","src":"manual"}],"en":[{"def":"jellyfish","note":"aquatic animal","src":"enwikt"}],"pri":8}
+{"id":"ms_ampaian","k":"ampaian","pos":["noun"],"ms":[{"def":"Tempat menjemur kain.","src":"manual"},{"def":"Campuran zarah terapung.","src":"manual"}],"en":[{"def":"suspension","src":"enwikt"}],"syn":["penggantungan","suspensi","terampai"],"pri":9}
 {"id":"ms_ampaian_baju","k":"ampaian baju","pos":["noun"],"en":[{"def":"clothesline","note":"a rope or cord for drying clothes","src":"enwikt"}],"pri":8}
 {"id":"ms_ampang","k":"ampang","pos":["noun"],"en":[{"def":"dam","note":"structure placed across a flowing body of water","src":"enwikt"}],"pri":8}
 {"id":"ms_ampat","k":"ampat","pos":["num"],"en":[{"def":"obsolete spelling of empat","tag":["pre-1972"],"src":"enwikt","of":"empat"}],"pri":2}
@@ -1164,7 +1164,7 @@
 {"id":"ms_ampek","k":"ampek","pos":["noun"],"en":[{"def":"coitus","tag":["dialectal","Sambas"],"src":"enwikt"}],"pri":6}
 {"id":"ms_ampela","k":"ampela","pos":["noun"],"en":[{"def":"gizzard, ventriculus, gastric mill","src":"wn","tag":["Indonesian"]}],"syn":["hempedal"],"pri":1}
 {"id":"ms_ampelas","k":"ampelas","pos":["noun"],"en":[{"def":"sandpaper","note":"paper coated with abrasive material","src":"enwikt"}],"pri":8}
-{"id":"ms_ampere","k":"ampere","pos":["noun"],"en":[{"def":"ampere","note":"unit of electrical current","src":"enwikt"}],"pri":9}
+{"id":"ms_ampere","k":"ampere","pos":["noun"],"ms":[{"def":"Unit arus elektrik.","src":"manual"}],"en":[{"def":"ampere","note":"unit of electrical current","src":"enwikt"}],"pri":9}
 {"id":"ms_ampersan","k":"ampersan","pos":["noun"],"en":[{"def":"ampersand","note":"the symbol &","src":"enwikt"}],"pri":8}
 {"id":"ms_ampiar","k":"ampiar","pos":["noun"],"ms":[{"def":"Unit sukatan arus elektrik.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"ampere","note":"unit of electrical current","src":"enwikt"}],"syn":["ampere"],"pri":14}
 {"id":"ms_amplifier","k":"amplifier","pos":["noun"],"en":[{"def":"amplifier","src":"wn"}],"syn":["penguat"],"pri":1}
@@ -1178,7 +1178,7 @@
 {"id":"ms_Amsal","k":"Amsal","pos":["name"],"en":[{"def":"Proverbs","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_Amsterdam","k":"Amsterdam","pos":["name"],"en":[{"def":"Amsterdam","note":"capital of the Netherlands","src":"enwikt"}],"pri":5}
 {"id":"ms_amuk","k":"amuk","pos":["noun","verb"],"forms":["mengamuk","amukan","beramuk","beramuk-amuk","diamukkan","mengamukkan"],"ms":[{"def":"Tempur, juang, tarung.","src":"mswikt","pos":"noun"},{"def":"Beramuk: bertempur menentang musuh.","src":"mswikt","pos":"noun"},{"def":"Mengamuk","src":"mswikt","pos":"noun"}],"en":[{"def":"to run amok","src":"enwikt","pos":"verb"},{"def":"to rage","src":"enwikt","pos":"verb"},{"def":"to rampage","src":"enwikt","pos":"verb"},{"def":"to berserk","src":"enwikt","pos":"verb"}],"syn":["serang","tempur"],"pri":29}
-{"id":"ms_amunisi","k":"amunisi","pos":["noun"],"en":[{"def":"ammunition","note":"articles used in charging firearms","src":"enwikt"}],"pri":9}
+{"id":"ms_amunisi","k":"amunisi","pos":["noun"],"ms":[{"def":"Peluru dan bahan letupan.","src":"manual"}],"en":[{"def":"ammunition","note":"articles used in charging firearms","src":"enwikt"}],"pri":9}
 {"id":"ms_-an","k":"-an","pos":["suffix"],"ipa":"/an/","ms":[{"def":"Akhiran pembentuk kata nama daripada kata kerja dasar.","src":"mswikt"}],"en":[{"def":"Forms a noun representing the result or product of an action, or the object being acted upon","src":"enwikt"},{"def":"Forms a noun representing a tool or instrument used to perform an action","src":"enwikt"},{"def":"Forms a noun representing a place or location associated with the action","src":"enwikt"},{"def":"Forms a noun representing a collection, variety, or large expanse of something","src":"enwikt"},{"def":"Forms a noun or adjective indicating something that resembles the root or possesses its quality","src":"enwikt"},{"def":"Forms words borrowed from English ending in -ant","tag":["non-productive"],"src":"enwikt"}],"pri":14}
 {"id":"ms_a.n.","k":"a.n.","pos":["noun"],"en":[{"def":"abbreviation of atas nama","src":"enwikt","of":"atas nama"}],"pri":6}
 {"id":"ms_-ana","k":"-ana","pos":["suffix"],"ms":[{"def":"Akhiran menandakan molekul hidrokarbon (hanya memiliki atom karbon dan hidrogen) tepu; alkana.","tag":["kimia organik"],"src":"mswikt"}],"en":[{"def":"-ane","note":"alkanes","src":"enwikt"}],"pri":14}
@@ -1186,7 +1186,7 @@
 {"id":"ms_anabolisme","k":"anabolisme","pos":["noun"],"en":[{"def":"anabolism, constructive metabolism","src":"wn"}],"pri":1}
 {"id":"ms_anaerob","k":"anaerob","pos":["noun"],"en":[{"def":"anaerobe","src":"wn"}],"pri":7}
 {"id":"ms_anafora","k":"anafora","pos":["noun"],"en":[{"def":"anaphora","note":"rhetoric: repetition of a phrase used for emphasis","src":"enwikt"}],"pri":8}
-{"id":"ms_anai-anai","k":"anai-anai","pos":["noun"],"ipa":"/anai̯.anai̯/","en":[{"def":"termite (insect)","src":"enwikt"}],"syn":["rayap"],"pri":8}
+{"id":"ms_anai-anai","k":"anai-anai","pos":["noun"],"ipa":"/anai̯.anai̯/","ms":[{"def":"Serangga kecil yang memakan kayu.","src":"manual"}],"en":[{"def":"termite (insect)","src":"enwikt"}],"syn":["rayap"],"pri":8}
 {"id":"ms_Anak","k":"Anak","pos":["name"],"ms":[{"def":"Gelaran bagi Yesus dalam kepercayaan Kristian tentang Triniti.","src":"manual"}],"en":[{"def":"Son","note":"one of the three persons of the Trinity","src":"enwikt"}],"pri":37}
 {"id":"ms_anak","k":"anak","pos":["noun"],"ipa":"/anaʔ/","forms":["beranak","peranakan","penakan","anak-anak","anak-anakan","memperanakkan","keanak-anakan","anak-beranak","anakanda","anakan","beranakkan","menganak"],"comp":["anak patung","anak dara","anak haram","anak sungai","anak kapal","anak panah","anak yatim","anak kunci","anak lelaki","anak lidah","anak mata","anak sulung","anak tangga","anak tekak","anak tunggal","anak buah","anak angkat","anak emas","anak muda","anak saudara","anak luar nikah","anak ayam","anak gampang","anak serigala","anak wayang","anak bongsu","anak murid","anak tiri","anak batu","anak didik","anak jari","anak jati","anak kandung","anak merah","anak piatu","anak telinga","anak Adam","anak bini","anak dara tua","anak gadis","anak kalimat","anak kembar","anak yatim piatu","anak ayat","anak buah zakar","anak bungsu","anak dacing","anak damak","anak dapat","anak gobek","anak halal","anak isteri","anak kesayangan","anak manuk","anak menengah","anak orang","anak pagar","anak pinak","anak semang","anak sumbang","anak tangan","anak tengkar","anak teruna","anak timbangan","anak torak","anak tuan-tuan","anak tuanan"],"ms":[{"def":"Keturunan haiwan yang dilahirkan daripada pasangan ibu dan bapa.","src":"mswikt"},{"def":"Tumbuhan yang masih kecil.","tag":["botani"],"src":"mswikt"},{"def":"Seseorang yang berasal dari suatu tempat.","src":"mswikt"},{"def":"Suatu benda yang berada di bawah atau terbit daripada satu badan induk.","src":"mswikt"}],"en":[{"def":"an offspring","src":"enwikt"},{"def":"a person's child","src":"enwikt"},{"def":"an animal or plant's progeny or young","src":"enwikt"},{"def":"a part, or component of a whole; a constituent","src":"enwikt"},{"def":"a small version of something; a model of reduced scale; a miniature","src":"enwikt"},{"def":"One who belongs to a group; a member","src":"enwikt"},{"def":"a person who is native to a place; a person who was born in a place; a native","src":"enwikt"}],"pri":74}
 {"id":"ms_anak_Adam","k":"anak Adam","pos":["noun"],"ms":[{"def":"Manusia secara keseluruhan.","src":"mswikt"}],"syn":["bani Adam"],"pri":4}
@@ -1194,12 +1194,12 @@
 {"id":"ms_anak_ajaib","k":"anak ajaib","pos":["noun"],"en":[{"def":"child prodigy","note":"talented young person","src":"enwikt"}],"pri":8}
 {"id":"ms_anak_alang","k":"anak alang","pos":["noun"],"ipa":"/anaʔ alaŋ/","en":[{"def":"third child","src":"enwikt"}],"pri":6}
 {"id":"ms_anak-anak","k":"anak-anak","pos":["noun"],"root":"anak","ms":[{"def":"Kanak-kanak atau beberapa orang anak.","src":"manual"}],"en":[{"def":"plural of anak; children","of":"anak","src":"enwikt"}],"syn":["anak"],"ex":[{"ms":"Anak-anak itu sedang bermain di taman.","en":"The children are playing in the park.","src":"enwikt"},{"ms":"Pendidikan adalah penting untuk semua anak-anak.","en":"Education is important for all children.","src":"enwikt"}],"pri":10}
-{"id":"ms_anak-anakan","k":"anak-anakan","pos":["noun"],"root":"anak","en":[{"def":"doll","note":"a toy in the form of a human","src":"enwikt"}],"pri":8}
+{"id":"ms_anak-anakan","k":"anak-anakan","pos":["noun"],"root":"anak","ms":[{"def":"Patung mainan.","src":"manual"}],"en":[{"def":"doll","note":"a toy in the form of a human","src":"enwikt"}],"pri":8}
 {"id":"ms_anakanda","k":"anakanda","pos":["noun"],"root":"anak","ms":[{"def":"Anak; orang di bawah ibu bapa.","tag":["bahasa dalam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_anak_angah","k":"anak angah","pos":["noun"],"ipa":"/anaʔ aŋah/","en":[{"def":"second child","src":"enwikt"}],"pri":6}
 {"id":"ms_anak_angkat","k":"anak angkat","pos":["noun"],"ms":[{"def":"Anak yang diambil dan dijaga sepenuhnya oleh ibu bapa bukan asal lahir.","src":"mswikt"}],"en":[{"def":"adopted child","src":"enwikt"}],"pri":12}
-{"id":"ms_anak_anjing","k":"anak anjing","pos":["noun"],"ipa":"/anaʔ aɲd͡ʒeŋ/","en":[{"def":"puppy (young dog)","src":"enwikt"}],"syn":["anak asu","kirik"],"pri":9}
-{"id":"ms_anak_asu","k":"anak asu","pos":["noun"],"ipa":"[anaʔ asu]","en":[{"def":"puppy (young dog)","src":"enwikt"}],"syn":["anak anjing","kirik"],"pri":8}
+{"id":"ms_anak_anjing","k":"anak anjing","pos":["noun"],"ipa":"/anaʔ aɲd͡ʒeŋ/","ms":[{"def":"Anjing yang masih kecil.","src":"manual"}],"en":[{"def":"puppy (young dog)","src":"enwikt"}],"syn":["anak asu","kirik"],"pri":9}
+{"id":"ms_anak_asu","k":"anak asu","pos":["noun"],"ipa":"[anaʔ asu]","ms":[{"def":"Anak anjing.","src":"manual"}],"en":[{"def":"puppy (young dog)","src":"enwikt"}],"syn":["anak anjing","kirik"],"pri":8}
 {"id":"ms_anak_asuh","k":"anak asuh","en":[{"def":"foster child; protege","src":"enwikt"}],"pri":6}
 {"id":"ms_anak_ayam","k":"anak ayam","pos":["noun"],"en":[{"def":"chick","note":"young chicken","src":"enwikt"}],"pri":8}
 {"id":"ms_anak_babi","k":"anak babi","pos":["noun"],"en":[{"def":"piglet","note":"young pig","src":"enwikt"}],"pri":8}
@@ -1254,7 +1254,7 @@
 {"id":"ms_anak_lelaki_cicit","k":"anak lelaki cicit","pos":["noun"],"alt":["anak laki-laki cicit"],"en":[{"def":"great-great-grandson","src":"enwikt"}],"syn":["cucu lelaki cucu"],"pri":8}
 {"id":"ms_anak_lembu","k":"anak lembu","pos":["noun"],"en":[{"def":"calf","note":"young cow or bull","src":"enwikt"}],"pri":8}
 {"id":"ms_anak_lidah","k":"anak lidah","pos":["noun"],"ipa":"/anaʔ.lidah/","ms":[{"def":"Uvula; suatu rawang yang tergantung di bahagian belakang rongga mulut.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"Uvula (appendage that hangs from the palate)","tag":["anatomy"],"src":"enwikt"}],"syn":["anak tekak","uvula"],"pri":14}
-{"id":"ms_anak_luar_nikah","k":"anak luar nikah","pos":["noun"],"en":[{"def":"love child","note":"child born as a result of a romantic liaison between unmarried parents","src":"enwikt"}],"syn":["anak haram","haram jadah"],"pri":9}
+{"id":"ms_anak_luar_nikah","k":"anak luar nikah","pos":["noun"],"ms":[{"def":"Anak yang lahir daripada ibu bapa yang tidak berkahwin.","src":"manual"}],"en":[{"def":"love child","note":"child born as a result of a romantic liaison between unmarried parents","src":"enwikt"}],"syn":["anak haram","haram jadah"],"pri":9}
 {"id":"ms_anak_Malaysia","k":"anak Malaysia","en":[{"def":"child of Malaysia, a Malaysian citizen","src":"enwikt"}],"pri":4}
 {"id":"ms_anak_mata","k":"anak mata","pos":["noun"],"ipa":"[änäʔ mätə]","ms":[{"def":"Suatu lubang di bahagian hadapan mata, di mana cahaya masuk melaluinya ke dalam mata.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"pupil (the hole in the middle of the iris of the eye)","tag":["anatomy"],"src":"enwikt"}],"syn":["pupil"],"pri":14}
 {"id":"ms_anak_meja","k":"anak meja","pos":["noun"],"ipa":"[a.naʔ me.d͡ʒə]","en":[{"def":"a drawer of a desk and so on","src":"enwikt"}],"syn":["laci"],"pri":8}
@@ -1299,7 +1299,7 @@
 {"id":"ms_anak_tunggal","k":"anak tunggal","pos":["noun"],"ms":[{"def":"Seseorang anak tanpa adik-beradik.","src":"mswikt"}],"en":[{"def":"only child","src":"enwikt"}],"pri":14}
 {"id":"ms_anak_walabi","k":"anak walabi","pos":["noun"],"en":[{"def":"joey","note":"wallaby joey","src":"enwikt"}],"pri":8}
 {"id":"ms_anak_watan","k":"anak watan","pos":["noun"],"en":[{"def":"native, aboriginal, aborigine","src":"wn"}],"pri":1}
-{"id":"ms_anak_wayang","k":"anak wayang","pos":["noun"],"en":[{"def":"actor","note":"dramatic performer","src":"enwikt"}],"pri":8}
+{"id":"ms_anak_wayang","k":"anak wayang","pos":["noun"],"ms":[{"def":"Pelakon.","src":"manual"}],"en":[{"def":"actor","note":"dramatic performer","src":"enwikt"}],"pri":8}
 {"id":"ms_anak_yatim","k":"anak yatim","pos":["noun"],"ms":[{"def":"Kanak-kanak yang ketiadaan ibu dan/atau bapa yang hidup.","src":"mswikt"}],"en":[{"def":"orphan","note":"person whose (parent or) parents have died","src":"enwikt"}],"pri":15}
 {"id":"ms_anak_yatim_piatu","k":"anak yatim piatu","pos":["noun"],"en":[{"def":"orphan","src":"wn"}],"syn":["yatim","anak yatim"],"pri":1}
 {"id":"ms_analek","k":"analek","pos":["noun"],"en":[{"def":"analects","src":"enwikt"}],"pri":8}
@@ -1321,7 +1321,7 @@
 {"id":"ms_Anas","k":"Anas","pos":["name"],"ipa":"[a.nas]","alt":["Annas"],"en":[{"def":"a male given name","src":"enwikt"}],"pri":4}
 {"id":"ms_anasir","k":"anasir","pos":["noun"],"en":[{"def":"element, component","src":"manual"}],"syn":["unsur"],"pri":2}
 {"id":"ms_anat","k":"anat","pos":["adj"],"en":[{"def":"alternative form of lahanat","tag":["vulgar"],"src":"enwikt","of":"lahanat"}],"pri":6}
-{"id":"ms_Anatolia","k":"Anatolia","pos":["name"],"en":[{"def":"Anatolia","note":"peninsula of West Asia","src":"enwikt"}],"pri":9}
+{"id":"ms_Anatolia","k":"Anatolia","pos":["name"],"ms":[{"def":"Semenanjung yang menjadi sebahagian besar Turki.","src":"manual"}],"en":[{"def":"Anatolia","note":"peninsula of West Asia","src":"enwikt"}],"pri":9}
 {"id":"ms_anatomi","k":"anatomi","pos":["noun"],"ms":[{"def":"Kajian dan bidang berkenaan struktur dan bahagian badan manusia dan benda hidup.","src":"mswikt"}],"en":[{"def":"anatomy","note":"art of studying the different parts of any organized body","src":"enwikt"}],"pri":15}
 {"id":"ms_anatomi_perbandingan","k":"anatomi perbandingan","pos":["noun"],"en":[{"def":"comparative anatomy","note":"the study of similarities and differences in the anatomy of organisms","src":"enwikt"}],"pri":8}
 {"id":"ms_anbar","k":"anbar","pos":["noun"],"en":[{"def":"amber","note":"fossil resin","src":"enwikt"}],"pri":8}
@@ -1357,7 +1357,7 @@
 {"id":"ms_anduk","k":"anduk","pos":["noun"],"en":[{"def":"towel","tag":["Sambas"],"src":"enwikt"}],"syn":["tuala"],"pri":6}
 {"id":"ms_aneh","k":"aneh","pos":["adj"],"ipa":"/aneh/","forms":["keanehan"],"ms":[{"def":"Keadaan sesuatu yang tampak lain daripada sekelompok perkara dalam perihal yang mencurigakan.","src":"mswikt"}],"en":[{"def":"strange (not normal)","src":"enwikt"}],"syn":["ganjil","pelik"],"pri":46}
 {"id":"ms_aneka","k":"aneka","pos":["adj"],"ms":[{"def":"Banyak jenis; pelbagai.","src":"mswikt"}],"en":[{"def":"various, assorted","src":"wn"}],"pri":29}
-{"id":"ms_anekdot","k":"anekdot","pos":["noun"],"en":[{"def":"anecdote","note":"short account of an incident","src":"enwikt"}],"syn":["dongeng"],"pri":9}
+{"id":"ms_anekdot","k":"anekdot","pos":["noun"],"ms":[{"def":"Cerita pendek yang lucu atau menarik.","src":"manual"}],"en":[{"def":"anecdote","note":"short account of an incident","src":"enwikt"}],"syn":["dongeng"],"pri":9}
 {"id":"ms_aneksasi","k":"aneksasi","pos":["noun"],"en":[{"def":"annexation","note":"addition or incorporation of something","src":"enwikt"}],"pri":8}
 {"id":"ms_anemia","k":"anemia","pos":["noun"],"en":[{"def":"anaemia, anemia","src":"manual"}],"pri":1}
 {"id":"ms_anemometer","k":"anemometer","pos":["noun"],"ms":[{"def":"Sejenis alat yang digunakan untuk mengukur kelajuan dan arah tiupan angin.","src":"mswikt"}],"en":[{"def":"anemometer","note":"an instrument for measuring and recording the speed of the wind","src":"enwikt"}],"pri":14}
@@ -1396,11 +1396,11 @@
 {"id":"ms_anggu","k":"anggu","pos":["adj"],"ms":[{"def":"Memindahkan bibit padi yg berukuran lebih kurang sejengkal ke sawah dari pesemaian sebelum ditanam","tag":["Riau"],"src":"mswikt"}],"pri":2}
 {"id":"ms_angguk","k":"angguk","pos":["verb"],"forms":["mengangguk","anggukan","menganggukkan","dianggukkan","terangguk-angguk","berangguk-angguk","mengangguk-anggukkan","berangguk","mengangguk-angguk"],"ms":[{"def":"Gerakkan kepala ke bawah dan ke atas tanda setuju.","src":"manual"}],"en":[{"def":"to nod (to lower and raise the head quickly, as a sign of agreement, greeting, or drowsiness)","src":"enwikt"}],"syn":["mengangguk"],"ant":["geleng"],"ex":[{"ms":"Dia angguk tanda setuju.","en":"He nodded as a sign of agreement.","src":"enwikt"},{"ms":"Pelajar itu angguk kepalanya.","en":"The student nodded his head.","src":"enwikt"}],"pri":24}
 {"id":"ms_anggukan","k":"anggukan","pos":["verb"],"root":"angguk","en":[{"def":"a nod","src":"enwikt"}],"pri":7}
-{"id":"ms_anggun","k":"anggun","pos":["adj"],"en":[{"def":"elegant","src":"manual"}],"syn":["elegan"],"pri":9}
+{"id":"ms_anggun","k":"anggun","pos":["adj"],"ms":[{"def":"Cantik dan bergaya.","src":"manual"}],"en":[{"def":"elegant","src":"manual"}],"syn":["elegan"],"pri":9}
 {"id":"ms_anggur","k":"anggur","pos":["noun","root","verb","adv"],"forms":["menganggur","pengangguran","penganggur","menganggurkan"],"comp":["anggur kering","anggur meriam"],"ms":[{"def":"Suatu buah dalam bentuk gugusan yang tumbuh secara menjalar.","src":"mswikt","pos":"noun"}],"en":[{"def":"grape","src":"enwikt","pos":"noun"},{"def":"only used in menganggur","src":"enwikt","pos":"root"},{"def":"a cutting of the stem or branch of a plant to plant it","src":"enwikt","pos":"noun"},{"def":"to transplant (to uproot (a growing plant), and plant it in another place)","src":"enwikt","pos":"verb"},{"def":"to take a cutting (to remove a leaf, stem, branch, or root from a plant and cultivated to grow a new plant)","src":"enwikt","pos":"verb"},{"def":"to plant a cutting","src":"enwikt","pos":"verb"},{"def":"had better","tag":["Kelantan"],"src":"enwikt","pos":"adv"}],"syn":["baik"],"pri":27}
-{"id":"ms_anggur_kering","k":"anggur kering","pos":["noun"],"en":[{"def":"raisin","note":"dried grape","src":"enwikt"}],"pri":8}
+{"id":"ms_anggur_kering","k":"anggur kering","pos":["noun"],"ms":[{"def":"Kismis.","src":"manual"}],"en":[{"def":"raisin","note":"dried grape","src":"enwikt"}],"pri":8}
 {"id":"ms_angin","k":"angin","pos":["noun"],"ipa":"/a.ŋin/","forms":["angin-angin","menganginkan","berangin","mengangin","berangin-angin","dianginkan","keanginan","penganginan","peranginan","terangin-angin","mengangini","anginan","angini","anginkan","diangin","pengangin","perangin","terangin"],"comp":["kincir angin","makan angin","angin utara","buang angin","minyak angin","mata angin","tempat peranginan","angin ahmar","angin puting beliung","khabar angin","angin timur","masuk angin","ada angin","angin barat","angin darat","angin kencang","angin lalu","angin laut","angin monsun","angin puyuh","angin sakal","angin sepoi-sepoi","angin tofan","cakap angin","menjual angin","seperti angin lalu","tolok angin"],"ms":[{"def":"Udara yang bergerak.","src":"mswikt"}],"en":[{"def":"wind; breeze (natural movement of the air)","src":"enwikt"},{"def":"air; gas (compressed or trapped gas, such as in tires, balloons, or intestines)","src":"enwikt"},{"def":"mood; temperament; whim (state of mind, especially an unpredictable, irritable, or eccentric temper)","tag":["colloquial","figuratively"],"src":"enwikt"},{"def":"rumor; gossip; unverified news","tag":["colloquial","figuratively"],"src":"enwikt"}],"syn":["bayu","pawana","udara","gas","kentut","mood","perangai","ragam","desas-desus","khabar angin"],"ex":[{"ms":"Angin itu bertiup dengan kencang.","src":"mswikt","s":0},{"ms":"Angin bertiup kencang dari arah laut.","en":"The wind is blowing strongly from the sea.","src":"enwikt"},{"ms":"Dia buang angin selepas makan tadi.","en":"He passed gas after eating earlier.","src":"enwikt"},{"ms":"Jangan tegur dia ketika ada angin.","en":"Don't greet him when he is moody.","src":"enwikt"},{"ms":"Angin itu tersebar dengan begitu cepat.","en":"That rumor spread very quickly.","src":"enwikt"}],"pri":57}
-{"id":"ms_angin_ahmar","k":"angin ahmar","en":[{"def":"stroke; apoplexy","src":"enwikt"}],"syn":["apopleksi","strok"],"pri":8}
+{"id":"ms_angin_ahmar","k":"angin ahmar","ms":[{"def":"Lumpuh akibat gangguan darah ke otak; strok.","src":"manual"}],"en":[{"def":"stroke; apoplexy","src":"enwikt"}],"syn":["apopleksi","strok"],"pri":8,"pos":["noun"]}
 {"id":"ms_angin-angin","k":"angin-angin","pos":["noun"],"root":"angin","ms":[{"def":"Khabar yang belum pasti.","src":"manual"}],"en":[{"def":"hearsay, rumour","src":"enwikt"}],"syn":["khabar angin"],"ex":[{"ms":"Jangan mudah mempercayai angin-angin yang disebarkan oleh media massa.","en":"Don't easily believe the rumours spread by mass media.","src":"enwikt"}],"pri":18}
 {"id":"ms_angin_barat","k":"angin barat","pos":["noun","adj"],"en":[{"def":"westerly; west wind","src":"enwikt","pos":"noun"},{"def":"westernization","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"favonian (pertaining to the west wind)","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_angin_darat","k":"angin darat","en":[{"def":"land breeze","src":"enwikt"}],"pri":6}
@@ -1411,7 +1411,7 @@
 {"id":"ms_angin_lintang","k":"angin lintang","pos":["noun"],"en":[{"def":"crosswind","src":"wn"}],"pri":1}
 {"id":"ms_angin_monsun","k":"angin monsun","en":[{"def":"monsoon wind","src":"enwikt"}],"pri":6}
 {"id":"ms_angin_paksi","k":"angin paksi","en":[{"def":"favourable wind","src":"enwikt"}],"pri":6}
-{"id":"ms_angin_puting_beliung","k":"angin puting beliung","en":[{"def":"tornado; twister","src":"enwikt"}],"syn":["puting beliung"],"pri":8}
+{"id":"ms_angin_puting_beliung","k":"angin puting beliung","ms":[{"def":"Angin kuat yang berputar.","src":"manual"}],"en":[{"def":"tornado; twister","src":"enwikt"}],"syn":["puting beliung"],"pri":8,"pos":["noun"]}
 {"id":"ms_angin_puyuh","k":"angin puyuh","en":[{"def":"whirlwind; eddy","src":"enwikt"}],"pri":6}
 {"id":"ms_angin_ribut","k":"angin ribut","pos":["noun"],"en":[{"def":"storm","src":"manual"}],"syn":["ribut"],"pri":1}
 {"id":"ms_angin_sakal","k":"angin sakal","en":[{"def":"headwind","src":"enwikt"}],"pri":6}
@@ -1471,7 +1471,7 @@
 {"id":"ms_angkut","k":"angkut","pos":["verb"],"forms":["mengangkut","pengangkutan","pengangkut","angkutan","angkut-angkut","berangkut","diangkut"],"ms":[{"def":"Bawa dari satu tempat ke tempat lain.","src":"manual"}],"en":[{"def":"to transport (carry or bear from one place to another)","src":"enwikt"}],"pri":31}
 {"id":"ms_angkutan","k":"angkutan","pos":["noun"],"root":"angkut","ms":[{"def":"Barang atau kenderaan pengangkutan.","src":"manual"}],"en":[{"def":"transport, shipping, transportation","src":"wn"}],"pri":11}
 {"id":"ms_angkut-angkut","k":"angkut-angkut","pos":["noun"],"root":"angkut","en":[{"def":"potter wasp","src":"wn"}],"pri":1}
-{"id":"ms_Anglikan","k":"Anglikan","pos":["adj"],"en":[{"def":"Anglican","note":"pertaining to the Church of England and related churches","src":"enwikt"}],"pri":9}
+{"id":"ms_Anglikan","k":"Anglikan","pos":["adj"],"ms":[{"def":"Berkaitan dengan gereja Inggeris.","src":"manual"}],"en":[{"def":"Anglican","note":"pertaining to the Church of England and related churches","src":"enwikt"}],"pri":9}
 {"id":"ms_Anglikanisme","k":"Anglikanisme","pos":["noun"],"en":[{"def":"Anglicanism","src":"wn"}],"pri":0}
 {"id":"ms_anglisisme","k":"anglisisme","pos":["noun"],"en":[{"def":"Anglicism","note":"word or other feature borrowed from English to another language","src":"enwikt"}],"pri":8}
 {"id":"ms_Ang_Mo_Kio","k":"Ang Mo Kio","pos":["name"],"en":[{"def":"Ang Mo Kio","src":"enwikt"}],"pri":5}
@@ -1490,11 +1490,11 @@
 {"id":"ms_animo","k":"animo","pos":["noun"],"en":[{"def":"interest, enthusiasm","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_anion","k":"anion","pos":["noun"],"ms":[{"def":"Sebarang ion bercas negatif.","src":"mswikt"}],"en":[{"def":"anion","src":"manual"}],"pri":16}
 {"id":"ms_anjakan","k":"anjakan","pos":["noun"],"en":[{"def":"shift, displacement","src":"manual"}],"pri":2}
-{"id":"ms_anjakan_paradigma","k":"anjakan paradigma","pos":["noun"],"en":[{"def":"paradigm shift","src":"enwikt"}],"pri":9}
+{"id":"ms_anjakan_paradigma","k":"anjakan paradigma","pos":["noun"],"ms":[{"def":"Perubahan besar dalam cara berfikir.","src":"manual"}],"en":[{"def":"paradigm shift","src":"enwikt"}],"pri":9}
 {"id":"ms_anjal","k":"anjal","pos":["adj"],"en":[{"def":"elastic","src":"wn"},{"def":"flexible, pliable","src":"wn"}],"pri":2}
 {"id":"ms_anjar","k":"anjar","pos":["noun"],"en":[{"def":"anchor","note":"tool to moor a vessel into sea bottom","src":"enwikt"}],"pri":8}
 {"id":"ms_anjing","k":"anjing","pos":["noun"],"ipa":"/aɲd͡ʒeŋ/","forms":["menganjing","anjing-anjing"],"comp":["anjing laut","anjing ajak","anjing pemburu","penyakit anjing gila","anak anjing","anjing air","anjing herder","anjing hutan","anjing penghidu","anjing polis","gila anjing","anjing serigala","anjing tanah","anjing arau","anjing geladak","anjing hitam","anjing koreng","anjing kumbang","anjing ladang","anjing langsat","anjing nibung","anjing pandan","anjing perahu","anjing sabun","anjing sokom","burung anjing","air anjing","anjing gila","anjing kampung","anjing lotong","anjing tarikan","belanak rapang anjing","berdansanak anjing","berlari anjing","daun tapak anjing","ekor anjing","gigi anjing","kedal anjing","kenan anjing","kudis anjing","kurap anjing","pelir anjing","pokok ekor anjing","puki anjing","recak anjing","saudara anjing","simpul anjing berhimpit","sinai anjing","uling anjing"],"ms":[{"def":"Sejenis binatang yang menyalak dari genus Canis (ada yang jinak dan ada yang liar).","src":"mswikt"},{"def":"Barua, tali barut, angsama, muncikari, jaruman, pinang muda.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"dog (animal)","src":"enwikt"},{"def":"a contemptible person; a bastard","tag":["derogatory","offensive"],"src":"enwikt"}],"syn":["asu","kuyuk"],"ex":[{"ms":"Dia menjadi anjing musuh kerajaan.","src":"mswikt","s":1},{"ms":"Anjing saya suka tidur dan makan.","en":"My dog likes to sleep and eat.","src":"enwikt"},{"ms":"Ultras Malaya ekor harimau Malaya! Kami turun ke Shah Alam, Satu jiwa sokong Malaysia, Singapore Anjing dibunuh saja","en":"Ultras Malaya is a Malayan tiger! We will go to Shah Alam, support Malaysia together [\"with one life\"], and defeat [\"kill off\"] the Singaporean bastards [\"dogs\"] - a football chant","src":"enwikt"}],"pri":53}
-{"id":"ms_anjing_air","k":"anjing air","pos":["noun"],"ipa":"[aɲ.d͡ʒeŋ a.e(r) -d͡ʒɪŋ -ɪ(r) -d͡ʒe̞ŋ -a.e̞(r)]","en":[{"def":"otter (mammal)","src":"enwikt"}],"syn":["berang-berang"],"pri":9}
+{"id":"ms_anjing_air","k":"anjing air","pos":["noun"],"ipa":"[aɲ.d͡ʒeŋ a.e(r) -d͡ʒɪŋ -ɪ(r) -d͡ʒe̞ŋ -a.e̞(r)]","ms":[{"def":"Memerang.","src":"manual"}],"en":[{"def":"otter (mammal)","src":"enwikt"}],"syn":["berang-berang"],"pri":9}
 {"id":"ms_anjing_air_Portugis","k":"anjing air Portugis","pos":["noun"],"en":[{"def":"Portuguese Water Dog","src":"enwikt"}],"pri":5}
 {"id":"ms_anjing_air_Sepanyol","k":"anjing air Sepanyol","pos":["noun"],"en":[{"def":"Spanish Water Dog","src":"enwikt"}],"pri":5}
 {"id":"ms_anjing_ajak","k":"anjing ajak","pos":["noun"],"ipa":"[and͡ʒeŋ ad͡ʒaʔ]","ms":[{"def":"Anjing geladak anjing yang tidak dipelihara.","src":"mswikt"}],"en":[{"def":"stray dog","src":"enwikt"}],"syn":["anjing geladak"],"pri":12}
@@ -1533,7 +1533,7 @@
 {"id":"ms_anjing_greyhound","k":"anjing greyhound","pos":["noun"],"en":[{"def":"greyhound","note":"lean breed of dog used in hunting and racing","src":"enwikt"}],"pri":8}
 {"id":"ms_anjing_herder","k":"anjing herder","pos":["noun"],"en":[{"def":"sheepdog","note":"dog used for herding sheep","src":"enwikt"}],"pri":8}
 {"id":"ms_anjing_hitam","k":"anjing hitam","ms":[{"def":"Orang jahat yang sentiasa menunjuk-nunjukkan keburukannya kepada umum.","tag":["kiasan"],"src":"mswikt"}],"pri":6}
-{"id":"ms_anjing_hutan","k":"anjing hutan","pos":["noun"],"ipa":"[and͡ʒeŋ hutan]","en":[{"def":"dhole (Cuon alpinus)","src":"enwikt"}],"syn":["ajak"],"pri":8}
+{"id":"ms_anjing_hutan","k":"anjing hutan","pos":["noun"],"ipa":"[and͡ʒeŋ hutan]","ms":[{"def":"Anjing liar berbulu merah di hutan Asia.","src":"manual"}],"en":[{"def":"dhole (Cuon alpinus)","src":"enwikt"}],"syn":["ajak"],"pri":8}
 {"id":"ms_anjing_jantan","k":"anjing jantan","pos":["noun"],"ipa":"[and͡ʒeŋ d͡ʒantan]","en":[{"def":"dog (male canine)","src":"enwikt"}],"syn":["asu jantan"],"pri":8}
 {"id":"ms_anjing_Kanaan","k":"anjing Kanaan","pos":["noun"],"en":[{"def":"Canaan Dog","src":"enwikt"}],"pri":5}
 {"id":"ms_Anjing_Kecil","k":"Anjing Kecil","pos":["noun"],"en":[{"def":"Canis Minor, Little Dog","src":"wn"}],"pri":0}
@@ -1599,7 +1599,7 @@
 {"id":"ms_Annam","k":"Annam","pos":["name"],"en":[{"def":"Annam","note":"the former name of Vietnam","src":"enwikt"}],"pri":5}
 {"id":"ms_Annas","k":"Annas","pos":["name"],"en":[{"def":"alternative spelling of Anas","of":"Anas","src":"enwikt"}],"pri":1}
 {"id":"ms_anoa","k":"anoa","pos":["noun"],"en":[{"def":"anoa (a small Indonesian water buffalo)","src":"enwikt"}],"pri":8}
-{"id":"ms_anod","k":"anod","pos":["noun"],"ipa":"[a.not]","en":[{"def":"anode","tag":["chemistry","electricity"],"src":"enwikt"}],"ant":["katod"],"pri":9}
+{"id":"ms_anod","k":"anod","pos":["noun"],"ipa":"[a.not]","ms":[{"def":"Elektrod positif dalam sel elektrolisis.","src":"manual"}],"en":[{"def":"anode","tag":["chemistry","electricity"],"src":"enwikt"}],"ant":["katod"],"pri":9}
 {"id":"ms_anoksemia","k":"anoksemia","pos":["noun"],"en":[{"def":"anoxemia","src":"wn"}],"pri":1}
 {"id":"ms_anom","k":"anom","pos":["adj"],"en":[{"def":"young","src":"manual"}],"pri":1}
 {"id":"ms_anomali","k":"anomali","pos":["noun"],"en":[{"def":"anomaly, anomalousness","src":"wn"}],"pri":1}
@@ -1615,7 +1615,7 @@
 {"id":"ms_ansuran","k":"ansuran","pos":["noun"],"ms":[{"def":"Secara beransur-ansur.","src":"mswikt"}],"en":[{"def":"instalment","src":"manual"}],"pri":7}
 {"id":"ms_anta","k":"anta","pos":["pron"],"en":[{"def":"you","note":"subject pronoun: the person being addressed","src":"enwikt"}],"pri":8}
 {"id":"ms_antagho","k":"antagho","pos":["noun"],"ms":[{"def":"Jarak (ruang, jauh) di sela-sela dua benda","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Bola tu letaknyo di antagho lemari samo meja .","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_antagonis","k":"antagonis","pos":["noun"],"en":[{"def":"antagonist","note":"opponent","src":"enwikt"}],"pri":10}
+{"id":"ms_antagonis","k":"antagonis","pos":["noun"],"ms":[{"def":"Watak yang menentang watak utama.","src":"manual"}],"en":[{"def":"antagonist","note":"opponent","src":"enwikt"}],"pri":10}
 {"id":"ms_antagonisme","k":"antagonisme","pos":["noun"],"en":[{"def":"antagonism, hostility, enmity","src":"wn"}],"syn":["permusuhan","perseteruan","kebencian"],"pri":1}
 {"id":"ms_antah","k":"antah","pos":["noun"],"en":[{"def":"husk","src":"enwikt"}],"pri":6}
 {"id":"ms_antah_bersama_antah,_beras_bersama_beras","k":"antah bersama antah, beras bersama beras","pos":["phrase"],"en":[{"def":"birds of a feather flock together","note":"people of similar character, etc. tend to associate","src":"enwikt"}],"pri":8}
@@ -1645,7 +1645,7 @@
 {"id":"ms_Antartika","k":"Antartika","pos":["name"],"ms":[{"def":"Benua yang terletak di bahagian selatan Bumi, dikelilingi Lautan Selatan, dan menempatkan Kutub Selatan.","src":"mswikt"}],"en":[{"def":"Antarctica","src":"enwikt"}],"pri":19}
 {"id":"ms_antasid","k":"antasid","pos":["noun"],"ms":[{"def":"Suatu ubat yang digunakan untuk merawat masalah asid yang berlebihan di dalam perut.","src":"mswikt"},{"def":"Ubat untuk merawat masalah asid yang berlebihan di dalam perut.","src":"mswikt"}],"en":[{"def":"antacid","note":"Ubat mengurangkan asid","src":"mswikt"}],"syn":["antasida"],"pri":7}
 {"id":"ms_antau","k":"antau","pos":["verb"],"ms":[{"def":"Hantar","tag":["Melaka"],"src":"mswikt"}],"pri":6}
-{"id":"ms_antelop","k":"antelop","pos":["noun"],"ipa":"/antəlop/","en":[{"def":"antelope","src":"enwikt"}],"pri":9}
+{"id":"ms_antelop","k":"antelop","pos":["noun"],"ipa":"/antəlop/","ms":[{"def":"Haiwan bertanduk seperti rusa di Afrika dan Asia.","src":"manual"}],"en":[{"def":"antelope","src":"enwikt"}],"pri":9}
 {"id":"ms_antena","k":"antena","pos":["noun"],"en":[{"def":"aerial","note":"device for receiving or transmitting","src":"enwikt"}],"syn":["sesungut","aerial"],"pri":8}
 {"id":"ms_anteng","k":"anteng","pos":["noun"],"ipa":"/antəŋ/","en":[{"def":"gentle; quiet","tag":["Jakarta"],"src":"enwikt"}],"pri":7}
 {"id":"ms_anter","k":"anter","pos":["noun"],"en":[{"def":"anther","src":"wn"}],"syn":["cepu"],"pri":1}
@@ -1700,7 +1700,7 @@
 {"id":"ms_antropo-","k":"antropo-","pos":["prefix"],"en":[{"def":"anthropo-","note":"men; people","src":"enwikt"}],"pri":8}
 {"id":"ms_antropofagi","k":"antropofagi","pos":["noun"],"en":[{"def":"anthropophagy","note":"consumption of human flesh","src":"enwikt"}],"pri":8}
 {"id":"ms_antropologi","k":"antropologi","pos":["noun"],"ms":[{"def":"Kajian berkenaan kemanusiaan dan kebudayaannya seperti adat resam dan asal-usul masyarakat.","src":"mswikt"}],"en":[{"def":"anthropology","src":"enwikt"}],"syn":["kaji manusia"],"pri":24}
-{"id":"ms_antropomorfik","k":"antropomorfik","pos":["adj"],"en":[{"def":"anthropomorphic","note":"having the form of a human","src":"enwikt"}],"pri":9}
+{"id":"ms_antropomorfik","k":"antropomorfik","pos":["adj"],"ms":[{"def":"Mempunyai bentuk atau sifat manusia.","src":"manual"}],"en":[{"def":"anthropomorphic","note":"having the form of a human","src":"enwikt"}],"pri":9}
 {"id":"ms_antropomorfisme","k":"antropomorfisme","pos":["noun"],"en":[{"def":"anthropomorphism","src":"enwikt"}],"pri":8}
 {"id":"ms_antroposentrisme","k":"antroposentrisme","pos":["noun"],"en":[{"def":"anthropocentrism","note":"viewpoint","src":"enwikt"}],"pri":8}
 {"id":"ms_antu","k":"antu","pos":["noun"],"ipa":"[antu]","en":[{"def":"alternative spelling of hantu","tag":["Pontianak","Sanggau"],"src":"enwikt","of":"hantu"}],"pri":6}
@@ -1719,7 +1719,7 @@
 {"id":"ms_anuresis","k":"anuresis","pos":["noun"],"en":[{"def":"anuria, anuresis","src":"manual"}],"syn":["anuria"],"pri":1}
 {"id":"ms_anuria","k":"anuria","pos":["noun"],"en":[{"def":"anuresis, anuria","src":"wn"}],"syn":["anuresis"],"pri":1}
 {"id":"ms_anut","k":"anut","pos":["verb"],"ipa":"/anut/","forms":["penganut","menganut","anutan","anuti","dianut","dianuti","menganuti","penganutan"],"ms":[{"def":"Ikut agama atau fahaman.","src":"manual"}],"en":[{"def":"to profess","src":"enwikt"},{"def":"to adhere to","src":"enwikt"},{"def":"to submit to","src":"enwikt"}],"pri":19}
-{"id":"ms_anutan","k":"anutan","pos":["noun"],"root":"anut","en":[{"def":"religion","note":"system of beliefs dealing with soul, deity and/or life after death","src":"enwikt"}],"pri":8}
+{"id":"ms_anutan","k":"anutan","pos":["noun"],"root":"anut","ms":[{"def":"Agama atau fahaman yang dianuti.","src":"manual"}],"en":[{"def":"religion","note":"system of beliefs dealing with soul, deity and/or life after death","src":"enwikt"}],"pri":8}
 {"id":"ms_Anwar","k":"Anwar","pos":["name"],"ipa":"[an.wa(r)]","alt":["Anuar"],"en":[{"def":"a male given name","src":"enwikt"}],"pri":5}
 {"id":"ms_anyal","k":"anyal","pos":["adj"],"en":[{"def":"elastic","note":"capable of stretching","src":"enwikt"}],"pri":8}
 {"id":"ms_anyam","k":"anyam","pos":["verb"],"ipa":"/aɲam/","forms":["menganyam","anyaman","penganyam"],"ms":[{"def":"Mensilangkan dua gentian atau bahan memanjang untuk menghasilkan suatu helaian atau barang.","src":"mswikt"}],"en":[{"def":"plaiting; braiding; making mats and baskets or wattled fences; interweaving","src":"enwikt"}],"ex":[{"ms":"Teknik menganyam bakul tradisional","en":"Traditional basket plaiting technique","src":"enwikt"}],"pri":29}
@@ -1741,7 +1741,7 @@
 {"id":"ms_apa_hal","k":"apa hal","pos":["adv"],"alt":["apahal","ape hal","apehal","aphl","pahal","pehal","phl"],"en":[{"def":"what's the case, why","tag":["colloquial"],"src":"enwikt"}],"syn":["mengapa","kenapa","apa pasal"],"pri":6}
 {"id":"ms_apahal","k":"apahal","pos":["adv"],"alt":["aphl","pahal","phl"],"en":[{"def":"alternative form of apa hal","tag":["colloquial"],"src":"enwikt","of":"apa hal"}],"pri":6}
 {"id":"ms_apah_idak","k":"apah idak","pos":["phrase"],"ms":[{"def":"Serba rugi / kosong dalam dua situasi","src":"mswikt"}],"ex":[{"ms":"Apah idak aok datang koje, ropenye hari cuti yang deme tak kabo, udah minyak leboh, masa pun leboh","src":"mswikt","s":0}],"pri":6}
-{"id":"ms_apa_jadah","k":"apa jadah","pos":["phrase"],"en":[{"def":"what the fuck","note":"intensive form of what","src":"enwikt"}],"pri":9}
+{"id":"ms_apa_jadah","k":"apa jadah","pos":["phrase"],"ms":[{"def":"Ungkapan kasar kerana terkejut atau marah.","src":"manual"}],"en":[{"def":"what the fuck","note":"intensive form of what","src":"enwikt"}],"pri":9}
 {"id":"ms_apakah","k":"apakah","pos":["adv","intj","pron"],"ipa":"[a.pə.kah]","root":"apa","ms":[{"def":"Suatu kata soal yang menandakan persoalan berkenaan suatu benda, perkara atau keadaan.","src":"mswikt","pos":"adv"}],"en":[{"def":"Used to express surprise or disbelief; \"what!\"","src":"enwikt","pos":"intj"},{"def":"Interrogative pronoun used to inquire something about a certain thing; what","src":"enwikt","pos":"pron"},{"def":"Interrogative pronoun used to inquire about the truth of a statement; \"is it that\", \"is it the case that\"","src":"enwikt","pos":"pron"}],"syn":["adakah"],"ex":[{"ms":"Apakah benda itu?","src":"mswikt","s":0},{"ms":"Apakah, dia yang main tipu rupanya?!","en":"What, so he was the one who's been cheating?!","src":"enwikt"},{"ms":"Apakah nama buku yang kita baca malam semalam?","en":"What is the name of the book that we read last night?","src":"enwikt"},{"ms":"Apakah kita tidak mampu berdikari lagi?","en":"Is it the case that we can't stand by ourselves anymore?","src":"enwikt"}],"pri":41}
 {"id":"ms_apakah_itu","k":"apakah itu","pos":["phrase"],"en":[{"def":"what is that","src":"enwikt"}],"pri":8}
 {"id":"ms_apa_kena","k":"apa kena","pos":["adv"],"en":[{"def":"why","note":"(interrogative) for what reason","src":"enwikt"}],"pri":8}
@@ -1754,12 +1754,12 @@
 {"id":"ms_apam_balik","k":"apam balik","pos":["noun"],"ms":[{"def":"Sejenis kuih apam berkulit tebal yang dibakar dengan lapisan mentega dan ditaburi inti kacang dan jagung di atasnya sebelum dilipat dua.","src":"mswikt"}],"en":[{"def":"peanut pancake","src":"mswikt"}],"pri":6}
 {"id":"ms_apam_pinang","k":"apam pinang","pos":["noun"],"ms":[{"def":"Sinonim bagi apam balik","tag":["Pontianak"],"of":"apam balik","src":"mswikt"}],"pri":2}
 {"id":"ms_apan","k":"apan","pos":["noun"],"forms":["penerapan"],"ms":[{"def":"Kuali atau loyang; bekas leper.","src":"manual"}],"en":[{"def":"pan","tag":["dialectal","Sambas"],"src":"enwikt"}],"pri":10}
-{"id":"ms_apa_pasal","k":"apa pasal","pos":["adv"],"alt":["apasal","ape pasal","apesal","apsl","asal","asl","pesal","sal"],"en":[{"def":"how come, why","tag":["colloquial"],"src":"enwikt"}],"syn":["mengapa","kenapa","apa hal"],"pri":8}
+{"id":"ms_apa_pasal","k":"apa pasal","pos":["adv"],"alt":["apasal","ape pasal","apesal","apsl","asal","asl","pesal","sal"],"ms":[{"def":"Kenapa.","src":"manual"}],"en":[{"def":"how come, why","tag":["colloquial"],"src":"enwikt"}],"syn":["mengapa","kenapa","apa hal"],"pri":8}
 {"id":"ms_apa_payahnya_menaupkan_bibir_atas_bawah","k":"apa payahnya menaupkan bibir atas bawah","pos":["phrase"],"en":[{"def":"easier said than done","src":"enwikt"}],"syn":["apa payahnya menawakkan bibir atas bawah"],"pri":8}
 {"id":"ms_apa_payahnya_menawakkan_bibir_atas_bawah","k":"apa payahnya menawakkan bibir atas bawah","pos":["phrase"],"en":[{"def":"synonym of apa payahnya menaupkan bibir atas bawah","src":"enwikt","of":"apa payahnya menaupkan bibir atas bawah"}],"pri":6}
 {"id":"ms_apar","k":"apar","pos":["noun"],"en":[{"def":"forge, smithy","src":"manual"}],"pri":1}
-{"id":"ms_aparteid","k":"aparteid","pos":["verb"],"en":[{"def":"to apartheid","note":"policy of racial separation in South Africa","src":"enwikt"}],"pri":10}
-{"id":"ms_apartmen","k":"apartmen","pos":["noun"],"en":[{"def":"apartment","note":"domicile occupying part of a building","src":"enwikt"}],"pri":8}
+{"id":"ms_aparteid","k":"aparteid","pos":["verb","noun"],"ms":[{"def":"Dasar pemisahan kaum yang dahulu diamalkan di Afrika Selatan.","src":"manual","pos":"noun"}],"en":[{"def":"to apartheid","note":"policy of racial separation in South Africa","src":"enwikt","pos":"verb"}],"pri":10}
+{"id":"ms_apartmen","k":"apartmen","pos":["noun"],"ms":[{"def":"Rumah dalam bangunan bertingkat.","src":"manual"}],"en":[{"def":"apartment","note":"domicile occupying part of a building","src":"enwikt"}],"pri":8}
 {"id":"ms_apas","k":"apas","pos":["adj"],"en":[{"def":"elegant","src":"manual"}],"pri":1}
 {"id":"ms_apa_sahaja","k":"apa sahaja","en":[{"def":"whatever","src":"enwikt"}],"pri":6}
 {"id":"ms_apa_saja","k":"apa saja","pos":["pron"],"alt":["apa sahaja","apa je","apa aje"],"en":[{"def":"whatever; anything; anything at all (any thing or matter, regardless of what it is)","src":"enwikt"}],"syn":["apa-apa","apa sahaja"],"ex":[{"ms":"Awak boleh makan apa saja di sini.","en":"You can eat anything here.","src":"enwikt"},{"ms":"Buatlah apa saja yang awak suka.","en":"Do whatever you like.","src":"enwikt"}],"pri":7}
@@ -1771,7 +1771,7 @@
 {"id":"ms_apa_tidaknya","k":"apa tidaknya","en":[{"def":"of course","src":"enwikt"}],"pri":6}
 {"id":"ms_ape","k":"ape","pos":["pron"],"ms":[{"def":"Apa","tag":["Deli"],"src":"mswikt"}],"en":[{"def":"pronunciation spelling of apa","tag":["text messaging"],"src":"enwikt","of":"apa"}],"pri":45}
 {"id":"ms_APEC","k":"APEC","pos":["name"],"en":[{"def":"APEC","note":"trade agreement","src":"enwikt"}],"pri":5}
-{"id":"ms_apel","k":"apel","pos":["noun"],"en":[{"def":"apple","note":"fruit of Malus domestica","src":"enwikt"}],"syn":["epal"],"pri":8}
+{"id":"ms_apel","k":"apel","pos":["noun"],"ms":[{"def":"Epal.","src":"manual"}],"en":[{"def":"apple","note":"fruit of Malus domestica","src":"enwikt"}],"syn":["epal"],"pri":8}
 {"id":"ms_apendik","k":"apendik","pos":["noun"],"en":[{"def":"appendix","tag":["anatomy"],"src":"enwikt"}],"pri":6}
 {"id":"ms_apendiks","k":"apendiks","pos":["noun"],"en":[{"def":"appendix, cecal appendage, vermiform appendix","src":"wn"}],"pri":1}
 {"id":"ms_apendisitis","k":"apendisitis","pos":["noun"],"en":[{"def":"appendicitis","note":"inflammation of the vermiform appendix","src":"enwikt"}],"pri":8}
@@ -1792,7 +1792,7 @@
 {"id":"ms_APM","k":"APM","pos":["name"],"en":[{"def":"initialism of ms:Angkatan Pertahanan Awam Malaysia (Malaysia Civil Defence Force)","tag":["Malaysia"],"src":"enwikt"}],"pri":4}
 {"id":"ms_APMM","k":"APMM","pos":["name"],"en":[{"def":"initialism of ms:Agensi Penguatkuasaan Maritim Malaysia (Malaysian Maritime Enforcement Agency)","tag":["Malaysia","law enforcement","nautical"],"src":"enwikt"}],"syn":["MMEA"],"pri":4}
 {"id":"ms_apnea","k":"apnea","pos":["noun"],"en":[{"def":"apnea","src":"wn"}],"pri":1}
-{"id":"ms_apogi","k":"apogi","pos":["noun"],"en":[{"def":"apogee","note":"a point in an orbit around the Earth","src":"enwikt"}],"syn":["kemuncak","puncak","mercu"],"pri":10}
+{"id":"ms_apogi","k":"apogi","pos":["noun"],"ms":[{"def":"Titik orbit yang paling jauh dari bumi.","src":"manual"}],"en":[{"def":"apogee","note":"a point in an orbit around the Earth","src":"enwikt"}],"syn":["kemuncak","puncak","mercu"],"pri":10}
 {"id":"ms_apologedik","k":"apologedik","pos":["adj"],"ms":[{"def":"Bersifat terlalu mengada-ngada dalam perbuatan menyesali dan meminta maaf akan sesuatu.","tag":["slanga"],"src":"mswikt"}],"pri":6}
 {"id":"ms_apologetik","k":"apologetik","pos":["noun"],"en":[{"def":"apologetics","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_apologis","k":"apologis","pos":["noun"],"en":[{"def":"apologist, justifier, vindicator","src":"wn","tag":["Indonesian"]}],"pri":1}
@@ -1826,12 +1826,12 @@
 {"id":"ms_arak","k":"arak","pos":["noun","verb"],"forms":["perarakan","berarak","arak-arakan","mengarak","pengarak","arakan","berarak-arakan","diarak","pengarakan"],"ms":[{"def":"Minuman dengan alkohol yang boleh menjadikan diri mabuk; minuman keras.","src":"mswikt","pos":"noun"},{"def":"Berjalan beramai-ramai secara bersama-sama.","src":"mswikt","pos":"verb"}],"en":[{"def":"any kind of liquor, spirits, alcoholic beverage","src":"enwikt","pos":"noun"},{"def":"to walk in procession","src":"enwikt","pos":"verb"}],"syn":["minuman keras","ciu"],"pri":32}
 {"id":"ms_arak-arakan","k":"arak-arakan","pos":["noun"],"root":"arak","en":[{"def":"parade","src":"wn"}],"syn":["pawai","perarakan","perbarisan"],"pri":1}
 {"id":"ms_arakidonat","k":"arakidonat","pos":["noun"],"en":[{"def":"arachidonate","note":"salt or ester of arachidonic acid","src":"enwikt"}],"pri":8}
-{"id":"ms_araknid","k":"araknid","pos":["noun"],"en":[{"def":"arachnid","src":"enwikt"}],"pri":9}
+{"id":"ms_araknid","k":"araknid","pos":["noun"],"ms":[{"def":"Haiwan berkaki lapan seperti labah-labah.","src":"manual"}],"en":[{"def":"arachnid","src":"enwikt"}],"pri":9}
 {"id":"ms_arak_ular","k":"arak ular","pos":["noun"],"en":[{"def":"snake wine","src":"enwikt"}],"pri":8}
 {"id":"ms_aral","k":"aral","pos":["noun"],"forms":["mengaralkan"],"ms":[{"def":"Halangan.","src":"manual"}],"en":[{"def":"obstacle, hindrance","src":"enwikt"}],"syn":["sangkutan","gendala"],"pri":10}
 {"id":"ms_aram-aram","k":"aram-aram","pos":["noun"],"en":[{"def":"scaffolding","src":"manual"}],"syn":["pelantaran","perancah"],"pri":1}
 {"id":"ms_arang","k":"arang","pos":["noun"],"forms":["mengarang","diarangkan","mengarangkan","pengarangan"],"ms":[{"def":"Bahan hitam yang terhasil daripada kayu yang dibakar.","src":"manual"}],"en":[{"def":"coal, charcoal","src":"enwikt"}],"pri":32}
-{"id":"ms_arang_batu","k":"arang batu","pos":["noun"],"en":[{"def":"coal","note":"uncountable: carbon rock","src":"enwikt"}],"pri":9}
+{"id":"ms_arang_batu","k":"arang batu","pos":["noun"],"ms":[{"def":"Bahan bakar hitam yang dilombong.","src":"manual"}],"en":[{"def":"coal","note":"uncountable: carbon rock","src":"enwikt"}],"pri":9}
 {"id":"ms_arang_kayu","k":"arang kayu","en":[{"def":"charcoal","src":"enwikt"}],"pri":8}
 {"id":"ms_arang_pagu","k":"arang pagu","pos":["noun"],"en":[{"def":"soot","note":"fine black or dull brown particles","src":"enwikt"}],"pri":8}
 {"id":"ms_arang_para-para","k":"arang para-para","pos":["noun"],"en":[{"def":"soot","note":"fine black or dull brown particles","src":"enwikt"}],"pri":8}
@@ -1854,7 +1854,7 @@
 {"id":"ms_ardi","k":"ardi","pos":["noun"],"ipa":"/a(r)di/","ms":[{"def":"Gunung.","tag":["sastera"],"src":"mswikt"},{"def":"Bumi, tanah.","tag":["sastera"],"src":"mswikt"}],"en":[{"def":"earth (soil)","src":"enwikt"}],"syn":["gunung","Bumi","tanah"],"pri":12}
 {"id":"ms_ardvark","k":"ardvark","pos":["noun"],"ipa":"/a(r)tva(r)k/","en":[{"def":"aardvark (mammal)","src":"enwikt"}],"pri":8}
 {"id":"ms_aren","k":"aren","pos":["noun"],"ipa":"/ˈa.rɛn/","comp":["gula aren"],"en":[{"def":"sugar palm (Arenga pinnata)","src":"enwikt"}],"syn":["enau","kabung"],"pri":6}
-{"id":"ms_arena","k":"arena","pos":["noun"],"en":[{"def":"arena","src":"wn"},{"def":"bowl, stadium","src":"wn"}],"syn":["gelanggang"],"pri":8}
+{"id":"ms_arena","k":"arena","pos":["noun"],"ms":[{"def":"Gelanggang.","src":"manual"}],"en":[{"def":"arena","src":"wn"},{"def":"bowl, stadium","src":"wn"}],"syn":["gelanggang"],"pri":8}
 {"id":"ms_areometer","k":"areometer","pos":["noun"],"en":[{"def":"areometer","note":"device used to measure specific gravity","src":"enwikt"}],"pri":8}
 {"id":"ms_ares","k":"ares","pos":["noun"],"ms":[{"def":"Penangkapan.","src":"mswikt"},{"def":"Hukuman (tidak boleh keluar rumah dan lain-lain).","src":"mswikt"}],"en":[{"def":"arrest","note":"legal: process of arresting a criminal, suspect etc","src":"enwikt"}],"pri":14}
 {"id":"ms_aret","k":"aret","pos":["noun"],"en":[{"def":"arête","tag":["geology"],"src":"enwikt"}],"pri":6}
@@ -1863,16 +1863,16 @@
 {"id":"ms_argon","k":"argon","pos":["noun"],"ipa":"/a(r)ɡɔn/","en":[{"def":"argon (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_argot","k":"argot","pos":["noun"],"en":[{"def":"slang, cant, jargon","src":"wn"}],"syn":["jargon","lingo","slanga"],"pri":1}
 {"id":"ms_argue","k":"argue","pos":["verb"],"ms":[{"def":"Berbalah","src":"mswikt"}],"pri":6}
-{"id":"ms_argus","k":"argus","pos":["noun"],"ipa":"/arɡus/","alt":["arkus"],"en":[{"def":"a guinea pig","tag":["especially Kedah and Penang"],"src":"enwikt"}],"syn":["tikus belanda","marmut"],"pri":8}
+{"id":"ms_argus","k":"argus","pos":["noun"],"ipa":"/arɡus/","alt":["arkus"],"ms":[{"def":"Tikus belanda.","src":"manual"}],"en":[{"def":"a guinea pig","tag":["especially Kedah and Penang"],"src":"enwikt"}],"syn":["tikus belanda","marmut"],"pri":8}
 {"id":"ms_ari","k":"ari","pos":["noun"],"en":[{"def":"alternative form of adik","of":"adik","src":"enwikt"}],"pri":5}
-{"id":"ms_aria","k":"aria","pos":["noun"],"en":[{"def":"aria","note":"type of musical piece","src":"enwikt"}],"pri":9}
+{"id":"ms_aria","k":"aria","pos":["noun"],"ms":[{"def":"Lagu solo dalam opera.","src":"manual"}],"en":[{"def":"aria","note":"type of musical piece","src":"enwikt"}],"pri":9}
 {"id":"ms_Arianisme","k":"Arianisme","pos":["noun"],"en":[{"def":"Arianism","src":"wn"}],"pri":0}
 {"id":"ms_Aries","k":"Aries","pos":["name"],"ms":[{"def":"Astronomi: Rasi bintang di langit utara yang digambarkan berbentuk domba jantan (juga dikenali sebagai Buruj Aries, Hamal, atau Mesa).","src":"mswikt"},{"def":"Astrologi: Zodiak Aries, iaitu tanda pertama dalam urutan zodiak barat bagi mereka yang lahir antara 21 Mac hingga 19 April.","src":"mswikt"}],"en":[{"def":"Aries","note":"constellation","src":"enwikt"}],"syn":["Hamal","Mesa","Buruj Domba"],"pri":23}
 {"id":"ms_arif","k":"arif","pos":["adj"],"ms":[{"def":"Bijak dan luas pengetahuan.","src":"manual"}],"en":[{"def":"wise","src":"manual"}],"pri":17}
 {"id":"ms_arifin","k":"arifin","pos":["noun"],"en":[{"def":"wise people, scholars","src":"manual"}],"pri":1}
 {"id":"ms_ariloksifenoksipropionat","k":"ariloksifenoksipropionat","pos":["noun"],"en":[{"def":"aryloxyphenoxypropionate","note":"any aryloxy-phenoxy-propionate","src":"enwikt"}],"pri":8}
 {"id":"ms_aristokrasi","k":"aristokrasi","pos":["noun"],"ipa":"/aristokrasi/","ms":[{"def":"Pemerintahan oleh kaum bang­sawan.","src":"mswikt"}],"en":[{"def":"aristocracy","note":"Pemerintahan oleh kaum bangsawan","src":"mswikt"}],"syn":["kebangsawanan","keningratan"],"pri":7}
-{"id":"ms_aristokrat","k":"aristokrat","pos":["noun"],"en":[{"def":"aristocrat","note":"one of the aristocracy","src":"enwikt"}],"syn":["bangsawan","ningrat"],"pri":9}
+{"id":"ms_aristokrat","k":"aristokrat","pos":["noun"],"ms":[{"def":"Golongan bangsawan.","src":"manual"}],"en":[{"def":"aristocrat","note":"one of the aristocracy","src":"enwikt"}],"syn":["bangsawan","ningrat"],"pri":9}
 {"id":"ms_Aristotle","k":"Aristotle","pos":["name"],"en":[{"def":"Aristotle","src":"enwikt"}],"pri":4}
 {"id":"ms_arit","k":"arit","pos":["noun"],"en":[{"def":"sickle, reap hook, reaping hook","src":"wn"}],"syn":["sabit"],"pri":1}
 {"id":"ms_aritmetik","k":"aritmetik","pos":["adj","noun"],"en":[{"def":"arithmetic, arithmetical","src":"wn","pos":"adj"},{"def":"arithmetic","src":"wn","pos":"noun"}],"syn":["kira-kira","ilmu hisab"],"pri":7}
@@ -1882,12 +1882,12 @@
 {"id":"ms_arkaif","k":"arkaif","pos":["noun"],"en":[{"def":"nonstandard form of arkib","of":"arkib","src":"enwikt"}],"pri":2}
 {"id":"ms_Arkansas","k":"Arkansas","pos":["name"],"en":[{"def":"Arkansas","note":"American state","src":"enwikt"}],"pri":5}
 {"id":"ms_Arkean","k":"Arkean","pos":["noun"],"en":[{"def":"Archean","src":"manual"}],"pri":0}
-{"id":"ms_arked","k":"arked","pos":["noun"],"en":[{"def":"arcade","src":"enwikt"}],"pri":9}
+{"id":"ms_arked","k":"arked","pos":["noun"],"ms":[{"def":"Laluan berbumbung yang berkedai atau pusat permainan.","src":"manual"}],"en":[{"def":"arcade","src":"enwikt"}],"pri":9}
 {"id":"ms_arkeo-","k":"arkeo-","pos":["prefix"],"ms":[{"def":"Berkenaan arkeologi.","src":"mswikt"},{"def":"Purba, tua","src":"mswikt"}],"pri":6}
 {"id":"ms_arkeologi","k":"arkeologi","pos":["noun"],"comp":["Ahli arkeologi"],"ms":[{"def":"Kajian saintifik mengenai sesuatu kebudayaan purba melalui penggalian dan penghuraian kesan-kesan tinggalannya, kaji purba. Salah satu dari empat sub-bidang antropologi.","src":"mswikt"}],"en":[{"def":"archaeology","note":"scientific study of past remains","src":"enwikt"}],"syn":["ahli arkeologi","kaji purba"],"pri":28}
 {"id":"ms_arkib","k":"arkib","pos":["noun","verb"],"forms":["mengarkib","pengarkiban","kearkiban","mengarkibkan"],"alt":["arkaif"],"ms":[{"def":"Kumpulan naskah rekod umum dan dokumen sejarah yang disimpan.","src":"mswikt","pos":"noun"},{"def":"Tempat menyimpan bahan arkib sesebuah negara.","src":"mswikt","pos":"noun"}],"en":[{"def":"archive (place for storing earlier material)","src":"enwikt","pos":"noun"},{"def":"to archive (transfer data to other storage medium)","tag":["computing"],"src":"enwikt","pos":"verb"}],"pri":21}
 {"id":"ms_arkitek","k":"arkitek","pos":["noun"],"en":[{"def":"architect","tag":["Brunei","Malaysia","Singapore"],"src":"enwikt"}],"syn":["jurubina","pereka bentuk"],"pri":8}
-{"id":"ms_arkus","k":"arkus","pos":["noun"],"ipa":"/arkus/","en":[{"def":"alternative form of argus","tag":["especially Kedah and Penang"],"src":"enwikt","of":"argus"}],"pri":8}
+{"id":"ms_arkus","k":"arkus","pos":["noun"],"ipa":"/arkus/","ms":[{"def":"Tikus belanda.","src":"manual"}],"en":[{"def":"alternative form of argus","tag":["especially Kedah and Penang"],"src":"enwikt","of":"argus"}],"pri":8}
 {"id":"ms_armada","k":"armada","pos":["noun"],"en":[{"def":"a fleet of warships; an armada","src":"enwikt"},{"def":"a flock of trade ships","src":"enwikt"}],"pri":8}
 {"id":"ms_Armada_Sepanyol","k":"Armada Sepanyol","pos":["noun"],"en":[{"def":"Invincible Armada, Spanish Armada","src":"wn"}],"pri":0}
 {"id":"ms_armadillo","k":"armadillo","pos":["noun"],"ipa":"/a(r)madilo/","en":[{"def":"armadillo","src":"enwikt"}],"pri":8}
@@ -1905,7 +1905,7 @@
 {"id":"ms_aromaterapi","k":"aromaterapi","pos":["noun"],"en":[{"def":"aromatherapy","src":"wn"}],"pri":1}
 {"id":"ms_aromatik","k":"aromatik","pos":["adj"],"en":[{"def":"aromatic","src":"wn"}],"syn":["raksi","rum"],"pri":1}
 {"id":"ms_arsen","k":"arsen","pos":["noun"],"en":[{"def":"arsenic","note":"chemical element","src":"enwikt"}],"pri":8}
-{"id":"ms_arsenik","k":"arsenik","pos":["noun"],"en":[{"def":"arsenic (chemical element)","src":"enwikt"}],"pri":9}
+{"id":"ms_arsenik","k":"arsenik","pos":["noun"],"ms":[{"def":"Unsur kimia beracun, lambangnya As.","src":"manual"}],"en":[{"def":"arsenic (chemical element)","src":"enwikt"}],"pri":9}
 {"id":"ms_arsina","k":"arsina","pos":["noun"],"en":[{"def":"arsine","note":"derivative of AsH3","src":"enwikt"}],"pri":8}
 {"id":"ms_arsyin","k":"arsyin","pos":["noun"],"en":[{"def":"arshin","note":"a Russian unit of length","src":"enwikt"}],"pri":8}
 {"id":"ms_artal","k":"artal","pos":["noun"],"en":[{"def":"orpiment","note":"arsenic trisulphide","src":"enwikt"}],"pri":8}
@@ -1975,7 +1975,7 @@
 {"id":"ms_asa","k":"asa","pos":["noun","verb"],"comp":["berputus asa"],"ms":[{"def":"Harapan.","src":"manual","pos":"noun"}],"en":[{"def":"hope (belief that something wished for can happen)","src":"enwikt","pos":"noun"},{"def":"to hope (to want something to happen)","src":"enwikt","pos":"verb"},{"def":"to worry","tag":["obsolete"],"src":"enwikt","pos":"verb"}],"syn":["harapan","harap","risau"],"pri":24}
 {"id":"ms_asa-asaan","k":"asa-asaan","pos":["adj"],"ms":[{"def":"Menaruh harapan yang besar secara terus-menerus; selalu menanti dengan penuh harapan; berharap-harap, mengharapkan.","src":"mswikt"}],"ex":[{"ms":"Supaya orang tuamu jangan asa-asaan, lekaslah pulang sekarang.","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_Asad","k":"Asad","pos":["name"],"en":[{"def":"Leo","note":"constellation","src":"enwikt"}],"pri":6}
-{"id":"ms_asad","k":"asad","pos":["noun"],"en":[{"def":"lion","note":"big cat Panthera leo","src":"enwikt"}],"syn":["singa","raja binatang"],"pri":8}
+{"id":"ms_asad","k":"asad","pos":["noun"],"ms":[{"def":"Singa.","src":"manual"}],"en":[{"def":"lion","note":"big cat Panthera leo","src":"enwikt"}],"syn":["singa","raja binatang"],"pri":8}
 {"id":"ms_asah","k":"asah","pos":["verb"],"forms":["mengasah","pengasah","pengasahan","asahan","berasah","diasah","terasah"],"ms":[{"def":"Menjadikan sesuatu lebih tajam","src":"mswikt"},{"def":"Meningkatkan atau mengembangkan sesuatu","src":"mswikt"}],"en":[{"def":"to sharpen; to whet","src":"enwikt"},{"def":"to grind; to file","src":"enwikt"}],"syn":["canai","kisar"],"ex":[{"ms":"Asah bakat","src":"mswikt","s":1}],"pri":29}
 {"id":"ms_asakan","k":"asakan","pos":["noun"],"en":[{"def":"pressing, crowding","src":"manual"},{"def":"urging","src":"manual"}],"pri":1}
 {"id":"ms_asal","k":"asal","pos":["noun","adj","conj","adv"],"forms":["berasal","asalan","Pengasal","asali","asalkan"],"ms":[{"def":"Tempat, keadaan atau punca bermulanya sesuatu.","src":"manual","pos":"noun"},{"def":"Keturunan.","src":"manual","pos":"noun"},{"def":"Dengan syarat.","src":"manual","pos":"conj"}],"en":[{"def":"origin, source","src":"enwikt","pos":"noun"},{"def":"genealogy, descent, ancestry","src":"enwikt","pos":"noun"},{"def":"original state or condition","src":"enwikt","pos":"adj"},{"def":"native, indigenous to a place","src":"enwikt","pos":"adj"},{"def":"as long as, only if, provided that, providing","src":"enwikt","pos":"conj"},{"def":"alternative form of apa pasal","tag":["colloquial"],"src":"enwikt","of":"apa pasal","pos":"adv"}],"syn":["pangkal","punca","keturunan","salasilah","silsilah","asalkan","selagi","selama"],"ex":[{"ms":"Tulang buku tu saya dah baiki sedekat keadaan asalnya yang mungkin.","en":"I've fixed the book's spine as close to its original condition as possible.","src":"enwikt"},{"ms":"Orang asal tempat tu dah lama tuntut wang pampasan tanah adat, tapi berapa kali rayu pun kerajaan tak peduli.","en":"The natives have long asked for compensation over their customary lands, but the government don't even care a single plead.","src":"enwikt"},{"ms":"Asal kau makan makanan aku?","en":"Why did you eat my food?","src":"enwikt"}],"pri":55}
@@ -2007,7 +2007,7 @@
 {"id":"ms_asei","k":"asei","pos":["verb"],"ms":[{"def":"Asal, apabila","src":"mswikt"}],"ex":[{"ms":"Aok masok aje, sume buat nohen","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_aseksual","k":"aseksual","pos":["adj"],"en":[{"def":"asexual","src":"manual"}],"pri":1}
 {"id":"ms_asem","k":"asem","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
-{"id":"ms_asemblaj","k":"asemblaj","pos":["noun"],"en":[{"def":"assemblage","note":"art form","src":"enwikt"}],"pri":9}
+{"id":"ms_asemblaj","k":"asemblaj","pos":["noun"],"ms":[{"def":"Kumpulan benda yang dihimpunkan.","src":"manual"}],"en":[{"def":"assemblage","note":"art form","src":"enwikt"}],"pri":9}
 {"id":"ms_asepsis","k":"asepsis","pos":["noun"],"en":[{"def":"asepsis","src":"manual"}],"pri":1}
 {"id":"ms_asese","k":"asese","pos":["verb"],"en":[{"def":"to agree, concur","src":"manual"}],"syn":["mengiakan","sepakat","setuju","bersependapat"],"pri":1}
 {"id":"ms_aset","k":"aset","pos":["noun"],"ipa":"[ɛ.sɛt]","comp":["aset semasa","aset benar","aset berisiko","aset bersih","aset boleh tunai","aset bukan kewangan","aset cair","aset cepat","aset fizikal","aset ketara","aset kewangan","aset modal","aset mudah tunai","aset pasif","aset tak ketara","aset terakru","aset tetap","aset tunai"],"ms":[{"def":"Wang tunai dan harta benda (seperti tanah, bangunan, dan sebagainya) yang dimiliki seseorang (atau sesebuah syarikat, pertubuhan, dan sebagainya)","src":"mswikt"},{"def":"Ciri, sifat istimewa, dan sebagainya yang bernilai atau berguna (pada seseorang dan sebagainya)","src":"mswikt"}],"en":[{"def":"an asset","src":"enwikt"},{"def":"Cash money or property that is owned by a person, company, organization and so on","src":"enwikt"},{"def":"Special characteristic, feature or any other thing that is valuable and useful for someone","src":"enwikt"}],"ex":[{"ms":"Ini salah satu aset saya.","en":"This is one of my assets.","src":"enwikt"},{"ms":"Saya pandang kedwibahasaan saya sebagai sebuah aset.","en":"I see my bilingualism as an asset.","src":"enwikt"}],"pri":32}
@@ -2038,7 +2038,7 @@
 {"id":"ms_aset_terakru","k":"aset terakru","en":[{"def":"accrued asset","src":"enwikt"}],"pri":6}
 {"id":"ms_aset_tetap","k":"aset tetap","en":[{"def":"fixed asset","src":"enwikt"}],"pri":6}
 {"id":"ms_aset_tunai","k":"aset tunai","en":[{"def":"cash asset","src":"enwikt"}],"pri":6}
-{"id":"ms_aseturat","k":"aseturat","pos":["noun"],"en":[{"def":"aceturate","src":"enwikt"},{"def":"acetylsalicylate","note":"salt or ester of acetylsalicylic acid","src":"enwikt"}],"pri":9}
+{"id":"ms_aseturat","k":"aseturat","pos":["noun"],"ms":[{"def":"Garam atau ester asid aseturik.","src":"manual"}],"en":[{"def":"aceturate","src":"enwikt"},{"def":"acetylsalicylate","note":"salt or ester of acetylsalicylic acid","src":"enwikt"}],"pri":9}
 {"id":"ms_asfalt","k":"asfalt","pos":["noun"],"forms":["mengasfalt"],"en":[{"def":"asphalt","src":"enwikt"}],"pri":7}
 {"id":"ms_asfiksia","k":"asfiksia","pos":["noun"],"en":[{"def":"asphyxia","src":"wn"}],"pri":1}
 {"id":"ms_Ashgabat","k":"Ashgabat","pos":["name"],"en":[{"def":"Ashgabat","note":"the capital of Turkmenistan","src":"enwikt"}],"pri":5}
@@ -2078,7 +2078,7 @@
 {"id":"ms_asid_sulfurik","k":"asid sulfurik","pos":["noun"],"ms":[{"def":"Sejenis asid kuat, H₂SO₄, dengan kegunaan industri.","src":"mswikt"}],"en":[{"def":"sulphuric acid","src":"manual"}],"pri":7}
 {"id":"ms_asid_tartarik","k":"asid tartarik","pos":["noun"],"en":[{"def":"tartaric acid","src":"enwikt"}],"pri":8}
 {"id":"ms_asid_urik","k":"asid urik","pos":["noun"],"en":[{"def":"uric acid","note":"bicyclic heterocyclic phenolic compound","src":"enwikt"}],"pri":8}
-{"id":"ms_asimilasi","k":"asimilasi","pos":["noun"],"forms":["berasimilasi","asimilasikan","pengasimilasian"],"en":[{"def":"Assimilation","src":"enwikt"},{"def":"the metabolic conversion of nutrients into tissue","tag":["biology","nutrition"],"src":"enwikt"},{"def":"a sound change process by which the phonetics of a speech segment becomes more like that of another segment in a word (or at a word boundary), so that a change of phoneme occurs","tag":["linguistics"],"src":"enwikt"},{"def":"the process of several different kinds or elements of something becoming one or more similar to each other","src":"enwikt"},{"def":"the adoption, by a minority group, of the customs and attitudes of the dominant culture","tag":["sociology"],"src":"enwikt"}],"syn":["penyesuaian"],"pri":8}
+{"id":"ms_asimilasi","k":"asimilasi","pos":["noun"],"forms":["berasimilasi","asimilasikan","pengasimilasian"],"ms":[{"def":"Penyerapan sehingga menjadi sama.","src":"manual"}],"en":[{"def":"Assimilation","src":"enwikt"},{"def":"the metabolic conversion of nutrients into tissue","tag":["biology","nutrition"],"src":"enwikt"},{"def":"a sound change process by which the phonetics of a speech segment becomes more like that of another segment in a word (or at a word boundary), so that a change of phoneme occurs","tag":["linguistics"],"src":"enwikt"},{"def":"the process of several different kinds or elements of something becoming one or more similar to each other","src":"enwikt"},{"def":"the adoption, by a minority group, of the customs and attitudes of the dominant culture","tag":["sociology"],"src":"enwikt"}],"syn":["penyesuaian"],"pri":8}
 {"id":"ms_asimilasikan","k":"asimilasikan","pos":["verb"],"root":"asimilasi","en":[{"def":"to assimilate something","src":"enwikt"}],"pri":6}
 {"id":"ms_asimptot","k":"asimptot","pos":["noun"],"en":[{"def":"asymptote","note":"line which a curve approaches as it tends to infinity","src":"enwikt"}],"pri":8}
 {"id":"ms_asin","k":"asin","pos":["adj"],"forms":["mengasinkan"],"alt":["masin"],"ms":[{"def":"Berasa seperti garam.","src":"manual"}],"en":[{"def":"salty (tasting of salt)","src":"enwikt"}],"pri":10}
@@ -2102,7 +2102,7 @@
 {"id":"ms_asosiasi","k":"asosiasi","pos":["noun"],"en":[{"def":"association","src":"wn","tag":["Indonesian"]}],"syn":["persatuan"],"pri":3}
 {"id":"ms_asosiasionisme","k":"asosiasionisme","pos":["noun"],"en":[{"def":"associationism","note":"theory that association is the basis of consciousness","src":"enwikt"}],"pri":8}
 {"id":"ms_asoy","k":"asoy","pos":["noun"],"ms":[{"def":"Kantong plastik","tag":["Bengkalis"],"src":"mswikt"}],"ex":[{"ms":"Masukkan ikan tu kadalam asoy","src":"mswikt","s":0}],"pri":16}
-{"id":"ms_asparagus","k":"asparagus","pos":["noun"],"en":[{"def":"asparagus","note":"asparagus plant, Asparagus officinalis","src":"enwikt"}],"pri":9}
+{"id":"ms_asparagus","k":"asparagus","pos":["noun"],"ms":[{"def":"Sayuran berbatang lembut yang dimakan pucuknya.","src":"manual"}],"en":[{"def":"asparagus","note":"asparagus plant, Asparagus officinalis","src":"enwikt"}],"pri":9}
 {"id":"ms_aspek","k":"aspek","pos":["noun"],"ipa":"[ɛs.pɛk̚]","ms":[{"def":"Satu segi daripada sesuatu hal yang diperhatikan.","src":"manual"}],"en":[{"def":"an aspect","src":"enwikt"},{"def":"Any specific feature, part, or element of something","src":"enwikt"},{"def":"the way something appears when viewed from a certain direction or perspective; the way something appears when considered from a certain point of view","src":"enwikt"}],"syn":["bahagian","sudut","segi","sisi"],"ex":[{"ms":"Dari aspek ini, boleh dikatakan tiada mana-mana parti yang mendapat mandat rakyat pada pilihan raya itu.","en":"In this aspect, it can be said that no party got the mandate of the people in the election.","src":"enwikt"}],"pri":39}
 {"id":"ms_aspiran","k":"aspiran","pos":["noun"],"en":[{"def":"aspirant","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_aspirasi","k":"aspirasi","pos":["noun"],"en":[{"def":"aspiration, ambition","src":"manual"},{"def":"inhalation","src":"manual"}],"syn":["cita-cita"],"pri":2}
@@ -2112,7 +2112,7 @@
 {"id":"ms_asrama","k":"asrama","pos":["noun"],"forms":["mengasramakan"],"ms":[{"def":"Tempat tinggal sementara kelompok tertentu, lazimnya kelompok murid dan pelajar.","src":"mswikt"}],"en":[{"def":"dormitory","src":"enwikt"},{"def":"hostel","src":"enwikt"}],"syn":["hostel"],"pri":33}
 {"id":"ms_assalamualaikum","k":"assalamualaikum","pos":["intj"],"ipa":"/as.sa.laː.mu ʕa.laj.kum/","ms":[{"def":"Selamat sejahtera kepada kamu semua (lelaki dan perempuan).","src":"mswikt"}],"en":[{"def":"Used by Muslims to greet other Muslims; salaam alaikum, assalamu alaykum","tag":["Islam"],"src":"enwikt"}],"syn":["helo","hai","halo"],"pri":20}
 {"id":"ms_Assyria","k":"Assyria","pos":["name"],"en":[{"def":"Assyria","note":"Semitic Akkadian kingdom","src":"enwikt"}],"pri":5}
-{"id":"ms_asta","k":"asta","pos":["num"],"alt":["astă"],"en":[{"def":"eight","tag":["used only in Sanskritic formations"],"src":"enwikt"}],"syn":["lapan"],"pri":8}
+{"id":"ms_asta","k":"asta","pos":["num"],"alt":["astă"],"ms":[{"def":"Lapan.","src":"manual"}],"en":[{"def":"eight","tag":["used only in Sanskritic formations"],"src":"enwikt"}],"syn":["lapan"],"pri":8}
 {"id":"ms_astă","k":"astă","pos":["num"],"en":[{"def":"obsolete spelling of asta","tag":["pre-1972"],"src":"enwikt","of":"asta"}],"pri":2}
 {"id":"ms_astaga","k":"astaga","pos":["intj"],"alt":["astagha"],"en":[{"def":"clipping of astaghfirullah (\"oh my God\")","tag":["slang"],"src":"enwikt","of":"astaghfirullah"}],"syn":["alamak"],"pri":8}
 {"id":"ms_astaghfirullah","k":"astaghfirullah","pos":["phrase","intj"],"ipa":"[as.taɣ.fi.ruɫ.ɫɑh]","alt":["astaga","astagha"],"ms":[{"def":"Ucapan atau zikir meminta keampunan daripada Allah.","tag":["Islam"],"src":"mswikt","pos":"phrase"},{"def":"Kata seru yang menunjukkan rasa terkejut atau kehairanan.","src":"mswikt","pos":"intj"}],"en":[{"def":"a prayer seeking for forgiveness from God","tag":["Islam","literally"],"src":"enwikt","pos":"intj"},{"def":"Oh my God","src":"enwikt","pos":"intj"},{"def":"Used to express shock","src":"enwikt","pos":"intj"},{"def":"Used to express frustration","src":"enwikt","pos":"intj"},{"def":"an exclamation or expression of alarm about a problem or error; oh no","src":"enwikt","pos":"intj"}],"syn":["isy","alah","alamak"],"ex":[{"ms":"Dia punya cakapnya tu, astaghfirullah.","src":"mswikt","s":1},{"ms":"Astaghfirullah, jangan main-main macam tu lagi!","en":"Oh my God, don't joke around like that ever again!","src":"enwikt"},{"ms":"Astaghfirullah, dah berjam-jam lalu tapi kau baru kat soalan nombor 5 je?!","en":"Oh my God, hours have passed but you've just got to question number 5?!","src":"enwikt"},{"ms":"Astaghfirullah, aku tertinggal telefon kat rumah!","en":"Oh no, I left my phone at home!","src":"enwikt"}],"pri":37}
@@ -2122,8 +2122,8 @@
 {"id":"ms_astana","k":"astana","pos":["noun"],"en":[{"def":"palace, castle","src":"enwikt"}],"pri":6}
 {"id":"ms_astatin","k":"astatin","pos":["noun"],"en":[{"def":"astatine (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_asterisme","k":"asterisme","pos":["noun"],"en":[{"def":"asterism","note":"small group of stars","src":"enwikt"}],"pri":8}
-{"id":"ms_asteroid","k":"asteroid","pos":["noun"],"en":[{"def":"asteroid","src":"enwikt"}],"pri":9}
-{"id":"ms_astigmatisme","k":"astigmatisme","pos":["noun"],"en":[{"def":"astigmatism","note":"defect of a lens","src":"enwikt"}],"pri":9}
+{"id":"ms_asteroid","k":"asteroid","pos":["noun"],"ms":[{"def":"Jasad batuan yang mengelilingi matahari.","src":"manual"}],"en":[{"def":"asteroid","src":"enwikt"}],"pri":9}
+{"id":"ms_astigmatisme","k":"astigmatisme","pos":["noun"],"ms":[{"def":"Kecacatan mata yang menyebabkan penglihatan kabur.","src":"manual"}],"en":[{"def":"astigmatism","note":"defect of a lens","src":"enwikt"}],"pri":9}
 {"id":"ms_astrafobia","k":"astrafobia","pos":["noun"],"en":[{"def":"astraphobia","src":"wn"}],"pri":1}
 {"id":"ms_astro-","k":"astro-","pos":["prefix"],"ms":[{"def":"Awalan berkaitan angkasa dan astronomi.","src":"mswikt"}],"pri":6}
 {"id":"ms_astrobiologi","k":"astrobiologi","pos":["noun"],"root":"biologi","ms":[{"def":"Bidang yang mengkaji kewujudan dan keupayaan benda hidup untuk hidup di angkasa lepas (kadang-kadang termasuk Bumi).","src":"mswikt"}],"en":[{"def":"astrobiology","src":"manual"}],"pri":7}
@@ -2133,7 +2133,7 @@
 {"id":"ms_astrologi","k":"astrologi","pos":["noun"],"ms":[{"def":"Bidang ilmu yang meramal dan mengaitkan perihal-perihal peribadi dan alam sekeliling berdasarkan pemerhatian kedudukan badan-badan samawi (contoh: bintang dan planet) yang diperhatikan di langit.","src":"mswikt"}],"en":[{"def":"astrology","note":"star divination","src":"enwikt"}],"syn":["ilmu nujum"],"pri":28}
 {"id":"ms_astronomi","k":"astronomi","pos":["noun"],"ms":[{"def":"Ilmu tentang bintang, planet dan benda langit yang lain.","src":"manual"}],"en":[{"def":"astronomy","note":"study of the physical universe beyond the Earth's atmosphere","src":"enwikt"}],"syn":["ilmu falak"],"pri":28}
 {"id":"ms_astu","k":"astu","pos":["adv","intj"],"en":[{"def":"alternative form of lepas tu","tag":["colloquial"],"src":"enwikt","of":"lepas tu","pos":"adv"}],"pri":6}
-{"id":"ms_asu","k":"asu","pos":["noun"],"ipa":"[asu]","forms":["asu-asu"],"alt":["asok"],"en":[{"def":"synonym of anjing (dog)","tag":["Sanggau"],"src":"enwikt","of":"anjing"}],"pri":8}
+{"id":"ms_asu","k":"asu","pos":["noun"],"ipa":"[asu]","forms":["asu-asu"],"alt":["asok"],"ms":[{"def":"Anjing.","src":"manual"}],"en":[{"def":"synonym of anjing (dog)","tag":["Sanggau"],"src":"enwikt","of":"anjing"}],"pri":8}
 {"id":"ms_asu-asu","k":"asu-asu","pos":["noun"],"ipa":"[asu asu]","root":"asu","en":[{"def":"plural of asu","of":"asu","src":"enwikt"}],"syn":["anjing-anjing","kuyuk-kuyuk"],"pri":2}
 {"id":"ms_asu_Beijing","k":"asu Beijing","pos":["noun"],"en":[{"def":"Pekingese","note":"dog","src":"enwikt"}],"pri":5}
 {"id":"ms_asu_betina","k":"asu betina","pos":["noun"],"ipa":"[asu bətinə]","en":[{"def":"bitch (female canine); female dog","src":"enwikt"}],"syn":["anjing betina"],"pri":8}
@@ -2143,7 +2143,7 @@
 {"id":"ms_asu_jantan","k":"asu jantan","pos":["noun"],"ipa":"[asu d͡ʒantan]","en":[{"def":"dog (male canine)","src":"enwikt"}],"syn":["anjing jantan"],"pri":8}
 {"id":"ms_asuk","k":"asuk","pos":["noun"],"ipa":"[asuʔ]","en":[{"def":"dog (animal)","tag":["Ketapang"],"src":"enwikt"}],"syn":["asu"],"pri":6}
 {"id":"ms_asu_Peking","k":"asu Peking","pos":["noun"],"en":[{"def":"Pekingese","note":"dog","src":"enwikt"}],"pri":5}
-{"id":"ms_asuransi","k":"asuransi","pos":["noun"],"forms":["mengasuransikan"],"alt":["assurantie","insurans"],"en":[{"def":"insurance","tag":["Indonesia"],"src":"enwikt"}],"syn":["ganti rugi","insurans","pertanggungan"],"pri":8}
+{"id":"ms_asuransi","k":"asuransi","pos":["noun"],"forms":["mengasuransikan"],"alt":["assurantie","insurans"],"ms":[{"def":"Insurans.","src":"manual"}],"en":[{"def":"insurance","tag":["Indonesia"],"src":"enwikt"}],"syn":["ganti rugi","insurans","pertanggungan"],"pri":8}
 {"id":"ms_aswad","k":"aswad","pos":["noun","adj"],"ipa":"[asuat]","ms":[{"def":"Warna hitam.","src":"mswikt","pos":"noun"}],"en":[{"def":"black (absorbing all light)","src":"enwikt","pos":"adj"},{"def":"black (colour)","src":"enwikt","pos":"noun"}],"syn":["bolong","hitam","langking","lotong"],"pri":16}
 {"id":"ms_asyik","k":"asyik","pos":["adj","adv"],"forms":["keasyikan","mengasyikkan"],"ms":[{"def":"Leka kerana terlalu suka.","src":"manual","pos":"adj"},{"def":"Tidak henti-henti.","src":"manual","pos":"adv"}],"en":[{"def":"besotted","src":"enwikt","pos":"adj"},{"def":"infatuated","src":"enwikt","pos":"adj"},{"def":"preoccupied","src":"enwikt","pos":"adj"},{"def":"crazily","src":"enwikt","pos":"adv"},{"def":"eagerly","src":"enwikt","pos":"adv"},{"def":"madly","src":"enwikt","pos":"adv"},{"def":"truly","src":"enwikt","pos":"adv"}],"syn":["ghairah","berapi-api"],"pri":23}
 {"id":"ms_Asyura","k":"Asyura","pos":["name"],"comp":["bubur Asyura","puasa Asyura"],"alt":["Ashura","Ashurah"],"en":[{"def":"Ashura","src":"enwikt"}],"pri":5}
@@ -2167,12 +2167,12 @@
 {"id":"ms_atawa","k":"atawa","pos":["conj"],"en":[{"def":"alternative form of atau","tag":["uncommon"],"src":"enwikt","of":"atau"}],"pri":6}
 {"id":"ms_Ate","k":"Ate","ms":[{"def":"LENCONG Wikikamus:ms/ate","src":"mswikt"}],"pri":23}
 {"id":"ms_ate","k":"ate","pos":["verb"],"ms":[{"def":"Nanti, habis tu, jadi (perkataan asal; Hatta)","src":"mswikt"}],"ex":[{"ms":"Ate miker koje mane sekarang?","src":"mswikt","s":0},{"ms":"Ate esok aok koje","src":"mswikt","s":0}],"pri":34}
-{"id":"ms_ateis","k":"ateis","pos":["noun"],"ipa":"[e.ti.jəs]","en":[{"def":"an atheist","src":"enwikt"}],"pri":10}
-{"id":"ms_ateisme","k":"ateisme","pos":["noun"],"ipa":"[e.ti.jis.ma]","en":[{"def":"Belief of there being no God; atheism","src":"enwikt"}],"pri":10}
+{"id":"ms_ateis","k":"ateis","pos":["noun"],"ipa":"[e.ti.jəs]","ms":[{"def":"Orang yang tidak percaya akan adanya Tuhan.","src":"manual"}],"en":[{"def":"an atheist","src":"enwikt"}],"pri":10}
+{"id":"ms_ateisme","k":"ateisme","pos":["noun"],"ipa":"[e.ti.jis.ma]","ms":[{"def":"Fahaman bahawa Tuhan tidak ada.","src":"manual"}],"en":[{"def":"Belief of there being no God; atheism","src":"enwikt"}],"pri":10}
 {"id":"ms_ateistik","k":"ateistik","pos":["adj"],"ipa":"[e.ti.jis.tek]","en":[{"def":"not believing in the existence of God; atheistic","src":"enwikt"}],"pri":8}
 {"id":"ms_atendan","k":"atendan","pos":["noun"],"en":[{"def":"attendant, orderly","src":"manual"}],"pri":1}
 {"id":"ms_ateofobia","k":"ateofobia","pos":["noun"],"en":[{"def":"atheophobia","note":"fear or hatred of atheists","src":"enwikt"}],"pri":8}
-{"id":"ms_Athens","k":"Athens","pos":["name"],"en":[{"def":"Athens, a capital city in Greece","src":"enwikt"}],"pri":9}
+{"id":"ms_Athens","k":"Athens","pos":["name"],"ms":[{"def":"Ibu negara Greece.","src":"manual"}],"en":[{"def":"Athens, a capital city in Greece","src":"enwikt"}],"pri":9}
 {"id":"ms_ati-ati","k":"ati-ati","pos":["noun"],"en":[{"def":"coleus, flame nettle","src":"wn"}],"pri":1}
 {"id":"ms_-atif","k":"-atif","pos":["suffix"],"ipa":"/-atif/","en":[{"def":"-ative","src":"enwikt"}],"ex":[{"ms":"pejoratif","en":"pejorative","src":"enwikt"}],"pri":6}
 {"id":"ms_Atlantik","k":"Atlantik","pos":["noun"],"en":[{"def":"Atlantic, Atlantic Ocean","src":"wn"}],"syn":["Lautan Atlantik"],"pri":7}
@@ -2209,19 +2209,19 @@
 {"id":"ms_audiometer","k":"audiometer","pos":["noun"],"en":[{"def":"audiometer","note":"instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_audio_siar","k":"audio siar","pos":["noun"],"ipa":"[o.di.jo si.ja(r)]","en":[{"def":"a podcast","tag":["uncommon","official"],"src":"enwikt"}],"syn":["video siar","siniar"],"pri":8}
 {"id":"ms_audiovisual","k":"audiovisual","pos":["adj"],"ms":[{"def":"Menggunakan deria lihat dan dengar; lihat dengar; pandang dengar.","src":"mswikt"}],"en":[{"def":"audiovisual","note":"Lihat dengar","src":"mswikt"}],"pri":16}
-{"id":"ms_audisi","k":"audisi","pos":["noun"],"en":[{"def":"audition","note":"performance by an aspiring performer","src":"enwikt"}],"pri":9}
+{"id":"ms_audisi","k":"audisi","pos":["noun"],"ms":[{"def":"Uji bakat untuk pelakon atau penyanyi.","src":"manual"}],"en":[{"def":"audition","note":"performance by an aspiring performer","src":"enwikt"}],"pri":9}
 {"id":"ms_audit","k":"audit","pos":["noun"],"forms":["juruaudit"],"en":[{"def":"audit, audited account","src":"wn"}],"pri":7}
 {"id":"ms_auditorium","k":"auditorium","pos":["noun"],"en":[{"def":"auditorium","src":"enwikt"}],"pri":8}
 {"id":"ms_auksin","k":"auksin","pos":["noun"],"en":[{"def":"auxin","src":"wn"}],"pri":1}
 {"id":"ms_aula","k":"aula","pos":["noun"],"en":[{"def":"hall","tag":["Indonesian"],"src":"manual"}],"pri":1}
-{"id":"ms_aum","k":"aum","pos":["noun"],"en":[{"def":"roar","note":"cry of the lion","src":"enwikt"}],"syn":["deraman","ngauman","gemuruh","mengaum","tempikan","tengkingan"],"pri":9}
-{"id":"ms_auns","k":"auns","pos":["noun"],"en":[{"def":"ounce","note":"28.3495 g","src":"enwikt"}],"pri":9}
+{"id":"ms_aum","k":"aum","pos":["noun"],"ms":[{"def":"Bunyi garang harimau atau singa.","src":"manual"}],"en":[{"def":"roar","note":"cry of the lion","src":"enwikt"}],"syn":["deraman","ngauman","gemuruh","mengaum","tempikan","tengkingan"],"pri":9}
+{"id":"ms_auns","k":"auns","pos":["noun"],"ms":[{"def":"Unit berat kira-kira 28 gram.","src":"manual"}],"en":[{"def":"ounce","note":"28.3495 g","src":"enwikt"}],"pri":9}
 {"id":"ms_aur","k":"aur","pos":["noun"],"ipa":"/aur/","ms":[{"def":"Sejenis tumbuhan yang berbatang keras serta berongga dan beruas, dari puak Bambuseae, famili Poaceae.","src":"mswikt"},{"def":"Batang pokok ini yang telah dipotong.","src":"mswikt"}],"en":[{"def":"bamboo","src":"enwikt"}],"syn":["buluh","bambu"],"pri":16}
 {"id":"ms_aura","k":"aura","pos":["noun"],"en":[{"def":"air, aura","src":"wn"}],"syn":["udara"],"pri":1}
 {"id":"ms_aurat","k":"aurat","pos":["noun"],"forms":["beraurat"],"ms":[{"def":"Bagian anggota badan yang wajib ditutup dan diharamkan daripada dilihat atau disentuh oleh individu yang bukan mahram menurut ketetapan hukum syariat Islam.","src":"mswikt"},{"def":"Sesuatu yang mendatangkan aib, celaan, atau rasa malu sekiranya terdedah atau kelihatan.","src":"mswikt"}],"syn":["kemaluan"],"ex":[{"ms":"Setiap umat Islam wajib menjaga dan menutup aurat dengan sempurna apabila berada di khalayak ramai.","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_aur_dengan_tebing","k":"aur dengan tebing","pos":["phrase"],"ms":[{"def":"Saling kerjasama; saling membantu.","src":"mswikt"}],"pri":6}
 {"id":"ms_aurora","k":"aurora","pos":["noun"],"en":[{"def":"aurora","src":"wn"}],"pri":1}
-{"id":"ms_aurum","k":"aurum","pos":["noun"],"ipa":"[aurom]","en":[{"def":"gold (element)","src":"enwikt"}],"syn":["emas","kencana"],"pri":8}
+{"id":"ms_aurum","k":"aurum","pos":["noun"],"ipa":"[aurom]","ms":[{"def":"Emas.","src":"manual"}],"en":[{"def":"gold (element)","src":"enwikt"}],"syn":["emas","kencana"],"pri":8}
 {"id":"ms_Australia","k":"Australia","pos":["name"],"ipa":"/ɔ.stra.li.ja/","ms":[{"def":"Sebuah negara di Oceania dengan ibu negaranya ialah Canberra.","src":"mswikt"}],"en":[{"def":"Australia","src":"enwikt"}],"syn":["Komanwel Australia"],"pri":23}
 {"id":"ms_Australia_Barat","k":"Australia Barat","pos":["name"],"en":[{"def":"Western Australia","note":"state of Australia","src":"enwikt"}],"pri":6}
 {"id":"ms_Australia_Selatan","k":"Australia Selatan","pos":["name"],"en":[{"def":"South Australia","note":"state of Australia","src":"enwikt"}],"pri":6}
@@ -2247,17 +2247,17 @@
 {"id":"ms_autokrat","k":"autokrat","pos":["noun"],"ipa":"/autokrat/","en":[{"def":"an autocrat","tag":["government"],"src":"enwikt"}],"pri":8}
 {"id":"ms_autokratik","k":"autokratik","pos":["adj"],"en":[{"def":"autocratic","tag":["government"],"src":"enwikt"}],"pri":6}
 {"id":"ms_autolisis","k":"autolisis","pos":["noun"],"en":[{"def":"autolysis","note":"cytology: the destruction of an organism's cells by enzymes","src":"enwikt"}],"pri":8}
-{"id":"ms_automasi","k":"automasi","pos":["noun"],"en":[{"def":"automation","src":"enwikt"}],"pri":9}
+{"id":"ms_automasi","k":"automasi","pos":["noun"],"ms":[{"def":"Penggunaan mesin yang bergerak sendiri.","src":"manual"}],"en":[{"def":"automation","src":"enwikt"}],"pri":9}
 {"id":"ms_automatik","k":"automatik","pos":["adj"],"ipa":"/au̯tomatek/","forms":["mengautomatikkan","pengautomatikan"],"ms":[{"def":"Berlaku atau berfungsi secara sendiri tanpa kawalan luaran.","src":"mswikt"}],"en":[{"def":"automatic (capable of operating without external control)","src":"enwikt"}],"pri":30}
-{"id":"ms_automaton","k":"automaton","pos":["noun"],"en":[{"def":"automaton","src":"enwikt"},{"def":"a machine or robot designed to follow a precise sequence of instructions","src":"enwikt"},{"def":"a person who acts like a machine or robot, often defined as having a monotonous lifestyle and lacking in emotion","src":"enwikt"}],"pri":9}
+{"id":"ms_automaton","k":"automaton","pos":["noun"],"ms":[{"def":"Mesin yang bergerak sendiri.","src":"manual"}],"en":[{"def":"automaton","src":"enwikt"},{"def":"a machine or robot designed to follow a precise sequence of instructions","src":"enwikt"},{"def":"a person who acts like a machine or robot, often defined as having a monotonous lifestyle and lacking in emotion","src":"enwikt"}],"pri":9}
 {"id":"ms_automobil","k":"automobil","pos":["noun"],"en":[{"def":"automobile","note":"passenger vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_automotif","k":"automotif","pos":["adj"],"ms":[{"def":"Perihal berkenaan kenderaan dengan motor.","src":"mswikt"}],"en":[{"def":"automotive: of, or relating to motor vehicles","src":"enwikt"}],"pri":15}
 {"id":"ms_autonomi","k":"autonomi","pos":["noun"],"ms":[{"def":"Hak pemerintahan atau berkuasa secara sendiri (tanpa kawalan pihak luar).","src":"mswikt"}],"en":[{"def":"autonomy, self-government","src":"manual"}],"pri":18}
 {"id":"ms_autopandu","k":"autopandu","pos":["noun"],"en":[{"def":"autopilot","note":"guiding system","src":"enwikt"}],"pri":8}
-{"id":"ms_autopsi","k":"autopsi","pos":["noun"],"ipa":"[au̯tɔpsi]","en":[{"def":"autopsy (a dissection performed on a cadaver)","src":"enwikt"}],"syn":["bedah siasat","post-mortem"],"pri":8}
+{"id":"ms_autopsi","k":"autopsi","pos":["noun"],"ipa":"[au̯tɔpsi]","ms":[{"def":"Pemeriksaan mayat untuk mengetahui sebab mati.","src":"manual"}],"en":[{"def":"autopsy (a dissection performed on a cadaver)","src":"enwikt"}],"syn":["bedah siasat","post-mortem"],"pri":8}
 {"id":"ms_autoritarian","k":"autoritarian","pos":["noun","adj"],"ms":[{"def":"Menuntut ketaatan penuh kepada kuasa.","src":"manual","pos":"adj"}],"en":[{"def":"authoritarian","src":"enwikt","pos":"noun"}],"pri":13}
 {"id":"ms_autoritarianisme","k":"autoritarianisme","pos":["noun"],"en":[{"def":"authoritarianism","note":"authoritarian form of government","src":"enwikt"}],"pri":8}
-{"id":"ms_autoriti","k":"autoriti","pos":["noun"],"forms":["berautoriti"],"en":[{"def":"authority","src":"enwikt"}],"pri":9}
+{"id":"ms_autoriti","k":"autoriti","pos":["noun"],"forms":["berautoriti"],"ms":[{"def":"Kuasa atau pihak berkuasa.","src":"manual"}],"en":[{"def":"authority","src":"enwikt"}],"pri":9}
 {"id":"ms_autotrof","k":"autotrof","pos":["noun","adj"],"ms":[{"def":"Sebarang makhluk yang berupaya menghasilkan makanan secara sendiri untuknya daripada sumber seperti cahaya.","tag":["ekologi"],"src":"mswikt","pos":"noun"},{"def":"Bersifat autotrof.","src":"mswikt","pos":"noun"},{"def":"Sebarang makhluk yang berupaya menghasilkan makanan secara sendiri untuknya.","tag":["ekologi"],"src":"mswikt","pos":"noun"}],"ant":["heterotrof"],"pri":16}
 {"id":"ms_avant-garde","k":"avant-garde","pos":["adj"],"en":[{"def":"avant-garde","note":"innovative and pioneering","src":"enwikt"}],"pri":8}
 {"id":"ms_avionik","k":"avionik","pos":["noun"],"en":[{"def":"avionics","src":"wn"}],"pri":1}
@@ -2278,7 +2278,7 @@
 {"id":"ms_awan","k":"awan","pos":["noun"],"ipa":"/a.wan/","forms":["mengawan","awankan","keperawanan","berawan"],"comp":["merawan"],"ms":[{"def":"Suatu jisim wap air yang berkelompok dan boleh dilihat, yang melayang di udara","src":"mswikt"}],"en":[{"def":"cloud (visible mass of water droplets suspended in the air)","src":"enwikt"}],"syn":["mega"],"pri":42}
 {"id":"ms_awanama","k":"awanama","pos":["adj"],"root":"nama","ms":[{"def":"Tidak memiliki nama","src":"mswikt"},{"def":"Keadaan butiran seseorang yang tidak diketahui.","src":"mswikt"}],"pri":6}
 {"id":"ms_awang","k":"awang","pos":["noun"],"forms":["awang-awang","awang-gemawang","awangan","perawangan"],"ms":[{"def":"Panggilan bagi budak atau pemuda.","src":"manual"},{"def":"Udara; angkasa.","src":"manual"}],"en":[{"def":"a familiar name or mode of address that applicable to a young person (mostly for man)","src":"enwikt"},{"def":"Slave","tag":["figuratively"],"src":"enwikt"},{"def":"Atmosphere; airy interspace between earth and sky","src":"enwikt"}],"syn":["udara","angkasa"],"pri":29}
-{"id":"ms_awang-awang","k":"awang-awang","pos":["noun"],"ipa":"/awaŋ awaŋ/","root":"awang","forms":["awang-awangan"],"en":[{"def":"Atmosphere; airy interspace between earth and sky","src":"enwikt"}],"syn":["udara","angkasa"],"pri":8}
+{"id":"ms_awang-awang","k":"awang-awang","pos":["noun"],"ipa":"/awaŋ awaŋ/","root":"awang","forms":["awang-awangan"],"ms":[{"def":"Ruang antara bumi dengan langit.","src":"manual"}],"en":[{"def":"Atmosphere; airy interspace between earth and sky","src":"enwikt"}],"syn":["udara","angkasa"],"pri":8}
 {"id":"ms_awang-awangan","k":"awang-awangan","pos":["noun"],"ipa":"/awaŋ awaŋan/","root":"awang-awang","en":[{"def":"Atmosphere; airy interspace between earth and sky","src":"enwikt"}],"syn":["udara","angkasa"],"pri":6}
 {"id":"ms_awang-gemawang","k":"awang-gemawang","pos":["noun"],"ipa":"/awaŋ ɡəmawaŋ/","root":"awang","en":[{"def":"Atmosphere; airy interspace between earth and sky","src":"enwikt"}],"syn":["udara","angkasa"],"pri":7}
 {"id":"ms_awankan","k":"awankan","pos":["verb"],"root":"awan","en":[{"def":"to mate","note":"intransitive: pair in order to raise offspring","src":"enwikt"}],"pri":8}
@@ -2292,13 +2292,13 @@
 {"id":"ms_awas!","k":"awas!","pos":["intj"],"en":[{"def":"watch out","note":"proceed with caution","src":"enwikt"}],"pri":8}
 {"id":"ms_awda","k":"awda","pos":["pron"],"en":[{"def":"Second person singular pronoun; you","tag":["Brunei","formal"],"src":"enwikt"}],"syn":["anda","kamu","engkau","kau"],"pri":6}
 {"id":"ms_awek","k":"awek","pos":["noun"],"ms":[{"def":"Gadis.","src":"manual"},{"def":"Teman wanita.","src":"manual"}],"en":[{"def":"girl, chick","src":"enwikt"},{"def":"girlfriend","src":"enwikt"}],"syn":["perempuan","minah","gadis","wanita"],"pri":26}
-{"id":"ms_awet","k":"awet","pos":["adj"],"ipa":"/awet/","forms":["keawetan","mengawetkan","pengawetan","mengawet","pengawet","awetkan","diawet","diawetkan","seawet"],"en":[{"def":"lasting for a long time; durable","src":"enwikt"}],"syn":["tahan lama"],"pri":9}
+{"id":"ms_awet","k":"awet","pos":["adj"],"ipa":"/awet/","forms":["keawetan","mengawetkan","pengawetan","mengawet","pengawet","awetkan","diawet","diawetkan","seawet"],"ms":[{"def":"Tahan lama.","src":"manual"}],"en":[{"def":"lasting for a long time; durable","src":"enwikt"}],"syn":["tahan lama"],"pri":9}
 {"id":"ms_awning","k":"awning","pos":["noun"],"en":[{"def":"the top part of a headscarf when being worn (the part above the forehead)","tag":["Islam"],"src":"enwikt"}],"pri":6}
 {"id":"ms_awur-awuran","k":"awur-awuran","pos":["adj"],"en":[{"def":"random, careless, haphazard","tag":["Indonesian"],"src":"manual"}],"syn":["rambang","sembarangan","rawak"],"pri":1}
-{"id":"ms_aya","k":"aya","pos":["noun"],"en":[{"def":"father (male parent)","src":"enwikt"}],"syn":["ayah","ayahanda","yah","abah","aba","bah","bapa","bapanda","bapai","bapak","bapang","baba","papa","rama"],"pri":8}
+{"id":"ms_aya","k":"aya","pos":["noun"],"ms":[{"def":"Ayah.","src":"manual"}],"en":[{"def":"father (male parent)","src":"enwikt"}],"syn":["ayah","ayahanda","yah","abah","aba","bah","bapa","bapanda","bapai","bapak","bapang","baba","papa","rama"],"pri":8}
 {"id":"ms_ayah","k":"ayah","pos":["noun"],"ipa":"/ajah/","forms":["ayahanda","berayah","keayahan","berayahkan"],"comp":["ayah angkat","ayah tiri"],"ms":[{"def":"Bapa, abah.","src":"mswikt"}],"en":[{"def":"a father (male parent)","tag":["formal","polite"],"src":"enwikt"},{"def":"a nursemaid, usually one of Indian ancestry","tag":["dated"],"src":"enwikt"}],"syn":["abah","bapa","rama"],"ex":[{"ms":"ayah Daniel","en":"Daniel's father","src":"enwikt"}],"pri":54}
 {"id":"ms_ayahanda","k":"ayahanda","pos":["noun"],"root":"ayah","ms":[{"def":"Panggilan hormat bagi ayah.","src":"manual"}],"en":[{"def":"father","tag":["poetic","royal"],"src":"enwikt"}],"syn":["ayah","aya","yah","bapa","bapanda","bapai","bapak","bapang","baba","papa","abah","aba","bah","rama"],"ex":[{"ms":"Ayahanda Harry, Putera Charles, mengambil tempatnya untuk mengiringi Meghan ke mazbah.","en":"Harry's father, Prince Charles, takes his position to walk Meghan to the altar.","src":"enwikt"}],"pri":24}
-{"id":"ms_ayah_angkat","k":"ayah angkat","pos":["noun"],"ipa":"/ajah aŋkat/","en":[{"def":"adoptive father","src":"enwikt"}],"pri":9}
+{"id":"ms_ayah_angkat","k":"ayah angkat","pos":["noun"],"ipa":"/ajah aŋkat/","ms":[{"def":"Lelaki yang mengambil anak orang lain sebagai anaknya.","src":"manual"}],"en":[{"def":"adoptive father","src":"enwikt"}],"pri":9}
 {"id":"ms_ayah_bonda","k":"ayah bonda","pos":["noun"],"en":[{"def":"parents, father and mother","src":"manual"}],"syn":["ibu bapa"],"pri":1}
 {"id":"ms_ayah_kandung","k":"ayah kandung","pos":["noun"],"en":[{"def":"biological father","src":"enwikt"}],"pri":6}
 {"id":"ms_ayah_mertua","k":"ayah mertua","pos":["noun"],"en":[{"def":"father-in-law","note":"one's spouse's father","src":"enwikt"}],"pri":8}
@@ -2306,10 +2306,10 @@
 {"id":"ms_ayak","k":"ayak","pos":["verb","noun"],"forms":["ayakan","mengayak","pengayak","berayak","diayak","pengayakan","terayak"],"ms":[{"def":"Menapis atau melalukan serbuk-serbuk melalui penapis untuk memperoleh serbuk yang tidak berketul.","src":"mswikt","pos":"verb"}],"en":[{"def":"sifter, sieve","src":"enwikt","pos":"noun"},{"def":"to sift, to sieve","src":"enwikt","pos":"verb"}],"syn":["tapis"],"pri":24}
 {"id":"ms_ayakan","k":"ayakan","pos":["noun"],"root":"ayak","en":[{"def":"sieve","note":"device to separate larger objects from smaller ones or from liquids","src":"enwikt"}],"pri":8}
 {"id":"ms_ayam","k":"ayam","pos":["noun","adj"],"ipa":"/a.jam/","forms":["ayam-ayam","ayam-ayamkan","diayam-ayamkan"],"comp":["ayam goreng","cakar ayam","ayam katik","rumah ayam","ibu ayam","ayam percik","bapak ayam","reban ayam","sabung ayam"],"alt":["hayam"],"ms":[{"def":"Sejenis burung ternakan daripada spesies Gallus gallus.","src":"mswikt","pos":"noun"},{"def":"Daging burung ini sebagai makanan.","src":"mswikt","pos":"noun"}],"en":[{"def":"chicken, a domesticated subspecies of red junglefowl (Gallus gallus)","src":"enwikt","pos":"noun"},{"def":"the meat from this bird eaten as food","src":"enwikt","pos":"noun"},{"def":"fowl, bird grouped in clade Galloanserae","tag":["in extension"],"src":"enwikt","pos":"noun"},{"def":"female prostitute","tag":["slang"],"src":"enwikt","pos":"noun"},{"def":"a person of little importance or easily tricked; a nobody, a fool, a coward or and an easy target","tag":["slang"],"src":"enwikt","pos":"noun"},{"def":"weak or noob; easy to be outmatched (especially in video games or sports)","tag":["slang"],"src":"enwikt","pos":"adj"},{"def":"easy or simple (of question, mindset etc)","tag":["slang"],"src":"enwikt","pos":"adj"}],"syn":["manuk","unggas","pelacur","orang biasa","sayur","lembik"],"ex":[{"ms":"Ayam goreng","en":"Fried chicken","src":"enwikt"},{"ms":"Kita ni ayam je","en":"I'm just a nobody","src":"enwikt"}],"pri":56}
-{"id":"ms_ayam-ayam","k":"ayam-ayam","pos":["noun"],"root":"ayam","en":[{"def":"synonym of jebung (triggerfish)","src":"enwikt","of":"jebung"}],"pri":8}
+{"id":"ms_ayam-ayam","k":"ayam-ayam","pos":["noun"],"root":"ayam","ms":[{"def":"Ikan jebung.","src":"manual"}],"en":[{"def":"synonym of jebung (triggerfish)","src":"enwikt","of":"jebung"}],"pri":8}
 {"id":"ms_ayam_bandar","k":"ayam bandar","pos":["noun"],"ms":[{"def":"Ayam yang dibiak secara konvensional bagi tujuan penternakan domestik.","src":"mswikt"}],"pri":6}
 {"id":"ms_Ayam_Belanda","k":"Ayam Belanda","pos":["noun"],"en":[{"def":"wild turkey","note":"Meleagris gallopavo","src":"enwikt"}],"pri":5}
-{"id":"ms_ayam_belanda","k":"ayam belanda","pos":["noun"],"en":[{"def":"a type of bird; a turkey","src":"enwikt"}],"syn":["ayam inggeris","ayam piru"],"pri":9}
+{"id":"ms_ayam_belanda","k":"ayam belanda","pos":["noun"],"ms":[{"def":"Burung ternakan besar yang berasal dari Amerika.","src":"manual"}],"en":[{"def":"a type of bird; a turkey","src":"enwikt"}],"syn":["ayam inggeris","ayam piru"],"pri":9}
 {"id":"ms_ayam_betina","k":"ayam betina","pos":["noun"],"ms":[{"def":"Ayam yang bertelur.","src":"manual"}],"en":[{"def":"hen","note":"female chicken","src":"enwikt"}],"pri":11}
 {"id":"ms_ayam_daging","k":"ayam daging","pos":["noun"],"ms":[{"def":"Ayam yang diternak untuk disembelih dan memperoleh ayam daging.","src":"mswikt"}],"pri":6}
 {"id":"ms_ayam_dara","k":"ayam dara","pos":["noun"],"en":[{"def":"pullet","src":"wn"}],"pri":1}

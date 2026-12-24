@@ -27,7 +27,7 @@
 {"id":"ms_Yakub","k":"Yakub","pos":["name"],"en":[{"def":"alternative form of Yaakub","of":"Yaakub","src":"enwikt"}],"pri":2}
 {"id":"ms_Yakut","k":"Yakut","pos":["name"],"en":[{"def":"Yakut","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_yakut","k":"yakut","pos":["noun"],"en":[{"def":"ruby, precious stone","src":"manual"}],"syn":["manikam","mestika"],"pri":1}
-{"id":"ms_yakuza","k":"yakuza","pos":["noun"],"en":[{"def":"yakuza","note":"Japanese organized crime gang","src":"enwikt"}],"pri":9}
+{"id":"ms_yakuza","k":"yakuza","pos":["noun"],"ms":[{"def":"Kumpulan penjenayah Jepun.","src":"manual"}],"en":[{"def":"yakuza","note":"Japanese organized crime gang","src":"enwikt"}],"pri":9}
 {"id":"ms_Yaman","k":"Yaman","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Yemen","src":"enwikt"}],"pri":14}
 {"id":"ms_Yaman_Selatan","k":"Yaman Selatan","pos":["name"],"en":[{"def":"South Yemen","note":"country","src":"enwikt"}],"pri":5}
 {"id":"ms_yamtuan","k":"yamtuan","pos":["noun"],"ms":[{"def":"Baginda yang dipertuan; sebutan untuk raja","tag":["pekanbaru"],"src":"mswikt"}],"en":[{"def":"lord (ruler, one having mastery over others)","src":"enwikt"}],"syn":["baginda","yang dipertuan"],"pri":12}
@@ -60,7 +60,7 @@
 {"id":"ms_YDPN","k":"YDPN","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang di-Pertua Negeri.","of":"Yang di-Pertua Negeri","src":"mswikt"}],"pri":1}
 {"id":"ms_Yehezkiel","k":"Yehezkiel","pos":["name"],"en":[{"def":"Ezekiel","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_Yehuda","k":"Yehuda","pos":["name"],"en":[{"def":"Judah","note":"fourth son of Jacob","src":"enwikt"}],"pri":5}
-{"id":"ms_yen","k":"yen","pos":["noun"],"en":[{"def":"yen","note":"unit of Japanese currency","src":"enwikt"}],"pri":10}
+{"id":"ms_yen","k":"yen","pos":["noun"],"ms":[{"def":"Mata wang Jepun.","src":"manual"}],"en":[{"def":"yen","note":"unit of Japanese currency","src":"enwikt"}],"pri":10}
 {"id":"ms_Yeremia","k":"Yeremia","pos":["name"],"en":[{"def":"Jeremiah","note":"biblical prophet","src":"enwikt"}],"pri":7}
 {"id":"ms_Yerevan","k":"Yerevan","pos":["name"],"en":[{"def":"Yerevan","note":"the capital and largest city of Armenia","src":"enwikt"}],"pri":5}
 {"id":"ms_Yerusalem","k":"Yerusalem","pos":["name"],"ms":[{"def":"Baitulmuqaddis","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"Jerusalem","tag":["Christianity"],"src":"enwikt"}],"pri":9}
@@ -99,7 +99,7 @@
 {"id":"ms_yuda","k":"yuda","pos":["noun"],"ms":[{"def":"Perang, peperangan.","tag":["sastera"],"src":"mswikt"}],"syn":["perang","peperangan"],"pri":12}
 {"id":"ms_Yudas","k":"Yudas","pos":["name"],"en":[{"def":"Jude","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_yu_garang","k":"yu garang","pos":["noun"],"ms":[{"def":"Sejenis ikan yu; Carcharhinus leucas.","src":"mswikt"}],"pri":6}
-{"id":"ms_Yugoslavia","k":"Yugoslavia","pos":["name"],"en":[{"def":"Yugoslavia","note":"former country in the Balkans","src":"enwikt"}],"pri":10}
+{"id":"ms_Yugoslavia","k":"Yugoslavia","pos":["name"],"ms":[{"def":"Bekas negara di Semenanjung Balkan.","src":"manual"}],"en":[{"def":"Yugoslavia","note":"former country in the Balkans","src":"enwikt"}],"pri":10}
 {"id":"ms_Yunan","k":"Yunan","pos":["noun"],"ms":[{"def":"Sebuah wilayah di barat daya negara China.","src":"mswikt"}],"en":[{"def":"archaic form of Yunani","of":"Yunani","src":"enwikt"}],"syn":["Yunnan","Wilayah Yunan"],"pri":9}
 {"id":"ms_Yunani","k":"Yunani","pos":["name","adj"],"comp":["bahasa Yunani","orang Yunani"],"alt":["Yunan"],"ms":[{"def":"Negara beribu kota Athens terletak di rantau Balkan, Eropah, orang atau bangsanya.","src":"mswikt","pos":"name"}],"en":[{"def":"Greece","src":"enwikt","pos":"name"},{"def":"Greek, relating to Greece, the Greek people, or the Greek language","tag":["relational"],"src":"enwikt","pos":"adj"}],"pri":27}
 {"id":"ms_Yunani_Klasik","k":"Yunani Klasik","pos":["noun"],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}
