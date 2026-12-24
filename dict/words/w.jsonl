@@ -16,7 +16,7 @@
 {"id":"ms_WAF","k":"WAF","pos":["name"],"en":[{"def":"acronym of Wan Ahmad Fayhsal, a Malaysian politician","src":"enwikt"}],"pri":4}
 {"id":"ms_wafak","k":"wafak","pos":["noun"],"ms":[{"def":"Suatu masa yang pasti atau ditetapkan.","src":"mswikt"},{"def":"Suatu helai ditulis mantera yang digunakan sebagai pelaris dan lain-lain.","src":"mswikt"}],"pri":6}
 {"id":"ms_wafat","k":"wafat","pos":["verb"],"forms":["kewafatan"],"ms":[{"def":"Meninggal dunia","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"to die, pass away","src":"manual"}],"syn":["mati","meninggal dunia","mangkat","menemui ajal","meninggal","menutup mata","sampai ajal"],"pri":15}
-{"id":"ms_wafel","k":"wafel","pos":["noun"],"en":[{"def":"waffle","note":"flat pastry pressed with a grid pattern","src":"enwikt"}],"pri":8}
+{"id":"ms_wafel","k":"wafel","pos":["noun"],"ms":[{"def":"Kuih rangup bercorak petak.","src":"manual"}],"en":[{"def":"waffle","note":"flat pastry pressed with a grid pattern","src":"enwikt"}],"pri":8}
 {"id":"ms_wafer","k":"wafer","pos":["noun"],"en":[{"def":"wafer","src":"wn"}],"pri":1}
 {"id":"ms_Wafir","k":"Wafir","pos":["noun"],"ms":[{"def":"Maksud","src":"mswikt"}],"pri":4}
 {"id":"ms_wagon","k":"wagon","pos":["noun"],"en":[{"def":"railway carriage, wagon","src":"manual"}],"pri":1}
@@ -30,8 +30,8 @@
 {"id":"ms_wahyu","k":"wahyu","pos":["noun"],"ms":[{"def":"Bentuk maklumat (firman) daripada Allah yang disampaikan kepada para nabi.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"revelation","note":"manifestation of divine truth","src":"enwikt"}],"pri":22}
 {"id":"ms_wai","k":"wai","pos":["noun"],"ipa":"/wai/","ms":[{"def":"Sungai.","src":"manual"}],"en":[{"def":"river (large stream which drains a landmass)","src":"enwikt"}],"syn":["alir","alur","batang","bengawan","ci","kali","sungai"],"pri":9}
 {"id":"ms_wain","k":"wain","pos":["noun"],"ms":[{"def":"Minuman keras daripada anggur.","src":"manual"}],"en":[{"def":"wine","note":"alcoholic beverage made from grapes","src":"enwikt"}],"syn":["arak","anggur"],"pri":14}
-{"id":"ms_wain_merah","k":"wain merah","pos":["noun"],"en":[{"def":"red wine","note":"red coloured wine","src":"enwikt"}],"pri":8}
-{"id":"ms_wain_putih","k":"wain putih","pos":["noun"],"en":[{"def":"white wine","note":"light coloured wine","src":"enwikt"}],"pri":8}
+{"id":"ms_wain_merah","k":"wain merah","pos":["noun"],"ms":[{"def":"Wain daripada anggur gelap.","src":"manual"}],"en":[{"def":"red wine","note":"red coloured wine","src":"enwikt"}],"pri":8}
+{"id":"ms_wain_putih","k":"wain putih","pos":["noun"],"ms":[{"def":"Wain yang berwarna kuning muda.","src":"manual"}],"en":[{"def":"white wine","note":"light coloured wine","src":"enwikt"}],"pri":8}
 {"id":"ms_wait","k":"wait","pos":["intj"],"ms":[{"def":"Sebentar!","src":"mswikt"}],"pri":6}
 {"id":"ms_waizuri","k":"waizuri","pos":["noun"],"en":[{"def":"alternative form of wizurai","of":"wizurai","src":"enwikt"}],"pri":2}
 {"id":"ms_wajah","k":"wajah","pos":["noun"],"ipa":"/wad͡ʒah/","forms":["berwajah","berwajahkan","kewajahan","mewajahi","perwajah","sewajah","wajahkan"],"ms":[{"def":"Bahagian hadapan kepala yang memiliki organ mata, hidung dan mulut; muka.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"face","src":"enwikt"},{"def":"facade, surface","src":"enwikt"}],"syn":["muka"],"pri":50}
@@ -46,7 +46,7 @@
 {"id":"ms_wakil_rakyat","k":"wakil rakyat","pos":["noun"],"ms":[{"def":"Ahli-ahli politik yang menduduki dewan perundangan.","tag":["politik"],"src":"mswikt"}],"en":[{"def":"elected representative, member of parliament","src":"manual"}],"pri":7}
 {"id":"ms_waknat","k":"waknat","pos":["adj"],"forms":["diwaknatkan","terwaknat","waknatkan"],"ms":[{"def":"Terkutuk, tidak berguna.","tag":["kasar","neologisme"],"src":"mswikt"}],"en":[{"def":"cursed","tag":["slang","neologism","derogatory"],"src":"enwikt"}],"syn":["terkutuk","sial"],"pri":12}
 {"id":"ms_waktu","k":"waktu","pos":["noun","conj"],"forms":["sewaktu","berwaktu"],"comp":["waktu puncak","waktu lapang","waktu luang","waktu rehat","waktu solat"],"ms":[{"def":"Contoh","src":"mswikt","pos":"noun"},{"def":"Masa","src":"mswikt","pos":"noun"}],"en":[{"def":"time (the continuous passage of existence)","src":"enwikt","pos":"noun"},{"def":"time; moment; period; hour (a specific point or duration)","src":"enwikt","pos":"noun"},{"def":"when; while; during (at the time that)","src":"enwikt","pos":"conj"}],"syn":["masa","kala","ketika","saat","semasa","sewaktu","apabila"],"ex":[{"ms":"Dia tiada waktu untuk berehat.","en":"He has no time to rest.","src":"enwikt"},{"ms":"Pesakit itu tiba pada waktu yang tepat.","en":"The patient arrived at the right time.","src":"enwikt"},{"ms":"Sudah masuk waktu Maghrib.","en":"It is already Maghrib time.","src":"enwikt"},{"ms":"Waktu saya kecil, saya tinggal di kampung.","en":"When I was small, I lived in the village.","src":"enwikt"},{"ms":"Jangan bising waktu guru sedang mengajar.","en":"Do not be noisy while the teacher is teaching.","src":"enwikt"}],"pri":75}
-{"id":"ms_waktu_capaian","k":"waktu capaian","pos":["noun"],"en":[{"def":"access time","note":"time interval between requesting and completing","src":"enwikt"}],"pri":8}
+{"id":"ms_waktu_capaian","k":"waktu capaian","pos":["noun"],"ms":[{"def":"Masa untuk mendapatkan data daripada simpanan.","src":"manual"}],"en":[{"def":"access time","note":"time interval between requesting and completing","src":"enwikt"}],"pri":8}
 {"id":"ms_waktu_cemas","k":"waktu cemas","en":[{"def":"time of emergency","src":"enwikt"}],"pri":6}
 {"id":"ms_waktu_kerja","k":"waktu kerja","pos":["noun"],"ms":[{"def":"Masa orang bekerja.","src":"manual"}],"en":[{"def":"synonym of jam kerja","tag":["law","management"],"src":"enwikt","of":"jam kerja"}],"pri":8}
 {"id":"ms_waktu_lapang","k":"waktu lapang","en":[{"def":"free time; leisure","src":"enwikt"}],"pri":6}
@@ -54,18 +54,18 @@
 {"id":"ms_waktu_maghrib","k":"waktu maghrib","pos":["noun"],"en":[{"def":"dusk, time of the sunset prayer","src":"manual"}],"syn":["senja","senjakala"],"pri":1}
 {"id":"ms_Waktu_Min_Greenwich","k":"Waktu Min Greenwich","pos":["noun"],"en":[{"def":"Greenwich Mean Time, GMT","src":"manual"}],"pri":0}
 {"id":"ms_waktu_pelawat","k":"waktu pelawat","en":[{"def":"visiting hours","src":"enwikt"}],"pri":6}
-{"id":"ms_waktu_perdana","k":"waktu perdana","pos":["noun"],"en":[{"def":"prime time","note":"block of television programming","src":"enwikt"}],"pri":8}
+{"id":"ms_waktu_perdana","k":"waktu perdana","pos":["noun"],"ms":[{"def":"Waktu paling ramai orang menonton televisyen.","src":"manual"}],"en":[{"def":"prime time","note":"block of television programming","src":"enwikt"}],"pri":8}
 {"id":"ms_Waktu_Piawai_Timur","k":"Waktu Piawai Timur","pos":["name"],"en":[{"def":"Eastern Standard Time","note":"time zone","src":"enwikt"}],"pri":5}
-{"id":"ms_waktu_prima","k":"waktu prima","pos":["noun"],"en":[{"def":"prime time","note":"block of television programming","src":"enwikt"}],"pri":8}
-{"id":"ms_waktu_puncak","k":"waktu puncak","en":[{"def":"peak hour","src":"enwikt"}],"pri":7}
+{"id":"ms_waktu_prima","k":"waktu prima","pos":["noun"],"ms":[{"def":"Waktu paling ramai orang menonton televisyen.","src":"manual"}],"en":[{"def":"prime time","note":"block of television programming","src":"enwikt"}],"pri":8}
+{"id":"ms_waktu_puncak","k":"waktu puncak","ms":[{"def":"Waktu jalan atau talian paling sibuk.","src":"manual"}],"en":[{"def":"peak hour","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_waktu_rehat","k":"waktu rehat","en":[{"def":"break time","src":"enwikt"}],"pri":6}
 {"id":"ms_Waktu_Sejagat","k":"Waktu Sejagat","pos":["noun"],"en":[{"def":"Universal Time, UT","src":"manual"}],"pri":0}
 {"id":"ms_waktu_solat","k":"waktu solat","en":[{"def":"prayer time","src":"enwikt"}],"pri":6}
 {"id":"ms_waktu_subuh","k":"waktu subuh","pos":["noun"],"en":[{"def":"dawn, time of the dawn prayer","src":"manual"}],"syn":["fajar"],"pri":1}
 {"id":"ms_wak-wak","k":"wak-wak","pos":["noun"],"ms":[{"def":"Burung paya berdada putih.","src":"manual"}],"en":[{"def":"white-breasted waterhen (Amaurornis phoenicurus)","src":"enwikt"}],"syn":["ruak-ruak"],"pri":8}
-{"id":"ms_wakwak","k":"wakwak","pos":["noun"],"en":[{"def":"gibbon","note":"small ape","src":"enwikt"}],"pri":8}
-{"id":"ms_wal","k":"wal","pos":["noun"],"en":[{"def":"walnut","tag":["uncommon"],"src":"enwikt"}],"syn":["walnat"],"pri":8}
-{"id":"ms_walabi","k":"walabi","pos":["noun"],"en":[{"def":"wallaby","note":"any of several species of marsupial","src":"enwikt"}],"pri":8}
+{"id":"ms_wakwak","k":"wakwak","pos":["noun"],"ms":[{"def":"Ungka.","src":"manual"}],"en":[{"def":"gibbon","note":"small ape","src":"enwikt"}],"pri":8}
+{"id":"ms_wal","k":"wal","pos":["noun"],"ms":[{"def":"Walnut.","src":"manual"}],"en":[{"def":"walnut","tag":["uncommon"],"src":"enwikt"}],"syn":["walnat"],"pri":8}
+{"id":"ms_walabi","k":"walabi","pos":["noun"],"ms":[{"def":"Haiwan seperti kanggaru kecil.","src":"manual"}],"en":[{"def":"wallaby","note":"any of several species of marsupial","src":"enwikt"}],"pri":8}
 {"id":"ms_walak","k":"walak","pos":["adj","verb"],"ms":[{"def":"Sifat setia atau taat; sentiasa menuruti seseorang atau sesuatu.","src":"mswikt","pos":"adj"},{"def":"Taruh atau letak sesuatu.","tag":["usang"],"src":"mswikt","pos":"verb"}],"pri":6}
 {"id":"ms_walang_hati","k":"walang hati","pos":["adj"],"en":[{"def":"anxious, uneasy","src":"manual"}],"pri":1}
 {"id":"ms_walanon","k":"walanon","pos":["noun"],"en":[{"def":"a supporter of policies and actions of Anwar Ibrahim and his administration","tag":["politics","slang","derogatory"],"src":"enwikt"}],"ant":["walaun"],"pri":6}
@@ -81,11 +81,11 @@
 {"id":"ms_wali","k":"wali","pos":["noun"],"forms":["perwalian"],"ms":[{"def":"Ketua atau orang yang dipertanggungjawabkan ke atas sesuatu.","src":"mswikt"},{"def":"Orang yang berhak mengahwinkan seorang perempuan; lazimnya bapa atau saudara lelaki.","tag":["Islam"],"src":"mswikt"},{"def":"Orang yang dipertanggungjawab untuk menjaga anak yatim.","tag":["Islam"],"src":"mswikt"},{"def":"Orang yang dipilih oleh Allah agar menjadi rapat dengan-Nya.","tag":["Islam"],"src":"mswikt"},{"def":"Ketua atau pemimpin sesebuah kawasan seperti negeri.","src":"mswikt"}],"en":[{"def":"saint","note":"person proclaimed as saint","src":"enwikt"},{"def":"wali","note":"provincial governor in certain Islamic countries","src":"enwikt"}],"pri":27}
 {"id":"ms_wali_kota","k":"wali kota","pos":["noun"],"en":[{"def":"mayor","tag":["Indonesian"],"src":"manual"}],"syn":["datuk bandar"],"pri":1}
 {"id":"ms_walimana","k":"walimana","pos":["noun"],"en":[{"def":"alternative form of wilmana","of":"wilmana","src":"enwikt"}],"pri":2}
-{"id":"ms_walkie-talkie","k":"walkie-talkie","pos":["noun"],"en":[{"def":"walkie-talkie","note":"portable radio","src":"enwikt"}],"pri":8}
-{"id":"ms_walkman","k":"walkman","pos":["noun"],"en":[{"def":"walkman","note":"personal cassette player","src":"enwikt"}],"pri":8}
+{"id":"ms_walkie-talkie","k":"walkie-talkie","pos":["noun"],"ms":[{"def":"Radio dua hala yang dipegang.","src":"manual"}],"en":[{"def":"walkie-talkie","note":"portable radio","src":"enwikt"}],"pri":8}
+{"id":"ms_walkman","k":"walkman","pos":["noun"],"ms":[{"def":"Pemain kaset kecil mudah alih.","src":"manual"}],"en":[{"def":"walkman","note":"personal cassette player","src":"enwikt"}],"pri":8}
 {"id":"ms_walmana","k":"walmana","pos":["noun"],"en":[{"def":"alternative form of wilmana","of":"wilmana","src":"enwikt"}],"pri":2}
 {"id":"ms_walnat","k":"walnat","pos":["noun"],"ms":[{"def":"Kacang keras berkulit tebal.","src":"manual"}],"en":[{"def":"walnut","src":"enwikt"}],"pri":8}
-{"id":"ms_walrus","k":"walrus","pos":["noun"],"en":[{"def":"walrus","note":"large Arctic marine mammal","src":"enwikt"}],"syn":["duyung"],"pri":8}
+{"id":"ms_walrus","k":"walrus","pos":["noun"],"ms":[{"def":"Mamalia laut bergading panjang di kawasan Artik.","src":"manual"}],"en":[{"def":"walrus","note":"large Arctic marine mammal","src":"enwikt"}],"syn":["duyung"],"pri":8}
 {"id":"ms_Walt_Disney_World_Resort","k":"Walt Disney World Resort","pos":["noun"],"en":[{"def":"Walt Disney World","src":"wn"}],"pri":0}
 {"id":"ms_-wan","k":"-wan","pos":["suffix"],"ms":[{"def":"Orang yang terlibat dalam sesuatu benda.","src":"mswikt"}],"pri":6}
 {"id":"ms_wanara","k":"wanara","pos":["noun"],"ipa":"/wanara/","ms":[{"def":"Kera.","src":"mswikt"}],"en":[{"def":"monkey","tag":["classical"],"src":"enwikt"}],"syn":["monyet"],"pri":12}
@@ -96,13 +96,13 @@
 {"id":"ms_wangian","k":"wangian","pos":["noun"],"root":"wangi","ms":[{"def":"Keadaan atau sifat wangi suatu benda.","src":"mswikt"},{"def":"Sebarang benda yang digunakan untuk terbitkan bau wangi.","src":"mswikt"}],"en":[{"def":"fragrance","src":"enwikt"}],"pri":16}
 {"id":"ms_wang_jujur","k":"wang jujur","en":[{"def":"bride-price","src":"enwikt"}],"pri":6}
 {"id":"ms_wangkang","k":"wangkang","pos":["noun"],"en":[{"def":"junk (Chinese ship)","src":"enwikt"}],"pri":7}
-{"id":"ms_wang_kertas","k":"wang kertas","pos":["noun"],"en":[{"def":"banknote","src":"enwikt"}],"pri":8}
+{"id":"ms_wang_kertas","k":"wang kertas","pos":["noun"],"ms":[{"def":"Wang yang diperbuat daripada kertas.","src":"manual"}],"en":[{"def":"banknote","src":"enwikt"}],"pri":8}
 {"id":"ms_wang_langganan","k":"wang langganan","pos":["noun"],"en":[{"def":"subscription","src":"wn"}],"syn":["yuran"],"pri":2}
 {"id":"ms_wang_muka","k":"wang muka","pos":["noun"],"en":[{"def":"deposit, down payment","src":"manual"}],"syn":["cengkeram","cagaran"],"pri":2}
 {"id":"ms_wang_pelangkah","k":"wang pelangkah","en":[{"def":"traditional gift given to an elder sibling when a younger sibling marries first","src":"enwikt"}],"pri":6}
 {"id":"ms_wang_perlindungan","k":"wang perlindungan","pos":["noun"],"en":[{"def":"protection money","src":"manual"}],"pri":1}
 {"id":"ms_wang_pokok","k":"wang pokok","pos":["noun"],"en":[{"def":"principal","src":"wn"}],"syn":["modal"],"pri":1}
-{"id":"ms_wang_pos","k":"wang pos","pos":["noun"],"en":[{"def":"money order","note":"a type of cheque","src":"enwikt"}],"pri":8}
+{"id":"ms_wang_pos","k":"wang pos","pos":["noun"],"ms":[{"def":"Surat bayaran yang dibeli di pejabat pos.","src":"manual"}],"en":[{"def":"money order","note":"a type of cheque","src":"enwikt"}],"pri":8}
 {"id":"ms_wangsa","k":"wangsa","pos":["noun"],"forms":["triwangsa"],"ms":[{"def":"Keluarga atau keturunan raja.","src":"manual"}],"en":[{"def":"dynasty","src":"enwikt"}],"syn":["dinasti"],"ex":[{"ms":"Wangsa Han","en":"Han Dynasty","src":"enwikt"},{"ms":"Wangsa Bolkiah","en":"Bolkiah Dynasty","src":"enwikt"}],"pri":24}
 {"id":"ms_Wangsa_Merovingia","k":"Wangsa Merovingia","pos":["noun"],"en":[{"def":"Merovingian dynasty","src":"manual"}],"pri":0}
 {"id":"ms_Wangsa_Windsor","k":"Wangsa Windsor","pos":["noun"],"en":[{"def":"House of Windsor","src":"manual"}],"pri":0}
@@ -123,8 +123,8 @@
 {"id":"ms_waqi","k":"waqi","pos":["noun"],"ms":[{"def":"Kebenaran, hakikat, realiti","src":"mswikt"},{"def":"Perkara yang sedang berlaku pada kini; hal semasa.","src":"mswikt"}],"pri":6}
 {"id":"ms_warak","k":"warak","pos":["adj"],"forms":["kewarakan"],"ms":[{"def":"Patuh dan berhati-hati dalam agama.","src":"manual"}],"en":[{"def":"pious (of or pertaining to piety)","src":"enwikt"},{"def":"religious","src":"enwikt"}],"syn":["alim","salih"],"pri":16}
 {"id":"ms_waran","k":"waran","pos":["noun"],"comp":["waran tangkap"],"ms":[{"def":"Surat oleh pihak mahkamah sebagai arahan untuk menangkap seseorang dll.","src":"mswikt"}],"en":[{"def":"warrant","note":"authorization or certification","src":"enwikt"}],"pri":19}
-{"id":"ms_waran_geledah","k":"waran geledah","pos":["noun"],"en":[{"def":"search warrant","note":"court order authorising the search of a place","src":"enwikt"}],"pri":8}
-{"id":"ms_waran_penangkapan","k":"waran penangkapan","pos":["noun"],"en":[{"def":"arrest warrant","note":"document authorizing an arrest","src":"enwikt"}],"pri":8}
+{"id":"ms_waran_geledah","k":"waran geledah","pos":["noun"],"ms":[{"def":"Surat perintah untuk menggeledah tempat.","src":"manual"}],"en":[{"def":"search warrant","note":"court order authorising the search of a place","src":"enwikt"}],"pri":8}
+{"id":"ms_waran_penangkapan","k":"waran penangkapan","pos":["noun"],"ms":[{"def":"Surat perintah untuk menangkap seseorang.","src":"manual"}],"en":[{"def":"arrest warrant","note":"document authorizing an arrest","src":"enwikt"}],"pri":8}
 {"id":"ms_waran_tangkap","k":"waran tangkap","pos":["noun"],"ms":[{"def":"Surat perintah untuk menangkap seseorang.","src":"manual"}],"en":[{"def":"arrest warrant","note":"document authorizing an arrest","src":"enwikt"}],"pri":8}
 {"id":"ms_waranti","k":"waranti","pos":["noun"],"en":[{"def":"warranty","src":"manual"}],"pri":1}
 {"id":"ms_waras","k":"waras","pos":["adj"],"forms":["kewarasan","ketidakwarasan","diwaraskan","mewaraskan","waraskan"],"ms":[{"def":"Sihat akal atau badan.","src":"manual"}],"en":[{"def":"sane, mentally healthy","src":"enwikt"},{"def":"healthy (of the body)","src":"enwikt"},{"def":"rational, logical (of reasoning, conclusions, etc.)","src":"enwikt"}],"syn":["siuman","sihat","rasional"],"ant":["gila","sasar","sasau","sakit"],"ex":[{"ms":"orang waras","en":"a sane person","src":"enwikt"},{"ms":"badan waras","en":"a healthy body","src":"enwikt"},{"ms":"pendapat waras","en":"a rational view","src":"enwikt"}],"pri":34}
@@ -145,25 +145,25 @@
 {"id":"ms_warga_tua","k":"warga tua","en":[{"def":"senior citizen","src":"enwikt"}],"pri":6}
 {"id":"ms_waris","k":"waris","pos":["noun"],"ipa":"/ˈwaris/","forms":["warisan","mewarisi","pewaris","pewarisan","mewariskan","berwaris","diwaris","diwarisi","diwariskan","kewarisan","mewaris","perwarisan","terwaris"],"ms":[{"def":"Orang yang berhak memperoleh harta (pusaka) seseorang yang mati.","src":"mswikt"},{"def":"Penjaga seorang kanak-kanak.","src":"mswikt"},{"def":"Sesuatu yang ditinggalkan oleh orang-orang atau masyarakat terdahulu; warisan.","src":"mswikt"}],"en":[{"def":"heir","src":"enwikt"}],"syn":["pewaris"],"pri":35}
 {"id":"ms_warisan","k":"warisan","pos":["noun"],"root":"waris","ms":[{"def":"Harta (pusaka) yang diturunkan kepada orang yang berhak (waris).","src":"mswikt"},{"def":"Sesuatu bahan budaya yang diturukan oleh masyarakat terdahulu kepada masyarakat kini.","src":"mswikt"}],"en":[{"def":"heritage","src":"enwikt"}],"ex":[{"ms":"warisan budaya","en":"cultural heritage","src":"enwikt"}],"pri":35}
-{"id":"ms_warisan_budaya_tidak_ketara","k":"warisan budaya tidak ketara","pos":["noun"],"en":[{"def":"intangible cultural heritage","note":"recognized traditions","src":"enwikt"}],"pri":8}
+{"id":"ms_warisan_budaya_tidak_ketara","k":"warisan budaya tidak ketara","pos":["noun"],"ms":[{"def":"Warisan seperti lagu, tarian dan adat.","src":"manual"}],"en":[{"def":"intangible cultural heritage","note":"recognized traditions","src":"enwikt"}],"pri":8}
 {"id":"ms_warisan_turun-temurun","k":"warisan turun-temurun","en":[{"def":"ancestral heritage; generational legacy","src":"enwikt"}],"pri":6}
-{"id":"ms_waris_ganti","k":"waris ganti","pos":["noun"],"en":[{"def":"heir apparent","note":"someone who will definitely inherit","src":"enwikt"}],"pri":8}
+{"id":"ms_waris_ganti","k":"waris ganti","pos":["noun"],"ms":[{"def":"Orang yang akan menggantikan raja.","src":"manual"}],"en":[{"def":"heir apparent","note":"someone who will definitely inherit","src":"enwikt"}],"pri":8}
 {"id":"ms_warkah","k":"warkah","pos":["noun"],"ipa":"/wa(r).kah/","alt":["warkat"],"ms":[{"def":"Surat.","src":"mswikt"},{"def":"Kandungan (isi) surat.","src":"mswikt"}],"en":[{"def":"letter","src":"enwikt"},{"def":"the content of a letter","src":"enwikt"}],"syn":["setemi","surat","warkat"],"pri":23}
 {"id":"ms_warna","k":"warna","pos":["noun"],"ipa":"/waɾna/","forms":["berwarna","pewarna","warna-warni","mewarna","ekawarna","mewarnai","mewarnakan","pancawarna","triwarna","diwarnakan","pewarnaan","berwarna-warna","warna-warna"],"comp":["aneka warna","warna dasar","warna sari"],"ms":[{"def":"Corak rupa seperti merah, biru, kuning dll.; kesan yang didapati oleh mata daripada cahaya yang dipantulkan oleh benda-benda (dengan gelombang yang berbeza-beza) yang dilihatnya.","src":"mswikt"},{"def":"Bermacam-macam, berbagai-bagai (dalam kata majmuk).","src":"mswikt"},{"def":"Ragam atau corak (keadaan atau sifat sesuatu).","src":"mswikt"},{"def":"Kasta atau golongan (dalam masyarakat).","src":"mswikt"}],"en":[{"def":"colour","src":"enwikt"},{"def":"social class or level","tag":["archaic"],"src":"enwikt"}],"syn":["rona","kaler","golongan","tingkatan","darjat","kasta"],"ex":[{"ms":"Warna sari.","src":"mswikt","s":1},{"ms":"Pekerjaan saya banyak memerlukan pengetahuan tentang bentuk dan warna negara lain.","src":"mswikt","s":2},{"ms":"Masyarakat Hindu mempunyai empat warna.","src":"mswikt","s":3}],"pri":70}
-{"id":"ms_warna_bunyi","k":"warna bunyi","pos":["noun"],"en":[{"def":"phoneme","note":"indivisible unit of sound","src":"enwikt"}],"pri":8}
+{"id":"ms_warna_bunyi","k":"warna bunyi","pos":["noun"],"ms":[{"def":"Unit bunyi yang membezakan makna.","src":"manual"}],"en":[{"def":"phoneme","note":"indivisible unit of sound","src":"enwikt"}],"pri":8}
 {"id":"ms_warna_coklat","k":"warna coklat","pos":["noun"],"en":[{"def":"brown","src":"manual"}],"pri":1}
 {"id":"ms_warna_coklat_tua","k":"warna coklat tua","pos":["noun"],"en":[{"def":"dark brown","src":"manual"}],"pri":1}
 {"id":"ms_warna_karat","k":"warna karat","pos":["noun"],"en":[{"def":"rust colour","src":"manual"}],"pri":1}
 {"id":"ms_warna_kulit","k":"warna kulit","pos":["noun"],"ms":[{"def":"Rupa warna pada kulit seseorang.","src":"manual"}],"en":[{"def":"complexion","note":"appearance of the skin on the face","src":"enwikt"},{"def":"skin color","note":"color of human skin","src":"enwikt"}],"pri":11}
 {"id":"ms_warna_pastel","k":"warna pastel","pos":["noun"],"en":[{"def":"pastel","src":"wn"}],"syn":["pastel"],"pri":1}
 {"id":"ms_warna_primer","k":"warna primer","pos":["noun"],"en":[{"def":"primary color, primary colour","src":"wn"}],"pri":1}
-{"id":"ms_warna_ton","k":"warna ton","pos":["noun"],"en":[{"def":"timbre","note":"quality of a sound independent of its pitch and volume","src":"enwikt"}],"pri":8}
+{"id":"ms_warna_ton","k":"warna ton","pos":["noun"],"ms":[{"def":"Sifat bunyi yang membezakan alat muzik.","src":"manual"}],"en":[{"def":"timbre","note":"quality of a sound independent of its pitch and volume","src":"enwikt"}],"pri":8}
 {"id":"ms_warna-warni","k":"warna-warni","pos":["adj"],"ipa":"/war.na.war.ni/","root":"warna","forms":["berwarna-warni","kewarna-warnian","warna-warnikan"],"ms":[{"def":"Berbagai-bagai warna(nya) (seperti biru berserta merah dan warna-warna lain).","src":"mswikt"},{"def":"Berbagai-bagai ragam atau corak, aneka ragam.","src":"mswikt"},{"def":"Berwarna-warni","src":"mswikt"}],"en":[{"def":"colorful (possessing prominent and varied colors)","src":"enwikt"}],"pri":21}
 {"id":"ms_warna-warnikan","k":"warna-warnikan","pos":["verb"],"root":"warna-warni","en":[{"def":"to make colorful","src":"enwikt"}],"pri":6}
-{"id":"ms_warsa","k":"warsa","pos":["noun"],"en":[{"def":"year","note":"time it takes for the Earth to complete one revolution around the Sun","src":"enwikt"}],"pri":8}
+{"id":"ms_warsa","k":"warsa","pos":["noun"],"ms":[{"def":"Tahun.","src":"manual"}],"en":[{"def":"year","note":"time it takes for the Earth to complete one revolution around the Sun","src":"enwikt"}],"pri":8}
 {"id":"ms_Warsaw","k":"Warsaw","pos":["name"],"ms":[{"def":"Ibu negara Poland.","src":"manual"}],"en":[{"def":"Warsaw","note":"capital city of Poland","src":"enwikt"}],"pri":9}
 {"id":"ms_warta","k":"warta","pos":["noun","verb"],"ipa":"/warta/","forms":["wartawan","kewartawanan","wartawati","mewartakan","pewarta","diwartakan","pewartaan"],"ms":[{"def":"Kenyataan berkenaan hal-ehwal semasa; berita.","src":"mswikt","pos":"noun"},{"def":"Memberitahu suatu warta atau berita.","src":"mswikt","pos":"verb"},{"def":"Mengiktiraf suatu undang-undang atau peraturan mejadi suatu undang-undang yang sah.","tag":["undang-undang"],"src":"mswikt","pos":"verb"}],"en":[{"def":"news","src":"enwikt","pos":"noun"},{"def":"gazette (official periodical publication by government)","tag":["law"],"src":"enwikt","pos":"noun"},{"def":"to inform; to tell","src":"enwikt","pos":"verb"},{"def":"to broadcast","src":"enwikt","pos":"verb"}],"syn":["akhbar","berita","khabar","laporan","beritahu","siar"],"ex":[{"ms":"Akta ini mula berkuat kuasa pada tarikh yang ditetapkan oleh Menteri melalui pemberitahuan dalam Warta.","en":"This Act comes into operation on a date to be appointed by the Minister by notification in the Gazette.","src":"enwikt"}],"pri":30}
-{"id":"ms_warta_kerajaan","k":"warta kerajaan","pos":["noun"],"en":[{"def":"official gazette","note":"periodical publication to publish notices","src":"enwikt"}],"pri":8}
+{"id":"ms_warta_kerajaan","k":"warta kerajaan","pos":["noun"],"ms":[{"def":"Terbitan rasmi pengumuman kerajaan.","src":"manual"}],"en":[{"def":"official gazette","note":"periodical publication to publish notices","src":"enwikt"}],"pri":8}
 {"id":"ms_wartawan","k":"wartawan","pos":["noun"],"root":"warta","forms":["kewartawanan"],"ms":[{"def":"Orang yang bertugas untuk melaporkan dan menulis berita.","src":"mswikt"}],"en":[{"def":"journalist","src":"enwikt"}],"syn":["pemberita","koresponden"],"pri":29}
 {"id":"ms_wartawan_bebas","k":"wartawan bebas","pos":["noun"],"en":[{"def":"freelance journalist","src":"manual"}],"pri":1}
 {"id":"ms_wartawati","k":"wartawati","pos":["noun"],"root":"warta","en":[{"def":"female equivalent of wartawan","src":"enwikt"}],"pri":6}
@@ -180,19 +180,19 @@
 {"id":"ms_wasit","k":"wasit","pos":["noun"],"ms":[{"def":"Pengadil atau orang tengah.","src":"manual"}],"en":[{"def":"middleman","note":"intermediate dealer between manufacturer and the retailer or customer","src":"enwikt"},{"def":"referee","note":"sport: umpire, judge of a game","src":"enwikt"}],"syn":["pengadil"],"pri":11}
 {"id":"ms_waspada","k":"waspada","pos":["adj"],"ms":[{"def":"Berhati-hati terhadap bahaya.","src":"manual"}],"en":[{"def":"wary","src":"enwikt"}],"pri":11}
 {"id":"ms_waswas","k":"waswas","pos":["adj","noun"],"en":[{"def":"doubtful, uneasy","src":"manual","pos":"adj"},{"def":"doubt, misgiving","src":"manual","pos":"noun"}],"syn":["ragu"],"pri":1}
-{"id":"ms_wat","k":"wat","pos":["verb"],"en":[{"def":"apheretic form of buat","tag":["colloquial"],"src":"enwikt","of":"buat"}],"pri":8}
+{"id":"ms_wat","k":"wat","pos":["verb","noun"],"ms":[{"def":"Bentuk pendek bagi \"buat\".","src":"manual","pos":"verb"},{"def":"Kuil Buddha Siam.","src":"manual","pos":"noun"}],"en":[{"def":"apheretic form of buat","tag":["colloquial"],"src":"enwikt","of":"buat","pos":"verb"}],"pri":8}
 {"id":"ms_watak","k":"watak","pos":["noun"],"forms":["perwatakan"],"ms":[{"def":"Orang atau makhluk yang memiliki peranan dalam sebuah karya.","src":"mswikt"},{"def":"Sifat yang ada pada seseorang.","src":"mswikt"}],"en":[{"def":"character (being in a story)","src":"enwikt"}],"pri":43}
 {"id":"ms_watak_sampingan","k":"watak sampingan","pos":["noun"],"ms":[{"def":"Watak dalam suatu karya yang memainkan peranan yang lebih kecil jika dibandingkan dengan watak utama.","tag":["penulisan","naratologi"],"src":"mswikt"}],"pri":6}
 {"id":"ms_watak_utama","k":"watak utama","pos":["noun"],"ms":[{"def":"Watak dalam suatu karya yang menjadi titik pusat penceritaan atau perihal karya.","tag":["penulisan","naratologi"],"src":"mswikt"}],"en":[{"def":"protagonist","note":"main character","src":"enwikt"}],"syn":["protagonis"],"pri":15}
 {"id":"ms_watan","k":"watan","pos":["noun"],"ms":[{"def":"Negara, tanah air.","src":"mswikt"}],"en":[{"def":"fatherland, homeland, motherland","src":"wn"}],"pri":7}
 {"id":"ms_wataniah","k":"wataniah","pos":["noun","adj"],"en":[{"def":"territorial army","src":"manual","pos":"noun"},{"def":"national","src":"manual","pos":"adj"}],"pri":1}
 {"id":"ms_Watergate","k":"Watergate","pos":["name"],"en":[{"def":"Watergate","note":"scandal","src":"enwikt"}],"pri":5}
-{"id":"ms_waterpruf","k":"waterpruf","pos":["adj"],"en":[{"def":"waterproof","note":"resistant to water","src":"enwikt"}],"pri":8}
+{"id":"ms_waterpruf","k":"waterpruf","pos":["adj"],"ms":[{"def":"Tidak dapat dimasuki air.","src":"manual"}],"en":[{"def":"waterproof","note":"resistant to water","src":"enwikt"}],"pri":8}
 {"id":"ms_watikah","k":"watikah","pos":["noun"],"en":[{"def":"credentials, letter of appointment","src":"manual"}],"pri":1}
 {"id":"ms_watpa","k":"watpa","pos":["adv"],"alt":["watpe"],"ms":[{"def":"Untuk apa.","src":"manual"}],"en":[{"def":"what to do?","tag":["colloquial"],"src":"enwikt"},{"def":"for what?","tag":["colloquial"],"src":"enwikt"}],"ex":[{"ms":"Watpa tu?","en":"What are you doing?","src":"enwikt"}],"pri":18}
 {"id":"ms_watt","k":"watt","pos":["noun"],"ms":[{"def":"Unit kuasa elektrik.","src":"manual"}],"en":[{"def":"watt","note":"derived unit of power","src":"enwikt"}],"pri":18}
 {"id":"ms_wattan","k":"wattan","pos":["noun"],"en":[{"def":"wattage","src":"manual"}],"pri":1}
-{"id":"ms_wattmeter","k":"wattmeter","pos":["noun"],"en":[{"def":"wattmeter","note":"device for measuring electric power","src":"enwikt"}],"pri":8}
+{"id":"ms_wattmeter","k":"wattmeter","pos":["noun"],"ms":[{"def":"Alat mengukur kuasa elektrik.","src":"manual"}],"en":[{"def":"wattmeter","note":"device for measuring electric power","src":"enwikt"}],"pri":8}
 {"id":"ms_wau","k":"wau","pos":["noun"],"ms":[{"def":"Layangan; layang - layang; benda yang bisa melayang untuk bermain main","tag":["Siak"],"src":"mswikt"}],"en":[{"def":"kite (flying toy on string)","src":"enwikt"}],"syn":["layang-layang","lelayang"],"pri":19}
 {"id":"ms_wau-wau","k":"wau-wau","pos":["noun"],"ms":[{"def":"Sejenis kera ungko","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_wawancara","k":"wawancara","pos":["noun","verb"],"forms":["mewawancara","mewawancarai"],"ms":[{"def":"Pertemuan soal jawab dengan seseorang untuk memperoleh maklumat, berita dll.","src":"mswikt","pos":"noun"}],"en":[{"def":"interview (conversation with journalist etc.)","src":"enwikt","pos":"noun"},{"def":"to interview (conversation with journalist etc.)","src":"enwikt","pos":"verb"}],"syn":["interviu","temu bual","temu ramah"],"pri":16}
@@ -203,7 +203,7 @@
 {"id":"ms_wayarles","k":"wayarles","pos":["adj","noun"],"ipa":"[wa.ja(r).les]","ms":[{"def":"Tanpa wayar; dapat digunakan tanpa bantuan wayar penyambung.","src":"mswikt","pos":"adj"}],"en":[{"def":"wireless","src":"enwikt","pos":"adj"},{"def":"not having any wires","src":"enwikt","pos":"adj"},{"def":"of or relating to communication without a wired connection, such as by radio waves","src":"enwikt","pos":"adj"},{"def":"a radio","src":"enwikt","pos":"noun"}],"syn":["nirwayar","tanpa wayar"],"pri":16}
 {"id":"ms_wayu","k":"wayu","pos":["noun"],"ipa":"/waju/","en":[{"def":"alternative form of bayu","of":"bayu","src":"enwikt"}],"pri":2}
 {"id":"ms_wazir","k":"wazir","pos":["noun"],"en":[{"def":"vizier, vicegerent, viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["wizurai"],"pri":2}
-{"id":"ms_weber","k":"weber","pos":["noun"],"en":[{"def":"weber","note":"derived unit of magnetic flux","src":"enwikt"}],"pri":8}
+{"id":"ms_weber","k":"weber","pos":["noun"],"ms":[{"def":"Unit fluks magnet.","src":"manual"}],"en":[{"def":"weber","note":"derived unit of magnetic flux","src":"enwikt"}],"pri":8}
 {"id":"ms_website","k":"website","pos":["noun"],"ms":[{"def":"Tapak sesawang, laman sesawang","tag":["Internet"],"src":"mswikt"}],"pri":6}
 {"id":"ms_WeChat","k":"WeChat","pos":["name"],"comp":["bahasa WeChat"],"alt":["Wicet"],"ms":[{"def":"Aplikasi mesej dari China.","src":"manual"}],"en":[{"def":"WeChat","src":"enwikt"}],"pri":9}
 {"id":"ms_Weda","k":"Weda","pos":["name"],"en":[{"def":"Veda","tag":["Hinduism"],"src":"enwikt"}],"pri":5}
@@ -211,29 +211,29 @@
 {"id":"ms_wedok","k":"wedok","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
 {"id":"ms_weh","k":"weh","pos":["intj"],"ipa":"/weh/","ms":[{"def":"Kata seru untuk menarik perhatian.","src":"manual"}],"en":[{"def":"yo, hey – exclamation to get attention","tag":["informal","Malaysia"],"src":"enwikt"},{"def":"exclamation to express disapproval","tag":["obsolete"],"src":"enwikt"}],"syn":["wei","hoi","woi"],"ex":[{"ms":"Weh, korang bawak ayam goreng terus makan besar tak ajak aku?","en":"Yo, you guys brought fried chicken and started feasting without me?","src":"enwikt"}],"pri":23}
 {"id":"ms_wei","k":"wei","pos":["intj"],"ms":[{"def":"Kata seru untuk menarik perhatian.","src":"manual"}],"en":[{"def":"yo, hey – exclamation to get attention","tag":["informal","Malaysia"],"src":"enwikt"},{"def":"yo – emphatic conclusion to a statement","tag":["informal","Malaysia"],"src":"enwikt"}],"syn":["weh","hoi","woi"],"ex":[{"ms":"Lagak kau buat ni boleh kasi mati, wei.","en":"That stunt you're doing is gonna kill you, yo.","src":"enwikt"}],"pri":24}
-{"id":"ms_weker","k":"weker","pos":["noun"],"en":[{"def":"alarm","note":"mechanical contrivance for awaking","src":"enwikt"}],"pri":8}
+{"id":"ms_weker","k":"weker","pos":["noun"],"ms":[{"def":"Jam yang berbunyi untuk mengejutkan orang.","src":"manual"}],"en":[{"def":"alarm","note":"mechanical contrivance for awaking","src":"enwikt"}],"pri":8}
 {"id":"ms_welahar","k":"welahar","pos":["noun"],"ms":[{"def":"Suatu tasik kecil.","tag":["usang"],"src":"mswikt"}],"pri":2}
 {"id":"ms_welirang","k":"welirang","pos":["noun"],"ipa":"/weliraŋ/","ms":[{"def":"Belerang.","src":"mswikt"}],"en":[{"def":"alternative form of belerang","tag":["dialectal"],"src":"enwikt","of":"belerang"}],"pri":12}
 {"id":"ms_wesel","k":"wesel","pos":["noun"],"ms":[{"def":"Haiwan pemangsa kecil berbadan panjang.","src":"manual"}],"en":[{"def":"weasel","note":"least weasel, Mustela nivalis","src":"enwikt"}],"pri":9}
-{"id":"ms_weskot","k":"weskot","pos":["noun"],"en":[{"def":"waistcoat","src":"enwikt"}],"pri":8}
+{"id":"ms_weskot","k":"weskot","pos":["noun"],"ms":[{"def":"Baju tanpa lengan yang dipakai di atas kemeja.","src":"manual"}],"en":[{"def":"waistcoat","src":"enwikt"}],"pri":8}
 {"id":"ms_Westminster_Abbey","k":"Westminster Abbey","pos":["name"],"en":[{"def":"Westminster Abbey","note":"large Gothic church","src":"enwikt"}],"pri":5}
-{"id":"ms_whakakorakora","k":"whakakorakora","pos":["verb"],"en":[{"def":"to fragment","note":"to break apart","src":"enwikt"}],"pri":8}
-{"id":"ms_whakaui","k":"whakaui","pos":["verb"],"en":[{"def":"to question","note":"ask questions of","src":"enwikt"}],"pri":8}
-{"id":"ms_whey","k":"whey","pos":["noun"],"en":[{"def":"whey","note":"liquid remaining after milk has been curdled","src":"enwikt"}],"pri":8}
+{"id":"ms_whakakorakora","k":"whakakorakora","pos":["verb"],"ms":[{"def":"Memecah menjadi bahagian kecil.","src":"manual"}],"en":[{"def":"to fragment","note":"to break apart","src":"enwikt"}],"pri":8}
+{"id":"ms_whakaui","k":"whakaui","pos":["verb"],"ms":[{"def":"Menyoal.","src":"manual"}],"en":[{"def":"to question","note":"ask questions of","src":"enwikt"}],"pri":8}
+{"id":"ms_whey","k":"whey","pos":["noun"],"ms":[{"def":"Cecair susu yang tinggal selepas dadih dipisahkan.","src":"manual"}],"en":[{"def":"whey","note":"liquid remaining after milk has been curdled","src":"enwikt"}],"pri":8}
 {"id":"ms_whip","k":"whip","pos":["noun"],"ms":[{"def":"Wakil parti yang menjaga disiplin ahli di Parlimen.","src":"manual"}],"en":[{"def":"whip","note":"party policy enforcer","src":"enwikt"},{"def":"party whip","note":"political party function","src":"enwikt"}],"pri":9}
 {"id":"ms_-wi","k":"-wi","pos":["suffix"],"ipa":"[-wi]","en":[{"def":"alternative form of -i","tag":["after vowels or ⟨h⟩"],"src":"enwikt","of":"-i"}],"pri":6}
 {"id":"ms_wibawa","k":"wibawa","pos":["noun"],"forms":["kewibawaan"],"ms":[{"def":"Kuasa yang menyebabkan seseorang dihormati.","src":"manual"}],"en":[{"def":"authority, power to command respect","src":"manual"}],"pri":14}
-{"id":"ms_wibu","k":"wibu","pos":["noun"],"en":[{"def":"weeaboo","tag":["slang"],"src":"enwikt"}],"pri":8}
+{"id":"ms_wibu","k":"wibu","pos":["noun"],"ms":[{"def":"Orang yang terlalu taasub akan budaya Jepun.","src":"manual"}],"en":[{"def":"weeaboo","tag":["slang"],"src":"enwikt"}],"pri":8}
 {"id":"ms_Wicet","k":"Wicet","pos":["name"],"comp":["bahasa Wicet"],"en":[{"def":"alternative spelling of WeChat","tag":["slang"],"src":"enwikt","of":"WeChat"}],"pri":5}
 {"id":"ms_wicis","k":"wicis","pos":["conj"],"ms":[{"def":"Iaitu, yakni","tag":["slanga"],"src":"mswikt"}],"pri":6}
-{"id":"ms_widuri","k":"widuri","pos":["noun"],"en":[{"def":"crown flower","note":"large shrub","src":"enwikt"}],"pri":8}
-{"id":"ms_widya","k":"widya","pos":["noun"],"en":[{"def":"science","tag":["Malaysia","uncommon"],"src":"enwikt"}],"pri":8}
+{"id":"ms_widuri","k":"widuri","pos":["noun"],"ms":[{"def":"Tumbuhan yang bunganya seperti mahkota kecil.","src":"manual"}],"en":[{"def":"crown flower","note":"large shrub","src":"enwikt"}],"pri":8}
+{"id":"ms_widya","k":"widya","pos":["noun"],"ms":[{"def":"Ilmu.","src":"manual"}],"en":[{"def":"science","tag":["Malaysia","uncommon"],"src":"enwikt"}],"pri":8}
 {"id":"ms_wife","k":"wife","pos":["noun"],"ms":[{"def":"Bini, isteri","src":"mswikt"}],"pri":6}
 {"id":"ms_Wi-Fi","k":"Wi-Fi","pos":["noun"],"ms":[{"def":"Piawai untuk rangkaian kawasan setempat tanpa wayar menerusi WLAN.","src":"mswikt"}],"pri":4}
 {"id":"ms_wijen","k":"wijen","pos":["noun"],"en":[{"def":"sesame","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_wikang","k":"wikang","pos":["noun","verb"],"en":[{"def":"endo","src":"enwikt","pos":"noun"},{"def":"to perform endo","src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_wiket","k":"wiket","pos":["noun"],"en":[{"def":"wicket","src":"wn"}],"pri":1}
-{"id":"ms_wiki","k":"wiki","pos":["noun"],"en":[{"def":"wiki","src":"enwikt"}],"pri":8}
+{"id":"ms_wiki","k":"wiki","pos":["noun"],"ms":[{"def":"Laman web yang boleh disunting oleh ramai orang.","src":"manual"}],"en":[{"def":"wiki","src":"enwikt"}],"pri":8}
 {"id":"ms_Wikikamus","k":"Wikikamus","pos":["name"],"ms":[{"def":"Projek kamus sumber terbuka, yang dimajukan secara bersama melalui Internet, yang ditaja oleh Yayasan Wikimedia, dan bermula pada 12 Disember 2002, Wiktionary","src":"mswikt"}],"en":[{"def":"Wiktionary","src":"enwikt"}],"pri":21}
 {"id":"ms_Wikipedia","k":"Wikipedia","pos":["name"],"en":[{"def":"Wikipedia","src":"enwikt"}],"pri":5}
 {"id":"ms_Wilanda","k":"Wilanda","pos":["name"],"en":[{"def":"alternative form of Wolanda","of":"Wolanda","src":"enwikt"}],"pri":1}
@@ -275,7 +275,7 @@
 {"id":"ms_wisata","k":"wisata","pos":["noun"],"en":[{"def":"tourism, touristry","src":"wn","tag":["Indonesian"]}],"syn":["pariwisata","pelancongan"],"pri":1}
 {"id":"ms_wisatawan","k":"wisatawan","pos":["noun"],"en":[{"def":"tourist","tag":["Indonesian"],"src":"manual"}],"syn":["pelancong"],"pri":1}
 {"id":"ms_wisel","k":"wisel","pos":["noun"],"ipa":"/wisəl/","ms":[{"def":"Alat tiup kecil yang berbunyi nyaring.","src":"manual"}],"en":[{"def":"a whistle","src":"enwikt"}],"syn":["peluit"],"pri":15}
-{"id":"ms_wiski","k":"wiski","pos":["noun"],"en":[{"def":"whiskey","note":"alcoholic drink","src":"enwikt"}],"pri":8}
+{"id":"ms_wiski","k":"wiski","pos":["noun"],"ms":[{"def":"Minuman keras daripada bijirin.","src":"manual"}],"en":[{"def":"whiskey","note":"alcoholic drink","src":"enwikt"}],"pri":8}
 {"id":"ms_wisma","k":"wisma","pos":["noun"],"comp":["Wisma Putra","tuna wisma"],"en":[{"def":"building","src":"enwikt"}],"syn":["bangunan"],"pri":6}
 {"id":"ms_Wisma_Putra","k":"Wisma Putra","pos":["name"],"ms":[{"def":"Kementerian Luar Negeri Malaysia","tag":["metonimi","Malaysia"],"src":"mswikt"}],"en":[{"def":"the Ministry of Foreign Affairs (Malaysia)","tag":["informal","colloquial","slang","metonym"],"src":"enwikt"}],"pri":8}
 {"id":"ms_wizurai","k":"wizurai","pos":["noun"],"alt":["bedurai","bizurai","waizuri"],"en":[{"def":"viceroy","tag":["archaic"],"src":"enwikt"}],"syn":["naib raja","wazir"],"pri":2}
@@ -284,7 +284,7 @@
 {"id":"ms_woksyop","k":"woksyop","pos":["noun"],"ipa":"/wok.ʃop/","ms":[{"def":"Bengkel kenderaan.","src":"mswikt"}],"en":[{"def":"workshop for repairing vehicles; garage","tag":["colloquial","uncommon"],"src":"enwikt"}],"syn":["bengkel"],"ex":[{"ms":"Kereta aku rosak dan sekarang ada di worksyop.","src":"mswikt","s":0}],"pri":15}
 {"id":"ms_Wolanda","k":"Wolanda","pos":["name"],"alt":["Wilanda"],"en":[{"def":"Holland","src":"enwikt"},{"def":"the Dutch language","tag":["archaic"],"src":"enwikt"},{"def":"the people of the Netherlands","tag":["archaic"],"src":"enwikt"}],"pri":4}
 {"id":"ms_wolfram","k":"wolfram","pos":["noun"],"ipa":"[wɔlfram]","ms":[{"def":"Tungsten.","src":"manual"}],"en":[{"def":"tungsten (chemical element)","src":"enwikt"}],"syn":["siamang","tungsten"],"pri":8}
-{"id":"ms_wolverin","k":"wolverin","pos":["noun"],"en":[{"def":"wolverine","note":"Gulo gulo","src":"enwikt"}],"pri":8}
+{"id":"ms_wolverin","k":"wolverin","pos":["noun"],"ms":[{"def":"Haiwan pemangsa yang garang di kawasan sejuk.","src":"manual"}],"en":[{"def":"wolverine","note":"Gulo gulo","src":"enwikt"}],"pri":8}
 {"id":"ms_wombat","k":"wombat","pos":["noun"],"ipa":"/ˈwɑmˌbæt/","ms":[{"def":"Mana-mana marsupial pengorek lubang herbivor daripada famili Vombatidae, kebanyakannya ditemui di selatan dan timur Australia.","src":"mswikt"}],"en":[{"def":"wombat","note":"marsupial","src":"enwikt"}],"pri":14}
 {"id":"ms_wong_lanang","k":"wong lanang","pos":["noun"],"ms":[{"def":"Orang lelaki","src":"mswikt"}],"pri":6}
 {"id":"ms_Won_Korea_Utara","k":"Won Korea Utara","pos":["noun"],"en":[{"def":"North Korean won","src":"manual"}],"pri":0}
@@ -297,7 +297,7 @@
 {"id":"ms_wuduk","k":"wuduk","pos":["noun"],"ms":[{"def":"Suatu cara penyucian diri dalam agama Islam yang melibatkan membasuh anggota-anggota badan tertentu dengan air.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"ablution","note":"the act of washing or cleansing","src":"enwikt"},{"def":"wudu","note":"ritual washing after minor impurity","src":"enwikt"}],"pri":21}
 {"id":"ms_wujud","k":"wujud","pos":["verb"],"forms":["kewujudan","mewujudkan","berwujud","perwujudan","pewujudan","terwujud"],"ms":[{"def":"Ada, sedia ada.","src":"mswikt"},{"def":"Sesuatu yang ada bentuknya.","src":"mswikt"},{"def":"Benda yang nyata, rupa yang dapat dilihat.","src":"mswikt"},{"def":"Tidak ghaib, boleh kelihatan dan tidak boleh tidak kelihatan.","src":"mswikt"}],"en":[{"def":"to exist","src":"enwikt"}],"pri":55}
 {"id":"ms_wukuf","k":"wukuf","pos":["noun"],"ms":[{"def":"Berhenti di Padang Arafah ketika mengerjakan haji.","src":"manual"}],"en":[{"def":"waqf","note":"inalienable endowment for charity","src":"enwikt"}],"pri":14}
-{"id":"ms_wul","k":"wul","pos":["noun"],"en":[{"def":"wool (hair of sheep, etc.)","src":"enwikt"}],"pri":8}
+{"id":"ms_wul","k":"wul","pos":["noun"],"ms":[{"def":"Bulu biri-biri.","src":"manual"}],"en":[{"def":"wool (hair of sheep, etc.)","src":"enwikt"}],"pri":8}
 {"id":"ms_Wulan","k":"Wulan","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":4}
 {"id":"ms_wuquf","k":"wuquf","pos":["noun"],"ipa":"/wu.quf/","ms":[{"def":"Berhenti sebentar di Arafah (dalam mengerjakan ibadat haji).","tag":["haji dan umrah"],"src":"mswikt"}],"ex":[{"ms":"Wuquf di Arafah merupakan salah suatu rukun dalam ibadat Haji.","src":"mswikt","s":0}],"pri":18}
-{"id":"ms_wusyu","k":"wusyu","pos":["noun"],"en":[{"def":"wushu","src":"enwikt"}],"pri":8}
+{"id":"ms_wusyu","k":"wusyu","pos":["noun"],"ms":[{"def":"Seni mempertahankan diri Cina.","src":"manual"}],"en":[{"def":"wushu","src":"enwikt"}],"pri":8}

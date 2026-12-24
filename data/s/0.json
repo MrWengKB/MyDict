@@ -4,7 +4,7 @@
 {"k":"8481","pos":["noun"],"en":[{"def":"alternative form of babi (pig, bastard)","tag":["Internet slang","text messaging","offensive","humorous"],"src":"enwikt","of":"babi"}]},
 {"k":"A","pos":["character"],"ipa":"[e]","ms":[{"def":"Huruf pertama dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 1 of the Malay alphabet","src":"enwikt"}]},
 {"k":"ă","pos":["character"],"ms":[{"def":"Huruf ejaan Rumi lama yang melambangkan bunyi a lemah di akhir kata.","src":"manual"}],"en":[{"def":"the second letter of the 1927 – 1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}]},
-{"k":"Ă","pos":["character"],"ipa":"[ə]","en":[{"def":"the second letter of the 1927–1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}]},
+{"k":"Ă","pos":["character"],"ipa":"[ə]","ms":[{"def":"Huruf kedua dalam ejaan Melayu 1927 hingga 1972.","src":"manual"}],"en":[{"def":"the second letter of the 1927–1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}]},
 {"k":"a-","pos":["prefix"],"ms":[{"def":"Tiada, tanpa sesuatu.","src":"mswikt"}]},
 {"k":"A.","pos":["name"],"alt":["Ab."],"en":[{"def":"Abdul (a male given name)","src":"enwikt"}]},
 {"k":"AA","pos":["noun","name"],"ms":[{"def":"Inisialisme bagi arahan amalan.","tag":["undang-undang"],"of":"arahan amalan","src":"mswikt","pos":"noun"},{"def":"Inisialisme bagi Asia-Afrika.","of":"Asia-Afrika","src":"mswikt","pos":"name"}],"en":[{"def":"initialism of Asia-Afrika (Asian-African)","src":"enwikt","pos":"noun"}]},
@@ -72,7 +72,7 @@
 {"k":"Abang Bomba","pos":["noun"],"en":[{"def":"a firefighter, especially one who is seen as nice","tag":["endearing","colloquial","slang"],"src":"enwikt"}],"ex":[{"ms":"Abang Bomba mendukung beberapa ekor anak kucing mengharungi banjir seperti seorang adiwira.","en":"A firefighter carried several kittens through the flood like a superhero.","src":"enwikt"}]},
 {"k":"abang celoreng","pos":["noun"],"en":[{"def":"term for male that is in uniformed service that used camouflage-patterned uniform (like military, firefighter, etc.), mainly to refer to those that is part of Malaysian Armed Forces","tag":["Malaysia","slang"],"src":"enwikt"}]},
 {"k":"abang ipar","pos":["noun"],"ms":[{"def":"Abang kepada suami atau isteri","src":"mswikt"}],"en":[{"def":"older brother-in-law","src":"enwikt"}]},
-{"k":"abang kandung","pos":["noun"],"ipa":"/a.baŋ.kan.duŋ/","en":[{"def":"biological older brother","src":"enwikt"}]},
+{"k":"abang kandung","pos":["noun"],"ipa":"/a.baŋ.kan.duŋ/","ms":[{"def":"Abang daripada ibu dan bapa yang sama.","src":"manual"}],"en":[{"def":"biological older brother","src":"enwikt"}]},
 {"k":"abang long","pos":["noun"],"ipa":"/a.baŋ.loŋ/","en":[{"def":"oldest older brother","tag":["colloquial"],"src":"enwikt"}]},
 {"k":"abang mantu","pos":["noun"],"ipa":"/a.baŋ.man.tu/","en":[{"def":"older brother-in-law","tag":["Jakarta"],"src":"enwikt"}],"syn":["abang ipar"]},
 {"k":"abang polis","pos":["noun"],"en":[{"def":"a police officer, especially one who is helpful or friendly","src":"enwikt"}]},
@@ -230,7 +230,7 @@
 {"k":"adakah anda sudah berkahwin?","pos":["phrase"],"ms":[{"def":"Soalan tentang taraf perkahwinan seseorang.","src":"manual"}],"en":[{"def":"are you married","note":"polite","src":"enwikt"}]},
 {"k":"adakah awak perlukan bantuan?","pos":["phrase"],"ms":[{"def":"Soalan untuk menawarkan pertolongan.","src":"manual"}],"en":[{"def":"do you need help","src":"enwikt"}]},
 {"k":"adakah awak sudah kahwin?","pos":["phrase"],"ms":[{"def":"Soalan tentang taraf perkahwinan seseorang.","src":"manual"}],"en":[{"def":"are you married","note":"familiar","src":"enwikt"}]},
-{"k":"ada kalanya","en":[{"def":"sometimes; from time to time","src":"enwikt"}]},
+{"k":"ada kalanya","ms":[{"def":"Kadang-kadang.","src":"manual"}],"en":[{"def":"sometimes; from time to time","src":"enwikt"}],"pos":["adv"]},
 {"k":"adalah","pos":["particle"],"ipa":"/adalah/","root":"ada","ms":[{"def":"Sesungguhnya (digunakan pada permulaan ayat, kenyataan, dsb).","src":"mswikt"},{"def":"(kata pemeri) ialah (untuk menghubungkan sesuatu yang diperkatakan dengan huraian atau penjelasan yang mengenainya).","src":"mswikt"}],"en":[{"def":"to be","tag":["formal","copula"],"src":"enwikt"},{"def":"In fact","tag":["obsolete"],"src":"enwikt"}],"syn":["sesungguhnya","ialah","merupakan"],"ex":[{"ms":"Adalah dipercayai bahawa mercun-mercun itu telah dibawa masuk dari Thailand.","src":"mswikt","s":0},{"ms":"Hadiah itu adalah untuk murid paling cemerlang.","src":"mswikt","s":1},{"ms":"Ini adalah benar.","en":"This is true.","src":"enwikt"}]},
 {"k":"ada-lah","pos":["particle"],"ms":[{"def":"Ejaan usang bagi adalah","tag":["ejaan 1924–1972"],"of":"adalah","src":"mswikt"}],"syn":["ia-lah"]},
 {"k":"adalat","pos":["noun"],"ms":[{"def":"Keadilan.","src":"mswikt"}],"en":[{"def":"justice","note":"state of being just or fair","src":"enwikt"}],"syn":["adil"]},
@@ -244,5 +244,4 @@
 {"k":"ada padi, semua kerja jadi","pos":["phrase"],"en":[{"def":"ellipsis of ada padi semua kerja jadi, ada beras semua kerja deras","src":"enwikt"}]},
 {"k":"ada padi semua kerja jadi, ada beras semua kerja deras","pos":["phrase"],"alt":["ada padi, semua kerja jadi"],"ms":[{"def":"Orang yang berharta mudah mencapai segala kehendaknya.","src":"manual"}],"en":[{"def":"where there is a will, there is a way","src":"enwikt"},{"def":"when there is a good beginning, work is smooth; a journey of a thousand miles begins with a single step","src":"enwikt"}]},
 {"k":"adaptasi","pos":["noun"],"forms":["beradaptasi","mengadaptasi","pengadaptasian","pengadaptasi"],"ms":[{"def":"Penyesuaian dengan keadaan, dalam konteks orang dan benda.","src":"mswikt"},{"def":"Pemadanan, dalam konteks karya dan ilmu.","src":"mswikt"}],"en":[{"def":"adaptation","src":"enwikt"}],"syn":["penyesuaian"]},
-{"k":"adar","pos":["noun"],"en":[{"def":"Adar","src":"wn"}]},
-{"k":"adas","pos":["noun"],"ms":[{"def":"Adas landi = adas pedas: sejenis tumbuhan herba, spesies Foeniculum vulgare.","src":"mswikt"},{"def":"Adas cina = adas manis: sejenis tumbuhan herba, spesies Anethum graveolens.","src":"mswikt"}],"en":[{"def":"fennel","note":"Adas pedas","src":"mswikt"},{"def":"dill","note":"Adas manis","src":"mswikt"}]}]
+{"k":"adar","pos":["noun"],"en":[{"def":"Adar","src":"wn"}]}]

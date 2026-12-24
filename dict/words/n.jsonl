@@ -44,12 +44,12 @@
 {"id":"ms_naik_banding","k":"naik banding","pos":["verb"],"en":[{"def":"to appeal","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_basikal","k":"naik basikal","pos":["verb"],"en":[{"def":"to ride a bicycle","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_bulu_roma","k":"naik bulu roma","pos":["verb"],"en":[{"def":"to get goosebumps","src":"enwikt"}],"pri":6}
-{"id":"ms_naik_darah","k":"naik darah","pos":["verb"],"en":[{"def":"to lose one's temper; to get angry","src":"enwikt"}],"pri":7}
+{"id":"ms_naik_darah","k":"naik darah","pos":["verb"],"ms":[{"def":"Menjadi marah.","src":"manual"}],"en":[{"def":"to lose one's temper; to get angry","src":"enwikt"}],"pri":7}
 {"id":"ms_naik_darat","k":"naik darat","pos":["verb"],"en":[{"def":"to go ashore; to disembark","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_daun","k":"naik daun","pos":["verb"],"en":[{"def":"to become famous; to experience good fortune","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_geram","k":"naik geram","pos":["verb"],"en":[{"def":"to become deeply irritated or exasperated","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_gila","k":"naik gila","pos":["verb"],"en":[{"def":"to go mad; to become crazy","src":"enwikt"}],"pri":6}
-{"id":"ms_naik_haji","k":"naik haji","pos":["verb"],"en":[{"def":"to perform the Hajj pilgrimage","src":"enwikt"}],"pri":7}
+{"id":"ms_naik_haji","k":"naik haji","pos":["verb"],"ms":[{"def":"Pergi menunaikan haji di Makkah.","src":"manual"}],"en":[{"def":"to perform the Hajj pilgrimage","src":"enwikt"}],"pri":7}
 {"id":"ms_naik_harga","k":"naik harga","pos":["verb"],"en":[{"def":"to increase in price","src":"enwikt"}],"pri":6}
 {"id":"ms_naikkan","k":"naikkan","pos":["verb"],"root":"naik","en":[{"def":"to raise","src":"enwikt"}],"pri":6}
 {"id":"ms_naik_kelas","k":"naik kelas","pos":["verb"],"en":[{"def":"to advance to the next grade","src":"enwikt"}],"pri":6}
@@ -194,7 +194,7 @@
 {"id":"ms_natijah","k":"natijah","pos":["noun"],"en":[{"def":"result, consequence, conclusion","src":"manual"}],"pri":1}
 {"id":"ms_natirum_nitrat","k":"natirum nitrat","pos":["noun"],"ms":[{"def":"Garam yang digunakan sebagai baja dan pengawet.","src":"manual"}],"en":[{"def":"sodium nitrate","note":"sodium salt of nitric acid","src":"enwikt"}],"pri":8}
 {"id":"ms_natrium","k":"natrium","pos":["noun"],"ipa":"/natriom/","ms":[{"def":"Suatu unsur kimia pepejal serta logam alkali dengan nombor atom 11.","src":"mswikt"}],"en":[{"def":"sodium (a reactive metal)","src":"enwikt"}],"pri":24}
-{"id":"ms_natrium_bikarbonat","k":"natrium bikarbonat","pos":["noun"],"ipa":"[natriom bika(r)bonat]","en":[{"def":"sodium bicarbonate (salt of sodium hydroxide and carbonic acid)","tag":["chemistry"],"src":"enwikt"},{"def":"sodium bicarbonate (used as a raising agent)","src":"enwikt"}],"syn":["natrium hidrogen karbonat","soda penaik"],"pri":7}
+{"id":"ms_natrium_bikarbonat","k":"natrium bikarbonat","pos":["noun"],"ipa":"[natriom bika(r)bonat]","ms":[{"def":"Serbuk putih untuk menaikkan adunan; soda bikarbonat.","src":"manual"}],"en":[{"def":"sodium bicarbonate (salt of sodium hydroxide and carbonic acid)","tag":["chemistry"],"src":"enwikt"},{"def":"sodium bicarbonate (used as a raising agent)","src":"enwikt"}],"syn":["natrium hidrogen karbonat","soda penaik"],"pri":7}
 {"id":"ms_natrium_hidrogen_karbonat","k":"natrium hidrogen karbonat","pos":["noun"],"ipa":"[natriom hidroɡən ka(r)bonat]","ms":[{"def":"Bahan kimia soda penaik.","src":"manual"}],"en":[{"def":"sodium hydrogen carbonate (NaHCO3); sodium bicarbonate (salt of sodium hydroxide and carbonic acid)","tag":["chemistry"],"src":"enwikt"},{"def":"sodium bicarbonate (used as a raising agent)","src":"enwikt"}],"syn":["natrium bikarbonat","soda penaik"],"pri":9}
 {"id":"ms_natrium_hidroksida","k":"natrium hidroksida","pos":["noun"],"ms":[{"def":"Sejenis sebatian serta alkali kuat, NaOH, dengan pelbagai kegunaan industri.","tag":["sebatian tak organik"],"src":"mswikt"}],"en":[{"def":"sodium hydroxide","src":"enwikt"}],"syn":["soda kaustik"],"pri":14}
 {"id":"ms_natrium_klorida","k":"natrium klorida","pos":["noun"],"ms":[{"def":"Garam makanan lazim, NaCl.","tag":["sebatian tak organik"],"src":"mswikt"}],"en":[{"def":"sodium chloride","note":"chemical term for table salt; NaCl","src":"enwikt"}],"pri":14}
@@ -428,7 +428,7 @@
 {"id":"ms_nimfa","k":"nimfa","pos":["noun"],"en":[{"def":"nymph","src":"manual"}],"pri":1}
 {"id":"ms_nina-bobok","k":"nina-bobok","pos":["noun"],"ms":[{"def":"Lagu untuk menidurkan anak.","src":"manual"}],"en":[{"def":"lullaby","note":"a soothing song to lull children to sleep","src":"enwikt"}],"pri":8}
 {"id":"ms_ninabobok","k":"ninabobok","pos":["noun"],"en":[{"def":"lullaby","src":"manual"}],"syn":["pengulit","dodoi"],"pri":1}
-{"id":"ms_ningrat","k":"ningrat","pos":["noun","adj"],"en":[{"def":"aristocrat, noble","tag":["Indonesian"],"src":"manual","pos":"noun"},{"def":"aristocratic","tag":["Indonesian"],"src":"manual","pos":"adj"}],"syn":["bangsawan","aristokrat"],"pri":7}
+{"id":"ms_ningrat","k":"ningrat","pos":["noun","adj"],"ms":[{"def":"Golongan bangsawan.","src":"manual","pos":"noun"}],"en":[{"def":"aristocrat, noble","tag":["Indonesian"],"src":"manual","pos":"noun"},{"def":"aristocratic","tag":["Indonesian"],"src":"manual","pos":"adj"}],"syn":["bangsawan","aristokrat"],"pri":7}
 {"id":"ms_ningsan","k":"ningsan","pos":["noun"],"ms":[{"def":"Madu.","src":"manual"}],"en":[{"def":"honey","note":"sweet substance produced by bees","src":"enwikt"}],"pri":8}
 {"id":"ms_ninja","k":"ninja","pos":["noun"],"ms":[{"def":"Pengintip Jepun zaman dahulu.","src":"manual"}],"en":[{"def":"ninja","note":"spy and mercenary in pre-modern Japan","src":"enwikt"}],"pri":9}
 {"id":"ms_ninjutsu","k":"ninjutsu","pos":["noun"],"ms":[{"def":"Seni pengintipan dan pertarungan ninja.","src":"manual"}],"en":[{"def":"ninjutsu","src":"enwikt"}],"pri":8}
@@ -439,7 +439,7 @@
 {"id":"ms_nipu","k":"nipu","pos":["verb"],"root":"tipu","en":[{"def":"alternative form of menipu (to deceive; to lie)","of":"menipu","src":"enwikt"}],"pri":2}
 {"id":"ms_niqab","k":"niqab","pos":["noun"],"ms":[{"def":"Kain penutup muka perempuan Islam.","src":"manual"}],"en":[{"def":"yashmak","note":"a veil worn by Muslim women","src":"enwikt"},{"def":"niqab","note":"veil which covers the face","src":"enwikt"}],"pri":9}
 {"id":"ms_nir-","k":"nir-","pos":["prefix"],"ipa":"[ˈne(r)-]","ms":[{"def":"Tanpa atau ketiadaan sesuatu.","src":"mswikt"}],"en":[{"def":"a-, an-, non-, -less","src":"enwikt"}],"syn":["tanpa","nis-"],"ex":[{"ms":"nirwayar","en":"wireless","src":"enwikt"},{"ms":"nirmala","en":"pure, free from uncleanness","src":"enwikt"},{"ms":"nirwana","en":"nirvana","src":"enwikt"}],"pri":14}
-{"id":"ms_nirai","k":"nirai","pos":["noun"],"en":[{"def":"row, line","tag":["Malaysia"],"src":"enwikt"},{"def":"file, line (of soldiers, troops)","src":"enwikt"}],"syn":["baris","banjar","jajar","barisan","kawad","kawat"],"pri":7}
+{"id":"ms_nirai","k":"nirai","pos":["noun"],"ms":[{"def":"Barisan.","src":"manual"}],"en":[{"def":"row, line","tag":["Malaysia"],"src":"enwikt"},{"def":"file, line (of soldiers, troops)","src":"enwikt"}],"syn":["baris","banjar","jajar","barisan","kawad","kawat"],"pri":7}
 {"id":"ms_nirawak","k":"nirawak","pos":["adj"],"ms":[{"def":"Tanpa awak; dikendalikan dari jauh tanpa pilot di dalamnya","tag":["Pekanbaru"],"src":"mswikt"}],"pri":2}
 {"id":"ms_nirmala","k":"nirmala","pos":["adj"],"ms":[{"def":"Tidak ada kecacatan atau bendasing; suci, tulen.","tag":["sastera"],"src":"mswikt"}],"en":[{"def":"flawless, faultless, spotless","tag":["literary"],"src":"enwikt"}],"syn":["bersih","suci"],"pri":25}
 {"id":"ms_nirwana","k":"nirwana","pos":["noun"],"ms":[{"def":"Pengakhiran unggul seseorang di mana seseorang berjaya melepaskan diri daripada kesusahan atau sengsara.","src":"mswikt"}],"en":[{"def":"extinction of the flame of life, dissolution, death or final emancipation from matter and re-union with the Supreme Spirit","tag":["Hinduism"],"src":"enwikt"}],"syn":["pencerahan"],"pri":28}
@@ -525,7 +525,7 @@
 {"id":"ms_nonilion","k":"nonilion","pos":["num"],"ipa":"/nɔnilion/","ms":[{"def":"Nilai bersamaan satu dengan 18 digit sifat (10²⁵).","src":"mswikt"}],"en":[{"def":"nonillion (1054)","src":"enwikt"}],"pri":14}
 {"id":"ms_nonya","k":"nonya","pos":["noun"],"en":[{"def":"alternative form of nyonya","of":"nyonya","src":"enwikt"}],"pri":2}
 {"id":"ms_noreh","k":"noreh","pos":["verb"],"ms":[{"def":"Mengiris atau menggores kulit kayu (atau benda lain) dengan tidak terlalu dalam; memotong karet","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Omak pegi noreh yo.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_norma","k":"norma","pos":["noun"],"en":[{"def":"norm, standard","src":"manual"}],"pri":7}
+{"id":"ms_norma","k":"norma","pos":["noun"],"ms":[{"def":"Peraturan atau kebiasaan dalam masyarakat.","src":"manual"}],"en":[{"def":"norm, standard","src":"manual"}],"pri":7}
 {"id":"ms_normal","k":"normal","pos":["adj"],"ms":[{"def":"Biasa; tidak luar biasa.","src":"manual"}],"en":[{"def":"normal","src":"manual"}],"pri":21}
 {"id":"ms_Normandie","k":"Normandie","pos":["name"],"en":[{"def":"Normandy","note":"region of France","src":"enwikt"}],"pri":5}
 {"id":"ms_Norman_Inggeris","k":"Norman Inggeris","pos":["adj"],"ms":[{"def":"Berkaitan dengan orang Norman di England.","src":"manual"}],"en":[{"def":"Anglo-Norman","note":"pertaining to the Norman rule of England","src":"enwikt"}],"pri":9}

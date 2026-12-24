@@ -161,7 +161,7 @@
 {"id":"ms_oop","k":"oop","pos":["intj"],"ms":[{"def":"Kata seru ketika tersilap.","src":"manual"}],"en":[{"def":"oops","note":"acknowledging a minor mistake","src":"enwikt"}],"pri":9}
 {"id":"ms_opah","k":"opah","pos":["noun"],"ms":[{"def":"Nenek (dialek Perak).","src":"manual"}],"en":[{"def":"grandmother (Perak)","src":"manual"}],"syn":["nenek","nek"],"pri":10}
 {"id":"ms_opak","k":"opak","pos":["noun"],"ms":[{"def":"Bapak","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
-{"id":"ms_opal","k":"opal","pos":["noun"],"en":[{"def":"opal","src":"wn"}],"syn":["baiduri"],"pri":7}
+{"id":"ms_opal","k":"opal","pos":["noun"],"ms":[{"def":"Batu permata yang berwarna-warni.","src":"manual"}],"en":[{"def":"opal","src":"wn"}],"syn":["baiduri"],"pri":7}
 {"id":"ms_opas_pos","k":"opas pos","pos":["noun"],"ms":[{"def":"Orang yang menghantar surat.","src":"manual"}],"en":[{"def":"mailman","note":"post office employee","src":"enwikt"}],"pri":8}
 {"id":"ms_opemenih","k":"opemenih","pos":["pron"],"ms":[{"def":"Apa lagi","src":"mswikt"}],"pri":6}
 {"id":"ms_opera","k":"opera","pos":["noun"],"ms":[{"def":"Drama yang dinyanyikan.","src":"manual"}],"en":[{"def":"opera","src":"enwikt"}],"pri":15}
@@ -300,7 +300,7 @@
 {"id":"ms_orang_putih","k":"orang putih","pos":["noun"],"comp":["bahasa orang putih"],"ms":[{"def":"Orang berkulit putih dari Barat.","src":"manual"}],"en":[{"def":"white person","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_ramai","k":"orang ramai","pos":["noun"],"ms":[{"def":"Kumpulan orang secara amnya.","src":"mswikt"}],"en":[{"def":"the public; general public","src":"enwikt"}],"syn":["khalayak ramai"],"pri":16}
 {"id":"ms_orang_Rejang","k":"orang Rejang","pos":["noun","adj"],"en":[{"def":"Rejang","note":"people","src":"enwikt","pos":"noun"},{"def":"Rejangese","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_orang_rumah","k":"orang rumah","pos":["noun"],"ipa":"/oraŋ ru.mah/","en":[{"def":"a married woman, A wife","tag":["idiomatic"],"src":"enwikt"},{"def":"household members","src":"enwikt"}],"syn":["isteri"],"pri":7}
+{"id":"ms_orang_rumah","k":"orang rumah","pos":["noun"],"ipa":"/oraŋ ru.mah/","ms":[{"def":"Isteri.","src":"manual"},{"def":"Ahli keluarga.","src":"manual"}],"en":[{"def":"a married woman, A wife","tag":["idiomatic"],"src":"enwikt"},{"def":"household members","src":"enwikt"}],"syn":["isteri"],"pri":7}
 {"id":"ms_orang_sakit","k":"orang sakit","pos":["noun"],"en":[{"def":"sick person, patient","src":"manual"}],"pri":1}
 {"id":"ms_orang_salji","k":"orang salji","pos":["noun"],"ms":[{"def":"Patung orang daripada salji.","src":"manual"}],"en":[{"def":"snowman","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_sebelah","k":"orang sebelah","pos":["noun"],"en":[{"def":"neighbour","src":"manual"}],"pri":1}
