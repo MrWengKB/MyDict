@@ -148,6 +148,7 @@
 {"en":"call","pos":"verb","gloss":"to request, summon, or beckon","ms":[["panggil"]],"src":"enwikt"}
 {"en":"call","pos":"noun","gloss":"telephone conversation","ms":[["panggilan"]],"src":"enwikt"}
 {"en":"call an ambulance","pos":"phrase","gloss":"request to call an ambulance","ms":[["panggil ambulans"]],"src":"enwikt"}
+{"en":"call attention","pos":"verb","ms":[["menarik perhatian"]],"src":"manual"}
 {"en":"call back","pos":"verb","gloss":"cause to be returned","ms":[["menarik balik"],["mengenangkan"],["mengenang"],["mengingati"],["mengingat"]],"src":"wn"}
 {"en":"call back","pos":"verb","gloss":"recall knowledge from memory","ms":[["kenang"],["teringat"],["terkenang"],["ingat"],["mengenangkan"],["mengingat"]],"src":"wn"}
 {"en":"call down","pos":"verb","gloss":"summon into action or bring into existence, often as if by magic","ms":[["menyeru"],["melontarkan"],["mendidik"]],"src":"wn"}
@@ -223,6 +224,7 @@
 {"en":"Cambridge University","pos":"noun","gloss":"a university in England","ms":[["Cambridge University"]],"src":"wn"}
 {"en":"Camden","pos":"noun","gloss":"a city in southwestern New Jersey on the Delaware River near Philadelphia","ms":[["Camden"]],"src":"wn"}
 {"en":"camel","pos":"noun","gloss":"beast of burden","ms":[["unta"]],"src":"enwikt"}
+{"en":"camellia","pos":"noun","ms":[["kamelia"]],"src":"manual"}
 {"en":"Camellia sinensis","pos":"noun","gloss":"a tropical evergreen shrub or small tree extensively cultivated in e.g. China and Japan and India","ms":[["teh"]],"src":"wn"}
 {"en":"Camellia State","pos":"noun","gloss":"a state in the southeastern United States on the Gulf of Mexico","ms":[["Camellia State"],["Alabama"]],"src":"wn"}
 {"en":"camelopard","pos":"noun","gloss":"tallest living quadruped","ms":[["zirafah"]],"src":"wn"}
@@ -254,6 +256,7 @@
 {"en":"campaign","pos":"noun","gloss":"series of operations undertaken to achieve a set goal","ms":[["kempen"],["cari suara","Pattani"]],"src":"enwikt"}
 {"en":"campaign","pos":"verb","gloss":"to take part in a campaign","ms":[["berkempen"]],"src":"enwikt"}
 {"en":"campaigner","pos":"noun","gloss":"a politician who is running for public office","ms":[["penama"],["calon"],["bakal"]],"src":"wn"}
+{"en":"campaigning","pos":"noun","ms":[["kempen"]],"src":"manual"}
 {"en":"Campania","pos":"noun","gloss":"a region of southwestern Italy on the Tyrrhenian Sea including the islands of Capri and Ischia","ms":[["Campania"]],"src":"wn"}
 {"en":"Campeche","pos":"noun","gloss":"a Mexican city on the Bay of Campeche","ms":[["Campeche"]],"src":"wn"}
 {"en":"Campeche","pos":"noun","gloss":"a Mexican state on the eastern part of the Gulf of Campeche","ms":[["Campeche"]],"src":"wn"}
@@ -321,6 +324,7 @@
 {"en":"candid","pos":"adj","gloss":"openly straightforward and direct without reserve or secretiveness","ms":[["tulus"]],"src":"wn"}
 {"en":"candidacy","pos":"noun","gloss":"the campaign of a candidate to be elected","ms":[["pencalonan"]],"src":"wn"}
 {"en":"candidate","pos":"noun","gloss":"person running in an election","ms":[["calon"]],"src":"enwikt"}
+{"en":"candidature","pos":"noun","ms":[["pencalonan"]],"src":"manual"}
 {"en":"candidly","pos":"adv","gloss":"(used as intensives reflecting the speaker's attitude) it is sincerely the case that","ms":[["terus terang"]],"src":"wn"}
 {"en":"candidness","pos":"noun","gloss":"the quality of being honest and straightforward in attitude and speech","ms":[["berterus terang"],["keterbukaan"],["kejujuran"]],"src":"wn"}
 {"en":"candle","pos":"noun","gloss":"a light source","ms":[["lilin"]],"src":"enwikt"}
@@ -360,6 +364,7 @@
 {"en":"canned food","pos":"noun","gloss":"food preserved by canning","ms":[["makanan kalengan"]],"src":"wn"}
 {"en":"canned foods","pos":"noun","gloss":"food preserved by canning","ms":[["makanan kalengan"]],"src":"wn"}
 {"en":"canned goods","pos":"noun","gloss":"food preserved by canning","ms":[["makanan kalengan"]],"src":"wn"}
+{"en":"canned meat","pos":"noun","ms":[["daging tin"]],"src":"manual"}
 {"en":"Cannes","pos":"noun","gloss":"a port and resort city on the French Riviera","ms":[["Cannes"]],"src":"wn"}
 {"en":"cannibal","pos":"noun","gloss":"an organism which eats others of its own species","ms":[["kanibal"]],"src":"enwikt"}
 {"en":"cannibalise","pos":"verb","gloss":"use parts of something to repair something else","ms":[["kanibal"]],"src":"wn"}
@@ -1041,14 +1046,18 @@
 {"en":"cathouse","pos":"noun","gloss":"a building where prostitutes are available","ms":[["rumah pelacuran"]],"src":"wn"}
 {"en":"cation","pos":"noun","gloss":"a positively charged ion","ms":[["kation"]],"src":"wn"}
 {"en":"catjang pea","pos":"noun","gloss":"tropical woody herb with showy yellow flowers and flat pods","ms":[["kacang dal"]],"src":"wn"}
+{"en":"catnap","pos":"noun","ms":[["tidur ayam"]],"src":"manual"}
 {"en":"catsup","pos":"noun","gloss":"thick spicy sauce made from tomatoes","ms":[["sos tomato"]],"src":"wn"}
 {"en":"cattie","pos":"noun","gloss":"any of various units of weight used in southeastern Asia (especially a Chinese measure equal to 500 grams)","ms":[["kati"]],"src":"wn"}
 {"en":"cattiness","pos":"noun","gloss":"malevolence by virtue of being malicious or spiteful or nasty","ms":[["kejam"],["jahanam"],["jahat"],["kekejian"]],"src":"wn"}
 {"en":"cattle","pos":"noun","gloss":"domesticated bovine animals","ms":[["lembu"],["sapi"],["cewe bok"]],"src":"enwikt"}
+{"en":"cattle farm","pos":"noun","ms":[["ladang ternakan"]],"src":"manual"}
 {"en":"cattle pen","pos":"noun","gloss":"a pen for cattle","ms":[["kandang"]],"src":"wn"}
 {"en":"cattle plague","pos":"noun","gloss":"an acute infectious viral disease of cattle (usually fatal)","ms":[["diarea"]],"src":"wn"}
+{"en":"cattle ranch","pos":"noun","ms":[["ladang ternakan"]],"src":"manual"}
 {"en":"cattleman","pos":"noun","gloss":"a hired hand who tends cattle and performs other duties on horseback","ms":[["koboi"]],"src":"wn"}
 {"en":"catty","pos":"noun","gloss":"Chinese unit of weight","ms":[["kati"]],"src":"enwikt"}
+{"en":"catwalk","pos":"noun","ms":[["pentas peragaan"]],"src":"manual"}
 {"en":"Caucasia","pos":"noun","gloss":"a large region between the Black and Caspian seas that contains the Caucasus Mountains","ms":[["Caucasia"],["Caucasus"]],"src":"wn"}
 {"en":"Caucasus","pos":"name","gloss":"geographic region","ms":[["Kaukasus"]],"src":"enwikt"}
 {"en":"Caucasus","pos":"noun","gloss":"the mountain range in Caucasia between the Black Sea and the Caspian Sea that forms part of the traditional …","ms":[["Pergunungan Caucasus"]],"src":"wn"}
@@ -1110,6 +1119,7 @@
 {"en":"cease and desist order","pos":"noun","gloss":"(law) a judicial remedy issued in order to prohibit a party from doing or continuing to do a certain activity","ms":[["injunksi"]],"src":"wn"}
 {"en":"ceasefire","pos":"noun","gloss":"in warfare, an agreed end to hostilities for a specific purpose","ms":[["gencatan senjata"]],"src":"enwikt"}
 {"en":"ceaseless","pos":"adj","gloss":"uninterrupted in time and indefinitely long continuing","ms":[["sentiasa"],["malar"]],"src":"wn"}
+{"en":"ceaselessly","pos":"adv","ms":[["tidak henti-henti"],["terus-menerus"]],"src":"manual"}
 {"en":"Cebu","pos":"name","gloss":"island in central Philippines","ms":[["Cebu"]],"src":"enwikt"}
 {"en":"Cebu","pos":"noun","gloss":"an important seaport on the island of Cebu in the Philippines","ms":[["Cebu"],["Cebu City"],["Bandar Cebu"]],"src":"wn"}
 {"en":"Cebu City","pos":"noun","gloss":"an important seaport on the island of Cebu in the Philippines","ms":[["Cebu"],["Cebu City"],["Bandar Cebu"]],"src":"wn"}
@@ -1119,6 +1129,7 @@
 {"en":"cecity","pos":"noun","gloss":"the state of being blind or lacking sight","ms":[["kebutaan"],["buta"]],"src":"wn"}
 {"en":"cedar","pos":"noun","gloss":"coniferous tree in genus Cedrus","ms":[["araz"]],"src":"enwikt"}
 {"en":"Cedar Rapids","pos":"noun","gloss":"a city in eastern Iowa","ms":[["Cedar Rapids"]],"src":"wn"}
+{"en":"cede","pos":"verb","ms":[["menyerahkan"]],"src":"manual"}
 {"en":"ceding","pos":"noun","gloss":"the act of ceding","ms":[["penyerahan"]],"src":"wn"}
 {"en":"cee","pos":"noun","gloss":"name of the letter C, c","ms":[["si"]],"src":"enwikt"}
 {"en":"Ceiba pentandra","pos":"noun","gloss":"massive tropical tree with deep ridges on its massive trunk and bearing large pods of seeds covered with …","ms":[["kapok"],["kapuk"]],"src":"wn"}
@@ -1233,6 +1244,7 @@
 {"en":"centralise","pos":"verb","gloss":"make central","ms":[["memusatkan"]],"src":"wn"}
 {"en":"centralization","pos":"noun","gloss":"the act of consolidating power under a central control","ms":[["sentralisasi"],["pemusatan"]],"src":"wn"}
 {"en":"centralize","pos":"verb","gloss":"make central","ms":[["memusatkan"]],"src":"wn"}
+{"en":"centrally","pos":"adv","ms":[["secara berpusat"],["di tengah"]],"src":"manual"}
 {"en":"Centre","pos":"noun","gloss":"a low-lying region in central France","ms":[["Centre"]],"src":"wn"}
 {"en":"centre","pos":"noun","gloss":"an area that is approximately central within some larger region","ms":[["pusat"],["jantung"]],"src":"wn"}
 {"en":"centre","pos":"noun","gloss":"a point equidistant from the ends of a line or the extremities of a figure","ms":[["sentrum"],["tengah"]],"src":"wn"}
@@ -1458,6 +1470,7 @@
 {"en":"characterization","pos":"noun","gloss":"act or process of characterizing","ms":[["perwatakan"]],"src":"enwikt"}
 {"en":"characterize","pos":"verb","gloss":"describe or portray the character or the qualities or peculiarities of","ms":[["menyifatkan"],["mencirikan"]],"src":"wn"}
 {"en":"characterize","pos":"verb","gloss":"be characteristic of","ms":[["mencirikan"]],"src":"wn"}
+{"en":"charade","pos":"noun","ms":[["kepura-puraan"],["sandiwara"]],"src":"manual"}
 {"en":"Charadriiformes","pos":"noun","gloss":"large diverse order of aquatic birds found along seacoasts and inland waters: shorebirds and coastal diving …","ms":[["Charadriiformes"]],"src":"wn"}
 {"en":"charcoal","pos":"noun","gloss":"substance","ms":[["arang"]],"src":"enwikt"}
 {"en":"charcoal","pos":"verb","gloss":"draw, trace, or represent with charcoal","ms":[["arang kayu"]],"src":"wn"}
@@ -1513,6 +1526,7 @@
 {"en":"chase","pos":"verb","gloss":"pursue someone sexually or romantically","ms":[["mengejar"]],"src":"wn"}
 {"en":"chase","pos":"verb","gloss":"cut a groove into","ms":[["meluru"]],"src":"wn"}
 {"en":"chase after","pos":"verb","gloss":"go after with the intent to catch","ms":[["kejar"],["jejak"]],"src":"wn"}
+{"en":"chase away","pos":"verb","ms":[["menghalau"],["mengusir"]],"src":"manual"}
 {"en":"chaser","pos":"noun","gloss":"a person who is pursuing and trying to overtake or capture","ms":[["pemburu"]],"src":"wn"}
 {"en":"chaser","pos":"noun","gloss":"a drink to follow immediately after another drink","ms":[["pemburu"]],"src":"wn"}
 {"en":"chasm","pos":"noun","gloss":"a deep opening in the earth's surface","ms":[["jurang"],["tubir"]],"src":"wn"}
@@ -1570,6 +1584,7 @@
 {"en":"check over","pos":"verb","gloss":"examine so as to determine accuracy, quality, or condition","ms":[["periksa"],["mengecek"]],"src":"wn"}
 {"en":"check up on","pos":"verb","gloss":"examine so as to determine accuracy, quality, or condition","ms":[["periksa"],["mengecek"]],"src":"wn"}
 {"en":"check-out procedure","pos":"noun","gloss":"the act of inspecting or verifying","ms":[["pengawalan"],["pemeriksaan"],["pengawasan"]],"src":"wn"}
+{"en":"checked","pos":"adj","gloss":"having a pattern of squares","ms":[["berpetak-petak"],["berkotak-kotak"]],"src":"manual"}
 {"en":"checker","pos":"noun","gloss":"one who checks the correctness of something","ms":[["penyemak"]],"src":"wn"}
 {"en":"checker board","pos":"noun","gloss":"a board having 64 squares of two alternating colors","ms":[["papan catur"]],"src":"wn"}
 {"en":"checkerboard","pos":"noun","gloss":"a board having 64 squares of two alternating colors","ms":[["papan catur"]],"src":"wn"}
@@ -1598,6 +1613,7 @@
 {"en":"cheerful","pos":"adj","gloss":"being full of or promoting cheer","ms":[["gemirang"],["ceria"],["ria"],["gembira"],["girang"]],"src":"wn"}
 {"en":"cheering","pos":"noun","gloss":"encouragement in the form of cheers from spectators","ms":[["teriakan"],["jeritan"]],"src":"wn"}
 {"en":"cheerleader","pos":"noun","gloss":"person (usually female) who encourages applause","ms":[["ketua penyorak"]],"src":"enwikt"}
+{"en":"cheerless","pos":"adj","ms":[["muram"],["suram"]],"src":"manual"}
 {"en":"cheers","pos":"intj","gloss":"informal: thank you","ms":[["terima kasih"]],"src":"enwikt"}
 {"en":"cheery","pos":"adj","gloss":"bright and pleasant","ms":[["girang"],["riang"]],"src":"wn"}
 {"en":"cheese","pos":"noun","gloss":"dairy product","ms":[["keju"],["panir"]],"src":"enwikt"}
@@ -1647,6 +1663,7 @@
 {"en":"Cheras","pos":"name","gloss":"sururb in Kuala Lumpur","ms":[["Cheras"]],"src":"enwikt"}
 {"en":"Cherbourg","pos":"noun","gloss":"a port town in northwestern France on the English Channel","ms":[["Cherbourg"]],"src":"wn"}
 {"en":"Cherepovets","pos":"noun","gloss":"a city of east central Russia to the north of Moscow","ms":[["Cherepovets"]],"src":"wn"}
+{"en":"cherished","pos":"adj","ms":[["disayangi"],["tersayang"]],"src":"manual"}
 {"en":"Chernobyl","pos":"noun","gloss":"a city in north central Ukraine","ms":[["Chernobyl"]],"src":"wn"}
 {"en":"cherry","pos":"noun","gloss":"fruit","ms":[["ceri"]],"src":"enwikt"}
 {"en":"cherry","pos":"adj","gloss":"of a color at the end of the color spectrum (next to orange)","ms":[["merah darah"],["kemerahan"],["merah"],["kemerah-merahan"]],"src":"wn"}
@@ -1697,6 +1714,7 @@
 {"en":"chicken","pos":"noun","gloss":"meat","ms":[["ayam"]],"src":"enwikt"}
 {"en":"chicken","pos":"noun","gloss":"coward","ms":[["pengecut"]],"src":"enwikt"}
 {"en":"chicken","pos":"adj","gloss":"easily frightened","ms":[["pengecut"]],"src":"wn"}
+{"en":"chicken and rice","pos":"noun","ms":[["nasi ayam"]],"src":"manual"}
 {"en":"chicken coop","pos":"noun","gloss":"a farm building for housing poultry","ms":[["serkup"],["sangkar"],["keranjang"]],"src":"wn"}
 {"en":"chicken drumstick","pos":"noun","gloss":"the lower joint of the leg of a chicken","ms":[["kaki ayam"]],"src":"wn"}
 {"en":"chicken feed","pos":"noun","gloss":"an amphetamine derivative (trade name Methedrine) used in the form of a crystalline hydrochloride","ms":[["syabu"],["kaca"]],"src":"wn"}
@@ -1796,6 +1814,7 @@
 {"en":"Chinese Taipei","pos":"name","gloss":"a name under which Taiwan participates in international organizations","ms":[["Taipei Cina"]],"src":"enwikt"}
 {"en":"Chinese Wall","pos":"noun","gloss":"a fortification 1,500 miles long built across northern China in the 3rd century BC","ms":[["Tembok Besar China"]],"src":"wn"}
 {"en":"Chinese water chestnut","pos":"noun","gloss":"Chinese sedge yielding edible bulb-shaped tubers","ms":[["purun tikus"]],"src":"wn"}
+{"en":"chink","pos":"noun","gloss":"narrow opening","ms":[["celah"],["retak"]],"src":"manual"}
 {"en":"Chino-Japanese War","pos":"noun","gloss":"a war between China and Japan (1894 and 1895) over the control of the Korean Peninsula","ms":[["Perang China-Jepun"]],"src":"wn"}
 {"en":"chintzily","pos":"adv","gloss":"in a stingy manner","ms":[["mungkin"]],"src":"wn"}
 {"en":"chintzy","pos":"adj","gloss":"of very poor quality","ms":[["murah"]],"src":"wn"}
@@ -1867,6 +1886,7 @@
 {"en":"cholestasis","pos":"noun","gloss":"a condition in which little or no bile is secreted or the flow of bile into the digestive tract is obstructed","ms":[["akolia"]],"src":"wn"}
 {"en":"cholesterin","pos":"noun","gloss":"an animal sterol that is normally synthesized by the liver","ms":[["kolesterol"]],"src":"wn"}
 {"en":"cholesterol","pos":"noun","gloss":"an animal sterol that is normally synthesized by the liver","ms":[["kolesterol"]],"src":"wn"}
+{"en":"chomp","pos":"verb","ms":[["mengunyah"],["menggigit"]],"src":"manual"}
 {"en":"Chongqing","pos":"noun","gloss":"a city in south-central China on the Chang Jiang","ms":[["Chongqing"],["Chungking"]],"src":"wn"}
 {"en":"choose","pos":"verb","gloss":"to pick","ms":[["pilih"]],"src":"enwikt"}
 {"en":"choose","pos":"verb","gloss":"to elect","ms":[["pilih"]],"src":"enwikt"}
@@ -1877,6 +1897,7 @@
 {"en":"chopfallen","pos":"adj","gloss":"brought low in spirit","ms":[["murung"]],"src":"wn"}
 {"en":"chopper","pos":"noun","gloss":"an aircraft without wings that obtains its lift from the rotation of overhead blades","ms":[["helikopter"]],"src":"wn"}
 {"en":"chopper","pos":"noun","gloss":"a butcher's knife having a large square blade","ms":[["golok"],["parang"]],"src":"wn"}
+{"en":"choppy","pos":"adj","gloss":"of the sea","ms":[["berombak"],["bergelora"]],"src":"manual"}
 {"en":"chopstick","pos":"noun","gloss":"single eating utensil","ms":[["penyepit"],["sumpit","Malacca"],["sepit"]],"src":"enwikt"}
 {"en":"choral","pos":"adj","gloss":"related to or written for or performed by a chorus or choir","ms":[["koir"]],"src":"wn"}
 {"en":"choral","pos":"noun","gloss":"a stately Protestant (especially Lutheran) hymn tune","ms":[["koir"]],"src":"wn"}
@@ -1931,6 +1952,7 @@
 {"en":"chromatography","pos":"noun","gloss":"a process used for separating mixtures by virtue of differences in absorbency","ms":[["kromatografi"]],"src":"wn"}
 {"en":"chrome","pos":"noun","gloss":"another word for chromium when it is used in dyes or pigments","ms":[["krom"]],"src":"wn"}
 {"en":"chromium","pos":"noun","gloss":"chemical element","ms":[["kromium"]],"src":"enwikt"}
+{"en":"chromosomal","pos":"adj","ms":[["kromosom"]],"src":"manual"}
 {"en":"chromosome","pos":"noun","gloss":"a threadlike strand of DNA in the cell nucleus that carries the genes in a linear order","ms":[["kromosom"]],"src":"wn"}
 {"en":"chronic","pos":"adj","gloss":"that continues over an extended period of time","ms":[["kronik"]],"src":"enwikt"}
 {"en":"chronic","pos":"adj","gloss":"medical: prolonged or slow to heal","ms":[["kronik"]],"src":"enwikt"}
@@ -2068,6 +2090,7 @@
 {"en":"cirripede","pos":"noun","gloss":"marine crustaceans with feathery food-catching appendages","ms":[["teritip"],["angsa"]],"src":"wn"}
 {"en":"cirrus","pos":"noun","gloss":"type of cloud typically composed of thin, delicate, white filaments or wisps, or narrow bands","ms":[["awan sirus"]],"src":"enwikt"}
 {"en":"CIS","pos":"noun","gloss":"an alliance made up of states that had been Soviet Socialist Republics in the Soviet Union prior to its …","ms":[["Komanwel Negara-Negara Merdeka"]],"src":"wn"}
+{"en":"cistern","pos":"noun","ms":[["tangki air"]],"src":"manual"}
 {"en":"cistron","pos":"noun","gloss":"(genetics) a segment of DNA that is involved in producing a polypeptide chain","ms":[["gen"],["baka"]],"src":"wn"}
 {"en":"citadel","pos":"noun","gloss":"a stronghold into which people could go for shelter during a battle","ms":[["kubu"],["benteng"]],"src":"wn"}
 {"en":"citation","pos":"noun","gloss":"a short note recognizing a source of information or of a quoted passage","ms":[["petikan"],["sebutan"],["rujukan"]],"src":"wn"}
@@ -2170,6 +2193,7 @@
 {"en":"clangoring","pos":"noun","gloss":"a loud resonant repeating noise","ms":[["gemerencang"],["gerencang"],["kelentang"],["lentang-lentung"],["dentangan"]],"src":"wn"}
 {"en":"clangour","pos":"noun","gloss":"a loud resonant repeating noise","ms":[["gemerencang"],["gerencang"],["kelentang"],["lentang-lentung"],["dentangan"]],"src":"wn"}
 {"en":"clank","pos":"noun","gloss":"a loud resonant repeating noise","ms":[["gemerencang"],["gerencang"],["kelentang"],["lentang-lentung"],["dentangan"]],"src":"wn"}
+{"en":"clannish","pos":"adj","ms":[["berpuak-puak"]],"src":"manual"}
 {"en":"clap","pos":"verb","gloss":"put quickly or forcibly","ms":[["menepuk"]],"src":"wn"}
 {"en":"clap","pos":"verb","gloss":"cause to strike the air in flight","ms":[["bertepuk"]],"src":"wn"}
 {"en":"clap","pos":"verb","gloss":"clap one's hands or shout after performances to indicate approval","ms":[["tepuk"],["bertepuk"],["menepuk"]],"src":"wn"}
@@ -2535,6 +2559,7 @@
 {"en":"coachman","pos":"noun","gloss":"a man who drives a coach (or carriage)","ms":[["sais"]],"src":"wn"}
 {"en":"coachwork","pos":"noun","gloss":"body of a motor vehicle","ms":[["koc"]],"src":"enwikt"}
 {"en":"coaction","pos":"noun","gloss":"act of working jointly","ms":[["kerjasama"]],"src":"wn"}
+{"en":"coagulate","pos":"verb","ms":[["membeku"],["menggumpal"]],"src":"manual"}
 {"en":"coagulation","pos":"noun","gloss":"the process of forming semisolid lumps in a liquid","ms":[["penggumpalan"],["pembekuan"]],"src":"wn"}
 {"en":"Coahuila","pos":"noun","gloss":"a state in northern Mexico","ms":[["Coahuila"]],"src":"wn"}
 {"en":"coal","pos":"noun","gloss":"uncountable: carbon rock","ms":[["arang batu"]],"src":"enwikt"}
@@ -2591,6 +2616,7 @@
 {"en":"cockatoo","pos":"noun","gloss":"a bird","ms":[["burung kakaktua"],["kakaktua"]],"src":"enwikt"}
 {"en":"cockcrow","pos":"noun","gloss":"the first light of day","ms":[["fajar sidik"],["subuh"],["fajar"]],"src":"wn"}
 {"en":"cocker","pos":"verb","gloss":"treat with excessive indulgence","ms":[["memanja-manjakan"],["manja"]],"src":"wn"}
+{"en":"cockerel","pos":"noun","ms":[["ayam jantan muda"]],"src":"manual"}
 {"en":"cockeyed","pos":"adj","gloss":"turned or twisted toward one side","ms":[["senget"],["herot"],["bengkok"]],"src":"wn"}
 {"en":"cockeyed","pos":"adj","gloss":"incongruous","ms":[["karut"],["lucu"],["absurd"],["pelik"]],"src":"wn"}
 {"en":"cockeyed","pos":"adj","gloss":"very drunk","ms":[["mabuk"]],"src":"wn"}
@@ -2639,6 +2665,7 @@
 {"en":"coddled egg","pos":"noun","gloss":"egg cooked briefly in the shell in gently boiling water","ms":[["telur rebus"]],"src":"wn"}
 {"en":"code","pos":"noun","gloss":"body of law","ms":[["kanun"]],"src":"enwikt"}
 {"en":"codeine","pos":"noun","gloss":"derivative of opium","ms":[["kodein"],["kodeina"]],"src":"wn"}
+{"en":"coder","pos":"noun","ms":[["pengekod"],["pengatur cara"]],"src":"manual"}
 {"en":"Codiaeum variegatum","pos":"noun","gloss":"grown in many varieties for their brightly colored foliage","ms":[["puring"],["puding"]],"src":"wn"}
 {"en":"codification","pos":"noun","gloss":"a set of rules or principles or laws (especially written ones)","ms":[["kod"],["kanun"],["undang-undang"]],"src":"wn"}
 {"en":"codify","pos":"verb","gloss":"organize into a code or system, such as a body of law","ms":[["mengkanunkan"],["mengekodkan"]],"src":"wn"}
@@ -2699,6 +2726,7 @@
 {"en":"cohesion","pos":"noun","gloss":"the state of cohering, or of sticking together","ms":[["kejeleketan"],["kohesi"]],"src":"enwikt"}
 {"en":"cohesive","pos":"adj","gloss":"having cohesion","ms":[["jeleket"],["kohesif"]],"src":"enwikt"}
 {"en":"cohesiveness","pos":"noun","gloss":"the state of cohering or sticking together","ms":[["koheren"],["masuk akal"],["kohesi"]],"src":"wn"}
+{"en":"coiffure","pos":"noun","ms":[["dandanan rambut"]],"src":"manual"}
 {"en":"coil","pos":"noun","gloss":"a structure consisting of something wound in a continuous series of loops","ms":[["lingkaran"],["gelung"]],"src":"wn"}
 {"en":"coil","pos":"noun","gloss":"a round shape formed by a series of concentric circles (as formed by leaves or flower petals)","ms":[["belitan"],["belit"],["kerinting"],["pusar"],["gelungan"]],"src":"wn"}
 {"en":"coil","pos":"verb","gloss":"to wind or move in a spiral course","ms":[["berbelit"],["melingkar"],["berlingkar"]],"src":"wn"}
@@ -2736,6 +2764,7 @@
 {"en":"cold shoulder","pos":"noun","gloss":"a refusal to recognize someone you know","ms":[["pengabaian"]],"src":"wn"}
 {"en":"Cold War","pos":"name","gloss":"period of hostility short of open war between the Soviet Bloc and the Western powers, 1945–1991","ms":[["Perang Dingin"]],"src":"enwikt"}
 {"en":"cold war","pos":"noun","gloss":"a period of hostile relations","ms":[["perang dingin"],["pakanga taungaunga"]],"src":"enwikt"}
+{"en":"cold wave","pos":"noun","ms":[["gelombang sejuk"]],"src":"manual"}
 {"en":"cold-blooded","pos":"adj","gloss":"without compunction or human feeling","ms":[["zalim"]],"src":"wn"}
 {"en":"cold-blooded","pos":"adj","gloss":"having cold blood (in animals whose body temperature is not internally regulated)","ms":[["berdarah dingin"]],"src":"wn"}
 {"en":"coldcock","pos":"verb","gloss":"knock down with force","ms":[["merebahkan"],["menumbangkan"]],"src":"wn"}
@@ -3171,6 +3200,7 @@
 {"en":"commute","pos":"verb","gloss":"travel back and forth regularly, as between one's place of work and home","ms":[["berulang-alik"]],"src":"wn"}
 {"en":"commuter","pos":"noun","gloss":"a passenger train that is ridden primarily by passengers who travel regularly from one place to another","ms":[["pengulang-alik"]],"src":"wn"}
 {"en":"commuter","pos":"noun","gloss":"someone who travels regularly from home in a suburb to work in a city","ms":[["pengulang-alik"]],"src":"wn"}
+{"en":"commuter train","pos":"noun","ms":[["kereta api komuter"]],"src":"manual"}
 {"en":"Comoros","pos":"noun","gloss":"a country on the Comoro Islands","ms":[["Comoros"]],"src":"wn"}
 {"en":"compact","pos":"verb","gloss":"have the property of being packable or of compacting easily","ms":[["pek"]],"src":"wn"}
 {"en":"compact","pos":"verb","gloss":"compress into a wad","ms":[["menggumpalkan"],["memampatkan"],["menggemal"]],"src":"wn"}
@@ -3225,6 +3255,7 @@
 {"en":"compensation","pos":"noun","gloss":"something (such as money) given or received as payment or reparation (as for a service or loss or injury)","ms":[["kompensasi"],["pampasan"],["ganti rugi"],["imbalan"],["ganjaran"]],"src":"wn"}
 {"en":"compensation","pos":"noun","gloss":"(psychiatry) a defense mechanism that conceals your undesirable shortcomings by exaggerating desirable …","ms":[["kompensasi"],["pampasan"],["ganti rugi"],["imbalan"]],"src":"wn"}
 {"en":"compensation","pos":"noun","gloss":"the act of compensating for service or loss or injury","ms":[["pemampasan"],["kompensasi"],["pampasan"],["ganti rugi"]],"src":"wn"}
+{"en":"compensatory","pos":"adj","ms":[["pampasan"]],"src":"manual"}
 {"en":"compete","pos":"verb","gloss":"to contend","ms":[["bertanding"]],"src":"enwikt"}
 {"en":"competence","pos":"noun","gloss":"the quality of being adequately or well qualified physically and intellectually","ms":[["kecekapan"],["kelayakan"]],"src":"wn"}
 {"en":"competency","pos":"noun","gloss":"the quality of being adequately or well qualified physically and intellectually","ms":[["kecekapan"],["kelayakan"]],"src":"wn"}
@@ -3259,6 +3290,7 @@
 {"en":"completed","pos":"adj","gloss":"caught","ms":[["siap"]],"src":"wn"}
 {"en":"completely","pos":"adv","gloss":"to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')","ms":[["bulat-bulat"],["kesemuanya"],["sama sekali"],["sehabis"]],"src":"wn"}
 {"en":"completely","pos":"adv","gloss":"so as to be complete","ms":[["habis-habisan"]],"src":"wn"}
+{"en":"completeness","pos":"noun","ms":[["kesempurnaan"],["kelengkapan"]],"src":"manual"}
 {"en":"completing","pos":"adj","gloss":"acting as or providing a complement (something that completes the whole)","ms":[["pelengkap"]],"src":"wn"}
 {"en":"completion","pos":"noun","gloss":"a concluding action","ms":[["penamatan"],["penyempurnaan"]],"src":"wn"}
 {"en":"complex","pos":"adj","gloss":"not simple or straightforward","ms":[["rumit"]],"src":"enwikt"}
@@ -3341,6 +3373,7 @@
 {"en":"computed axial tomography","pos":"noun","gloss":"a method of examining body organs by scanning them with X rays and using a computer to construct a series of …","ms":[["kucing"]],"src":"wn"}
 {"en":"computed tomography","pos":"noun","gloss":"a method of examining body organs by scanning them with X rays and using a computer to construct a series of …","ms":[["kucing"]],"src":"wn"}
 {"en":"computer","pos":"noun","gloss":"programmable electronic device","ms":[["komputer"]],"src":"enwikt"}
+{"en":"computer code","pos":"noun","ms":[["kod komputer"]],"src":"manual"}
 {"en":"computer engineering","pos":"noun","gloss":"branch of engineering","ms":[["kejuruteraan komputer"]],"src":"enwikt"}
 {"en":"computer file","pos":"noun","gloss":"(computer science) a file maintained in computer-readable form","ms":[["berkas"]],"src":"wn"}
 {"en":"computer game","pos":"noun","gloss":"electronic game","ms":[["permainan komputer"]],"src":"enwikt"}
@@ -3352,6 +3385,7 @@
 {"en":"computer program","pos":"noun","gloss":"software","ms":[["program komputer"]],"src":"enwikt"}
 {"en":"computer programing","pos":"noun","gloss":"creating a sequence of instructions to enable the computer to do something","ms":[["pemprograman"],["pengaturcaraan"]],"src":"wn"}
 {"en":"computer programme","pos":"noun","gloss":"(computer science) a sequence of instructions that a computer can interpret and execute","ms":[["atur cara"]],"src":"wn"}
+{"en":"computer programmer","pos":"noun","ms":[["pengatur cara komputer"]],"src":"manual"}
 {"en":"computer programming","pos":"noun","gloss":"creating a sequence of instructions to enable the computer to do something","ms":[["pemprograman"],["pengaturcaraan"]],"src":"wn"}
 {"en":"computer science","pos":"noun","gloss":"study of computers and their architecture","ms":[["sains penkomputeran"],["sains komputer"]],"src":"enwikt"}
 {"en":"computer security","pos":"noun","gloss":"branch of computer science","ms":[["keselamatan komputer"]],"src":"enwikt"}
@@ -3417,6 +3451,7 @@
 {"en":"conception","pos":"noun","gloss":"the act of becoming pregnant","ms":[["penghamilan"]],"src":"wn"}
 {"en":"conception","pos":"noun","gloss":"the event that occurred at the beginning of something","ms":[["penciptaan"]],"src":"wn"}
 {"en":"conception","pos":"noun","gloss":"the creation of something in the mind","ms":[["inovasi"],["penciptaan"],["reka bentuk"],["ciptaan"],["pembaharuan"]],"src":"wn"}
+{"en":"conceptual","pos":"adj","ms":[["konseptual"]],"src":"manual"}
 {"en":"conceptualisation","pos":"noun","gloss":"inventing or contriving an idea or explanation and formulating it mentally","ms":[["perumusan"]],"src":"wn"}
 {"en":"conceptualization","pos":"noun","gloss":"inventing or contriving an idea or explanation and formulating it mentally","ms":[["perumusan"]],"src":"wn"}
 {"en":"conceptus","pos":"noun","gloss":"an animal organism in the early stages of growth and differentiation that in higher forms merge into fetal …","ms":[["embrio"],["janin"],["lembaga"]],"src":"wn"}
@@ -3606,6 +3641,7 @@
 {"en":"confused","pos":"adj","gloss":"unable to think clearly or understand","ms":[["keliru"]],"src":"enwikt"}
 {"en":"confusedness","pos":"noun","gloss":"a mental state characterized by a lack of clear and orderly thought and behavior","ms":[["kekeliruan"]],"src":"wn"}
 {"en":"confusing","pos":"adj","gloss":"difficult to understand","ms":[["mengelirukan"]],"src":"enwikt"}
+{"en":"confusingly","pos":"adv","ms":[["secara mengelirukan"]],"src":"manual"}
 {"en":"confusion","pos":"noun","gloss":"lack of clarity or order","ms":[["kekeliruan"]],"src":"enwikt"}
 {"en":"congeal","pos":"verb","gloss":"become gelatinous","ms":[["mengental"]],"src":"wn"}
 {"en":"congee","pos":"noun","gloss":"a type of rice porridge","ms":[["bubur"]],"src":"enwikt"}
@@ -3680,6 +3716,7 @@
 {"en":"connexion","pos":"noun","gloss":"an instrumentality that connects","ms":[["penyambung"],["perangkaian"],["penghubung"]],"src":"wn"}
 {"en":"conniption","pos":"noun","gloss":"a display of bad temper","ms":[["pergaduhan"]],"src":"wn"}
 {"en":"connivance","pos":"noun","gloss":"agreement on a secret plot","ms":[["persekongkolan"],["pakatan"]],"src":"wn"}
+{"en":"connive","pos":"verb","ms":[["bersubahat"],["bersekongkol"]],"src":"manual"}
 {"en":"connoisseur","pos":"noun","gloss":"an expert able to appreciate a field","ms":[["pakar"]],"src":"wn"}
 {"en":"connotation","pos":"noun","gloss":"suggested or implied meaning","ms":[["konotasi"]],"src":"enwikt"}
 {"en":"connote","pos":"verb","gloss":"express or state indirectly","ms":[["bererti"],["membayangkan"]],"src":"wn"}
@@ -3697,6 +3734,7 @@
 {"en":"conscientious","pos":"adj","gloss":"characterized by extreme care and great effort","ms":[["tekun"],["rajin"],["teliti"],["cermat"]],"src":"wn"}
 {"en":"conscious","pos":"adj","gloss":"knowing and perceiving","ms":[["perasan"]],"src":"wn"}
 {"en":"consciousness","pos":"noun","gloss":"awareness","ms":[["kesedaran"]],"src":"enwikt"}
+{"en":"conscription","pos":"noun","ms":[["kerahan tenaga"]],"src":"manual"}
 {"en":"consecrate","pos":"verb","gloss":"appoint to a clerical posts","ms":[["mentahbiskan"]],"src":"wn"}
 {"en":"consecrate","pos":"verb","gloss":"give entirely to a specific person, activity, or cause","ms":[["setia"],["dedikasi"],["membaktikan"]],"src":"wn"}
 {"en":"consecrate","pos":"verb","gloss":"dedicate to a deity by a vow","ms":[["mentakdiskan"],["sumpah"],["mentahbiskan"]],"src":"wn"}
@@ -3743,6 +3781,7 @@
 {"en":"consideration","pos":"noun","gloss":"the process of giving careful thought to something","ms":[["pertimbangan"]],"src":"wn"}
 {"en":"consideration","pos":"noun","gloss":"information that should be kept in mind when making a decision","ms":[["syarat"],["pertimbangan"]],"src":"wn"}
 {"en":"consideration","pos":"noun","gloss":"kind and considerate regard for others","ms":[["timbang rasa"]],"src":"wn"}
+{"en":"consign","pos":"verb","ms":[["menyerahkan"],["mengirimkan"]],"src":"manual"}
 {"en":"consignee","pos":"noun","gloss":"the person to whom merchandise is delivered over","ms":[["penerima"]],"src":"wn"}
 {"en":"consignment","pos":"noun","gloss":"goods carried by a large vehicle","ms":[["kargo"],["kiriman"],["hantaran"],["tambang"]],"src":"wn"}
 {"en":"consignment","pos":"noun","gloss":"the delivery of goods for sale or disposal","ms":[["kiriman"]],"src":"wn"}
@@ -3832,6 +3871,7 @@
 {"en":"consult","pos":"verb","gloss":"get or ask advice from","ms":[["berkonsultasi"],["merujuk"]],"src":"wn"}
 {"en":"consult","pos":"verb","gloss":"seek information from","ms":[["merujuk"]],"src":"wn"}
 {"en":"consult","pos":"verb","gloss":"have a conference in order to talk something over","ms":[["mengurniakan"],["berunding"],["berbincang"]],"src":"wn"}
+{"en":"consultancy","pos":"noun","ms":[["perundingan"]],"src":"manual"}
 {"en":"consultant","pos":"noun","gloss":"person or party that is consulted","ms":[["perunding"]],"src":"enwikt"}
 {"en":"consultation","pos":"noun","gloss":"a conference (usually with someone important)","ms":[["temu duga"],["temu ramah"],["wawancara"]],"src":"wn"}
 {"en":"consultation","pos":"noun","gloss":"a conference between two or more people to consider a particular question","ms":[["rembukan"],["rundingan"]],"src":"wn"}
@@ -3861,6 +3901,7 @@
 {"en":"contain","pos":"verb","gloss":"contain or hold","ms":[["berisi"],["mengandung"],["mengandungi"]],"src":"wn"}
 {"en":"contain","pos":"verb","gloss":"lessen the intensity of","ms":[["sekat"],["kawalan"]],"src":"wn"}
 {"en":"container","pos":"noun","gloss":"a very large, typically metal, box used for transporting goods","ms":[["kontena"]],"src":"enwikt"}
+{"en":"contaminant","pos":"noun","ms":[["bahan cemar"]],"src":"manual"}
 {"en":"contaminate","pos":"verb","gloss":"make impure","ms":[["mencemarkan"],["mengotori"],["mencemari"]],"src":"wn"}
 {"en":"contaminate","pos":"verb","gloss":"make radioactive by adding radioactive material","ms":[["mencemarkan"]],"src":"wn"}
 {"en":"contamination","pos":"noun","gloss":"the state of being contaminated","ms":[["kontaminasi"],["pencemaran"],["noda"]],"src":"wn"}
@@ -3870,6 +3911,7 @@
 {"en":"contemplate","pos":"verb","gloss":"reflect deeply on a subject","ms":[["memikir-mikirkan"]],"src":"wn"}
 {"en":"contemplation","pos":"noun","gloss":"a long and thoughtful observation","ms":[["renungan"]],"src":"wn"}
 {"en":"contemplation","pos":"noun","gloss":"a calm, lengthy, intent consideration","ms":[["semadi"],["pantulan"]],"src":"wn"}
+{"en":"contemplative","pos":"adj","ms":[["termenung"],["bertafakur"]],"src":"manual"}
 {"en":"contemporaneous","pos":"adj","gloss":"occurring in the same period of time","ms":[["kontemporari"],["sezaman"],["semasa"]],"src":"wn"}
 {"en":"contemporaneous","pos":"adj","gloss":"of the same period","ms":[["sezaman"]],"src":"wn"}
 {"en":"contemporaries","pos":"noun","gloss":"all the people living at the same time or of approximately the same age","ms":[["angkatan"],["generasi"]],"src":"wn"}
@@ -3894,6 +3936,7 @@
 {"en":"contention","pos":"noun","gloss":"a contentious speech act","ms":[["kontroversi"]],"src":"wn"}
 {"en":"contention","pos":"noun","gloss":"the act of competing as for profit or a prize","ms":[["sayembara"],["kompetisi"],["persaingan"],["pertandingan"]],"src":"wn"}
 {"en":"contentious","pos":"adj","gloss":"involving or likely to cause controversy","ms":[["kontroversi"]],"src":"wn"}
+{"en":"contentment","pos":"noun","ms":[["kepuasan hati"]],"src":"manual"}
 {"en":"contents","pos":"noun","gloss":"a list of divisions (chapters or articles) and the pages on which they start","ms":[["singkat"]],"src":"wn"}
 {"en":"conterminous","pos":"adj","gloss":"connecting without a break","ms":[["bersempadan"],["berhampiran"],["berdekatan"],["dekat"],["rapat"]],"src":"wn"}
 {"en":"conterminous","pos":"adj","gloss":"having a common boundary or edge","ms":[["bersempadan"],["berhampiran"],["berdekatan"]],"src":"wn"}
@@ -3943,6 +3986,7 @@
 {"en":"continuously","pos":"adv","gloss":"with unflagging resolve","ms":[["bertalu-talu"]],"src":"wn"}
 {"en":"continuum","pos":"noun","gloss":"continuous extent","ms":[["kontinum"]],"src":"enwikt"}
 {"en":"contort","pos":"verb","gloss":"twist and press out of shape","ms":[["cacat"],["terganggu"]],"src":"wn"}
+{"en":"contorted","pos":"adj","ms":[["terpiuh"],["erot"]],"src":"manual"}
 {"en":"contour","pos":"noun","gloss":"outline, boundary or border","ms":[["kontur"]],"src":"enwikt"}
 {"en":"contour","pos":"noun","gloss":"line on a map or chart","ms":[["garisan kontur"]],"src":"enwikt"}
 {"en":"contour line","pos":"noun","gloss":"a line drawn on a map connecting points of equal height","ms":[["kontur"]],"src":"wn"}
@@ -3989,6 +4033,7 @@
 {"en":"contrast","pos":"noun","gloss":"the act of distinguishing by comparing differences","ms":[["pertentangan"]],"src":"wn"}
 {"en":"contrast","pos":"noun","gloss":"a conceptual separation or distinction","ms":[["garis pemisah"]],"src":"wn"}
 {"en":"contrast","pos":"verb","gloss":"to show differences when compared","ms":[["berbeza"]],"src":"wn"}
+{"en":"contravene","pos":"verb","ms":[["melanggar"],["bertentangan dengan"]],"src":"manual"}
 {"en":"contravention","pos":"noun","gloss":"coming into conflict with","ms":[["sengketa"]],"src":"wn"}
 {"en":"contribute","pos":"verb","gloss":"bestow a quality on","ms":[["tambah"],["memberikan"],["menambah"]],"src":"wn"}
 {"en":"contribute","pos":"verb","gloss":"contribute to some cause","ms":[["derma"]],"src":"wn"}
@@ -4084,6 +4129,7 @@
 {"en":"convince","pos":"verb","gloss":"make (someone) agree, understand, or realize the truth or validity of something","ms":[["yakin"],["meyakinkan"]],"src":"wn"}
 {"en":"convincing","pos":"adj","gloss":"causing one to believe the truth of something","ms":[["meyakinkan"]],"src":"wn"}
 {"en":"convocation","pos":"noun","gloss":"academic assembly","ms":[["konvokesyen"]],"src":"enwikt"}
+{"en":"convoke","pos":"verb","ms":[["memanggil bersidang"]],"src":"manual"}
 {"en":"convolute","pos":"adj","gloss":"rolled longitudinally upon itself","ms":[["berbelit"],["berlingkar"]],"src":"wn"}
 {"en":"convolute","pos":"verb","gloss":"practice sophistry","ms":[["memesongkan"]],"src":"wn"}
 {"en":"convoluted","pos":"adj","gloss":"rolled longitudinally upon itself","ms":[["berbelit"],["berlingkar"]],"src":"wn"}
@@ -4135,6 +4181,7 @@
 {"en":"coolie","pos":"noun","gloss":"unskilled Asian worker","ms":[["kuli"]],"src":"enwikt"}
 {"en":"cooling","pos":"noun","gloss":"the process of becoming cooler","ms":[["pendinginan"],["penyejukan"]],"src":"wn"}
 {"en":"cooling","pos":"noun","gloss":"a mechanism for keeping something cool","ms":[["pendinginan"],["penyejukan"]],"src":"wn"}
+{"en":"cooling system","pos":"noun","ms":[["sistem penyejukan"]],"src":"manual"}
 {"en":"coolness","pos":"noun","gloss":"a lack of affection or enthusiasm","ms":[["tenang"],["kedinginan"]],"src":"wn"}
 {"en":"cooly","pos":"noun","gloss":"(ethnic slur) an offensive name for an unskilled Asian laborer","ms":[["kuli"]],"src":"wn"}
 {"en":"coon bear","pos":"noun","gloss":"large black-and-white herbivorous mammal of bamboo forests of China and Tibet","ms":[["panda"]],"src":"wn"}
@@ -4314,6 +4361,7 @@
 {"en":"corrode","pos":"verb","gloss":"cause to deteriorate due to the action of water, air, or an acid","ms":[["dimakan karat"],["menghakis"]],"src":"wn"}
 {"en":"Corrodentia","pos":"noun","gloss":"an order of insects: includes booklice and bark-lice","ms":[["Psokoptera"]],"src":"wn"}
 {"en":"corrosion","pos":"noun","gloss":"a state of deterioration in metals caused by oxidation or chemical action","ms":[["karat"]],"src":"wn"}
+{"en":"corrugated","pos":"adj","ms":[["beralun"],["bergelombang"]],"src":"manual"}
 {"en":"corrupt","pos":"verb","gloss":"corrupt morally or by intemperance or sensuality","ms":[["membejatkan"],["menyalahgunakan"]],"src":"wn"}
 {"en":"corrupt","pos":"verb","gloss":"make illegal payments to in exchange for favors or influence","ms":[["menyogok"],["menyuap"],["membeli"]],"src":"wn"}
 {"en":"corrupt","pos":"verb","gloss":"place under suspicion or cast doubt upon","ms":[["menodai"]],"src":"wn"}
@@ -4444,6 +4492,7 @@
 {"en":"counterpoint","pos":"verb","gloss":"to show differences when compared","ms":[["berbeza"]],"src":"wn"}
 {"en":"counterpoison","pos":"noun","gloss":"a remedy that stops or controls the effects of a poison","ms":[["antidot"]],"src":"wn"}
 {"en":"countersign","pos":"noun","gloss":"a secret word or phrase known only to a restricted group","ms":[["semboyan"]],"src":"wn"}
+{"en":"counterweight","pos":"noun","ms":[["pengimbang"]],"src":"manual"}
 {"en":"counting","pos":"noun","gloss":"the act of counting","ms":[["kira"],["menghitung"],["mengira"],["pembilangan"],["pencacahan"]],"src":"wn"}
 {"en":"countless","pos":"adj","gloss":"too numerous to be counted","ms":[["banyak"]],"src":"wn"}
 {"en":"countrified","pos":"adj","gloss":"characteristic of rural life","ms":[["kampung"],["desa"]],"src":"wn"}
@@ -4494,6 +4543,7 @@
 {"en":"court martial","pos":"noun","gloss":"court; council of war","ms":[["mahkamah tentera"]],"src":"enwikt"}
 {"en":"courteous","pos":"adj","gloss":"exhibiting courtesy and politeness","ms":[["hormat"],["santun"],["beradab"],["sopan"]],"src":"wn"}
 {"en":"courteous","pos":"adj","gloss":"characterized by courtesy and gracious good manners","ms":[["hormat"],["santun"],["beradab"],["sopan"]],"src":"wn"}
+{"en":"courtesan","pos":"noun","ms":[["pelacur"]],"src":"manual"}
 {"en":"courtesy","pos":"noun","gloss":"a courteous or respectful or considerate act","ms":[["budi bahasa"]],"src":"wn"}
 {"en":"courtesy","pos":"noun","gloss":"a courteous or respectful or considerate remark","ms":[["kesantunan"]],"src":"wn"}
 {"en":"courtesy","pos":"noun","gloss":"a courteous manner","ms":[["budi bahasa"],["tatasusila"]],"src":"wn"}
@@ -4511,6 +4561,7 @@
 {"en":"cover","pos":"noun","gloss":"a covering that serves to conceal or shelter something","ms":[["tutupan"],["penutup"],["lindungan"],["sarung"]],"src":"wn"}
 {"en":"cover","pos":"noun","gloss":"bedding that keeps a person warm in bed","ms":[["gebar"],["selimut"]],"src":"wn"}
 {"en":"cover","pos":"noun","gloss":"the act of concealing the existence of something by obstructing the view of it","ms":[["tudung"]],"src":"wn"}
+{"en":"cover up","pos":"verb","ms":[["menutup"],["menutupi"]],"src":"manual"}
 {"en":"coverage","pos":"noun","gloss":"the area covered by a mobile phone (cellphone) or other radio network","ms":[["liputan"]],"src":"enwikt"}
 {"en":"covering","pos":"noun","gloss":"a natural object that covers or envelops","ms":[["litupan"],["pembalut"],["pembungkus"],["tudung"],["penutup"],["kulit"]],"src":"wn"}
 {"en":"covering","pos":"noun","gloss":"an artifact that covers something else (usually to protect or shelter or conceal it)","ms":[["tutup"]],"src":"wn"}
@@ -4559,6 +4610,7 @@
 {"en":"crab","pos":"verb","gloss":"complain","ms":[["menggerutu"],["merungut"],["mengeluh"],["bersungut"]],"src":"wn"}
 {"en":"crab mentality","pos":"noun","gloss":"if I can't have it neither can you","ms":[["mentaliti ketam"]],"src":"enwikt"}
 {"en":"crab-eating macaque","pos":"noun","gloss":"monkey of southeast Asia, Borneo and the Philippines","ms":[["kera"]],"src":"wn"}
+{"en":"crabby","pos":"adj","ms":[["perengus"]],"src":"manual"}
 {"en":"crabmeat","pos":"noun","gloss":"the edible flesh of any of various crabs","ms":[["kepiting"],["ketam"]],"src":"wn"}
 {"en":"crabwise","pos":"adj","gloss":"(of movement) at an angle","ms":[["serong"]],"src":"wn"}
 {"en":"crack","pos":"noun","gloss":"thin space opened in a previously solid material","ms":[["retakan"]],"src":"enwikt"}
@@ -4620,6 +4672,7 @@
 {"en":"crape","pos":"verb","gloss":"curl tightly","ms":[["keriting"]],"src":"wn"}
 {"en":"crape myrtle","pos":"noun","gloss":"tree","ms":[["bungur"]],"src":"enwikt"}
 {"en":"crapper","pos":"noun","gloss":"a plumbing fixture for defecation and urination","ms":[["pot"],["bilik air"],["jamban"],["tandas"]],"src":"wn"}
+{"en":"crappy","pos":"adj","ms":[["teruk"]],"src":"manual"}
 {"en":"crapulence","pos":"noun","gloss":"the act of drinking alcoholic beverages to excess","ms":[["aperitif"],["minum"],["kemabukan"]],"src":"wn"}
 {"en":"crash","pos":"noun","gloss":"a loud resonant repeating noise","ms":[["gemerencang"],["gerencang"],["kelentang"],["lentang-lentung"],["dentangan"]],"src":"wn"}
 {"en":"crash","pos":"noun","gloss":"a serious accident (usually involving one or more vehicles)","ms":[["nahas"]],"src":"wn"}
@@ -4701,11 +4754,13 @@
 {"en":"creep","pos":"verb","gloss":"grow or spread, often in such a way as to cover (a surface)","ms":[["merayap"],["menjulur"],["melata"],["merembet"]],"src":"wn"}
 {"en":"creep","pos":"verb","gloss":"show submission or fear","ms":[["julur"],["merangkak-rangkak"]],"src":"wn"}
 {"en":"creep","pos":"noun","gloss":"a slow mode of locomotion on hands and knees or dragging the body","ms":[["mencurigakan"]],"src":"wn"}
+{"en":"creeper","pos":"noun","ms":[["tumbuhan menjalar"]],"src":"manual"}
 {"en":"creeping","pos":"noun","gloss":"a slow mode of locomotion on hands and knees or dragging the body","ms":[["mencurigakan"]],"src":"wn"}
 {"en":"creepy","pos":"adj","gloss":"causing a sensation as of things crawling on your skin","ms":[["menyeramkan"]],"src":"wn"}
 {"en":"creepy-crawly","pos":"adj","gloss":"causing a sensation as of things crawling on your skin","ms":[["menyeramkan"]],"src":"wn"}
 {"en":"creepy-crawly","pos":"noun","gloss":"an animal that creeps or crawls (such as worms or spiders or insects)","ms":[["merangkak-rangkak"]],"src":"wn"}
 {"en":"creese","pos":"noun","gloss":"a Malayan dagger with a wavy blade","ms":[["keris"]],"src":"wn"}
+{"en":"cremation","pos":"noun","ms":[["pembakaran mayat"]],"src":"manual"}
 {"en":"crematorium","pos":"noun","gloss":"a mortuary where corpses are cremated","ms":[["krematorium"]],"src":"wn"}
 {"en":"crematory","pos":"noun","gloss":"a mortuary where corpses are cremated","ms":[["krematorium"]],"src":"wn"}
 {"en":"Cremona","pos":"noun","gloss":"a city in Lombardy on the Po River","ms":[["Cremona"]],"src":"wn"}
@@ -4721,6 +4776,7 @@
 {"en":"Cretaceous period","pos":"noun","gloss":"from 135 million to 63 million years ago","ms":[["Usia Kapur"],["Zaman Batu Kapur"]],"src":"wn"}
 {"en":"Crete","pos":"noun","gloss":"the largest Greek island in the Mediterranean","ms":[["Crete"],["Kriti"]],"src":"wn"}
 {"en":"cretin","pos":"noun","gloss":"a person of subnormal intelligence","ms":[["bebal"],["dungu"],["tolol"],["bodoh"]],"src":"wn"}
+{"en":"crevasse","pos":"noun","ms":[["rekahan"]],"src":"manual"}
 {"en":"crevice","pos":"noun","gloss":"a long narrow depression in a surface","ms":[["celah"],["retakan"]],"src":"wn"}
 {"en":"crevice","pos":"noun","gloss":"a long narrow opening","ms":[["belahan"],["retak"],["retakan"],["celah"]],"src":"wn"}
 {"en":"crew","pos":"noun","gloss":"an informal body of friends","ms":[["orang banyak"],["kelompok"]],"src":"wn"}
@@ -4784,6 +4840,7 @@
 {"en":"critical","pos":"adj","gloss":"marked by a tendency to find and call attention to errors and flaws","ms":[["kritikal"],["kritis"]],"src":"wn"}
 {"en":"critical","pos":"adj","gloss":"characterized by careful evaluation and judgment","ms":[["kritis"]],"src":"wn"}
 {"en":"critical","pos":"adj","gloss":"urgently needed","ms":[["gawat"],["genting"],["kritikal"],["penting"]],"src":"wn"}
+{"en":"critical review","pos":"noun","ms":[["ulasan kritis"]],"src":"manual"}
 {"en":"critical thinking","pos":"noun","gloss":"application of logical principles","ms":[["pemikiran kritis"]],"src":"enwikt"}
 {"en":"criticise","pos":"verb","gloss":"find fault with","ms":[["kritik"],["mencela"]],"src":"wn"}
 {"en":"criticise","pos":"verb","gloss":"act as a critic","ms":[["kritik"]],"src":"wn"}
@@ -4853,6 +4910,7 @@
 {"en":"crossing","pos":"noun","gloss":"traveling across","ms":[["menyeberang"],["penyeberangan"],["lintasan"]],"src":"wn"}
 {"en":"crossing","pos":"noun","gloss":"a junction where one street or road crosses another","ms":[["persilangan"],["persimpangan"]],"src":"wn"}
 {"en":"crossing guard","pos":"noun","gloss":"a person who directs vehicular traffic","ms":[["pengawal lalu lintas sekolah"]],"src":"enwikt"}
+{"en":"crossover","pos":"noun","ms":[["lintasan"]],"src":"manual"}
 {"en":"crossroad","pos":"noun","gloss":"a junction where one street or road crosses another","ms":[["persilangan"],["persimpangan"]],"src":"wn"}
 {"en":"crossroads","pos":"noun","gloss":"intersection","ms":[["simpang empat"],["persilangan"]],"src":"enwikt"}
 {"en":"crossroads","pos":"noun","gloss":"decisive turning point","ms":[["persimpangan"]],"src":"enwikt"}
@@ -4914,6 +4972,7 @@
 {"en":"cruelty","pos":"noun","gloss":"feelings of extreme heartlessness","ms":[["kebengisan"],["kezaliman"]],"src":"wn"}
 {"en":"cruelty","pos":"noun","gloss":"the quality of being cruel and causing tension or annoyance","ms":[["kebengisan"],["kezaliman"]],"src":"wn"}
 {"en":"cruise ship","pos":"noun","gloss":"passenger ship","ms":[["kapal pesiar"]],"src":"enwikt"}
+{"en":"cruiser","pos":"noun","gloss":"warship","ms":[["kapal penjelajah"]],"src":"manual"}
 {"en":"crumb","pos":"noun","gloss":"a person who is deemed to be despicable or contemptible","ms":[["anjing"],["gelandangan"],["cacat"]],"src":"wn"}
 {"en":"crumb","pos":"noun","gloss":"small piece of e.g. bread or cake","ms":[["serdak"],["serbuk"]],"src":"wn"}
 {"en":"crumble","pos":"verb","gloss":"fall apart","ms":[["hancur lebur"],["meremah-remah"],["berkecai"]],"src":"wn"}
@@ -5110,6 +5169,7 @@
 {"en":"Curculionidae","pos":"noun","gloss":"true weevils: snout beetles","ms":[["Curculionidae"]],"src":"wn"}
 {"en":"curd","pos":"noun","gloss":"a coagulated liquid resembling milk curd","ms":[["dadih"],["tahu"]],"src":"wn"}
 {"en":"curd","pos":"noun","gloss":"coagulated milk","ms":[["dadih"]],"src":"wn"}
+{"en":"curdle","pos":"verb","ms":[["mengental"],["membeku"]],"src":"manual"}
 {"en":"curdling","pos":"noun","gloss":"the process of forming semisolid lumps in a liquid","ms":[["penggumpalan"],["pembekuan"]],"src":"wn"}
 {"en":"cure","pos":"verb","gloss":"provide a cure for, make healthy again","ms":[["mengubati"]],"src":"wn"}
 {"en":"cure","pos":"noun","gloss":"a medicine or therapy that cures disease or relieve pain","ms":[["remedi"],["ubat"],["penawar"]],"src":"wn"}
@@ -5160,6 +5220,7 @@
 {"en":"cursor","pos":"noun","gloss":"(computer science) indicator consisting of a movable spot of light (an icon) on a visual display","ms":[["kursor"]],"src":"wn"}
 {"en":"cursorily","pos":"adv","gloss":"without taking pains","ms":[["segera"]],"src":"wn"}
 {"en":"cursory","pos":"adj","gloss":"hasty and without attention to detail","ms":[["sambil lewa"]],"src":"wn"}
+{"en":"curtail","pos":"verb","ms":[["memendekkan"],["mengurangkan"],["menyekat"]],"src":"manual"}
 {"en":"curtain","pos":"noun","gloss":"piece of cloth covering a window","ms":[["langsir"],["tirai"],["tabir"]],"src":"enwikt"}
 {"en":"curtilage","pos":"noun","gloss":"the enclosed land around a house or other building","ms":[["laman"]],"src":"wn"}
 {"en":"curtly","pos":"adv","gloss":"in a curt, abrupt and discourteous manner","ms":[["kasar"],["ringkas"]],"src":"wn"}
@@ -5226,6 +5287,7 @@
 {"en":"cut up","pos":"verb","gloss":"destroy or injure severely","ms":[["remuk"]],"src":"wn"}
 {"en":"cut-rate sale","pos":"noun","gloss":"an occasion (usually brief) for buying at specially reduced prices","ms":[["penjualan"]],"src":"wn"}
 {"en":"cut-up","pos":"noun","gloss":"someone who plays practical jokes on others","ms":[["penipu"]],"src":"wn"}
+{"en":"cutaneous","pos":"adj","ms":[["kulit"]],"src":"manual"}
 {"en":"cutaneous senses","pos":"noun","gloss":"the faculty by which external objects or forces are perceived through contact with the body (especially the …","ms":[["rasa"]],"src":"wn"}
 {"en":"cutback","pos":"noun","gloss":"a reduction in quantity or rate","ms":[["penyusutan"]],"src":"wn"}
 {"en":"cute","pos":"adj","gloss":"having features mainly attributed to infants and small or cuddly animals","ms":[["comel"]],"src":"enwikt"}
@@ -5233,6 +5295,7 @@
 {"en":"cuticle","pos":"noun","gloss":"protective covering outside epidermis","ms":[["kutikel"]],"src":"enwikt"}
 {"en":"cutify","pos":"verb","gloss":"To form skin","ms":[["mengulit"]],"src":"enwikt"}
 {"en":"cutis","pos":"noun","gloss":"a natural protective body covering and site of the sense of touch","ms":[["kulit"]],"src":"wn"}
+{"en":"cutlass","pos":"noun","ms":[["pedang pendek"]],"src":"manual"}
 {"en":"cutlery","pos":"noun","gloss":"a cutting implement","ms":[["pemotong"]],"src":"wn"}
 {"en":"cutpurse","pos":"noun","gloss":"a thief who steals from the pockets or purses of others in public places","ms":[["penyeluk saku"]],"src":"wn"}
 {"en":"cutting","pos":"noun","gloss":"the act of cutting something into parts","ms":[["potongan"],["potong"],["pemotongan"]],"src":"wn"}
@@ -5265,6 +5328,7 @@
 {"en":"cycle rickshaw","pos":"noun","gloss":"a tricycle (usually propelled by pedalling)","ms":[["becak"],["lanca"],["beca"]],"src":"wn"}
 {"en":"cycles/second","pos":"noun","gloss":"the unit of frequency","ms":[["hertz"]],"src":"wn"}
 {"en":"cyclic","pos":"adj","gloss":"able to be inscribed in a circle","ms":[["siklik"]],"src":"enwikt"}
+{"en":"cyclical","pos":"adj","ms":[["berkitar"]],"src":"manual"}
 {"en":"cycling","pos":"noun","gloss":"the sport of riding and racing bicycles","ms":[["berbasikal"]],"src":"enwikt"}
 {"en":"cyclist","pos":"noun","gloss":"person who rides a cycle","ms":[["penunggang basikal"]],"src":"enwikt"}
 {"en":"cyclone","pos":"noun","gloss":"rotating system of winds","ms":[["siklon"]],"src":"enwikt"}
@@ -5304,6 +5368,7 @@
 {"en":"cytolysis","pos":"noun","gloss":"pathological breakdown of cells by the destruction of their outer membrane","ms":[["sitolisis"]],"src":"wn"}
 {"en":"cytoplasm","pos":"noun","gloss":"the protoplasm of a cell excluding the nucleus","ms":[["sitoplasma"]],"src":"wn"}
 {"en":"czar","pos":"noun","gloss":"a male monarch or emperor (especially of Russia prior to 1917)","ms":[["czar"]],"src":"wn"}
+{"en":"czarina","pos":"noun","ms":[["tsarina"]],"src":"manual"}
 {"en":"Czech","pos":"adj","gloss":"of, from, or pertaining to the country, people, culture or language","ms":[["Czech"]],"src":"enwikt"}
 {"en":"Czech","pos":"noun","gloss":"person","ms":[["orang Czech"]],"src":"enwikt"}
 {"en":"Czech","pos":"name","gloss":"language","ms":[["bahasa Czech"]],"src":"enwikt"}

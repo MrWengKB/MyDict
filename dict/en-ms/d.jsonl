@@ -5,6 +5,7 @@
 {"en":"da Vinci","pos":"noun","gloss":"Italian painter and sculptor and engineer and scientist and architect","ms":[["Leonardo"]],"src":"wn"}
 {"en":"dab","pos":"noun","gloss":"a light touch or stroke","ms":[["colek"],["tepukan"],["ketuk"]],"src":"wn"}
 {"en":"dab","pos":"verb","gloss":"hit lightly","ms":[["menepak"],["ketuk"],["tepuk"]],"src":"wn"}
+{"en":"dabble","pos":"verb","ms":[["bermain-main"]],"src":"manual"}
 {"en":"Dacca","pos":"noun","gloss":"the capital and largest city of Bangladesh","ms":[["Dhaka"],["Dacca"]],"src":"wn"}
 {"en":"Dachau","pos":"noun","gloss":"a concentration camp for Jews created by the Nazis near Munich in southern Germany","ms":[["Dachau"]],"src":"wn"}
 {"en":"Dacia","pos":"name","gloss":"ancient kingdom and Roman province","ms":[["Dacia"]],"src":"enwikt"}
@@ -224,6 +225,7 @@
 {"en":"daughter","pos":"noun","gloss":"female offspring","ms":[["anak perempuan"],["anak"]],"src":"enwikt"}
 {"en":"daughter language","pos":"noun","gloss":"language which genetically descends from earlier, parent language","ms":[["bahasa turunan"],["bahasa warisan"]],"src":"enwikt"}
 {"en":"daughter-in-law","pos":"noun","gloss":"wife of one's child","ms":[["menantu perempuan"],["menantu"]],"src":"enwikt"}
+{"en":"daunt","pos":"verb","ms":[["menakutkan"],["melemahkan semangat"]],"src":"manual"}
 {"en":"dauntless","pos":"adj","gloss":"invulnerable to fear or intimidation","ms":[["berani"],["gagah"]],"src":"wn"}
 {"en":"Davao City","pos":"name","gloss":"city in the Philippines","ms":[["Davao"]],"src":"enwikt"}
 {"en":"Davao Region","pos":"name","gloss":"region of the Philippines","ms":[["Wilayah Davao"]],"src":"enwikt"}
@@ -250,9 +252,11 @@
 {"en":"day after tomorrow","pos":"noun","gloss":"day after tomorrow","ms":[["lusa"]],"src":"enwikt"}
 {"en":"day before yesterday","pos":"noun","ms":[["kelmarin"]],"src":"enwikt"}
 {"en":"day book","pos":"noun","gloss":"the daily written record of events (as arrests) in a police station","ms":[["buku catatan"]],"src":"wn"}
+{"en":"day by day","pos":"adv","ms":[["hari demi hari"]],"src":"manual"}
 {"en":"Day of Atonement","pos":"noun","gloss":"(Judaism) a solemn and major fast day on the Jewish calendar","ms":[["Yom Kippur"]],"src":"wn"}
 {"en":"day of reckoning","pos":"noun","gloss":"an unpleasant or disastrous destiny","ms":[["kiamat"],["malapetaka"],["kebinasaan"]],"src":"wn"}
 {"en":"day of remembrance","pos":"noun","gloss":"the date on which an event occurred in some previous year (or the celebration of it)","ms":[["ulang tahun"],["hari jadi"]],"src":"wn"}
+{"en":"day of rest","pos":"noun","ms":[["hari rehat"]],"src":"manual"}
 {"en":"day of the month","pos":"noun","gloss":"the specified day of the month","ms":[["hari bulan"],["tanggal"],["tarikh"]],"src":"wn"}
 {"en":"day off","pos":"noun","gloss":"a day when you are not required to work","ms":[["hari libur"]],"src":"wn"}
 {"en":"day-after-day","pos":"adj","gloss":"of or belonging to or occurring every day","ms":[["seharian"],["harian"]],"src":"wn"}
@@ -318,6 +322,7 @@
 {"en":"deadpan","pos":"adj","gloss":"deliberately impassive in manner","ms":[["selamba"]],"src":"wn"}
 {"en":"deadpan","pos":"adv","gloss":"without betraying any feeling","ms":[["selamba"]],"src":"wn"}
 {"en":"deaf","pos":"adj","gloss":"unable to hear","ms":[["pekak"],["tuli"],["congek"],["tunakerna"]],"src":"enwikt"}
+{"en":"deaf-and-dumb","pos":"adj","ms":[["pekak bisu"]],"src":"manual"}
 {"en":"deaf-and-dumb person","pos":"noun","gloss":"a deaf person who is unable to speak","ms":[["membisu"],["membungkam"]],"src":"wn"}
 {"en":"deaf-mute","pos":"noun","gloss":"a deaf person who is unable to speak","ms":[["membisu"],["membungkam"]],"src":"wn"}
 {"en":"deafen","pos":"verb","gloss":"be unbearably loud","ms":[["memekakkan"],["menulikan"]],"src":"wn"}
@@ -368,9 +373,11 @@
 {"en":"debate","pos":"verb","gloss":"have an argument about something","ms":[["debat"],["membahaskan"]],"src":"wn"}
 {"en":"debauch","pos":"noun","gloss":"a wild gathering involving excessive drinking and promiscuity","ms":[["orgi"]],"src":"wn"}
 {"en":"debauch","pos":"verb","gloss":"corrupt morally or by intemperance or sensuality","ms":[["membejatkan"],["menyalahgunakan"]],"src":"wn"}
+{"en":"debauched","pos":"adj","ms":[["tidak bermoral"]],"src":"manual"}
 {"en":"debauchery","pos":"noun","gloss":"a wild gathering involving excessive drinking and promiscuity","ms":[["orgi"]],"src":"wn"}
 {"en":"debenture","pos":"noun","gloss":"a certificate or voucher acknowledging a debt","ms":[["debentur"]],"src":"wn"}
 {"en":"debile","pos":"adj","gloss":"lacking bodily or muscular strength or vitality","ms":[["lemah"]],"src":"wn"}
+{"en":"debilitate","pos":"verb","ms":[["melemahkan"]],"src":"manual"}
 {"en":"debilitation","pos":"noun","gloss":"serious weakening and loss of energy","ms":[["keletihan"],["kelesuan"]],"src":"wn"}
 {"en":"debilitative","pos":"adj","gloss":"causing debilitation","ms":[["melemahkan"]],"src":"wn"}
 {"en":"debility","pos":"noun","gloss":"the state of being weak in health or body (especially from old age)","ms":[["kerapuhan"],["kerengsaan"],["keuzuran"],["lemah"],["kemalasan"]],"src":"wn"}
@@ -430,6 +437,7 @@
 {"en":"deceive","pos":"verb","gloss":"be false to","ms":[["mendustai"],["mengabui"],["mengecoh"],["mengakali"],["mengabui mata"],["mencurangi"]],"src":"wn"}
 {"en":"deceive","pos":"verb","gloss":"cause someone to believe an untruth","ms":[["berolah"],["mengecoh"],["bohong"],["mengakali"],["mencurangi"]],"src":"wn"}
 {"en":"deceiver","pos":"noun","gloss":"someone who leads you to believe something that is not true","ms":[["pembohong"],["pengecoh"],["penipu"]],"src":"wn"}
+{"en":"decelerate","pos":"verb","ms":[["menurunkan kelajuan"],["memperlahankan"]],"src":"manual"}
 {"en":"deceleration","pos":"noun","gloss":"amount by which a speed or velocity decreases","ms":[["nyahpecutan"]],"src":"enwikt"}
 {"en":"December","pos":"name","gloss":"twelfth month of the Gregorian calendar","ms":[["Disember"]],"src":"enwikt"}
 {"en":"December","pos":"noun","gloss":"the last (12th) month of the year","ms":[["Dis"],["Dis."],["Disember"]],"src":"wn"}
@@ -441,8 +449,11 @@
 {"en":"decent","pos":"adj","gloss":"according with custom or propriety","ms":[["patut"],["sopan"]],"src":"wn"}
 {"en":"decent","pos":"adj","gloss":"sufficient for the purpose","ms":[["memuaskan"]],"src":"wn"}
 {"en":"decentalisation","pos":"noun","gloss":"the social process in which population and industry moves from urban centers to outlying districts","ms":[["desentralisasi"]],"src":"wn"}
+{"en":"decently","pos":"adv","ms":[["dengan sopan"]],"src":"manual"}
 {"en":"decentralisation","pos":"noun","gloss":"the spread of power away from the center to local branches or governments","ms":[["pengagihan"]],"src":"wn"}
+{"en":"decentralise","pos":"verb","ms":[["menyahpusatkan"]],"src":"manual"}
 {"en":"decentralization","pos":"noun","gloss":"process of decentralizing","ms":[["pemencaran"],["pengagihan"],["penyahpusatan"]],"src":"enwikt"}
+{"en":"decentralize","pos":"verb","ms":[["menyahpusatkan"]],"src":"manual"}
 {"en":"deception","pos":"noun","gloss":"instance of actions fabricated to mislead","ms":[["penipuan"]],"src":"enwikt"}
 {"en":"deceptive","pos":"adj","gloss":"causing one to believe what is not true or fail to believe what is true","ms":[["mengabui mata"],["mengelirukan"]],"src":"wn"}
 {"en":"deceptive","pos":"adj","gloss":"designed to deceive or mislead either deliberately or inadvertently","ms":[["menipu"],["mengelabui mata"],["mengelirukan"]],"src":"wn"}
@@ -554,6 +565,7 @@
 {"en":"dedicated","pos":"adj","gloss":"devoted to a cause or ideal or purpose","ms":[["berdedikasi"]],"src":"wn"}
 {"en":"dedicated","pos":"adj","gloss":"solemnly dedicated to or set apart for a high purpose","ms":[["mengabdikan"]],"src":"wn"}
 {"en":"dedication","pos":"noun","gloss":"note prefixed to a work of art","ms":[["dedikasi"]],"src":"enwikt"}
+{"en":"deduce","pos":"verb","ms":[["menyimpulkan"],["membuat kesimpulan"]],"src":"manual"}
 {"en":"deduct","pos":"verb","gloss":"make a subtraction","ms":[["tolak"]],"src":"wn"}
 {"en":"deduction","pos":"noun","gloss":"process of reasoning","ms":[["deduksi"]],"src":"enwikt"}
 {"en":"deductive","pos":"adj","gloss":"relating to logical deduction","ms":[["deduktif"]],"src":"wn"}
@@ -589,6 +601,7 @@
 {"en":"deer","pos":"noun","gloss":"animal of the family Cervidae","ms":[["rusa"],["menjangan"],["payau"],["cewe angin"]],"src":"enwikt"}
 {"en":"deerhound","pos":"noun","gloss":"breed of dog","ms":[["anjing pemburu rusa"]],"src":"enwikt"}
 {"en":"deface","pos":"verb","gloss":"mar or spoil the appearance of","ms":[["cacat"],["menodai"]],"src":"wn"}
+{"en":"defacement","pos":"noun","ms":[["pencacatan"],["perosakan"]],"src":"manual"}
 {"en":"defalcate","pos":"verb","gloss":"appropriate (as property entrusted to one's care) fraudulently to one's own use","ms":[["menyalahgunakan"],["menggelapkan"],["mencuri"]],"src":"wn"}
 {"en":"defalcation","pos":"noun","gloss":"the fraudulent appropriation of funds or property entrusted to your care but actually owned by someone else","ms":[["penggelapan"],["pencurian"]],"src":"wn"}
 {"en":"defalcator","pos":"noun","gloss":"someone who violates a trust by taking (money) for his own use","ms":[["pencuri"]],"src":"wn"}
@@ -628,6 +641,7 @@
 {"en":"defense mechanism","pos":"noun","gloss":"(psychiatry) an unconscious process that tries to reduce the anxiety associated with instinctive desires","ms":[["pertahanan"]],"src":"wn"}
 {"en":"defense reaction","pos":"noun","gloss":"(psychiatry) an unconscious process that tries to reduce the anxiety associated with instinctive desires","ms":[["pertahanan"]],"src":"wn"}
 {"en":"defense team","pos":"noun","gloss":"the defendant and his legal advisors collectively","ms":[["pertahanan"]],"src":"wn"}
+{"en":"defenseless","pos":"adj","ms":[["tidak berdaya"]],"src":"manual"}
 {"en":"defensive","pos":"adj","gloss":"intended or appropriate for defending against or deterring aggression or attack","ms":[["defensif"],["pertahanan"]],"src":"wn"}
 {"en":"defensive measure","pos":"noun","gloss":"(military) military action or resources protecting a country against potential enemies","ms":[["pertahanan"]],"src":"wn"}
 {"en":"defer","pos":"verb","gloss":"hold back to a later time","ms":[["tunda"],["mengemudiankan"],["bertangguh"],["menundakan"],["mempertangguhkan"]],"src":"wn"}
@@ -636,6 +650,7 @@
 {"en":"deferment","pos":"noun","gloss":"act of putting off to a future time","ms":[["penundaan"],["penangguhan"]],"src":"wn"}
 {"en":"deferral","pos":"noun","gloss":"act of putting off to a future time","ms":[["penundaan"],["penangguhan"]],"src":"wn"}
 {"en":"deferred payment","pos":"noun","gloss":"arrangement for deferred payment for goods and services","ms":[["kredit"]],"src":"wn"}
+{"en":"defiant","pos":"adj","ms":[["ingkar"]],"src":"manual"}
 {"en":"deficiency","pos":"noun","gloss":"inadequacy or incompleteness","ms":[["kekurangan"]],"src":"enwikt"}
 {"en":"deficient","pos":"adj","gloss":"inadequate in amount or degree","ms":[["kurang"]],"src":"wn"}
 {"en":"deficient","pos":"adj","gloss":"of a quantity not able to fulfill a need or requirement","ms":[["kepalang"],["kurang"]],"src":"wn"}
@@ -668,6 +683,8 @@
 {"en":"deformity","pos":"noun","gloss":"an appearance that has been spoiled or is misshapen","ms":[["cacat"]],"src":"wn"}
 {"en":"defragment","pos":"verb","gloss":"to run a process to make file fragments on a hard disk contiguous","ms":[["mendefragmentasi"],["menyahserpih"]],"src":"enwikt"}
 {"en":"defragmentation","pos":"noun","gloss":"action of defragmenting","ms":[["penyahserpihan"],["defragmentasi"]],"src":"enwikt"}
+{"en":"defraud","pos":"verb","ms":[["menipu"]],"src":"manual"}
+{"en":"defray","pos":"verb","ms":[["membiayai"],["menanggung"]],"src":"manual"}
 {"en":"defrayal","pos":"noun","gloss":"the act of paying money","ms":[["pembayaran"],["pelunasan"],["bayaran"]],"src":"wn"}
 {"en":"defrayment","pos":"noun","gloss":"the act of paying money","ms":[["pembayaran"],["pelunasan"],["bayaran"]],"src":"wn"}
 {"en":"defrost","pos":"verb","gloss":"to remove frost from","ms":[["nyahfros"]],"src":"enwikt"}
@@ -692,6 +709,7 @@
 {"en":"degree Celsius","pos":"noun","gloss":"unit of temperature","ms":[["darjah Celcius"]],"src":"enwikt"}
 {"en":"dehumidification","pos":"noun","ms":[["penyahlembapan"]],"src":"enwikt"}
 {"en":"dehusk","pos":"verb","gloss":"remove the husk","ms":[["kupas","of coconuts"]],"src":"enwikt"}
+{"en":"dehydrate","pos":"verb","ms":[["menyahhidrat"],["mengeringkan"]],"src":"manual"}
 {"en":"dehydration","pos":"noun","gloss":"act or process of freeing from water","ms":[["dehidrasi"]],"src":"enwikt"}
 {"en":"dehydration","pos":"noun","gloss":"condition in which water in the body drops below normal levels","ms":[["dehidrasi"]],"src":"enwikt"}
 {"en":"deification","pos":"noun","gloss":"the condition of being treated like a god","ms":[["pendewaan"]],"src":"wn"}
@@ -807,7 +825,9 @@
 {"en":"demeanour","pos":"noun","gloss":"(behavioral attributes) the way a person behaves toward other people","ms":[["adab"],["perangai"],["perlakuan"],["kelakuan"]],"src":"wn"}
 {"en":"demented","pos":"adj","gloss":"affected with madness or insanity","ms":[["gila"]],"src":"wn"}
 {"en":"dementedly","pos":"adv","gloss":"in an insane manner","ms":[["gila-gilaan"]],"src":"wn"}
+{"en":"dementia","pos":"noun","ms":[["demensia"],["nyanyuk"]],"src":"manual"}
 {"en":"dementia praecox","pos":"noun","gloss":"any of several psychotic disorders characterized by distortions of reality and disturbances of thought and …","ms":[["skizofrenia"]],"src":"wn"}
+{"en":"demerit","pos":"noun","ms":[["keburukan"],["kelemahan"]],"src":"manual"}
 {"en":"demesne","pos":"noun","gloss":"extensive landed property (especially in the country) retained by the owner for his own use","ms":[["estet"]],"src":"wn"}
 {"en":"demethylation","pos":"noun","gloss":"removal of one or more methyl groups","ms":[["penyahmetilan"]],"src":"enwikt"}
 {"en":"demise","pos":"noun","gloss":"the time when something ends","ms":[["hampir mati"]],"src":"wn"}
@@ -863,7 +883,9 @@
 {"en":"demoralize","pos":"verb","gloss":"corrupt morally or by intemperance or sensuality","ms":[["membejatkan"],["menyalahgunakan"]],"src":"wn"}
 {"en":"demoralize","pos":"verb","gloss":"lower someone's spirits","ms":[["kecewa"],["menekan"]],"src":"wn"}
 {"en":"demoralized","pos":"adj","gloss":"made less hopeful or enthusiastic","ms":[["tawar hati"]],"src":"wn"}
+{"en":"demote","pos":"verb","ms":[["menurunkan pangkat"]],"src":"manual"}
 {"en":"demur","pos":"verb","gloss":"take exception to","ms":[["selain"],["kecuali"]],"src":"wn"}
+{"en":"demure","pos":"adj","ms":[["sopan"],["pemalu"]],"src":"manual"}
 {"en":"demurrer","pos":"noun","gloss":"a defendant's answer or plea denying the truth of the charges against him","ms":[["pembelaan"]],"src":"wn"}
 {"en":"den","pos":"noun","gloss":"the habitation of wild animals","ms":[["jerumun"],["sarang"]],"src":"wn"}
 {"en":"den","pos":"noun","gloss":"a hiding place","ms":[["sarang"]],"src":"wn"}
@@ -925,7 +947,9 @@
 {"en":"denture","pos":"noun","gloss":"artificial replacement of one or more teeth","ms":[["gigi palsu"]],"src":"enwikt"}
 {"en":"denture","pos":"noun","gloss":"complete replacement of all teeth in a mouth","ms":[["gigi palsu"]],"src":"enwikt"}
 {"en":"denudate","pos":"adj","gloss":"without the natural or usual covering","ms":[["terdedah"]],"src":"wn"}
+{"en":"denude","pos":"verb","ms":[["menggondolkan"]],"src":"manual"}
 {"en":"denuded","pos":"adj","gloss":"without the natural or usual covering","ms":[["terdedah"]],"src":"wn"}
+{"en":"denunciation","pos":"noun","ms":[["kecaman"],["pengutukan"]],"src":"manual"}
 {"en":"Denver","pos":"noun","gloss":"the state capital and largest city of Colorado","ms":[["Denver"],["Mile-High City"]],"src":"wn"}
 {"en":"deny","pos":"verb","gloss":"to assert that something is not true","ms":[["nafi"]],"src":"enwikt"}
 {"en":"deodorant","pos":"noun","gloss":"odor-controlling cosmetic for the underarm","ms":[["ubat ketiak"],["deodoran"]],"src":"enwikt"}
@@ -991,9 +1015,11 @@
 {"en":"deplore","pos":"verb","gloss":"express strong disapproval of","ms":[["menyesalkan"],["menyesali"]],"src":"wn"}
 {"en":"deplore","pos":"verb","gloss":"regret strongly","ms":[["menyesal"],["menyesalkan"]],"src":"wn"}
 {"en":"Depok","pos":"name","gloss":"city in Indonesia","ms":[["Depok"]],"src":"enwikt"}
+{"en":"deport","pos":"verb","ms":[["mengusir"],["menghantar pulang"]],"src":"manual"}
 {"en":"deportation","pos":"noun","gloss":"act of deporting or exiling","ms":[["deportasi"],["pengusiran"]],"src":"enwikt"}
 {"en":"deportee","pos":"noun","gloss":"a person who is expelled from home or country by authority","ms":[["usiran"],["buangan"]],"src":"wn"}
 {"en":"deportment","pos":"noun","gloss":"(behavioral attributes) the way a person behaves toward other people","ms":[["adab"],["perangai"],["perlakuan"],["kelakuan"]],"src":"wn"}
+{"en":"depose","pos":"verb","ms":[["menggulingkan"],["menurunkan daripada takhta"]],"src":"manual"}
 {"en":"deposit","pos":"noun","gloss":"the phenomenon of sediment or gravel accumulating","ms":[["deposit"],["simpanan"]],"src":"wn"}
 {"en":"deposit","pos":"noun","gloss":"matter that has been deposited by some natural process","ms":[["sedimen"],["mendapan"],["endapan"]],"src":"wn"}
 {"en":"deposit","pos":"noun","gloss":"the natural process of laying down a deposit of something","ms":[["deposit"],["simpanan"]],"src":"wn"}
@@ -1014,6 +1040,7 @@
 {"en":"depressant","pos":"noun","gloss":"substance which decreases physiological activity","ms":[["depresen"]],"src":"enwikt"}
 {"en":"depressed","pos":"adj","gloss":"lower than previously","ms":[["bawah"]],"src":"wn"}
 {"en":"depressed","pos":"adj","gloss":"filled with melancholy and despondency","ms":[["bermuram"],["lemah semangat"]],"src":"wn"}
+{"en":"depressing","pos":"adj","ms":[["menyedihkan"],["memuramkan"]],"src":"manual"}
 {"en":"depression","pos":"noun","gloss":"psychology: state of mind","ms":[["tawar hati"],["kemurungan"]],"src":"enwikt"}
 {"en":"deprivation","pos":"noun","gloss":"a state of extreme poverty","ms":[["kemiskinan"]],"src":"wn"}
 {"en":"deprivation","pos":"noun","gloss":"the disadvantage that results from losing something","ms":[["keguguran"]],"src":"wn"}
@@ -1026,6 +1053,8 @@
 {"en":"deputation","pos":"noun","gloss":"authorizing subordinates to make certain decisions","ms":[["delegasi"]],"src":"wn"}
 {"en":"depute","pos":"verb","gloss":"transfer power to someone","ms":[["mendelegasikan"],["wakil"],["mewakilkan"]],"src":"wn"}
 {"en":"depute","pos":"verb","gloss":"give an assignment to (a person) to a post, or assign a task to (a person)","ms":[["tentu"],["menguntukkan"],["menganugerahi"],["wakil"]],"src":"wn"}
+{"en":"deputise","pos":"verb","ms":[["mewakili"],["memangku"]],"src":"manual"}
+{"en":"deputize","pos":"verb","ms":[["mewakili"],["memangku"]],"src":"manual"}
 {"en":"deputy","pos":"noun","gloss":"an assistant with power to act when his superior is absent","ms":[["pemangku"]],"src":"wn"}
 {"en":"deracinate","pos":"verb","gloss":"pull up by or as if by the roots","ms":[["tercabut"]],"src":"wn"}
 {"en":"derail","pos":"verb","gloss":"cause to run off the tracks","ms":[["menggelincirkan"],["tergelincir"]],"src":"wn"}
@@ -1034,6 +1063,8 @@
 {"en":"derelict","pos":"adj","gloss":"failing in what duty requires","ms":[["alpa"],["lalai"]],"src":"wn"}
 {"en":"derelict","pos":"adj","gloss":"in deplorable condition","ms":[["roboh"],["bobrok"],["reyot"],["usang"]],"src":"wn"}
 {"en":"deride","pos":"verb","gloss":"treat or speak of with contempt","ms":[["mencuca"]],"src":"wn"}
+{"en":"derision","pos":"noun","ms":[["ejekan"],["cemuhan"]],"src":"manual"}
+{"en":"derisive","pos":"adj","ms":[["mengejek"]],"src":"manual"}
 {"en":"derisory","pos":"adj","gloss":"incongruous","ms":[["karut"],["lucu"],["absurd"],["pelik"]],"src":"wn"}
 {"en":"derivation","pos":"noun","gloss":"the source or origin from which something derives (i.e. comes or issues)","ms":[["berasal"]],"src":"wn"}
 {"en":"derivation","pos":"noun","gloss":"(descriptive linguistics) the process whereby new words are formed from existing words or bases by affixation","ms":[["derivasi"]],"src":"wn"}
@@ -1047,6 +1078,7 @@
 {"en":"dermatomycosis","pos":"noun","gloss":"fungal infection of the skin (especially of moist parts covered by clothing)","ms":[["kurap"]],"src":"wn"}
 {"en":"dermatomyositis","pos":"noun","gloss":"myositis characterized by weakness of limb and neck muscles and much muscle pain and swelling accompanied by …","ms":[["abses"]],"src":"wn"}
 {"en":"dermatophytosis","pos":"noun","gloss":"fungal infection of the skin (especially of moist parts covered by clothing)","ms":[["kurap"]],"src":"wn"}
+{"en":"dermis","pos":"noun","ms":[["dermis"]],"src":"manual"}
 {"en":"derrick","pos":"noun","gloss":"a framework erected over an oil well to allow drill tubes to be raised and lowered","ms":[["derik"]],"src":"wn"}
 {"en":"derrick","pos":"noun","gloss":"a simple crane having lifting tackle slung from a boom","ms":[["derik"]],"src":"wn"}
 {"en":"derriere","pos":"noun","gloss":"the fleshy part of the human body that you sit on","ms":[["bokong"],["burit"],["pantat"],["buntut"],["punggung"]],"src":"wn"}
@@ -1072,6 +1104,7 @@
 {"en":"descriptor","pos":"noun","gloss":"that which describes","ms":[["pemerihal"],["petunjuk"]],"src":"enwikt"}
 {"en":"descriptor","pos":"noun","gloss":"name associated with data or documents","ms":[["pemerihal"],["penerang"]],"src":"enwikt"}
 {"en":"descry","pos":"verb","gloss":"catch sight of","ms":[["menyelidiki"]],"src":"wn"}
+{"en":"desecrate","pos":"verb","ms":[["mencemarkan"],["menodai"]],"src":"manual"}
 {"en":"desegregate","pos":"verb","gloss":"open (a place) to members of all races and ethnic groups","ms":[["berintegrasi"],["bersepadu"]],"src":"wn"}
 {"en":"desegregation","pos":"noun","gloss":"the action of incorporating a racial or religious group into a community","ms":[["persepaduan"],["penyatuan"],["integrasi"],["perpaduan"]],"src":"wn"}
 {"en":"desert","pos":"noun","gloss":"barren area","ms":[["padang pasir"],["gurun"]],"src":"enwikt"}
@@ -1079,7 +1112,9 @@
 {"en":"deserted","pos":"adj","gloss":"forsaken by owner or inhabitants","ms":[["terabai"],["tinggal"],["lengang"],["sunyi"]],"src":"wn"}
 {"en":"deserter","pos":"noun","gloss":"person who leaves a military or naval unit","ms":[["pembolos"]],"src":"enwikt"}
 {"en":"desertification","pos":"noun","gloss":"process by which a region becomes a desert","ms":[["penggurunan"],["desertifikasi"]],"src":"enwikt"}
+{"en":"desertion","pos":"noun","ms":[["pembelotan"],["peninggalan"]],"src":"manual"}
 {"en":"deserve","pos":"verb","gloss":"be worthy or deserving","ms":[["patut"]],"src":"wn"}
+{"en":"deserved","pos":"adj","ms":[["wajar"],["patut"]],"src":"manual"}
 {"en":"deservingness","pos":"noun","gloss":"the quality of being deserving (e.g., deserving assistance)","ms":[["patut"]],"src":"wn"}
 {"en":"desex","pos":"verb","gloss":"make infertile","ms":[["memandulkan"]],"src":"wn"}
 {"en":"desexualise","pos":"verb","gloss":"make infertile","ms":[["memandulkan"]],"src":"wn"}
@@ -1137,6 +1172,7 @@
 {"en":"despoil","pos":"verb","gloss":"steal goods","ms":[["merampok"],["rompakan"],["menjarah"],["meronce"]],"src":"wn"}
 {"en":"despoiler","pos":"noun","gloss":"someone who takes spoils or plunder (as in war)","ms":[["penjarah"],["penyerbu"],["penyerang"],["pengacau"],["perompak"]],"src":"wn"}
 {"en":"despot","pos":"noun","gloss":"a cruel and oppressive dictator","ms":[["despot"],["maharajalela"],["diktator"]],"src":"wn"}
+{"en":"despotic","pos":"adj","ms":[["zalim"],["kuku besi"]],"src":"manual"}
 {"en":"despotism","pos":"noun","gloss":"government by a singular authority","ms":[["despotisme"]],"src":"enwikt"}
 {"en":"dessert","pos":"noun","gloss":"sweet confection served as the last course of a meal","ms":[["pencuci mulut"]],"src":"enwikt"}
 {"en":"destination","pos":"noun","gloss":"the place designated as the end (as of a race or journey)","ms":[["destinasi"],["matlamat"],["tujuan"]],"src":"wn"}
@@ -1206,6 +1242,7 @@
 {"en":"deterrent","pos":"adj","gloss":"tending to deter","ms":[["pencegahan"]],"src":"wn"}
 {"en":"deterrent example","pos":"noun","gloss":"punishment intended as a warning to others","ms":[["teladan"],["pengajaran"]],"src":"wn"}
 {"en":"detest","pos":"verb","gloss":"dislike intensely","ms":[["dengki"],["membenci"],["benci"]],"src":"wn"}
+{"en":"detestable","pos":"adj","ms":[["menjijikkan"],["keji"]],"src":"manual"}
 {"en":"detestation","pos":"noun","gloss":"hate coupled with disgust","ms":[["kengerian"]],"src":"wn"}
 {"en":"dethaw","pos":"verb","gloss":"become or cause to become soft or liquid","ms":[["larut"],["lebur"],["cair"],["mencair"]],"src":"wn"}
 {"en":"detonate","pos":"verb","gloss":"cause to burst with a violent release of energy","ms":[["meletupkan"],["meletus"],["meledakkan"]],"src":"wn"}
@@ -1215,6 +1252,7 @@
 {"en":"detonator","pos":"noun","gloss":"a mechanical or electrical explosive device or a small amount of explosive","ms":[["peletup"],["peledak"],["penggalak"]],"src":"wn"}
 {"en":"detour","pos":"noun","gloss":"a roundabout road (especially one that is used temporarily while a main route is blocked)","ms":[["lencongan"]],"src":"wn"}
 {"en":"detoxification","pos":"noun","gloss":"detoxification","ms":[["penyahtoksikan"]],"src":"enwikt"}
+{"en":"detractor","pos":"noun","ms":[["pengkritik"]],"src":"manual"}
 {"en":"detrimental","pos":"adj","gloss":"(sometimes followed by `to') causing harm or injury","ms":[["merosakkan"],["memudaratkan"],["berbahaya"]],"src":"wn"}
 {"en":"detrition","pos":"noun","gloss":"effort expended in moving one object over another with pressure","ms":[["pergeseran"],["geseran"]],"src":"wn"}
 {"en":"detritivore","pos":"noun","gloss":"organism that feeds on detritus","ms":[["detritivor"]],"src":"enwikt"}
@@ -1377,6 +1415,7 @@
 {"en":"diarrhoea","pos":"noun","gloss":"frequent and watery bowel movements","ms":[["cirit"],["cirit-birit"],["diarea"]],"src":"wn"}
 {"en":"diary","pos":"noun","gloss":"daily log of experiences","ms":[["diari"]],"src":"enwikt"}
 {"en":"Diaspora","pos":"noun","gloss":"the dispersion of the Jews outside Israel","ms":[["diaspora"]],"src":"wn"}
+{"en":"diatribe","pos":"noun","ms":[["kecaman"]],"src":"manual"}
 {"en":"dice","pos":"verb","gloss":"to cut into small cubes","ms":[["potong dadu"]],"src":"enwikt"}
 {"en":"dice","pos":"noun","gloss":"a small cube with 1 to 6 spots on the six faces","ms":[["dadu"],["perjudian"]],"src":"wn"}
 {"en":"dichotomy","pos":"noun","gloss":"being twofold","ms":[["dikotomi"]],"src":"wn"}
@@ -1398,6 +1437,7 @@
 {"en":"dictatorial","pos":"adj","gloss":"expecting unquestioning obedience","ms":[["autoritarian"]],"src":"wn"}
 {"en":"dictatorship","pos":"noun","gloss":"a government led by a dictator","ms":[["kediktatoran"],["diktatur"]],"src":"enwikt"}
 {"en":"dictatorship of the proletariat","pos":"noun","gloss":"a socio-political power","ms":[["kediktatoran proletariat"]],"src":"enwikt"}
+{"en":"diction","pos":"noun","ms":[["gaya sebutan"],["diksi"]],"src":"manual"}
 {"en":"dictionary","pos":"noun","gloss":"reference work of words and their meanings","ms":[["kamus"],["buku katan"],["bausastera"]],"src":"enwikt"}
 {"en":"dictum","pos":"noun","gloss":"an authoritative declaration","ms":[["perisytiharan"],["pengumuman"]],"src":"wn"}
 {"en":"dictyosome","pos":"noun","gloss":"a netlike structure in the cytoplasm of animal cells (especially in those cells that produce secretions)","ms":[["Jasad Golgi"]],"src":"wn"}
@@ -1579,6 +1619,7 @@
 {"en":"directional","pos":"adj","gloss":"relating to or indicating directions in space","ms":[["berarah"]],"src":"wn"}
 {"en":"directional","pos":"adj","gloss":"relating to direction toward a (nonspatial) goal","ms":[["berarah"]],"src":"wn"}
 {"en":"directional","pos":"adj","gloss":"showing the way by conducting or leading","ms":[["arahan"],["mengarah"]],"src":"wn"}
+{"en":"directionless","pos":"adj","ms":[["tanpa arah"]],"src":"manual"}
 {"en":"directive","pos":"adj","gloss":"showing the way by conducting or leading","ms":[["arahan"],["mengarah"]],"src":"wn"}
 {"en":"directive","pos":"noun","gloss":"a pronouncement encouraging or banning some activity","ms":[["instruksi"]],"src":"wn"}
 {"en":"directly","pos":"adv","gloss":"without deviation","ms":[["tegak"],["lurus"],["lantas"],["langsung"],["terus"],["tepat"]],"src":"wn"}
@@ -1636,9 +1677,12 @@
 {"en":"disarming","pos":"noun","gloss":"act of reducing or depriving of arms","ms":[["pelucutan senjata"]],"src":"wn"}
 {"en":"disarrange","pos":"verb","gloss":"destroy the arrangement or order of","ms":[["menyelerakkan"]],"src":"wn"}
 {"en":"disarray","pos":"noun","gloss":"a mental state characterized by a lack of clear and orderly thought and behavior","ms":[["kekeliruan"]],"src":"wn"}
+{"en":"disassemble","pos":"verb","ms":[["menceraikan"],["membuka"]],"src":"manual"}
 {"en":"disassociate","pos":"verb","gloss":"part","ms":[["menalak"],["merenggangkan"],["pisah"]],"src":"wn"}
 {"en":"disaster","pos":"noun","gloss":"unexpected catastrophe causing physical damage, etc.","ms":[["bencana"]],"src":"enwikt"}
 {"en":"disastrous","pos":"adj","gloss":"(of events) having extremely unfortunate or dire consequences","ms":[["malang"]],"src":"wn"}
+{"en":"disavow","pos":"verb","ms":[["menafikan"],["tidak mengakui"]],"src":"manual"}
+{"en":"disband","pos":"verb","ms":[["membubarkan"],["bubar"]],"src":"manual"}
 {"en":"disbelief","pos":"noun","gloss":"doubt about the truth of something","ms":[["ketidakpercayaan"]],"src":"wn"}
 {"en":"disbelief","pos":"noun","gloss":"a rejection of belief","ms":[["ketidakpercayaan"]],"src":"wn"}
 {"en":"disbeliever","pos":"noun","gloss":"someone who refuses to believe (as in a divinity)","ms":[["kafir"]],"src":"wn"}
@@ -1659,6 +1703,8 @@
 {"en":"discase","pos":"verb","gloss":"get undressed","ms":[["bertelanjang"]],"src":"wn"}
 {"en":"disceptation","pos":"noun","gloss":"a contentious speech act","ms":[["kontroversi"]],"src":"wn"}
 {"en":"discern","pos":"verb","gloss":"detect with the senses","ms":[["terdengar"]],"src":"wn"}
+{"en":"discernible","pos":"adj","ms":[["dapat dilihat"],["nyata"]],"src":"manual"}
+{"en":"discerning","pos":"adj","ms":[["arif"],["bijaksana"]],"src":"manual"}
 {"en":"discernment","pos":"noun","gloss":"the cognitive condition of someone who understands","ms":[["faham"],["fahaman"]],"src":"wn"}
 {"en":"discernment","pos":"noun","gloss":"delicate discrimination (especially of aesthetic values)","ms":[["anggaran"]],"src":"wn"}
 {"en":"discharge","pos":"verb","gloss":"electricity: to release an accumulated charge","ms":[["nyahcas"]],"src":"enwikt"}
@@ -1670,14 +1716,17 @@
 {"en":"discipline","pos":"noun","gloss":"a system of rules of conduct or method of practice","ms":[["tatatertib"],["disiplin"]],"src":"wn"}
 {"en":"discipline","pos":"noun","gloss":"the trait of being well behaved","ms":[["tatatertib"],["disiplin"]],"src":"wn"}
 {"en":"discipline","pos":"verb","gloss":"develop (children's) behavior by instruction and practice","ms":[["penyesuaian"],["mendisiplinkan"],["latihan"]],"src":"wn"}
+{"en":"disclaim","pos":"verb","ms":[["menafikan"]],"src":"manual"}
 {"en":"disclose","pos":"verb","gloss":"make known to the public information that was previously known only to a few people or that was meant to be …","ms":[["mengungkap"],["mendedahkan"]],"src":"wn"}
 {"en":"disclosure","pos":"noun","gloss":"the speech act of making something evident","ms":[["pembeberan"],["wahyu"],["pendedahan"]],"src":"wn"}
 {"en":"disco","pos":"noun","gloss":"popular dance music (especially in the late 1970s)","ms":[["disko"]],"src":"wn"}
 {"en":"disco","pos":"noun","gloss":"a public dance hall for dancing to recorded popular music","ms":[["disko"]],"src":"wn"}
 {"en":"disco music","pos":"noun","gloss":"popular dance music (especially in the late 1970s)","ms":[["disko"]],"src":"wn"}
+{"en":"discolor","pos":"verb","ms":[["mengubah warna"]],"src":"manual"}
 {"en":"discoloration","pos":"noun","gloss":"a soiled or discolored appearance","ms":[["kotoran"],["tompok"]],"src":"wn"}
 {"en":"discolorise","pos":"verb","gloss":"remove color from","ms":[["memutih"],["memutihkan"]],"src":"wn"}
 {"en":"discolorize","pos":"verb","gloss":"remove color from","ms":[["memutih"],["memutihkan"]],"src":"wn"}
+{"en":"discolour","pos":"verb","ms":[["mengubah warna"]],"src":"manual"}
 {"en":"discolouration","pos":"noun","gloss":"a soiled or discolored appearance","ms":[["kotoran"],["tompok"]],"src":"wn"}
 {"en":"discolourise","pos":"verb","gloss":"remove color from","ms":[["memutih"],["memutihkan"]],"src":"wn"}
 {"en":"discombobulate","pos":"verb","gloss":"cause to be confused emotionally","ms":[["kebingungan"],["bingung"]],"src":"wn"}
@@ -1696,6 +1745,7 @@
 {"en":"disconsolate","pos":"adj","gloss":"causing dejection","ms":[["menderita"],["sugul"],["murung"],["muram"]],"src":"wn"}
 {"en":"discontinue","pos":"verb","gloss":"put an end to a state or an activity","ms":[["jangan"],["berhenti"],["menyumbat"],["mogok"]],"src":"wn"}
 {"en":"discontinuity","pos":"noun","gloss":"point in the range of a function","ms":[["ketakselanjaran"]],"src":"enwikt"}
+{"en":"discontinuous","pos":"adj","ms":[["tidak berterusan"],["terputus-putus"]],"src":"manual"}
 {"en":"discord","pos":"noun","gloss":"lack of agreement or harmony","ms":[["perselisihan"]],"src":"wn"}
 {"en":"discord","pos":"noun","gloss":"disagreement among those expected to cooperate","ms":[["perselisihan"]],"src":"wn"}
 {"en":"discord","pos":"noun","gloss":"a harsh mixture of sounds","ms":[["perselisihan"]],"src":"wn"}
@@ -1723,14 +1773,17 @@
 {"en":"discoverer","pos":"noun","gloss":"someone who is the first to observe something","ms":[["penemu"]],"src":"wn"}
 {"en":"discovery","pos":"noun","gloss":"something discovered","ms":[["penemuan"]],"src":"enwikt"}
 {"en":"Discovery Day","pos":"noun","gloss":"a legal holiday commemorating the discovery of America by Christopher Columbus","ms":[["Hari Columbus"]],"src":"wn"}
+{"en":"discredit","pos":"verb","ms":[["menjatuhkan nama baik"]],"src":"manual"}
 {"en":"discreet","pos":"adj","gloss":"marked by prudence or modesty and wise self-restraint","ms":[["berhati-hati"],["hati-hati"],["bijaksana"]],"src":"wn"}
 {"en":"discreet","pos":"adj","gloss":"heedful of potential consequences","ms":[["waspada"]],"src":"wn"}
 {"en":"discreetness","pos":"noun","gloss":"knowing how to avoid embarrassment or distress","ms":[["kebijaksanaan"]],"src":"wn"}
 {"en":"discreetness","pos":"noun","gloss":"subtly skillful handling of a situation","ms":[["diplomasi"]],"src":"wn"}
 {"en":"discrepancy","pos":"noun","gloss":"an event that departs from expectations","ms":[["perbezaan"],["ketidaksamaan"]],"src":"wn"}
+{"en":"discrete","pos":"adj","ms":[["berasingan"],["diskret"]],"src":"manual"}
 {"en":"discreteness","pos":"noun","gloss":"the state of being several and distinct","ms":[["keterpisahan"],["kejelasan"]],"src":"wn"}
 {"en":"discretion","pos":"noun","gloss":"knowing how to avoid embarrassment or distress","ms":[["kebijaksanaan"]],"src":"wn"}
 {"en":"discretion","pos":"noun","gloss":"refined taste","ms":[["budi bicara"],["kehalusan"]],"src":"wn"}
+{"en":"discretionary","pos":"adj","ms":[["budi bicara"]],"src":"manual"}
 {"en":"discriminate","pos":"verb","gloss":"recognize or perceive the difference","ms":[["melainkan"]],"src":"wn"}
 {"en":"discriminate","pos":"verb","gloss":"treat differently on the basis of sex or race","ms":[["diskriminasi"],["membeza-bezakan"],["melainkan"]],"src":"wn"}
 {"en":"discriminate","pos":"verb","gloss":"distinguish","ms":[["melainkan"]],"src":"wn"}
@@ -1774,6 +1827,7 @@
 {"en":"disgrace","pos":"noun","gloss":"a state of dishonor","ms":[["fadihat"],["kemaluan"],["noda"],["malu"],["aib"]],"src":"wn"}
 {"en":"disgraceful","pos":"adj","gloss":"giving offense to moral sensibilities and injurious to reputation","ms":[["memalukan"],["melampau"]],"src":"wn"}
 {"en":"disgraceful","pos":"adj","gloss":"(used of conduct or character) deserving or bringing disgrace or shame","ms":[["memalukan"]],"src":"wn"}
+{"en":"disgruntled","pos":"adj","ms":[["tidak puas hati"]],"src":"manual"}
 {"en":"disguise","pos":"noun","gloss":"an outward semblance that misrepresents the true nature of something","ms":[["samaran"],["penyamaran"]],"src":"wn"}
 {"en":"disguise","pos":"noun","gloss":"any attire that modifies the appearance in order to conceal the wearer's identity","ms":[["samaran"]],"src":"wn"}
 {"en":"disguise","pos":"noun","gloss":"the act of concealing the identity of something by modifying its appearance","ms":[["penyaruan"],["samaran"]],"src":"wn"}
@@ -1794,6 +1848,7 @@
 {"en":"dish the dirt","pos":"verb","gloss":"wag one's tongue","ms":[["bersembang"],["berbual"]],"src":"wn"}
 {"en":"dish up","pos":"verb","gloss":"provide (usually but not necessarily food)","ms":[["tersaji"],["menghidangkan"],["mencedok"],["menyuguhi"],["menjamu"]],"src":"wn"}
 {"en":"disheartened","pos":"adj","gloss":"made less hopeful or enthusiastic","ms":[["tawar hati"]],"src":"wn"}
+{"en":"disheartening","pos":"adj","ms":[["mengecewakan"]],"src":"manual"}
 {"en":"disheartenment","pos":"noun","gloss":"the feeling of despair in the face of obstacles","ms":[["putus asa"],["kemurungan"]],"src":"wn"}
 {"en":"dishevel","pos":"verb","gloss":"disarrange or rumple","ms":[["mengelirukan"]],"src":"wn"}
 {"en":"disheveled","pos":"adj","gloss":"in disarray","ms":[["kusut"]],"src":"wn"}
@@ -1819,6 +1874,7 @@
 {"en":"disinfection","pos":"noun","gloss":"treatment","ms":[["penyahjangkitan"],["disinfeksi"],["pembasmian kuman"]],"src":"enwikt"}
 {"en":"disinflation","pos":"noun","gloss":"a reduction of prices intended to improve the balance of payments","ms":[["disinflasi"]],"src":"wn"}
 {"en":"disinformation","pos":"noun","gloss":"intentionally false information","ms":[["maklumat palsu"],["disinformasi"]],"src":"enwikt"}
+{"en":"disinherit","pos":"verb","ms":[["membatalkan hak waris"]],"src":"manual"}
 {"en":"disintegrate","pos":"verb","gloss":"cause to break into parts","ms":[["menyepaikan"]],"src":"enwikt"}
 {"en":"disintegrate","pos":"verb","gloss":"break up into one's parts","ms":[["bersepai"]],"src":"enwikt"}
 {"en":"disintegration","pos":"noun","gloss":"in a decomposed state","ms":[["pereputan"],["kehancuran"]],"src":"wn"}
@@ -1826,6 +1882,7 @@
 {"en":"disintegration","pos":"noun","gloss":"the spontaneous disintegration of a radioactive substance along with the emission of ionizing radiation","ms":[["runtuh"]],"src":"wn"}
 {"en":"disinterested","pos":"adj","gloss":"unaffected by self-interest","ms":[["berkecuali"]],"src":"wn"}
 {"en":"disjoint","pos":"verb","gloss":"part","ms":[["menalak"],["merenggangkan"],["pisah"]],"src":"wn"}
+{"en":"disjointed","pos":"adj","ms":[["tidak teratur"]],"src":"manual"}
 {"en":"disjunct","pos":"adj","gloss":"marked by separation of or from usually contiguous elements","ms":[["keseorangan"]],"src":"wn"}
 {"en":"disk","pos":"noun","gloss":"a thin, flat, circular plate","ms":[["cakera"]],"src":"enwikt"}
 {"en":"disk","pos":"noun","gloss":"geometry: set of all points in a plane within a radius","ms":[["bulatan"]],"src":"enwikt"}
@@ -1874,6 +1931,8 @@
 {"en":"disorganized","pos":"adj","gloss":"lacking order or methodical arrangement or function","ms":[["kacau"],["bingung"]],"src":"wn"}
 {"en":"disorientation","pos":"noun","gloss":"a state of confusion with regard to time, place or identity","ms":[["penanaran"]],"src":"enwikt"}
 {"en":"disoriented","pos":"adj","gloss":"having lost your bearings","ms":[["bingung"]],"src":"wn"}
+{"en":"disown","pos":"verb","ms":[["tidak mengakui"]],"src":"manual"}
+{"en":"disparage","pos":"verb","ms":[["memperkecil-kecilkan"],["merendah-rendahkan"]],"src":"manual"}
 {"en":"disparity","pos":"noun","gloss":"inequality or difference in some respect","ms":[["ketidaksamaan"]],"src":"wn"}
 {"en":"dispatch","pos":"verb","gloss":"complete or carry out","ms":[["siap"],["membubarkan"]],"src":"wn"}
 {"en":"dispatch","pos":"verb","gloss":"kill intentionally and with premeditation","ms":[["bunuh"]],"src":"wn"}
@@ -1927,6 +1986,7 @@
 {"en":"disregard","pos":"noun","gloss":"willful lack of care and attention","ms":[["abai"],["mengabaikan"],["endah tak endah"]],"src":"wn"}
 {"en":"disrepair","pos":"noun","gloss":"in need of repairs","ms":[["buruk"],["runtuh"]],"src":"wn"}
 {"en":"disreputable","pos":"adj","gloss":"lacking respectability in character or behavior or appearance","ms":[["memalukan"]],"src":"wn"}
+{"en":"disrepute","pos":"noun","ms":[["nama buruk"]],"src":"manual"}
 {"en":"disrobe","pos":"verb","gloss":"get undressed","ms":[["bertelanjang"]],"src":"wn"}
 {"en":"disrupt","pos":"verb","gloss":"make a break in","ms":[["menyampuk"],["mencelah"]],"src":"wn"}
 {"en":"disrupt","pos":"verb","gloss":"interfere in someone else's activity","ms":[["menjampuk"],["mencelah"],["terganggu"]],"src":"wn"}
@@ -1967,6 +2027,7 @@
 {"en":"dissipate","pos":"verb","gloss":"move away from each other","ms":[["menyelerakkan"],["menabur"],["mencerai-beraikan"]],"src":"wn"}
 {"en":"dissipation","pos":"noun","gloss":"useless or profitless activity","ms":[["pembaziran"]],"src":"wn"}
 {"en":"dissociate","pos":"verb","gloss":"part","ms":[["menalak"],["merenggangkan"],["pisah"]],"src":"wn"}
+{"en":"dissolute","pos":"adj","ms":[["tidak bermoral"]],"src":"manual"}
 {"en":"dissolution","pos":"noun","gloss":"separation into component parts","ms":[["peluluhan"],["penghancuran"]],"src":"wn"}
 {"en":"dissolution","pos":"noun","gloss":"the termination of a meeting","ms":[["pembubaran"]],"src":"wn"}
 {"en":"dissolve","pos":"verb","gloss":"transitive: to terminate a union of multiple members actively","ms":[["bubar"]],"src":"enwikt"}
@@ -2009,6 +2070,7 @@
 {"en":"distinguish","pos":"verb","gloss":"be a distinctive feature, attribute, or trait","ms":[["membezakan"]],"src":"wn"}
 {"en":"distinguishable","pos":"adj","gloss":"(often followed by `from') not alike","ms":[["berbeza"]],"src":"wn"}
 {"en":"distinguished","pos":"adj","gloss":"(used of persons) standing above others in character or attainment or reputation","ms":[["masyhur"]],"src":"wn"}
+{"en":"distinguishing","pos":"adj","ms":[["membezakan"]],"src":"manual"}
 {"en":"distort","pos":"verb","gloss":"make false by mutilation or addition","ms":[["memutarbalikkan"],["menggeliat"],["memutarbelitkan"]],"src":"wn"}
 {"en":"distort","pos":"verb","gloss":"form into a spiral shape","ms":[["pilin"],["berbelit-belit"],["belit"],["menguntir"]],"src":"wn"}
 {"en":"distort","pos":"verb","gloss":"twist and press out of shape","ms":[["cacat"],["terganggu"]],"src":"wn"}
@@ -2023,6 +2085,7 @@
 {"en":"distrait","pos":"adj","gloss":"having the attention diverted especially because of anxiety","ms":[["terganggu"],["bingung"]],"src":"wn"}
 {"en":"distraught","pos":"adj","gloss":"deeply agitated especially from emotion","ms":[["gelisah"]],"src":"wn"}
 {"en":"distress","pos":"noun","gloss":"law: a seizing of property without legal process to force payment of a debt","ms":[["distres"]],"src":"enwikt"}
+{"en":"distress signal","pos":"noun","ms":[["isyarat kecemasan"]],"src":"manual"}
 {"en":"distressed","pos":"adj","gloss":"generalized feeling of distress","ms":[["pedih"],["sedih"]],"src":"wn"}
 {"en":"distressed","pos":"adj","gloss":"suffering severe physical strain or distress","ms":[["tertekan"],["kesakitan"]],"src":"wn"}
 {"en":"distressed","pos":"adj","gloss":"afflicted with or marked by anxious uneasiness or trouble or grief","ms":[["terharu"],["susah hati"],["cemas"]],"src":"wn"}
@@ -2108,6 +2171,7 @@
 {"en":"divert","pos":"verb","gloss":"occupy in an agreeable, entertaining or pleasant fashion","ms":[["menggirangkan"]],"src":"wn"}
 {"en":"diverted","pos":"adj","gloss":"pleasantly occupied","ms":[["terhibur"]],"src":"wn"}
 {"en":"diverticulitis","pos":"noun","gloss":"inflammation of a diverticulum in the digestive tract (especially the colon)","ms":[["demam"]],"src":"wn"}
+{"en":"diverting","pos":"adj","ms":[["menghiburkan"]],"src":"manual"}
 {"en":"divest","pos":"verb","gloss":"take away possessions from someone","ms":[["melucutkan"]],"src":"wn"}
 {"en":"divestment","pos":"noun","gloss":"sale of some kind of asset","ms":[["nyahlabur"],["pemberhentian pelaburan"]],"src":"enwikt"}
 {"en":"divide","pos":"verb","gloss":"split into two or more parts","ms":[["bahagian"]],"src":"enwikt"}
@@ -2162,6 +2226,7 @@
 {"en":"do","pos":"noun","gloss":"the syllable naming the first (tonic) note of any major scale in solmization","ms":[["doh"]],"src":"wn"}
 {"en":"do away with","pos":"verb","gloss":"terminate, end, or take out","ms":[["membuangkan"],["menyingkirkan"]],"src":"wn"}
 {"en":"do by","pos":"verb","gloss":"interact in a certain way","ms":[["layan"],["berinteraksi"]],"src":"wn"}
+{"en":"do good","pos":"verb","ms":[["berbuat baik"]],"src":"manual"}
 {"en":"do it","pos":"verb","gloss":"have sexual intercourse with","ms":[["meniduri"],["bercinta"]],"src":"wn"}
 {"en":"do it yourself","pos":"noun","gloss":"practice of doing home improvements and maintenance oneself","ms":[["kerja bertukang sendiri"],["dibuat individu dengan yakin"]],"src":"enwikt"}
 {"en":"do not disturb","pos":"phrase","gloss":"do not disturb","ms":[["jangan ganggu"],["jangan kacau"]],"src":"enwikt"}
@@ -2230,6 +2295,7 @@
 {"en":"dog days","pos":"noun","gloss":"the hot period between early July and early September","ms":[["musim panas"]],"src":"wn"}
 {"en":"dog meat","pos":"noun","gloss":"dog eaten as meat","ms":[["daging anjing"],["daging asu"],["daging kuyuk"]],"src":"enwikt"}
 {"en":"dog tag","pos":"noun","gloss":"identification tag worn around the neck by military personnel","ms":[["ceper pengenalan"]],"src":"enwikt"}
+{"en":"dogfight","pos":"noun","ms":[["laga anjing"]],"src":"manual"}
 {"en":"dogged","pos":"adj","gloss":"stubbornly unyielding","ms":[["degil"],["nekad"]],"src":"wn"}
 {"en":"doggedness","pos":"noun","gloss":"persistent determination","ms":[["kegigihan"],["kesungguhan"],["ketekunan"],["ketetapan"]],"src":"wn"}
 {"en":"doggie","pos":"noun","gloss":"informal terms for dogs","ms":[["gonggongan"]],"src":"wn"}
@@ -2237,6 +2303,7 @@
 {"en":"dogless","pos":"adj","gloss":"without a dog","ms":[["tidak beranjing"],["tanpa anjing"]],"src":"enwikt"}
 {"en":"dogma","pos":"noun","gloss":"a religious doctrine that is proclaimed as true without proof","ms":[["dogma"]],"src":"wn"}
 {"en":"dogma","pos":"noun","gloss":"a doctrine or code of beliefs accepted as authoritative","ms":[["dogma"]],"src":"wn"}
+{"en":"dogmatism","pos":"noun","ms":[["dogmatisme"]],"src":"manual"}
 {"en":"dogtooth","pos":"noun","gloss":"one of the four pointed conical teeth (two in each jaw) located between the incisors and the premolars","ms":[["siung"],["taring"]],"src":"wn"}
 {"en":"doh","pos":"noun","gloss":"the syllable naming the first (tonic) note of any major scale in solmization","ms":[["doh"]],"src":"wn"}
 {"en":"Doha","pos":"name","gloss":"capital of Qatar","ms":[["Doha"]],"src":"enwikt"}
@@ -2247,6 +2314,7 @@
 {"en":"dollar","pos":"noun","gloss":"designation for specific currency","ms":[["dolar"]],"src":"enwikt"}
 {"en":"dollar bill","pos":"noun","gloss":"a piece of paper money worth one dollar","ms":[["ringgit"],["dolar"]],"src":"wn"}
 {"en":"dollar volume","pos":"noun","gloss":"the volume measured in dollars","ms":[["pusing ganti"]],"src":"wn"}
+{"en":"dollop","pos":"noun","ms":[["longgok"]],"src":"manual"}
 {"en":"dolly","pos":"noun","gloss":"conveyance consisting of a wheeled support on which a camera can be mounted","ms":[["doli"]],"src":"wn"}
 {"en":"dolly","pos":"noun","gloss":"conveyance consisting of a wheeled platform for moving heavy objects","ms":[["doli"]],"src":"wn"}
 {"en":"dolly","pos":"noun","gloss":"a small replica of a person","ms":[["anak-anak"],["patung"],["anak patung"],["boneka"]],"src":"wn"}
@@ -2339,8 +2407,11 @@
 {"en":"door","pos":"noun","gloss":"portal of entry into a building, room or vehicle","ms":[["pintu"]],"src":"enwikt"}
 {"en":"door latch","pos":"noun","gloss":"spring-loaded doorlock that can only be opened from the outside with a key","ms":[["selak"],["kancing"]],"src":"wn"}
 {"en":"doorbell","pos":"noun","gloss":"device on or adjacent to an outer door for announcing one's presence","ms":[["loceng pintu"]],"src":"enwikt"}
+{"en":"doorframe","pos":"noun","ms":[["jenang pintu"]],"src":"manual"}
 {"en":"doorhandle","pos":"noun","gloss":"a knob used to release the catch when opening a door (often called `doorhandle' in Great Britain)","ms":[["tombol pintu"]],"src":"wn"}
+{"en":"doorkeeper","pos":"noun","ms":[["penjaga pintu"]],"src":"manual"}
 {"en":"doorknob","pos":"noun","gloss":"a knob used to release the catch when opening a door (often called `doorhandle' in Great Britain)","ms":[["tombol pintu"]],"src":"wn"}
+{"en":"doorman","pos":"noun","ms":[["penjaga pintu"]],"src":"manual"}
 {"en":"doorsill","pos":"noun","gloss":"the sill of a door","ms":[["bendul"],["tangga"]],"src":"wn"}
 {"en":"doorstep","pos":"noun","gloss":"the sill of a door","ms":[["bendul"],["tangga"]],"src":"wn"}
 {"en":"doorway","pos":"noun","gloss":"the entrance (the space in a wall) through which you enter or leave a room or building","ms":[["muka pintu"],["pintu"]],"src":"wn"}
@@ -2434,12 +2505,14 @@
 {"en":"download","pos":"noun","gloss":"file transfer to the local computer","ms":[["muat turun"]],"src":"enwikt"}
 {"en":"download","pos":"verb","gloss":"to transfer data from a remote computer to a local one","ms":[["muat turun"]],"src":"enwikt"}
 {"en":"downloader","pos":"noun","gloss":"Person who downloads","ms":[["pemuat turun"]],"src":"enwikt"}
+{"en":"downplay","pos":"verb","ms":[["memperkecil"]],"src":"manual"}
 {"en":"downpour","pos":"noun","gloss":"heavy fall of rain","ms":[["hujan lebat"]],"src":"enwikt"}
 {"en":"downright","pos":"adj","gloss":"characterized by plain blunt honesty","ms":[["terus terang"]],"src":"wn"}
 {"en":"downright","pos":"adj","gloss":"complete and without restriction or qualification","ms":[["mutlak"]],"src":"wn"}
 {"en":"downright","pos":"adv","gloss":"thoroughgoing","ms":[["cukup"]],"src":"wn"}
 {"en":"downriver","pos":"adv","gloss":"away from the source or with the current","ms":[["ke hilir"]],"src":"wn"}
 {"en":"downslope","pos":"noun","gloss":"a downward slope or bend","ms":[["cerun"],["penurunan"]],"src":"wn"}
+{"en":"downstairs","pos":"adv","ms":[["di bawah"],["di tingkat bawah"]],"src":"manual"}
 {"en":"downstream","pos":"adj","gloss":"lower down, in relation to a river or stream","ms":[["hilir"]],"src":"enwikt"}
 {"en":"downstream","pos":"adv","gloss":"away from the source or with the current","ms":[["ke hilir"]],"src":"wn"}
 {"en":"downtown","pos":"noun","gloss":"either the lower, or the business center of a city or town","ms":[["pusat bandar"]],"src":"enwikt"}
@@ -2507,6 +2580,7 @@
 {"en":"dramatics","pos":"noun","gloss":"the art of writing and producing plays","ms":[["seni drama"],["teater"]],"src":"wn"}
 {"en":"dramatise","pos":"verb","gloss":"put into dramatic form","ms":[["menyandiwarakan"],["mendramatisasikan"]],"src":"wn"}
 {"en":"dramatise","pos":"verb","gloss":"add details to","ms":[["menokok tambah"],["menyulam"]],"src":"wn"}
+{"en":"dramatist","pos":"noun","ms":[["penulis drama"]],"src":"manual"}
 {"en":"dramatize","pos":"verb","gloss":"put into dramatic form","ms":[["menyandiwarakan"],["mendramatisasikan"]],"src":"wn"}
 {"en":"dramatize","pos":"verb","gloss":"add details to","ms":[["menokok tambah"],["menyulam"]],"src":"wn"}
 {"en":"dramaturgy","pos":"noun","gloss":"the art of writing and producing plays","ms":[["seni drama"],["teater"]],"src":"wn"}
@@ -2547,15 +2621,18 @@
 {"en":"dream","pos":"noun","gloss":"hope or wish","ms":[["harapan"],["impian"]],"src":"enwikt"}
 {"en":"dream","pos":"verb","gloss":"see imaginary events while sleeping","ms":[["bermimpi"]],"src":"enwikt"}
 {"en":"dream","pos":"verb","gloss":"to hope, to wish","ms":[["mengimpi"]],"src":"enwikt"}
+{"en":"dream up","pos":"verb","ms":[["mereka-reka"]],"src":"manual"}
 {"en":"dreamer","pos":"noun","gloss":"someone who is dreaming","ms":[["pengkhayal"]],"src":"wn"}
 {"en":"dreamer","pos":"noun","gloss":"someone guided more by ideals than by practical considerations","ms":[["idealis"],["pengkhayal"]],"src":"wn"}
 {"en":"dreamer","pos":"noun","gloss":"a person who escapes into a world of fantasy","ms":[["pengkhayal"]],"src":"wn"}
 {"en":"dreaming","pos":"noun","gloss":"imaginative thoughts indulged in while awake","ms":[["angan-angan"],["mimpi"],["lamunan"]],"src":"wn"}
 {"en":"dreaming","pos":"noun","gloss":"a series of mental images and emotions occurring during sleep","ms":[["mimpi"]],"src":"wn"}
+{"en":"dreamy","pos":"adj","ms":[["berkhayal"],["melamun"]],"src":"manual"}
 {"en":"drear","pos":"adj","gloss":"causing dejection","ms":[["menderita"],["sugul"],["murung"],["muram"]],"src":"wn"}
 {"en":"dreary","pos":"adj","gloss":"lacking in liveliness or charm or surprise","ms":[["membosankan"]],"src":"wn"}
 {"en":"dreary","pos":"adj","gloss":"causing dejection","ms":[["menderita"],["sugul"],["murung"],["muram"]],"src":"wn"}
 {"en":"dredge","pos":"noun","gloss":"a power shovel to remove material from a channel or riverbed","ms":[["kapal keruk"]],"src":"wn"}
+{"en":"dredger","pos":"noun","ms":[["kapal korek"]],"src":"manual"}
 {"en":"dregs","pos":"noun","gloss":"sediment that has settled at the bottom of a liquid","ms":[["keladak"]],"src":"wn"}
 {"en":"drench","pos":"verb","gloss":"drench or submerge or be drenched or submerged","ms":[["membasahi"]],"src":"wn"}
 {"en":"drench","pos":"verb","gloss":"cover with liquid","ms":[["basah"],["merendam"],["membasahi"],["mencurahkan"]],"src":"wn"}
@@ -2615,7 +2692,9 @@
 {"en":"drive","pos":"verb","gloss":"to operate (a wheeled motorized vehicle)","ms":[["memandu"]],"src":"enwikt"}
 {"en":"drive","pos":"noun","gloss":"motivation to do or achieve","ms":[["kesungguhan"]],"src":"enwikt"}
 {"en":"drive away","pos":"verb","gloss":"(idiomatic, transitive) to force someone or something to leave","ms":[["halau"]],"src":"enwikt"}
+{"en":"drive back","pos":"verb","ms":[["memukul mundur"]],"src":"manual"}
 {"en":"drive in","pos":"verb","gloss":"cause to penetrate, as with a circular motion","ms":[["menskru"]],"src":"wn"}
+{"en":"drive off","pos":"verb","ms":[["menghalau"]],"src":"manual"}
 {"en":"drive out","pos":"verb","gloss":"force to go away","ms":[["mengusir"]],"src":"wn"}
 {"en":"drivel","pos":"noun","gloss":"a worthless message","ms":[["sampah"]],"src":"wn"}
 {"en":"drivel","pos":"noun","gloss":"saliva spilling from the mouth","ms":[["air liur"],["ludah"]],"src":"wn"}
@@ -2668,6 +2747,7 @@
 {"en":"droplet","pos":"noun","gloss":"a tiny drop","ms":[["titis"],["titisan"]],"src":"wn"}
 {"en":"droppings","pos":"noun","gloss":"fecal matter of animals","ms":[["tinja"],["baja"],["tahi"]],"src":"wn"}
 {"en":"dropsy","pos":"noun","gloss":"swelling from excessive accumulation of watery fluid in cells, tissues, or serous cavities","ms":[["edema"],["busung"]],"src":"wn"}
+{"en":"drosophila","pos":"noun","ms":[["lalat buah"]],"src":"manual"}
 {"en":"dross","pos":"noun","gloss":"the scum formed by oxidation at the surface of molten metals","ms":[["sanga"]],"src":"wn"}
 {"en":"drought","pos":"noun","gloss":"period of unusually low rain fall","ms":[["kemarau"]],"src":"enwikt"}
 {"en":"drouth","pos":"noun","gloss":"a prolonged shortage","ms":[["kemarau"]],"src":"wn"}
@@ -2771,6 +2851,7 @@
 {"en":"dude","pos":"noun","gloss":"a man who is much concerned with his dress and appearance","ms":[["peraga"],["pesolek"]],"src":"wn"}
 {"en":"due","pos":"noun","gloss":"that which is deserved or owed","ms":[["hak"]],"src":"wn"}
 {"en":"due","pos":"adv","gloss":"directly or exactly","ms":[["tepat"]],"src":"wn"}
+{"en":"due date","pos":"noun","ms":[["tarikh akhir"]],"src":"manual"}
 {"en":"due east","pos":"noun","gloss":"the cardinal compass point that is at 90 degrees","ms":[["timur"]],"src":"wn"}
 {"en":"due north","pos":"noun","gloss":"the cardinal compass point that is at 0 or 360 degrees","ms":[["utara"]],"src":"wn"}
 {"en":"due south","pos":"noun","gloss":"the cardinal compass point that is at 180 degrees","ms":[["selatan"]],"src":"wn"}
@@ -2816,6 +2897,7 @@
 {"en":"dummy","pos":"adj","gloss":"having the appearance of being real but lacking capacity to function","ms":[["dami"]],"src":"wn"}
 {"en":"dump","pos":"noun","gloss":"a coarse term for defecation","ms":[["berak"],["tahi"]],"src":"wn"}
 {"en":"dump","pos":"verb","gloss":"sell at artificially low prices","ms":[["melambakkan"]],"src":"wn"}
+{"en":"dumplings","pos":"noun","ms":[["ladu"]],"src":"manual"}
 {"en":"dumpy","pos":"adj","gloss":"short and thick","ms":[["kompot"],["kontot"]],"src":"wn"}
 {"en":"dun","pos":"verb","gloss":"treat cruelly","ms":[["mengacah-acah"],["mendera"]],"src":"wn"}
 {"en":"dunce","pos":"noun","gloss":"a stupid person","ms":[["bebal"],["bahlul"],["benak"],["tolol"]],"src":"wn"}
@@ -2890,6 +2972,7 @@
 {"en":"duty assignment","pos":"noun","gloss":"a duty that you are assigned to perform (especially in the armed forces)","ms":[["tugasan"],["tugas"]],"src":"wn"}
 {"en":"duty period","pos":"noun","gloss":"the time period during which you are at work","ms":[["syif"]],"src":"wn"}
 {"en":"duty-free","pos":"adj","gloss":"exempt from duty","ms":[["bebas cukai"]],"src":"wn"}
+{"en":"duvet","pos":"noun","ms":[["kuilt"]],"src":"manual"}
 {"en":"DVD","pos":"noun","gloss":"digital video disc","ms":[["DVD"],["cakera video digital"]],"src":"enwikt"}
 {"en":"dwaggy","pos":"noun","gloss":"a much-loved or very cute dragon","ms":[["si naga"]],"src":"enwikt"}
 {"en":"dwarf","pos":"noun","gloss":"a person who is markedly small","ms":[["katai"]],"src":"wn"}
@@ -2941,5 +3024,6 @@
 {"en":"dyspnoeic","pos":"adj","gloss":"not breathing or able to breathe except with difficulty","ms":[["tercungap-cungap"]],"src":"wn"}
 {"en":"dysprosium","pos":"noun","gloss":"chemical element","ms":[["disprosium"]],"src":"enwikt"}
 {"en":"dyssynergia","pos":"noun","gloss":"inability to coordinate voluntary muscle movements","ms":[["ataksia"]],"src":"wn"}
+{"en":"dystopia","pos":"noun","ms":[["distopia"]],"src":"manual"}
 {"en":"dysuria","pos":"noun","gloss":"painful or difficult urination","ms":[["disuria"]],"src":"wn"}
 {"en":"Dyushambe","pos":"noun","gloss":"the capital of Tajikistan","ms":[["Dusanbe"],["Dushanbe"],["Dyushambe"]],"src":"wn"}

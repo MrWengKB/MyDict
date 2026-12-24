@@ -79,6 +79,8 @@
 {"en":"wali","pos":"noun","gloss":"provincial governor in certain Islamic countries","ms":[["wali"]],"src":"enwikt"}
 {"en":"walk","pos":"verb","gloss":"to move on the feet","ms":[["berjalan"]],"src":"enwikt"}
 {"en":"walk","pos":"noun","gloss":"the act of traveling by foot","ms":[["berjalan"]],"src":"wn"}
+{"en":"walk about","pos":"verb","ms":[["berjalan-jalan"]],"src":"manual"}
+{"en":"walk around","pos":"verb","ms":[["berjalan-jalan"]],"src":"manual"}
 {"en":"walk out","pos":"verb","gloss":"stop work in order to press demands","ms":[["pemogokan"]],"src":"wn"}
 {"en":"walk-in","pos":"adj","gloss":"without appointments before","ms":[["tanpa janji temu"]],"src":"enwikt"}
 {"en":"walkabout","pos":"noun","gloss":"public stroll","ms":[["tinjauan mesra"]],"src":"enwikt"}
@@ -268,13 +270,17 @@
 {"en":"wassail","pos":"verb","gloss":"celebrate noisily, often indulging in drinking","ms":[["berpesta pora"],["bertemasya"]],"src":"wn"}
 {"en":"wassail","pos":"verb","gloss":"propose a toast to","ms":[["berjanji"]],"src":"wn"}
 {"en":"wassail","pos":"noun","gloss":"a punch made of sweetened ale or wine heated with spices and roasted apples","ms":[["anggur"]],"src":"wn"}
+{"en":"wastage","pos":"noun","ms":[["pembaziran"]],"src":"manual"}
 {"en":"waste","pos":"noun","gloss":"useless or profitless activity","ms":[["pembaziran"]],"src":"wn"}
 {"en":"waste","pos":"noun","gloss":"an uninhabited wilderness that is worthless for cultivation","ms":[["tandus"]],"src":"wn"}
 {"en":"waste","pos":"verb","gloss":"spend thoughtlessly","ms":[["membazir"],["mensia-siakan"],["membazirkan"]],"src":"wn"}
 {"en":"waste","pos":"verb","gloss":"use inefficiently or inappropriately","ms":[["membazirkan"],["memboroskan"],["mengabur"]],"src":"wn"}
 {"en":"waste","pos":"adj","gloss":"located in a dismal or remote area","ms":[["gurun"],["padang pasir"]],"src":"wn"}
+{"en":"waste material","pos":"noun","ms":[["bahan buangan"]],"src":"manual"}
+{"en":"waste matter","pos":"noun","ms":[["bahan buangan"]],"src":"manual"}
 {"en":"waste one's time","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["melepak"],["menganggur"]],"src":"wn"}
 {"en":"waste pipe","pos":"noun","gloss":"a pipe through which liquid is carried away","ms":[["longkang"],["parit"]],"src":"wn"}
+{"en":"waste product","pos":"noun","ms":[["bahan buangan"]],"src":"manual"}
 {"en":"wastebin","pos":"noun","gloss":"a bin that holds rubbish until it is collected","ms":[["tong sampah"]],"src":"wn"}
 {"en":"wasted","pos":"adj","gloss":"very thin especially from disease or hunger or cold","ms":[["kurus kering"],["rangka"]],"src":"wn"}
 {"en":"wasteful","pos":"adj","gloss":"inefficient in use of time and effort and materials","ms":[["membazir"]],"src":"wn"}
@@ -321,6 +327,8 @@
 {"en":"water pill","pos":"noun","gloss":"any substance that tends to increase the flow of urine, which causes the body to get rid of excess water","ms":[["diuretik"]],"src":"wn"}
 {"en":"water polo","pos":"noun","gloss":"a game played in a swimming pool by two teams of swimmers who try to throw an inflated ball into the …","ms":[["polo air"]],"src":"wn"}
 {"en":"water sport","pos":"noun","gloss":"sports that involve bodies of water","ms":[["akuatik"]],"src":"wn"}
+{"en":"water supply","pos":"noun","ms":[["bekalan air"]],"src":"manual"}
+{"en":"water system","pos":"noun","ms":[["sistem air"]],"src":"manual"}
 {"en":"water tap","pos":"noun","gloss":"a faucet for drawing water from a pipe or cask","ms":[["pili"],["paip"]],"src":"wn"}
 {"en":"water tower","pos":"noun","gloss":"tank of water","ms":[["menara air"]],"src":"enwikt"}
 {"en":"water under the bridge","pos":"noun","gloss":"past events to be put aside","ms":[["masa lampau"]],"src":"wn"}
@@ -329,6 +337,7 @@
 {"en":"water-color","pos":"noun","gloss":"a painting produced with watercolors","ms":[["cat air"]],"src":"wn"}
 {"en":"water-colour","pos":"noun","gloss":"a water-base paint (with water-soluble pigments)","ms":[["cat air"]],"src":"wn"}
 {"en":"water-colour","pos":"noun","gloss":"a painting produced with watercolors","ms":[["cat air"]],"src":"wn"}
+{"en":"water-lily","pos":"noun","ms":[["teratai"]],"src":"manual"}
 {"en":"Waterbury","pos":"noun","gloss":"a city in west central Connecticut","ms":[["Waterbury"]],"src":"wn"}
 {"en":"watercolor","pos":"noun","gloss":"a painting produced with watercolors","ms":[["cat air"]],"src":"wn"}
 {"en":"watercolor","pos":"noun","gloss":"a water-base paint (with water-soluble pigments)","ms":[["cat air"]],"src":"wn"}
@@ -515,12 +524,14 @@
 {"en":"Weimar Republic","pos":"noun","gloss":"the German republic founded at Weimar in 1919","ms":[["Republik Weimar"]],"src":"wn"}
 {"en":"weir","pos":"noun","gloss":"a low dam built across a stream to raise its level or divert its flow","ms":[["tebat"]],"src":"wn"}
 {"en":"weirdly","pos":"adv","gloss":"in a weird manner","ms":[["ganjil"],["pelik"]],"src":"wn"}
+{"en":"weirdness","pos":"noun","ms":[["keanehan"]],"src":"manual"}
 {"en":"welcome","pos":"adj","gloss":"whose arrival is a cause of joy","ms":[["selamat datang"]],"src":"enwikt"}
 {"en":"welcome","pos":"intj","gloss":"greeting given upon someone's arrival","ms":[["selamat datang"]],"src":"enwikt"}
 {"en":"welcome","pos":"verb","gloss":"accept gladly","ms":[["menyambut baik"],["mengalu-alukan"],["menyongsong"]],"src":"wn"}
 {"en":"welcome","pos":"verb","gloss":"bid welcome to","ms":[["mengalu-alukan"]],"src":"wn"}
 {"en":"welcome back","pos":"phrase","gloss":"welcome back","ms":[["selamat kembali"]],"src":"enwikt"}
 {"en":"welcome home","pos":"phrase","gloss":"welcome home","ms":[["selamat pulang"]],"src":"enwikt"}
+{"en":"welcoming","pos":"adj","ms":[["mesra"]],"src":"manual"}
 {"en":"weld","pos":"verb","gloss":"to join materials (especially metals) by applying heat","ms":[["mengimpal"]],"src":"enwikt"}
 {"en":"welder","pos":"noun","gloss":"joins pieces of metal by welding them together","ms":[["pengimpal"]],"src":"wn"}
 {"en":"welding","pos":"noun","gloss":"the action or process of welding: joining two materials (especially two metals) together by applying heat, pressure and filler","ms":[["pengimpalan"]],"src":"enwikt"}
@@ -536,6 +547,7 @@
 {"en":"well done","pos":"intj","gloss":"exclamation of praise","ms":[["syabas"]],"src":"enwikt"}
 {"en":"well over","pos":"verb","gloss":"flow or run over (a limit or brim)","ms":[["tumpah"],["banjir"]],"src":"wn"}
 {"en":"well-being","pos":"noun","gloss":"state of health, happiness or prosperity","ms":[["kesejahteraan"]],"src":"enwikt"}
+{"en":"well-defined","pos":"adj","ms":[["jelas"]],"src":"manual"}
 {"en":"well-educated","pos":"adj","gloss":"highly educated","ms":[["terpelajar"],["berilmu"]],"src":"wn"}
 {"en":"well-endowed","pos":"adj","gloss":"(of a woman's body) having a large bosom and pleasing curves","ms":[["montok"]],"src":"wn"}
 {"en":"well-favored","pos":"adj","gloss":"pleasing in appearance especially by reason of conformity to ideals of form and proportion","ms":[["lawa"],["kacak"],["tampan"]],"src":"wn"}
@@ -894,6 +906,7 @@
 {"en":"widow","pos":"noun","gloss":"woman whose spouse has died","ms":[["janda"],["balu"]],"src":"enwikt"}
 {"en":"widow woman","pos":"noun","gloss":"a woman whose husband is dead especially one who has not remarried","ms":[["balu"],["duda"],["janda"]],"src":"wn"}
 {"en":"widower","pos":"noun","gloss":"a man whose spouse has died and who has not remarried","ms":[["duda"]],"src":"enwikt"}
+{"en":"widowhood","pos":"noun","ms":[["kejandaan"]],"src":"manual"}
 {"en":"widowman","pos":"noun","gloss":"a man whose wife is dead especially one who has not remarried","ms":[["duda"]],"src":"wn"}
 {"en":"width","pos":"noun","gloss":"measurement of something from side to side","ms":[["kelebaran"]],"src":"enwikt"}
 {"en":"wiener","pos":"noun","gloss":"a smooth-textured sausage of minced beef or pork usually smoked","ms":[["hot dog"]],"src":"wn"}
@@ -926,6 +939,7 @@
 {"en":"wildness","pos":"noun","gloss":"a feeling of extreme emotional intensity","ms":[["buang"]],"src":"wn"}
 {"en":"wildness","pos":"noun","gloss":"the property of being wild or turbulent","ms":[["kencang"],["kemarakan"],["keterlaluan"],["kuat"],["keradangan"]],"src":"wn"}
 {"en":"wildness","pos":"noun","gloss":"an intractably barbarous or uncultivated state of nature","ms":[["keliaran"]],"src":"wn"}
+{"en":"wile","pos":"noun","ms":[["tipu daya"],["helah"]],"src":"manual"}
 {"en":"wilful","pos":"adj","gloss":"habitually disposed to disobedience and opposition","ms":[["degil"]],"src":"wn"}
 {"en":"wiliness","pos":"noun","gloss":"shrewdness as demonstrated by being skilled in deception","ms":[["kelicikan"],["licik"],["dalih"],["penipuan"]],"src":"wn"}
 {"en":"Wilkes Land","pos":"noun","gloss":"a coastal region of Antarctica on the Indian Ocean to the south of Australia","ms":[["Wilkes Land"]],"src":"wn"}
@@ -967,6 +981,7 @@
 {"en":"win","pos":"noun","gloss":"something won (especially money)","ms":[["keuntungan"]],"src":"wn"}
 {"en":"win over","pos":"verb","gloss":"make (someone) agree, understand, or realize the truth or validity of something","ms":[["yakin"],["meyakinkan"]],"src":"wn"}
 {"en":"wince","pos":"verb","gloss":"draw back, as with fear or pain","ms":[["merangkak-rangkak"],["menyentak"],["tersentak"]],"src":"wn"}
+{"en":"winch","pos":"noun","ms":[["win"]],"src":"manual"}
 {"en":"Winchester","pos":"noun","gloss":"a city in southern England","ms":[["Winchester"]],"src":"wn"}
 {"en":"wind","pos":"noun","gloss":"movement of air","ms":[["angin"],["bad"],["bayu"],["pawana"],["rih"]],"src":"enwikt"}
 {"en":"wind","pos":"verb","gloss":"to move or cause to move in a sinuous, spiral, or circular course","ms":[["berbelok-belok"],["berkelok-kelok"],["berliku-liku"]],"src":"wn"}
@@ -1009,6 +1024,7 @@
 {"en":"wing","pos":"verb","gloss":"travel through the air","ms":[["terbang"]],"src":"wn"}
 {"en":"winged bean","pos":"noun","gloss":"legume","ms":[["kacang botol"]],"src":"enwikt"}
 {"en":"winged pea","pos":"noun","gloss":"a tuberous twining annual vine bearing clusters of purplish flowers and pods with four jagged wings","ms":[["kacang botor"],["kacang kelisa"]],"src":"wn"}
+{"en":"wingspan","pos":"noun","ms":[["rentang sayap"]],"src":"manual"}
 {"en":"wink","pos":"noun","gloss":"a very short time (as the time it takes the eye to blink or the heart to beat)","ms":[["sekelip mata"],["seketika"],["sekejap"],["sebentar"]],"src":"wn"}
 {"en":"wink","pos":"noun","gloss":"closing one eye quickly as a signal","ms":[["kenyitan"],["kedipan"]],"src":"wn"}
 {"en":"wink","pos":"noun","gloss":"a reflex that closes and opens the eyes rapidly","ms":[["kejapan"],["kerdipan"],["kelipan"],["kedipan"]],"src":"wn"}
@@ -1053,6 +1069,7 @@
 {"en":"wire gauze","pos":"noun","gloss":"finely interwoven wire","ms":[["kasa dawai"]],"src":"enwikt"}
 {"en":"wireless","pos":"adj","gloss":"not having any wires","ms":[["wayarles"],["nirwayar"]],"src":"enwikt"}
 {"en":"wireless","pos":"noun","gloss":"radio","ms":[["radio"],["wayarles"]],"src":"enwikt"}
+{"en":"wiretap","pos":"verb","ms":[["memintas telefon"]],"src":"manual"}
 {"en":"wiry","pos":"adj","gloss":"lean and sinewy","ms":[["kurus"]],"src":"wn"}
 {"en":"Wisconsin","pos":"noun","gloss":"a midwestern state in north central United States","ms":[["Badger State"],["Wisconsin"]],"src":"wn"}
 {"en":"wisdom","pos":"noun","gloss":"element of personal character","ms":[["kebijaksanaan"]],"src":"enwikt"}
@@ -1099,6 +1116,7 @@
 {"en":"withdraw","pos":"verb","gloss":"to take away or take back (something previously given or permitted)","ms":[["tarik balik"]],"src":"enwikt"}
 {"en":"withdrawal","pos":"noun","gloss":"a retraction of a previously held position","ms":[["pengunduran"]],"src":"wn"}
 {"en":"withdrawal","pos":"noun","gloss":"the act of withdrawing","ms":[["penarikan"],["pengunduran"]],"src":"wn"}
+{"en":"withdrawn","pos":"adj","ms":[["pendiam"]],"src":"manual"}
 {"en":"wither","pos":"verb","gloss":"wither, as with a loss of moisture","ms":[["mengkeret"],["layu"],["mengecut"]],"src":"wn"}
 {"en":"wither","pos":"verb","gloss":"lose freshness, vigor, or vitality","ms":[["pudar"],["layu"]],"src":"wn"}
 {"en":"withered","pos":"adj","gloss":"lean and wrinkled by shrinkage as from age or illness","ms":[["berkerepot"],["kecut"]],"src":"wn"}
@@ -1109,6 +1127,7 @@
 {"en":"within","pos":"prep","gloss":"in the scope or range of","ms":[["dalam"]],"src":"enwikt"}
 {"en":"within","pos":"prep","gloss":"before the specified duration ends","ms":[["dalam"]],"src":"enwikt"}
 {"en":"without","pos":"prep","gloss":"not having","ms":[["tanpa"],["tidak ada"],["tidak ber-","followed by noun"],["sonder"]],"src":"enwikt"}
+{"en":"without doubt","pos":"adv","ms":[["tanpa ragu-ragu"],["tidak syak lagi"]],"src":"manual"}
 {"en":"withstand","pos":"verb","gloss":"resist or confront with resistance","ms":[["menantang"],["menentang"],["melawan"]],"src":"wn"}
 {"en":"withstand","pos":"verb","gloss":"stand up or offer resistance to somebody or something","ms":[["tahan"]],"src":"wn"}
 {"en":"withstander","pos":"noun","gloss":"a fighter who holds out against attack","ms":[["penjaga"]],"src":"wn"}
@@ -1148,6 +1167,8 @@
 {"en":"woman of the street","pos":"noun","gloss":"a woman who engages in sexual intercourse for money","ms":[["pelacur"]],"src":"wn"}
 {"en":"womanhood","pos":"noun","gloss":"the state of being an adult woman","ms":[["kewanitaan"]],"src":"wn"}
 {"en":"womanhood","pos":"noun","gloss":"the status of a woman","ms":[["kewanitaan"]],"src":"wn"}
+{"en":"womanise","pos":"verb","ms":[["mengejar perempuan"]],"src":"manual"}
+{"en":"womanize","pos":"verb","ms":[["mengejar perempuan"]],"src":"manual"}
 {"en":"womankind","pos":"noun","gloss":"women as distinguished from men","ms":[["kaum wanita"]],"src":"wn"}
 {"en":"womanly","pos":"adj","gloss":"befitting or characteristic of a woman especially a mature woman","ms":[["feminin"],["kewanitaan"]],"src":"wn"}
 {"en":"womb","pos":"noun","gloss":"uterus","ms":[["rahim"],["peranakan"],["kandung"],["kandungan"],["uterus"]],"src":"enwikt"}
@@ -1171,6 +1192,7 @@
 {"en":"wont","pos":"noun","gloss":"an established custom","ms":[["tabiat"],["kebiasaan"]],"src":"wn"}
 {"en":"wonted","pos":"adj","gloss":"commonly used or practiced","ms":[["kelaziman"],["kebiasaan"],["selalu"],["lazim"]],"src":"wn"}
 {"en":"wonton","pos":"noun","gloss":"a Chinese dumpling filled with spiced minced pork","ms":[["pangsit"]],"src":"wn"}
+{"en":"woo","pos":"verb","ms":[["memikat"],["memujuk"]],"src":"manual"}
 {"en":"wood","pos":"noun","gloss":"substance","ms":[["kayu"]],"src":"enwikt"}
 {"en":"wood","pos":"noun","gloss":"wood from a particular species","ms":[["kayu"]],"src":"enwikt"}
 {"en":"wood alcohol","pos":"noun","gloss":"a light volatile flammable poisonous liquid alcohol","ms":[["metanol"]],"src":"wn"}
@@ -1181,6 +1203,7 @@
 {"en":"wood sorrel","pos":"noun","gloss":"any plant or flower of the genus Oxalis","ms":[["duit"],["wang"]],"src":"wn"}
 {"en":"wood spirit","pos":"noun","gloss":"a light volatile flammable poisonous liquid alcohol","ms":[["metanol"]],"src":"wn"}
 {"en":"wood sugar","pos":"noun","gloss":"a sugar extracted from wood or straw","ms":[["xilosa"]],"src":"wn"}
+{"en":"woodcarver","pos":"noun","ms":[["pengukir kayu"]],"src":"manual"}
 {"en":"wooden","pos":"adj","gloss":"made or consisting of (entirely or in part) or employing wood","ms":[["kayu"]],"src":"wn"}
 {"en":"woodland","pos":"noun","gloss":"land that is covered with trees and shrubs","ms":[["rimba"],["hutan"]],"src":"wn"}
 {"en":"woodlet","pos":"noun","gloss":"garden consisting of a small cultivated wood without undergrowth","ms":[["dusun"],["belukar"],["kebun"]],"src":"wn"}
@@ -1198,6 +1221,7 @@
 {"en":"wool","pos":"noun","gloss":"hair of sheep, etc.","ms":[["wul"],["suf"]],"src":"enwikt"}
 {"en":"wool fat","pos":"noun","gloss":"a yellow viscous animal oil extracted from wool","ms":[["lanolin"]],"src":"wn"}
 {"en":"wool grease","pos":"noun","gloss":"a yellow viscous animal oil extracted from wool","ms":[["lanolin"]],"src":"wn"}
+{"en":"woolen","pos":"adj","ms":[["bulu biri-biri"]],"src":"manual"}
 {"en":"woolgather","pos":"verb","gloss":"have a daydream","ms":[["bermimpi"],["melamun"]],"src":"wn"}
 {"en":"woozy","pos":"adj","gloss":"having or causing a whirling sensation","ms":[["pening"],["pitam"]],"src":"wn"}
 {"en":"Worcester","pos":"noun","gloss":"an industrial and university city in central Massachusetts to the west of Boston","ms":[["Worcester"]],"src":"wn"}
@@ -1398,6 +1422,7 @@
 {"en":"write","pos":"verb","gloss":"to form letters, etc.","ms":[["tulis"]],"src":"enwikt"}
 {"en":"write down","pos":"verb","gloss":"put down in writing","ms":[["memaktubkan"],["menuliskan"]],"src":"wn"}
 {"en":"write down","pos":"verb","gloss":"reduce the estimated value of something","ms":[["menuliskan"]],"src":"wn"}
+{"en":"write off","pos":"verb","ms":[["menghapus kira"]],"src":"manual"}
 {"en":"write up","pos":"noun","gloss":"a short account of the news","ms":[["huraian"],["laporan"]],"src":"wn"}
 {"en":"writer","pos":"noun","gloss":"person who writes; an author","ms":[["penulis"],["pengarang"],["mualif"],["katib"]],"src":"enwikt"}
 {"en":"writhe","pos":"verb","gloss":"to move in a twisting or contorted motion, (especially when struggling)","ms":[["meliuk"],["geliang"],["keruit"],["gelut"]],"src":"wn"}

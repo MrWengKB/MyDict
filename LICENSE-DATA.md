@@ -37,6 +37,10 @@
 >
 > The name of Princeton University or Princeton may not be used in advertising or publicity pertaining to distribution of the software and/or database. Title to copyright in this software, database and any associated documentation shall at all times remain with Princeton University and LICENSEE agrees to preserve same.
 
+## MyDict (`src: manual`)
+
+- Corrections and additions made for this dictionary. They come from neither Wiktionary nor Wordnet Bahasa, and no copyrighted dictionary was copied for them.
+
 ## Other
 
 - `js/forms.js` is a copy from EnDict.

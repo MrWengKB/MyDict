@@ -86,6 +86,7 @@
 {"en":"Gallipoli","pos":"name","gloss":"peninsula in Turkey","ms":[["Gallipoli"]],"src":"enwikt"}
 {"en":"Gallipoli","pos":"name","gloss":"town in Italy","ms":[["Gallipoli"]],"src":"enwikt"}
 {"en":"gallium","pos":"noun","gloss":"chemical element","ms":[["galium"]],"src":"enwikt"}
+{"en":"gallivant","pos":"verb","ms":[["merayau-rayau"]],"src":"manual"}
 {"en":"gallon","pos":"noun","gloss":"United States liquid unit equal to 4 quarts or 3.785 liters","ms":[["gelen"]],"src":"wn"}
 {"en":"gallon","pos":"noun","gloss":"a British imperial capacity measure (liquid or dry) equal to 4 quarts or 4.545 liters","ms":[["galon"],["gelen"]],"src":"wn"}
 {"en":"gallop","pos":"noun","gloss":"a fast gait of a horse","ms":[["pacuan"]],"src":"wn"}
@@ -147,7 +148,9 @@
 {"en":"Ganges","pos":"noun","gloss":"an Asian river","ms":[["Sungai Ganges"]],"src":"wn"}
 {"en":"Ganges River","pos":"noun","gloss":"an Asian river","ms":[["Sungai Ganges"]],"src":"wn"}
 {"en":"gangland","pos":"noun","gloss":"underworld organizations","ms":[["mafia"]],"src":"wn"}
+{"en":"gangling","pos":"adj","ms":[["tinggi kurus"]],"src":"manual"}
 {"en":"ganglion","pos":"noun","gloss":"an encapsulated neural structure consisting of a collection of cell bodies or neurons","ms":[["ganglion"]],"src":"wn"}
+{"en":"gangly","pos":"adj","ms":[["tinggi kurus"]],"src":"manual"}
 {"en":"gangplank","pos":"noun","gloss":"a temporary bridge for getting on and off a vessel at dockside","ms":[["lawa"]],"src":"wn"}
 {"en":"gangrene","pos":"noun","gloss":"necrotic tissue","ms":[["gangren"]],"src":"wn"}
 {"en":"gangster","pos":"noun","gloss":"street gang member","ms":[["gengster"]],"src":"enwikt"}
@@ -173,6 +176,7 @@
 {"en":"garbage truck","pos":"noun","gloss":"waste collection vehicle","ms":[["lori sampah"],["trak sampah"]],"src":"enwikt"}
 {"en":"garbanzo","pos":"noun","gloss":"large white roundish Asiatic legume","ms":[["kacang arab"]],"src":"wn"}
 {"en":"garble","pos":"verb","gloss":"make false by mutilation or addition","ms":[["memutarbalikkan"],["menggeliat"],["memutarbelitkan"]],"src":"wn"}
+{"en":"garbled","pos":"adj","ms":[["bercelaru"]],"src":"manual"}
 {"en":"garboil","pos":"noun","gloss":"a state of commotion and noise and confusion","ms":[["kegamatan"],["gamat"],["rusuhan"]],"src":"wn"}
 {"en":"garden","pos":"noun","gloss":"piece of land outside with flowers and plants","ms":[["taman"],["kebun"]],"src":"enwikt"}
 {"en":"garden","pos":"verb","gloss":"work in the garden","ms":[["berkebun"]],"src":"wn"}
@@ -242,6 +246,7 @@
 {"en":"gastronomy","pos":"noun","gloss":"a particular style of cookery (as of a region)","ms":[["gastronomi"]],"src":"wn"}
 {"en":"gastronomy","pos":"noun","gloss":"the art and practice of choosing and preparing and eating good food","ms":[["gastronomi"]],"src":"wn"}
 {"en":"gate","pos":"noun","gloss":"door-like structure outside","ms":[["pintu pagar"],["gerbang"]],"src":"enwikt"}
+{"en":"gatekeeper","pos":"noun","ms":[["penjaga pintu"]],"src":"manual"}
 {"en":"gateway","pos":"noun","gloss":"an entrance that can be closed by a gate","ms":[["gerbang"],["pintu"]],"src":"wn"}
 {"en":"Gateway to the West","pos":"noun","gloss":"the largest city in Missouri","ms":[["Saint Louis"],["St. Louis"]],"src":"wn"}
 {"en":"gather","pos":"verb","gloss":"assemble or get together","ms":[["berhimpun"],["berkelompok"]],"src":"wn"}
@@ -297,9 +302,11 @@
 {"en":"GDR","pos":"name","gloss":"German Democratic Republic","ms":[["RDJ"]],"src":"enwikt"}
 {"en":"Ge","pos":"noun","gloss":"a brittle grey crystalline element that is a semiconducting metalloid (resembling silicon) used in transistors","ms":[["germanium"]],"src":"wn"}
 {"en":"gear","pos":"noun","gloss":"configuration of the transmission of a motor car so as to achieve a particular ratio of engine to axle torque","ms":[["gear"]],"src":"enwikt"}
+{"en":"gear box","pos":"noun","ms":[["kotak gear"]],"src":"manual"}
 {"en":"gear mechanism","pos":"noun","gloss":"a mechanism for transmitting motion for some specific purpose (as the steering gear of a vehicle)","ms":[["gear"]],"src":"wn"}
 {"en":"gear up","pos":"verb","gloss":"make ready or suitable or equip in advance for a particular purpose or for some use, event, etc","ms":[["bersiap"],["mempersiapkan"],["sedia"],["bersedia"],["menyiapkan"]],"src":"wn"}
 {"en":"gear wheel","pos":"noun","gloss":"wheel with a toothed rim","ms":[["gigi roda"]],"src":"enwikt"}
+{"en":"gearbox","pos":"noun","ms":[["kotak gear"]],"src":"manual"}
 {"en":"geared wheel","pos":"noun","gloss":"a toothed wheel that engages another toothed mechanism in order to change the speed or direction of …","ms":[["gear"]],"src":"wn"}
 {"en":"gearing","pos":"noun","gloss":"wheelwork consisting of a connected set of rotating gears by which force is transmitted or motion or torque …","ms":[["kereta api"]],"src":"wn"}
 {"en":"geartrain","pos":"noun","gloss":"wheelwork consisting of a connected set of rotating gears by which force is transmitted or motion or torque …","ms":[["kereta api"]],"src":"wn"}
@@ -339,6 +346,7 @@
 {"en":"general","pos":"noun","gloss":"military rank","ms":[["jeneral"]],"src":"enwikt"}
 {"en":"General Agreement on Tariffs and Trade","pos":"noun","gloss":"a United Nations agency created by a multinational treaty to promote trade by the reduction of tariffs and …","ms":[["GATT"]],"src":"wn"}
 {"en":"general anatomy","pos":"noun","gloss":"the branch of morphology that deals with the structure of animals","ms":[["anatomi"]],"src":"wn"}
+{"en":"general assembly","pos":"noun","ms":[["perhimpunan agung"]],"src":"manual"}
 {"en":"general election","pos":"noun","gloss":"election held in all or most constituencies within a region or nation","ms":[["pilihan raya umum"]],"src":"enwikt"}
 {"en":"general knowledge","pos":"noun","gloss":"knowledge that is available to anyone","ms":[["pengetahuan umum"]],"src":"wn"}
 {"en":"general officer","pos":"noun","gloss":"officers in the Army or Air Force or Marines above the rank of colonel","ms":[["jeneral"]],"src":"wn"}
@@ -492,6 +500,7 @@
 {"en":"geomorphology","pos":"noun","gloss":"the study of landforms","ms":[["kaji bentuk bumi"],["geomorfologi"]],"src":"enwikt"}
 {"en":"geophysical science","pos":"noun","gloss":"geology that uses physical principles to study properties of the earth","ms":[["geofizik"]],"src":"wn"}
 {"en":"geophysics","pos":"noun","gloss":"geology that uses physical principles to study properties of the earth","ms":[["geofizik"]],"src":"wn"}
+{"en":"geopolitical","pos":"adj","ms":[["geopolitik"]],"src":"manual"}
 {"en":"geopolitics","pos":"noun","gloss":"the study of the effects of economic geography on the powers of the state","ms":[["geopolitik"]],"src":"wn"}
 {"en":"George Town","pos":"name","gloss":"capital of Penang, Malaysia","ms":[["George Town"]],"src":"enwikt"}
 {"en":"George Town","pos":"noun","gloss":"the capital of the Cayman Islands","ms":[["George Town"]],"src":"wn"}
@@ -535,6 +544,7 @@
 {"en":"gerontology","pos":"noun","gloss":"the branch of medical science that deals with diseases and problems specific to old people","ms":[["gerontologi"]],"src":"wn"}
 {"en":"Gestapo","pos":"noun","gloss":"the secret state police in Nazi Germany","ms":[["Gestapo"]],"src":"wn"}
 {"en":"gestation","pos":"noun","gloss":"the state of being pregnant","ms":[["kehamilan"]],"src":"wn"}
+{"en":"gesticulate","pos":"verb","ms":[["menggerak-gerakkan tangan"]],"src":"manual"}
 {"en":"gesture","pos":"verb","gloss":"show, express or direct through movement","ms":[["mengisyaratkan"]],"src":"wn"}
 {"en":"gesture","pos":"noun","gloss":"motion of hands or body to emphasize or help to express a thought or feeling","ms":[["kial"],["isyarat"]],"src":"wn"}
 {"en":"gesture","pos":"noun","gloss":"the use of movements (especially of the hands) to communicate familiar or prearranged signals","ms":[["gerak"],["gerakan"],["isyarat"]],"src":"wn"}
@@ -546,6 +556,7 @@
 {"en":"get a line","pos":"verb","gloss":"get to know or become aware of, usually accidentally","ms":[["menyedari"],["mendengar"],["belajar"]],"src":"wn"}
 {"en":"get across","pos":"verb","gloss":"become clear or enter one's consciousness or emotions","ms":[["terjeblos"]],"src":"wn"}
 {"en":"get across","pos":"verb","gloss":"travel across or pass over","ms":[["menyeberang"],["lintas"],["melalui"],["menyeberangi"]],"src":"wn"}
+{"en":"get ahead","pos":"verb","ms":[["maju"],["berjaya"]],"src":"manual"}
 {"en":"get along","pos":"verb","gloss":"proceed or get along","ms":[["maju"]],"src":"wn"}
 {"en":"get along","pos":"verb","gloss":"develop in a positive way","ms":[["maju"]],"src":"wn"}
 {"en":"get at","pos":"verb","gloss":"reach or gain access to","ms":[["mengakses"]],"src":"wn"}
@@ -695,6 +706,7 @@
 {"en":"girlfriend","pos":"noun","gloss":"a female partner in a romantic relationship","ms":[["teman perempuan"]],"src":"enwikt"}
 {"en":"girlfriend","pos":"noun","gloss":"a female friend","ms":[["teman perempuan"],["kawan perempuan"]],"src":"enwikt"}
 {"en":"Gironde","pos":"noun","gloss":"the French moderate political party that was in power (1791-1793) during the French Revolution","ms":[["Gironde"]],"src":"wn"}
+{"en":"girth","pos":"noun","ms":[["lilitan"]],"src":"manual"}
 {"en":"gismo","pos":"noun","gloss":"something unspecified whose name is either forgotten or not known","ms":[["anu"]],"src":"wn"}
 {"en":"gismo","pos":"noun","gloss":"a device or control that is very useful for a particular job","ms":[["acang"],["gawai"],["alat"]],"src":"wn"}
 {"en":"gist","pos":"noun","gloss":"the central meaning or theme of a speech or literary work","ms":[["inti sari"],["inti"],["sari"],["teras"]],"src":"wn"}
@@ -711,7 +723,9 @@
 {"en":"give in","pos":"verb","gloss":"yield to another's wish or opinion","ms":[["berserah"],["menurut"],["tunduk"]],"src":"wn"}
 {"en":"give notice","pos":"verb","gloss":"terminate the employment of","ms":[["bisa"]],"src":"wn"}
 {"en":"give notice","pos":"verb","gloss":"inform (somebody) of something","ms":[["memaklumkan"]],"src":"wn"}
+{"en":"give off","pos":"verb","ms":[["mengeluarkan"]],"src":"manual"}
 {"en":"give out","pos":"verb","gloss":"stop operating or functioning","ms":[["mengurang"],["lemah"]],"src":"wn"}
+{"en":"give rise","pos":"verb","ms":[["menimbulkan"]],"src":"manual"}
 {"en":"give suck","pos":"verb","gloss":"give suck to","ms":[["menyusui"]],"src":"wn"}
 {"en":"give thanks","pos":"verb","gloss":"express gratitude or show appreciation to","ms":[["terima kasih"],["berterima kasih"]],"src":"wn"}
 {"en":"give the axe","pos":"verb","gloss":"terminate the employment of","ms":[["bisa"]],"src":"wn"}
@@ -787,6 +801,7 @@
 {"en":"glasshouse","pos":"noun","gloss":"a building with glass walls and roof","ms":[["tapak semaian"],["rumah hijau"]],"src":"wn"}
 {"en":"glassy","pos":"adj","gloss":"resembling glass in smoothness and shininess and slickness","ms":[["berkaca-kaca"]],"src":"wn"}
 {"en":"glaucoma","pos":"noun","gloss":"an eye disease that damages the optic nerve and impairs vision (sometimes progressing to blindness)","ms":[["glaukoma"]],"src":"wn"}
+{"en":"glaze","pos":"noun","ms":[["sepuh"],["glais"]],"src":"manual"}
 {"en":"gleam","pos":"noun","gloss":"an appearance of reflected light","ms":[["bahang"],["pijar"],["kilat"]],"src":"wn"}
 {"en":"gleam","pos":"noun","gloss":"a flash of light (especially reflected light)","ms":[["kilat"]],"src":"wn"}
 {"en":"gleam","pos":"verb","gloss":"be shiny, as if wet","ms":[["kilat"],["berkilat-kilat"],["berkilatan"],["berkilau-kilauan"]],"src":"wn"}
@@ -853,6 +868,7 @@
 {"en":"gloomy","pos":"adj","gloss":"filled with melancholy and despondency","ms":[["bermuram"],["lemah semangat"]],"src":"wn"}
 {"en":"gloomy","pos":"adj","gloss":"causing dejection","ms":[["menderita"],["sugul"],["murung"],["muram"]],"src":"wn"}
 {"en":"glop","pos":"noun","gloss":"any gummy shapeless matter","ms":[["lendir"]],"src":"wn"}
+{"en":"glorification","pos":"noun","ms":[["pengagungan"]],"src":"manual"}
 {"en":"glorify","pos":"verb","gloss":"praise, glorify, or honor","ms":[["mengagungkan"],["meluhurkan"],["mendewakan"],["menjayakan"],["memuliakan"]],"src":"wn"}
 {"en":"glorify","pos":"verb","gloss":"bestow glory upon","ms":[["mendewa-dewakan"],["mengagung-agungkan"],["mendewakan"],["menjayakan"]],"src":"wn"}
 {"en":"glorify","pos":"verb","gloss":"elevate or idealize, in allusion to Christ's transfiguration","ms":[["menjayakan"],["memuliakan"]],"src":"wn"}
@@ -930,6 +946,7 @@
 {"en":"gnawer","pos":"noun","gloss":"relatively small placental mammals having a single pair of constantly growing incisor teeth specialized for …","ms":[["rodensia"]],"src":"wn"}
 {"en":"gnetum","pos":"noun","gloss":"small tropical tree with tiered branches and divaricate branchlets having broad glossy dark green leaves","ms":[["belinjo"],["melinjo"]],"src":"wn"}
 {"en":"Gnetum gnemon","pos":"noun","gloss":"small tropical tree with tiered branches and divaricate branchlets having broad glossy dark green leaves","ms":[["belinjo"],["melinjo"]],"src":"wn"}
+{"en":"gnome","pos":"noun","ms":[["orang kerdil"]],"src":"manual"}
 {"en":"gnomon","pos":"noun","gloss":"object used to tell time by the shadow it casts when the sun shines on it","ms":[["paku bayang"]],"src":"enwikt"}
 {"en":"Gnosticism","pos":"noun","gloss":"a religious orientation advocating gnosis as the way to release a person's spiritual element","ms":[["Gnostikisme"]],"src":"wn"}
 {"en":"gnu","pos":"noun","gloss":"large antelope of the genus Connochaetes","ms":[["gnu"]],"src":"enwikt"}
@@ -984,6 +1001,7 @@
 {"en":"go to hell","pos":"verb","gloss":"to be ruined, become useless","ms":[["pergi mampus"]],"src":"enwikt"}
 {"en":"go to hell","pos":"verb","gloss":"interjection","ms":[["pergi mampus"]],"src":"enwikt"}
 {"en":"go to sleep","pos":"verb","gloss":"prepare for sleep","ms":[["tidur"]],"src":"wn"}
+{"en":"go to war","pos":"verb","ms":[["berperang"]],"src":"manual"}
 {"en":"go under","pos":"verb","gloss":"go under","ms":[["turun"],["menenangkan"]],"src":"wn"}
 {"en":"go up","pos":"verb","gloss":"move upward","ms":[["ke atas"],["menaik"],["timbul"]],"src":"wn"}
 {"en":"go up","pos":"verb","gloss":"increase in value or to a higher point","ms":[["kenaikan"],["menaik"],["terbit"],["meningkat"]],"src":"wn"}
@@ -1039,6 +1057,7 @@
 {"en":"godsend","pos":"noun","gloss":"a sudden happening that brings good fortune (as a sudden opportunity to make money)","ms":[["tuah"],["bonanza"],["rezeki"],["keuntungan"]],"src":"wn"}
 {"en":"Godwin Austen","pos":"noun","gloss":"a mountain peak in the Karakoram Range in northern Kashmir","ms":[["K2"]],"src":"wn"}
 {"en":"Goeteborg","pos":"noun","gloss":"a port in southwestern Sweden","ms":[["Goeteborg"],["Goteborg"],["Gothenburg"]],"src":"wn"}
+{"en":"goggle","pos":"verb","ms":[["membeliakkan mata"]],"src":"manual"}
 {"en":"goggle box","pos":"noun","gloss":"an electronic device that receives television signals and displays them on a screen","ms":[["TV"],["televisyen"]],"src":"wn"}
 {"en":"Gogh","pos":"noun","gloss":"Dutch Post-impressionist painter noted for his use of color (1853-1890)","ms":[["Gogh"]],"src":"wn"}
 {"en":"going","pos":"noun","gloss":"the act of departing","ms":[["pergi"],["berangkat"],["bertolak"],["keberangkatan"],["tinggal"]],"src":"wn"}
@@ -1151,11 +1170,13 @@
 {"en":"good news","pos":"noun","gloss":"something positive","ms":[["kabar gembira"]],"src":"enwikt"}
 {"en":"good night","pos":"phrase","gloss":"a farewell","ms":[["selamat malam"]],"src":"enwikt"}
 {"en":"Good Shepherd","pos":"noun","gloss":"a teacher and prophet born in Bethlehem and active in Nazareth","ms":[["Christ"],["Deliverer"],["Good Shepherd"],["Jesus"],["Jesus Christ"],["Redeemer"]],"src":"wn"}
+{"en":"good will","pos":"noun","ms":[["muhibah"]],"src":"manual"}
 {"en":"good word","pos":"noun","gloss":"something that recommends (or expresses commendation of) a person or thing as worthy or desirable","ms":[["perakuan"],["syor"],["cadangan"]],"src":"wn"}
 {"en":"good-hearted","pos":"adj","gloss":"showing or motivated by sympathy and understanding and generosity","ms":[["simpati"],["bersimpati"]],"src":"wn"}
 {"en":"good-humored","pos":"adj","gloss":"disposed to please","ms":[["mesra"]],"src":"wn"}
 {"en":"good-humoured","pos":"adj","gloss":"disposed to please","ms":[["mesra"]],"src":"wn"}
 {"en":"good-looking","pos":"adj","gloss":"pleasing in appearance especially by reason of conformity to ideals of form and proportion","ms":[["lawa"],["kacak"],["tampan"]],"src":"wn"}
+{"en":"good-tempered","pos":"adj","ms":[["penyabar"]],"src":"manual"}
 {"en":"goodbye","pos":"intj","gloss":"farewell","ms":[["selamat tinggal","by those leaving"],["selamat jalan","to those leaving"],["jumpa lagi","by either"]],"src":"enwikt"}
 {"en":"goodbye","pos":"noun","gloss":"an utterance of goodbye","ms":[["ucapan selamat tinggal"]],"src":"enwikt"}
 {"en":"goodish","pos":"adj","gloss":"large in amount or extent or degree","ms":[["lumayan"]],"src":"wn"}
@@ -1682,17 +1703,20 @@
 {"en":"gross profit","pos":"noun","gloss":"(finance) the net sales minus the cost of goods and services sold","ms":[["sisi"],["jidar"]],"src":"wn"}
 {"en":"gross profit margin","pos":"noun","gloss":"(finance) the net sales minus the cost of goods and services sold","ms":[["sisi"],["jidar"]],"src":"wn"}
 {"en":"gross ton","pos":"noun","gloss":"a British unit of weight equivalent to 2240 pounds","ms":[["tan"],["ton"]],"src":"wn"}
+{"en":"grossly","pos":"adv","ms":[["amat"],["terlampau"]],"src":"manual"}
 {"en":"grot","pos":"noun","gloss":"a small cave (usually with attractive features)","ms":[["gua"]],"src":"wn"}
 {"en":"grotesque","pos":"adj","gloss":"distorted and unnatural in shape or size","ms":[["ganjil"],["aneh"]],"src":"wn"}
 {"en":"grotesque","pos":"adj","gloss":"ludicrously odd","ms":[["fantastik"],["ajaib"]],"src":"wn"}
 {"en":"grotto","pos":"noun","gloss":"small cave","ms":[["groto"]],"src":"enwikt"}
 {"en":"grouch","pos":"verb","gloss":"show one's unhappiness or critical attitude","ms":[["merajuk"],["sungut"],["menggerutu"],["merengut"]],"src":"wn"}
+{"en":"grouchy","pos":"adj","ms":[["perengus"]],"src":"manual"}
 {"en":"ground","pos":"verb","gloss":"fix firmly and stably","ms":[["berlabuh"]],"src":"wn"}
 {"en":"ground","pos":"noun","gloss":"the solid part of the earth's surface","ms":[["buana"],["darat"],["tanah"],["daratan"],["bumi"]],"src":"wn"}
 {"en":"ground","pos":"noun","gloss":"a rational motive for a belief or action","ms":[["motif"],["sebab"],["alasan"]],"src":"wn"}
 {"en":"ground","pos":"noun","gloss":"the loose soft material that makes up a large part of the land surface","ms":[["bumi"],["tanah"]],"src":"wn"}
 {"en":"ground floor","pos":"noun","gloss":"floor of a building closest to ground level","ms":[["tingkat bawah"]],"src":"enwikt"}
 {"en":"ground forces","pos":"noun","gloss":"a permanent organization of the military land forces of a nation or state","ms":[["angkatan darat"],["tentera"]],"src":"wn"}
+{"en":"ground level","pos":"noun","ms":[["aras tanah"]],"src":"manual"}
 {"en":"ground tackle","pos":"noun","gloss":"a mechanical device that prevents a vessel from moving","ms":[["sauh"],["jangkar"]],"src":"wn"}
 {"en":"ground-effect machine","pos":"noun","gloss":"a craft capable of moving over water or land on a cushion of air created by jet engines","ms":[["hoverkraf"]],"src":"wn"}
 {"en":"ground-emplaced mine","pos":"noun","gloss":"an explosive mine hidden underground","ms":[["periuk api"]],"src":"wn"}
@@ -1801,6 +1825,8 @@
 {"en":"guess","pos":"verb","gloss":"to solve by a correct conjecture","ms":[["agak"],["anggar"]],"src":"enwikt"}
 {"en":"guess","pos":"noun","gloss":"a message expressing an opinion based on incomplete evidence","ms":[["terkaan"],["agakan"],["sangkaan"],["tekaan"],["dugaan"]],"src":"wn"}
 {"en":"guess","pos":"noun","gloss":"an estimate based on little or no information","ms":[["tekaan"]],"src":"wn"}
+{"en":"guessing","pos":"noun","ms":[["tekaan"]],"src":"manual"}
+{"en":"guesswork","pos":"noun","ms":[["tekaan"],["agakan"]],"src":"manual"}
 {"en":"guest","pos":"noun","gloss":"recipient of hospitality","ms":[["tetamu"]],"src":"enwikt"}
 {"en":"guff","pos":"noun","gloss":"unacceptable behavior (especially ludicrously false statements)","ms":[["mengarut"],["borak"]],"src":"wn"}
 {"en":"guggle","pos":"verb","gloss":"flow in an irregular current with a bubbling noise","ms":[["menggelobok"],["membuak"],["membual"]],"src":"wn"}
@@ -1832,6 +1858,7 @@
 {"en":"guilty","pos":"adj","gloss":"judged to have committed a crime","ms":[["bersalah"]],"src":"enwikt"}
 {"en":"Guine-Bissau","pos":"noun","gloss":"a republic on the northwestern coast of Africa","ms":[["Guine-Bissau"],["Guinea Bissau"],["Guinea-Bissau"],["Portuguese Guinea"]],"src":"wn"}
 {"en":"Guinea","pos":"noun","gloss":"a republic in western Africa on the Atlantic","ms":[["French Guinea"]],"src":"wn"}
+{"en":"guinea fowl","pos":"noun","ms":[["ayam mutiara"]],"src":"manual"}
 {"en":"guinea pig","pos":"noun","gloss":"rodent","ms":[["marmut"],["tikus belanda"],["argus"],["arkus"]],"src":"enwikt"}
 {"en":"Guinea-Bissau","pos":"noun","gloss":"a republic on the northwestern coast of Africa","ms":[["Guine-Bissau"],["Guinea Bissau"],["Guinea-Bissau"],["Portuguese Guinea"]],"src":"wn"}
 {"en":"guise","pos":"noun","gloss":"an artful or simulated semblance","ms":[["pura-pura"],["muslihat"]],"src":"wn"}
@@ -1875,6 +1902,7 @@
 {"en":"gull","pos":"verb","gloss":"fool or hoax","ms":[["tertipu"]],"src":"wn"}
 {"en":"gullet","pos":"noun","gloss":"the passage between the pharynx and the stomach","ms":[["esofagus"],["gulet"],["kerongkongan"],["tekak"],["kerongkong"]],"src":"wn"}
 {"en":"gullible","pos":"adj","gloss":"easily deceived or duped, naive","ms":[["lurus bendul"],["lurus macam bendul"]],"src":"enwikt"}
+{"en":"gully","pos":"noun","ms":[["galur"]],"src":"manual"}
 {"en":"gulp","pos":"verb","gloss":"to swallow hurriedly or greedily or in one draught","ms":[["menggogok"],["reguk"]],"src":"wn"}
 {"en":"gulp","pos":"verb","gloss":"utter or make a noise, as when swallowing too quickly","ms":[["telan"]],"src":"wn"}
 {"en":"Gulu","pos":"noun","gloss":"a city in northern Uganda","ms":[["Gulu"]],"src":"wn"}
@@ -1900,6 +1928,7 @@
 {"en":"gunk","pos":"noun","gloss":"any thick, viscous matter","ms":[["lumut"],["lendir"],["lumpur"]],"src":"wn"}
 {"en":"gunman","pos":"noun","gloss":"a professional killer who uses a gun","ms":[["penjenayah"],["perompak"]],"src":"wn"}
 {"en":"gunman","pos":"noun","gloss":"a person who shoots a gun (as regards their ability)","ms":[["penembak"],["penjenayah"]],"src":"wn"}
+{"en":"gunner","pos":"noun","ms":[["penembak meriam"]],"src":"manual"}
 {"en":"gunny sack","pos":"noun","gloss":"sack made from burlap","ms":[["karung guni"]],"src":"enwikt"}
 {"en":"gunpowder","pos":"noun","gloss":"explosive mixture","ms":[["masiu"],["mensiu"]],"src":"enwikt"}
 {"en":"gunshot","pos":"noun","gloss":"the act of shooting a gun","ms":[["tembakan"]],"src":"wn"}

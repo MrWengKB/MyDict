@@ -30,6 +30,7 @@
 {"en":"abandon","pos":"verb","gloss":"give up with the intent of never claiming again","ms":[["buang"],["menyerah"]],"src":"wn"}
 {"en":"abandon","pos":"verb","gloss":"leave behind empty","ms":[["mengosongkan"]],"src":"wn"}
 {"en":"abandoned","pos":"adj","gloss":"forsaken by owner or inhabitants","ms":[["terabai"],["tinggal"],["lengang"],["sunyi"]],"src":"wn"}
+{"en":"abandonment","pos":"noun","ms":[["pengabaian"],["peninggalan"]],"src":"manual"}
 {"en":"abase","pos":"verb","gloss":"cause to feel shame","ms":[["malu"],["memalukan"]],"src":"wn"}
 {"en":"abasement","pos":"noun","gloss":"the act of abasing","ms":[["penghinaan"]],"src":"enwikt"}
 {"en":"abash","pos":"verb","gloss":"cause to be embarrassed","ms":[["memalukan"]],"src":"wn"}
@@ -76,10 +77,12 @@
 {"en":"aberrancy","pos":"noun","gloss":"a state or condition markedly different from the norm","ms":[["ketidaksamaan"],["kelainan"]],"src":"wn"}
 {"en":"aberrant","pos":"adj","gloss":"deviating from the norm","ms":[["menyimpang"]],"src":"enwikt"}
 {"en":"aberration","pos":"noun","gloss":"a state or condition markedly different from the norm","ms":[["ketidaksamaan"],["kelainan"]],"src":"wn"}
+{"en":"abet","pos":"verb","gloss":"help someone to do wrong","ms":[["bersubahat"],["bersekongkol"]],"src":"manual"}
 {"en":"abetment","pos":"noun","gloss":"act of abetting a crime","ms":[["persubahatan"]],"src":"enwikt"}
 {"en":"abeyance","pos":"noun","gloss":"temporary cessation or suspension","ms":[["penggantungan"]],"src":"wn"}
 {"en":"abhor","pos":"verb","gloss":"find repugnant","ms":[["menyampah"],["membenci"],["meluat"],["benci"]],"src":"wn"}
 {"en":"abhorrence","pos":"noun","gloss":"hate coupled with disgust","ms":[["kengerian"]],"src":"wn"}
+{"en":"abhorrent","pos":"adj","ms":[["menjijikkan"]],"src":"manual"}
 {"en":"abidance","pos":"noun","gloss":"acting according to certain accepted standards","ms":[["pematuhan"],["keselarasan"]],"src":"wn"}
 {"en":"abide","pos":"verb","gloss":"dwell","ms":[["tinggal dalam"],["duduk"]],"src":"enwikt"}
 {"en":"abide by","pos":"verb","gloss":"act in accordance with someone's rules, commands, or wishes","ms":[["akur"],["mematuhi"],["turut"]],"src":"wn"}
@@ -129,6 +132,7 @@
 {"en":"abolishment","pos":"noun","gloss":"the act of abolishing a system or practice or institution (especially abolishing slavery)","ms":[["pembubaran"],["pembatalan"]],"src":"wn"}
 {"en":"abolition","pos":"noun","gloss":"the act of abolishing a system or practice or institution (especially abolishing slavery)","ms":[["pembubaran"],["pemansuhan"],["pembatalan"]],"src":"wn"}
 {"en":"abomasum","pos":"noun","gloss":"fourth or digestive stomach of a ruminant","ms":[["abomasum"]],"src":"enwikt"}
+{"en":"abominable","pos":"adj","ms":[["keji"],["menjijikkan"]],"src":"manual"}
 {"en":"abominable snowman","pos":"noun","gloss":"a large hairy humanoid creature said to live in the Himalayas","ms":[["yeti"]],"src":"wn"}
 {"en":"abominably","pos":"adv","gloss":"in a terrible manner","ms":[["teruk"],["bukan main"],["amat"]],"src":"wn"}
 {"en":"abominate","pos":"verb","gloss":"find repugnant","ms":[["menyampah"],["membenci"],["meluat"],["benci"]],"src":"wn"}
@@ -145,6 +149,7 @@
 {"en":"abort","pos":"verb","gloss":"terminate a pregnancy by undergoing an abortion","ms":[["menggugurkan"]],"src":"wn"}
 {"en":"abortion","pos":"noun","gloss":"induced abortion","ms":[["pengguguran"]],"src":"enwikt"}
 {"en":"abortive","pos":"adj","gloss":"failing to accomplish an intended result","ms":[["gagal"]],"src":"wn"}
+{"en":"abound","pos":"verb","ms":[["banyak terdapat"],["melimpah"]],"src":"manual"}
 {"en":"about","pos":"prep","gloss":"concerning","ms":[["tentang"],["mengenai"],["berkaitan dengan"],["berkenaan dengan"],["darihal"]],"src":"enwikt"}
 {"en":"about","pos":"adv","gloss":"(of quantities) imprecise but fairly close to correct","ms":[["beberapa"],["keliling"],["kira"],["hampir"]],"src":"wn"}
 {"en":"about","pos":"adv","gloss":"all around or on all sides","ms":[["rata-rata"],["tentang"],["terhadap"],["menjelang"],["sekeliling"],["seputar"]],"src":"wn"}
@@ -188,6 +193,7 @@
 {"en":"absence makes the heart grow fonder","pos":"phrase","gloss":"When someone or something is far away, one realizes how much one loves or misses them or it","ms":[["duduk sekampung lagikan rindu, inikan pula jauh di mata"],["duduk sekampung lagikan rindu, inikan pula jauh di rantau"],["jauh di mata dekat di hati"]],"src":"enwikt"}
 {"en":"absent","pos":"adj","gloss":"being away from a place","ms":[["absen"]],"src":"enwikt"}
 {"en":"absent","pos":"verb","gloss":"go away or leave","ms":[["kabur"]],"src":"wn"}
+{"en":"absentminded","pos":"adj","ms":[["pelupa"],["lalai"]],"src":"manual"}
 {"en":"absolute","pos":"adj","gloss":"free from limitations or conditions","ms":[["mutlak"]],"src":"enwikt"}
 {"en":"absolute error","pos":"noun","gloss":"in mathematics","ms":[["ralat mutlak"]],"src":"enwikt"}
 {"en":"absolute frequency","pos":"noun","gloss":"the number of observations in a given statistical category","ms":[["frekuensi"],["kekerapan"]],"src":"wn"}
@@ -196,10 +202,12 @@
 {"en":"absolute monarchy","pos":"noun","gloss":"rule","ms":[["raja mutlak"]],"src":"enwikt"}
 {"en":"absolute value","pos":"noun","gloss":"numerical value of a real number","ms":[["nilai mutlak"]],"src":"enwikt"}
 {"en":"absolute zero","pos":"noun","gloss":"coldest possible temperature","ms":[["sifar mutlak"],["kosong mutlak"]],"src":"enwikt"}
+{"en":"absolutely","pos":"adv","ms":[["sama sekali"],["benar-benar"]],"src":"manual"}
 {"en":"absolution","pos":"noun","gloss":"the condition of being formally forgiven by a priest in the sacrament of penance","ms":[["absolusi"]],"src":"wn"}
 {"en":"absolution","pos":"noun","gloss":"the act of absolving or remitting","ms":[["pengampunan"]],"src":"wn"}
 {"en":"absolutism","pos":"noun","gloss":"dominance through threat of punishment and violence","ms":[["absolutisme"],["despotisme"]],"src":"wn"}
 {"en":"absolutism","pos":"noun","gloss":"a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or …","ms":[["kediktatoran"]],"src":"wn"}
+{"en":"absolve","pos":"verb","ms":[["membebaskan"],["mengampunkan"]],"src":"manual"}
 {"en":"absorb","pos":"verb","gloss":"to include so that it no longer has separate existence","ms":[["serap"]],"src":"enwikt"}
 {"en":"absorbed","pos":"adj","gloss":"giving or marked by complete attention to","ms":[["khusyuk"],["asyik"]],"src":"wn"}
 {"en":"absorber","pos":"noun","gloss":"one who, or that which, absorbs","ms":[["penyerap"]],"src":"enwikt"}
@@ -244,6 +252,7 @@
 {"en":"abuse","pos":"verb","gloss":"to hurt","ms":[["menganiaya"]],"src":"enwikt"}
 {"en":"abuse","pos":"verb","gloss":"to insult","ms":[["maki hamun"]],"src":"enwikt"}
 {"en":"abuse","pos":"verb","gloss":"to imbibe a drug for a purpose other than it was intended","ms":[["menyalahgunakan"]],"src":"enwikt"}
+{"en":"abusive","pos":"adj","ms":[["kasar"],["kesat"]],"src":"manual"}
 {"en":"abut","pos":"verb","gloss":"lie adjacent to another or share a boundary","ms":[["berdekatan"],["berhampiran"],["mengenai"],["menyentuh"]],"src":"wn"}
 {"en":"Abydos","pos":"noun","gloss":"an ancient Greek colony on the Asiatic side of the Dardanelles","ms":[["Abydos"]],"src":"wn"}
 {"en":"Abyla","pos":"noun","gloss":"a promontory in northern Morocco opposite the Rock of Gibraltar","ms":[["Jebel Musa"]],"src":"wn"}
@@ -304,6 +313,7 @@
 {"en":"access","pos":"noun","gloss":"computing: process of locating data in memory","ms":[["capaian"]],"src":"enwikt"}
 {"en":"access","pos":"verb","gloss":"obtain or retrieve from a storage device","ms":[["mengakses"]],"src":"wn"}
 {"en":"access","pos":"verb","gloss":"reach or gain access to","ms":[["mengakses"]],"src":"wn"}
+{"en":"access road","pos":"noun","ms":[["jalan masuk"]],"src":"manual"}
 {"en":"access time","pos":"noun","gloss":"time interval between requesting and completing","ms":[["waktu capaian"]],"src":"enwikt"}
 {"en":"accessary","pos":"noun","gloss":"someone who helps another person commit a crime","ms":[["subahat"],["peserta"],["aksesori"]],"src":"wn"}
 {"en":"accessibility","pos":"noun","gloss":"the quality of being at hand when needed","ms":[["ketersediaan"]],"src":"wn"}
@@ -380,6 +390,7 @@
 {"en":"accreditation","pos":"noun","gloss":"giving of credentials","ms":[["akreditasi"],["pentauliahan"]],"src":"enwikt"}
 {"en":"accredited","pos":"adj","gloss":"given official approval to act","ms":[["bertauliah"],["berlesen"]],"src":"wn"}
 {"en":"accretion","pos":"noun","gloss":"formation of celestial bodies by the aggregating of matter drawn together by gravity; growth of a celestial body through this process","ms":[["tokokan"]],"src":"enwikt"}
+{"en":"accrue","pos":"verb","ms":[["terkumpul"],["terakru"]],"src":"manual"}
 {"en":"acculturation","pos":"noun","gloss":"process by which the culture of an isolated society changes","ms":[["akulturasi"]],"src":"enwikt"}
 {"en":"acculturation","pos":"noun","gloss":"process by which a person acquires the culture","ms":[["akulturasi"]],"src":"enwikt"}
 {"en":"accumulate","pos":"verb","gloss":"get or gather together","ms":[["bertimbun"],["memungut"]],"src":"wn"}
@@ -392,6 +403,7 @@
 {"en":"accumulator","pos":"noun","gloss":"wet-cell storage battery","ms":[["akumulator"],["penumpuk"]],"src":"enwikt"}
 {"en":"accuracy","pos":"noun","gloss":"state of being accurate","ms":[["kejituan"],["ketepatan"],["kebenaran"]],"src":"enwikt"}
 {"en":"accurate","pos":"adj","gloss":"exact or careful conformity to truth","ms":[["tepat"],["jitu"]],"src":"enwikt"}
+{"en":"accurse","pos":"verb","ms":[["mengutuk"],["menyumpah"]],"src":"manual"}
 {"en":"accursed","pos":"adj","gloss":"under a curse","ms":[["hina"]],"src":"wn"}
 {"en":"accurst","pos":"adj","gloss":"under a curse","ms":[["hina"]],"src":"wn"}
 {"en":"accusal","pos":"noun","gloss":"a formal charge of wrongdoing brought against a person","ms":[["dakwaan"],["pendakwaan"]],"src":"wn"}
@@ -401,6 +413,7 @@
 {"en":"accuse","pos":"verb","gloss":"bring an accusation against","ms":[["menuding"],["mendakwa"]],"src":"wn"}
 {"en":"accuse","pos":"verb","gloss":"blame for, make a claim of wrongdoing or misbehavior against","ms":[["mendakwa"],["menuduh"]],"src":"wn"}
 {"en":"accused","pos":"noun","gloss":"defendant","ms":[["tertuduh"],["orang kena tuduh"]],"src":"enwikt"}
+{"en":"accuser","pos":"noun","ms":[["penuduh"]],"src":"manual"}
 {"en":"accustom","pos":"verb","gloss":"make psychologically or physically used (to something)","ms":[["melazimkan"],["membiasakan"]],"src":"wn"}
 {"en":"accustomed","pos":"adj","gloss":"commonly used or practiced","ms":[["kelaziman"],["kebiasaan"],["selalu"],["lazim"]],"src":"wn"}
 {"en":"ace","pos":"noun","gloss":"card with a single spot","ms":[["sat"]],"src":"enwikt"}
@@ -489,6 +502,7 @@
 {"en":"acquirement","pos":"noun","gloss":"an ability that has been acquired by training","ms":[["kecekapan"],["kemahiran"]],"src":"wn"}
 {"en":"acquiring","pos":"noun","gloss":"the act of acquiring something","ms":[["menduduki"]],"src":"wn"}
 {"en":"acquisition","pos":"noun","gloss":"act or process of acquiring","ms":[["perolehan"]],"src":"enwikt"}
+{"en":"acquit","pos":"verb","gloss":"declare not guilty","ms":[["membebaskan"]],"src":"manual"}
 {"en":"acquittal","pos":"noun","gloss":"legal decision of not guilty","ms":[["pembebasan"]],"src":"enwikt"}
 {"en":"Acragas","pos":"noun","gloss":"a town in Italy in southwestern Sicily near the coast","ms":[["Acragas"],["Agrigento"]],"src":"wn"}
 {"en":"acre","pos":"noun","gloss":"unit of surface area","ms":[["ekar"]],"src":"enwikt"}
@@ -549,6 +563,7 @@
 {"en":"active","pos":"noun","gloss":"the voice used to indicate that the grammatical subject of the verb is performing the action or causing the …","ms":[["giat"]],"src":"wn"}
 {"en":"active learning","pos":"noun","ms":[["pembelajaran aktif"]],"src":"enwikt"}
 {"en":"active voice","pos":"noun","gloss":"the voice used to indicate that the grammatical subject of the verb is performing the action or causing the …","ms":[["giat"]],"src":"wn"}
+{"en":"actively","pos":"adv","ms":[["secara aktif"],["dengan giat"]],"src":"manual"}
 {"en":"activeness","pos":"noun","gloss":"the state of being active","ms":[["sibuk"],["aksi"],["aktiviti"],["keaktifan"],["kegiatan"]],"src":"wn"}
 {"en":"activeness","pos":"noun","gloss":"the trait of being active","ms":[["bertenaga"]],"src":"wn"}
 {"en":"activism","pos":"noun","gloss":"a policy of taking direct and militant action to achieve a political or social goal","ms":[["aktivisme"]],"src":"wn"}
@@ -724,6 +739,8 @@
 {"en":"administrate","pos":"verb","gloss":"work in an administrative capacity","ms":[["mentadbirkan"],["urus"],["menjalankan"]],"src":"wn"}
 {"en":"administration","pos":"noun","gloss":"the act of administering","ms":[["pentadbiran"],["administrasi"]],"src":"enwikt"}
 {"en":"administrative","pos":"adj","gloss":"of or relating to or responsible for administration","ms":[["administratif"],["tadbir"],["pentadbiran"]],"src":"wn"}
+{"en":"administrative district","pos":"noun","ms":[["daerah pentadbiran"]],"src":"manual"}
+{"en":"administrative division","pos":"noun","ms":[["bahagian pentadbiran"]],"src":"manual"}
 {"en":"administrative law","pos":"noun","gloss":"laws that pertain to the administrative agencies of government","ms":[["undang-undang pentadbiran"]],"src":"enwikt"}
 {"en":"administrative official","pos":"noun","gloss":"an official of a bureaucracy","ms":[["birokrat"]],"src":"wn"}
 {"en":"administrator","pos":"noun","gloss":"someone who administers a business","ms":[["administrator"],["pentadbir"],["pengurus"],["pengarah"]],"src":"wn"}
@@ -796,6 +813,7 @@
 {"en":"adult","pos":"adj","gloss":"(of animals) fully developed","ms":[["dewasa"]],"src":"wn"}
 {"en":"adult female","pos":"noun","gloss":"an adult female person (as opposed to a man)","ms":[["perempuan"],["wanita"]],"src":"wn"}
 {"en":"adult male","pos":"noun","gloss":"an adult person who is male (as opposed to a woman)","ms":[["lelaki"]],"src":"wn"}
+{"en":"adulterate","pos":"verb","ms":[["mencemari"],["mencampuri"]],"src":"manual"}
 {"en":"adulteration","pos":"noun","gloss":"being mixed with extraneous material","ms":[["pemalsuan"]],"src":"wn"}
 {"en":"adulteress","pos":"noun","gloss":"a woman adulterer","ms":[["pelacur"],["perempuan jalang"]],"src":"wn"}
 {"en":"adultery","pos":"noun","gloss":"sexual intercourse by a married person with someone other than their spouse","ms":[["zina"],["mukah"]],"src":"enwikt"}
@@ -933,6 +951,7 @@
 {"en":"afferent","pos":"adj","gloss":"Carrying towards","ms":[["aferen"]],"src":"enwikt"}
 {"en":"affiance","pos":"verb","gloss":"give to in marriage","ms":[["menunangkan"],["bertunang"]],"src":"wn"}
 {"en":"affidavit","pos":"noun","gloss":"legal, signed document wherein an affiant makes a sworn statement","ms":[["afidavit"]],"src":"enwikt"}
+{"en":"affiliate","pos":"verb","ms":[["bergabung"]],"src":"manual"}
 {"en":"affiliated","pos":"adj","gloss":"being joined in close association","ms":[["berhubungan"]],"src":"wn"}
 {"en":"affiliation","pos":"noun","gloss":"a social or business relationship","ms":[["afiliasi"]],"src":"wn"}
 {"en":"affinity","pos":"noun","gloss":"(anthropology) kinship by marriage or adoption","ms":[["afiniti"]],"src":"wn"}
@@ -969,6 +988,7 @@
 {"en":"Afghanistan","pos":"name","gloss":"country","ms":[["Afghanistan"]],"src":"enwikt"}
 {"en":"Afghanistan","pos":"noun","gloss":"a mountainous landlocked country in central Asia","ms":[["Afghanistan"]],"src":"wn"}
 {"en":"Afghanistani","pos":"adj","gloss":"of or relating to or characteristic of Afghanistan or its people","ms":[["Afghanistan"]],"src":"wn"}
+{"en":"aflame","pos":"adj","ms":[["terbakar"],["menyala"]],"src":"manual"}
 {"en":"afloat","pos":"adj","gloss":"borne on the water","ms":[["banjir"]],"src":"wn"}
 {"en":"aflutter","pos":"adj","gloss":"excited in anticipation","ms":[["resah"]],"src":"wn"}
 {"en":"afoot","pos":"adv","gloss":"on foot","ms":[["berjalan kaki"]],"src":"wn"}
@@ -1583,6 +1603,7 @@
 {"en":"alteration","pos":"noun","gloss":"the act of revising or altering (involving reconsideration and modification)","ms":[["penyemakan"],["pengubahan"]],"src":"wn"}
 {"en":"alterative","pos":"adj","gloss":"tending to cure or restore to health","ms":[["terapeutik"],["terapi"]],"src":"wn"}
 {"en":"altercate","pos":"verb","gloss":"have a disagreement over something","ms":[["bertelagah"]],"src":"wn"}
+{"en":"altercation","pos":"noun","ms":[["pertengkaran"],["perbalahan"]],"src":"manual"}
 {"en":"altered","pos":"adj","gloss":"changed in form or character without becoming something else","ms":[["berubah"]],"src":"wn"}
 {"en":"alternate","pos":"adj","gloss":"of leaves and branches etc","ms":[["selang"]],"src":"wn"}
 {"en":"alternate","pos":"noun","gloss":"someone who takes the place of another person","ms":[["wali"],["wakil"]],"src":"wn"}
@@ -1671,6 +1692,7 @@
 {"en":"ambiguous","pos":"adj","gloss":"open to multiple interpretations","ms":[["taksa"],["kabur"]],"src":"enwikt"}
 {"en":"ambit","pos":"noun","gloss":"an area in which something acts or operates or has power or control","ms":[["jangka"],["kemampuan"]],"src":"wn"}
 {"en":"ambition","pos":"noun","gloss":"desire","ms":[["kesungguhan"]],"src":"enwikt"}
+{"en":"ambitious","pos":"adj","ms":[["bercita-cita tinggi"]],"src":"manual"}
 {"en":"ambitiousness","pos":"noun","gloss":"a strong drive for success","ms":[["cita-cita"],["hasrat"]],"src":"wn"}
 {"en":"ambivalent","pos":"adj","gloss":"uncertain or unable to decide about what course to follow","ms":[["ambivalen"]],"src":"wn"}
 {"en":"ambo","pos":"noun","gloss":"a platform raised above the surrounding level to give prominence to the person on it","ms":[["peterana"],["podium"],["geta"],["mimbar"],["pentas"]],"src":"wn"}
@@ -1702,6 +1724,7 @@
 {"en":"amend","pos":"verb","gloss":"set straight or right","ms":[["membaikkan"],["meminda"],["membaiki"]],"src":"wn"}
 {"en":"amendment","pos":"noun","gloss":"the act of amending or correcting","ms":[["pemindaan"],["fasal"],["pindaan"]],"src":"wn"}
 {"en":"amendment","pos":"noun","gloss":"a statement that is added to or revises or improves a proposal or document (a bill or constitution etc.)","ms":[["pindaan"]],"src":"wn"}
+{"en":"amends","pos":"noun","ms":[["ganti rugi"],["pampasan"]],"src":"manual"}
 {"en":"amenity","pos":"noun","gloss":"pleasantness resulting from agreeable conditions","ms":[["keselesaan"]],"src":"wn"}
 {"en":"amercement","pos":"noun","gloss":"money extracted as a penalty","ms":[["denda"]],"src":"wn"}
 {"en":"America","pos":"noun","gloss":"North American republic containing 50 states - 48 conterminous states in North America plus Alaska in …","ms":[["America"],["Amerika Serikat"],["U.S.A."],["kita"]],"src":"wn"}
@@ -1843,6 +1866,7 @@
 {"en":"anaconda","pos":"noun","gloss":"large arboreal boa of tropical South America","ms":[["anakonda"]],"src":"wn"}
 {"en":"anaemia","pos":"noun","gloss":"a lack of vitality","ms":[["anemia"]],"src":"wn"}
 {"en":"anaemia","pos":"noun","gloss":"a deficiency of red blood cells","ms":[["anemia"]],"src":"wn"}
+{"en":"anaemic","pos":"adj","ms":[["kurang darah"],["anemik"]],"src":"manual"}
 {"en":"anaerobe","pos":"noun","gloss":"an organism (especially a bacterium) that does not require air or free oxygen to live","ms":[["anaerob"]],"src":"wn"}
 {"en":"anaesthesia","pos":"noun","gloss":"loss of bodily sensation with or without loss of consciousness","ms":[["anestesia"],["bius"]],"src":"wn"}
 {"en":"anaesthetic","pos":"noun","gloss":"a drug that causes temporary loss of bodily sensations","ms":[["anestetik"],["ubat bius"],["bius"]],"src":"wn"}
@@ -1946,6 +1970,7 @@
 {"en":"anele","pos":"verb","gloss":"administer an oil or ointment to ","ms":[["melumas"]],"src":"wn"}
 {"en":"anemia","pos":"noun","gloss":"a deficiency of red blood cells","ms":[["anemia"]],"src":"wn"}
 {"en":"anemia","pos":"noun","gloss":"a lack of vitality","ms":[["anemia"]],"src":"wn"}
+{"en":"anemic","pos":"adj","ms":[["kurang darah"],["anemik"]],"src":"manual"}
 {"en":"anemometer","pos":"noun","gloss":"an instrument for measuring and recording the speed of the wind","ms":[["anemometer"]],"src":"enwikt"}
 {"en":"anemone","pos":"noun","gloss":"marine polyps that resemble flowers but have oral rings of tentacles","ms":[["buran"]],"src":"wn"}
 {"en":"anesthesia","pos":"noun","gloss":"loss of bodily sensation with or without loss of consciousness","ms":[["anestesia"],["bius"]],"src":"wn"}
@@ -2109,11 +2134,13 @@
 {"en":"anoint","pos":"verb","gloss":"administer an oil or ointment to ","ms":[["melumas"]],"src":"wn"}
 {"en":"anointing","pos":"noun","gloss":"the act of applying oil or an oily liquid","ms":[["perminyakan"]],"src":"wn"}
 {"en":"anointment","pos":"noun","gloss":"the act of applying oil or an oily liquid","ms":[["perminyakan"]],"src":"wn"}
+{"en":"anomalous","pos":"adj","ms":[["ganjil"],["luar biasa"]],"src":"manual"}
 {"en":"anomalousness","pos":"noun","gloss":"deviation from the normal or common order or form or rule","ms":[["anomali"]],"src":"wn"}
 {"en":"anomaly","pos":"noun","gloss":"deviation from the normal or common order or form or rule","ms":[["anomali"],["kejanggalan"]],"src":"wn"}
 {"en":"anomia","pos":"noun","gloss":"inability to name objects or to recognize written or spoken names of objects","ms":[["anomia"]],"src":"wn"}
 {"en":"anomic aphasia","pos":"noun","gloss":"inability to name objects or to recognize written or spoken names of objects","ms":[["anomia"]],"src":"wn"}
 {"en":"anonym","pos":"noun","gloss":"a fictitious name used when the person performs a particular social role","ms":[["nama samaran"],["pseudonim"]],"src":"wn"}
+{"en":"anonymity","pos":"noun","ms":[["ketanpanamaan"]],"src":"manual"}
 {"en":"anonymization","pos":"noun","gloss":"act of making anonymous","ms":[["penanpanamaan"],["anonimisasi"],["penganonimusan"]],"src":"enwikt"}
 {"en":"anonymous","pos":"adj","gloss":"of unknown name; whose name is withheld","ms":[["tidak bernama"]],"src":"enwikt"}
 {"en":"Anopheles","pos":"noun","gloss":"malaria mosquitoes","ms":[["Anopheles"]],"src":"wn"}
@@ -2133,9 +2160,11 @@
 {"en":"ant","pos":"noun","gloss":"insect","ms":[["semut"]],"src":"enwikt"}
 {"en":"ant lion","pos":"noun","gloss":"winged insect resembling a dragonfly","ms":[["undur-undur"]],"src":"wn"}
 {"en":"antacid","pos":"noun","gloss":"an agent that counteracts or neutralizes acidity (especially in the stomach)","ms":[["antasid"]],"src":"wn"}
+{"en":"antagonise","pos":"verb","ms":[["memusuhi"]],"src":"manual"}
 {"en":"antagonism","pos":"noun","gloss":"a state of deep-seated ill-will","ms":[["antagonisme"],["perseteruan"],["kebencian"],["permusuhan"]],"src":"wn"}
 {"en":"antagonist","pos":"noun","gloss":"opponent","ms":[["antagonis"],["penentang"]],"src":"enwikt"}
 {"en":"antagonist","pos":"noun","gloss":"one who antagonizes","ms":[["antagonis"],["penentang"]],"src":"enwikt"}
+{"en":"antagonize","pos":"verb","ms":[["memusuhi"]],"src":"manual"}
 {"en":"Antakiya","pos":"noun","gloss":"a town in southern Turkey","ms":[["Antakiya"],["Antakya"],["Antioch"]],"src":"wn"}
 {"en":"Antakya","pos":"noun","gloss":"a town in southern Turkey","ms":[["Antakiya"],["Antakya"],["Antioch"]],"src":"wn"}
 {"en":"Antalya","pos":"noun","gloss":"a port city in southwestern Turkey on the Gulf of Antalya","ms":[["Adalia"],["Antalya"]],"src":"wn"}
@@ -2249,6 +2278,7 @@
 {"en":"antisocial","pos":"adj","gloss":"shunning contact with others","ms":[["antisosial"]],"src":"wn"}
 {"en":"antisocial","pos":"adj","gloss":"hostile to or disruptive of normal standards of social behavior","ms":[["antisosial"]],"src":"wn"}
 {"en":"antisocial personality disorder","pos":"noun","gloss":"personality disorder marked by disregard and violations of the rights of others","ms":[["kecelaruan personaliti antisosial"],["gangguan personaliti antisosial"]],"src":"enwikt"}
+{"en":"antithesis","pos":"noun","ms":[["antitesis"],["lawan"]],"src":"manual"}
 {"en":"antitoxin","pos":"noun","gloss":"an antibody that can neutralize a specific toxin","ms":[["antitoksin"]],"src":"wn"}
 {"en":"antitrust","pos":"adj","gloss":"opposed to or against the establishment or existence of trusts","ms":[["antitras"]],"src":"enwikt"}
 {"en":"Antlia","pos":"name","gloss":"constellation","ms":[["Pam Angin"]],"src":"enwikt"}
@@ -2420,11 +2450,13 @@
 {"en":"apple","pos":"noun","gloss":"fruit of Malus domestica","ms":[["epal"],["tufah"],["apel"]],"src":"enwikt"}
 {"en":"the apple does not fall far from the tree","pos":"phrase","gloss":"a child is similar to its parents","ms":[["ke mana tumpahnya kuah kalau tidak ke nasi"]],"src":"enwikt"}
 {"en":"apple pie","pos":"noun","gloss":"pie with apple filling","ms":[["pai epal"]],"src":"enwikt"}
+{"en":"applesauce","pos":"noun","ms":[["sos epal"]],"src":"manual"}
 {"en":"Appleton","pos":"noun","gloss":"a town in eastern Wisconsin","ms":[["Appleton"]],"src":"wn"}
 {"en":"appliance","pos":"noun","gloss":"a device or control that is very useful for a particular job","ms":[["acang"],["gawai"],["alat"]],"src":"wn"}
 {"en":"applicant","pos":"noun","gloss":"a person who requests or seeks something such as assistance or employment or admission","ms":[["pemohon"],["pelamar"],["calon"]],"src":"wn"}
 {"en":"application","pos":"noun","gloss":"the act of physically applying or laying on","ms":[["pemakaian"]],"src":"enwikt"}
 {"en":"application","pos":"noun","gloss":"computer program","ms":[["aplikasi"]],"src":"enwikt"}
+{"en":"application program","pos":"noun","ms":[["program aplikasi"]],"src":"manual"}
 {"en":"application programming interface","pos":"noun","gloss":"set of routines, protocols and tools","ms":[["antara muka pengaturcaraan aplikasi"]],"src":"enwikt"}
 {"en":"applied","pos":"adj","gloss":"concerned with concrete problems or data rather than with fundamental principles","ms":[["terapan"],["gunaan"]],"src":"wn"}
 {"en":"applied linguistics","pos":"noun","gloss":"field of linguistic study","ms":[["linguistik gunaan"]],"src":"enwikt"}
@@ -2660,6 +2692,7 @@
 {"en":"architectural plan","pos":"noun","gloss":"scale drawing of a structure","ms":[["pelan"]],"src":"wn"}
 {"en":"architecture","pos":"noun","gloss":"art and science of designing buildings and other structures","ms":[["seni bina"]],"src":"enwikt"}
 {"en":"archive","pos":"noun","gloss":"repository or other place for storing material no longer in current use, and usually having historical value","ms":[["arkib"]],"src":"enwikt"}
+{"en":"archives","pos":"noun","ms":[["arkib"]],"src":"manual"}
 {"en":"arcsecond","pos":"noun","gloss":"a 60th part of a minute of arc","ms":[["kedua"]],"src":"wn"}
 {"en":"Arctic","pos":"adj","gloss":"cold, snowy, or having other properties of extreme winter associated with the Arctic","ms":[["artik"]],"src":"enwikt"}
 {"en":"Arctic","pos":"name","gloss":"continental region north of the Arctic Circle","ms":[["Artik"]],"src":"enwikt"}
@@ -2776,11 +2809,14 @@
 {"en":"armor","pos":"noun","gloss":"a military unit consisting of armored fighting vehicles","ms":[["baju besi"]],"src":"wn"}
 {"en":"armor","pos":"noun","gloss":"tough more-or-less rigid protective covering of an animal or plant","ms":[["baju besi"]],"src":"wn"}
 {"en":"armored combat vehicle","pos":"noun","gloss":"an enclosed armored military vehicle","ms":[["kereta kebal"],["tangki"]],"src":"wn"}
+{"en":"armory","pos":"noun","ms":[["gudang senjata"]],"src":"manual"}
 {"en":"armour","pos":"noun","gloss":"a military unit consisting of armored fighting vehicles","ms":[["baju besi"]],"src":"wn"}
 {"en":"armour","pos":"noun","gloss":"protective covering made of metal and used in combat","ms":[["baju besi"]],"src":"wn"}
 {"en":"armour","pos":"noun","gloss":"tough more-or-less rigid protective covering of an animal or plant","ms":[["baju besi"]],"src":"wn"}
 {"en":"armoured combat vehicle","pos":"noun","gloss":"an enclosed armored military vehicle","ms":[["kereta kebal"],["tangki"]],"src":"wn"}
+{"en":"armoury","pos":"noun","ms":[["gudang senjata"]],"src":"manual"}
 {"en":"armpit","pos":"noun","gloss":"the cavity beneath the junction of the arm and shoulder","ms":[["ketiak"],["kelek"]],"src":"enwikt"}
+{"en":"armrest","pos":"noun","ms":[["tempat letak tangan"]],"src":"manual"}
 {"en":"arms","pos":"noun","gloss":"weapons considered collectively","ms":[["alat senjata"],["senjata"]],"src":"wn"}
 {"en":"arms","pos":"noun","gloss":"the official symbols of a family, state, etc.","ms":[["jata"]],"src":"wn"}
 {"en":"arms control","pos":"noun","gloss":"restrictions of weapons, especially weapons of mass destruction","ms":[["kawalan senjata"]],"src":"enwikt"}
@@ -2797,6 +2833,7 @@
 {"en":"around","pos":"adv","gloss":"in the area or vicinity","ms":[["lebih kurang"]],"src":"wn"}
 {"en":"around","pos":"adv","gloss":"used of movement to or among many different places or in no particular direction","ms":[["lebih kurang"]],"src":"wn"}
 {"en":"around the bend","pos":"adj","gloss":"informal or slang terms for mentally irregular","ms":[["sasau"],["gila"]],"src":"wn"}
+{"en":"arousal","pos":"noun","ms":[["rangsangan"],["keterangsangan"]],"src":"manual"}
 {"en":"arouse","pos":"verb","gloss":"call forth (emotions, feelings, and responses)","ms":[["menggugah"]],"src":"wn"}
 {"en":"arouse","pos":"verb","gloss":"stop sleeping","ms":[["menggugah"]],"src":"wn"}
 {"en":"arouse","pos":"verb","gloss":"summon into action or bring into existence, often as if by magic","ms":[["menyeru"],["melontarkan"],["mendidik"]],"src":"wn"}
@@ -2827,6 +2864,7 @@
 {"en":"arse","pos":"noun","gloss":"the fleshy part of the human body that you sit on","ms":[["bokong"],["burit"],["pantat"],["buntut"],["punggung"]],"src":"wn"}
 {"en":"arse about","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["melepak"],["menganggur"]],"src":"wn"}
 {"en":"arse around","pos":"verb","gloss":"be lazy or idle","ms":[["bergoyang lutut"],["melepak"],["menganggur"]],"src":"wn"}
+{"en":"arsenal","pos":"noun","ms":[["gudang senjata"]],"src":"manual"}
 {"en":"arsenic","pos":"noun","gloss":"chemical element","ms":[["arsenik"],["arsen"]],"src":"enwikt"}
 {"en":"arsenic trioxide","pos":"noun","gloss":"a white powdered poisonous trioxide of arsenic","ms":[["arsenik"],["racun"]],"src":"wn"}
 {"en":"arsenous anhydride","pos":"noun","gloss":"a white powdered poisonous trioxide of arsenic","ms":[["arsenik"],["racun"]],"src":"wn"}
@@ -2888,6 +2926,7 @@
 {"en":"artificial satellite","pos":"noun","gloss":"man-made equipment that orbits around the earth or the moon","ms":[["satelit"]],"src":"wn"}
 {"en":"artillery","pos":"noun","gloss":"weapon","ms":[["artileri"]],"src":"enwikt"}
 {"en":"artillery unit","pos":"noun","gloss":"an army unit that uses big guns","ms":[["artileri"],["kelengkapan"],["meriam"]],"src":"wn"}
+{"en":"artilleryman","pos":"noun","ms":[["anggota artileri"]],"src":"manual"}
 {"en":"artiodactyl","pos":"noun","gloss":"any ungulate mammal with an even number of toes","ms":[["artiodaktil"]],"src":"enwikt"}
 {"en":"artiodactyl mammal","pos":"noun","gloss":"placental mammal having hooves with an even number of functional toes on each foot","ms":[["mamalia"]],"src":"wn"}
 {"en":"Artiodactyla","pos":"noun","gloss":"an order of hooved mammals of the subclass Eutheria (including pigs and peccaries and hippopotami and members …","ms":[["Artiodactyla"]],"src":"wn"}
@@ -2951,6 +2990,7 @@
 {"en":"asepsis","pos":"noun","gloss":"(of non-living objects) the state of being free of pathogenic organisms","ms":[["kesterilan"],["asepsis"]],"src":"wn"}
 {"en":"asepsis","pos":"noun","gloss":"the process of inhibiting the growth and multiplication of microorganisms","ms":[["asepsis"]],"src":"wn"}
 {"en":"aseptic","pos":"adj","gloss":"free of or using methods to keep free of pathological microorganisms","ms":[["mandul"]],"src":"wn"}
+{"en":"asexual reproduction","pos":"noun","ms":[["pembiakan aseks"]],"src":"manual"}
 {"en":"ash","pos":"noun","gloss":"solid remains of a fire","ms":[["abu"],["debu"],["duli","poetic"],["lebu"]],"src":"enwikt"}
 {"en":"ash bin","pos":"noun","gloss":"a bin that holds rubbish until it is collected","ms":[["tong sampah"]],"src":"wn"}
 {"en":"Ash Wednesday","pos":"noun","gloss":"the Christian day of penitence 46 days before Easter","ms":[["Rabu Abu"]],"src":"enwikt"}
@@ -3157,6 +3197,7 @@
 {"en":"asthenopia","pos":"noun","ms":[["keletihan mata"]],"src":"enwikt"}
 {"en":"asthma","pos":"noun","gloss":"respiratory disorder characterized by wheezing","ms":[["asma"],["lelah"],["semput"]],"src":"wn"}
 {"en":"asthma attack","pos":"noun","gloss":"respiratory disorder characterized by wheezing","ms":[["asma"],["lelah"],["semput"]],"src":"wn"}
+{"en":"asthmatic","pos":"adj","ms":[["lelah"],["asma"]],"src":"manual"}
 {"en":"astigmatism","pos":"noun","gloss":"defect of a lens","ms":[["astigmatisme"]],"src":"enwikt"}
 {"en":"astigmia","pos":"noun","gloss":"(ophthalmology) impaired eyesight resulting usually from irregular conformation of the cornea","ms":[["astigmatisme"]],"src":"wn"}
 {"en":"astigmia","pos":"noun","gloss":"(optics) defect in an optical system in which light rays from a single point fail to converge in a single …","ms":[["astigmatisme"]],"src":"wn"}
@@ -3444,6 +3485,7 @@
 {"en":"attentiveness","pos":"noun","gloss":"paying particular notice (as to children or helpless people)","ms":[["menghiraukan"],["penghargaan"]],"src":"wn"}
 {"en":"attenuate","pos":"adj","gloss":"reduced in strength","ms":[["layu"]],"src":"wn"}
 {"en":"attenuated","pos":"adj","gloss":"reduced in strength","ms":[["layu"]],"src":"wn"}
+{"en":"attest","pos":"verb","ms":[["mengesahkan"],["membuktikan"]],"src":"manual"}
 {"en":"attic","pos":"noun","gloss":"space directly below the roof","ms":[["loteng"]],"src":"enwikt"}
 {"en":"Attica","pos":"noun","gloss":"the territory of Athens in ancient Greece where the Ionic dialect was spoken","ms":[["Attica"]],"src":"wn"}
 {"en":"attire","pos":"noun","gloss":"clothing of a distinctive style or for a particular occasion","ms":[["pakaian"]],"src":"wn"}
@@ -3577,6 +3619,7 @@
 {"en":"authentic","pos":"adj","gloss":"conforming to fact and therefore worthy of belief","ms":[["autentik"],["amanah"]],"src":"wn"}
 {"en":"authentic","pos":"adj","gloss":"not counterfeit or copied","ms":[["sahih"]],"src":"wn"}
 {"en":"authentically","pos":"adv","gloss":"genuinely","ms":[["tulen"]],"src":"wn"}
+{"en":"authentication","pos":"noun","ms":[["pengesahan"]],"src":"manual"}
 {"en":"authenticity","pos":"noun","gloss":"undisputed credibility","ms":[["kesahihan"],["ketulenan"],["keaslian"]],"src":"wn"}
 {"en":"author","pos":"noun","gloss":"writes (books or stories or articles or the like) professionally (for pay)","ms":[["mualif"],["penulis"],["karyawan"],["pengarang"]],"src":"wn"}
 {"en":"author","pos":"noun","gloss":"someone who originates or causes or initiates something","ms":[["pengarang"]],"src":"wn"}

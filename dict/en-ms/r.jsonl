@@ -137,6 +137,8 @@
 {"en":"raillery","pos":"noun","gloss":"light teasing repartee","ms":[["senda gurau"],["olok-olok"],["gurau senda"],["kelakar"],["seloroh"]],"src":"wn"}
 {"en":"railroad car","pos":"noun","gloss":"railway vehicle","ms":[["gerabak"]],"src":"enwikt"}
 {"en":"railroad engineer","pos":"noun","gloss":"the operator of a railway locomotive","ms":[["masinis"]],"src":"wn"}
+{"en":"railroad line","pos":"noun","ms":[["landasan kereta api"]],"src":"manual"}
+{"en":"railroad track","pos":"noun","ms":[["landasan kereta api"]],"src":"manual"}
 {"en":"railroad train","pos":"noun","gloss":"public transport provided by a line of railway cars coupled together and drawn by a locomotive","ms":[["kereta api"]],"src":"wn"}
 {"en":"rails","pos":"noun","gloss":"a bar or pair of parallel bars of rolled steel making the railway along which railroad cars or other vehicles …","ms":[["rel"]],"src":"wn"}
 {"en":"railway","pos":"noun","gloss":"track, consisting of parallel rails","ms":[["jalur kereta api"]],"src":"enwikt"}
@@ -145,6 +147,7 @@
 {"en":"railway line","pos":"noun","gloss":"the road consisting of railroad track and roadbed","ms":[["jalan kereta api"]],"src":"wn"}
 {"en":"railway locomotive","pos":"noun","gloss":"a wheeled vehicle consisting of a self-propelled engine that is used to draw trains along railway tracks","ms":[["lokomotif"],["penggerak"]],"src":"wn"}
 {"en":"railway station","pos":"noun","gloss":"place where trains stop","ms":[["stesen kereta api"]],"src":"enwikt"}
+{"en":"railway system","pos":"noun","ms":[["sistem kereta api"]],"src":"manual"}
 {"en":"raiment","pos":"verb","gloss":"provide with clothes or put clothes on","ms":[["baju"],["dandan"],["pakaian"],["berpakaian"]],"src":"wn"}
 {"en":"rain","pos":"noun","gloss":"condensed water from a cloud","ms":[["hujan"],["panjang tangkai"]],"src":"enwikt"}
 {"en":"rain","pos":"verb","gloss":"of rain: to fall from the sky","ms":[["hujan"]],"src":"enwikt"}
@@ -198,6 +201,7 @@
 {"en":"ramble","pos":"verb","gloss":"continue talking or writing in a desultory manner","ms":[["joging"],["berjalan-jalan"]],"src":"wn"}
 {"en":"ramble","pos":"verb","gloss":"move about aimlessly or without any destination, often in search of food or employment","ms":[["mengeluyur"],["berkeliaran"]],"src":"wn"}
 {"en":"ramble on","pos":"verb","gloss":"continue talking or writing in a desultory manner","ms":[["joging"],["berjalan-jalan"]],"src":"wn"}
+{"en":"rambler","pos":"noun","ms":[["pengembara"]],"src":"manual"}
 {"en":"rambling","pos":"adj","gloss":"spreading out in different directions","ms":[["berselerak"]],"src":"wn"}
 {"en":"rambling","pos":"adj","gloss":"of a path e.g.","ms":[["berkelok-kelok"]],"src":"wn"}
 {"en":"rambotan","pos":"noun","gloss":"Malayan tree bearing spiny red fruit","ms":[["rambutan"]],"src":"wn"}
@@ -217,6 +221,7 @@
 {"en":"rampart","pos":"noun","gloss":"an embankment built around a space for defensive purposes","ms":[["baluarti"],["kubu"],["benteng"]],"src":"wn"}
 {"en":"ramrod","pos":"noun","gloss":"device used with early firearms","ms":[["pelantak"],["ramrud","obsolete"]],"src":"enwikt"}
 {"en":"ramshackle","pos":"adj","gloss":"in deplorable condition","ms":[["roboh"],["bobrok"],["reyot"],["usang"]],"src":"wn"}
+{"en":"ranch","pos":"noun","ms":[["ladang ternakan"]],"src":"manual"}
 {"en":"rancher","pos":"noun","gloss":"a person who owns or operates a ranch","ms":[["penternak"]],"src":"wn"}
 {"en":"rancid","pos":"adj","gloss":"being rank in taste or smell","ms":[["basi"]],"src":"enwikt"}
 {"en":"rancor","pos":"noun","gloss":"a feeling of deep and bitter anger and ill-will","ms":[["kegeraman"],["penyesalan"],["dendam"],["kekecewaan"]],"src":"wn"}
@@ -245,12 +250,14 @@
 {"en":"rank","pos":"adj","gloss":"complete and without restriction or qualification","ms":[["mutlak"]],"src":"wn"}
 {"en":"rank","pos":"verb","gloss":"assign a rank or rating to","ms":[["penilaian"],["tata"],["memeringkatkan"]],"src":"wn"}
 {"en":"ranking","pos":"noun","gloss":"placement in a list","ms":[["kedudukan"]],"src":"enwikt"}
+{"en":"rankle","pos":"verb","ms":[["menyakitkan hati"]],"src":"manual"}
 {"en":"rankness","pos":"noun","gloss":"the property of producing abundantly and sustaining vigorous and luxuriant growth","ms":[["kesuburan"]],"src":"wn"}
 {"en":"ransack","pos":"verb","gloss":"steal goods","ms":[["merampok"],["rompakan"],["menjarah"],["meronce"]],"src":"wn"}
 {"en":"ransacking","pos":"noun","gloss":"a thorough search for something (often causing disorder or confusion)","ms":[["penyelongkaran"],["penggeledahan"]],"src":"wn"}
 {"en":"ransom","pos":"noun","gloss":"money paid for the freeing of a hostage","ms":[["tebusan"]],"src":"enwikt"}
 {"en":"ransom","pos":"verb","gloss":"to pay a price to set someone free","ms":[["menebus"]],"src":"enwikt"}
 {"en":"ransomware","pos":"noun","gloss":"type of malicious software","ms":[["perisian tebusan"]],"src":"enwikt"}
+{"en":"rant","pos":"verb","ms":[["marah-marah"]],"src":"manual"}
 {"en":"rap","pos":"noun","gloss":"a gentle blow","ms":[["ketuk"]],"src":"wn"}
 {"en":"rap","pos":"noun","gloss":"the sound made by a gentle blow","ms":[["ketuk"]],"src":"wn"}
 {"en":"rap sheet","pos":"noun","gloss":"the daily written record of events (as arrests) in a police station","ms":[["buku catatan"]],"src":"wn"}
@@ -278,6 +285,7 @@
 {"en":"raptor","pos":"noun","gloss":"any of numerous carnivorous birds that hunt and kill other animals","ms":[["burung pemangsa"]],"src":"wn"}
 {"en":"raptorial","pos":"adj","gloss":"living by preying on other animals especially by catching living prey","ms":[["pemangsa"]],"src":"wn"}
 {"en":"raptorial bird","pos":"noun","gloss":"any of numerous carnivorous birds that hunt and kill other animals","ms":[["burung pemangsa"]],"src":"wn"}
+{"en":"rapture","pos":"noun","ms":[["keghairahan"]],"src":"manual"}
 {"en":"rapturous","pos":"adj","gloss":"feeling great rapture or delight","ms":[["ghairah"]],"src":"wn"}
 {"en":"rare","pos":"adj","gloss":"very uncommon","ms":[["jarang"],["nadir"]],"src":"enwikt"}
 {"en":"rare earth","pos":"noun","gloss":"any element of the lanthanide series (atomic numbers 57 through 71)","ms":[["lantanida"]],"src":"wn"}
@@ -310,6 +318,7 @@
 {"en":"rate","pos":"noun","gloss":"the relative speed of change or progress","ms":[["kadar"]],"src":"enwikt"}
 {"en":"rate","pos":"verb","gloss":"assign a rank or rating to","ms":[["penilaian"],["tata"],["memeringkatkan"]],"src":"wn"}
 {"en":"rate","pos":"verb","gloss":"be worthy of or have a certain rating","ms":[["kadar"]],"src":"wn"}
+{"en":"rate of return","pos":"noun","ms":[["kadar pulangan"]],"src":"manual"}
 {"en":"rather","pos":"adv","gloss":"on the contrary","ms":[["rada-rada"],["agak"]],"src":"wn"}
 {"en":"rather","pos":"adv","gloss":"to some (great or small) extent","ms":[["sebaik-baiknya"],["seelok-eloknya"],["sebaliknya"],["juga"],["rada-rada"],["agak"]],"src":"wn"}
 {"en":"rather","pos":"adv","gloss":"more readily or willingly","ms":[["rada-rada"],["agak"]],"src":"wn"}
@@ -442,6 +451,7 @@
 {"en":"real number","pos":"noun","gloss":"any rational or irrational number","ms":[["nyata"],["tulen"],["sungguh"],["jati"],["betul"]],"src":"wn"}
 {"en":"real property","pos":"noun","gloss":"property consisting of houses and land","ms":[["hartanah"],["harta"]],"src":"wn"}
 {"en":"real-time","pos":"adj","gloss":"computer term","ms":[["masa nyata"]],"src":"enwikt"}
+{"en":"realign","pos":"verb","ms":[["menjajarkan semula"]],"src":"manual"}
 {"en":"realisation","pos":"noun","gloss":"coming to understand something clearly and distinctly","ms":[["kesedaran"]],"src":"wn"}
 {"en":"realise","pos":"verb","gloss":"earn on some commercial or business transaction","ms":[["merealisasikan"],["menginsafi"],["menjelmakan"],["hasil"]],"src":"wn"}
 {"en":"realise","pos":"verb","gloss":"convert into cash","ms":[["merealisasikan"],["menginsafi"],["menjelmakan"],["melaksanakan"]],"src":"wn"}
@@ -519,9 +529,11 @@
 {"en":"rebellion","pos":"noun","gloss":"armed resistance","ms":[["pemberontakan"]],"src":"enwikt"}
 {"en":"rebellious","pos":"adj","gloss":"resisting control or authority","ms":[["melawan"],["derhaka"]],"src":"wn"}
 {"en":"rebellious","pos":"adj","gloss":"participating in organized resistance to a constituted government","ms":[["memberontak"]],"src":"wn"}
+{"en":"rebirth","pos":"noun","ms":[["kelahiran semula"]],"src":"manual"}
 {"en":"rebound","pos":"noun","gloss":"a movement back from an impact","ms":[["lantunan"],["pantulan"],["gema"]],"src":"wn"}
 {"en":"rebound","pos":"verb","gloss":"spring back","ms":[["melantun"],["membingkas"]],"src":"wn"}
 {"en":"rebroadcast","pos":"verb","gloss":"broadcast again, as of a film","ms":[["mengulang tayang"]],"src":"wn"}
+{"en":"rebuff","pos":"verb","ms":[["menolak"]],"src":"manual"}
 {"en":"rebuke","pos":"verb","gloss":"censure severely or angrily","ms":[["hentam"]],"src":"wn"}
 {"en":"rebuke","pos":"noun","gloss":"an act or expression of criticism and censure","ms":[["kutuk"]],"src":"wn"}
 {"en":"rebus","pos":"noun","gloss":"a puzzle where you decode a message consisting of pictures representing syllables and words","ms":[["teka-teki"]],"src":"wn"}
@@ -535,6 +547,9 @@
 {"en":"recall dose","pos":"noun","gloss":"an additional dose that makes sure the first dose was effective","ms":[["penggalak"],["penggerak"],["pendorong"]],"src":"wn"}
 {"en":"recant","pos":"verb","gloss":"formally reject or disavow a formerly held belief, usually under pressure","ms":[["menarik balik"]],"src":"wn"}
 {"en":"recantation","pos":"noun","gloss":"a disavowal or taking back of a previous assertion","ms":[["penafian"]],"src":"wn"}
+{"en":"recap","pos":"verb","ms":[["merumuskan"]],"src":"manual"}
+{"en":"recapitulate","pos":"verb","ms":[["merumuskan"]],"src":"manual"}
+{"en":"recapitulation","pos":"noun","ms":[["rumusan"]],"src":"manual"}
 {"en":"recede","pos":"verb","gloss":"pull back or move away or backward","ms":[["mengundur"],["undur"]],"src":"wn"}
 {"en":"receding","pos":"noun","gloss":"a slow or gradual disappearance","ms":[["susut"]],"src":"wn"}
 {"en":"receipt","pos":"noun","gloss":"written acknowledgement","ms":[["resit"]],"src":"enwikt"}
@@ -583,9 +598,11 @@
 {"en":"reckoner","pos":"noun","gloss":"an expert at calculation (or at operating calculating machines)","ms":[["penghitung"],["komputer"]],"src":"wn"}
 {"en":"reckoning","pos":"noun","gloss":"problem solving that involves numbers or quantities","ms":[["pengkomputeran"],["hitungan"],["kira-kiraan"],["kalkulasi"],["perhitungan"]],"src":"wn"}
 {"en":"reckoning","pos":"noun","gloss":"the act of counting","ms":[["kira"],["menghitung"],["mengira"],["pembilangan"],["pencacahan"]],"src":"wn"}
+{"en":"reclaim","pos":"verb","ms":[["menuntut kembali"],["menebus guna"]],"src":"manual"}
 {"en":"reclamation","pos":"noun","gloss":"the conversion of wasteland into land suitable for use of habitation or cultivation","ms":[["pembaharuan"],["pemulihan"]],"src":"wn"}
 {"en":"recline","pos":"verb","gloss":"lean in a comfortable resting position","ms":[["beban"]],"src":"wn"}
 {"en":"recluse","pos":"noun","gloss":"one who lives in solitude","ms":[["penyendiri"],["pertapa"]],"src":"wn"}
+{"en":"reclusive","pos":"adj","ms":[["suka menyendiri"]],"src":"manual"}
 {"en":"reclusiveness","pos":"noun","gloss":"a disposition to prefer seclusion or isolation","ms":[["pemulauan"]],"src":"wn"}
 {"en":"recognise","pos":"verb","gloss":"show approval or appreciation of","ms":[["mengiktiraf"]],"src":"wn"}
 {"en":"recognise","pos":"verb","gloss":"grant credentials to","ms":[["mengiktiraf"]],"src":"wn"}
@@ -625,6 +642,7 @@
 {"en":"reconnaissance","pos":"noun","gloss":"the act of reconnoitring (especially to gain information about an enemy or potential enemy)","ms":[["peninjauan"],["pengintipan"]],"src":"wn"}
 {"en":"reconnaissance mission","pos":"noun","gloss":"the act of reconnoitring (especially to gain information about an enemy or potential enemy)","ms":[["peninjauan"],["pengintipan"]],"src":"wn"}
 {"en":"reconnoitering","pos":"noun","gloss":"exploring in order to gain information","ms":[["kepanduan"],["pengakap"]],"src":"wn"}
+{"en":"reconnoitre","pos":"verb","ms":[["meninjau"]],"src":"manual"}
 {"en":"reconnoitring","pos":"noun","gloss":"exploring in order to gain information","ms":[["kepanduan"],["pengakap"]],"src":"wn"}
 {"en":"reconstruct","pos":"verb","gloss":"reassemble mentally","ms":[["merekonstruksi"]],"src":"wn"}
 {"en":"reconstruct","pos":"verb","gloss":"return to its original or usable and functioning condition","ms":[["memulihkan"],["mengembalikan"]],"src":"wn"}
@@ -644,6 +662,7 @@
 {"en":"recording","pos":"noun","gloss":"reproduction stored in a permanent medium","ms":[["rakaman"]],"src":"enwikt"}
 {"en":"recording artist","pos":"noun","gloss":"person who records music for distribution to the public","ms":[["artis rakaman"]],"src":"enwikt"}
 {"en":"recount","pos":"verb","gloss":"narrate or give a detailed account of","ms":[["mengisahkan"],["menceritakan"]],"src":"wn"}
+{"en":"recoup","pos":"verb","ms":[["mendapatkan kembali"]],"src":"manual"}
 {"en":"recover","pos":"verb","gloss":"get or find back","ms":[["temu"],["sembuh"]],"src":"wn"}
 {"en":"recover","pos":"verb","gloss":"get over an illness or shock","ms":[["pemulihan"]],"src":"wn"}
 {"en":"recover","pos":"verb","gloss":"regain a former condition after a financial loss","ms":[["pulih"],["sembuh"]],"src":"wn"}
@@ -663,7 +682,9 @@
 {"en":"recruit","pos":"verb","gloss":"register formally as a participant or member","ms":[["merekrut"],["daftar"]],"src":"wn"}
 {"en":"recruit","pos":"verb","gloss":"seek to employ","ms":[["rekrut"],["merekrut"]],"src":"wn"}
 {"en":"recruitment","pos":"noun","gloss":"process or art of finding candidates or recruits","ms":[["perekrutan"]],"src":"enwikt"}
+{"en":"rectal","pos":"adj","ms":[["rektum"]],"src":"manual"}
 {"en":"rectangle","pos":"noun","gloss":"quadrilateral","ms":[["segiempat tepat"]],"src":"enwikt"}
+{"en":"rectangular","pos":"adj","ms":[["segi empat tepat"]],"src":"manual"}
 {"en":"rectification","pos":"noun","gloss":"the act of offering an improvement to replace a mistake","ms":[["koreksian"],["koreksi"],["pembetulan"],["ralat"]],"src":"wn"}
 {"en":"rectifier","pos":"noun","gloss":"a device that converts alternating current into direct current","ms":[["penerus"]],"src":"enwikt"}
 {"en":"rectify","pos":"verb","gloss":"math: determine the length of","ms":[["membetulkan"]],"src":"wn"}
@@ -677,6 +698,7 @@
 {"en":"recur","pos":"verb","gloss":"return in thought or speech to something","ms":[["berulang"]],"src":"wn"}
 {"en":"recur","pos":"verb","gloss":"have recourse to","ms":[["berulang"]],"src":"wn"}
 {"en":"recurrence","pos":"noun","gloss":"happening again (especially at regular intervals)","ms":[["perulangan"]],"src":"wn"}
+{"en":"recurrent","pos":"adj","ms":[["berulang"]],"src":"manual"}
 {"en":"recycle","pos":"verb","gloss":"to break down and reuse component materials","ms":[["kitar semula"]],"src":"enwikt"}
 {"en":"red","pos":"noun","gloss":"colour","ms":[["merah"]],"src":"enwikt"}
 {"en":"red","pos":"adj","gloss":"having red as its colour","ms":[["merah","archaic"],["berma"]],"src":"enwikt"}
@@ -690,6 +712,7 @@
 {"en":"Red Cross","pos":"name","gloss":"Red Cross","ms":[["Palang Merah"]],"src":"enwikt"}
 {"en":"red envelope","pos":"noun","gloss":"a decorated paper envelope containing lucky money","ms":[["angpau"]],"src":"enwikt"}
 {"en":"red flag","pos":"noun","gloss":"left-wing symbol","ms":[["bendera merah"]],"src":"enwikt"}
+{"en":"red fox","pos":"noun","ms":[["rubah merah"]],"src":"manual"}
 {"en":"red gram","pos":"noun","gloss":"tropical woody herb with showy yellow flowers and flat pods","ms":[["kacang dal"]],"src":"wn"}
 {"en":"red gum","pos":"noun","gloss":"red gum tree of Tasmania","ms":[["pudina"]],"src":"wn"}
 {"en":"red ink","pos":"noun","gloss":"the amount by which the cost of a business exceeds its revenue","ms":[["rugi"]],"src":"wn"}
@@ -727,6 +750,7 @@
 {"en":"redemption","pos":"noun","gloss":"(theology) the act of delivering from sin or saving from evil","ms":[["selamat"],["taubat"],["penyelamatan"],["penyelamat"]],"src":"wn"}
 {"en":"redemption","pos":"noun","gloss":"the act of purchasing back something previously sold","ms":[["penebusan"]],"src":"wn"}
 {"en":"redevelopment","pos":"noun","gloss":"the act of improving by renewing and restoring","ms":[["pembaikan"],["pengubahsuaian"]],"src":"wn"}
+{"en":"redirect","pos":"verb","ms":[["mengubah hala"]],"src":"manual"}
 {"en":"redistribution","pos":"noun","gloss":"act of changing the distribution of resources","ms":[["pengagihan semula"]],"src":"enwikt"}
 {"en":"redness","pos":"noun","gloss":"a response of body tissues to injury or irritation","ms":[["radang"],["kemerahan"],["keradangan"],["bengkak"]],"src":"wn"}
 {"en":"redness","pos":"noun","gloss":"red color or pigment","ms":[["merah"],["kemerahan"]],"src":"wn"}
@@ -766,9 +790,11 @@
 {"en":"reel","pos":"verb","gloss":"revolve quickly and repeatedly around one's own axis","ms":[["pusar"],["putar"]],"src":"wn"}
 {"en":"reenforce","pos":"verb","gloss":"make stronger","ms":[["menguatkan"]],"src":"wn"}
 {"en":"reexamination","pos":"noun","gloss":"a subsequent examination of a patient for the purpose of monitoring earlier treatment","ms":[["kupasan"],["pemeriksaan"]],"src":"wn"}
+{"en":"reexamine","pos":"verb","ms":[["memeriksa semula"]],"src":"manual"}
 {"en":"ref","pos":"noun","gloss":"(sports) the chief official (as in boxing or American football) who is expected to ensure fair play","ms":[["wasit"],["pengadil"]],"src":"wn"}
 {"en":"refashion","pos":"verb","gloss":"make new","ms":[["semula"],["balik"]],"src":"wn"}
 {"en":"refection","pos":"noun","gloss":"a light meal or repast","ms":[["makanan ringan"]],"src":"wn"}
+{"en":"refectory","pos":"noun","ms":[["dewan makan"]],"src":"manual"}
 {"en":"refer","pos":"verb","gloss":"make reference to","ms":[["sebut"],["menyitir"],["rujuk"]],"src":"wn"}
 {"en":"refer","pos":"verb","gloss":"be relevant to","ms":[["berkenaan"],["kena-mengena"],["berhubung"],["mengenai"]],"src":"wn"}
 {"en":"refer","pos":"verb","gloss":"send or direct for treatment, information, or a decision","ms":[["merujukkan"]],"src":"wn"}
@@ -797,6 +823,7 @@
 {"en":"reflect","pos":"verb","gloss":"be bright by reflecting or casting light","ms":[["memantulkan"],["menyinar"]],"src":"wn"}
 {"en":"reflection","pos":"noun","gloss":"act of reflecting; the state of being reflected","ms":[["pemantulan"],["pantulan"]],"src":"enwikt"}
 {"en":"reflection","pos":"noun","gloss":"something that is reflected","ms":[["pantulan"]],"src":"enwikt"}
+{"en":"reflective","pos":"adj","ms":[["memantul"]],"src":"manual"}
 {"en":"reflective power","pos":"noun","gloss":"the ratio of reflected to incident light","ms":[["albedo"]],"src":"wn"}
 {"en":"reflectometer","pos":"noun","gloss":"measuring instrument","ms":[["jangka pantulan"],["meter pantulan"],["reflektometer"]],"src":"enwikt"}
 {"en":"reflector","pos":"noun","gloss":"device that reflects radiation","ms":[["reflektor"],["pemantul"]],"src":"wn"}
@@ -804,6 +831,7 @@
 {"en":"reflexion","pos":"noun","gloss":"expression without words","ms":[["ekspresi"],["penyataan"],["ungkapan"]],"src":"wn"}
 {"en":"reflexion","pos":"noun","gloss":"a remark expressing careful consideration","ms":[["pemerhatian"],["pencerapan"],["catatan"]],"src":"wn"}
 {"en":"reflexion","pos":"noun","gloss":"a calm, lengthy, intent consideration","ms":[["semadi"],["pantulan"]],"src":"wn"}
+{"en":"reflux","pos":"noun","ms":[["refluks"]],"src":"manual"}
 {"en":"reform","pos":"noun","gloss":"amendment","ms":[["pembaharuan"],["reformasi"]],"src":"enwikt"}
 {"en":"Reformation","pos":"noun","gloss":"a religious movement of the 16th century that began as an attempt to reform the Roman Catholic Church and …","ms":[["Reformasi Protestan"]],"src":"wn"}
 {"en":"reformation","pos":"noun","gloss":"improvement (or an intended improvement) in the existing form or condition of institutions or practices etc.","ms":[["reformasi"]],"src":"wn"}
@@ -825,8 +853,10 @@
 {"en":"refreshing","pos":"adj","gloss":"imparting vitality and energy","ms":[["menyegarkan"],["segar"]],"src":"wn"}
 {"en":"refreshing","pos":"adj","gloss":"pleasantly new or different","ms":[["memberangsangkan"]],"src":"wn"}
 {"en":"refreshment","pos":"noun","gloss":"activity that refreshes and recreates","ms":[["rekreasi"],["hiburan"]],"src":"wn"}
+{"en":"refrigerate","pos":"verb","ms":[["menyejukkan"]],"src":"manual"}
 {"en":"refrigeration","pos":"noun","gloss":"the process of cooling or freezing (e.g., food) for preservative purposes","ms":[["penyejukan"]],"src":"wn"}
 {"en":"refrigerator","pos":"noun","gloss":"appliance","ms":[["peti ais"],["peti sejuk"]],"src":"enwikt"}
+{"en":"refuel","pos":"verb","ms":[["mengisi minyak"]],"src":"manual"}
 {"en":"refuge","pos":"noun","gloss":"a safe place","ms":[["pengungsian"]],"src":"wn"}
 {"en":"refuge","pos":"noun","gloss":"a shelter from danger or hardship","ms":[["suaka"],["lindungan"]],"src":"wn"}
 {"en":"refugee","pos":"noun","gloss":"person seeking political asylum","ms":[["pelarian"],["pengungsi"]],"src":"enwikt"}
@@ -838,6 +868,7 @@
 {"en":"refulgency","pos":"noun","gloss":"the quality of being bright and sending out rays of light","ms":[["seri"],["kilat"]],"src":"wn"}
 {"en":"refulgent","pos":"adj","gloss":"radiating or as if radiating light","ms":[["berseri"],["berseri-seri"],["bersinar"],["bercahaya"],["gembira"]],"src":"wn"}
 {"en":"refund","pos":"verb","gloss":"pay back","ms":[["membayar kembali"],["membalas"],["memulangkan"]],"src":"wn"}
+{"en":"refurbish","pos":"verb","ms":[["membaik pulih"]],"src":"manual"}
 {"en":"refurbishment","pos":"noun","gloss":"the state of being restored to its former good condition","ms":[["pemugaran"],["restorasi"]],"src":"wn"}
 {"en":"refusal","pos":"noun","gloss":"the act of refusing","ms":[["penolakan"]],"src":"wn"}
 {"en":"refuse","pos":"verb","gloss":"show unwillingness towards","ms":[["enggan"],["menampik"],["menggeleng"]],"src":"wn"}
@@ -861,6 +892,7 @@
 {"en":"regardless of","pos":"prep","gloss":"without attention to","ms":[["tanpa mengira"]],"src":"enwikt"}
 {"en":"regatta","pos":"noun","gloss":"boat race","ms":[["regata"],["perlumbaan perahu"]],"src":"enwikt"}
 {"en":"regency","pos":"noun","gloss":"the office of a regent","ms":[["keregenan"]],"src":"wn"}
+{"en":"regenerate","pos":"verb","ms":[["menjana semula"]],"src":"manual"}
 {"en":"regent","pos":"noun","gloss":"one who rules in place of the monarch","ms":[["pemangku raja"],["regen"]],"src":"enwikt"}
 {"en":"reggae","pos":"noun","gloss":"music genre","ms":[["rege"],["reggae"]],"src":"enwikt"}
 {"en":"Reggane","pos":"noun","gloss":"a town in central Algeria","ms":[["Reggane"]],"src":"wn"}
@@ -913,6 +945,7 @@
 {"en":"regulate","pos":"verb","gloss":"fix or adjust the time, amount, degree, or rate of","ms":[["melaraskan"],["menyusun"]],"src":"wn"}
 {"en":"regulate","pos":"verb","gloss":"bring into conformity with rules or principles or usage","ms":[["memangku"],["menguasai"],["memerintah"]],"src":"wn"}
 {"en":"regulate","pos":"verb","gloss":"shape or influence","ms":[["pengaruh"],["memastikan"],["menentukan"]],"src":"wn"}
+{"en":"regulated","pos":"adj","ms":[["terkawal"]],"src":"manual"}
 {"en":"regulating","pos":"noun","gloss":"the act of controlling or directing according to rule","ms":[["pengawalan"]],"src":"wn"}
 {"en":"regulation","pos":"noun","gloss":"an authoritative rule","ms":[["ordinan"],["peraturan"]],"src":"wn"}
 {"en":"regulation","pos":"noun","gloss":"a principle or condition that customarily governs behavior","ms":[["undang-undang"],["peraturan"]],"src":"wn"}
@@ -928,12 +961,14 @@
 {"en":"reigning","pos":"adj","gloss":"exercising power or authority","ms":[["pemerintah"]],"src":"wn"}
 {"en":"Reims","pos":"noun","gloss":"a city in northeastern France to the east of Paris","ms":[["Reims"],["Rheims"]],"src":"wn"}
 {"en":"rein","pos":"noun","gloss":"one of a pair of long straps (usually connected to the bit or the headpiece) used to control a horse","ms":[["kendali"]],"src":"wn"}
+{"en":"reincarnate","pos":"verb","ms":[["menjelma semula"]],"src":"manual"}
 {"en":"reincarnation","pos":"noun","gloss":"rebirth of a mental capacity in a physical life form","ms":[["penjelmaan semula"]],"src":"enwikt"}
 {"en":"reindeer","pos":"noun","gloss":"Rangifer tarandus","ms":[["rusa kutub"]],"src":"enwikt"}
 {"en":"reinforce","pos":"verb","gloss":"make stronger","ms":[["menguatkan"],["memperkuat"]],"src":"wn"}
 {"en":"reinforced concrete","pos":"noun","gloss":"building material","ms":[["konkrit diperkukuhkan"]],"src":"enwikt"}
 {"en":"reinstate","pos":"verb","gloss":"restore to the previous state or rank","ms":[["mengaktifkan"]],"src":"wn"}
 {"en":"reissue","pos":"noun","gloss":"a publication (such as a book) that is reprinted without changes or editing and offered again for sale","ms":[["cetak semula"]],"src":"wn"}
+{"en":"reiterate","pos":"verb","ms":[["menegaskan lagi"],["mengulangi"]],"src":"manual"}
 {"en":"Rejang","pos":"noun","gloss":"people","ms":[["orang Rejang"]],"src":"enwikt"}
 {"en":"Rejang","pos":"name","gloss":"language","ms":[["bahasa Rejang"]],"src":"enwikt"}
 {"en":"Rejangese","pos":"adj","ms":[["orang Rejang","people"],["bahasa Rejang","language"],["Rejang"]],"src":"enwikt"}
@@ -945,6 +980,7 @@
 {"en":"rejoice","pos":"verb","gloss":"feel happiness or joy","ms":[["kegembiraan"],["bersukacita"],["gembira"],["bergembira"]],"src":"wn"}
 {"en":"rejoice","pos":"verb","gloss":"to express great joy","ms":[["bersukacita"],["bergembira"]],"src":"wn"}
 {"en":"rejoice","pos":"verb","gloss":"be ecstatic with joy","ms":[["bergembira"]],"src":"wn"}
+{"en":"rejoin","pos":"verb","ms":[["menyertai semula"]],"src":"manual"}
 {"en":"rejoinder","pos":"noun","gloss":"a quick reply to a question or remark (especially a witty or critical one)","ms":[["kembali"]],"src":"wn"}
 {"en":"rejuvenate","pos":"verb","gloss":"cause (a stream or river) to erode, as by an uplift of the land","ms":[["memudakan"],["meremajakan"]],"src":"wn"}
 {"en":"rejuvenate","pos":"verb","gloss":"make younger or more youthful","ms":[["mempermuda"],["meremajakan"]],"src":"wn"}
@@ -986,10 +1022,13 @@
 {"en":"release","pos":"noun","gloss":"merchandise issued for sale or public showing (especially a record or film)","ms":[["keluaran"]],"src":"wn"}
 {"en":"release","pos":"noun","gloss":"the act of liberating someone or something","ms":[["pemerdekaan"],["pembebasan"],["kemerdekaan"]],"src":"wn"}
 {"en":"release","pos":"noun","gloss":"an announcement distributed to members of the press in order to supplement or replace an oral presentation","ms":[["siaran"],["risalah"]],"src":"wn"}
+{"en":"relegate","pos":"verb","ms":[["menurunkan"]],"src":"manual"}
 {"en":"relegating","pos":"noun","gloss":"authorizing subordinates to make certain decisions","ms":[["delegasi"]],"src":"wn"}
 {"en":"relegation","pos":"noun","gloss":"authorizing subordinates to make certain decisions","ms":[["delegasi"]],"src":"wn"}
+{"en":"relent","pos":"verb","ms":[["mengalah"]],"src":"manual"}
 {"en":"relentless","pos":"adj","gloss":"not to be placated or appeased or moved by entreaty","ms":[["garang"]],"src":"wn"}
 {"en":"relevance","pos":"noun","gloss":"property or state of being relevant, pertinency","ms":[["kerelevanan"]],"src":"enwikt"}
+{"en":"relevancy","pos":"noun","ms":[["kerelevanan"]],"src":"manual"}
 {"en":"relevant","pos":"adj","gloss":"having a bearing on or connection with the subject at issue","ms":[["relevan"],["berhubungan"],["berkaitan"]],"src":"wn"}
 {"en":"reliability","pos":"noun","gloss":"quality of being reliable","ms":[["kebolehpercayaan"],["keandalan"]],"src":"enwikt"}
 {"en":"reliability","pos":"noun","gloss":"quality of a measurement","ms":[["kebolehpercayaan"]],"src":"enwikt"}
@@ -1013,6 +1052,7 @@
 {"en":"religious mystic","pos":"noun","gloss":"someone who believes in the existence of realities beyond human comprehension","ms":[["ahli sufi"]],"src":"wn"}
 {"en":"religious rite","pos":"noun","gloss":"an established ceremony prescribed by a religion","ms":[["ritus"],["istiadat"],["upacara"]],"src":"wn"}
 {"en":"religious service","pos":"noun","gloss":"the act of public worship following prescribed rules","ms":[["keagamaan"],["servis"],["upacara"]],"src":"wn"}
+{"en":"religious text","pos":"noun","ms":[["kitab agama"]],"src":"manual"}
 {"en":"religiously","pos":"adv","gloss":"by religion","ms":[["alim"],["warak"]],"src":"wn"}
 {"en":"relinquish","pos":"verb","gloss":"part with a possession or right","ms":[["melepaskan"]],"src":"wn"}
 {"en":"relinquish","pos":"verb","gloss":"do without or cease to hold or adhere to","ms":[["mengetepikan"]],"src":"wn"}
@@ -1046,6 +1086,7 @@
 {"en":"remarkable","pos":"adj","gloss":"unusual or striking","ms":[["istimewa"],["luar biasa"],["hebat"]],"src":"wn"}
 {"en":"remarkably","pos":"adv","gloss":"to a remarkable degree or extent","ms":[["luar biasa"]],"src":"wn"}
 {"en":"remarkably","pos":"adv","gloss":"in a signal manner","ms":[["hebat"],["luar biasa"]],"src":"wn"}
+{"en":"rematch","pos":"noun","ms":[["perlawanan semula"]],"src":"manual"}
 {"en":"remedial","pos":"adj","gloss":"tending to cure or restore to health","ms":[["terapeutik"],["terapi"]],"src":"wn"}
 {"en":"remediate","pos":"verb","gloss":"set straight or right","ms":[["membaikkan"],["membaiki"]],"src":"wn"}
 {"en":"remediation","pos":"noun","gloss":"action or process to remedy a situation","ms":[["pemulihan"]],"src":"enwikt"}
@@ -1093,11 +1134,13 @@
 {"en":"remove","pos":"verb","gloss":"dispose of","ms":[["melepas"],["memapas"],["menghilangkan"]],"src":"wn"}
 {"en":"remove","pos":"verb","gloss":"cause to leave","ms":[["mengeluarkan"]],"src":"wn"}
 {"en":"remover","pos":"noun","gloss":"a solvent that removes a substance (usually from a surface)","ms":[["penghilang"]],"src":"wn"}
+{"en":"remunerate","pos":"verb","ms":[["membayar"]],"src":"manual"}
 {"en":"remuneration","pos":"noun","gloss":"something that remunerates","ms":[["gaji"],["upah"],["pendapatan"],["bayaran"]],"src":"wn"}
 {"en":"remuneration","pos":"noun","gloss":"the act of paying for goods or services or to recompense for losses","ms":[["gaji"],["upah"]],"src":"wn"}
 {"en":"remunerative","pos":"adj","gloss":"producing a sizeable profit","ms":[["murah"]],"src":"wn"}
 {"en":"remunerator","pos":"noun","gloss":"a person who pays money for something","ms":[["pembayar"]],"src":"wn"}
 {"en":"Renaissance","pos":"name","gloss":"14th-century revival","ms":[["Renaisans"],["Pembaharuan"]],"src":"enwikt"}
+{"en":"renal","pos":"adj","ms":[["buah pinggang"]],"src":"manual"}
 {"en":"renal disorder","pos":"noun","gloss":"a disease affecting the kidneys","ms":[["nefrosis"]],"src":"wn"}
 {"en":"rename","pos":"verb","gloss":"to give a new name to","ms":[["namakan semula"]],"src":"enwikt"}
 {"en":"rend","pos":"verb","gloss":"tear or be torn violently","ms":[["mengoyak-ngoyakkan"],["mengoyakkan"],["koyak"],["mengoyak"]],"src":"wn"}
@@ -1114,6 +1157,7 @@
 {"en":"renegade","pos":"noun","gloss":"a disloyal person who betrays or deserts his cause or religion or political party or friend etc.","ms":[["pembelot"],["pengkhianat"]],"src":"wn"}
 {"en":"renegade","pos":"verb","gloss":"break with established customs","ms":[["menderhaka"]],"src":"wn"}
 {"en":"renegade","pos":"adj","gloss":"having deserted a cause or principle","ms":[["pengkhianat"]],"src":"wn"}
+{"en":"renege","pos":"verb","ms":[["memungkiri"],["mungkir"]],"src":"manual"}
 {"en":"renewable energy","pos":"noun","gloss":"energy collected from renewable resources","ms":[["tenaga boleh baharu"]],"src":"enwikt"}
 {"en":"renewal","pos":"noun","gloss":"the conversion of wasteland into land suitable for use of habitation or cultivation","ms":[["pembaharuan"],["pemulihan"]],"src":"wn"}
 {"en":"renewal","pos":"noun","gloss":"the act of renewing","ms":[["pembaharuan"]],"src":"wn"}
@@ -1187,6 +1231,7 @@
 {"en":"repetition","pos":"noun","gloss":"an event that repeats","ms":[["ulangan"],["pengulangan"]],"src":"wn"}
 {"en":"repetition","pos":"noun","gloss":"the act of doing or performing again","ms":[["ulangan"],["pengulangan"]],"src":"wn"}
 {"en":"repetition","pos":"noun","gloss":"the repeated use of the same word or word pattern as a rhetorical device","ms":[["keberulangan"],["pengulangan"]],"src":"wn"}
+{"en":"repetitive","pos":"adj","ms":[["berulang-ulang"]],"src":"manual"}
 {"en":"rephrase","pos":"verb","gloss":"express the same message in different words","ms":[["memparafrasa"]],"src":"wn"}
 {"en":"replace","pos":"verb","gloss":"to supply or substitute an equivalent for","ms":[["mengganti"]],"src":"enwikt"}
 {"en":"replacement","pos":"noun","gloss":"the act of furnishing an equivalent person or thing in the place of another","ms":[["penggantian"],["pengganti"]],"src":"wn"}
@@ -1194,6 +1239,7 @@
 {"en":"replacement","pos":"noun","gloss":"an event in which one thing is substituted for another","ms":[["penggantian"],["pengganti"]],"src":"wn"}
 {"en":"replacement","pos":"noun","gloss":"a person or thing that takes or can take the place of another","ms":[["ganti"],["pengganti"]],"src":"wn"}
 {"en":"replacing","pos":"noun","gloss":"the act of furnishing an equivalent person or thing in the place of another","ms":[["penggantian"]],"src":"wn"}
+{"en":"replay","pos":"noun","ms":[["ulang tayang"]],"src":"manual"}
 {"en":"replenishment","pos":"noun","gloss":"filling again by supplying what has been used up","ms":[["penambahan"]],"src":"wn"}
 {"en":"replete","pos":"verb","gloss":"fill to satisfaction","ms":[["jelak"],["memuaskan"]],"src":"wn"}
 {"en":"replete","pos":"adj","gloss":"filled to satisfaction with food or drink","ms":[["kenyang"]],"src":"wn"}
@@ -1236,6 +1282,7 @@
 {"en":"repress","pos":"verb","gloss":"conceal or hide","ms":[["lemas"]],"src":"wn"}
 {"en":"repress","pos":"verb","gloss":"put out of one's consciousness","ms":[["tekan"]],"src":"wn"}
 {"en":"repressing","pos":"adj","gloss":"restrictive of action","ms":[["menindas"]],"src":"wn"}
+{"en":"repression","pos":"noun","ms":[["penindasan"]],"src":"manual"}
 {"en":"repressive","pos":"adj","gloss":"restrictive of action","ms":[["menindas"]],"src":"wn"}
 {"en":"repressor","pos":"noun","gloss":"protein that represses","ms":[["perencat"]],"src":"enwikt"}
 {"en":"reprieve","pos":"noun","gloss":"a (temporary) relief from harm or discomfort","ms":[["lega"],["kelegaan"],["penangguhan"],["jeda"],["penundaan"]],"src":"wn"}
@@ -1253,8 +1300,10 @@
 {"en":"reprobate","pos":"verb","gloss":"express strong disapproval of","ms":[["menghukum"]],"src":"wn"}
 {"en":"reproduce","pos":"verb","gloss":"make a copy or equivalent of","ms":[["meniru"],["menyerupai"]],"src":"wn"}
 {"en":"reproduce","pos":"verb","gloss":"have offspring or produce more individuals of a given animal or plant","ms":[["membiakkan"],["beranak"],["membiak"]],"src":"wn"}
+{"en":"reproducible","pos":"adj","ms":[["boleh dihasilkan semula"]],"src":"manual"}
 {"en":"reproduction","pos":"noun","gloss":"the act of reproducing new individuals biologically","ms":[["pembiakan"]],"src":"enwikt"}
 {"en":"reproductive","pos":"adj","gloss":"of or relating to reproduction","ms":[["pembiakan"],["reproduksi"],["reproduktif"]],"src":"enwikt"}
+{"en":"reproductive organ","pos":"noun","ms":[["organ pembiakan"]],"src":"manual"}
 {"en":"reproof","pos":"verb","gloss":"censure severely or angrily","ms":[["hentam"]],"src":"wn"}
 {"en":"reproof","pos":"noun","gloss":"an act or expression of criticism and censure","ms":[["kutuk"]],"src":"wn"}
 {"en":"reproval","pos":"noun","gloss":"an act or expression of criticism and censure","ms":[["kutuk"]],"src":"wn"}
@@ -1367,8 +1416,12 @@
 {"en":"republican","pos":"noun","gloss":"someone who favors a republic","ms":[["republikan"]],"src":"enwikt"}
 {"en":"Republican Party","pos":"noun","gloss":"the younger of two major political parties in the United States","ms":[["Parti Republikan"]],"src":"wn"}
 {"en":"republicanism","pos":"noun","gloss":"republicanism as a form of government","ms":[["republikanisme"],["faham republik"]],"src":"enwikt"}
+{"en":"repudiate","pos":"verb","ms":[["menolak"],["menafikan"]],"src":"manual"}
 {"en":"repudiation","pos":"noun","gloss":"rejecting or disowning or disclaiming as invalid","ms":[["penolakan"]],"src":"wn"}
 {"en":"repugn","pos":"verb","gloss":"to make the subject of dispute, contention, or litigation","ms":[["bertanding"],["berpendapat"]],"src":"wn"}
+{"en":"repugnance","pos":"noun","ms":[["rasa jijik"]],"src":"manual"}
+{"en":"repugnant","pos":"adj","ms":[["menjijikkan"]],"src":"manual"}
+{"en":"repulse","pos":"verb","ms":[["menangkis"],["memukul mundur"]],"src":"manual"}
 {"en":"repulsion","pos":"noun","gloss":"intense aversion","ms":[["kejijikan"]],"src":"wn"}
 {"en":"repulsive","pos":"adj","gloss":"so extremely ugly as to be terrifying","ms":[["hodoh"]],"src":"wn"}
 {"en":"repurchase","pos":"noun","gloss":"the act of purchasing back something previously sold","ms":[["penebusan"]],"src":"wn"}
@@ -1415,6 +1468,7 @@
 {"en":"reserve","pos":"verb","gloss":"to book in advance","ms":[["tempah"]],"src":"enwikt"}
 {"en":"reserves","pos":"noun","gloss":"civilians trained as soldiers but not part of the regular army","ms":[["militia"]],"src":"wn"}
 {"en":"reservoir","pos":"noun","gloss":"large natural or artificial lake used as a source of water supply","ms":[["takungan"]],"src":"enwikt"}
+{"en":"resettle","pos":"verb","ms":[["menempatkan semula"]],"src":"manual"}
 {"en":"resettlement","pos":"noun","gloss":"the transportation of people (as a family or colony) to a new settlement (as after an upheaval of some kind)","ms":[["perpindahan"]],"src":"wn"}
 {"en":"Resht","pos":"noun","gloss":"city in northwestern Iran near the Caspian Sea","ms":[["Rasht"],["Resht"]],"src":"wn"}
 {"en":"reshuffle","pos":"noun","gloss":"shuffling again","ms":[["rombakan"]],"src":"wn"}
@@ -1476,9 +1530,11 @@
 {"en":"resonance","pos":"noun","gloss":"a vibration of large amplitude produced by a relatively small vibration near the same frequency of vibration …","ms":[["gema"],["gaung"]],"src":"wn"}
 {"en":"resonance","pos":"noun","gloss":"having the character of a loud deep sound","ms":[["gema"],["gaung"]],"src":"wn"}
 {"en":"resonant","pos":"adj","gloss":"serving to bring to mind","ms":[["menimbulkan"]],"src":"wn"}
+{"en":"resonate","pos":"verb","ms":[["bergema"]],"src":"manual"}
 {"en":"resort","pos":"noun","gloss":"a relaxing environment for people on vacation","ms":[["tempat peranginan"]],"src":"enwikt"}
 {"en":"resort hotel","pos":"noun","gloss":"a hotel located in a resort area","ms":[["tempat peranginan"]],"src":"wn"}
 {"en":"resound","pos":"verb","gloss":"ring or echo with sound","ms":[["bertalun-talun"],["menggemakan"],["berkumandang"]],"src":"wn"}
+{"en":"resounding","pos":"adj","ms":[["bergema"]],"src":"manual"}
 {"en":"resource","pos":"noun","gloss":"something that one uses to achieve an objective","ms":[["sumber"]],"src":"enwikt"}
 {"en":"resourceful","pos":"adj","gloss":"having inner resources","ms":[["berakal"]],"src":"wn"}
 {"en":"resourcefulness","pos":"noun","gloss":"the ability to deal resourcefully with unusual problems","ms":[["daya"]],"src":"wn"}
@@ -1492,6 +1548,7 @@
 {"en":"respectively","pos":"adv","gloss":"in the order given","ms":[["masing-masing"]],"src":"wn"}
 {"en":"respiration","pos":"noun","gloss":"the bodily process of inhalation and exhalation","ms":[["pernafasan"]],"src":"wn"}
 {"en":"respirator","pos":"noun","gloss":"a breathing device for administering long-term artificial respiration","ms":[["respirator"]],"src":"wn"}
+{"en":"respiratory","pos":"adj","ms":[["pernafasan"]],"src":"manual"}
 {"en":"respire","pos":"verb","gloss":"breathe easily again, as after exertion or anxiety","ms":[["bernafas"]],"src":"wn"}
 {"en":"respire","pos":"verb","gloss":"undergo the biomedical and metabolic processes of respiration by taking up oxygen and producing carbon …","ms":[["bernafas"]],"src":"wn"}
 {"en":"respire","pos":"verb","gloss":"draw air into, and expel out of, the lungs","ms":[["nafas"],["menarik nafas"],["bernafas"]],"src":"wn"}
@@ -1517,11 +1574,13 @@
 {"en":"rest","pos":"noun","gloss":"relief afforded by sleeping; sleep","ms":[["rehat"]],"src":"enwikt"}
 {"en":"rest","pos":"verb","gloss":"intransitive: take repose","ms":[["merehatkan"]],"src":"enwikt"}
 {"en":"rest area","pos":"noun","gloss":"rest area along a road","ms":[["kawasan rehat"]],"src":"enwikt"}
+{"en":"rest day","pos":"noun","ms":[["hari rehat"]],"src":"manual"}
 {"en":"rest home","pos":"noun","gloss":"an institution where people are cared for","ms":[["rumah"]],"src":"wn"}
 {"en":"rest on","pos":"verb","gloss":"rest on for support","ms":[["bertumpu"]],"src":"wn"}
 {"en":"rest on","pos":"verb","gloss":"be based on","ms":[["bertumpu"]],"src":"wn"}
 {"en":"rest period","pos":"noun","gloss":"a pause for relaxation","ms":[["beristirahat"],["berehat"],["masa rehat"]],"src":"wn"}
 {"en":"rest stop","pos":"noun","gloss":"designated paved area beside a main road where cars can stop temporarily","ms":[["hentian sebelah"]],"src":"wn"}
+{"en":"restate","pos":"verb","ms":[["menyatakan semula"]],"src":"manual"}
 {"en":"restaurant","pos":"noun","gloss":"an eating establishment in which diners are served food","ms":[["restoran"],["kedai makan"],["rumah makan"]],"src":"enwikt"}
 {"en":"restful","pos":"adj","gloss":"affording physical or mental rest","ms":[["menenangkan"],["sunyi"],["sepi"]],"src":"wn"}
 {"en":"restitution","pos":"noun","gloss":"getting something back again","ms":[["pemulangan"],["restorasi"],["pengembalian"],["kembali"]],"src":"wn"}
@@ -1533,11 +1592,13 @@
 {"en":"restlessness","pos":"noun","gloss":"a feeling of agitation expressed in continual motion","ms":[["gelora"],["keresahan"]],"src":"wn"}
 {"en":"restoration","pos":"noun","gloss":"getting something back again","ms":[["pemulangan"],["restorasi"],["pengembalian"],["kembali"]],"src":"wn"}
 {"en":"restoration","pos":"noun","gloss":"the state of being restored to its former good condition","ms":[["pemugaran"],["restorasi"],["pengembalian"]],"src":"wn"}
+{"en":"restorative","pos":"adj","ms":[["memulihkan"]],"src":"manual"}
 {"en":"restore","pos":"verb","gloss":"return to its original or usable and functioning condition","ms":[["memulihkan"],["mengembalikan"]],"src":"wn"}
 {"en":"restore","pos":"verb","gloss":"restore by replacing a part or putting together what is torn or broken","ms":[["membaik pulih"],["membaiki"]],"src":"wn"}
 {"en":"restrain","pos":"verb","gloss":"keep under control","ms":[["mengekang"],["tahan"],["membendung"]],"src":"wn"}
 {"en":"restrain","pos":"verb","gloss":"place limits on (extent or access)","ms":[["berbatas"],["berhad"],["memperhinggakan"],["terbatas"],["perbatasan"]],"src":"wn"}
 {"en":"restrain","pos":"verb","gloss":"hold back","ms":[["kekang"],["mengekang"]],"src":"wn"}
+{"en":"restrained","pos":"adj","ms":[["terkawal"]],"src":"manual"}
 {"en":"restraint","pos":"noun","gloss":"the act of controlling by restraining someone or something","ms":[["tahan"],["sekatan"],["batasan"],["had"]],"src":"wn"}
 {"en":"restraint","pos":"noun","gloss":"the state of being physically constrained","ms":[["kekangan"],["kendala"]],"src":"wn"}
 {"en":"restrict","pos":"verb","gloss":"place restrictions on","ms":[["mengehadkan"]],"src":"wn"}
@@ -1591,6 +1652,7 @@
 {"en":"retentive","pos":"adj","gloss":"good at remembering","ms":[["ulet"]],"src":"wn"}
 {"en":"retentiveness","pos":"noun","gloss":"the power of retaining and recalling past experience","ms":[["ingatan"]],"src":"wn"}
 {"en":"retentivity","pos":"noun","gloss":"the power of retaining and recalling past experience","ms":[["ingatan"]],"src":"wn"}
+{"en":"reticence","pos":"noun","ms":[["sifat pendiam"]],"src":"manual"}
 {"en":"reticent","pos":"adj","gloss":"temperamentally disinclined to talk","ms":[["pendiam"],["berat mulut"]],"src":"wn"}
 {"en":"reticulated python","pos":"noun","gloss":"of southeast Asia and East Indies","ms":[["ular sawa rendam"]],"src":"wn"}
 {"en":"reticulation","pos":"noun","gloss":"(photography) the formation of a network of cracks or wrinkles in a photographic emulsion","ms":[["retikulasi"]],"src":"wn"}
@@ -1609,18 +1671,21 @@
 {"en":"retirement","pos":"noun","gloss":"portion of one's life after retiring","ms":[["persaraan"]],"src":"enwikt"}
 {"en":"retiring","pos":"adj","gloss":"not arrogant or presuming","ms":[["pendiam"]],"src":"wn"}
 {"en":"retort","pos":"noun","gloss":"a quick reply to a question or remark (especially a witty or critical one)","ms":[["kembali"]],"src":"wn"}
+{"en":"retouch","pos":"verb","ms":[["membaiki"]],"src":"manual"}
 {"en":"retrace","pos":"verb","gloss":"reassemble mentally","ms":[["merekonstruksi"]],"src":"wn"}
 {"en":"retract","pos":"verb","gloss":"formally reject or disavow a formerly held belief, usually under pressure","ms":[["menarik kembali"],["menarik balik"]],"src":"wn"}
 {"en":"retract","pos":"verb","gloss":"use a surgical instrument to hold open (the edges of a wound or an organ)","ms":[["menarik kembali"]],"src":"wn"}
 {"en":"retract","pos":"verb","gloss":"pull inward or towards a center","ms":[["menarik kembali"]],"src":"wn"}
 {"en":"retraction","pos":"noun","gloss":"a disavowal or taking back of a previous assertion","ms":[["penafian"]],"src":"wn"}
 {"en":"retral","pos":"adj","gloss":"moving or directed or tending in a backward direction or contrary to a previous direction","ms":[["songsang"]],"src":"wn"}
+{"en":"retread","pos":"noun","ms":[["tayar celup"]],"src":"manual"}
 {"en":"retreat","pos":"verb","gloss":"pull back or move away or backward","ms":[["mengundur"],["berundur"],["undur"]],"src":"wn"}
 {"en":"retreat","pos":"verb","gloss":"move away, as for privacy","ms":[["mengundur"],["berundur"],["undur"]],"src":"wn"}
 {"en":"retreat","pos":"verb","gloss":"move back","ms":[["berundur"],["undur"]],"src":"wn"}
 {"en":"retreat","pos":"verb","gloss":"make a retreat from an earlier commitment or activity","ms":[["menarik balik"]],"src":"wn"}
 {"en":"retreat","pos":"noun","gloss":"(military) withdrawal of troops to a more favorable position to escape the enemy's superior forces or after a …","ms":[["undur"],["pengunduran"]],"src":"wn"}
 {"en":"retreat","pos":"noun","gloss":"a place of privacy","ms":[["pengunduran"]],"src":"wn"}
+{"en":"retrench","pos":"verb","ms":[["memberhentikan pekerja"]],"src":"manual"}
 {"en":"retribution","pos":"noun","gloss":"punishment inflicted in the spirit of moral outrage or personal vengeance","ms":[["balasan"]],"src":"enwikt"}
 {"en":"retributive","pos":"adj","gloss":"of or relating to or having the nature of retribution","ms":[["balas"]],"src":"wn"}
 {"en":"retributory","pos":"adj","gloss":"of or relating to or having the nature of retribution","ms":[["balas"]],"src":"wn"}
@@ -1629,6 +1694,7 @@
 {"en":"retriever","pos":"noun","gloss":"a type of dog","ms":[["anjing pengutip"]],"src":"enwikt"}
 {"en":"retrograde","pos":"adj","gloss":"moving or directed or tending in a backward direction or contrary to a previous direction","ms":[["songsang"]],"src":"wn"}
 {"en":"retrograde","pos":"verb","gloss":"move back","ms":[["undur"]],"src":"wn"}
+{"en":"retrogress","pos":"verb","ms":[["merosot"],["mundur"]],"src":"manual"}
 {"en":"retrogression","pos":"noun","gloss":"passing from a more complex to a simpler biological form","ms":[["kemerosotan"]],"src":"wn"}
 {"en":"retrospective","pos":"adj","gloss":"concerned with or related to the past","ms":[["retrospektif"]],"src":"wn"}
 {"en":"retrovert","pos":"verb","gloss":"go back to a previous state","ms":[["semula"],["memulangkan"],["membalas"],["pulang"],["balik"]],"src":"wn"}
@@ -1648,6 +1714,7 @@
 {"en":"Revelation","pos":"name","gloss":"book of Bible","ms":[["Kitab Wahyu"],["Kitab Ilham"]],"src":"enwikt"}
 {"en":"revelation","pos":"noun","gloss":"manifestation of divine truth","ms":[["wahyu"]],"src":"enwikt"}
 {"en":"Revelation of Saint John the Divine","pos":"noun","gloss":"the last book of the New Testament","ms":[["Kitab Wahyu"],["wahyu"]],"src":"wn"}
+{"en":"revelry","pos":"noun","ms":[["pesta"]],"src":"manual"}
 {"en":"revenge","pos":"noun","gloss":"retaliatory action","ms":[["dendam"]],"src":"enwikt"}
 {"en":"revengeful","pos":"adj","gloss":"disposed to seek revenge or intended for revenge","ms":[["berdendam"]],"src":"wn"}
 {"en":"revenue","pos":"noun","gloss":"income from an investment","ms":[["hasil"],["pendapatan"]],"src":"enwikt"}
@@ -1675,6 +1742,7 @@
 {"en":"reverse","pos":"noun","gloss":"a relation of direct opposition","ms":[["berlawan"],["berlawanan"]],"src":"wn"}
 {"en":"reverse","pos":"adj","gloss":"directed or moving toward the rear","ms":[["ke belakang"]],"src":"wn"}
 {"en":"reverse","pos":"adj","gloss":"reversed (turned backward) in order or nature or effect","ms":[["berlawanan"],["terbalik"],["songsang"],["bertentangan"]],"src":"wn"}
+{"en":"reversible","pos":"adj","ms":[["boleh balik"]],"src":"manual"}
 {"en":"reversion","pos":"noun","gloss":"turning in the opposite direction","ms":[["terbalik"]],"src":"wn"}
 {"en":"revert","pos":"verb","gloss":"go back to a previous state","ms":[["semula"],["memulangkan"],["membalas"],["pulang"],["balik"]],"src":"wn"}
 {"en":"revery","pos":"noun","gloss":"an abstracted state of absorption","ms":[["lamunan"],["impian"],["angan-angan"]],"src":"wn"}
@@ -1692,6 +1760,7 @@
 {"en":"revisionism","pos":"noun","gloss":"form of Marxism","ms":[["revisionisme"]],"src":"enwikt"}
 {"en":"revitalisation","pos":"noun","gloss":"bringing again into activity and prominence","ms":[["pembaharuan"]],"src":"wn"}
 {"en":"revitalization","pos":"noun","gloss":"bringing again into activity and prominence","ms":[["pembaharuan"]],"src":"wn"}
+{"en":"revitalize","pos":"verb","ms":[["menggiatkan semula"]],"src":"manual"}
 {"en":"revival","pos":"noun","gloss":"bringing again into activity and prominence","ms":[["pembaharuan"]],"src":"wn"}
 {"en":"revivalist","pos":"noun","gloss":"a preacher of the Christian gospel","ms":[["pendakwah"]],"src":"wn"}
 {"en":"revive","pos":"verb","gloss":"cause to regain consciousness","ms":[["menyedarkan"],["menghidupkan"],["mengaktifkan"]],"src":"wn"}
@@ -1719,6 +1788,7 @@
 {"en":"revolutionize","pos":"verb","gloss":"change radically","ms":[["merevolusikan"]],"src":"wn"}
 {"en":"revolve","pos":"verb","gloss":"to turn on an axis","ms":[["edar"]],"src":"enwikt"}
 {"en":"revolver","pos":"noun","gloss":"handgun with revolving chambers","ms":[["revolver"]],"src":"enwikt"}
+{"en":"revulsion","pos":"noun","ms":[["rasa jijik"]],"src":"manual"}
 {"en":"reward","pos":"noun","gloss":"something of value given in return for an act","ms":[["ganjar"],["pahala"],["ganjaran"]],"src":"enwikt"}
 {"en":"reward","pos":"verb","gloss":"bestow honor or rewards upon","ms":[["mengganjar"]],"src":"wn"}
 {"en":"reward","pos":"verb","gloss":"act or give recompense in recognition of someone's behavior or actions","ms":[["ganjaran"]],"src":"wn"}
@@ -1749,6 +1819,7 @@
 {"en":"rheumatism","pos":"noun","gloss":"any painful disorder of the joints or muscles or connective tissues","ms":[["reumatisme"]],"src":"wn"}
 {"en":"rheumatism","pos":"noun","gloss":"a chronic autoimmune disease with inflammation of the joints and marked deformities","ms":[["reumatisme"]],"src":"wn"}
 {"en":"rheumatoid","pos":"adj","gloss":"of or pertaining to arthritis","ms":[["reumatik"]],"src":"wn"}
+{"en":"rheumatoid arthritis","pos":"noun","ms":[["artritis reumatoid"]],"src":"manual"}
 {"en":"rheumatology","pos":"noun","gloss":"branch of medicine","ms":[["reumatologi"]],"src":"enwikt"}
 {"en":"rheumy","pos":"adj","gloss":"of or pertaining to arthritis","ms":[["reumatik"]],"src":"wn"}
 {"en":"rhinal","pos":"adj","gloss":"of or in or relating to the nose","ms":[["hidung"]],"src":"wn"}
@@ -2018,6 +2089,7 @@
 {"en":"riverside","pos":"noun","gloss":"the bank of a river","ms":[["tepian"],["tebing"]],"src":"wn"}
 {"en":"rivet","pos":"verb","gloss":"direct one's attention on something","ms":[["menumpu"],["tertumpu"],["menumpukan"]],"src":"wn"}
 {"en":"rivet","pos":"noun","gloss":"ornament consisting of a circular rounded protuberance (as on a vault or shield or belt)","ms":[["rivet"]],"src":"wn"}
+{"en":"riveting","pos":"adj","ms":[["mengasyikkan"]],"src":"manual"}
 {"en":"Riviera","pos":"noun","gloss":"a coastal area between La Spezia in Italy and Cannes in France","ms":[["Riviera"]],"src":"wn"}
 {"en":"rivulet","pos":"noun","gloss":"a small stream","ms":[["anak air"],["anak sungai"]],"src":"wn"}
 {"en":"Riyadh","pos":"name","gloss":"capital of Saudi Arabia","ms":[["Riyadh"]],"src":"enwikt"}
@@ -2086,6 +2158,7 @@
 {"en":"rocket","pos":"noun","gloss":"vehicle","ms":[["roket"]],"src":"enwikt"}
 {"en":"rocket","pos":"noun","gloss":"rocket-propelled firework","ms":[["cerawat"]],"src":"enwikt"}
 {"en":"rocket engine","pos":"noun","gloss":"a jet engine containing its own propellant and driven by reaction propulsion","ms":[["roket"]],"src":"wn"}
+{"en":"rocket fuel","pos":"noun","ms":[["bahan api roket"]],"src":"manual"}
 {"en":"rocket launcher","pos":"noun","gloss":"device for launching a missile","ms":[["pelancar roket"]],"src":"enwikt"}
 {"en":"rocket salad","pos":"noun","gloss":"erect European annual often grown as a salad crop to be harvested when young and tender","ms":[["roket"]],"src":"wn"}
 {"en":"Rockford","pos":"noun","gloss":"a city in northern Illinois","ms":[["Rockford"]],"src":"wn"}
@@ -2115,6 +2188,7 @@
 {"en":"role model","pos":"noun","gloss":"person who serves as an example","ms":[["suri teladan"]],"src":"enwikt"}
 {"en":"role player","pos":"noun","gloss":"a person who makes deceitful pretenses","ms":[["munafik"],["pembohong"],["penyamar"]],"src":"wn"}
 {"en":"role player","pos":"noun","gloss":"a theatrical performer","ms":[["pelakon"],["seniman"],["pemain"]],"src":"wn"}
+{"en":"roleplay","pos":"noun","ms":[["main peranan"]],"src":"manual"}
 {"en":"roll","pos":"noun","gloss":"a list of names","ms":[["senarai"],["jadual"]],"src":"wn"}
 {"en":"roll","pos":"noun","gloss":"a long heavy sea wave as it advances towards the shore","ms":[["gulungan"],["penggelek"],["ombak"]],"src":"wn"}
 {"en":"roll","pos":"noun","gloss":"photographic film rolled up inside a container to protect it from light","ms":[["gulungan"]],"src":"wn"}
@@ -2214,6 +2288,7 @@
 {"en":"rootage","pos":"noun","gloss":"the place where something begins, where it springs into being","ms":[["asal usul"],["punca"],["asal"],["sumber"],["akar"]],"src":"wn"}
 {"en":"rooted","pos":"adj","gloss":"absolutely still","ms":[["terpaku"]],"src":"wn"}
 {"en":"rooter","pos":"noun","gloss":"an enthusiastic devotee of sports","ms":[["peminat"]],"src":"wn"}
+{"en":"rootless","pos":"adj","ms":[["tanpa akar"]],"src":"manual"}
 {"en":"rootstalk","pos":"noun","gloss":"a horizontal plant stem with shoots above and roots below serving as a reproductive structure","ms":[["rizom"]],"src":"wn"}
 {"en":"rootstock","pos":"noun","gloss":"a horizontal plant stem with shoots above and roots below serving as a reproductive structure","ms":[["rizom"]],"src":"wn"}
 {"en":"rope","pos":"noun","gloss":"thick, strong string","ms":[["tali"]],"src":"enwikt"}
@@ -2232,6 +2307,7 @@
 {"en":"rose-colored","pos":"adj","gloss":"reflecting optimism","ms":[["cerah"]],"src":"wn"}
 {"en":"roseate","pos":"adj","gloss":"of something having a dusty purplish pink color","ms":[["merah jambu"],["samar"]],"src":"wn"}
 {"en":"Roseau","pos":"noun","gloss":"the capital and largest city of Dominica","ms":[["Roseau"]],"src":"wn"}
+{"en":"rosebush","pos":"noun","ms":[["pokok ros"]],"src":"manual"}
 {"en":"roselle","pos":"noun","gloss":"East Indian sparsely prickly annual herb or perennial subshrub widely cultivated for its fleshy calyxes used …","ms":[["duit"],["wang"]],"src":"wn"}
 {"en":"roseola","pos":"noun","gloss":"any red eruption of the skin","ms":[["ruam"]],"src":"wn"}
 {"en":"Rosetta Stone","pos":"name","gloss":"large inscribed stone","ms":[["Batu Rosetta"]],"src":"enwikt"}
@@ -2266,6 +2342,7 @@
 {"en":"rotate","pos":"verb","gloss":"turn on or around an axis or a center","ms":[["putar"],["memutarkan"]],"src":"wn"}
 {"en":"rotate","pos":"verb","gloss":"perform a job or duty on a rotating basis","ms":[["putar"]],"src":"wn"}
 {"en":"rotate","pos":"verb","gloss":"cause to turn on an axis or center","ms":[["putar"]],"src":"wn"}
+{"en":"rotating","pos":"adj","ms":[["berputar"]],"src":"manual"}
 {"en":"rotation","pos":"noun","gloss":"act of turning around a centre","ms":[["putaran"]],"src":"enwikt"}
 {"en":"rotatory","pos":"adj","gloss":"of or relating to or characteristic or causing an axial or orbital turn","ms":[["revolusioner"]],"src":"wn"}
 {"en":"roti","pos":"noun","gloss":"unleavened flatbread","ms":[["roti capati"]],"src":"enwikt"}
@@ -2330,6 +2407,7 @@
 {"en":"rouse","pos":"verb","gloss":"cause to become awake or conscious","ms":[["bangun"]],"src":"wn"}
 {"en":"rousing","pos":"adj","gloss":"capable of arousing enthusiasm or excitement","ms":[["menggembirakan"]],"src":"wn"}
 {"en":"rousing","pos":"adj","gloss":"rousing to activity or heightened action as by spurring or goading","ms":[["menggembirakan"]],"src":"wn"}
+{"en":"rout","pos":"verb","ms":[["mengalahkan"]],"src":"manual"}
 {"en":"route","pos":"noun","gloss":"passing, course, road","ms":[["jajaran"],["laluan"]],"src":"enwikt"}
 {"en":"router","pos":"noun","gloss":"device that connects local area networks to form a larger internet","ms":[["penghala"]],"src":"enwikt"}
 {"en":"routine","pos":"noun","gloss":"an unvarying or habitual method or procedure","ms":[["rutin"],["biasa"]],"src":"wn"}
@@ -2478,6 +2556,7 @@
 {"en":"run","pos":"verb","gloss":"to move quickly on two feet","ms":[["berlari"],["lari"]],"src":"enwikt"}
 {"en":"run","pos":"verb","gloss":"to flow","ms":[["mengalir"]],"src":"enwikt"}
 {"en":"run","pos":"noun","gloss":"act of running","ms":[["larian"]],"src":"enwikt"}
+{"en":"run a risk","pos":"verb","ms":[["mengambil risiko"]],"src":"manual"}
 {"en":"run across","pos":"verb","gloss":"come together","ms":[["bersobok"],["bersua"],["tersobok"],["ketemu"],["sua"]],"src":"wn"}
 {"en":"run aground","pos":"verb","gloss":"bring to the ground","ms":[["terkandas"]],"src":"wn"}
 {"en":"run aground","pos":"verb","gloss":"hit or reach the ground","ms":[["terkandas"]],"src":"wn"}
@@ -2487,6 +2566,7 @@
 {"en":"run away","pos":"verb","gloss":"flee","ms":[["minggat"],["kabur"],["lari"],["berlari"]],"src":"wn"}
 {"en":"run away","pos":"verb","gloss":"escape from the control of","ms":[["minggat"],["kabur"]],"src":"wn"}
 {"en":"run down","pos":"verb","gloss":"injure or kill by running over, as with a vehicle","ms":[["tergilas"]],"src":"wn"}
+{"en":"run dry","pos":"verb","ms":[["kering"]],"src":"manual"}
 {"en":"run for","pos":"verb","gloss":"extend or continue for a certain period of time","ms":[["berlangsung"]],"src":"wn"}
 {"en":"run into","pos":"verb","gloss":"be beset by","ms":[["berjumpa"]],"src":"wn"}
 {"en":"run into","pos":"verb","gloss":"hit against","ms":[["menimpa"]],"src":"wn"}
@@ -2565,6 +2645,7 @@
 {"en":"rust","pos":"verb","gloss":"cause to deteriorate due to the action of water, air, or an acid","ms":[["dimakan karat"],["berkarat"]],"src":"wn"}
 {"en":"rust","pos":"verb","gloss":"become coated with oxide","ms":[["berkarat"]],"src":"wn"}
 {"en":"Rustbelt","pos":"noun","gloss":"urban areas in New England and Midwest characterized by concentrations of declining industries (steel or …","ms":[["Rustbelt"]],"src":"wn"}
+{"en":"rusted","pos":"adj","ms":[["berkarat"]],"src":"manual"}
 {"en":"rustic","pos":"adj","gloss":"characteristic of rural life","ms":[["kampung"],["desa"]],"src":"wn"}
 {"en":"rustic","pos":"adj","gloss":"awkwardly simple and provincial","ms":[["kekampungan"]],"src":"wn"}
 {"en":"rustic","pos":"adj","gloss":"characteristic of the fields or country","ms":[["kampung"],["desa"]],"src":"wn"}
@@ -2582,6 +2663,7 @@
 {"en":"ruth","pos":"noun","gloss":"a feeling of sympathy and sorrow for the misfortunes of others","ms":[["belas"],["kasihan"],["simpati"],["belas kasihan"]],"src":"wn"}
 {"en":"ruthenium","pos":"noun","gloss":"chemical element","ms":[["rutenium"]],"src":"enwikt"}
 {"en":"rutherfordium","pos":"noun","gloss":"chemical element","ms":[["ruterfordium"]],"src":"enwikt"}
+{"en":"ruthlessness","pos":"noun","ms":[["kekejaman"]],"src":"manual"}
 {"en":"Rutland","pos":"noun","gloss":"a town in central Vermont","ms":[["Rutland"]],"src":"wn"}
 {"en":"Rwanda","pos":"name","gloss":"country","ms":[["Rwanda"]],"src":"enwikt"}
 {"en":"Rwanda","pos":"noun","gloss":"a landlocked republic in central Africa","ms":[["Ruanda"],["Rwanda"],["Rwandese Republic"]],"src":"wn"}

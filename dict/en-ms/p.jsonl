@@ -74,6 +74,7 @@
 {"en":"pagoda","pos":"noun","gloss":"a tiered tower with multiple eaves","ms":[["pagoda"]],"src":"enwikt"}
 {"en":"Pahang","pos":"name","gloss":"state in Malaysia","ms":[["Pahang"]],"src":"enwikt"}
 {"en":"paid","pos":"adj","gloss":"marked by the reception of pay","ms":[["berbayar"]],"src":"wn"}
+{"en":"paid vacation","pos":"noun","ms":[["cuti bergaji"]],"src":"manual"}
 {"en":"pail","pos":"noun","gloss":"a roughly cylindrical vessel that is open at the top","ms":[["timba"],["baldi"]],"src":"wn"}
 {"en":"pain","pos":"noun","gloss":"ache or bodily suffering","ms":[["sakit"]],"src":"enwikt"}
 {"en":"pain","pos":"verb","gloss":"cause bodily suffering to and make sick or indisposed","ms":[["sakit"],["menyakitkan"]],"src":"wn"}
@@ -220,8 +221,11 @@
 {"en":"panderer","pos":"noun","gloss":"someone who procures customers for whores (in England they call a pimp a ponce)","ms":[["alku"],["barua"],["jaruman"],["muncikari"]],"src":"wn"}
 {"en":"pandiculate","pos":"verb","gloss":"to stretch oneself and make sounds","ms":[["menggeliat"],["menggeliatkan"]],"src":"enwikt"}
 {"en":"pandiculation","pos":"noun","gloss":"stretching and stiffening of the trunk and extremities as when fatigued and drowsy","ms":[["menggeliat"]],"src":"enwikt"}
+{"en":"pane","pos":"noun","ms":[["cermin tingkap"]],"src":"manual"}
 {"en":"panegyric","pos":"noun","gloss":"a formal expression of praise","ms":[["eulogi"]],"src":"wn"}
 {"en":"panel","pos":"noun","gloss":"sheet that forms a distinct (usually flat and rectangular) section or component of something","ms":[["panel"]],"src":"wn"}
+{"en":"panelling","pos":"noun","ms":[["panel"]],"src":"manual"}
+{"en":"pang","pos":"noun","ms":[["rasa pedih"]],"src":"manual"}
 {"en":"panga","pos":"noun","gloss":"a large heavy knife used in Central and South America as a weapon or for cutting vegetation","ms":[["golok"]],"src":"wn"}
 {"en":"Pangasinan","pos":"name","gloss":"province of the Philippines","ms":[["Pangasinan"]],"src":"enwikt"}
 {"en":"Pangkal Pinang","pos":"name","gloss":"city in Indonesia","ms":[["Pangkal Pinang"]],"src":"enwikt"}
@@ -300,6 +304,7 @@
 {"en":"parable","pos":"noun","gloss":"a short moral story (often with animal characters)","ms":[["fabel"],["cerita tamsilan"],["alegori"],["cerita ibarat"],["ibarat"]],"src":"wn"}
 {"en":"parable","pos":"noun","gloss":"(New Testament) any of the stories told by Jesus to convey his religious message","ms":[["ibarat"]],"src":"wn"}
 {"en":"parabola","pos":"noun","gloss":"a plane curve formed by the intersection of a right circular cone and a plane parallel to an element of the …","ms":[["parabola"]],"src":"wn"}
+{"en":"parabolic","pos":"adj","ms":[["parabola"]],"src":"manual"}
 {"en":"parachute","pos":"noun","gloss":"device designed to control the fall of an object or person","ms":[["payung terjun"]],"src":"enwikt"}
 {"en":"parachute","pos":"verb","gloss":"jump from an airplane and descend with a parachute","ms":[["menerjunkan"]],"src":"wn"}
 {"en":"parachute jumper","pos":"noun","gloss":"a person who jumps from aircraft using a parachute","ms":[["askar payung terjun"]],"src":"wn"}
@@ -352,6 +357,7 @@
 {"en":"paramedical","pos":"noun","gloss":"a person trained to assist medical professionals and to give emergency medical treatment","ms":[["paramedik"]],"src":"wn"}
 {"en":"parameter","pos":"noun","gloss":"a constant in the equation of a curve that can be varied to yield a family of similar curves","ms":[["parameter"]],"src":"wn"}
 {"en":"parameter","pos":"noun","gloss":"any factor that defines a system and determines (or limits) its performance","ms":[["parameter"]],"src":"wn"}
+{"en":"parametric","pos":"adj","ms":[["parameter"]],"src":"manual"}
 {"en":"paramilitary","pos":"adj","gloss":"of or relating to a group of civilians organized to function like or to assist a military unit","ms":[["paramilitari"]],"src":"wn"}
 {"en":"paramount","pos":"adj","gloss":"having superior power and influence","ms":[["berpengaruh"]],"src":"wn"}
 {"en":"parang","pos":"noun","gloss":"a stout straight knife used in Malaysia and Indonesia","ms":[["parang"]],"src":"wn"}
@@ -360,6 +366,7 @@
 {"en":"paranoid","pos":"adj","gloss":"of, related to, or suffering from paranoia","ms":[["paranoid"]],"src":"enwikt"}
 {"en":"paranoid schizophrenia","pos":"noun","gloss":"a form of schizophrenia characterized by delusions (of persecution or grandeur or jealousy)","ms":[["terpencil"],["cemas"]],"src":"wn"}
 {"en":"paranormal","pos":"adj","gloss":"not in accordance with scientific laws","ms":[["paranormal"]],"src":"wn"}
+{"en":"paraphernalia","pos":"noun","ms":[["alat kelengkapan"]],"src":"manual"}
 {"en":"paraphrase","pos":"noun","gloss":"rewording for the purpose of clarification","ms":[["parafrasa"]],"src":"wn"}
 {"en":"paraphrase","pos":"verb","gloss":"express the same message in different words","ms":[["memparafrasa"]],"src":"wn"}
 {"en":"paraphrasis","pos":"noun","gloss":"rewording for the purpose of clarification","ms":[["parafrasa"]],"src":"wn"}
@@ -422,6 +429,7 @@
 {"en":"Parkersburg","pos":"noun","gloss":"a city in northwestern West Virginia on the Ohio river","ms":[["Parkersburg"]],"src":"wn"}
 {"en":"parking","pos":"noun","gloss":"action","ms":[["parkir"]],"src":"enwikt"}
 {"en":"parking","pos":"noun","gloss":"space","ms":[["tempat parkir"],["tempat letak kereta"]],"src":"enwikt"}
+{"en":"parking brake","pos":"noun","ms":[["brek tangan"]],"src":"manual"}
 {"en":"parking lot","pos":"noun","gloss":"open area, generally paved, where automobiles may be left when not in use","ms":[["tempat letak kereta"]],"src":"enwikt"}
 {"en":"Parkinson's disease","pos":"noun","gloss":"Parkinson's disease","ms":[["penyakit Parkinson"]],"src":"enwikt"}
 {"en":"parkland","pos":"noun","gloss":"a large area of land preserved in its natural state as public property","ms":[["taman"]],"src":"wn"}
@@ -466,6 +474,7 @@
 {"en":"part","pos":"verb","gloss":"come apart","ms":[["terasing"],["terkuak"],["berkuak"]],"src":"wn"}
 {"en":"part","pos":"adv","gloss":"in part","ms":[["sebahagian"],["separuh"]],"src":"wn"}
 {"en":"part of speech","pos":"noun","gloss":"linguistic category of words sharing syntactic or morphological behaviour and semantic properties","ms":[["golongan kata"]],"src":"enwikt"}
+{"en":"part with","pos":"verb","ms":[["berpisah dengan"]],"src":"manual"}
 {"en":"part-time","pos":"adj","gloss":"involving less than the normal time","ms":[["sambilan"],["separuh masa"]],"src":"enwikt"}
 {"en":"partake","pos":"verb","gloss":"have, give, or receive a share of","ms":[["kongsi"],["bersama-sama"],["membahagi-bahagikan"]],"src":"wn"}
 {"en":"partake in","pos":"verb","gloss":"have, give, or receive a share of","ms":[["kongsi"],["bersama-sama"],["membahagi-bahagikan"]],"src":"wn"}
@@ -643,6 +652,7 @@
 {"en":"patch","pos":"verb","gloss":"mend by putting a patch on","ms":[["menambal"],["menampal"]],"src":"wn"}
 {"en":"patch up","pos":"verb","gloss":"come to terms","ms":[["damai"],["rujuk"],["menenangkan"]],"src":"wn"}
 {"en":"patched","pos":"adj","gloss":"mended usually clumsily by covering a hole with a patch","ms":[["bertampal"]],"src":"wn"}
+{"en":"patchwork","pos":"noun","ms":[["kain tampal cantum"]],"src":"manual"}
 {"en":"patella","pos":"noun","gloss":"a small flat triangular bone in front of the knee that protects the knee joint","ms":[["tempurung lutut"]],"src":"wn"}
 {"en":"patent","pos":"noun","gloss":"declaration issued by a government agency that the inventor of a new invention has the sole privilege of making, selling, or using the claimed invention for a specified period","ms":[["paten"]],"src":"enwikt"}
 {"en":"patent","pos":"adj","gloss":"clearly revealed to the mind or the senses or judgment","ms":[["jelas"],["nyata"],["ketara"]],"src":"wn"}
@@ -721,6 +731,7 @@
 {"en":"pawa","pos":"noun","gloss":"edible univalve mollusc","ms":[["abalon"]],"src":"enwikt"}
 {"en":"pawn","pos":"noun","gloss":"chess piece","ms":[["bidak"],["pion"],["piadah"]],"src":"enwikt"}
 {"en":"pawn","pos":"verb","gloss":"leave as a guarantee in return for money","ms":[["menggadai"],["menggadaikan"],["pajak"],["merungguhkan"]],"src":"wn"}
+{"en":"pawnbroker","pos":"noun","ms":[["tuan pajak gadai"]],"src":"manual"}
 {"en":"pawnbroker's shop","pos":"noun","gloss":"a shop where loans are made with personal property as security","ms":[["kedai pajak"]],"src":"wn"}
 {"en":"pawnshop","pos":"noun","gloss":"a shop where loans are made with personal property as security","ms":[["kedai pajak"]],"src":"wn"}
 {"en":"Paxto","pos":"noun","gloss":"an Iranian language spoken in Afghanistan and Pakistan","ms":[["Pashto"]],"src":"wn"}
@@ -768,12 +779,14 @@
 {"en":"peach","pos":"noun","gloss":"tree","ms":[["toh","rare, Singapore"],["pic","Malaysia"],["persik","Malay areas of Indonesia"]],"src":"enwikt"}
 {"en":"peach","pos":"noun","gloss":"fruit","ms":[["toh","rare, Singapore"],["pic","Malaysia"],["persik","Malay areas of Indonesia"]],"src":"enwikt"}
 {"en":"Peach State","pos":"noun","gloss":"a state in southeastern United States","ms":[["Georgia"]],"src":"wn"}
+{"en":"peach tree","pos":"noun","ms":[["pokok pic"]],"src":"manual"}
 {"en":"peacock","pos":"noun","gloss":"pheasant of one of the genera Pavo and Afropavo","ms":[["merak"]],"src":"enwikt"}
 {"en":"peacock blue","pos":"noun","gloss":"a shade of blue tinged with green","ms":[["akuamarin"]],"src":"wn"}
 {"en":"peafowl","pos":"noun","gloss":"very large terrestrial southeast Asian pheasant often raised as an ornamental bird","ms":[["merak"]],"src":"wn"}
 {"en":"peak","pos":"noun","gloss":"highest value reached","ms":[["kemuncak"]],"src":"enwikt"}
 {"en":"peak","pos":"noun","gloss":"mountain top","ms":[["puncak"]],"src":"enwikt"}
 {"en":"peak","pos":"verb","gloss":"to reach a peak","ms":[["puncak"]],"src":"enwikt"}
+{"en":"peak season","pos":"noun","ms":[["musim puncak"]],"src":"manual"}
 {"en":"peaked","pos":"adj","gloss":"somewhat ill or prone to illness","ms":[["sakit"],["uzur"]],"src":"wn"}
 {"en":"peal","pos":"verb","gloss":"ring recurrently","ms":[["berbunyi"]],"src":"wn"}
 {"en":"peal","pos":"verb","gloss":"sound loudly and sonorously","ms":[["lenting"],["mendering"]],"src":"wn"}
@@ -1042,6 +1055,7 @@
 {"en":"percipient","pos":"noun","gloss":"a person who becomes aware (of things or events) through the senses","ms":[["pemerhati"]],"src":"wn"}
 {"en":"percolate","pos":"verb","gloss":"permeate or penetrate gradually","ms":[["tembus"]],"src":"wn"}
 {"en":"percolation","pos":"noun","gloss":"the slow passage of a liquid through a filtering medium","ms":[["infiltrasi"]],"src":"wn"}
+{"en":"percussion instrument","pos":"noun","ms":[["alat perkusi"]],"src":"manual"}
 {"en":"perdition","pos":"noun","gloss":"hell","ms":[["neraka"]],"src":"enwikt"}
 {"en":"perdurable","pos":"adj","gloss":"very long lasting","ms":[["tahan"]],"src":"wn"}
 {"en":"peregrine","pos":"adj","gloss":"migratory","ms":[["berkelana"]],"src":"wn"}
@@ -1121,6 +1135,7 @@
 {"en":"permanent resident","pos":"noun","gloss":"person with permanent residency","ms":[["mastautin"]],"src":"enwikt"}
 {"en":"permanently","pos":"adv","gloss":"for a long time without essential change","ms":[["selama-lamanya"],["sentiasa"]],"src":"wn"}
 {"en":"permanganate","pos":"noun","gloss":"a dark purple salt of permanganic acid","ms":[["permanganat"]],"src":"wn"}
+{"en":"permeability","pos":"noun","ms":[["kebolehtelapan"]],"src":"manual"}
 {"en":"permeable","pos":"adj","gloss":"allowing fluids or gases to pass or diffuse through","ms":[["telap"]],"src":"wn"}
 {"en":"permeate","pos":"verb","gloss":"spread or diffuse through","ms":[["menembus"]],"src":"wn"}
 {"en":"permeate","pos":"verb","gloss":"pass through","ms":[["terjeblos"]],"src":"wn"}
@@ -1140,6 +1155,8 @@
 {"en":"peroxide","pos":"noun","gloss":"an inorganic compound containing the divalent ion -O-O-","ms":[["peroksida"]],"src":"wn"}
 {"en":"perpendicular","pos":"adj","gloss":"at or forming a right angle to","ms":[["serenjang"]],"src":"enwikt"}
 {"en":"perpendicular","pos":"noun","gloss":"a straight line at right angles to another line","ms":[["garis serenjang"]],"src":"wn"}
+{"en":"perpendicularly","pos":"adv","ms":[["secara tegak lurus"]],"src":"manual"}
+{"en":"perpetrate","pos":"verb","ms":[["melakukan"]],"src":"manual"}
 {"en":"perpetration","pos":"noun","gloss":"the act of committing a crime","ms":[["komisen"]],"src":"wn"}
 {"en":"perpetual","pos":"adj","gloss":"continuing forever or indefinitely","ms":[["lestari"],["selama-lamanya"],["daim"],["baki"]],"src":"wn"}
 {"en":"perpetual","pos":"adj","gloss":"uninterrupted in time and indefinitely long continuing","ms":[["sentiasa"],["malar"]],"src":"wn"}
@@ -1189,6 +1206,7 @@
 {"en":"personal","pos":"adj","gloss":"intimately concerning a person's body or physical being","ms":[["diri"]],"src":"wn"}
 {"en":"personal appeal","pos":"noun","gloss":"a personal attractiveness or interestingness that enables you to influence others","ms":[["karisma"]],"src":"wn"}
 {"en":"personal computer","pos":"noun","gloss":"small computer for use by one person at a time","ms":[["komputer peribadi"]],"src":"enwikt"}
+{"en":"personal identification number","pos":"noun","ms":[["nombor pengenalan peribadi"]],"src":"manual"}
 {"en":"personal identity","pos":"noun","gloss":"the distinct personality of an individual regarded as a persisting entity","ms":[["siapa"],["identiti"],["individualiti"]],"src":"wn"}
 {"en":"personal magnetism","pos":"noun","gloss":"a personal attractiveness or interestingness that enables you to influence others","ms":[["karisma"]],"src":"wn"}
 {"en":"personal manner","pos":"noun","gloss":"a way of acting or behaving","ms":[["laku"],["telatah"],["adat istiadat"]],"src":"wn"}
@@ -1234,7 +1252,9 @@
 {"en":"perusing","pos":"noun","gloss":"reading carefully with intent to remember","ms":[["penelitian"],["pembacaan"]],"src":"wn"}
 {"en":"Peruvian","pos":"adj","gloss":"of or relating to or characteristic of Peru or its people","ms":[["Peru"]],"src":"wn"}
 {"en":"pervade","pos":"verb","gloss":"spread or diffuse through","ms":[["menembus"]],"src":"wn"}
+{"en":"pervasive","pos":"adj","ms":[["meresap"]],"src":"manual"}
 {"en":"perverse","pos":"adj","gloss":"deviating from what is considered moral or right or proper or good","ms":[["sumbang"]],"src":"wn"}
+{"en":"perversion","pos":"noun","ms":[["kesongsangan"],["penyelewengan"]],"src":"manual"}
 {"en":"pervert","pos":"verb","gloss":"corrupt morally or by intemperance or sensuality","ms":[["membejatkan"],["menyalahgunakan"]],"src":"wn"}
 {"en":"pervert","pos":"verb","gloss":"practice sophistry","ms":[["memesongkan"]],"src":"wn"}
 {"en":"pervert","pos":"verb","gloss":"change the inherent purpose or function of something","ms":[["penyalahgunaan"],["menyalahgunakan"]],"src":"wn"}
@@ -1293,6 +1313,7 @@
 {"en":"petroleum","pos":"noun","gloss":"a dark oil consisting mainly of hydrocarbons","ms":[["minyak bumi"],["minyak mentah"],["petroleum"]],"src":"wn"}
 {"en":"petroleum jelly","pos":"noun","gloss":"a semisolid mixture of hydrocarbons obtained from petroleum","ms":[["vaselin"]],"src":"wn"}
 {"en":"petrology","pos":"noun","gloss":"the branch of geology that studies rocks: their origin and formation and mineral composition and …","ms":[["petrologi"]],"src":"wn"}
+{"en":"Petronas Towers","pos":"noun","ms":[["Menara Petronas"]],"src":"manual"}
 {"en":"pettifog","pos":"verb","gloss":"argue over petty things","ms":[["bergaduh"]],"src":"wn"}
 {"en":"pettifoggery","pos":"noun","gloss":"a quarrel about petty points","ms":[["pergaduhan"]],"src":"wn"}
 {"en":"pettiness","pos":"noun","gloss":"the quality of being unimportant and petty or frivolous","ms":[["remeh-temeh"]],"src":"wn"}
@@ -1499,6 +1520,7 @@
 {"en":"physical body","pos":"noun","gloss":"alternative names for the body of a human being","ms":[["jasmani"],["susuk"],["tubuh badan"],["susuk badan"],["anatomi"]],"src":"wn"}
 {"en":"physical chemistry","pos":"noun","gloss":"the branch of chemistry dealing with the physical properties of chemical substances","ms":[["kimia fizik"]],"src":"wn"}
 {"en":"physical composition","pos":"noun","gloss":"the way in which someone or something is composed","ms":[["komposisi"],["kandungan"]],"src":"wn"}
+{"en":"physical contact","pos":"noun","ms":[["sentuhan fizikal"]],"src":"manual"}
 {"en":"physical education","pos":"noun","gloss":"curriculum component","ms":[["pendidikan jasmani"],["pendidikan fizikal"]],"src":"enwikt"}
 {"en":"physical exercise","pos":"noun","gloss":"the activity of exerting your muscles in various ways to keep fit","ms":[["latih"],["senaman"],["latihan"]],"src":"wn"}
 {"en":"physical exertion","pos":"noun","gloss":"the activity of exerting your muscles in various ways to keep fit","ms":[["latih"],["senaman"],["latihan"]],"src":"wn"}
@@ -1571,6 +1593,7 @@
 {"en":"picture","pos":"noun","gloss":"photograph","ms":[["gambar"]],"src":"enwikt"}
 {"en":"picture","pos":"verb","gloss":"imagine","ms":[["membayang-bayangkan"]],"src":"wn"}
 {"en":"picture","pos":"verb","gloss":"show in, or as in, a picture","ms":[["pertunjukan"],["bercerita"],["menceritakan"]],"src":"wn"}
+{"en":"picture frame","pos":"noun","ms":[["bingkai gambar"]],"src":"manual"}
 {"en":"picture gallery","pos":"noun","gloss":"a room or series of rooms where works of art are exhibited","ms":[["galeri"],["balai"]],"src":"wn"}
 {"en":"picture palace","pos":"noun","gloss":"a theater where films are shown","ms":[["bioskop"],["panggung wayang"],["pawagam"]],"src":"wn"}
 {"en":"picture show","pos":"noun","gloss":"a form of entertainment that enacts a story by sound and a sequence of images giving the illusion of …","ms":[["wayang"],["filem"],["gambar"]],"src":"wn"}
@@ -1595,6 +1618,7 @@
 {"en":"piece of tail","pos":"noun","gloss":"slang for sexual intercourse","ms":[["Fucking"],["kongkek"]],"src":"wn"}
 {"en":"piece of work","pos":"noun","gloss":"a product produced or accomplished through the effort or activity or agency of a person or thing","ms":[["karya"],["kerja"]],"src":"wn"}
 {"en":"piece of writing","pos":"noun","gloss":"the work of a writer","ms":[["tulisan"]],"src":"wn"}
+{"en":"piecemeal","pos":"adv","ms":[["sedikit demi sedikit"]],"src":"manual"}
 {"en":"pied","pos":"adj","gloss":"having sections or patches colored differently and usually brightly","ms":[["berwarna-warni"]],"src":"wn"}
 {"en":"Piedmont","pos":"noun","gloss":"the plateau between the coastal plain and the Appalachian Mountains: parts of Virginia and North and South …","ms":[["Piedmont"]],"src":"wn"}
 {"en":"Piedmont","pos":"noun","gloss":"the region of northwestern Italy","ms":[["Piemonte"],["Piedmont"]],"src":"wn"}
@@ -1675,6 +1699,7 @@
 {"en":"pin","pos":"verb","gloss":"to hold fast or prevent from moving","ms":[["memasak"]],"src":"wn"}
 {"en":"pin","pos":"verb","gloss":"attach or fasten with pins or as if with pins","ms":[["memasak"]],"src":"wn"}
 {"en":"pin down","pos":"verb","gloss":"place in a confining or embarrassing position","ms":[["terperangkap"]],"src":"wn"}
+{"en":"PIN number","pos":"noun","ms":[["nombor PIN"]],"src":"manual"}
 {"en":"Pinatubo","pos":"noun","gloss":"a volcano on Luzon to the northwest of Manila","ms":[["Gunung Pinatubo"]],"src":"wn"}
 {"en":"pincer","pos":"noun","gloss":"a hand tool for holding consisting of a compound lever for grasping","ms":[["penyepit"]],"src":"wn"}
 {"en":"pincer","pos":"noun","gloss":"a grasping structure on the limb of a crustacean or other arthropods","ms":[["ragum"],["sengat"],["sepit"],["penyepit"]],"src":"wn"}
@@ -1695,6 +1720,7 @@
 {"en":"Ping","pos":"noun","gloss":"a river in western Thailand","ms":[["Sungai Ping"]],"src":"wn"}
 {"en":"ping","pos":"noun","gloss":"a sharp high-pitched resonant sound (as of a sonar echo or a bullet striking metal)","ms":[["dencing"]],"src":"wn"}
 {"en":"Ping River","pos":"noun","gloss":"a river in western Thailand","ms":[["Sungai Ping"]],"src":"wn"}
+{"en":"ping-pong","pos":"noun","ms":[["pingpong"]],"src":"manual"}
 {"en":"pinhead","pos":"noun","gloss":"an ignorant or foolish person","ms":[["dungu"],["tolol"],["bodoh"]],"src":"wn"}
 {"en":"pinion","pos":"verb","gloss":"bind the arms of","ms":[["membelenggu"]],"src":"wn"}
 {"en":"pink","pos":"noun","gloss":"pale red colour","ms":[["merah muda"],["merah jambu"]],"src":"enwikt"}
@@ -1709,6 +1735,7 @@
 {"en":"pinniped mammal","pos":"noun","gloss":"aquatic carnivorous mammal having a streamlined body specialized for swimming with limbs modified as flippers","ms":[["anjing laut"]],"src":"wn"}
 {"en":"Pinocchio","pos":"name","gloss":"protagonist","ms":[["Pinokio"]],"src":"enwikt"}
 {"en":"Pinocchio","pos":"name","gloss":"fairy tale","ms":[["Pinokio"]],"src":"enwikt"}
+{"en":"pinpoint","pos":"verb","ms":[["menentukan dengan tepat"]],"src":"manual"}
 {"en":"Pinsk","pos":"noun","gloss":"a city of southwestern Belarus","ms":[["Pinsk"]],"src":"wn"}
 {"en":"pint","pos":"noun","gloss":"a British imperial capacity measure (liquid or dry) equal to 4 gills or 568.26 cubic centimeters","ms":[["pain"]],"src":"wn"}
 {"en":"pint","pos":"noun","gloss":"a United States dry unit equal to 0.5 quart or 33.6 cubic inches","ms":[["pain"]],"src":"wn"}
@@ -1784,6 +1811,7 @@
 {"en":"pitcherful","pos":"noun","gloss":"the quantity contained in a pitcher","ms":[["kendi"]],"src":"wn"}
 {"en":"pitchman","pos":"noun","gloss":"someone who travels about selling his wares (as on the streets or at carnivals)","ms":[["penjual"],["penjaja"]],"src":"wn"}
 {"en":"piteous","pos":"adj","gloss":"deserving or inciting pity","ms":[["sengsara"],["membelaskan hati"],["azab"],["sial"],["kasihan"]],"src":"wn"}
+{"en":"pitfall","pos":"noun","ms":[["perangkap"],["bahaya"]],"src":"manual"}
 {"en":"pith","pos":"noun","gloss":"soft, spongy substance inside plant parts","ms":[["ruyung"]],"src":"enwikt"}
 {"en":"pithiness","pos":"noun","gloss":"terseness and economy in writing and speaking achieved by expressing a great deal in just a few words","ms":[["kepadatan"]],"src":"wn"}
 {"en":"pithy","pos":"adj","gloss":"concise and full of meaning","ms":[["bernas"]],"src":"wn"}
@@ -1814,6 +1842,7 @@
 {"en":"pj's","pos":"noun","gloss":"(usually plural) loose-fitting nightclothes worn for sleeping or lounging","ms":[["pijama"]],"src":"wn"}
 {"en":"placard","pos":"noun","gloss":"a sign posted in a public place as an advertisement","ms":[["poster"],["papan tanda"],["pelekat"],["notis"]],"src":"wn"}
 {"en":"placard","pos":"verb","gloss":"publicize or announce by placards","ms":[["mengiklankan"]],"src":"wn"}
+{"en":"placate","pos":"verb","ms":[["menenangkan"]],"src":"manual"}
 {"en":"placation","pos":"noun","gloss":"the act of placating and overcoming distrust and animosity","ms":[["pendamaian"]],"src":"wn"}
 {"en":"place","pos":"noun","gloss":"location, position","ms":[["tempat"]],"src":"enwikt"}
 {"en":"place","pos":"verb","gloss":"put into a certain place or abstract location","ms":[["posisi"],["letak"],["terletak"]],"src":"wn"}
@@ -1822,6 +1851,7 @@
 {"en":"place","pos":"verb","gloss":"assign a location to","ms":[["tempat"],["terletak"]],"src":"wn"}
 {"en":"place down","pos":"verb","gloss":"cause to sit or seat or be in a settled position or place","ms":[["mendudukkan"]],"src":"wn"}
 {"en":"place kick","pos":"noun","gloss":"kick","ms":[["tendang letak"]],"src":"enwikt"}
+{"en":"place of birth","pos":"noun","ms":[["tempat lahir"]],"src":"manual"}
 {"en":"place of origin","pos":"noun","gloss":"where something originated or was nurtured in its early existence","ms":[["buaian"]],"src":"wn"}
 {"en":"place of worship","pos":"noun","gloss":"place where people can practise their faith","ms":[["tempat ibadah"]],"src":"enwikt"}
 {"en":"placed","pos":"adj","gloss":"situated in a particular spot or position","ms":[["bertempat"],["terletak"]],"src":"wn"}
@@ -1848,6 +1878,7 @@
 {"en":"plague","pos":"noun","gloss":"any epidemic disease with a high death rate","ms":[["wabah"],["wabak"],["pes"]],"src":"wn"}
 {"en":"plaguey","pos":"adj","gloss":"causing irritation or annoyance","ms":[["bedebah"],["menyakitkan hati"],["celaka"],["menjengkelkan"]],"src":"wn"}
 {"en":"plaguy","pos":"adj","gloss":"causing irritation or annoyance","ms":[["bedebah"],["menyakitkan hati"],["celaka"],["menjengkelkan"]],"src":"wn"}
+{"en":"plaice","pos":"noun","ms":[["ikan sebelah"]],"src":"manual"}
 {"en":"plain","pos":"noun","gloss":"an expanse of land with relatively low relief","ms":[["dataran"]],"src":"enwikt"}
 {"en":"plain","pos":"adj","gloss":"clearly revealed to the mind or the senses or judgment","ms":[["jelas"],["nyata"],["ketara"]],"src":"wn"}
 {"en":"plain","pos":"adj","gloss":"not elaborate or elaborated","ms":[["polos"],["sederhana"],["jelas"]],"src":"wn"}
@@ -1952,6 +1983,7 @@
 {"en":"platypus","pos":"noun","gloss":"Ornithorhynchus anatinus","ms":[["platipus"]],"src":"enwikt"}
 {"en":"plaudit","pos":"noun","gloss":"enthusiastic approval","ms":[["aklamasi"]],"src":"wn"}
 {"en":"plaudits","pos":"noun","gloss":"enthusiastic approval","ms":[["aklamasi"]],"src":"wn"}
+{"en":"plausible","pos":"adj","ms":[["munasabah"]],"src":"manual"}
 {"en":"plausibly","pos":"adv","gloss":"easy to believe on the basis of available evidence","ms":[["masuk akal"],["agaknya"]],"src":"wn"}
 {"en":"play","pos":"verb","gloss":"act in a manner such that one has fun","ms":[["bermain"]],"src":"enwikt"}
 {"en":"play","pos":"verb","gloss":"(transitive) produce music using a musical instrument","ms":[["main","in general"],["panting"],["petik","for gambus, guitars"],["gesek","for rebabs, violins"],["palu","for kompangs"],["pukul","for big drums"],["tiup","for wind and brass instruments"]],"src":"enwikt"}
@@ -1976,7 +2008,9 @@
 {"en":"playing period","pos":"noun","gloss":"(in games or plays or other performances) the time during which play proceeds","ms":[["bermain"]],"src":"wn"}
 {"en":"playlist","pos":"noun","gloss":"computing","ms":[["senarai main"]],"src":"enwikt"}
 {"en":"playmate","pos":"noun","gloss":"a companion at play","ms":[["rakan sepermainan"]],"src":"wn"}
+{"en":"playscript","pos":"noun","ms":[["skrip drama"]],"src":"manual"}
 {"en":"plaything","pos":"noun","gloss":"an artifact designed to be played with","ms":[["mainan"]],"src":"wn"}
+{"en":"playwright","pos":"noun","ms":[["penulis drama"]],"src":"manual"}
 {"en":"plaza","pos":"noun","gloss":"a towns' public square","ms":[["dataran"]],"src":"enwikt"}
 {"en":"plea","pos":"noun","gloss":"a humble request for help from someone in authority","ms":[["rayuan"]],"src":"wn"}
 {"en":"plead","pos":"verb","gloss":"appeal or request earnestly","ms":[["merayu"],["membela"],["mengaku"]],"src":"wn"}
@@ -2038,6 +2072,7 @@
 {"en":"plight","pos":"noun","gloss":"a situation from which extrication is difficult especially an unpleasant or trying one","ms":[["sedih"]],"src":"wn"}
 {"en":"plinth","pos":"noun","gloss":"base for column, pedestal or statue","ms":[["alas tiang"]],"src":"enwikt"}
 {"en":"PLO","pos":"noun","gloss":"a political movement uniting Palestinian Arabs in an effort to create an independent state of Palestine","ms":[["Pertubuhan Pembebasan Palestin"]],"src":"wn"}
+{"en":"plod","pos":"verb","ms":[["berjalan perlahan-lahan"]],"src":"manual"}
 {"en":"plogging","pos":"noun","gloss":"jogging and picking up litter","ms":[["larian kutip"],["ploging"]],"src":"enwikt"}
 {"en":"plop","pos":"noun","gloss":"the noise of a rounded object dropping into a liquid without a splash","ms":[["kelepuk"]],"src":"wn"}
 {"en":"plosive","pos":"noun","gloss":"a consonant produced by stopping the flow of air at some point and suddenly releasing it","ms":[["plosif"]],"src":"wn"}
@@ -2096,6 +2131,7 @@
 {"en":"plunder","pos":"verb","gloss":"plunder (a town) after capture","ms":[["rompakan"],["menjarah"],["meronce"],["merompak"]],"src":"wn"}
 {"en":"plunder","pos":"verb","gloss":"steal goods","ms":[["merampok"],["rompakan"],["meranjah"],["menjarah"],["meronce"]],"src":"wn"}
 {"en":"plunderer","pos":"noun","gloss":"someone who takes spoils or plunder (as in war)","ms":[["penjarah"],["penyerbu"],["penyerang"],["pengacau"],["perompak"]],"src":"wn"}
+{"en":"plundering","pos":"noun","ms":[["penjarahan"],["perampasan"]],"src":"manual"}
 {"en":"plunge","pos":"noun","gloss":"a brief swim in water","ms":[["celup"]],"src":"wn"}
 {"en":"plunge","pos":"verb","gloss":"thrust or throw into","ms":[["menyelamkan"],["terendam"],["membenamkan"]],"src":"wn"}
 {"en":"plunge","pos":"verb","gloss":"drop steeply","ms":[["menjunam"],["terjun"]],"src":"wn"}
@@ -2256,6 +2292,7 @@
 {"en":"policeman","pos":"noun","gloss":"a member of a police force","ms":[["mata-mata"],["pegawai"]],"src":"wn"}
 {"en":"policlinic","pos":"noun","gloss":"outpatient clinic, especially of a hospital","ms":[["poliklinik"]],"src":"enwikt"}
 {"en":"policy","pos":"noun","gloss":"principle of conduct","ms":[["polisi"]],"src":"enwikt"}
+{"en":"policy change","pos":"noun","ms":[["perubahan dasar"]],"src":"manual"}
 {"en":"policymaker","pos":"noun","gloss":"one involved in the formulation of policies","ms":[["penggubal dasar"]],"src":"enwikt"}
 {"en":"polio","pos":"noun","gloss":"an acute viral disease marked by inflammation of nerve cells of the brain stem and spinal cord","ms":[["polio"],["poliomielitis"]],"src":"wn"}
 {"en":"poliomyelitis","pos":"noun","gloss":"an acute viral disease marked by inflammation of nerve cells of the brain stem and spinal cord","ms":[["polio"],["poliomielitis"]],"src":"wn"}
@@ -2267,6 +2304,7 @@
 {"en":"polish off","pos":"verb","gloss":"kill intentionally and with premeditation","ms":[["bunuh"]],"src":"wn"}
 {"en":"polish up","pos":"verb","gloss":"bring to a highly developed, finished, or refined state","ms":[["memperhalus"]],"src":"wn"}
 {"en":"polished","pos":"adj","gloss":"showing a high degree of refinement and the assurance that comes from wide social experience","ms":[["aristokrat"],["jernih"]],"src":"wn"}
+{"en":"polished rice","pos":"noun","ms":[["beras putih"]],"src":"manual"}
 {"en":"polisher","pos":"noun","gloss":"a power tool used to buff surfaces","ms":[["penggilap"]],"src":"wn"}
 {"en":"polishing","pos":"noun","gloss":"the work of making something smooth and shiny by rubbing or waxing it","ms":[["penggilapan"]],"src":"wn"}
 {"en":"politburo","pos":"noun","gloss":"governing council and chief policymaking body of a Marxist-Leninist political system","ms":[["politburo"]],"src":"enwikt"}
@@ -2323,6 +2361,7 @@
 {"en":"polygamy","pos":"noun","gloss":"having more than one spouse at a time","ms":[["poligami"]],"src":"wn"}
 {"en":"polyglot","pos":"adj","gloss":"having a command of or composed in many languages","ms":[["poliglot"]],"src":"wn"}
 {"en":"polygon","pos":"noun","gloss":"a closed plane figure bounded by straight sides","ms":[["poligon"]],"src":"wn"}
+{"en":"polygonal","pos":"adj","ms":[["poligon"]],"src":"manual"}
 {"en":"polygonal shape","pos":"noun","gloss":"a closed plane figure bounded by straight sides","ms":[["poligon"]],"src":"wn"}
 {"en":"polymer","pos":"noun","gloss":"molecule","ms":[["polimer"]],"src":"enwikt"}
 {"en":"polymerization","pos":"noun","gloss":"process in which polymers are formed","ms":[["pempolimeran"]],"src":"enwikt"}
@@ -2420,6 +2459,7 @@
 {"en":"porcelain","pos":"noun","gloss":"hard white translucent ceramic","ms":[["porselin"]],"src":"enwikt"}
 {"en":"porcelain","pos":"noun","gloss":"items (esp. dishware or objets d'art) made of porcelain","ms":[["tembikar"],["porselin"]],"src":"enwikt"}
 {"en":"porch","pos":"noun","gloss":"a structure attached to the exterior of a building often forming a covered entrance","ms":[["anjung"],["beranda"]],"src":"wn"}
+{"en":"porcine","pos":"adj","ms":[["babi"]],"src":"manual"}
 {"en":"porcupine","pos":"noun","gloss":"rodent of the family Hystricidae","ms":[["landak"],["cewe duri"]],"src":"enwikt"}
 {"en":"pore","pos":"verb","gloss":"direct one's attention on something","ms":[["menumpu"],["tertumpu"],["menumpukan"]],"src":"wn"}
 {"en":"pore","pos":"noun","gloss":"any tiny hole admitting passage of a liquid (fluid or gas)","ms":[["pori"],["liang"]],"src":"wn"}
@@ -2445,6 +2485,7 @@
 {"en":"Port Moresby","pos":"noun","gloss":"the administrative capital and largest city of Papua New Guinea","ms":[["Port Moresby"]],"src":"wn"}
 {"en":"Port Sudan","pos":"noun","gloss":"port city in Sudan on the Red Sea","ms":[["Port Sudan"]],"src":"wn"}
 {"en":"Port Vila","pos":"noun","gloss":"capital of Vanuatu","ms":[["Port Vila"]],"src":"wn"}
+{"en":"portal","pos":"noun","ms":[["portal"],["pintu masuk"]],"src":"manual"}
 {"en":"portend","pos":"verb","gloss":"indicate by signs","ms":[["ramal"],["tanda"],["meramalkan"]],"src":"wn"}
 {"en":"portent","pos":"noun","gloss":"a sign of something about to happen","ms":[["petanda"],["ramalan"]],"src":"wn"}
 {"en":"portentous","pos":"adj","gloss":"ominously prophetic","ms":[["bersejarah"]],"src":"wn"}
@@ -2494,6 +2535,7 @@
 {"en":"poser","pos":"noun","gloss":"a person who poses for a photographer or painter or sculptor","ms":[["peragawati"],["model"]],"src":"wn"}
 {"en":"posh","pos":"adj","gloss":"elegant and fashionable","ms":[["berkelas"],["bergaya"]],"src":"wn"}
 {"en":"posing","pos":"noun","gloss":"(photography) the act of assuming a certain position (as for a photograph or portrait)","ms":[["aksi"]],"src":"wn"}
+{"en":"posit","pos":"verb","ms":[["mengandaikan"]],"src":"manual"}
 {"en":"position","pos":"noun","gloss":"place, location","ms":[["kedudukan"]],"src":"enwikt"}
 {"en":"position","pos":"noun","gloss":"status or rank","ms":[["kedudukan"]],"src":"enwikt"}
 {"en":"position","pos":"verb","gloss":"put into a certain place or abstract location","ms":[["posisi"],["letak"],["terletak"]],"src":"wn"}
@@ -2660,6 +2702,7 @@
 {"en":"power","pos":"noun","gloss":"physics: measure of the rate of doing work or transferring energy","ms":[["kuasa"]],"src":"enwikt"}
 {"en":"power grid","pos":"noun","gloss":"a system of high tension cables by which electrical power is distributed throughout a region","ms":[["grid"]],"src":"wn"}
 {"en":"power of attorney","pos":"noun","gloss":"a legal instrument authorizing someone to act as the grantor's agent","ms":[["surat kuasa"]],"src":"wn"}
+{"en":"power plant","pos":"noun","ms":[["loji kuasa"]],"src":"manual"}
 {"en":"power point","pos":"noun","gloss":"a wall socket","ms":[["poin"],["soket"]],"src":"wn"}
 {"en":"power politics","pos":"noun","gloss":"politics that threatens aggression","ms":[["politik kuasa"]],"src":"enwikt"}
 {"en":"power saw","pos":"noun","gloss":"a power tool for cutting wood","ms":[["gergaji"]],"src":"wn"}
@@ -2675,6 +2718,7 @@
 {"en":"powerful","pos":"adj","gloss":"having or capable of exerting power, potency or influence","ms":[["berkuasa"]],"src":"enwikt"}
 {"en":"powerfulness","pos":"noun","gloss":"possession of controlling influence","ms":[["potensi"],["kuasa"]],"src":"wn"}
 {"en":"powerhouse","pos":"noun","gloss":"a highly energetic and indefatigable person","ms":[["penjana"]],"src":"wn"}
+{"en":"powerless","pos":"adj","ms":[["tidak berkuasa"],["tidak berdaya"]],"src":"manual"}
 {"en":"powerlessness","pos":"noun","gloss":"the quality of lacking strength or power","ms":[["mati pucuk"]],"src":"wn"}
 {"en":"powwow","pos":"noun","gloss":"(informal) a quick private conference","ms":[["miting"]],"src":"wn"}
 {"en":"powwow","pos":"verb","gloss":"hold a powwow, talk, conference or meeting","ms":[["berbincang"]],"src":"wn"}
@@ -2698,6 +2742,7 @@
 {"en":"practiced","pos":"adj","gloss":"having or showing knowledge and skill and aptitude","ms":[["pakar"],["handal"],["mahir"]],"src":"wn"}
 {"en":"practician","pos":"noun","gloss":"someone who practices a learned profession","ms":[["pengamal"]],"src":"wn"}
 {"en":"practise","pos":"verb","gloss":"to repeat an activity as a way of improving one's skill","ms":[["latih"]],"src":"enwikt"}
+{"en":"practised","pos":"adj","ms":[["mahir"],["terlatih"]],"src":"manual"}
 {"en":"practitioner","pos":"noun","gloss":"person who practices a profession or art","ms":[["pengamal"]],"src":"enwikt"}
 {"en":"Prag","pos":"noun","gloss":"the capital and largest city of the Czech Republic in the western part of the country","ms":[["Prag"],["Prague"],["Praha"]],"src":"wn"}
 {"en":"pragmatic","pos":"adj","gloss":"practical","ms":[["pragmatik"],["pragmatis"]],"src":"enwikt"}
@@ -2868,6 +2913,7 @@
 {"en":"preoccupancy","pos":"noun","gloss":"the mental state of being preoccupied by something","ms":[["leka"],["kekhusyukan"]],"src":"wn"}
 {"en":"preoccupation","pos":"noun","gloss":"the mental state of being preoccupied by something","ms":[["leka"],["kekhusyukan"]],"src":"wn"}
 {"en":"preoccupied","pos":"adj","gloss":"concerned with something else, distracted","ms":[["leka"]],"src":"enwikt"}
+{"en":"preoccupy","pos":"verb","ms":[["mengasyikkan"]],"src":"manual"}
 {"en":"prep","pos":"noun","gloss":"preparatory school work done outside school (especially at home)","ms":[["pengurusan"]],"src":"wn"}
 {"en":"preparation","pos":"noun","gloss":"act of preparing","ms":[["penyediaan"]],"src":"enwikt"}
 {"en":"preparatory","pos":"adj","gloss":"of or pertaining to preparation","ms":[["persediaan"]],"src":"enwikt"}
@@ -2907,6 +2953,7 @@
 {"en":"present arms","pos":"noun","gloss":"military: a position of salute in the manual of arms in which the gun is held in both hands vertically in front of the body, with the muzzle upward and the trigger side forward","ms":[["hormat senjata"]],"src":"enwikt"}
 {"en":"present moment","pos":"noun","gloss":"at this time","ms":[["saat"]],"src":"wn"}
 {"en":"present tense","pos":"noun","gloss":"form of language","ms":[["kala kini"]],"src":"enwikt"}
+{"en":"present times","pos":"noun","ms":[["zaman sekarang"]],"src":"manual"}
 {"en":"present-day","pos":"adj","gloss":"belonging to the present time","ms":[["kontemporari"],["mutakhir"]],"src":"wn"}
 {"en":"presentation","pos":"noun","gloss":"a show or display","ms":[["peragaan"],["pembuktian"],["penyampaian"],["persembahan"]],"src":"wn"}
 {"en":"presentation","pos":"noun","gloss":"the act of making something publicly available","ms":[["penyampaian"],["persembahan"]],"src":"wn"}
@@ -2926,6 +2973,7 @@
 {"en":"preserved","pos":"adj","gloss":"kept intact or in a particular condition","ms":[["terpelihara"]],"src":"wn"}
 {"en":"preserver","pos":"noun","gloss":"a cook who preserves fruits or meat","ms":[["tukang masak"]],"src":"wn"}
 {"en":"preserves","pos":"noun","gloss":"fruit preserved by cooking with sugar","ms":[["jeruk"],["jem"]],"src":"wn"}
+{"en":"presidency","pos":"noun","ms":[["jawatan presiden"]],"src":"manual"}
 {"en":"president","pos":"noun","gloss":"the head of state of a republic","ms":[["presiden"]],"src":"enwikt"}
 {"en":"President of the United States","pos":"noun","gloss":"the office of the United States head of state","ms":[["Presiden Amerika Syarikat"]],"src":"wn"}
 {"en":"presidential","pos":"adj","gloss":"relating to a president or presidency","ms":[["presiden"]],"src":"wn"}
@@ -2955,6 +3003,7 @@
 {"en":"presume","pos":"verb","gloss":"take upon oneself","ms":[["berani"]],"src":"wn"}
 {"en":"presumption","pos":"noun","gloss":"an assumption that is taken for granted","ms":[["anggapan"],["jangkaan"]],"src":"wn"}
 {"en":"presumptively","pos":"adv","gloss":"by reasonable assumption","ms":[["barangkali"],["mungkin"],["agaknya"]],"src":"wn"}
+{"en":"presuppose","pos":"verb","ms":[["mengandaikan"]],"src":"manual"}
 {"en":"pretence","pos":"noun","gloss":"a false or unsupportable quality","ms":[["dalih"]],"src":"wn"}
 {"en":"pretence","pos":"noun","gloss":"an artful or simulated semblance","ms":[["pura-pura"],["muslihat"]],"src":"wn"}
 {"en":"pretend","pos":"verb","gloss":"1. (intransitive or with 'that' clause or 'to' infinitive) To speak or behave so as to give a false or simulated appearance.","ms":[["berlagak"],["berpura-pura"]],"src":"enwikt"}
@@ -2983,6 +3032,8 @@
 {"en":"prevail","pos":"verb","gloss":"be larger in number, quantity, power, status or importance","ms":[["berkuasa"],["berlaku"],["merajai"],["perintah"]],"src":"wn"}
 {"en":"prevail","pos":"verb","gloss":"be valid, applicable, or true","ms":[["berlaku"]],"src":"wn"}
 {"en":"prevail","pos":"verb","gloss":"continue to exist","ms":[["biasa"],["berlangsung"],["kekal"],["wujud"]],"src":"wn"}
+{"en":"prevailing","pos":"adj","ms":[["lazim"],["semasa"]],"src":"manual"}
+{"en":"prevalent","pos":"adj","ms":[["lazim"],["berleluasa"]],"src":"manual"}
 {"en":"prevarication","pos":"noun","gloss":"a statement that deviates from or perverts the truth","ms":[["bohong"],["dalih"]],"src":"wn"}
 {"en":"prevarication","pos":"noun","gloss":"the deliberate act of deviating from the truth","ms":[["pendustaan"],["pembohongan"],["dongeng"]],"src":"wn"}
 {"en":"prevaricator","pos":"noun","gloss":"a person who has lied or who lies repeatedly","ms":[["pembohong"]],"src":"wn"}
@@ -2999,6 +3050,7 @@
 {"en":"preventive","pos":"noun","gloss":"an agent or device intended to prevent conception","ms":[["pencegah"]],"src":"wn"}
 {"en":"preventive","pos":"adj","gloss":"preventing or contributing to the prevention of disease","ms":[["profilaktik"],["pencegahan"]],"src":"wn"}
 {"en":"preventive","pos":"adj","gloss":"tending to prevent or hinder","ms":[["pencegahan"]],"src":"wn"}
+{"en":"preventive medicine","pos":"noun","ms":[["perubatan pencegahan"]],"src":"manual"}
 {"en":"preview","pos":"noun","gloss":"advance showing of a film, exhibition etc.","ms":[["pratonton"],["previu"],["treler"]],"src":"enwikt"}
 {"en":"previous","pos":"adj","gloss":"just preceding something else in time or order","ms":[["terdahulu"],["bekas"],["lama"]],"src":"wn"}
 {"en":"previous","pos":"adj","gloss":"(used especially of persons) of the immediate past","ms":[["pemimpin"]],"src":"wn"}
@@ -3137,6 +3189,7 @@
 {"en":"privatize","pos":"verb","gloss":"to release government control to private industry","ms":[["menswastakan"]],"src":"enwikt"}
 {"en":"privilege","pos":"noun","gloss":"particular benefit, advantage, or favor","ms":[["hak istimewa"]],"src":"enwikt"}
 {"en":"privilege","pos":"verb","gloss":"bestow a privilege upon","ms":[["kelebihan"],["memudahkan"]],"src":"wn"}
+{"en":"privileged","pos":"adj","ms":[["istimewa"],["bernasib baik"]],"src":"manual"}
 {"en":"privy","pos":"noun","gloss":"a room or building equipped with one or more toilets","ms":[["bilik air"],["John"],["jamban"],["tandas"]],"src":"wn"}
 {"en":"prize","pos":"verb","gloss":"hold dear","ms":[["menghargai"]],"src":"wn"}
 {"en":"prize","pos":"verb","gloss":"to move or force, especially in an effort to get something open","ms":[["mengungkil"],["tuil"],["menuas"]],"src":"wn"}
@@ -3268,6 +3321,7 @@
 {"en":"profit","pos":"noun","gloss":"total income or cash flow minus expenditures","ms":[["untung"]],"src":"enwikt"}
 {"en":"profit","pos":"verb","gloss":"derive a benefit from","ms":[["berguna"],["manfaat"],["guna"],["laba"]],"src":"wn"}
 {"en":"profit","pos":"verb","gloss":"make a profit","ms":[["laba"],["untung"],["hasil"],["menguntungkan"]],"src":"wn"}
+{"en":"profitability","pos":"noun","ms":[["keuntungan"]],"src":"manual"}
 {"en":"profitable","pos":"adj","gloss":"yielding material gain or profit","ms":[["menguntungkan"]],"src":"wn"}
 {"en":"profits","pos":"noun","gloss":"the excess of revenues over outlays in a given period of time (including depreciation and other non-cash …","ms":[["laba"],["untung"],["keuntungan"],["faedah"]],"src":"wn"}
 {"en":"profits","pos":"noun","gloss":"something won (especially money)","ms":[["keuntungan"]],"src":"wn"}
@@ -3277,6 +3331,7 @@
 {"en":"profoundness","pos":"noun","gloss":"the intellectual ability to penetrate deeply into ideas","ms":[["kedalaman"]],"src":"wn"}
 {"en":"profundity","pos":"noun","gloss":"the intellectual ability to penetrate deeply into ideas","ms":[["kedalaman"]],"src":"wn"}
 {"en":"profuse","pos":"adj","gloss":"produced or growing in extreme abundance","ms":[["rimbun"],["hidup"],["lapang"],["subur"]],"src":"wn"}
+{"en":"profusely","pos":"adv","ms":[["dengan banyaknya"]],"src":"manual"}
 {"en":"profuseness","pos":"noun","gloss":"the property of being extremely abundant","ms":[["kemewahan"],["kekayaan"],["banyak"]],"src":"wn"}
 {"en":"profusion","pos":"noun","gloss":"the property of being extremely abundant","ms":[["kemewahan"],["kekayaan"],["banyak"]],"src":"wn"}
 {"en":"progenitor","pos":"noun","gloss":"an ancestor in the direct line","ms":[["leluhur"]],"src":"wn"}
@@ -3604,6 +3659,7 @@
 {"en":"provoked","pos":"adj","gloss":"incited, especially deliberately, to anger","ms":[["marah"]],"src":"wn"}
 {"en":"provoker","pos":"noun","gloss":"someone who deliberately foments trouble","ms":[["pengacum"],["batu api"],["pencucuh"]],"src":"wn"}
 {"en":"prowess","pos":"noun","gloss":"a superior skill that you can learn by study and practice and observation","ms":[["kesenian"],["kehandalan"],["keindahan"],["seni"]],"src":"wn"}
+{"en":"prowl","pos":"verb","ms":[["berkeliaran"]],"src":"manual"}
 {"en":"prowler","pos":"noun","gloss":"someone who prowls or sneaks about","ms":[["perayau"]],"src":"wn"}
 {"en":"proximity","pos":"noun","gloss":"the property of being close together","ms":[["kedekatan"],["berdekatan"],["berhampiran"],["sekeliling"],["sekitar"]],"src":"wn"}
 {"en":"proximity","pos":"noun","gloss":"the region close around a person or thing","ms":[["dekat"],["berdekatan"],["berhampiran"],["sekeliling"],["sekitar"]],"src":"wn"}
@@ -3661,6 +3717,7 @@
 {"en":"psycholinguistics","pos":"noun","gloss":"the branch of cognitive psychology that studies the psychological basis of linguistic competence and …","ms":[["psikolinguistik"]],"src":"wn"}
 {"en":"psychologic","pos":"adj","gloss":"of or pertaining to psychology","ms":[["psikologikal"]],"src":"enwikt"}
 {"en":"psychological","pos":"adj","gloss":"of or pertaining to psychology","ms":[["psikologikal"]],"src":"enwikt"}
+{"en":"psychological disorder","pos":"noun","ms":[["gangguan psikologi"]],"src":"manual"}
 {"en":"psychological medicine","pos":"noun","gloss":"the branch of medicine dealing with the diagnosis and treatment of mental disorders","ms":[["psikiatri"]],"src":"wn"}
 {"en":"psychological science","pos":"noun","gloss":"the science of mental life","ms":[["psikologi"]],"src":"wn"}
 {"en":"psychology","pos":"noun","gloss":"study of the human mind","ms":[["ilmu jiwa"],["psikologi"]],"src":"enwikt"}
@@ -3718,6 +3775,7 @@
 {"en":"public limited liability company","pos":"noun","gloss":"publicly traded company","ms":[["berhad"]],"src":"enwikt"}
 {"en":"public office","pos":"noun","gloss":"government position","ms":[["jawatan awam"]],"src":"enwikt"}
 {"en":"public opinion","pos":"noun","gloss":"opinion of the public","ms":[["pendapat awam"],["pendapat umum"]],"src":"enwikt"}
+{"en":"public opinion poll","pos":"noun","ms":[["tinjauan pendapat"]],"src":"manual"}
 {"en":"public presentation","pos":"noun","gloss":"a dramatic or musical entertainment","ms":[["pertunjukan"],["persembahan"],["lakonan"]],"src":"wn"}
 {"en":"public press","pos":"noun","gloss":"the print media responsible for gathering and publishing news in the form of newspapers or magazines","ms":[["akhbar"],["surat khabar"]],"src":"wn"}
 {"en":"public prosecutor","pos":"noun","gloss":"a government official who conducts criminal prosecutions on behalf of the state","ms":[["jaksa"],["pendakwa"]],"src":"wn"}
@@ -3735,6 +3793,7 @@
 {"en":"publication","pos":"noun","gloss":"act of publishing","ms":[["penerbitan"]],"src":"enwikt"}
 {"en":"publication","pos":"noun","gloss":"an issue of printed or other matter","ms":[["terbitan"]],"src":"enwikt"}
 {"en":"publicise","pos":"verb","gloss":"call attention to","ms":[["mengiklankan"]],"src":"wn"}
+{"en":"publicist","pos":"noun","ms":[["pegawai publisiti"]],"src":"manual"}
 {"en":"publicity","pos":"noun","gloss":"advertising or other activity designed to rouse public interest in something","ms":[["publisiti"],["pengiklanan"],["seranta"]],"src":"enwikt"}
 {"en":"publicity","pos":"noun","gloss":"public interest attracted in this way","ms":[["publisiti"]],"src":"enwikt"}
 {"en":"publicity","pos":"noun","gloss":"the condition of being the object of public attention","ms":[["publisiti"]],"src":"enwikt"}
@@ -3763,6 +3822,7 @@
 {"en":"puddingheaded","pos":"adj","gloss":"stupid and confused","ms":[["gila"],["bodoh"]],"src":"wn"}
 {"en":"puddle","pos":"noun","gloss":"a small pool of water","ms":[["lopak"]],"src":"enwikt"}
 {"en":"pudginess","pos":"noun","gloss":"the property of having a plump and round body","ms":[["kegemukan"]],"src":"wn"}
+{"en":"pudgy","pos":"adj","ms":[["gempal"]],"src":"manual"}
 {"en":"Puebla","pos":"noun","gloss":"a city in south central Mexico (southeast of Mexico City) on the edge of central Mexican plateau","ms":[["Puebla"]],"src":"wn"}
 {"en":"Puebla de Zaragoza","pos":"noun","gloss":"a city in south central Mexico (southeast of Mexico City) on the edge of central Mexican plateau","ms":[["Puebla"]],"src":"wn"}
 {"en":"Pueblo","pos":"noun","gloss":"a city in Colorado to the south of Colorado Springs","ms":[["Pueblo"]],"src":"wn"}
@@ -3990,7 +4050,9 @@
 {"en":"push","pos":"noun","gloss":"an electrical switch operated by pressing","ms":[["punat"],["butang"]],"src":"wn"}
 {"en":"push around","pos":"verb","gloss":"be bossy towards","ms":[["buli"],["membuli"]],"src":"wn"}
 {"en":"push aside","pos":"verb","gloss":"bar from attention or consideration","ms":[["mencupaikan"],["mengetepikan"],["mengonslah"]],"src":"wn"}
+{"en":"push away","pos":"verb","ms":[["menolak"]],"src":"manual"}
 {"en":"push button","pos":"noun","gloss":"an electrical switch operated by pressing","ms":[["punat"],["butang"]],"src":"wn"}
+{"en":"push down","pos":"verb","ms":[["menekan"]],"src":"manual"}
 {"en":"push-button","pos":"noun","gloss":"electrical switch","ms":[["butang tekan"]],"src":"enwikt"}
 {"en":"push-up","pos":"noun","gloss":"exercise performed by resting on one's toes and hands and pushing one's weight off the floor","ms":[["tekan tubi"]],"src":"enwikt"}
 {"en":"pushcart","pos":"noun","gloss":"wheeled vehicle that can be pushed by a person","ms":[["kereta sorong"],["kereta"]],"src":"wn"}

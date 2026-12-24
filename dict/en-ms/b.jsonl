@@ -146,6 +146,7 @@
 {"en":"bad luck","pos":"noun","gloss":"an unfortunate state resulting from unfavorable outcomes","ms":[["malang"],["kesialan"],["nasib buruk"],["kemalangan"],["kecelakaan"],["bala"]],"src":"wn"}
 {"en":"bad luck","pos":"noun","gloss":"an unpredictable outcome that is unfortunate","ms":[["sial"],["kemalangan"]],"src":"wn"}
 {"en":"bad luck","pos":"noun","gloss":"unnecessary and unforeseen trouble resulting from an unfortunate event","ms":[["sial"],["bala"],["kecelakaan"]],"src":"wn"}
+{"en":"bad weather","pos":"noun","ms":[["cuaca buruk"]],"src":"manual"}
 {"en":"a bad workman always blames his tools","pos":"phrase","gloss":"not the tools but how they're employed","ms":[["tak tahu menari dikatakan lantai jongkang-jongket"],["tak tahu menari dikatakan tanah tinggi rendah"],["tak tahu menganyam pandan disalahkan"]],"src":"enwikt"}
 {"en":"bad-mannered","pos":"adj","gloss":"socially incorrect in behavior","ms":[["cabul"]],"src":"wn"}
 {"en":"bad-tempered","pos":"adj","gloss":"annoyed and irritable","ms":[["bengkeng"],["perengus"]],"src":"wn"}
@@ -178,6 +179,7 @@
 {"en":"baggage","pos":"noun","gloss":"a worthless or immoral woman","ms":[["bagasi"],["pelacur"]],"src":"wn"}
 {"en":"baggage","pos":"noun","gloss":"the portable equipment and supplies of an army","ms":[["bagasi"]],"src":"wn"}
 {"en":"bagger","pos":"noun","gloss":"a workman employed to pack things into containers","ms":[["pengepak"],["pembungkus"]],"src":"wn"}
+{"en":"baggy","pos":"adj","ms":[["longgar"],["gelembung"]],"src":"manual"}
 {"en":"Baghdad","pos":"name","gloss":"city","ms":[["Baghdad"]],"src":"enwikt"}
 {"en":"Baghdad","pos":"noun","gloss":"capital and largest city of Iraq","ms":[["Bagdad"],["Baghdad"]],"src":"wn"}
 {"en":"bagnio","pos":"noun","gloss":"a building where prostitutes are available","ms":[["rumah pelacuran"]],"src":"wn"}
@@ -249,6 +251,7 @@
 {"en":"bald","pos":"verb","gloss":"grow bald","ms":[["botak"]],"src":"wn"}
 {"en":"bald-headed","pos":"adj","gloss":"lacking hair on all or most of the scalp","ms":[["botak"],["dogol"]],"src":"wn"}
 {"en":"bald-pated","pos":"adj","gloss":"lacking hair on all or most of the scalp","ms":[["botak"],["dogol"]],"src":"wn"}
+{"en":"balding","pos":"adj","ms":[["mulai botak"]],"src":"manual"}
 {"en":"baldness","pos":"noun","gloss":"the condition of having no hair on the top of the head","ms":[["botak"],["kebotakan"]],"src":"wn"}
 {"en":"Baldwin","pos":"noun","gloss":"English statesman","ms":[["Stanley Baldwin"],["Baldwin"]],"src":"wn"}
 {"en":"Bale","pos":"noun","gloss":"a city in northwestern Switzerland","ms":[["Bale"],["Basel"],["Basle"]],"src":"wn"}
@@ -278,6 +281,7 @@
 {"en":"ball","pos":"noun","gloss":"formal dance","ms":[["majlis tarian"],["pesta tarian"]],"src":"enwikt"}
 {"en":"ball","pos":"verb","gloss":"form into a ball by winding or rolling","ms":[["membulat"],["menggumpalkan"],["bergumpal"]],"src":"wn"}
 {"en":"ball carrier","pos":"noun","gloss":"(football) the player who is carrying (and trying to advance) the ball on an offensive play","ms":[["pelari"]],"src":"wn"}
+{"en":"ball game","pos":"noun","ms":[["permainan bola"]],"src":"manual"}
 {"en":"ball of fire","pos":"noun","gloss":"a highly energetic and indefatigable person","ms":[["penjana"]],"src":"wn"}
 {"en":"ball over","pos":"verb","gloss":"surprise greatly","ms":[["terkejut"]],"src":"wn"}
 {"en":"ball up","pos":"verb","gloss":"to crush into a ball","ms":[["kepal","of rice, ice, snow"],["remuk"],["kerumuk","of paper"]],"src":"enwikt"}
@@ -288,6 +292,7 @@
 {"en":"ballast","pos":"noun","gloss":"a resistor inserted into a circuit to compensate for changes (as those arising from temperature fluctuations)","ms":[["pemberat"]],"src":"wn"}
 {"en":"ballast resistor","pos":"noun","gloss":"a resistor inserted into a circuit to compensate for changes (as those arising from temperature fluctuations)","ms":[["pemberat"]],"src":"wn"}
 {"en":"ballet","pos":"noun","gloss":"form of dance","ms":[["balet"]],"src":"enwikt"}
+{"en":"ballet dancer","pos":"noun","ms":[["penari balet"]],"src":"manual"}
 {"en":"ballista","pos":"noun","gloss":"an engine that provided medieval artillery used during sieges","ms":[["tarbil"]],"src":"wn"}
 {"en":"ballistic","pos":"adj","gloss":"relating to or characteristic of the motion of objects moving under their own momentum and the force of …","ms":[["balistik"]],"src":"wn"}
 {"en":"ballistic capsule","pos":"noun","gloss":"a craft capable of traveling in outer space","ms":[["wahana"]],"src":"wn"}
@@ -301,6 +306,7 @@
 {"en":"ballot paper","pos":"noun","gloss":"voting form","ms":[["kertas undi"]],"src":"enwikt"}
 {"en":"balloting","pos":"noun","gloss":"a choice that is made by counting the number of people in favor of each alternative","ms":[["mengundi"],["undian"],["pengundian"],["undi"]],"src":"wn"}
 {"en":"ballpark","pos":"noun","gloss":"a facility in which ball games are played (especially baseball games)","ms":[["taman"]],"src":"wn"}
+{"en":"ballpen","pos":"noun","ms":[["pen mata bulat"]],"src":"manual"}
 {"en":"ballpoint pen","pos":"noun","gloss":"pen","ms":[["pen mata bulat"],["pen mata bola"],["pen bebola"]],"src":"enwikt"}
 {"en":"ballroom","pos":"noun","gloss":"large room used mainly for dancing","ms":[["dewan dansa"]],"src":"wn"}
 {"en":"ballyhoo","pos":"noun","gloss":"blatant or sensational promotion","ms":[["propaganda"],["promosi"]],"src":"wn"}
@@ -453,6 +459,7 @@
 {"en":"barbecue","pos":"noun","gloss":"meat that has been barbecued or grilled in a highly seasoned sauce","ms":[["barbeku"]],"src":"wn"}
 {"en":"barbecue","pos":"noun","gloss":"a cookout in which food is cooked over an open fire","ms":[["barbeku"]],"src":"wn"}
 {"en":"barbecue","pos":"verb","gloss":"cook outdoors on a barbecue grill","ms":[["membarbeku"]],"src":"wn"}
+{"en":"barbecued","pos":"adj","ms":[["panggang"]],"src":"manual"}
 {"en":"barbed","pos":"adj","gloss":"capable of wounding","ms":[["pedas"]],"src":"wn"}
 {"en":"barbed","pos":"adj","gloss":"having or covered with protective barbs or quills or spines or thorns or setae etc.","ms":[["berduri"],["tenggelam"],["miang"]],"src":"wn"}
 {"en":"barbed wire","pos":"noun","gloss":"twisted strands of steel wire","ms":[["kawat berduri"]],"src":"enwikt"}
@@ -487,6 +494,7 @@
 {"en":"bargain","pos":"verb","gloss":"negotiate the terms of an exchange","ms":[["bertawar-tawaran"],["tawar-menawar"],["menawar"]],"src":"wn"}
 {"en":"bargain","pos":"verb","gloss":"come to terms","ms":[["tawar-menawar"],["menawar"]],"src":"wn"}
 {"en":"bargain down","pos":"verb","gloss":"persuade the seller to accept a lower price","ms":[["tawar-menawar"]],"src":"wn"}
+{"en":"bargain hunter","pos":"noun","ms":[["pemburu barang murah"]],"src":"manual"}
 {"en":"bargainer","pos":"noun","gloss":"someone who purchases and maintains an inventory of goods to be sold","ms":[["peraih"],["saudagar"],["pedagang"],["penjual"],["penjaja"],["ejen"]],"src":"wn"}
 {"en":"bargaining","pos":"noun","gloss":"the negotiation of the terms of a transaction or agreement","ms":[["tawar"],["tawar-menawar"]],"src":"wn"}
 {"en":"barge","pos":"noun","gloss":"a flatbottom boat for carrying heavy loads (especially on canals)","ms":[["tongkang"],["baj"],["perahu"]],"src":"wn"}
@@ -761,6 +769,7 @@
 {"en":"bead","pos":"noun","gloss":"small, round, pierced object","ms":[["manik"]],"src":"enwikt"}
 {"en":"bead","pos":"verb","gloss":"form into beads, as of water or sweat, for example","ms":[["butiran"]],"src":"wn"}
 {"en":"bead tree","pos":"noun","gloss":"Melia azedarach","ms":[["mindi"]],"src":"enwikt"}
+{"en":"beadwork","pos":"noun","ms":[["manik-manik"]],"src":"manual"}
 {"en":"beagle","pos":"noun","gloss":"small short-legged smooth-coated scenthound, often tricolored and sometimes used for hunting hares or as a family pet","ms":[["anjing beagle"]],"src":"enwikt"}
 {"en":"beak","pos":"noun","gloss":"structure projecting from a bird's face","ms":[["paruh"],["cotok"]],"src":"enwikt"}
 {"en":"beak","pos":"verb","gloss":"hit lightly with a picking motion","ms":[["patuk"],["mematuk"]],"src":"wn"}
@@ -814,6 +823,7 @@
 {"en":"beat","pos":"verb","gloss":"give a beating to","ms":[["menyesah"]],"src":"wn"}
 {"en":"beat","pos":"verb","gloss":"hit repeatedly","ms":[["pukul"]],"src":"wn"}
 {"en":"beat","pos":"verb","gloss":"move rhythmically","ms":[["degup"],["berdegup"]],"src":"wn"}
+{"en":"beat back","pos":"verb","ms":[["memukul mundur"]],"src":"manual"}
 {"en":"beat down","pos":"verb","gloss":"persuade the seller to accept a lower price","ms":[["tawar-menawar"]],"src":"wn"}
 {"en":"beat one's meat","pos":"verb","gloss":"vulgar: to masturbate","ms":[["lancap"],["rancap"],["bergoyang"]],"src":"enwikt"}
 {"en":"beat up","pos":"verb","gloss":"give a beating to","ms":[["menyesah"]],"src":"wn"}
@@ -846,6 +856,10 @@
 {"en":"beauty","pos":"noun","gloss":"an outstanding example of its kind","ms":[["keelokan"]],"src":"wn"}
 {"en":"beauty is in the eye of the beholder","pos":"phrase","gloss":"people have different ideas of what is beautiful","ms":[["elok buruk di mata orang takkan sama di mata kita"]],"src":"enwikt"}
 {"en":"beauty is only skin deep","pos":"phrase","gloss":"a person's character is more important than their outward appearance","ms":[["laksana buah dedap, sungguh merah berbau tidak"],["buah masak merah belum tentu manis rasanya"]],"src":"enwikt"}
+{"en":"beauty parlor","pos":"noun","ms":[["salon kecantikan"]],"src":"manual"}
+{"en":"beauty parlour","pos":"noun","ms":[["salon kecantikan"]],"src":"manual"}
+{"en":"beauty salon","pos":"noun","ms":[["salon kecantikan"]],"src":"manual"}
+{"en":"beauty shop","pos":"noun","ms":[["salon kecantikan"]],"src":"manual"}
 {"en":"beaver","pos":"noun","gloss":"semiaquatic rodent","ms":[["beaver"],["memerang"],["berang-berang"]],"src":"enwikt"}
 {"en":"beaver fur","pos":"noun","gloss":"the soft brown fur of the beaver","ms":[["berang-berang"]],"src":"wn"}
 {"en":"Beaver State","pos":"noun","gloss":"a state in northwestern United States on the Pacific","ms":[["Beaver State"],["Oregon"],["OR"]],"src":"wn"}
@@ -884,6 +898,7 @@
 {"en":"bedding","pos":"noun","gloss":"material used to provide a bed for animals","ms":[["jerami"]],"src":"wn"}
 {"en":"bedding material","pos":"noun","gloss":"material used to provide a bed for animals","ms":[["jerami"]],"src":"wn"}
 {"en":"Bede","pos":"noun","gloss":"(Roman Catholic Church) English monk and scholar (672-735)","ms":[["Baeda"],["Bede"],["Saint Baeda"],["Saint Beda"],["Saint Bede"],["St. Baeda"]],"src":"wn"}
+{"en":"bedeck","pos":"verb","ms":[["menghiasi"]],"src":"manual"}
 {"en":"bedevil","pos":"verb","gloss":"treat cruelly","ms":[["mengacah-acah"],["mendera"]],"src":"wn"}
 {"en":"bedevil","pos":"verb","gloss":"be confusing or perplexing to","ms":[["ganar"],["hilang akal"],["melinglungkan"]],"src":"wn"}
 {"en":"bedfellow","pos":"noun","gloss":"a temporary associate","ms":[["rakan"]],"src":"wn"}
@@ -936,6 +951,7 @@
 {"en":"before","pos":"adv","gloss":"earlier in time","ms":[["di depan"],["berasal"],["sebelum"],["dahulu"],["dulu"]],"src":"wn"}
 {"en":"before","pos":"adv","gloss":"at or in the front","ms":[["mara"],["ke depan"],["maju"],["sebelum"]],"src":"wn"}
 {"en":"before long","pos":"adv","gloss":"in the near future","ms":[["sebentar lagi"],["sebentar"],["nanti"]],"src":"wn"}
+{"en":"befriend","pos":"verb","ms":[["berkawan dengan"],["bersahabat dengan"]],"src":"manual"}
 {"en":"befuddle","pos":"verb","gloss":"be confusing or perplexing to","ms":[["ganar"],["hilang akal"],["melinglungkan"]],"src":"wn"}
 {"en":"befuddled","pos":"adj","gloss":"perplexed by many conflicting situations or statements","ms":[["tercengang-cengang"],["keliru"],["bingung"],["kebingungan"]],"src":"wn"}
 {"en":"befuddlement","pos":"noun","gloss":"confusion resulting from failure to understand","ms":[["bingung"]],"src":"wn"}
@@ -979,6 +995,7 @@
 {"en":"behaviourist","pos":"noun","gloss":"a psychologist who subscribes to behaviorism","ms":[["behavioris"]],"src":"wn"}
 {"en":"behaviouristic psychology","pos":"noun","gloss":"an approach to psychology that emphasizes observable measurable behavior","ms":[["behaviorisme"]],"src":"wn"}
 {"en":"behead","pos":"verb","gloss":"to remove the head","ms":[["pancung"]],"src":"enwikt"}
+{"en":"beheading","pos":"noun","ms":[["pemancungan"]],"src":"manual"}
 {"en":"behemoth","pos":"noun","gloss":"someone or something that is abnormally large and powerful","ms":[["gergasi"],["raksasa"]],"src":"wn"}
 {"en":"behemoth","pos":"noun","gloss":"a person of exceptional importance and reputation","ms":[["perkasa"],["gergasi"],["raksasa"]],"src":"wn"}
 {"en":"behest","pos":"noun","gloss":"command, bidding","ms":[["arahan"]],"src":"enwikt"}
@@ -1357,6 +1374,7 @@
 {"en":"big fish","pos":"noun","gloss":"an important influential person","ms":[["orang besar"]],"src":"wn"}
 {"en":"big gun","pos":"noun","gloss":"an important influential person","ms":[["orang besar"]],"src":"wn"}
 {"en":"Big Mac","pos":"noun","gloss":"burger","ms":[["Big Mac"]],"src":"enwikt"}
+{"en":"big money","pos":"noun","ms":[["wang banyak"]],"src":"manual"}
 {"en":"big shot","pos":"noun","gloss":"an important influential person","ms":[["orang besar"]],"src":"wn"}
 {"en":"Big Sur","pos":"noun","gloss":"a picturesque coastal region of California to the south of San Francisco","ms":[["Big Sur"]],"src":"wn"}
 {"en":"big toe","pos":"noun","gloss":"largest of the toes of the foot of a human","ms":[["ibu jari kaki"],["empu kaki"]],"src":"enwikt"}
@@ -1397,6 +1415,7 @@
 {"en":"bill","pos":"verb","gloss":"advertise especially by posters or placards","ms":[["mengiklankan"]],"src":"wn"}
 {"en":"bill","pos":"verb","gloss":"publicize or announce by placards","ms":[["mengiklankan"]],"src":"wn"}
 {"en":"bill of exchange","pos":"noun","gloss":"document demanding payment from another party","ms":[["bil pertukaran"]],"src":"enwikt"}
+{"en":"bill of fare","pos":"noun","ms":[["menu"]],"src":"manual"}
 {"en":"billboard","pos":"noun","gloss":"large advertisement along side of highway","ms":[["papan iklan"]],"src":"enwikt"}
 {"en":"billet","pos":"noun","gloss":"a short personal letter","ms":[["mesej"],["surat"]],"src":"wn"}
 {"en":"billet","pos":"noun","gloss":"a job in an organization","ms":[["jabatan"],["pos"],["jawatan"],["kubu"],["benteng"]],"src":"wn"}
@@ -1511,6 +1530,7 @@
 {"en":"birl","pos":"verb","gloss":"cause to spin","ms":[["putar"]],"src":"wn"}
 {"en":"Birmingham","pos":"noun","gloss":"the largest city in Alabama","ms":[["Birmingham"]],"src":"wn"}
 {"en":"Birmingham","pos":"noun","gloss":"a city in central England","ms":[["Brummagem"],["Birmingham"]],"src":"wn"}
+{"en":"biro","pos":"noun","ms":[["pen mata bulat"]],"src":"manual"}
 {"en":"birth","pos":"noun","gloss":"process of childbearing; beginning of life","ms":[["kelahiran"],["keputeraan","for royalty, prophets"],["keputerian"]],"src":"enwikt"}
 {"en":"birth","pos":"verb","gloss":"cause to be born","ms":[["beranak"],["bunting"],["hamil"]],"src":"wn"}
 {"en":"birth certificate","pos":"noun","gloss":"official document certifying the details of a person's birth","ms":[["sijil kelahiran"]],"src":"enwikt"}
@@ -1557,6 +1577,7 @@
 {"en":"bit","pos":"noun","gloss":"a small piece or quantity of something","ms":[["sedikit"]],"src":"wn"}
 {"en":"bit","pos":"noun","gloss":"a small fragment of something broken off from the whole","ms":[["serpih"],["cebis"],["serpihan"]],"src":"wn"}
 {"en":"bit","pos":"noun","gloss":"an indefinitely short time","ms":[["kejap"],["seketika"],["apabila"],["sekejap"],["minit"]],"src":"wn"}
+{"en":"bit by bit","pos":"adv","ms":[["sedikit demi sedikit"]],"src":"manual"}
 {"en":"bitch","pos":"noun","gloss":"female canine","ms":[["anjing betina","dog"],["asu betina","dog"],["serigala betina","wolf"],["rubah betina","fox"],["musang betina","fox"],["koyote betina","coyote"],["jakal betina","jackal"]],"src":"enwikt"}
 {"en":"bitch","pos":"noun","gloss":"disagreeable, aggressive person, usually female","ms":[["betina"]],"src":"enwikt"}
 {"en":"bitch","pos":"verb","gloss":"complain","ms":[["menggerutu"],["merungut"],["mengeluh"],["bersungut"]],"src":"wn"}
@@ -1654,6 +1675,7 @@
 {"en":"blackened","pos":"adj","gloss":"(of the face) made black especially as with suffused blood","ms":[["merah padam"]],"src":"wn"}
 {"en":"blackguard","pos":"verb","gloss":"subject to laughter or ridicule","ms":[["mentertawakan"]],"src":"wn"}
 {"en":"blackguard","pos":"noun","gloss":"someone who is morally reprehensible","ms":[["kasar"],["durjana"],["kurang ajar"],["penjahat"]],"src":"wn"}
+{"en":"blackhead","pos":"noun","ms":[["bintik hitam"]],"src":"manual"}
 {"en":"blacking","pos":"noun","gloss":"a substance used to produce a shiny protective surface on footwear","ms":[["semir sepatu"]],"src":"wn"}
 {"en":"blackish","pos":"adj","gloss":"of something that is somewhat black","ms":[["kehitam-hitaman"]],"src":"wn"}
 {"en":"blacklist","pos":"noun","gloss":"list or set of people or entities to be shunned or banned","ms":[["senarai hitam"]],"src":"enwikt"}
@@ -1699,6 +1721,7 @@
 {"en":"blanket","pos":"noun","gloss":"fabric","ms":[["selimut"]],"src":"enwikt"}
 {"en":"blanket","pos":"adj","gloss":"broad in scope or content","ms":[["luas"]],"src":"wn"}
 {"en":"blanket","pos":"verb","gloss":"cover as if with a blanket","ms":[["mengemuli"],["menyelimuti"],["melitupi"],["menyelubungi"]],"src":"wn"}
+{"en":"blankly","pos":"adv","ms":[["dengan pandangan kosong"]],"src":"manual"}
 {"en":"blankness","pos":"noun","gloss":"the state of being blank","ms":[["hampa"]],"src":"wn"}
 {"en":"Blantyre","pos":"noun","gloss":"city in southern Malawi","ms":[["Blantyre"]],"src":"wn"}
 {"en":"blare","pos":"noun","gloss":"a loud harsh or strident noise","ms":[["riuh"],["bising"]],"src":"wn"}
@@ -1788,6 +1811,7 @@
 {"en":"blind","pos":"verb","gloss":"make dim by comparison or conceal","ms":[["membutakan"]],"src":"wn"}
 {"en":"blind alley","pos":"noun","gloss":"a street with only one way in or out","ms":[["jalan mati"],["jalan buntu"]],"src":"wn"}
 {"en":"blind drunk","pos":"adj","gloss":"very drunk","ms":[["mabuk"]],"src":"wn"}
+{"en":"blind gut","pos":"noun","ms":[["sekum"]],"src":"manual"}
 {"en":"blind spot","pos":"noun","gloss":"place where the optic nerve attaches to the retina","ms":[["titik buta"]],"src":"enwikt"}
 {"en":"blind spot","pos":"noun","gloss":"part of the road/railway track/tramway track that cannot be seen","ms":[["titik buta"]],"src":"enwikt"}
 {"en":"blinding","pos":"adj","gloss":"shining intensely","ms":[["menyilaukan"]],"src":"wn"}
@@ -1811,6 +1835,7 @@
 {"en":"blithesome","pos":"adj","gloss":"carefree and happy and lighthearted","ms":[["bahagia"],["seronok"]],"src":"wn"}
 {"en":"blizzard","pos":"noun","gloss":"a storm with widespread snowfall accompanied by strong winds","ms":[["ribut salji"]],"src":"wn"}
 {"en":"bloat","pos":"noun","gloss":"swelling of the rumen or intestinal tract of domestic animals caused by excessive gas","ms":[["buntal"],["buncit"],["kembung"],["busung"],["bengkak"]],"src":"wn"}
+{"en":"blob","pos":"noun","ms":[["tompok"]],"src":"manual"}
 {"en":"bloc","pos":"noun","gloss":"a group of countries in special alliance","ms":[["grup"]],"src":"wn"}
 {"en":"block","pos":"noun","gloss":"substantial often approximately cuboid piece","ms":[["bongkah"]],"src":"enwikt"}
 {"en":"block","pos":"noun","gloss":"chopping block; cuboid base for cutting or beheading","ms":[["papan"]],"src":"enwikt"}
@@ -1841,6 +1866,7 @@
 {"en":"blondness","pos":"noun","gloss":"the property of having a naturally light complexion","ms":[["putih"]],"src":"wn"}
 {"en":"blood","pos":"noun","gloss":"vital liquid flowing in human and animal bodies","ms":[["darah"]],"src":"enwikt"}
 {"en":"blood brother","pos":"noun","gloss":"a male with the same parents as someone else","ms":[["adinda"],["kakanda"],["kanda"],["abang kandung"]],"src":"wn"}
+{"en":"blood clotting","pos":"noun","ms":[["pembekuan darah"]],"src":"manual"}
 {"en":"blood cockle","pos":"noun","gloss":"Tegillarca granosa","ms":[["kerang"]],"src":"enwikt"}
 {"en":"blood is thicker than water","pos":"phrase","gloss":"relationships are stronger within the family","ms":[["air dicincang tidak akan putus"]],"src":"enwikt"}
 {"en":"blood line","pos":"noun","gloss":"the descendants of one individual","ms":[["darah"],["keturunan"]],"src":"wn"}
@@ -1849,6 +1875,7 @@
 {"en":"blood poisoning","pos":"noun","gloss":"invasion of the bloodstream by virulent microorganisms from a focus of infection","ms":[["septisemia"]],"src":"wn"}
 {"en":"blood pressure","pos":"noun","gloss":"pressure exerted by the blood against the walls of the arteries and veins","ms":[["tekanan darah"]],"src":"enwikt"}
 {"en":"blood serum","pos":"noun","gloss":"an amber, watery fluid, rich in proteins, that separates out when blood coagulates","ms":[["serum"],["serum darah"]],"src":"wn"}
+{"en":"blood stream","pos":"noun","ms":[["aliran darah"]],"src":"manual"}
 {"en":"blood test","pos":"noun","gloss":"a serologic analysis of a sample of blood","ms":[["ujian darah"]],"src":"enwikt"}
 {"en":"blood transfusion","pos":"noun","gloss":"taking blood from one and giving it to another individual","ms":[["pemindahan darah"],["transfusi"],["transfusi darah"]],"src":"enwikt"}
 {"en":"blood type","pos":"noun","gloss":"blood classification","ms":[["jenis darah"]],"src":"enwikt"}
@@ -2010,6 +2037,7 @@
 {"en":"bode","pos":"verb","gloss":"indicate by signs","ms":[["ramal"],["tanda"],["meramalkan"]],"src":"wn"}
 {"en":"bodge","pos":"verb","gloss":"make a mess of, destroy or ruin","ms":[["silap"],["rosak"]],"src":"wn"}
 {"en":"bodhisattva","pos":"noun","gloss":"bodhisattva","ms":[["bodhisatwa"]],"src":"enwikt"}
+{"en":"bodice","pos":"noun","ms":[["bahagian badan baju"]],"src":"manual"}
 {"en":"bodied","pos":"adj","gloss":"possessing or existing in bodily form","ms":[["korporat"],["jasmani"]],"src":"wn"}
 {"en":"bodily","pos":"adj","gloss":"of or relating to or belonging to the body","ms":[["jasmani"],["peribadi"]],"src":"wn"}
 {"en":"bodily","pos":"adj","gloss":"affecting or characteristic of the body as opposed to the mind or spirit","ms":[["jasmani"],["peribadi"]],"src":"wn"}
@@ -2075,6 +2103,7 @@
 {"en":"bole","pos":"noun","gloss":"the main stem of a tree","ms":[["pokok"]],"src":"wn"}
 {"en":"Bolivia","pos":"noun","gloss":"a landlocked republic in central South America","ms":[["Bolivia"]],"src":"wn"}
 {"en":"bolivia","pos":"noun","gloss":"a form of canasta in which sequences can be melded","ms":[["Bolivia"]],"src":"wn"}
+{"en":"Bolivian","pos":"adj","ms":[["Bolivia"]],"src":"manual"}
 {"en":"bollard","pos":"noun","gloss":"post to secure mooring lines","ms":[["tonggak"]],"src":"enwikt"}
 {"en":"bollard","pos":"noun","gloss":"post preventing vehicles from entering pedestrian area","ms":[["tonggak"]],"src":"enwikt"}
 {"en":"bollix","pos":"verb","gloss":"make a mess of, destroy or ruin","ms":[["silap"],["rosak"]],"src":"wn"}
@@ -2168,6 +2197,7 @@
 {"en":"boogeyman","pos":"noun","gloss":"an imaginary monster used to frighten children","ms":[["hantu"]],"src":"wn"}
 {"en":"book","pos":"noun","gloss":"collection of sheets of paper bound together containing printed or written material","ms":[["buku"],["kitab"],["pustaka"]],"src":"enwikt"}
 {"en":"book","pos":"verb","gloss":"to reserve","ms":[["tempah"]],"src":"enwikt"}
+{"en":"book binding","pos":"noun","ms":[["penjilidan buku"]],"src":"manual"}
 {"en":"book matches","pos":"noun","gloss":"a paper match that strikes only on a specially prepared surface","ms":[["korek"],["korek api"],["mancis"]],"src":"wn"}
 {"en":"book of account","pos":"noun","gloss":"a record in which commercial accounts are recorded","ms":[["buku akaun"],["buku kira-kira"],["lejar"],["buku catatan"]],"src":"wn"}
 {"en":"Book of Amos","pos":"noun","gloss":"an Old Testament book telling Amos's prophecies","ms":[["Kitab Amos"]],"src":"wn"}
@@ -2399,6 +2429,7 @@
 {"en":"bow","pos":"verb","gloss":"bend the head or the upper part of the body in a gesture of respect or greeting","ms":[["menekur"],["merukuk"],["tunduk"]],"src":"wn"}
 {"en":"bow","pos":"verb","gloss":"bend one's back forward from the waist on down","ms":[["membongkokkan"],["bengkok"],["merangkung"]],"src":"wn"}
 {"en":"bow and arrow","pos":"noun","gloss":"a weapon consisting of arrows and the bow to shoot them","ms":[["busur"]],"src":"wn"}
+{"en":"bow down","pos":"verb","ms":[["tunduk"],["sujud"]],"src":"manual"}
 {"en":"bow leg","pos":"noun","gloss":"a leg bowed outward at the knee (or below the knee)","ms":[["berlutut"]],"src":"wn"}
 {"en":"bow-wow","pos":"intj","gloss":"sound of a dog barking","ms":[["gonggong"],["kung-kung"]],"src":"enwikt"}
 {"en":"bow-wow","pos":"noun","gloss":"the bark of a dog","ms":[["gonggongan"]],"src":"wn"}
@@ -2418,6 +2449,7 @@
 {"en":"bowlful","pos":"noun","gloss":"amount that a bowl will hold","ms":[["mangkuk"]],"src":"enwikt"}
 {"en":"bowling","pos":"noun","gloss":"a game played by rolling a ball down an alley","ms":[["boling"]],"src":"enwikt"}
 {"en":"Bowling Green","pos":"noun","gloss":"a town in southern Kentucky","ms":[["Bowling Green"]],"src":"wn"}
+{"en":"bowling pin","pos":"noun","ms":[["pin boling"]],"src":"manual"}
 {"en":"bowman","pos":"noun","gloss":"a person who is expert in the use of a bow and arrow","ms":[["pemanah"]],"src":"wn"}
 {"en":"bowstring","pos":"noun","gloss":"the string of an archer's bow","ms":[["tali busur"]],"src":"wn"}
 {"en":"bowstring hemp","pos":"noun","gloss":"grown as a houseplant for its mottled fleshy sword-shaped leaves or as a source of fiber","ms":[["lidah jin"]],"src":"wn"}
@@ -2434,6 +2466,7 @@
 {"en":"boxing ring","pos":"noun","gloss":"a square ring where boxers fight","ms":[["ring"]],"src":"wn"}
 {"en":"boy","pos":"noun","gloss":"male child","ms":[["budak lelaki"]],"src":"enwikt"}
 {"en":"boy","pos":"noun","gloss":"male of any age, used as a friendly diminutive","ms":[["lelaki"]],"src":"enwikt"}
+{"en":"boy scout","pos":"noun","ms":[["pengakap"]],"src":"manual"}
 {"en":"boycott","pos":"verb","gloss":"to abstain from dealing with a person or organisation as a protest","ms":[["memboikot"]],"src":"enwikt"}
 {"en":"boycott","pos":"noun","gloss":"the act of boycotting","ms":[["pemboikotan"],["boikot"]],"src":"enwikt"}
 {"en":"boyfriend","pos":"noun","gloss":"male partner in a romantic relationship","ms":[["teman lelaki"]],"src":"enwikt"}
@@ -2486,6 +2519,7 @@
 {"en":"brainsick","pos":"adj","gloss":"affected with madness or insanity","ms":[["gila"]],"src":"wn"}
 {"en":"brainstorm","pos":"noun","gloss":"the clear (and often sudden) understanding of a complex situation","ms":[["pengertian"]],"src":"wn"}
 {"en":"brainstorming","pos":"noun","gloss":"method of problem solving","ms":[["sumbang saran"],["pemerahan otak"],["percambahan minda"],["tampung saran"],["curah pendapat"]],"src":"enwikt"}
+{"en":"brainwash","pos":"verb","ms":[["mencuci otak"]],"src":"manual"}
 {"en":"brainwave","pos":"noun","gloss":"the clear (and often sudden) understanding of a complex situation","ms":[["pengertian"]],"src":"wn"}
 {"en":"brainy","pos":"adj","gloss":"having or marked by unusual and impressive intelligence","ms":[["cerdik"]],"src":"wn"}
 {"en":"brake","pos":"noun","gloss":"device used to slow or stop a vehicle","ms":[["brek"]],"src":"enwikt"}
@@ -2532,6 +2566,7 @@
 {"en":"Brattleboro","pos":"noun","gloss":"a town in southeastern Vermont on the Connecticut River","ms":[["Brattleboro"]],"src":"wn"}
 {"en":"Braun","pos":"noun","gloss":"United States rocket engineer (born in Germany where he designed a missile used against England)","ms":[["Braun"]],"src":"wn"}
 {"en":"Braunschweig","pos":"noun","gloss":"a city in central Germany","ms":[["Braunschweig"],["Brunswick"]],"src":"wn"}
+{"en":"bravado","pos":"noun","ms":[["keberanian yang dibuat-buat"]],"src":"manual"}
 {"en":"brave","pos":"adj","gloss":"strong in the face of fear","ms":[["berani"]],"src":"enwikt"}
 {"en":"brave","pos":"verb","gloss":"face and withstand with courage","ms":[["nekad"],["mengharung"]],"src":"wn"}
 {"en":"brave out","pos":"verb","gloss":"face and withstand with courage","ms":[["nekad"],["mengharung"]],"src":"wn"}
@@ -2600,6 +2635,7 @@
 {"en":"break wind","pos":"verb","gloss":"expel intestinal gases through the anus","ms":[["kentut"],["tercabut"]],"src":"wn"}
 {"en":"break-in","pos":"noun","gloss":"trespassing for an unlawful purpose","ms":[["pecah rumah"]],"src":"wn"}
 {"en":"breakability","pos":"noun","gloss":"quality of being easily damaged or destroyed","ms":[["kerapuhan"],["ketidakstabilan"],["kelemahan"]],"src":"wn"}
+{"en":"breakable","pos":"adj","ms":[["mudah pecah"]],"src":"manual"}
 {"en":"breakage","pos":"noun","gloss":"the act of breaking something","ms":[["perpecahan"],["pemecahan"],["pecahan"]],"src":"wn"}
 {"en":"breakaway","pos":"adj","gloss":"having separated or advocating separation from another entity or policy or attitude","ms":[["bercerai"]],"src":"wn"}
 {"en":"breakbone fever","pos":"noun","gloss":"an infectious disease of the tropics transmitted by mosquitoes and characterized by rash and aching head and …","ms":[["demam denggi"]],"src":"wn"}
@@ -2642,6 +2678,7 @@
 {"en":"breathing spell","pos":"noun","gloss":"a short respite","ms":[["istirahat"]],"src":"wn"}
 {"en":"breathing time","pos":"noun","gloss":"a short respite","ms":[["istirahat"]],"src":"wn"}
 {"en":"breathless","pos":"adj","gloss":"not breathing or able to breathe except with difficulty","ms":[["tercungap-cungap"]],"src":"wn"}
+{"en":"breathtaking","pos":"adj","ms":[["menakjubkan"],["mengagumkan"]],"src":"manual"}
 {"en":"breech birth","pos":"noun","gloss":"birth in which the fetus comes feet or knees first","ms":[["kelahiran songsang"]],"src":"enwikt"}
 {"en":"breed","pos":"noun","gloss":"all animals or plants of the same species or subspecies","ms":[["baka"]],"src":"enwikt"}
 {"en":"breed","pos":"verb","gloss":"cause to procreate (animals)","ms":[["membiakkan"],["menternakkan"]],"src":"wn"}
@@ -2666,6 +2703,7 @@
 {"en":"brew","pos":"noun","gloss":"drink made by steeping and boiling and fermenting rather than distilling","ms":[["buat"],["membuat"],["masakan"]],"src":"wn"}
 {"en":"brew","pos":"verb","gloss":"prepare by brewing","ms":[["menapai"]],"src":"wn"}
 {"en":"brewage","pos":"noun","gloss":"drink made by steeping and boiling and fermenting rather than distilling","ms":[["buat"],["membuat"],["masakan"]],"src":"wn"}
+{"en":"brewing","pos":"noun","ms":[["pembuatan bir"]],"src":"manual"}
 {"en":"briary","pos":"adj","gloss":"having or covered with protective barbs or quills or spines or thorns or setae etc.","ms":[["berduri"],["tenggelam"],["miang"]],"src":"wn"}
 {"en":"bribe","pos":"noun","gloss":"inducement to a breaking of the rules","ms":[["rasuah"],["duit kopi"]],"src":"enwikt"}
 {"en":"bribe","pos":"verb","gloss":"make illegal payments to in exchange for favors or influence","ms":[["menyogok"],["menyuap"],["membeli"]],"src":"wn"}
@@ -3095,6 +3133,7 @@
 {"en":"bulletin","pos":"noun","gloss":"a brief report (especially an official statement issued for immediate publication or broadcast)","ms":[["buletin"],["pengumuman"]],"src":"wn"}
 {"en":"bulletin board","pos":"noun","gloss":"a board","ms":[["papan kenyataan"]],"src":"enwikt"}
 {"en":"bulletproof","pos":"adj","gloss":"capable of withstanding a bullet","ms":[["kalis peluru"]],"src":"enwikt"}
+{"en":"bullfighter","pos":"noun","ms":[["matador"]],"src":"manual"}
 {"en":"bullheadedness","pos":"noun","gloss":"resolute adherence to your own ideas or desires","ms":[["kedegilan"]],"src":"wn"}
 {"en":"bullion","pos":"noun","gloss":"bulk quantity of precious metal","ms":[["jongkong"]],"src":"enwikt"}
 {"en":"bullock","pos":"noun","gloss":"castrated bull","ms":[["lembu kasi"]],"src":"wn"}
@@ -3162,6 +3201,7 @@
 {"en":"bunting","pos":"noun","gloss":"strips of material hung as decoration","ms":[["gegantung"],["pepanji"]],"src":"enwikt"}
 {"en":"buoy","pos":"noun","gloss":"moored float","ms":[["pelampung"]],"src":"enwikt"}
 {"en":"buoy up","pos":"verb","gloss":"make more cheerful","ms":[["mengentengkan"]],"src":"wn"}
+{"en":"buoyancy","pos":"noun","ms":[["keapungan"]],"src":"manual"}
 {"en":"buoyant","pos":"adj","gloss":"characterized by liveliness and lightheartedness","ms":[["keren"],["gembira"]],"src":"wn"}
 {"en":"bur","pos":"noun","gloss":"seed vessel having hooks or prickles","ms":[["pepulut"]],"src":"wn"}
 {"en":"burble","pos":"verb","gloss":"flow in an irregular current with a bubbling noise","ms":[["menggelobok"],["membuak"],["membual"]],"src":"wn"}
@@ -3179,6 +3219,7 @@
 {"en":"burgher","pos":"noun","gloss":"a member of the middle class","ms":[["borjuis"]],"src":"wn"}
 {"en":"burglar","pos":"noun","ms":[["perompak"]],"src":"enwikt"}
 {"en":"burglary","pos":"noun","gloss":"entering a building unlawfully with intent to commit a felony or to steal valuable property","ms":[["kecurian"],["penyusupan"],["pencurian"],["pencerobohan"]],"src":"wn"}
+{"en":"burgle","pos":"verb","ms":[["memecah masuk rumah"],["merompak"]],"src":"manual"}
 {"en":"burgundy","pos":"noun","gloss":"color","ms":[["merah tedas"]],"src":"enwikt"}
 {"en":"burial","pos":"noun","gloss":"the ritual placing of a corpse in a grave","ms":[["pengebumian"],["pemakaman"],["penguburan"]],"src":"wn"}
 {"en":"burial","pos":"noun","gloss":"concealing something under the ground","ms":[["pemakaman"],["penguburan"]],"src":"wn"}
@@ -3223,6 +3264,7 @@
 {"en":"burrow","pos":"noun","gloss":"a hole made by an animal, usually for shelter","ms":[["korok"]],"src":"wn"}
 {"en":"burry","pos":"adj","gloss":"having or covered with protective barbs or quills or spines or thorns or setae etc.","ms":[["berduri"],["tenggelam"],["miang"]],"src":"wn"}
 {"en":"Bursa","pos":"noun","gloss":"a city in northwestern Turkey","ms":[["Brusa"]],"src":"wn"}
+{"en":"bursar","pos":"noun","ms":[["bendahari"]],"src":"manual"}
 {"en":"bursary","pos":"noun","gloss":"award to university students","ms":[["dermasiswa"]],"src":"enwikt"}
 {"en":"burst","pos":"verb","gloss":"to break from internal pressure","ms":[["meletus"],["meletup","of explosives"],["pecah","of plastic etc"]],"src":"enwikt"}
 {"en":"burst","pos":"noun","gloss":"the act of exploding or bursting","ms":[["letupan"],["letusan"]],"src":"wn"}

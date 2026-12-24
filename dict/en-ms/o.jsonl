@@ -94,6 +94,7 @@
 {"en":"obscurity","pos":"noun","gloss":"the quality of being unclear or abstruse and hard to understand","ms":[["ketaksaan"],["kekaburan"]],"src":"wn"}
 {"en":"obscurity","pos":"noun","gloss":"an obscure and unimportant standing","ms":[["kekaburan"]],"src":"wn"}
 {"en":"obscurity","pos":"noun","gloss":"the state of being indistinct or indefinite for lack of adequate illumination","ms":[["kekaburan"]],"src":"wn"}
+{"en":"observable","pos":"adj","ms":[["dapat dilihat"]],"src":"manual"}
 {"en":"observably","pos":"adv","gloss":"in a noticeable manner","ms":[["ketara"]],"src":"wn"}
 {"en":"observance","pos":"noun","gloss":"the act of observing","ms":[["pencerapan"],["pemerhatian"],["catatan"]],"src":"wn"}
 {"en":"observance","pos":"noun","gloss":"a formal event performed on a special occasion","ms":[["adat istiadat"],["istiadat"],["upacara"]],"src":"wn"}
@@ -126,6 +127,7 @@
 {"en":"obstruction","pos":"noun","gloss":"any structure that makes progress difficult","ms":[["halangan"],["rintangan"]],"src":"wn"}
 {"en":"obstruction","pos":"noun","gloss":"the physical condition of blocking or filling a passage with an obstruction","ms":[["sumbatan"],["hambatan"],["halangan"]],"src":"wn"}
 {"en":"obstruction","pos":"noun","gloss":"something immaterial that stands in the way and must be circumvented or surmounted","ms":[["kendala"],["halangan"]],"src":"wn"}
+{"en":"obstructive","pos":"adj","ms":[["menghalang"]],"src":"manual"}
 {"en":"obstructor","pos":"noun","gloss":"any structure that makes progress difficult","ms":[["halangan"],["rintangan"]],"src":"wn"}
 {"en":"obtain","pos":"verb","gloss":"come into possession of","ms":[["berlaku"]],"src":"wn"}
 {"en":"obtain","pos":"verb","gloss":"receive a specified treatment (abstract)","ms":[["terima"],["menerima"]],"src":"wn"}
@@ -300,11 +302,13 @@
 {"en":"offing","pos":"noun","gloss":"the near or foreseeable future","ms":[["sebentar lagi"],["kedatangan"]],"src":"wn"}
 {"en":"offing","pos":"noun","gloss":"the part of the sea that can be seen from the shore and is beyond the anchoring area","ms":[["dekat"]],"src":"wn"}
 {"en":"offline","pos":"adj","gloss":"of a system, not connected to a larger network","ms":[["luar talian"]],"src":"enwikt"}
+{"en":"offload","pos":"verb","ms":[["memunggah"]],"src":"manual"}
 {"en":"offset","pos":"noun","gloss":"the time at which something is supposed to begin","ms":[["mula-mula"],["awal"],["pertama"],["pembukaan"],["permulaan"]],"src":"wn"}
 {"en":"offset","pos":"noun","gloss":"a horizontal branch from the base of plant that produces new plants from buds at its tips","ms":[["sulur"],["ofset"]],"src":"wn"}
 {"en":"offset","pos":"verb","gloss":"compensate for or counterbalance","ms":[["mengimbangi"]],"src":"wn"}
 {"en":"offset","pos":"verb","gloss":"make up for","ms":[["mengimbangi"],["membatalkan"]],"src":"wn"}
 {"en":"offset printing","pos":"noun","gloss":"a plate makes an inked impression on a rubber-blanketed cylinder, which in turn transfers it to the paper","ms":[["ofset"]],"src":"wn"}
+{"en":"offshoot","pos":"noun","ms":[["cabang"],["ranting"]],"src":"manual"}
 {"en":"offshore","pos":"adj","gloss":"(of winds) coming from the land","ms":[["luar pesisir"]],"src":"wn"}
 {"en":"offside","pos":"adj","gloss":"in an illegal position ahead of the ball","ms":[["ofsaid"]],"src":"enwikt"}
 {"en":"offside","pos":"noun","gloss":"offside play","ms":[["ofsaid"]],"src":"enwikt"}
@@ -317,6 +321,7 @@
 {"en":"ofttimes","pos":"adv","gloss":"many times at short intervals","ms":[["kerap kali"],["sering kali"],["lazimnya"],["sering"],["kerap"],["selalu"]],"src":"wn"}
 {"en":"Ogden","pos":"noun","gloss":"a town in northern Utah settled by Mormons","ms":[["Ogden"]],"src":"wn"}
 {"en":"ogdoad","pos":"noun","gloss":"the cardinal number that is the sum of seven and one","ms":[["delapan"],["lapan"]],"src":"wn"}
+{"en":"ogle","pos":"verb","ms":[["mengerling"]],"src":"manual"}
 {"en":"ogre","pos":"noun","gloss":"a cruel wicked and inhuman person","ms":[["iblis"],["syaitan"],["setan"],["hantu"]],"src":"wn"}
 {"en":"ogre","pos":"noun","gloss":"(folklore) a giant who likes to eat human beings","ms":[["bota"]],"src":"wn"}
 {"en":"oh","pos":"intj","gloss":"expression of surprise","ms":[["oh"]],"src":"enwikt"}
@@ -478,6 +483,7 @@
 {"en":"on an individual basis","pos":"adv","gloss":"apart from others","ms":[["sendiri-sendiri"]],"src":"wn"}
 {"en":"on bad terms","pos":"phrase","ms":[["bermasam muka"]],"src":"enwikt"}
 {"en":"on base","pos":"adv","gloss":"on first or second or third base","ms":[["di"],["ke atas"]],"src":"wn"}
+{"en":"on fire","pos":"adj","ms":[["terbakar"]],"src":"manual"}
 {"en":"on occasion","pos":"adv","gloss":"now and then or here and there","ms":[["berkala-kala"],["kadang-kadang"],["sekali-sekali"],["sesekali"],["sekali-sekala"]],"src":"wn"}
 {"en":"on purpose","pos":"adv","gloss":"with intention","ms":[["sengaja"]],"src":"wn"}
 {"en":"on the button","pos":"adv","gloss":"just as it should be","ms":[["betul"],["ringkas"]],"src":"wn"}
@@ -536,7 +542,9 @@
 {"en":"one-man rule","pos":"noun","gloss":"a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or …","ms":[["kediktatoran"]],"src":"wn"}
 {"en":"one-ninth","pos":"noun","gloss":"one part in nine equal parts","ms":[["kesembilan"]],"src":"wn"}
 {"en":"one-quarter","pos":"noun","gloss":"one of four equal parts","ms":[["seperempat"],["suku"]],"src":"wn"}
+{"en":"one-sided","pos":"adj","ms":[["berat sebelah"]],"src":"manual"}
 {"en":"one-third","pos":"noun","gloss":"one of three equal parts of a divisible whole","ms":[["ketiga"],["pertiga"],["sepertiga"]],"src":"wn"}
+{"en":"one-thousandth","pos":"noun","ms":[["perseribu"]],"src":"manual"}
 {"en":"one-time","pos":"adj","gloss":"belonging to some prior time","ms":[["dahulu"],["bekas"]],"src":"wn"}
 {"en":"one-way street","pos":"noun","gloss":"road on which traffic is only allowed to proceed in one direction","ms":[["jalan sehala"]],"src":"enwikt"}
 {"en":"one-year","pos":"adj","gloss":"completing its life cycle within a year","ms":[["tahunan"]],"src":"wn"}
@@ -586,6 +594,7 @@
 {"en":"ontology","pos":"noun","gloss":"system model in computer science","ms":[["ontologi"]],"src":"enwikt"}
 {"en":"onus","pos":"noun","gloss":"an onerous or difficult concern","ms":[["halangan"],["beban"]],"src":"wn"}
 {"en":"onward motion","pos":"noun","gloss":"the act of moving forward (as toward a goal)","ms":[["maju"]],"src":"wn"}
+{"en":"onwards","pos":"adv","ms":[["ke depan"],["dan seterusnya"]],"src":"manual"}
 {"en":"onyx","pos":"noun","gloss":"a chalcedony with alternating black and white bands","ms":[["oniks"]],"src":"wn"}
 {"en":"oomph","pos":"noun","gloss":"the activeness of an energetic personality","ms":[["dinamisme"],["kedinamikan"]],"src":"wn"}
 {"en":"oops","pos":"intj","gloss":"acknowledging a minor mistake","ms":[["oop"]],"src":"enwikt"}
@@ -658,6 +667,7 @@
 {"en":"Opiliones","pos":"noun","gloss":"harvestmen","ms":[["Opiliones"]],"src":"wn"}
 {"en":"opine","pos":"verb","gloss":"expect, believe, or suppose","ms":[["agaknya"],["agak"],["berfikir"]],"src":"wn"}
 {"en":"opinion","pos":"noun","gloss":"thought a person has formed about a topic","ms":[["pendapat"]],"src":"enwikt"}
+{"en":"opinion poll","pos":"noun","ms":[["tinjauan pendapat"]],"src":"manual"}
 {"en":"opium","pos":"noun","gloss":"drug from opium poppy","ms":[["candu"]],"src":"enwikt"}
 {"en":"Oporto","pos":"noun","gloss":"port city in northwest Portugal","ms":[["Oporto"]],"src":"wn"}
 {"en":"opponent","pos":"noun","gloss":"a contestant that you are matched against","ms":[["penentang"],["musuh"],["lawan"]],"src":"wn"}
@@ -1011,6 +1021,7 @@
 {"en":"osteoporosis","pos":"noun","gloss":"abnormal loss of bony tissue resulting in fragile porous bones attributable to a lack of calcium","ms":[["osteoporosis"]],"src":"wn"}
 {"en":"ostler","pos":"noun","gloss":"someone employed in a stable to take care of the horses","ms":[["gembala kuda"]],"src":"wn"}
 {"en":"ostracise","pos":"verb","gloss":"expel from a community or group","ms":[["mengucilkan"],["melarang"]],"src":"wn"}
+{"en":"ostracism","pos":"noun","ms":[["pemulauan"]],"src":"manual"}
 {"en":"ostracize","pos":"verb","gloss":"to exclude a person from a community or from society by not communicating with them or by refusing to acknowledge their presence","ms":[["pulau"]],"src":"enwikt"}
 {"en":"Ostrava","pos":"noun","gloss":"an industrial city in northwestern Czech Republic in the Moravian lowlands","ms":[["Ostrava"]],"src":"wn"}
 {"en":"ostrich","pos":"noun","gloss":"large flightless bird","ms":[["burung unta"]],"src":"enwikt"}
@@ -1131,6 +1142,7 @@
 {"en":"outraged","pos":"adj","gloss":"angered at something unjust or wrong","ms":[["marah"]],"src":"wn"}
 {"en":"outrageous","pos":"adj","gloss":"grossly offensive to decency or morality","ms":[["menakutkan"],["dahsyat"]],"src":"wn"}
 {"en":"outrageous","pos":"adj","gloss":"greatly exceeding bounds of reason or moderation","ms":[["melampau"]],"src":"wn"}
+{"en":"outrank","pos":"verb","ms":[["lebih tinggi pangkatnya"]],"src":"manual"}
 {"en":"outre","pos":"adj","gloss":"conspicuously or grossly unconventional or unusual","ms":[["eksentrik"],["ajaib"],["ganjil"],["aneh"]],"src":"wn"}
 {"en":"outride","pos":"verb","gloss":"hang on during a trial of endurance","ms":[["asas"]],"src":"wn"}
 {"en":"outright","pos":"adv","gloss":"without any delay","ms":[["tunai"],["serta-merta"]],"src":"wn"}
@@ -1143,6 +1155,7 @@
 {"en":"outsider","pos":"noun","gloss":"someone who is excluded from or is not a member of a group","ms":[["asing"],["luar biasa"],["orang asing"]],"src":"wn"}
 {"en":"outsize","pos":"adj","gloss":"larger than normal for its kind","ms":[["terbesar"]],"src":"wn"}
 {"en":"outsized","pos":"adj","gloss":"larger than normal for its kind","ms":[["terbesar"]],"src":"wn"}
+{"en":"outskirt","pos":"noun","ms":[["pinggir"]],"src":"manual"}
 {"en":"outskirts","pos":"noun","gloss":"outlying areas (as of a city or town)","ms":[["desa"],["pinggiran"]],"src":"wn"}
 {"en":"outsmart","pos":"verb","gloss":"beat through cleverness and wit","ms":[["mengakali"]],"src":"wn"}
 {"en":"outspoken","pos":"adj","gloss":"given to expressing yourself freely or insistently","ms":[["vokal"],["terus terang"]],"src":"wn"}
@@ -1150,6 +1163,7 @@
 {"en":"outspokenness","pos":"noun","gloss":"the trait of being blunt and outspoken","ms":[["berterus terang"],["keterbukaan"],["kejujuran"]],"src":"wn"}
 {"en":"outstanding","pos":"adj","gloss":"having a quality that thrusts itself into attention","ms":[["ketara"]],"src":"wn"}
 {"en":"outstandingly","pos":"adv","gloss":"to a remarkable degree or extent","ms":[["luar biasa"]],"src":"wn"}
+{"en":"outstretched","pos":"adj","ms":[["terentang"],["terhulur"]],"src":"manual"}
 {"en":"outstrip","pos":"verb","gloss":"be or do something to a greater degree","ms":[["mengungguli"],["melebihi"]],"src":"wn"}
 {"en":"outward","pos":"adj","gloss":"relating to physical reality rather than with thoughts or the mind","ms":[["lahiriah"],["lahir"]],"src":"wn"}
 {"en":"outward","pos":"adj","gloss":"that is going out or leaving","ms":[["keluar"]],"src":"wn"}
@@ -1176,6 +1190,7 @@
 {"en":"over-crowding","pos":"noun","gloss":"excessive crowding","ms":[["kemacetan"],["kesesakan"]],"src":"wn"}
 {"en":"overabundance","pos":"noun","gloss":"the state of being more than full","ms":[["lebihan"]],"src":"wn"}
 {"en":"overactive","pos":"adj","gloss":"more active than normal","ms":[["hiperaktif"]],"src":"wn"}
+{"en":"overawe","pos":"verb","ms":[["menggerunkan"]],"src":"manual"}
 {"en":"overbearing","pos":"adj","gloss":"expecting unquestioning obedience","ms":[["autoritarian"]],"src":"wn"}
 {"en":"overbearing","pos":"adj","gloss":"having or showing arrogant superiority to and disdain of those one views as unworthy","ms":[["bongkak"],["angkuh"]],"src":"wn"}
 {"en":"overblown","pos":"adj","gloss":"puffed up with vanity","ms":[["sombong"]],"src":"wn"}
@@ -1188,6 +1203,8 @@
 {"en":"overcome","pos":"verb","gloss":"overcome, as with emotions or perceptual stimuli","ms":[["melanda"]],"src":"wn"}
 {"en":"overcome","pos":"verb","gloss":"overcome, usually through no fault or weakness of the person that is overcome","ms":[["pecah perut"],["menimpa"]],"src":"wn"}
 {"en":"overcrossing","pos":"noun","gloss":"a bridge designed for pedestrians","ms":[["jejantas"]],"src":"wn"}
+{"en":"overcrowd","pos":"verb","ms":[["menyesakkan"]],"src":"manual"}
+{"en":"overdo","pos":"verb","ms":[["melampaui batas"]],"src":"manual"}
 {"en":"overdraft","pos":"noun","gloss":"act of overdrawing a bank account","ms":[["overdraf"]],"src":"enwikt"}
 {"en":"overdraw","pos":"verb","gloss":"to enlarge beyond bounds or the truth","ms":[["membesar-besarkan"]],"src":"wn"}
 {"en":"overdress","pos":"verb","gloss":"put on special clothes to appear particularly appealing and attractive","ms":[["berdandan"],["berhias"],["berpakaian"]],"src":"wn"}
@@ -1197,6 +1214,7 @@
 {"en":"overflow","pos":"verb","gloss":"(transitive) to fill beyond the limits of","ms":[["limpah atas"]],"src":"enwikt"}
 {"en":"overgenerous","pos":"adj","gloss":"very generous","ms":[["mewah"],["kaya"]],"src":"wn"}
 {"en":"overgorge","pos":"verb","gloss":"overeat or eat immodestly","ms":[["rakus"]],"src":"wn"}
+{"en":"overhang","pos":"verb","ms":[["menganjur"]],"src":"manual"}
 {"en":"overhasty","pos":"adj","gloss":"done with very great haste and without due deliberation","ms":[["terburu-buru"],["segera"]],"src":"wn"}
 {"en":"overhaul","pos":"verb","gloss":"make repairs, renovations, revisions or adjustments to","ms":[["memodenkan"],["membaik pulih"]],"src":"wn"}
 {"en":"overhaul","pos":"noun","gloss":"the act of improving by renewing and restoring","ms":[["pembaikan"],["pengubahsuaian"]],"src":"wn"}
@@ -1212,6 +1230,7 @@
 {"en":"overlapping","pos":"noun","gloss":"the situation in which things overlap","ms":[["pertindihan"],["pertindanan"]],"src":"enwikt"}
 {"en":"overleap","pos":"verb","gloss":"jump across or leap over (an obstacle)","ms":[["melangkahi"]],"src":"wn"}
 {"en":"overleap","pos":"verb","gloss":"leave undone or leave out","ms":[["menyambalewa"],["menyepuk"],["cuai"],["mengalpakan"]],"src":"wn"}
+{"en":"overload","pos":"verb","ms":[["memuat berlebihan"],["membebankan"]],"src":"manual"}
 {"en":"overlook","pos":"verb","gloss":"look past, fail to notice","ms":[["pengabaian"],["mengabaikan"]],"src":"wn"}
 {"en":"overlook","pos":"verb","gloss":"leave undone or leave out","ms":[["menyambalewa"],["menyepuk"],["cuai"],["mengalpakan"]],"src":"wn"}
 {"en":"overlooked","pos":"adj","gloss":"not taken into account","ms":[["terlepas perhatian"]],"src":"wn"}
@@ -1221,6 +1240,7 @@
 {"en":"overnight","pos":"adj","gloss":"lasting, open, or operating through the whole night","ms":[["semalam"],["semalaman"]],"src":"wn"}
 {"en":"overplus","pos":"noun","gloss":"extreme excess","ms":[["kelimpahan"]],"src":"wn"}
 {"en":"overpower","pos":"verb","gloss":"overcome, as with emotions or perceptual stimuli","ms":[["melanda"]],"src":"wn"}
+{"en":"overprotect","pos":"verb","ms":[["terlalu melindungi"]],"src":"manual"}
 {"en":"overreach","pos":"verb","gloss":"beat through cleverness and wit","ms":[["mengakali"]],"src":"wn"}
 {"en":"override","pos":"verb","gloss":"rule against","ms":[["mengetepikan"],["menterbalikkan"],["terbalik"]],"src":"wn"}
 {"en":"overriding","pos":"adj","gloss":"having superior power and influence","ms":[["berpengaruh"]],"src":"wn"}
@@ -1261,12 +1281,14 @@
 {"en":"overturn","pos":"verb","gloss":"rule against","ms":[["mengetepikan"],["menterbalikkan"],["terbalik"]],"src":"wn"}
 {"en":"overturn","pos":"verb","gloss":"cause the downfall of","ms":[["guling"]],"src":"wn"}
 {"en":"overturned","pos":"adj","gloss":"having been turned so that the bottom is no longer the bottom","ms":[["terlangkup"],["terbalik"]],"src":"wn"}
+{"en":"overview","pos":"noun","ms":[["gambaran keseluruhan"]],"src":"manual"}
 {"en":"overweening","pos":"adj","gloss":"unrestrained, especially with regard to feelings","ms":[["keterlaluan"],["melampau"]],"src":"wn"}
 {"en":"overweight","pos":"adj","gloss":"of a person, heavier than is healthy","ms":[["gemuk tambun"]],"src":"enwikt"}
 {"en":"overweight","pos":"noun","gloss":"the property of excessive fatness","ms":[["kegemukan"]],"src":"wn"}
 {"en":"overwhelm","pos":"verb","gloss":"engulf, surge over","ms":[["tenggelam"]],"src":"enwikt"}
 {"en":"overwhelm","pos":"verb","gloss":"to overpower, crush","ms":[["mengalahkan"]],"src":"enwikt"}
 {"en":"overwhelm","pos":"verb","gloss":"overpower emotionally","ms":[["terharu"],["tenggelam"]],"src":"enwikt"}
+{"en":"overwork","pos":"verb","ms":[["bekerja terlalu kuat"]],"src":"manual"}
 {"en":"overwrought","pos":"adj","gloss":"deeply agitated especially from emotion","ms":[["gelisah"]],"src":"wn"}
 {"en":"overzealous","pos":"adj","gloss":"marked by excessive enthusiasm for and intense devotion to a cause or idea","ms":[["fanatik"],["penggemar"],["pelampau"]],"src":"wn"}
 {"en":"oviduct","pos":"noun","gloss":"duct through which an ovum passes","ms":[["oviduktus"],["saluran ovum"]],"src":"enwikt"}

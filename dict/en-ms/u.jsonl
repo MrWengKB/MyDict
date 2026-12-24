@@ -16,6 +16,7 @@
 {"en":"udder","pos":"noun","gloss":"organ formed of the mammary glands of female quadruped mammals","ms":[["ambing"]],"src":"enwikt"}
 {"en":"Ufa","pos":"noun","gloss":"a city in the European part of Russia","ms":[["Ufa"]],"src":"wn"}
 {"en":"UFO","pos":"noun","gloss":"an (apparently) flying object whose nature is unknown","ms":[["piring terbang"]],"src":"wn"}
+{"en":"Ugandan","pos":"adj","ms":[["Uganda"]],"src":"manual"}
 {"en":"ugh","pos":"intj","gloss":"to express disgust","ms":[["ee"],["isy"]],"src":"enwikt"}
 {"en":"ugliness","pos":"noun","gloss":"qualities of appearance that do not give pleasure to the senses","ms":[["kehodohan"],["kejelikan"],["keburukan"],["kekejian"]],"src":"wn"}
 {"en":"ugly","pos":"adj","gloss":"displeasing to the eye; not aesthetically pleasing","ms":[["hodoh"],["buruk"],["odoh"]],"src":"enwikt"}
@@ -66,6 +67,7 @@
 {"en":"umber","pos":"noun","gloss":"a medium brown to dark-brown color","ms":[["coklat"]],"src":"wn"}
 {"en":"umbilical","pos":"noun","gloss":"membranous duct connecting the fetus with the placenta","ms":[["tali pusat"]],"src":"wn"}
 {"en":"umbilical cord","pos":"noun","gloss":"membranous duct connecting the fetus with the placenta","ms":[["tali pusat"]],"src":"wn"}
+{"en":"umbilical hernia","pos":"noun","ms":[["hernia umbilikus"]],"src":"manual"}
 {"en":"umbilicus","pos":"noun","gloss":"a scar where the umbilical cord was attached","ms":[["pusar"]],"src":"wn"}
 {"en":"umbra","pos":"noun","gloss":"a region of complete shadow resulting from total obstruction of light","ms":[["umbra"],["penumbra"]],"src":"wn"}
 {"en":"umbrageous","pos":"adj","gloss":"filled with shade","ms":[["teduh"],["rendang"],["mendung"],["redup"],["kelam"]],"src":"wn"}
@@ -82,6 +84,7 @@
 {"en":"UN","pos":"noun","gloss":"an organization of independent states formed in 1945 to promote international peace and security","ms":[["PBB"],["Pertubuhan Bangsa-Bangsa Bersatu"]],"src":"wn"}
 {"en":"unabridged","pos":"noun","gloss":"a dictionary that has not been shortened by the omitting terms or definitions","ms":[["lengkap"]],"src":"wn"}
 {"en":"unabridged dictionary","pos":"noun","gloss":"a dictionary that has not been shortened by the omitting terms or definitions","ms":[["lengkap"]],"src":"wn"}
+{"en":"unaccompanied","pos":"adj","ms":[["tanpa teman"]],"src":"manual"}
 {"en":"unaffixed","pos":"adj","gloss":"not affixed","ms":[["goyang"],["longgar"]],"src":"wn"}
 {"en":"unafraid","pos":"adj","gloss":"oblivious of dangers or perils or calmly resolute in facing them","ms":[["berani"]],"src":"wn"}
 {"en":"unafraid","pos":"adj","gloss":"free from fear or doubt","ms":[["aman"],["yakin"]],"src":"wn"}
@@ -94,15 +97,19 @@
 {"en":"unappeasable","pos":"adj","gloss":"not to be placated or appeased or moved by entreaty","ms":[["garang"]],"src":"wn"}
 {"en":"unary","pos":"adj","gloss":"consisting of or involving a single element or component","ms":[["sesatu"]],"src":"enwikt"}
 {"en":"unary","pos":"adj","gloss":"mathematics, programming: of a function, to take one argument","ms":[["sesatu"]],"src":"enwikt"}
+{"en":"unassailable","pos":"adj","ms":[["tidak dapat dipertikaikan"]],"src":"manual"}
 {"en":"unassertive","pos":"adj","gloss":"inclined to timidity or lack of self-confidence","ms":[["malu"]],"src":"wn"}
 {"en":"unassuming","pos":"adj","gloss":"not arrogant or presuming","ms":[["pendiam"]],"src":"wn"}
 {"en":"unassumingness","pos":"noun","gloss":"a quality of naturalness and simplicity","ms":[["kejujuran"]],"src":"wn"}
+{"en":"unattached","pos":"adj","ms":[["tidak terikat"],["bujang"]],"src":"manual"}
 {"en":"unavailing","pos":"adj","gloss":"producing no result or effect","ms":[["sia-sia"]],"src":"wn"}
 {"en":"unavowed","pos":"adj","gloss":"not openly made known","ms":[["rahsia"]],"src":"wn"}
 {"en":"unbalance","pos":"noun","gloss":"a lack of balance or state of disequilibrium","ms":[["ketidakseimbangan"],["ketidakstabilan"]],"src":"wn"}
 {"en":"unbalanced","pos":"adj","gloss":"being or thrown out of equilibrium","ms":[["senjang"],["berat sebelah"]],"src":"wn"}
 {"en":"unbalanced","pos":"adj","gloss":"affected with madness or insanity","ms":[["gila"]],"src":"wn"}
 {"en":"unbearable","pos":"adj","gloss":"incapable of being put up with","ms":[["tidak tertanggung"]],"src":"wn"}
+{"en":"unbeatable","pos":"adj","ms":[["tidak dapat dikalahkan"]],"src":"manual"}
+{"en":"unbelief","pos":"noun","ms":[["kekufuran"]],"src":"manual"}
 {"en":"unbelievable","pos":"adj","gloss":"beyond belief or understanding","ms":[["aduhai"],["mustahil"],["menakjubkan"]],"src":"wn"}
 {"en":"unbelievable","pos":"adj","gloss":"having a probability too low to inspire belief","ms":[["mustahil"]],"src":"wn"}
 {"en":"unbelievably","pos":"adv","gloss":"not easy to believe","ms":[["bukan main"]],"src":"wn"}
@@ -120,9 +127,11 @@
 {"en":"unbiunium","pos":"noun","gloss":"chemical element","ms":[["unbiunium"]],"src":"enwikt"}
 {"en":"unbrace","pos":"verb","gloss":"undo the ties of","ms":[["bebas"],["lepas"]],"src":"wn"}
 {"en":"uncalled-for","pos":"adj","gloss":"unnecessary and unwarranted","ms":[["tidak perlu"]],"src":"wn"}
+{"en":"uncanny","pos":"adj","ms":[["aneh"]],"src":"manual"}
 {"en":"uncase","pos":"verb","gloss":"get undressed","ms":[["bertelanjang"]],"src":"wn"}
 {"en":"unceasing","pos":"adj","gloss":"continuing forever or indefinitely","ms":[["lestari"],["selama-lamanya"],["daim"],["baki"]],"src":"wn"}
 {"en":"unceasing","pos":"adj","gloss":"uninterrupted in time and indefinitely long continuing","ms":[["sentiasa"],["malar"]],"src":"wn"}
+{"en":"unceasingly","pos":"adv","ms":[["tidak henti-henti"]],"src":"manual"}
 {"en":"uncertain","pos":"adj","gloss":"lacking or indicating lack of confidence or assurance","ms":[["ragu"]],"src":"wn"}
 {"en":"uncertain","pos":"adj","gloss":"not established beyond doubt","ms":[["belum pasti"]],"src":"wn"}
 {"en":"uncertainness","pos":"noun","gloss":"being unsettled or in doubt or dependent on chance","ms":[["ketidakpastian"]],"src":"wn"}
@@ -152,10 +161,12 @@
 {"en":"unconditional election","pos":"noun","gloss":"Calvinist doctrine","ms":[["pemilihan tanpa syarat"]],"src":"enwikt"}
 {"en":"unconditional surrender","pos":"noun","gloss":"surrender without conditions","ms":[["penyerahan kalah tanpa syarat"]],"src":"enwikt"}
 {"en":"unconditioned","pos":"adj","gloss":"not established by conditioning or learning","ms":[["semula jadi"]],"src":"wn"}
+{"en":"unconnected","pos":"adj","ms":[["tidak berkaitan"]],"src":"manual"}
 {"en":"unconscionable","pos":"adj","gloss":"greatly exceeding bounds of reason or moderation","ms":[["melampau"]],"src":"wn"}
 {"en":"unconscious","pos":"adj","gloss":"not conscious","ms":[["semaput"]],"src":"wn"}
 {"en":"unconsciousness","pos":"noun","gloss":"a state lacking normal awareness of the self or environment","ms":[["ketidaksedaran"],["pengsan"]],"src":"wn"}
 {"en":"unconsecrated","pos":"adj","gloss":"not holy because unconsecrated or impure or defiled","ms":[["duniawi"],["keduniaan"]],"src":"wn"}
+{"en":"uncontrollable","pos":"adj","ms":[["tidak terkawal"]],"src":"manual"}
 {"en":"unconventional","pos":"adj","gloss":"not conforming to legality, moral law, or social convention","ms":[["sumbang"]],"src":"wn"}
 {"en":"unconvincing","pos":"adj","gloss":"having a probability too low to inspire belief","ms":[["mustahil"]],"src":"wn"}
 {"en":"uncooked rice","pos":"noun","gloss":"rice that has not been cooked","ms":[["beras"]],"src":"enwikt"}
@@ -183,6 +194,7 @@
 {"en":"undercover","pos":"adj","gloss":"conducted with or marked by hidden aims or methods","ms":[["pengintipan"],["bawah tanah"],["rahsia"]],"src":"wn"}
 {"en":"undercover agent","pos":"noun","gloss":"(military) a secret agent hired by a state to obtain information about its enemies or by a business to obtain …","ms":[["pengintai"],["perisik"],["pengintip"]],"src":"wn"}
 {"en":"undercover work","pos":"noun","gloss":"the act of keeping a secret watch for intelligence purposes","ms":[["pengintipan"]],"src":"wn"}
+{"en":"undercut","pos":"verb","ms":[["menjual lebih murah"]],"src":"manual"}
 {"en":"underdeveloped","pos":"adj","gloss":"relating to societies in which capital needed to industrialize is in short supply","ms":[["kurang maju"]],"src":"wn"}
 {"en":"underdevelopment","pos":"noun","gloss":"state of inadequate development","ms":[["keterbelakangan"]],"src":"wn"}
 {"en":"underestimate","pos":"verb","gloss":"assign too low a value to","ms":[["meremehkan"]],"src":"wn"}
@@ -212,10 +224,12 @@
 {"en":"underpass","pos":"noun","gloss":"passage","ms":[["jabanah"]],"src":"enwikt"}
 {"en":"underpin","pos":"verb","gloss":"support with evidence or authority or make more certain or confirm","ms":[["tolong"]],"src":"wn"}
 {"en":"underprice","pos":"verb","gloss":"sell at artificially low prices","ms":[["melambakkan"]],"src":"wn"}
+{"en":"underrate","pos":"verb","ms":[["memandang rendah"]],"src":"manual"}
 {"en":"underscore","pos":"noun","gloss":"a line drawn underneath (especially under written matter)","ms":[["garis bawah"]],"src":"wn"}
 {"en":"undershirt","pos":"noun","gloss":"a collarless men's undergarment for the upper part of the body","ms":[["anak baju"],["singlet"]],"src":"wn"}
 {"en":"underside","pos":"noun","gloss":"the lower side of anything","ms":[["dasar"]],"src":"wn"}
 {"en":"understand","pos":"verb","gloss":"to grasp the meaning of","ms":[["memahami"]],"src":"enwikt"}
+{"en":"understandable","pos":"adj","ms":[["dapat difahami"]],"src":"manual"}
 {"en":"understanding","pos":"noun","gloss":"the cognitive condition of someone who understands","ms":[["faham"],["kefahaman"],["fahaman"]],"src":"wn"}
 {"en":"understanding","pos":"noun","gloss":"the statement (oral or written) of an exchange of promises","ms":[["timbang rasa"]],"src":"wn"}
 {"en":"understanding","pos":"noun","gloss":"an inclination to support or be loyal to or to agree with an opinion","ms":[["mengasihani"],["simpati"],["persefahaman"],["pengertian"]],"src":"wn"}
@@ -228,6 +242,7 @@
 {"en":"undertake","pos":"verb","gloss":"promise to do or accomplish","ms":[["jaminan"],["jamin"]],"src":"wn"}
 {"en":"undertake","pos":"verb","gloss":"enter into a contractual arrangement","ms":[["menguncupkan"],["kena"],["mengecutkan"]],"src":"wn"}
 {"en":"undertaking","pos":"noun","gloss":"any piece of work that is undertaken or attempted","ms":[["projek"],["perusahaan"],["rancangan"],["tugas"],["kerja"],["pekerjaan"]],"src":"wn"}
+{"en":"undervalue","pos":"verb","ms":[["menilai terlalu rendah"]],"src":"manual"}
 {"en":"underwater diver","pos":"noun","gloss":"someone who works underwater","ms":[["juruselam"]],"src":"wn"}
 {"en":"underweight","pos":"adj","gloss":"being very thin","ms":[["kurus"]],"src":"wn"}
 {"en":"underwood","pos":"noun","gloss":"the brush (small trees and bushes and ferns etc.) growing beneath taller trees in a wood or forest","ms":[["belukar"]],"src":"wn"}
@@ -236,7 +251,9 @@
 {"en":"underwrite","pos":"verb","gloss":"protect by insurance","ms":[["menginsuranskan"],["menaja jamin"]],"src":"wn"}
 {"en":"underwriting","pos":"noun","gloss":"The act of something being underwritten financially","ms":[["penajaan jamin"]],"src":"enwikt"}
 {"en":"undestroyable","pos":"adj","gloss":"very long lasting","ms":[["tahan"]],"src":"wn"}
+{"en":"undetectable","pos":"adj","ms":[["tidak dapat dikesan"]],"src":"manual"}
 {"en":"undifferentiated","pos":"adj","gloss":"not differentiated","ms":[["pakaian seragam"],["nalar"],["uniform"],["seragam"]],"src":"wn"}
+{"en":"undistinguished","pos":"adj","ms":[["biasa"]],"src":"manual"}
 {"en":"undo","pos":"verb","gloss":"cancel, annul, or reverse an action or its effect","ms":[["mengungkai"],["melepas"],["membatalkan"]],"src":"wn"}
 {"en":"undoer","pos":"noun","gloss":"a person who destroys or ruins or lays waste to","ms":[["penghancur"],["pembinasa"],["perosak"]],"src":"wn"}
 {"en":"undone","pos":"adj","gloss":"doomed to extinction","ms":[["habis"],["musnah"]],"src":"wn"}
@@ -248,6 +265,9 @@
 {"en":"undulate","pos":"verb","gloss":"occur in soft rounded shapes","ms":[["guling"],["berguling-guling"]],"src":"wn"}
 {"en":"undulate","pos":"verb","gloss":"move in a wavy pattern or with a rising and falling motion","ms":[["mengombak"],["berombak"]],"src":"wn"}
 {"en":"undulation","pos":"noun","gloss":"(physics) a movement up and down or back and forth","ms":[["ombak"],["gelombang"]],"src":"wn"}
+{"en":"unduly","pos":"adv","ms":[["terlalu"],["keterlaluan"]],"src":"manual"}
+{"en":"undying","pos":"adj","ms":[["abadi"]],"src":"manual"}
+{"en":"unearth","pos":"verb","ms":[["menggali"],["membongkar"]],"src":"manual"}
 {"en":"unearthly","pos":"adj","gloss":"concerned with or affecting the spirit or soul","ms":[["kejiwaan"],["batiniah"],["rohaniah"]],"src":"wn"}
 {"en":"unease","pos":"noun","gloss":"physical discomfort (as mild sickness or depression)","ms":[["malaise"]],"src":"wn"}
 {"en":"uneasiness","pos":"noun","gloss":"feelings of anxiety that make you tense and irritable","ms":[["keresahan"]],"src":"wn"}
@@ -260,6 +280,7 @@
 {"en":"uneducated person","pos":"noun","gloss":"an ignorant person","ms":[["jahil"]],"src":"wn"}
 {"en":"uneffective","pos":"adj","gloss":"not producing an intended effect","ms":[["terpercik"],["gagal"]],"src":"wn"}
 {"en":"unembellished","pos":"adj","gloss":"lacking embellishment or ornamentation","ms":[["lurus"],["sederhana"]],"src":"wn"}
+{"en":"unemotional","pos":"adj","ms":[["tidak beremosi"]],"src":"manual"}
 {"en":"unemployment","pos":"noun","gloss":"joblessness","ms":[["pengangguran"]],"src":"enwikt"}
 {"en":"unemployment insurance","pos":"noun","gloss":"insurance against loss of earnings","ms":[["insurans pengangguran"]],"src":"enwikt"}
 {"en":"unemployment rate","pos":"noun","ms":[["kadar pengangguran"]],"src":"enwikt"}
@@ -283,11 +304,13 @@
 {"en":"unfaithful","pos":"adj","gloss":"having the character of, or characteristic of, a traitor","ms":[["belot"],["khianat"],["derhaka"]],"src":"wn"}
 {"en":"unfaltering","pos":"adj","gloss":"marked by firm determination or resolution","ms":[["tegas"],["kukuh"],["teguh"],["tetap"]],"src":"wn"}
 {"en":"unfastened","pos":"adj","gloss":"affording unobstructed entrance and exit","ms":[["terbiar"]],"src":"wn"}
+{"en":"unfavorable","pos":"adj","ms":[["tidak menguntungkan"]],"src":"manual"}
 {"en":"unfavorable judgment","pos":"noun","gloss":"disapproval expressed by pointing out faults or shortcomings","ms":[["kritikan"]],"src":"wn"}
 {"en":"unfearing","pos":"adj","gloss":"invulnerable to fear or intimidation","ms":[["berani"],["gagah"]],"src":"wn"}
 {"en":"unfeathered","pos":"adj","gloss":"having no feathers","ms":[["bulus"]],"src":"wn"}
 {"en":"unfeignedly","pos":"adv","gloss":"with sincerity","ms":[["betul-betul"]],"src":"wn"}
 {"en":"unfertile","pos":"adj","gloss":"incapable of reproducing","ms":[["mandul"]],"src":"wn"}
+{"en":"unfilled","pos":"adj","ms":[["kosong"]],"src":"manual"}
 {"en":"unfinished","pos":"adj","gloss":"not brought to the desired final state","ms":[["terbengkalai"],["beku"]],"src":"wn"}
 {"en":"unfinished","pos":"adj","gloss":"not brought to an end or conclusion","ms":[["terbengkalai"]],"src":"wn"}
 {"en":"unfitness","pos":"noun","gloss":"lacking the power to perform","ms":[["ketidakupayaan"]],"src":"wn"}
@@ -307,21 +330,25 @@
 {"en":"unfreeze","pos":"verb","gloss":"become or cause to become soft or liquid","ms":[["larut"],["lebur"],["cair"],["mencair"]],"src":"wn"}
 {"en":"unfrequented","pos":"adj","gloss":"devoid of creatures","ms":[["terpencil"]],"src":"wn"}
 {"en":"unfriendly","pos":"adj","gloss":"not friendly","ms":[["memudaratkan"]],"src":"wn"}
+{"en":"ungainly","pos":"adj","ms":[["kekok"]],"src":"manual"}
 {"en":"ungenerous","pos":"adj","gloss":"unwilling to spend","ms":[["medit"]],"src":"wn"}
 {"en":"unglamorous","pos":"adj","gloss":"not challenging","ms":[["membosankan"]],"src":"wn"}
 {"en":"unglamourous","pos":"adj","gloss":"not challenging","ms":[["membosankan"]],"src":"wn"}
 {"en":"ungodly","pos":"adj","gloss":"characterized by iniquity","ms":[["berdosa"]],"src":"wn"}
 {"en":"unguent","pos":"noun","gloss":"semisolid preparation (usually containing a medicine) applied externally as a remedy or for soothing an …","ms":[["salap"]],"src":"wn"}
 {"en":"ungulate","pos":"adj","gloss":"having hooves","ms":[["bertelapuk"],["ungulat"]],"src":"enwikt"}
+{"en":"unhappily","pos":"adv","ms":[["dengan sedih"],["malangnya"]],"src":"manual"}
 {"en":"unhappiness","pos":"noun","gloss":"emotions experienced when not in a state of well-being","ms":[["kesedihan"]],"src":"wn"}
 {"en":"unhappy","pos":"adj","gloss":"experiencing or marked by or causing sadness or sorrow or discontent","ms":[["sedih"]],"src":"wn"}
 {"en":"unhappy","pos":"adj","gloss":"generalized feeling of distress","ms":[["pedih"],["sedih"]],"src":"wn"}
+{"en":"unharmed","pos":"adj","ms":[["tidak tercedera"]],"src":"manual"}
 {"en":"unhealthy","pos":"adj","gloss":"not in or exhibiting good health in body or mind","ms":[["sakit"]],"src":"wn"}
 {"en":"unhinge","pos":"verb","gloss":"disturb in mind or make uneasy or cause to be worried or alarmed","ms":[["terganggu"],["merunsingkan"],["mengusik"],["risau"]],"src":"wn"}
 {"en":"unhinged","pos":"adj","gloss":"affected with madness or insanity","ms":[["gila"]],"src":"wn"}
 {"en":"unholy","pos":"adj","gloss":"extremely evil or cruel","ms":[["iblis"],["pengacau"],["setan"],["syaitan"],["menyusahkan"],["kejam"]],"src":"wn"}
 {"en":"unhopeful","pos":"adj","gloss":"showing utter resignation or hopelessness","ms":[["reda"],["sabar"]],"src":"wn"}
 {"en":"unhurriedness","pos":"noun","gloss":"a rate demonstrating an absence of haste or hurry","ms":[["perlahan"]],"src":"wn"}
+{"en":"unhurt","pos":"adj","ms":[["tidak tercedera"]],"src":"manual"}
 {"en":"uni-","pos":"prefix","gloss":"one","ms":[["eka-"]],"src":"enwikt"}
 {"en":"unicellular","pos":"adj","gloss":"having a single cell","ms":[["berunisel"]],"src":"enwikt"}
 {"en":"unicellular","pos":"noun","gloss":"single-celled organism","ms":[["unisel"]],"src":"enwikt"}
@@ -341,6 +368,7 @@
 {"en":"unilateral paralysis","pos":"noun","gloss":"paralysis of one side of the body","ms":[["hemiplegia"]],"src":"wn"}
 {"en":"unilateralism","pos":"noun","gloss":"the doctrine that nations should conduct their foreign affairs individualistically without the advice or …","ms":[["unilateralisme"]],"src":"wn"}
 {"en":"unimaginative","pos":"adj","gloss":"deficient in originality or creativity","ms":[["tandus"]],"src":"wn"}
+{"en":"unimportance","pos":"noun","ms":[["ketidakpentingan"]],"src":"manual"}
 {"en":"uninflected","pos":"adj","gloss":"expressing a grammatical category by using two or more words rather than inflection","ms":[["analitis"]],"src":"wn"}
 {"en":"uninformed","pos":"adj","gloss":"not informed","ms":[["jahil"]],"src":"wn"}
 {"en":"uninspired","pos":"adj","gloss":"deficient in originality or creativity","ms":[["tandus"]],"src":"wn"}
@@ -493,6 +521,7 @@
 {"en":"unplayful","pos":"adj","gloss":"completely lacking in playfulness","ms":[["bersungguh-sungguh"],["sungguh-sungguh"],["waras"]],"src":"wn"}
 {"en":"unpleasant","pos":"adj","gloss":"disagreeable to the senses, to the mind, or feelings","ms":[["langu"]],"src":"wn"}
 {"en":"unpolished","pos":"adj","gloss":"lacking social polish","ms":[["canggung"]],"src":"wn"}
+{"en":"unpredictability","pos":"noun","ms":[["ketidaktentuan"]],"src":"manual"}
 {"en":"unprejudiced","pos":"adj","gloss":"free from undue bias or preconceived opinions","ms":[["saksama"],["adil"]],"src":"wn"}
 {"en":"unproblematic","pos":"adj","gloss":"easy and not involved or complicated","ms":[["ringkas"],["jujur"]],"src":"wn"}
 {"en":"Unq","pos":"noun","gloss":"a radioactive transuranic element which has been synthesized","ms":[["ruterfordium"]],"src":"wn"}
@@ -524,9 +553,14 @@
 {"en":"unsatiable","pos":"adj","gloss":"impossible to satisfy","ms":[["tamak"]],"src":"wn"}
 {"en":"unsaturated fat","pos":"noun","gloss":"unsaturated fat","ms":[["lemak tidak tepu"]],"src":"enwikt"}
 {"en":"unsaved","pos":"adj","gloss":"in danger of the eternal punishment of Hell","ms":[["terlaknat"],["terkutuk"]],"src":"wn"}
+{"en":"unsavory","pos":"adj","ms":[["tidak menyenangkan"]],"src":"manual"}
+{"en":"unsavoury","pos":"adj","ms":[["tidak menyenangkan"]],"src":"manual"}
 {"en":"unsay","pos":"verb","gloss":"take back what one has said","ms":[["menarik balik"]],"src":"wn"}
+{"en":"unscathed","pos":"adj","ms":[["tidak tercedera"]],"src":"manual"}
 {"en":"unscramble","pos":"verb","gloss":"become or cause to become undone by separating the fibers or threads of","ms":[["terurai"]],"src":"wn"}
+{"en":"unseat","pos":"verb","ms":[["menjatuhkan"],["menggulingkan"]],"src":"manual"}
 {"en":"unseeable","pos":"adj","gloss":"impossible or nearly impossible to see","ms":[["halimunan"]],"src":"wn"}
+{"en":"unselfishness","pos":"noun","ms":[["sifat tidak mementingkan diri"]],"src":"manual"}
 {"en":"unsettle","pos":"verb","gloss":"disturb the composure of","ms":[["bimbang"],["risau"],["membimbangkan"]],"src":"wn"}
 {"en":"unsettled","pos":"adj","gloss":"subject to change","ms":[["berubah-ubah"]],"src":"wn"}
 {"en":"unsex","pos":"verb","gloss":"make infertile","ms":[["memandulkan"]],"src":"wn"}
@@ -549,6 +583,7 @@
 {"en":"unspoiled","pos":"adj","gloss":"not left to spoil","ms":[["elok"]],"src":"wn"}
 {"en":"unspoilt","pos":"adj","gloss":"not left to spoil","ms":[["elok"]],"src":"wn"}
 {"en":"unspoken","pos":"adj","gloss":"expressed without speech","ms":[["bisu"]],"src":"wn"}
+{"en":"unstableness","pos":"noun","ms":[["ketidakstabilan"]],"src":"manual"}
 {"en":"unsteadiness","pos":"noun","gloss":"the quality of being unsteady--varying and unpredictable","ms":[["kegoyahan"]],"src":"wn"}
 {"en":"unsteady","pos":"adj","gloss":"subject to change or variation","ms":[["goyang"]],"src":"wn"}
 {"en":"unstinted","pos":"adj","gloss":"very generous","ms":[["mewah"],["kaya"]],"src":"wn"}
@@ -570,6 +605,7 @@
 {"en":"untie","pos":"verb","gloss":"undo the ties of","ms":[["bebas"],["mengungkai"],["lepas"]],"src":"wn"}
 {"en":"until","pos":"prep","gloss":"up to the time of","ms":[["sehingga"]],"src":"enwikt"}
 {"en":"until now","pos":"adv","gloss":"used in negative statement to describe a situation that has existed up to this point or up to the present time","ms":[["hingga kini"],["namun"],["masih"]],"src":"wn"}
+{"en":"untimely","pos":"adj","ms":[["tidak kena pada masanya"]],"src":"manual"}
 {"en":"untiring","pos":"adj","gloss":"characterized by hard work and perseverance","ms":[["tekun"],["rajin"]],"src":"wn"}
 {"en":"untouchable","pos":"adj","gloss":"beyond the reach of criticism or attack or impeachment","ms":[["kebal"]],"src":"wn"}
 {"en":"untoward","pos":"adj","gloss":"contrary to your interests or welfare","ms":[["bertentangan"]],"src":"wn"}
@@ -602,6 +638,7 @@
 {"en":"unwell","pos":"adj","gloss":"somewhat ill or prone to illness","ms":[["sakit"],["uzur"]],"src":"wn"}
 {"en":"unwellness","pos":"noun","gloss":"impairment of normal physiological function affecting part or all of an organism","ms":[["penyakit"]],"src":"wn"}
 {"en":"unwholesomeness","pos":"noun","gloss":"the quality of being unhealthful and generally bad for you","ms":[["abnormal"]],"src":"wn"}
+{"en":"unwieldy","pos":"adj","ms":[["sukar dikendalikan"]],"src":"manual"}
 {"en":"unwillingness","pos":"noun","gloss":"the trait of being unwilling","ms":[["keengganan"]],"src":"wn"}
 {"en":"unwind","pos":"verb","gloss":"reverse the winding or twisting of","ms":[["terurai"],["menggelar"]],"src":"wn"}
 {"en":"unwind","pos":"verb","gloss":"become less tense, rest, or take one's ease","ms":[["berenak-enak"],["bersantai"],["berehat"]],"src":"wn"}
@@ -700,6 +737,7 @@
 {"en":"upstage","pos":"adj","gloss":"remote in manner","ms":[["ganggang"],["jauh"]],"src":"wn"}
 {"en":"upstanding","pos":"adj","gloss":"meriting respect or esteem","ms":[["mulia"]],"src":"wn"}
 {"en":"upstream","pos":"adj","gloss":"in a direction opposite to flow","ms":[["hulu"]],"src":"enwikt"}
+{"en":"upsurge","pos":"noun","ms":[["peningkatan mendadak"]],"src":"manual"}
 {"en":"uptake","pos":"noun","gloss":"the process of taking food into the body through the mouth (as by eating)","ms":[["konsumsi"]],"src":"wn"}
 {"en":"uptight","pos":"adj","gloss":"being in a tense state","ms":[["gentar"],["gelisah"],["resah"]],"src":"wn"}
 {"en":"upturned","pos":"adj","gloss":"having been turned so that the bottom is no longer the bottom","ms":[["terlangkup"],["terbalik"]],"src":"wn"}
@@ -736,6 +774,7 @@
 {"en":"urbanism","pos":"noun","gloss":"culture or way of life of people who live in cities; aspect of life in a city","ms":[["urbanisme"]],"src":"enwikt"}
 {"en":"urbanism","pos":"noun","gloss":"study of cities; particular form of this study","ms":[["urbanisme"]],"src":"enwikt"}
 {"en":"urbanite","pos":"noun","gloss":"someone who lives in a city or similar urban area","ms":[["anak kota"],["anak bandar"]],"src":"enwikt"}
+{"en":"urbanity","pos":"noun","ms":[["kesopanan"]],"src":"manual"}
 {"en":"urbanization","pos":"noun","gloss":"process of the formation and growth of cities","ms":[["pembandaran"]],"src":"enwikt"}
 {"en":"urbanize","pos":"verb","gloss":"make more industrial or city-like","ms":[["membandarkan"]],"src":"wn"}
 {"en":"Urdu","pos":"name","gloss":"the Indo-Iranian language","ms":[["bahasa Urdu"],["Urdu"]],"src":"enwikt"}

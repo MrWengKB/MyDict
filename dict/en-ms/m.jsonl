@@ -51,6 +51,7 @@
 {"en":"macro","pos":"adj","gloss":"very large in scale or scope or capability","ms":[["makro"]],"src":"wn"}
 {"en":"macrobiotic","pos":"adj","gloss":"of or relating to the theory or practice of macrobiotics","ms":[["makrobiotik"]],"src":"wn"}
 {"en":"macrocosm","pos":"noun","gloss":"everything that exists anywhere","ms":[["kosmos"],["buana"],["langit"],["alam semesta"],["alam"],["dunia"]],"src":"wn"}
+{"en":"macroeconomic","pos":"adj","ms":[["makroekonomi"]],"src":"manual"}
 {"en":"macroeconomics","pos":"noun","gloss":"the branch of economics that studies the overall working of a national economy","ms":[["makroekonomi"],["ekonomi makro"]],"src":"wn"}
 {"en":"maculate","pos":"verb","gloss":"make dirty or spotty, as by exposure to air","ms":[["menodai"]],"src":"wn"}
 {"en":"maculation","pos":"noun","gloss":"a small contrasting part of something","ms":[["tompok"],["bintik"]],"src":"wn"}
@@ -63,7 +64,9 @@
 {"en":"Madagascar pepper","pos":"noun","gloss":"climber having dark red berries (peppercorns) when fully ripe","ms":[["merica"],["lada hitam"],["cabai"]],"src":"wn"}
 {"en":"madam","pos":"noun","gloss":"polite term of address to a woman","ms":[["puan"]],"src":"enwikt"}
 {"en":"madcap","pos":"noun","gloss":"a reckless impetuous irresponsible person","ms":[["asyik"],["bersemangat"],["gila"]],"src":"wn"}
+{"en":"madden","pos":"verb","ms":[["menaikkan darah"]],"src":"manual"}
 {"en":"maddened","pos":"adj","gloss":"marked by extreme anger","ms":[["mengamuk"],["geram"]],"src":"wn"}
+{"en":"maddening","pos":"adj","ms":[["menyakitkan hati"]],"src":"manual"}
 {"en":"madder family","pos":"noun","gloss":"widely distributed family of mostly tropical trees and shrubs and herbs","ms":[["Rubiaceae"]],"src":"wn"}
 {"en":"madhhab","pos":"noun","gloss":"a school of thought in Islamic jurisprudence","ms":[["mazhab"]],"src":"enwikt"}
 {"en":"madhouse","pos":"noun","gloss":"insane asylum","ms":[["suaka gila"]],"src":"enwikt"}
@@ -229,6 +232,7 @@
 {"en":"make","pos":"verb","gloss":"cause to do","ms":[["mencambuk"],["menyebabkan"]],"src":"wn"}
 {"en":"make a face","pos":"verb","gloss":"contort the face to indicate a certain mental or emotional state","ms":[["meringis"],["menyeringai"]],"src":"wn"}
 {"en":"make bold","pos":"verb","gloss":"take upon oneself","ms":[["berani"]],"src":"wn"}
+{"en":"make clean","pos":"verb","ms":[["membersihkan"]],"src":"manual"}
 {"en":"make do","pos":"verb","gloss":"come to terms with","ms":[["sanggup"]],"src":"wn"}
 {"en":"make full","pos":"verb","gloss":"make full, also in a metaphorical sense","ms":[["isi"]],"src":"wn"}
 {"en":"make fun","pos":"verb","gloss":"subject to laughter or ridicule","ms":[["mentertawakan"]],"src":"wn"}
@@ -462,6 +466,7 @@
 {"en":"manic disorder","pos":"noun","gloss":"a mood disorder","ms":[["mania"]],"src":"wn"}
 {"en":"Manichaeanism","pos":"noun","gloss":"a religion founded by Manes in the third century","ms":[["Manichaeisme"]],"src":"wn"}
 {"en":"Manichaeism","pos":"noun","gloss":"a religion founded by Manes in the third century","ms":[["Manichaeisme"]],"src":"wn"}
+{"en":"manicure","pos":"noun","ms":[["rawatan tangan dan kuku"]],"src":"manual"}
 {"en":"manifest","pos":"adj","gloss":"clearly revealed to the mind or the senses or judgment","ms":[["jelas"],["nyata"],["ketara"]],"src":"wn"}
 {"en":"manifest","pos":"verb","gloss":"provide evidence for","ms":[["memanifestasikan"]],"src":"wn"}
 {"en":"manifest","pos":"verb","gloss":"reveal its presence or make an appearance","ms":[["memanifestasikan"]],"src":"wn"}
@@ -498,6 +503,7 @@
 {"en":"manner","pos":"noun","gloss":"how something is done or how it happens","ms":[["mod"],["fesyen"],["ragam"],["stail"],["gaya"],["jalan"]],"src":"wn"}
 {"en":"manner","pos":"noun","gloss":"a way of acting or behaving","ms":[["laku"],["telatah"],["adat istiadat"],["ragam"]],"src":"wn"}
 {"en":"manner of speaking","pos":"noun","gloss":"your characteristic style or manner of expressing yourself orally","ms":[["percakapan"]],"src":"wn"}
+{"en":"mannerism","pos":"noun","ms":[["gaya"],["kebiasaan"]],"src":"manual"}
 {"en":"Mannheim","pos":"noun","gloss":"a city in southwestern Germany at the confluence of the Rhine and Neckar rivers","ms":[["Mannheim"]],"src":"wn"}
 {"en":"mannikin","pos":"noun","gloss":"a woman who wears clothes to display fashions","ms":[["peragawati"],["model"],["peragawan"]],"src":"wn"}
 {"en":"mannikin","pos":"noun","gloss":"a life-size dummy used to display clothes","ms":[["peragawati"],["patung"],["model"]],"src":"wn"}
@@ -532,6 +538,7 @@
 {"en":"manual","pos":"adj","gloss":"doing or requiring physical work","ms":[["buku panduan"]],"src":"wn"}
 {"en":"manual","pos":"noun","gloss":"a small handbook","ms":[["buku panduan"]],"src":"wn"}
 {"en":"manual dexterity","pos":"noun","gloss":"adroitness in using the hands","ms":[["kecekatan"],["ketangkasan"]],"src":"wn"}
+{"en":"manual laborer","pos":"noun","ms":[["buruh kasar"]],"src":"manual"}
 {"en":"manufactory","pos":"noun","gloss":"a plant consisting of one or more buildings with facilities for manufacturing","ms":[["pabrik"],["loji"],["kilang"]],"src":"wn"}
 {"en":"manufacture","pos":"verb","gloss":"put together out of artificial or natural components or parts","ms":[["bina"],["membikin"],["mencipta"]],"src":"wn"}
 {"en":"manufacture","pos":"verb","gloss":"make up something artificial or untrue","ms":[["mengada-adakan"]],"src":"wn"}
@@ -611,6 +618,7 @@
 {"en":"marionette","pos":"noun","gloss":"a small figure of a person operated from above with strings by a puppeteer","ms":[["boneka"],["anak patung"]],"src":"wn"}
 {"en":"Mariotte's law","pos":"noun","gloss":"the pressure of an ideal gas at constant temperature varies inversely with the volume","ms":[["Hukum Boyle"]],"src":"wn"}
 {"en":"marital","pos":"adj","gloss":"of or relating to the state of marriage","ms":[["perkahwinan"]],"src":"wn"}
+{"en":"marital status","pos":"noun","ms":[["taraf perkahwinan"]],"src":"manual"}
 {"en":"maritime","pos":"adj","gloss":"relating to or involving ships or shipping or navigation or seamen","ms":[["maritim"],["nautika"],["bahari"],["marin"],["laut"]],"src":"wn"}
 {"en":"maritime","pos":"adj","gloss":"bordering on or living or characteristic of those near the sea","ms":[["samudera"],["laut"]],"src":"wn"}
 {"en":"Maritime Provinces","pos":"noun","gloss":"the collective name for the Canadian provinces of New Brunswick and Nova Scotia and Prince Edward Island","ms":[["Canadian Maritime Provinces"],["Maritime Provinces"],["Maritimes"]],"src":"wn"}
@@ -740,6 +748,7 @@
 {"en":"Mason City","pos":"noun","gloss":"a town in north central Iowa","ms":[["Mason City"]],"src":"wn"}
 {"en":"Masonry","pos":"noun","gloss":"Freemasons collectively","ms":[["Freemason"]],"src":"wn"}
 {"en":"Masqat","pos":"noun","gloss":"a port on the Gulf of Oman and capital of the sultanate of Oman","ms":[["Masqat"],["Muscat"]],"src":"wn"}
+{"en":"masquerade","pos":"verb","ms":[["menyamar"]],"src":"manual"}
 {"en":"Mass","pos":"noun","gloss":"Roman Catholic Church: the principal liturgical service","ms":[["misa"]],"src":"enwikt"}
 {"en":"mass","pos":"noun","gloss":"physics: quantity of matter which a body contains","ms":[["jisim"],["massa"],["berat"]],"src":"enwikt"}
 {"en":"mass","pos":"adj","gloss":"formed of separate units gathered into a mass or whole","ms":[["massa"],["agregat"],["jumlah"]],"src":"wn"}
@@ -782,6 +791,7 @@
 {"en":"masterpiece","pos":"noun","gloss":"the most outstanding work of a creative artist or craftsman","ms":[["mahakarya"]],"src":"wn"}
 {"en":"mastery","pos":"noun","gloss":"great skillfulness and knowledge of some subject or activity","ms":[["penguasaan"],["keahlian"]],"src":"wn"}
 {"en":"mastery","pos":"noun","gloss":"power to dominate or defeat","ms":[["supremasi"],["pemerintahan"],["kekuasaan"],["penguasaan"]],"src":"wn"}
+{"en":"mastication","pos":"noun","ms":[["pengunyahan"]],"src":"manual"}
 {"en":"mastiff","pos":"noun","gloss":"powerful, deep-chested, and smooth-coated dog","ms":[["anjing mastif"]],"src":"enwikt"}
 {"en":"masturbate","pos":"verb","gloss":"to masturbate","ms":[["lancap"],["rancap"]],"src":"enwikt"}
 {"en":"masturbation","pos":"noun","gloss":"manual erotic stimulation of the genitals","ms":[["pelancapan"],["masturbasi"]],"src":"enwikt"}
@@ -838,6 +848,7 @@
 {"en":"matrimony","pos":"noun","gloss":"the state of being a married couple voluntarily joined for life (or until divorce)","ms":[["berkahwin"],["kesatuan"],["nikah"],["pernikahan"],["perkahwinan"]],"src":"wn"}
 {"en":"matrix","pos":"noun","gloss":"9. math: rectangular arrangement of numbers or terms","ms":[["matriks"]],"src":"enwikt"}
 {"en":"matron","pos":"noun","gloss":"a woman in charge of nursing in a medical institution","ms":[["matron"]],"src":"wn"}
+{"en":"matted","pos":"adj","ms":[["kusut"]],"src":"manual"}
 {"en":"matter","pos":"noun","gloss":"basic structural component of the universe","ms":[["jirim"]],"src":"enwikt"}
 {"en":"matter","pos":"verb","gloss":"have weight","ms":[["penting"],["berat"]],"src":"wn"}
 {"en":"matter to","pos":"verb","gloss":"be of importance or consequence","ms":[["menarik perhatian"],["menarik hati"]],"src":"wn"}
@@ -912,6 +923,7 @@
 {"en":"Mazatlan","pos":"noun","gloss":"a port city in western Mexico on the Pacific Ocean","ms":[["Mazatlan"]],"src":"wn"}
 {"en":"maze","pos":"noun","gloss":"puzzle to get through","ms":[["labirin"],["pagar sesat"]],"src":"enwikt"}
 {"en":"mazed","pos":"adj","gloss":"perplexed by many conflicting situations or statements","ms":[["tercengang-cengang"],["keliru"],["bingung"],["kebingungan"]],"src":"wn"}
+{"en":"mazy","pos":"adj","ms":[["berliku-liku"]],"src":"manual"}
 {"en":"MB","pos":"noun","gloss":"a unit of information equal to 1024 kibibytes or 2^20 (1,048,576) bytes","ms":[["megabait"]],"src":"wn"}
 {"en":"Mbabane","pos":"noun","gloss":"capital of Swaziland","ms":[["Mbabane"]],"src":"wn"}
 {"en":"Mbeya","pos":"noun","gloss":"a city in southwestern Tanzania","ms":[["Mbeya"]],"src":"wn"}
@@ -1036,7 +1048,9 @@
 {"en":"medical intern","pos":"noun","gloss":"an advanced student or graduate in medicine gaining supervised practical experience (`houseman' is a British …","ms":[["doktor pelatih"],["pelatih"]],"src":"wn"}
 {"en":"medical practitioner","pos":"noun","gloss":"one who practices medicine","ms":[["pengamal perubatan"]],"src":"enwikt"}
 {"en":"medical prognosis","pos":"noun","gloss":"a prediction of the course of a disease","ms":[["prognosis"]],"src":"wn"}
+{"en":"medical specialist","pos":"noun","ms":[["doktor pakar"]],"src":"manual"}
 {"en":"medicament","pos":"noun","gloss":"(medicine) something that treats or prevents or alleviates the symptoms of disease","ms":[["ubat"]],"src":"wn"}
+{"en":"medicate","pos":"verb","ms":[["mengubati"]],"src":"manual"}
 {"en":"medication","pos":"noun","gloss":"one or all the medicines regularly taken by a patient","ms":[["ubat"]],"src":"enwikt"}
 {"en":"medicinal drug","pos":"noun","gloss":"(medicine) something that treats or prevents or alleviates the symptoms of disease","ms":[["ubat"]],"src":"wn"}
 {"en":"medicine","pos":"noun","gloss":"substance which promotes healing","ms":[["ubat"]],"src":"enwikt"}
@@ -1061,6 +1075,7 @@
 {"en":"medium","pos":"noun","gloss":"the surrounding environment","ms":[["bahantara"],["medium"]],"src":"wn"}
 {"en":"medium","pos":"noun","gloss":"an intervening substance through which signals can travel as a means for communication","ms":[["bahantara"],["sederhana"],["medium"]],"src":"wn"}
 {"en":"medium wave","pos":"noun","gloss":"a radio wave with a wavelength between 100 and 1000 meters (a frequency between 300 kilohertz and 3000 …","ms":[["gelombang radio"]],"src":"wn"}
+{"en":"medley","pos":"noun","ms":[["campuran"]],"src":"manual"}
 {"en":"medulla spinalis","pos":"noun","gloss":"a major part of the central nervous system which conducts sensory and motor nerve impulses to and from the …","ms":[["saraf tunjang"]],"src":"wn"}
 {"en":"meek","pos":"adj","gloss":"very docile","ms":[["mendengar"],["penurut"],["sabar"]],"src":"wn"}
 {"en":"meet","pos":"verb","gloss":"to come face to face with by accident; to encounter","ms":[["bertemu"],["terjumpa"]],"src":"enwikt"}
@@ -1153,6 +1168,7 @@
 {"en":"memo","pos":"noun","gloss":"a written proposal or reminder","ms":[["memo"],["memorandum"]],"src":"wn"}
 {"en":"memoir","pos":"noun","gloss":"book describing the personal experiences of an author","ms":[["memoir"]],"src":"enwikt"}
 {"en":"memorabilia","pos":"noun","gloss":"a record of things worth remembering","ms":[["memorabilia"]],"src":"wn"}
+{"en":"memorable","pos":"adj","ms":[["tidak dapat dilupakan"]],"src":"manual"}
 {"en":"memoranda","pos":"noun","gloss":"a written proposal or reminder","ms":[["memo"],["memorandum"]],"src":"wn"}
 {"en":"memorandum","pos":"noun","gloss":"a written proposal or reminder","ms":[["memo"],["memorandum"]],"src":"wn"}
 {"en":"memorial","pos":"noun","gloss":"a recognition of meritorious service","ms":[["peringatan"]],"src":"wn"}
@@ -1269,6 +1285,7 @@
 {"en":"mercifulness","pos":"noun","gloss":"a disposition to be kind and forgiving","ms":[["belas kasihan"]],"src":"wn"}
 {"en":"mercifulness","pos":"noun","gloss":"leniency and compassion shown toward offenders by a person or agency charged with administering justice","ms":[["belas kasihan"],["pengampunan"]],"src":"wn"}
 {"en":"merciless","pos":"adj","gloss":"having or showing no mercy","ms":[["ganas"],["zalim"]],"src":"wn"}
+{"en":"mercilessness","pos":"noun","ms":[["kekejaman"]],"src":"manual"}
 {"en":"mercurial","pos":"adj","gloss":"relating to or containing or caused by mercury","ms":[["merkuri"]],"src":"wn"}
 {"en":"Mercury","pos":"name","gloss":"planet","ms":[["Utarid"]],"src":"enwikt"}
 {"en":"Mercury","pos":"name","gloss":"Roman god","ms":[["Mercurius"]],"src":"enwikt"}
@@ -1349,6 +1366,7 @@
 {"en":"metal","pos":"adj","gloss":"containing or made of or resembling or characteristic of a metal","ms":[["logam"],["metalik"]],"src":"wn"}
 {"en":"metal bar","pos":"noun","gloss":"metal that is cast in the shape of a block for convenient handling","ms":[["jongkong"]],"src":"wn"}
 {"en":"metal money","pos":"noun","gloss":"coins collectively","ms":[["duit syiling"],["mata wang"],["syiling"]],"src":"wn"}
+{"en":"metal plating","pos":"noun","ms":[["penyaduran logam"]],"src":"manual"}
 {"en":"metalanguage","pos":"noun","gloss":"a language that can be used to describe languages","ms":[["metabahasa"]],"src":"wn"}
 {"en":"metallic","pos":"adj","gloss":"related to metal","ms":[["logam"]],"src":"enwikt"}
 {"en":"metallic","pos":"adj","gloss":"made of metal","ms":[["logam"]],"src":"enwikt"}
@@ -1366,7 +1384,10 @@
 {"en":"metamorphosis","pos":"noun","gloss":"in biology","ms":[["metamorfosis"]],"src":"enwikt"}
 {"en":"metamorphosis","pos":"noun","gloss":"in pathology","ms":[["metamorfosis"]],"src":"enwikt"}
 {"en":"metaphor","pos":"noun","gloss":"uncountable: figure of speech","ms":[["metafora"]],"src":"enwikt"}
+{"en":"metaphoric","pos":"adj","ms":[["kiasan"]],"src":"manual"}
+{"en":"metaphorical","pos":"adj","ms":[["kiasan"]],"src":"manual"}
 {"en":"metaphorically","pos":"adv","gloss":"in a metaphorical manner","ms":[["metafora"]],"src":"wn"}
+{"en":"metaphysical","pos":"adj","ms":[["metafizik"]],"src":"manual"}
 {"en":"metaphysics","pos":"noun","gloss":"the philosophical study of being and knowing","ms":[["metafizik"]],"src":"wn"}
 {"en":"metathesis","pos":"noun","gloss":"the transposition of letters, syllables or sounds within a word","ms":[["metatesis"]],"src":"enwikt"}
 {"en":"metathesis","pos":"noun","gloss":"the breaking and reforming of double bonds in olefins in which substituent groups are swapped","ms":[["metatesis"]],"src":"enwikt"}
@@ -1412,6 +1433,7 @@
 {"en":"metric","pos":"noun","gloss":"a decimal unit of measurement of the metric system (based on meters and kilograms and seconds)","ms":[["metrik"]],"src":"wn"}
 {"en":"metric","pos":"noun","gloss":"a system of related measures that facilitates the quantification of some particular characteristic","ms":[["metrik"]],"src":"wn"}
 {"en":"metric ton","pos":"noun","gloss":"unit of mass equal to 1000 kilograms","ms":[["tan metrik"],["tan"]],"src":"enwikt"}
+{"en":"metric unit","pos":"noun","ms":[["unit metrik"]],"src":"manual"}
 {"en":"metrical","pos":"adj","gloss":"based on the meter as a standard of measurement","ms":[["metrik"]],"src":"wn"}
 {"en":"metrical foot","pos":"noun","gloss":"(prosody) a group of 2 or 3 syllables forming the basic unit of poetic rhythm","ms":[["pada"]],"src":"wn"}
 {"en":"metrical unit","pos":"noun","gloss":"(prosody) a group of 2 or 3 syllables forming the basic unit of poetic rhythm","ms":[["pada"]],"src":"wn"}
@@ -1513,6 +1535,7 @@
 {"en":"Middle Ages","pos":"name","gloss":"historical period","ms":[["Zaman Pertengahan"]],"src":"enwikt"}
 {"en":"Middle Ages","pos":"noun","gloss":"the period of history between classical antiquity and the Italian Renaissance","ms":[["Zaman Gelap"],["Zaman Kelam"],["Zaman Pertengahan"]],"src":"wn"}
 {"en":"middle class","pos":"noun","gloss":"the social class between the lower and upper classes","ms":[["borjuis"]],"src":"wn"}
+{"en":"middle ear","pos":"noun","ms":[["telinga tengah"]],"src":"manual"}
 {"en":"Middle East","pos":"name","gloss":"region comprising Western Asia without the South Caucasus and additionally including all of Egypt and all of Turkey","ms":[["Timur Tengah"]],"src":"enwikt"}
 {"en":"Middle East","pos":"noun","gloss":"the area around the eastern Mediterranean","ms":[["Middle East"],["Mideast"],["Near East"],["Timur Dekat"],["Timur Tengah"]],"src":"wn"}
 {"en":"Middle English","pos":"noun","gloss":"English from about 1100 to 1450","ms":[["Bahasa Inggeris Pertengahan"]],"src":"wn"}
@@ -1537,6 +1560,7 @@
 {"en":"Midway","pos":"noun","gloss":"naval battle of World War II (June 1942)","ms":[["Pertempuran Midway"]],"src":"wn"}
 {"en":"midway","pos":"adj","gloss":"equally distant from the extremes","ms":[["tengah"]],"src":"wn"}
 {"en":"midway","pos":"adv","gloss":"at half the distance","ms":[["separuh jalan"]],"src":"wn"}
+{"en":"midweek","pos":"noun","ms":[["tengah minggu"]],"src":"manual"}
 {"en":"Midwest","pos":"noun","gloss":"the north central region of the United States (sometimes called the heartland or the breadbasket of America)","ms":[["Midwest"],["Barat Tengah Amerika Syarikat"]],"src":"wn"}
 {"en":"midwestern United States","pos":"noun","gloss":"the north central region of the United States (sometimes called the heartland or the breadbasket of America)","ms":[["Midwest"],["Barat Tengah Amerika Syarikat"]],"src":"wn"}
 {"en":"midwife","pos":"noun","gloss":"person who assists women in childbirth","ms":[["bidan"],["pengulin"],["dukun beranak"]],"src":"enwikt"}
@@ -1830,6 +1854,7 @@
 {"en":"mismanagement","pos":"noun","gloss":"management that is careless or inefficient","ms":[["salah urus"]],"src":"wn"}
 {"en":"misogynist","pos":"noun","gloss":"hater of women","ms":[["misoginis"]],"src":"enwikt"}
 {"en":"misogyny","pos":"noun","gloss":"hatred or contempt for women","ms":[["misogini"]],"src":"enwikt"}
+{"en":"misread","pos":"verb","ms":[["salah baca"],["salah tafsir"]],"src":"manual"}
 {"en":"misreckoning","pos":"noun","gloss":"a mistake in calculating","ms":[["salah"]],"src":"wn"}
 {"en":"misrepresent","pos":"verb","gloss":"tamper, with the purpose of deception","ms":[["pemalsuan"],["tiruan"],["pura-pura"]],"src":"wn"}
 {"en":"misrepresentation","pos":"noun","gloss":"a misleading falsehood","ms":[["penipuan"]],"src":"wn"}
@@ -1857,6 +1882,7 @@
 {"en":"mistake","pos":"verb","gloss":"to take one thing for another","ms":[["salah faham"]],"src":"enwikt"}
 {"en":"mistake","pos":"noun","gloss":"error","ms":[["kesilapan"]],"src":"enwikt"}
 {"en":"mistaken","pos":"adj","gloss":"arising from error","ms":[["silap"]],"src":"wn"}
+{"en":"mistakenly","pos":"adv","ms":[["secara silap"],["dengan tidak sengaja"]],"src":"manual"}
 {"en":"mistaking","pos":"noun","gloss":"putting the wrong interpretation on","ms":[["salah faham"]],"src":"wn"}
 {"en":"mister","pos":"noun","gloss":"title of adult male","ms":[["encik"],["tuan"]],"src":"enwikt"}
 {"en":"mistily","pos":"adv","gloss":"in a vague way","ms":[["kabur"]],"src":"wn"}
@@ -1882,6 +1908,7 @@
 {"en":"MIT License","pos":"name","gloss":"free-software license originating at the Massachusetts Institute of Technology","ms":[["lesen MIT"]],"src":"enwikt"}
 {"en":"mite","pos":"noun","gloss":"a slight but appreciable amount","ms":[["secubit"],["sejemput"],["cubit"]],"src":"wn"}
 {"en":"mite","pos":"noun","gloss":"any of numerous very small to minute arachnids often infesting animals or plants or stored foods","ms":[["tungau"],["hama"]],"src":"wn"}
+{"en":"mitigate","pos":"verb","ms":[["mengurangkan"],["meringankan"]],"src":"manual"}
 {"en":"mitochondrion","pos":"noun","gloss":"respiratory organelle","ms":[["mitokondrion"]],"src":"enwikt"}
 {"en":"mitt","pos":"noun","gloss":"the (prehensile) extremity of the superior limb","ms":[["tangan"]],"src":"wn"}
 {"en":"mitt","pos":"noun","gloss":"the handwear used by fielders in playing baseball","ms":[["sarung tangan"]],"src":"wn"}
@@ -1943,6 +1970,7 @@
 {"en":"mocking","pos":"adj","gloss":"playfully vexing (especially by ridicule)","ms":[["mengusik"],["mengejek"]],"src":"wn"}
 {"en":"mockingbird","pos":"noun","gloss":"songbird of the genera Mimus and Melanotis","ms":[["burung ajuk-ajuk"]],"src":"enwikt"}
 {"en":"mod","pos":"adj","gloss":"relating to a recently developed fashion or style","ms":[["moden"]],"src":"wn"}
+{"en":"modality","pos":"noun","ms":[["modaliti"]],"src":"manual"}
 {"en":"mode","pos":"noun","gloss":"statistics: the most frequently occurring value in a distribution","ms":[["angkerap"],["mode"]],"src":"enwikt"}
 {"en":"mode","pos":"noun","gloss":"computing: one of various related sets of rules for processing data; more generally, any state of the system associated with certain behaviours","ms":[["mod"]],"src":"enwikt"}
 {"en":"mode of transport","pos":"noun","gloss":"vehicle or system used to transport people or goods","ms":[["mod"]],"src":"enwikt"}
@@ -1964,6 +1992,7 @@
 {"en":"modern","pos":"adj","gloss":"belonging to the modern era","ms":[["moden"]],"src":"wn"}
 {"en":"modern","pos":"adj","gloss":"relating to a recently developed fashion or style","ms":[["moden"]],"src":"wn"}
 {"en":"modern physics","pos":"noun","gloss":"study","ms":[["fizik moden"]],"src":"enwikt"}
+{"en":"modern world","pos":"noun","ms":[["dunia moden"]],"src":"manual"}
 {"en":"modernisation","pos":"noun","gloss":"making modern in appearance or behavior","ms":[["pemodenan"],["modenisasi"]],"src":"wn"}
 {"en":"modernise","pos":"verb","gloss":"make repairs, renovations, revisions or adjustments to","ms":[["memodenkan"]],"src":"wn"}
 {"en":"modernism","pos":"noun","gloss":"practices typical of contemporary life or thought","ms":[["modenisme"]],"src":"wn"}
@@ -2035,6 +2064,7 @@
 {"en":"molestation","pos":"noun","gloss":"the act of tormenting by continued persistent attacks and criticism","ms":[["perkosaan"]],"src":"wn"}
 {"en":"Moline","pos":"noun","gloss":"a town in northwest Illinois on the Mississippi River","ms":[["Moline"]],"src":"wn"}
 {"en":"Molise","pos":"noun","gloss":"a region of south central Italy","ms":[["Molise"]],"src":"wn"}
+{"en":"mollify","pos":"verb","ms":[["meredakan"],["menenangkan"]],"src":"manual"}
 {"en":"mollusc","pos":"noun","gloss":"soft-bodied invertebrate of phylum Mollusca","ms":[["moluska"]],"src":"enwikt"}
 {"en":"Mollusca","pos":"noun","gloss":"gastropods","ms":[["Mollusca"]],"src":"wn"}
 {"en":"mollusk","pos":"noun","gloss":"invertebrate having a soft unsegmented body usually enclosed in a shell","ms":[["moluska"],["kerang-kerangan"],["siput"],["kerang"]],"src":"wn"}
@@ -2077,6 +2107,7 @@
 {"en":"monetary","pos":"adj","gloss":"relating to or involving money","ms":[["kewangan"]],"src":"wn"}
 {"en":"monetary fund","pos":"noun","gloss":"a reserve of money set aside for some purpose","ms":[["dana"],["tabung"]],"src":"wn"}
 {"en":"monetary resource","pos":"noun","gloss":"assets in the form of money","ms":[["dana"],["modal"]],"src":"wn"}
+{"en":"monetary system","pos":"noun","ms":[["sistem kewangan"]],"src":"manual"}
 {"en":"monetary value","pos":"noun","gloss":"the property of having material worth (often indicated by the amount of money something would bring if sold)","ms":[["berharga"],["harga"],["bayaran"],["biaya"]],"src":"wn"}
 {"en":"monetization","pos":"noun","gloss":"the conversion of something into money","ms":[["pengewangan"]],"src":"enwikt"}
 {"en":"money","pos":"noun","gloss":"means of exchange and measure of value","ms":[["wang"],["duit"]],"src":"enwikt"}
@@ -2245,6 +2276,7 @@
 {"en":"moralise","pos":"verb","gloss":"speak as if delivering a sermon","ms":[["mengajarkan"]],"src":"wn"}
 {"en":"morality","pos":"noun","gloss":"recognition of or obedience to the rules of right conduct","ms":[["akhlak"],["moral"]],"src":"enwikt"}
 {"en":"moralize","pos":"verb","gloss":"speak as if delivering a sermon","ms":[["mengajarkan"]],"src":"wn"}
+{"en":"morally","pos":"adv","ms":[["dari segi moral"]],"src":"manual"}
 {"en":"morals","pos":"noun","gloss":"motivation based on ideas of right and wrong","ms":[["akhlak"],["moral"]],"src":"wn"}
 {"en":"morass","pos":"noun","gloss":"a soft wet area of low-lying land that sinks underfoot","ms":[["rawang"],["selut"],["lumpur"],["paya"]],"src":"wn"}
 {"en":"moratorium","pos":"noun","gloss":"a legally authorized postponement before some obligation must be discharged","ms":[["moratorium"],["penundaan"],["penangguhan"]],"src":"wn"}
@@ -2456,6 +2488,7 @@
 {"en":"mountainous","pos":"adj","gloss":"having hills and crags","ms":[["berbukit-bukit"]],"src":"wn"}
 {"en":"mountainous","pos":"adj","gloss":"like a mountain in size and impressiveness","ms":[["menggunung"]],"src":"wn"}
 {"en":"mountainous","pos":"adj","gloss":"containing many mountains","ms":[["bergunung-gunung"],["bergunung-ganang"]],"src":"wn"}
+{"en":"mountainside","pos":"noun","ms":[["lereng gunung"]],"src":"manual"}
 {"en":"mounting","pos":"noun","gloss":"an event that involves rising to a higher point (as in altitude or temperature or intensity etc.)","ms":[["pendakian"]],"src":"wn"}
 {"en":"mourn","pos":"verb","gloss":"express sadness for, grieve over","ms":[["berkabung"]],"src":"enwikt"}
 {"en":"mournful","pos":"adj","gloss":"expressing sorrow","ms":[["menyayukan"]],"src":"wn"}
@@ -2504,6 +2537,7 @@
 {"en":"mow","pos":"verb","gloss":"cut with a blade or mower","ms":[["menyabit"],["mengetam"],["menumbangkan"]],"src":"wn"}
 {"en":"mow down","pos":"verb","gloss":"kill a large number of people indiscriminately","ms":[["membantai"]],"src":"wn"}
 {"en":"moxie","pos":"noun","gloss":"fortitude and determination","ms":[["tabah hati"],["bersemangat"]],"src":"wn"}
+{"en":"Mozambican","pos":"adj","ms":[["Mozambique"]],"src":"manual"}
 {"en":"Mozambique","pos":"noun","gloss":"a republic on the southeastern coast of Africa on the Mozambique Channel","ms":[["Mocambique"],["Mozambik"]],"src":"wn"}
 {"en":"MP","pos":"noun","gloss":"a military corps that enforces discipline and guards prisoners","ms":[["polis tentera"]],"src":"wn"}
 {"en":"mph","pos":"noun","gloss":"the ratio of the distance traveled (in miles) to the time spent traveling (in hours)","ms":[["bsj"]],"src":"wn"}
@@ -2568,6 +2602,7 @@
 {"en":"mug","pos":"noun","gloss":"large cup","ms":[["kole"],["poni"],["cawan"]],"src":"enwikt"}
 {"en":"mug","pos":"verb","gloss":"rob at gunpoint or with the threat of violence","ms":[["menyamun"],["merompak"]],"src":"wn"}
 {"en":"muggins","pos":"noun","gloss":"a person who lacks good judgment","ms":[["bodoh"],["tolol"]],"src":"wn"}
+{"en":"muggy","pos":"adj","ms":[["panas dan lembap"]],"src":"manual"}
 {"en":"Muhammad","pos":"name","gloss":"the prophet who introduced Islam","ms":[["Muhammad"]],"src":"enwikt"}
 {"en":"Muhammad","pos":"name","gloss":"male given name","ms":[["Muhammad"]],"src":"enwikt"}
 {"en":"Muhammadan calendar","pos":"noun","gloss":"the lunar calendar used by Muslims","ms":[["Kalendar Hijrah"],["Kalendar Hijriah"],["Kalendar Islam"],["Takwim Hijrah"]],"src":"wn"}
@@ -2630,6 +2665,7 @@
 {"en":"mumble","pos":"verb","gloss":"to speak unintelligibly","ms":[["gumam"]],"src":"enwikt"}
 {"en":"mummification","pos":"noun","gloss":"(pathology) gangrene that develops in the presence of arterial obstruction and is characterized by dryness of …","ms":[["mumifikasi"]],"src":"wn"}
 {"en":"mummification","pos":"noun","gloss":"embalmment and drying a dead body and wrapping it as a mummy","ms":[["pemumiaan"],["mumifikasi"]],"src":"wn"}
+{"en":"mummify","pos":"verb","ms":[["memumiakan"]],"src":"manual"}
 {"en":"mummy","pos":"noun","gloss":"embalmed corpse","ms":[["mumia"]],"src":"enwikt"}
 {"en":"mummy","pos":"noun","gloss":"child's term for mother","ms":[["ibu"],["bu"],["mak"]],"src":"enwikt"}
 {"en":"mumps","pos":"noun","gloss":"an acute contagious viral disease characterized by fever and by swelling of the parotid glands","ms":[["benguk"],["beguk"],["gondok"],["gondong"]],"src":"wn"}

@@ -68,9 +68,12 @@
 {"en":"hair","pos":"noun","gloss":"mass of such filaments on the human head","ms":[["rambut"]],"src":"enwikt"}
 {"en":"hair","pos":"noun","gloss":"mass of such filaments growing from the skin of humans and animals","ms":[["bulu"]],"src":"enwikt"}
 {"en":"hair conditioner","pos":"noun","gloss":"cosmetic product","ms":[["perapi rambut"]],"src":"enwikt"}
+{"en":"hair curler","pos":"noun","ms":[["penggulung rambut"]],"src":"manual"}
+{"en":"hair gel","pos":"noun","ms":[["gel rambut"]],"src":"manual"}
 {"en":"hair-raising","pos":"adj","gloss":"extremely alarming","ms":[["mengerikan"]],"src":"wn"}
 {"en":"hairdryer","pos":"noun","gloss":"electrical appliance for drying hair","ms":[["pengering rambut"]],"src":"enwikt"}
 {"en":"haired","pos":"adj","gloss":"having or covered with hair","ms":[["randuk"],["berbulu"]],"src":"wn"}
+{"en":"hairless","pos":"adj","ms":[["tidak berambut"],["tidak berbulu"]],"src":"manual"}
 {"en":"hairpiece","pos":"noun","gloss":"a covering or bunch of human or artificial hair used for disguise or adornment","ms":[["rambut palsu"]],"src":"wn"}
 {"en":"hairstyle","pos":"noun","gloss":"style of one's hair","ms":[["gaya rambut"]],"src":"enwikt"}
 {"en":"hairy","pos":"adj","gloss":"having or covered with hair","ms":[["randuk"],["berbulu"]],"src":"wn"}
@@ -107,6 +110,7 @@
 {"en":"half-time","pos":"noun","gloss":"sports: interval between halves","ms":[["separuh masa"]],"src":"enwikt"}
 {"en":"half-wit","pos":"noun","gloss":"a person of subnormal intelligence","ms":[["bebal"],["dungu"],["tolol"],["bodoh"]],"src":"wn"}
 {"en":"half-wit","pos":"noun","gloss":"a stupid incompetent person","ms":[["dungu"],["tolol"],["bodoh"]],"src":"wn"}
+{"en":"half-witted","pos":"adj","ms":[["bodoh"]],"src":"manual"}
 {"en":"halfbeak","pos":"noun","gloss":"tropical and subtropical marine and freshwater fishes having an elongated body and long protruding lower jaw","ms":[["julung-julung"]],"src":"wn"}
 {"en":"halfway","pos":"adj","gloss":"equally distant from the extremes","ms":[["tengah"]],"src":"wn"}
 {"en":"halfway","pos":"adv","gloss":"at half the distance","ms":[["separuh jalan"]],"src":"wn"}
@@ -170,14 +174,17 @@
 {"en":"Han-Gook","pos":"noun","gloss":"an Asian peninsula (off Manchuria) separating the Yellow Sea and the Sea of Japan","ms":[["Korea"],["Semenanjung Korea"]],"src":"wn"}
 {"en":"hand","pos":"noun","gloss":"part of the fore limb","ms":[["tangan"],["lima","archaic, obsolete"],["yad"]],"src":"enwikt"}
 {"en":"hand","pos":"noun","gloss":"index or pointer on a dial, such as on an analogue/analog clock","ms":[["jarum"]],"src":"enwikt"}
+{"en":"hand brake","pos":"noun","ms":[["brek tangan"]],"src":"manual"}
 {"en":"hand clapping","pos":"noun","gloss":"a demonstration of approval by clapping the hands together","ms":[["tepukan"]],"src":"wn"}
 {"en":"hand fan","pos":"noun","gloss":"hand-held device","ms":[["kipas tangan"]],"src":"enwikt"}
 {"en":"hand glass","pos":"noun","gloss":"light microscope consisting of a single convex lens that is used to produce an enlarged image","ms":[["lup"],["kanta pembesar"]],"src":"wn"}
 {"en":"hand grenade","pos":"noun","gloss":"a grenade designed to be thrown by hand","ms":[["bom tangan"]],"src":"wn"}
+{"en":"hand out","pos":"verb","ms":[["mengedarkan"],["membahagi-bahagikan"]],"src":"manual"}
 {"en":"hand sanitizer","pos":"noun","gloss":"liquid","ms":[["cecair pembersih tangan"],["cecair pembasmi kuman"]],"src":"enwikt"}
 {"en":"hand-to-hand struggle","pos":"noun","gloss":"the act of engaging in close hand-to-hand combat","ms":[["gelut"],["gusti"],["pencegahan"]],"src":"wn"}
 {"en":"handbag","pos":"noun","gloss":"small bag carried in the hand","ms":[["beg tangan"]],"src":"enwikt"}
 {"en":"handball","pos":"noun","gloss":"a game played in a walled court or against a single wall by two or four players who strike a rubber ball with …","ms":[["bola tangan"]],"src":"wn"}
+{"en":"handbasket","pos":"noun","ms":[["bakul"]],"src":"manual"}
 {"en":"handbill","pos":"noun","gloss":"an advertisement (usually printed on a page or in a leaflet) intended for wide distribution","ms":[["surat edaran"],["surat pekeliling"],["pelekat"],["risalah"]],"src":"wn"}
 {"en":"handbook","pos":"noun","gloss":"a book of reference","ms":[["buku panduan"]],"src":"enwikt"}
 {"en":"handcart","pos":"noun","gloss":"wheeled vehicle that can be pushed by a person","ms":[["kereta sorong"],["kereta"]],"src":"wn"}
@@ -214,6 +221,7 @@
 {"en":"handrail","pos":"noun","gloss":"a railing at the side of a staircase or balcony to prevent people from falling","ms":[["susur tangan"],["susur tangga"]],"src":"wn"}
 {"en":"hands","pos":"noun","gloss":"(with `in') guardianship over","ms":[["jagaan"]],"src":"wn"}
 {"en":"handsaw","pos":"noun","gloss":"saw small enough to be used by one hand","ms":[["gergaji"]],"src":"enwikt"}
+{"en":"handset","pos":"noun","ms":[["gagang telefon"],["telefon bimbit"]],"src":"manual"}
 {"en":"handsome","pos":"adj","gloss":"of man: attractive","ms":[["kacak"]],"src":"enwikt"}
 {"en":"handwork","pos":"noun","gloss":"a work produced by hand labor","ms":[["kerja tangan"],["kemahiran"]],"src":"wn"}
 {"en":"handwriting","pos":"noun","gloss":"act or process of writing with the hand","ms":[["penulisan tangan"]],"src":"enwikt"}
@@ -275,6 +283,7 @@
 {"en":"hara-kiri","pos":"noun","gloss":"ceremonial suicide by ripping open the abdomen","ms":[["harakiri"]],"src":"enwikt"}
 {"en":"harakiri","pos":"noun","gloss":"ritual suicide by self-disembowelment on a sword","ms":[["harakiri"]],"src":"wn"}
 {"en":"haram","pos":"adj","gloss":"forbidden by Islam","ms":[["haram"]],"src":"enwikt"}
+{"en":"harangue","pos":"verb","ms":[["berleter kepada"],["mensyarahi"]],"src":"manual"}
 {"en":"Harare","pos":"noun","gloss":"the capital and largest city of Zimbabwe","ms":[["Harare"],["Salisbury"]],"src":"wn"}
 {"en":"harass","pos":"verb","gloss":"annoy continually or chronically","ms":[["menganiayai"]],"src":"wn"}
 {"en":"harassment","pos":"noun","gloss":"the act of tormenting by continued persistent attacks and criticism","ms":[["perkosaan"]],"src":"wn"}
@@ -297,6 +306,7 @@
 {"en":"hard water","pos":"noun","gloss":"water with a high concentration of dissolved minerals","ms":[["air liat"]],"src":"enwikt"}
 {"en":"hard-and-fast","pos":"adj","gloss":"(of rules) stringently enforced","ms":[["keras"]],"src":"wn"}
 {"en":"hard-boiled","pos":"verb","gloss":"of an egg","ms":[["rebus keras"]],"src":"enwikt"}
+{"en":"hard-boiled egg","pos":"noun","ms":[["telur rebus"]],"src":"manual"}
 {"en":"hard-nosed","pos":"adj","gloss":"guided by practical experience and observation rather than theory","ms":[["amali"],["berfungsi"]],"src":"wn"}
 {"en":"hard-on","pos":"noun","gloss":"an erect penis","ms":[["ereksi"]],"src":"wn"}
 {"en":"hardback","pos":"noun","gloss":"a book with cardboard or cloth or leather covers","ms":[["kulit keras"]],"src":"wn"}
@@ -404,8 +414,10 @@
 {"en":"hate","pos":"verb","gloss":"to dislike intensely","ms":[["benci"]],"src":"enwikt"}
 {"en":"hate","pos":"noun","gloss":"the emotion of intense dislike","ms":[["benci"]],"src":"wn"}
 {"en":"hate speech","pos":"noun","gloss":"offensive speech","ms":[["ucapan hina"],["bahasa hina"]],"src":"enwikt"}
+{"en":"hateful","pos":"adj","ms":[["dibenci"],["menjijikkan"]],"src":"manual"}
 {"en":"hatful","pos":"noun","gloss":"(often followed by `of') a large number or amount or extent","ms":[["selalu"],["bumbun"],["timbun"],["sungguh"]],"src":"wn"}
 {"en":"hatred","pos":"noun","gloss":"strong aversion","ms":[["benci"],["kebencian"]],"src":"enwikt"}
+{"en":"hatter","pos":"noun","ms":[["pembuat topi"]],"src":"manual"}
 {"en":"Hattiesburg","pos":"noun","gloss":"a town in southeast Mississippi","ms":[["Hattiesburg"]],"src":"wn"}
 {"en":"haughtiness","pos":"noun","gloss":"overbearing pride evidenced by a superior manner toward inferiors","ms":[["ketakburan"],["kebongkakan"]],"src":"wn"}
 {"en":"haughty","pos":"adj","gloss":"having or showing arrogant superiority to and disdain of those one views as unworthy","ms":[["bongkak"],["angkuh"]],"src":"wn"}
@@ -523,6 +535,7 @@
 {"en":"headteacher","pos":"noun","gloss":"the most senior teacher in a school","ms":[["guru besar"]],"src":"enwikt"}
 {"en":"headwater","pos":"noun","gloss":"the source of a river","ms":[["hulu"]],"src":"wn"}
 {"en":"headwaters","pos":"noun","gloss":"the set of streams that feed into the beginning of a river","ms":[["hulu"]],"src":"enwikt"}
+{"en":"headway","pos":"noun","ms":[["kemajuan"]],"src":"manual"}
 {"en":"heady","pos":"adj","gloss":"marked by the exercise of good judgment or common sense in practical matters","ms":[["praktis"]],"src":"wn"}
 {"en":"heady","pos":"adj","gloss":"extremely exciting as if by alcohol or a narcotic","ms":[["memabukkan"],["memeningkan"]],"src":"wn"}
 {"en":"heady","pos":"adj","gloss":"marked by defiant disregard for danger or consequences","ms":[["gegabah"],["semberono"],["tergesa-gesa"],["gelojoh"],["nekad"]],"src":"wn"}
@@ -534,6 +547,7 @@
 {"en":"health","pos":"noun","gloss":"state of being free of physical or psychological disease, illness, or malfunction","ms":[["kesihatan"]],"src":"enwikt"}
 {"en":"health care","pos":"noun","gloss":"prevention, treatment, and management of illnesses","ms":[["penjagaan kesihatan"]],"src":"enwikt"}
 {"en":"health insurance","pos":"noun","gloss":"insurance against incurring medical expenses among individuals","ms":[["insurans kesihatan"]],"src":"enwikt"}
+{"en":"healthcare","pos":"noun","ms":[["penjagaan kesihatan"]],"src":"manual"}
 {"en":"healthy","pos":"adj","gloss":"enjoying good health","ms":[["sihat"],["segar"]],"src":"enwikt"}
 {"en":"a healthy body is a healthy mind","pos":"phrase","ms":[["badan sihat, otak cerdas"]],"src":"enwikt"}
 {"en":"heap","pos":"noun","gloss":"a collection of objects laid on top of each other","ms":[["timbunan"],["longgokan"]],"src":"wn"}
@@ -583,6 +597,7 @@
 {"en":"heat capacity","pos":"noun","gloss":"the capability of a substance to absorb heat energy","ms":[["muatan haba"]],"src":"enwikt"}
 {"en":"heat energy","pos":"noun","gloss":"a form of energy that is transferred by a difference in temperature","ms":[["haba"]],"src":"wn"}
 {"en":"heat of transformation","pos":"noun","gloss":"heat absorbed or radiated during a change of phase at a constant temperature and pressure","ms":[["haba pendam"]],"src":"wn"}
+{"en":"heat up","pos":"verb","ms":[["memanaskan"]],"src":"manual"}
 {"en":"heater","pos":"noun","gloss":"device that heats water or supplies warmth to a room","ms":[["pemanas"]],"src":"wn"}
 {"en":"heater","pos":"noun","gloss":"(baseball) a pitch thrown with maximum velocity","ms":[["peluru"]],"src":"wn"}
 {"en":"heathen","pos":"adj","gloss":"not acknowledging the God of Christianity and Judaism and Islam","ms":[["jahiliah"],["kafir"],["pagan"]],"src":"wn"}
@@ -606,6 +621,7 @@
 {"en":"heavy metal music","pos":"noun","gloss":"loud and harsh sounding rock music with a strong beat","ms":[["metal"]],"src":"wn"}
 {"en":"heavy water","pos":"noun","gloss":"water containing a substantial proportion of deuterium atoms, used in nuclear reactors","ms":[["air berat"]],"src":"wn"}
 {"en":"heavy weapon","pos":"noun","gloss":"large but transportable armament","ms":[["artileri"],["kelengkapan"],["meriam"]],"src":"wn"}
+{"en":"heavyweight","pos":"noun","ms":[["kelas berat"]],"src":"manual"}
 {"en":"hebdomad","pos":"noun","gloss":"any period of seven consecutive days","ms":[["minggu"]],"src":"wn"}
 {"en":"hebdomadal","pos":"adj","gloss":"of or occurring every seven days","ms":[["mingguan"]],"src":"wn"}
 {"en":"hebdomadary","pos":"adj","gloss":"of or occurring every seven days","ms":[["mingguan"]],"src":"wn"}
@@ -660,6 +676,7 @@
 {"en":"heir","pos":"noun","gloss":"one who inherits, or is designated to inherit, the property of another","ms":[["pewaris"],["waris"]],"src":"enwikt"}
 {"en":"heir apparent","pos":"noun","gloss":"someone who will definitely inherit","ms":[["pewaris takhta"],["waris ganti"]],"src":"enwikt"}
 {"en":"heirloom","pos":"noun","gloss":"something that has been in a family for generations","ms":[["barang pusaka"]],"src":"wn"}
+{"en":"heist","pos":"noun","ms":[["rompakan"]],"src":"manual"}
 {"en":"Hejaz","pos":"noun","gloss":"a coastal region of the western Arabian Peninsula bordering on the Red Sea","ms":[["Hedjaz"],["Hejaz"],["Hijaz"]],"src":"wn"}
 {"en":"Helena","pos":"noun","gloss":"capital of the state of Montana","ms":[["Helena"]],"src":"wn"}
 {"en":"helical","pos":"adj","gloss":"in the shape of a coil","ms":[["berlingkar"]],"src":"wn"}
@@ -930,6 +947,7 @@
 {"en":"high priest","pos":"noun","gloss":"high clergyman","ms":[["paderi tinggi"]],"src":"enwikt"}
 {"en":"high quality","pos":"noun","gloss":"the quality of being superior","ms":[["superioriti"]],"src":"wn"}
 {"en":"high school","pos":"noun","gloss":"secondary school","ms":[["sekolah tinggi"],["sekolah menengah"]],"src":"enwikt"}
+{"en":"high season","pos":"noun","ms":[["musim puncak"]],"src":"manual"}
 {"en":"high society","pos":"noun","gloss":"the fashionable elite","ms":[["sosialit"]],"src":"wn"}
 {"en":"high spirits","pos":"noun","gloss":"a feeling of joy and pride","ms":[["kegirangan"]],"src":"wn"}
 {"en":"high spot","pos":"noun","gloss":"the most interesting or memorable part","ms":[["acara kemuncak"]],"src":"wn"}
@@ -943,6 +961,7 @@
 {"en":"high-handedness","pos":"noun","gloss":"overbearing pride evidenced by a superior manner toward inferiors","ms":[["ketakburan"],["kebongkakan"]],"src":"wn"}
 {"en":"high-minded","pos":"adj","gloss":"of high moral or intellectual value","ms":[["tinggi"],["suci"]],"src":"wn"}
 {"en":"high-priced","pos":"adj","gloss":"having a high price","ms":[["mahal"],["berharga"]],"src":"wn"}
+{"en":"high-risk","pos":"adj","ms":[["berisiko tinggi"]],"src":"manual"}
 {"en":"high-spirited","pos":"adj","gloss":"joyously unrestrained","ms":[["bersemangat"]],"src":"wn"}
 {"en":"high-strung","pos":"adj","gloss":"being in a tense state","ms":[["gentar"],["gelisah"],["resah"]],"src":"wn"}
 {"en":"high-up","pos":"noun","gloss":"an important or influential (and often overbearing) person","ms":[["VIP"],["pembesar"],["orang kenamaan"]],"src":"wn"}
@@ -950,6 +969,7 @@
 {"en":"higher rank","pos":"noun","gloss":"higher rank than that of others especially by reason of longer service","ms":[["kekananan"]],"src":"wn"}
 {"en":"higher status","pos":"noun","gloss":"higher rank than that of others especially by reason of longer service","ms":[["kekananan"]],"src":"wn"}
 {"en":"higher-up","pos":"noun","gloss":"one of greater rank or station or quality","ms":[["ketua"]],"src":"wn"}
+{"en":"highjack","pos":"verb","ms":[["merampas"]],"src":"manual"}
 {"en":"highland","pos":"noun","gloss":"elevated land","ms":[["tanah tinggi"]],"src":"enwikt"}
 {"en":"highlight","pos":"noun","gloss":"strongly illuminated area in a drawing, painting, or photograph","ms":[["imej tumpu"]],"src":"enwikt"}
 {"en":"highlight","pos":"verb","gloss":"to make prominent","ms":[["serlah"]],"src":"enwikt"}
@@ -973,6 +993,8 @@
 {"en":"hilarity","pos":"noun","gloss":"great merriment","ms":[["riang"],["syok"],["seronok"]],"src":"wn"}
 {"en":"hill","pos":"noun","gloss":"elevated location","ms":[["bukit"]],"src":"enwikt"}
 {"en":"hillock","pos":"noun","gloss":"a small natural hill","ms":[["guar"],["anak bukit"],["busut"],["gundukan"]],"src":"wn"}
+{"en":"hills","pos":"noun","ms":[["bukit-bukau"]],"src":"manual"}
+{"en":"hillside","pos":"noun","ms":[["lereng bukit"]],"src":"manual"}
 {"en":"hilly","pos":"adj","gloss":"having hills and crags","ms":[["berbukit-bukit"]],"src":"wn"}
 {"en":"Hilo","pos":"noun","gloss":"a town in Hawaii on the island of Hawaii","ms":[["Hilo"]],"src":"wn"}
 {"en":"hilt","pos":"noun","gloss":"handle of a sword","ms":[["hulu"]],"src":"enwikt"}
@@ -1047,6 +1069,7 @@
 {"en":"histogram","pos":"noun","gloss":"graphical display","ms":[["histogram"]],"src":"enwikt"}
 {"en":"histology","pos":"noun","gloss":"study of microscopic structure","ms":[["histologi"]],"src":"enwikt"}
 {"en":"historian","pos":"noun","gloss":"writer of history","ms":[["sejarawan"],["ahli sejarah"],["muwarikh"],["tarikh"],["historikus"]],"src":"enwikt"}
+{"en":"historic","pos":"adj","ms":[["bersejarah"]],"src":"manual"}
 {"en":"historic period","pos":"noun","gloss":"an era of history having some distinctive feature","ms":[["kurun"],["abad"]],"src":"wn"}
 {"en":"historical","pos":"adj","gloss":"pertaining to history","ms":[["bersejarah"]],"src":"enwikt"}
 {"en":"historiographer","pos":"noun","gloss":"a person who is an authority on history and who studies it and writes about it","ms":[["sejarawan"]],"src":"wn"}
@@ -1071,6 +1094,7 @@
 {"en":"hitherto","pos":"adv","gloss":"used in negative statement to describe a situation that has existed up to this point or up to the present time","ms":[["hingga kini"],["namun"],["masih"]],"src":"wn"}
 {"en":"hitman","pos":"noun","gloss":"a professional killer who uses a gun","ms":[["penjenayah"],["perompak"]],"src":"wn"}
 {"en":"hitting","pos":"noun","gloss":"the act of contacting one thing with another","ms":[["paluan"],["serang"],["tumbukan"],["tamparan"]],"src":"wn"}
+{"en":"hive","pos":"noun","ms":[["sarang lebah"]],"src":"manual"}
 {"en":"hive away","pos":"verb","gloss":"keep or lay aside for future use","ms":[["simpan"]],"src":"wn"}
 {"en":"hives","pos":"noun","gloss":"an itchy skin eruption characterized by weals with pale interiors and well-defined red margins","ms":[["gelegata"],["urtikaria"],["alahan"],["alergi"]],"src":"wn"}
 {"en":"Hizb ut-Tahrir","pos":"noun","gloss":"the most popular and feared Islamic extremist group in central Asia","ms":[["Hizbut Tahrir"]],"src":"wn"}
@@ -1090,6 +1114,7 @@
 {"en":"hoar","pos":"adj","gloss":"showing characteristics of age, especially having grey or white hair","ms":[["beruban"]],"src":"wn"}
 {"en":"hoard","pos":"verb","gloss":"get or gather together","ms":[["bertimbun"],["memungut"]],"src":"wn"}
 {"en":"hoard","pos":"noun","gloss":"a secret store of valuables or money","ms":[["khazanah"]],"src":"wn"}
+{"en":"hoarded","pos":"adj","ms":[["disorok"]],"src":"manual"}
 {"en":"hoarding","pos":"noun","gloss":"large outdoor signboard","ms":[["papan iklan"]],"src":"wn"}
 {"en":"hoarfrost","pos":"noun","gloss":"ice crystals forming a white deposit (especially on objects outside)","ms":[["ibun"],["fros"]],"src":"wn"}
 {"en":"hoarse","pos":"adj","gloss":"afflicted by a dry, quite harsh voice","ms":[["garau"],["parau"]],"src":"enwikt"}
@@ -1111,6 +1136,7 @@
 {"en":"hockey game","pos":"noun","gloss":"a game played on an ice rink by two opposing teams of six skaters each who try to knock a flat round puck …","ms":[["hoki"]],"src":"wn"}
 {"en":"hocus-pocus","pos":"noun","gloss":"verbal misrepresentation intended to take advantage of you in some way","ms":[["penipuan"]],"src":"wn"}
 {"en":"Hodeida","pos":"noun","gloss":"an important port in Yemen on the Red Sea","ms":[["Al-Hudaydah"],["Hodeida"]],"src":"wn"}
+{"en":"hodgepodge","pos":"noun","ms":[["campur aduk"]],"src":"manual"}
 {"en":"hoe","pos":"noun","gloss":"agricultural tool","ms":[["cangkul"],["pangkur"],["pacul"],["cak"]],"src":"enwikt"}
 {"en":"hoe","pos":"verb","gloss":"dig with a hoe","ms":[["memacul"],["mencangkul"],["menajak"]],"src":"wn"}
 {"en":"hog","pos":"noun","gloss":"a person regarded as greedy and pig-like","ms":[["gelojoh"],["babi"]],"src":"wn"}
@@ -1136,6 +1162,7 @@
 {"en":"hold back","pos":"verb","gloss":"keep under control","ms":[["tahan"],["membendung"]],"src":"wn"}
 {"en":"hold back","pos":"verb","gloss":"wait before acting","ms":[["tunggu"],["menanti"],["menunggu"]],"src":"wn"}
 {"en":"hold close","pos":"verb","gloss":"hold firmly, usually with one's hands","ms":[["genggam"]],"src":"wn"}
+{"en":"hold fast","pos":"verb","ms":[["berpegang teguh"]],"src":"manual"}
 {"en":"hold in","pos":"verb","gloss":"lessen the intensity of","ms":[["sekat"],["kawalan"]],"src":"wn"}
 {"en":"hold off","pos":"verb","gloss":"wait before acting","ms":[["tunggu"],["menanti"],["menunggu"]],"src":"wn"}
 {"en":"hold on","pos":"verb","gloss":"hold firmly","ms":[["genggam"],["berpegang"],["menyepit"]],"src":"wn"}
@@ -1225,6 +1252,7 @@
 {"en":"home","pos":"adj","gloss":"relating to or being where one lives or where one's roots are","ms":[["rumah"],["asal"]],"src":"wn"}
 {"en":"home","pos":"adj","gloss":"inside the country","ms":[["nasional"]],"src":"wn"}
 {"en":"home","pos":"adv","gloss":"at or to or in the direction of one's home or family","ms":[["pulang"],["balik"]],"src":"wn"}
+{"en":"home appliance","pos":"noun","ms":[["perkakas rumah"]],"src":"manual"}
 {"en":"home base","pos":"noun","gloss":"(usually plural) the office that serves as the administrative center of an enterprise","ms":[["ibu pejabat"]],"src":"wn"}
 {"en":"home economics","pos":"noun","gloss":"the study of homemaking","ms":[["kemahiran hidup"]],"src":"enwikt"}
 {"en":"home ground","pos":"noun","gloss":"the type of environment in which an organism or group normally lives or occurs","ms":[["habitat"]],"src":"wn"}
@@ -1243,6 +1271,7 @@
 {"en":"homeostasis","pos":"noun","gloss":"(physiology) metabolic equilibrium actively maintained by several complex biological mechanisms that operate …","ms":[["homeostasis"]],"src":"wn"}
 {"en":"homepage","pos":"noun","gloss":"the opening page of a web site","ms":[["laman"]],"src":"wn"}
 {"en":"homestay","pos":"noun","ms":[["inap desa"],["rumah inap"]],"src":"enwikt"}
+{"en":"homestead","pos":"noun","ms":[["rumah dan tanah"]],"src":"manual"}
 {"en":"homework","pos":"noun","gloss":"schoolwork assigned to be done out of class","ms":[["kerja rumah"]],"src":"enwikt"}
 {"en":"hominid","pos":"noun","gloss":"a primate of the family Hominidae","ms":[["hominid"]],"src":"wn"}
 {"en":"homo","pos":"noun","gloss":"someone who practices homosexuality","ms":[["homo"],["homoseksual"],["gay"]],"src":"wn"}
@@ -1330,6 +1359,7 @@
 {"en":"hoof","pos":"noun","gloss":"tip of a toe of ungulates","ms":[["telapuk"]],"src":"enwikt"}
 {"en":"hoof","pos":"verb","gloss":"walk","ms":[["berjalan kaki"]],"src":"wn"}
 {"en":"hoof it","pos":"verb","gloss":"walk","ms":[["berjalan kaki"]],"src":"wn"}
+{"en":"hoofed","pos":"adj","ms":[["berkuku"]],"src":"manual"}
 {"en":"hook","pos":"noun","gloss":"rod bent into a curved shape","ms":[["cangkuk"],["kait"]],"src":"enwikt"}
 {"en":"hook","pos":"verb","gloss":"fasten with a hook","ms":[["mencangkuk"],["kait"],["mengait"],["menggaet"]],"src":"wn"}
 {"en":"hook","pos":"verb","gloss":"rip off","ms":[["mencekik darah"],["mengait"],["menggaet"]],"src":"wn"}
@@ -1356,6 +1386,7 @@
 {"en":"hoot","pos":"noun","gloss":"something of little value","ms":[["celaka"],["tampal"],["monyet"],["bangsat"],["beruk"],["setan"]],"src":"wn"}
 {"en":"hooter","pos":"noun","gloss":"a device on an automobile for making a warning noise","ms":[["hon"]],"src":"wn"}
 {"en":"hooter","pos":"noun","gloss":"nocturnal bird of prey with hawk-like beak and claws and large head with front-facing eyes","ms":[["pungguk"]],"src":"wn"}
+{"en":"hooved","pos":"adj","ms":[["berkuku"]],"src":"manual"}
 {"en":"hoover","pos":"verb","gloss":"clean with a vacuum cleaner","ms":[["memvakum"]],"src":"wn"}
 {"en":"hop","pos":"verb","gloss":"jump lightly","ms":[["lompat"]],"src":"wn"}
 {"en":"hop","pos":"verb","gloss":"move quickly from one place to another","ms":[["lompat"]],"src":"wn"}
@@ -1370,6 +1401,7 @@
 {"en":"hopeful","pos":"adj","gloss":"having or manifesting hope","ms":[["berharapan"]],"src":"wn"}
 {"en":"hopeful","pos":"adj","gloss":"full or promise","ms":[["berharapan"]],"src":"wn"}
 {"en":"hopefully","pos":"adv","gloss":"it is hoped that","ms":[["semoga"],["mudah-mudahan"],["moga-moga"]],"src":"enwikt"}
+{"en":"hopefulness","pos":"noun","ms":[["harapan"]],"src":"manual"}
 {"en":"Hopeh","pos":"noun","gloss":"a populous province in northeastern China","ms":[["Hebei"],["Hopeh"],["Hopei"]],"src":"wn"}
 {"en":"Hopei","pos":"noun","gloss":"a populous province in northeastern China","ms":[["Hebei"],["Hopeh"],["Hopei"]],"src":"wn"}
 {"en":"hopeless","pos":"adj","gloss":"destitute of hope; having no expectation of good; despairing","ms":[["putus asa"]],"src":"enwikt"}
@@ -1381,6 +1413,7 @@
 {"en":"horizon","pos":"noun","gloss":"line that appears to separate the Earth from the sky","ms":[["kaki langit"],["ufuk"],["horizon"]],"src":"enwikt"}
 {"en":"horizon","pos":"noun","gloss":"knowledge range/limit","ms":[["horizon"]],"src":"enwikt"}
 {"en":"horizontal","pos":"adj","gloss":"parallel to the plane of the horizon","ms":[["melintang"],["mendatar"],["mengufuk"]],"src":"enwikt"}
+{"en":"hormonal","pos":"adj","ms":[["hormon"]],"src":"manual"}
 {"en":"hormone","pos":"noun","gloss":"the secretion of an endocrine gland that is transmitted by the blood to the tissue on which it has a specific …","ms":[["hormon"]],"src":"wn"}
 {"en":"horn","pos":"noun","gloss":"growth on the heads of certain animals","ms":[["tanduk"]],"src":"enwikt"}
 {"en":"horn","pos":"noun","gloss":"loud alarm, especially on a motor vehicle","ms":[["hon"]],"src":"enwikt"}
@@ -1415,6 +1448,7 @@
 {"en":"horseshoe","pos":"noun","gloss":"metallic shoe of a horse","ms":[["ladam"]],"src":"enwikt"}
 {"en":"horseshoe crab","pos":"noun","gloss":"arthropod","ms":[["belangkas"]],"src":"enwikt"}
 {"en":"horsewhip","pos":"verb","gloss":"whip with a whip intended for horses","ms":[["memecut"]],"src":"wn"}
+{"en":"horticultural","pos":"adj","ms":[["hortikultur"]],"src":"manual"}
 {"en":"horticulture","pos":"noun","gloss":"the science of caring for gardens","ms":[["kulturkebunan"]],"src":"enwikt"}
 {"en":"hose","pos":"noun","gloss":"a flexible pipe for conveying a liquid or gas","ms":[["hos"],["paip"]],"src":"wn"}
 {"en":"Hosea","pos":"name","gloss":"book of the Bible","ms":[["Hosea"]],"src":"enwikt"}
@@ -1462,6 +1496,7 @@
 {"en":"hot-water bag","pos":"noun","gloss":"a stoppered receptacle (usually made of rubber) that is to be filled with hot water and used for warming a …","ms":[["botol air panas"]],"src":"wn"}
 {"en":"hot-water bottle","pos":"noun","gloss":"a stoppered receptacle (usually made of rubber) that is to be filled with hot water and used for warming a …","ms":[["botol air panas"]],"src":"wn"}
 {"en":"hotbed","pos":"noun","gloss":"a situation that is ideal for rapid development (especially of something bad)","ms":[["sarang"]],"src":"wn"}
+{"en":"hotcake","pos":"noun","ms":[["lempeng"]],"src":"manual"}
 {"en":"hotdog","pos":"noun","gloss":"a smooth-textured sausage of minced beef or pork usually smoked","ms":[["hot dog"]],"src":"wn"}
 {"en":"hotel","pos":"noun","gloss":"establishment providing accommodation","ms":[["hotel"]],"src":"enwikt"}
 {"en":"hotfoot","pos":"verb","gloss":"move fast","ms":[["berpacu"],["memburu-buru"],["cepat"]],"src":"wn"}
@@ -1505,6 +1540,8 @@
 {"en":"housefly","pos":"noun","gloss":"common fly that frequents human habitations and spreads many diseases","ms":[["lalat rumah"],["lalat"]],"src":"wn"}
 {"en":"houseguest","pos":"noun","gloss":"a guest entertained in your house","ms":[["tetamu"]],"src":"wn"}
 {"en":"household","pos":"noun","gloss":"a social unit living together","ms":[["rumah tangga"],["isi rumah"],["keluarga"]],"src":"wn"}
+{"en":"household appliance","pos":"noun","ms":[["perkakas rumah"]],"src":"manual"}
+{"en":"housekeeper","pos":"noun","ms":[["pengurus rumah"]],"src":"manual"}
 {"en":"housemaid","pos":"noun","gloss":"a female domestic","ms":[["orang gaji"],["pembantu rumah"]],"src":"wn"}
 {"en":"houseman","pos":"noun","gloss":"an advanced student or graduate in medicine gaining supervised practical experience (`houseman' is a British …","ms":[["doktor pelatih"],["pelatih"]],"src":"wn"}
 {"en":"housewife","pos":"noun","gloss":"female head of household","ms":[["suri rumah"]],"src":"enwikt"}
@@ -1535,6 +1572,7 @@
 {"en":"howdah","pos":"noun","ms":[["rengga"]],"src":"enwikt"}
 {"en":"howdy","pos":"noun","gloss":"an expression of greeting","ms":[["helo"]],"src":"wn"}
 {"en":"however","pos":"adv","gloss":"5. in any way that one likes or chooses","ms":[["apa-apapun"]],"src":"enwikt"}
+{"en":"howitzer","pos":"noun","ms":[["howitzer"]],"src":"manual"}
 {"en":"howl","pos":"noun","gloss":"a long loud emotional utterance","ms":[["laungan"],["teriakan"],["mengaum"],["jeritan"]],"src":"wn"}
 {"en":"howl","pos":"noun","gloss":"the long plaintive cry of a hound or a wolf","ms":[["lolongan"],["raungan"]],"src":"wn"}
 {"en":"howl","pos":"noun","gloss":"a loud sustained noise resembling the cry of a hound","ms":[["lolongan"],["raungan"]],"src":"wn"}
@@ -1585,6 +1623,7 @@
 {"en":"hula","pos":"noun","gloss":"a Polynesian rain dance performed by a woman","ms":[["hula-hula"]],"src":"wn"}
 {"en":"hula-hula","pos":"noun","gloss":"a Polynesian rain dance performed by a woman","ms":[["hula-hula"]],"src":"wn"}
 {"en":"hulk","pos":"verb","gloss":"appear very large or occupy a commanding position","ms":[["membimbangkan"]],"src":"wn"}
+{"en":"hulking","pos":"adj","ms":[["besar"]],"src":"manual"}
 {"en":"hull","pos":"noun","gloss":"outer covering of a fruit or seed","ms":[["sekam","peas"],["lenggai"]],"src":"enwikt"}
 {"en":"hull","pos":"verb","gloss":"to remove the hull of a fruit or seed; to peel","ms":[["menguliti"],["mengopek"]],"src":"enwikt"}
 {"en":"hull","pos":"noun","gloss":"the body or frame of a vessel","ms":[["badan kapal"],["kung"]],"src":"enwikt"}
@@ -1650,6 +1689,7 @@
 {"en":"humming","pos":"noun","gloss":"a humming noise","ms":[["dengung"]],"src":"wn"}
 {"en":"hummingbird","pos":"noun","gloss":"any of various small American birds in the family Trochilidae","ms":[["burung madu"]],"src":"enwikt"}
 {"en":"hummock","pos":"noun","gloss":"a small natural hill","ms":[["guar"],["anak bukit"],["busut"],["gundukan"]],"src":"wn"}
+{"en":"hummus","pos":"noun","ms":[["hummus"]],"src":"manual"}
 {"en":"humor","pos":"noun","gloss":"a message whose ingenuity or verbal skill or incongruity has the power to evoke laughter","ms":[["humor"],["kejenakaan"],["kelucuan"],["kebijakan"],["akal"],["jenaka"]],"src":"wn"}
 {"en":"humor","pos":"noun","gloss":"the trait of appreciating (and being able to express) the humorous","ms":[["kejenakaan"],["kelucuan"]],"src":"wn"}
 {"en":"humor","pos":"noun","gloss":"a characteristic (habitual or relatively temporary) state of feeling","ms":[["angin"]],"src":"wn"}
@@ -1686,6 +1726,8 @@
 {"en":"Hundred Years' War","pos":"noun","gloss":"the series of wars fought intermittently between France and England","ms":[["Perang Seratus Tahun"]],"src":"wn"}
 {"en":"hundred-percenter","pos":"noun","gloss":"an extreme bellicose nationalist","ms":[["cauvinis"]],"src":"wn"}
 {"en":"hundred-thousandth","pos":"noun","gloss":"one of one hundred thousand equal parts of a whole","ms":[["seperseratus ribu"]],"src":"enwikt"}
+{"en":"hundredth","pos":"noun","ms":[["perseratus"]],"src":"manual"}
+{"en":"hundredth","pos":"adj","ms":[["keseratus"]],"src":"manual"}
 {"en":"hung parliament","pos":"noun","gloss":"parliament in which no single political party has an outright majority","ms":[["parlimen tergantung"]],"src":"enwikt"}
 {"en":"Hungarian","pos":"adj","gloss":"of, from, or pertaining to Hungary","ms":[["Hungary"]],"src":"enwikt"}
 {"en":"Hungarian","pos":"noun","gloss":"the language","ms":[["bahasa Hungary"]],"src":"enwikt"}
