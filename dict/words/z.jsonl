@@ -54,7 +54,7 @@
 {"id":"ms_zaman_perunggu","k":"zaman perunggu","en":[{"def":"Bronze Age","src":"enwikt"}],"pri":7}
 {"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene epoch","src":"manual"}],"pri":0}
 {"id":"ms_zaman_prasejarah","k":"zaman prasejarah","en":[{"def":"historical period","src":"enwikt"}],"pri":6}
-{"id":"ms_zaman_purba","k":"zaman purba","en":[{"def":"ancient times","src":"enwikt"}],"pri":8}
+{"id":"ms_zaman_purba","k":"zaman purba","ms":[{"def":"Masa yang sangat lama dahulu.","src":"manual"}],"en":[{"def":"ancient times","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["zaman kuno"],"pri":1}
 {"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"the present day, nowadays","src":"manual"}],"pri":1}
 {"id":"ms_zaman_silam","k":"zaman silam","en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6}
@@ -74,10 +74,10 @@
 {"id":"ms_zat","k":"zat","pos":["noun"],"ipa":"/zat̚/","forms":["berzat"],"ms":[{"def":"Sesuatu yang menyebabkan wujudnya sesuatu benda atau yang menjadi bahagian daripada sesuatu yang lain; unsur.","src":"mswikt"},{"def":"Pati atau inti daripada sesuatu.","src":"mswikt"}],"en":[{"def":"substance","note":"physical matter; material","src":"enwikt"},{"def":"essence","note":"inherent nature","src":"enwikt"}],"syn":["jirim","urusan"],"pri":43}
 {"id":"ms_zat_air","k":"zat air","pos":["noun"],"ms":[{"def":"Hidrogen.","src":"manual"}],"en":[{"def":"hydrogen","note":"lightest chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_hijau","k":"zat hijau","pos":["noun"],"en":[{"def":"chlorophyll","note":"green pigment","src":"enwikt"}],"pri":8}
-{"id":"ms_zat_kapur","k":"zat kapur","pos":["noun"],"en":[{"def":"calcium (chemical element)","src":"enwikt"}],"syn":["kalsium"],"pri":8}
+{"id":"ms_zat_kapur","k":"zat kapur","pos":["noun"],"ms":[{"def":"Kalsium.","src":"manual"}],"en":[{"def":"calcium (chemical element)","src":"enwikt"}],"syn":["kalsium"],"pri":8}
 {"id":"ms_zat_lemas","k":"zat lemas","pos":["noun"],"en":[{"def":"synonym of nitrogen","tag":["Indonesia","obsolete"],"src":"enwikt","of":"nitrogen"}],"pri":2}
 {"id":"ms_zat_makanan","k":"zat makanan","pos":["noun"],"en":[{"def":"nutrient","src":"manual"}],"pri":2}
-{"id":"ms_zat_pembakar","k":"zat pembakar","pos":["noun"],"ipa":"/zat pəmbaka(r)/","en":[{"def":"synonym of oksigen (oxygen)","tag":["Indonesia"],"src":"enwikt","of":"oksigen"}],"pri":8}
+{"id":"ms_zat_pembakar","k":"zat pembakar","pos":["noun"],"ipa":"/zat pəmbaka(r)/","ms":[{"def":"Oksigen.","src":"manual"}],"en":[{"def":"synonym of oksigen (oxygen)","tag":["Indonesia"],"src":"enwikt","of":"oksigen"}],"pri":8}
 {"id":"ms_zat_putih_telur","k":"zat putih telur","pos":["noun"],"ms":[{"def":"Protein","tag":["arkaik"],"src":"mswikt"}],"pri":2}
 {"id":"ms_zaujah","k":"zaujah","pos":["noun"],"ipa":"/zaʊd͡ʒah/","ms":[{"def":"Isteri.","src":"mswikt"}],"en":[{"def":"wife","src":"enwikt"}],"syn":["bini","encik perempuan","gerha","induk beras","induk nasi","isteri","orang belakang","orang dapur","orang rumah","padusi","suri rumah"],"pri":12}
 {"id":"ms_zawiat","k":"zawiat","pos":["noun"],"ipa":"/zawiat/","ms":[{"def":"Sudut.","src":"mswikt"},{"def":"Surau.","src":"mswikt"}],"en":[{"def":"angle, corner","src":"enwikt"},{"def":"a place for praying, smaller than a typical mosque; a musalla","src":"enwikt"}],"syn":["bucu","ceruk jorong","jokir","pelosok","penjuru","pojok","sudut","langgar","surau"],"pri":14}
@@ -94,7 +94,7 @@
 {"id":"ms_zetabait","k":"zetabait","pos":["noun"],"en":[{"def":"zettabyte","note":"270 or 1021 bytes","src":"enwikt"}],"pri":8}
 {"id":"ms_ziarah","k":"ziarah","pos":["verb"],"ipa":"/ziˈaˈrah/","forms":["menziarahi","penziarah","penziarahan","berziarah","peziarahan","ziarahan"],"ms":[{"def":"Lawatan atau kunjungan ke tempat suci; perjalanan keagamaan (khususnya haji).","src":"mswikt"},{"def":"Lawatan atau kunjungan (ke mana-mana tempat).","src":"mswikt"}],"en":[{"def":"pilgrimage","note":"religious journey, or one to a sacred place","src":"enwikt"}],"syn":["kunjung","lawat","jenguk"],"pri":29}
 {"id":"ms_ziarahan","k":"ziarahan","pos":["noun"],"root":"ziarah","ms":[{"def":"Kunjungan, lawatan.","src":"mswikt"}],"pri":6}
-{"id":"ms_zib","k":"zib","pos":["noun"],"ipa":"[zep]","en":[{"def":"wolf (animal)","src":"enwikt"}],"syn":["serigala"],"pri":8}
+{"id":"ms_zib","k":"zib","pos":["noun"],"ipa":"[zep]","ms":[{"def":"Serigala.","src":"manual"}],"en":[{"def":"wolf (animal)","src":"enwikt"}],"syn":["serigala"],"pri":8}
 {"id":"ms_zigoma","k":"zigoma","pos":["noun"],"en":[{"def":"cheekbone","note":"bone","src":"enwikt"}],"pri":8}
 {"id":"ms_zigot","k":"zigot","pos":["noun"],"ipa":"[ziɡɔt]","en":[{"def":"zygote (fertilized egg cell)","src":"enwikt"}],"pri":8}
 {"id":"ms_zikir","k":"zikir","pos":["noun"],"ms":[{"def":"Perbuatan mengingati Allah sebagai suatu ibadah.","tag":["Islam"],"src":"mswikt"},{"def":"Perbuatan menyebut nama serta memuji Allah dengan berulang-ulang sebagai suatu ibadah.","tag":["Islam"],"src":"mswikt"},{"def":"Perbuatan mengingati Allah dalam hati.","tag":["Islam"],"src":"mswikt"},{"def":"Perihal frasa yang disebut secara berulang-ulang.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"dhikr","src":"enwikt"}],"pri":34}

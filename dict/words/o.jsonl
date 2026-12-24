@@ -23,7 +23,7 @@
 {"id":"ms_Obon","k":"Obon","pos":["name"],"en":[{"def":"Obon","note":"a Japanese festival","src":"enwikt"}],"pri":5}
 {"id":"ms_obong","k":"obong","pos":["verb"],"ms":[{"def":"Rebung","tag":["Riau"],"src":"mswikt"}],"ex":[{"ms":"Aku nak masak lauk obong.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_obor","k":"obor","pos":["noun"],"ipa":"[o.bor]","forms":["obor-obor","mengobor","mengobori"],"ms":[{"def":"Sesuatu yang hujungnya dinyalakan api untuk dijadikan sumber cahaya, andang, jamung, suluh.","src":"mswikt"},{"def":"Penerang, penunjuk jalan.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"torch","src":"enwikt"}],"syn":["damar","jamung","suluh","andang"],"pri":24}
-{"id":"ms_obor-obor","k":"obor-obor","pos":["noun"],"root":"obor","en":[{"def":"jellyfish","note":"aquatic animal","src":"enwikt"}],"pri":8}
+{"id":"ms_obor-obor","k":"obor-obor","pos":["noun"],"root":"obor","ms":[{"def":"Ubur-ubur.","src":"manual"}],"en":[{"def":"jellyfish","note":"aquatic animal","src":"enwikt"}],"pri":8}
 {"id":"ms_obral","k":"obral","pos":["noun"],"en":[{"def":"clearance sale","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_obralan","k":"obralan","pos":["noun"],"en":[{"def":"sale","src":"wn","tag":["Indonesian"]}],"syn":["penjualan"],"pri":1}
 {"id":"ms_obrol","k":"obrol","pos":["verb"],"en":[{"def":"to chat, to engage in idle talk, to engage in trivial conversation","src":"enwikt"}],"pri":6}
@@ -63,7 +63,7 @@
 {"id":"ms_okarina","k":"okarina","pos":["noun"],"en":[{"def":"ocarina","src":"manual"}],"pri":1}
 {"id":"ms_OKB","k":"OKB","pos":["noun"],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":5}
 {"id":"ms_oker","k":"oker","pos":["noun"],"ms":[{"def":"Bahan warna kuning kecoklatan.","src":"manual"}],"en":[{"def":"ochre","note":"yellowish-orange colour","src":"enwikt"}],"pri":9}
-{"id":"ms_okey","k":"okey","pos":["intj"],"ipa":"/oke/","en":[{"def":"okay (Used to indicate agreement or acceptance)","src":"enwikt"}],"syn":["baik"],"pri":8}
+{"id":"ms_okey","k":"okey","pos":["intj"],"ipa":"/oke/","ms":[{"def":"Setuju atau baiklah.","src":"manual"}],"en":[{"def":"okay (Used to indicate agreement or acceptance)","src":"enwikt"}],"syn":["baik"],"pri":8}
 {"id":"ms_OKL","k":"OKL","pos":["noun"],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":4}
 {"id":"ms_oksalat","k":"oksalat","pos":["noun"],"en":[{"def":"oxalate","note":"salt or ester of oxalic acid","src":"enwikt"}],"pri":8}
 {"id":"ms_oksiasetilena","k":"oksiasetilena","pos":["noun"],"ipa":"/ok.sia.se.ti.le.na/","root":"asetilena","ms":[{"def":"Campuran oksigen dan asetilena yang membakar dengan nyalaan terang yang sangat panas dan digunakan untuk memotong dan mengimpal logam.","tag":["kimia organik"],"src":"mswikt"}],"ex":[{"ms":"Untuk melakukan kerja itu, mereka menggunakan sebuah pemotong nyala dari silinder oksiasetilena untuk memotong dan membuka paip-paip yang dipasang sebelum ini.","src":"mswikt","s":0}],"pri":16}
@@ -149,7 +149,7 @@
 {"id":"ms_onggok","k":"onggok","pos":["noun"],"en":[{"def":"heap, pile","src":"manual"}],"pri":1}
 {"id":"ms_ongkos","k":"ongkos","pos":["noun"],"en":[{"def":"cost, expense","src":"manual"}],"pri":1}
 {"id":"ms_ongok","k":"ongok","pos":["adj"],"en":[{"def":"stupid, clumsy","src":"manual"}],"pri":1}
-{"id":"ms_onigiri","k":"onigiri","pos":["noun"],"en":[{"def":"onigiri","note":"Japanese rice ball","src":"enwikt"}],"pri":8}
+{"id":"ms_onigiri","k":"onigiri","pos":["noun"],"ms":[{"def":"Nasi kepal Jepun.","src":"manual"}],"en":[{"def":"onigiri","note":"Japanese rice ball","src":"enwikt"}],"pri":8}
 {"id":"ms_oniks","k":"oniks","pos":["noun"],"en":[{"def":"onyx","src":"wn"}],"pri":1}
 {"id":"ms_onkologi","k":"onkologi","pos":["noun"],"ms":[{"def":"Bidang perubatan berkenaan penyakit dan rawatan tumor serta kanser.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"oncology","note":"branch of medicine","src":"enwikt"}],"pri":14}
 {"id":"ms_online","k":"online","pos":["adj"],"ms":[{"def":"Dalam talian","tag":["pengkomputeran"],"src":"mswikt"}],"en":[{"def":"online","tag":["colloquial","proscribed","by","language regulators"],"src":"enwikt"}],"syn":["atas talian","dalam talian"],"ant":["luar talian"],"ex":[{"ms":"Permainan online","en":"Online games","src":"enwikt"}],"pri":24}
@@ -304,7 +304,7 @@
 {"id":"ms_orang_sakit","k":"orang sakit","pos":["noun"],"en":[{"def":"sick person, patient","src":"manual"}],"pri":1}
 {"id":"ms_orang_salji","k":"orang salji","pos":["noun"],"en":[{"def":"snowman","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_sebelah","k":"orang sebelah","pos":["noun"],"en":[{"def":"neighbour","src":"manual"}],"pri":1}
-{"id":"ms_orang_sebentuk_bagai_cincin,_setitik_bagai_emas","k":"orang sebentuk bagai cincin, setitik bagai emas","pos":["phrase"],"en":[{"def":"birds of a feather flock together","note":"people of similar character, etc. tend to associate","src":"enwikt"}],"pri":8}
+{"id":"ms_orang_sebentuk_bagai_cincin,_setitik_bagai_emas","k":"orang sebentuk bagai cincin, setitik bagai emas","pos":["phrase"],"ms":[{"def":"Orang yang sama sifatnya mudah bersatu.","src":"manual"}],"en":[{"def":"birds of a feather flock together","note":"people of similar character, etc. tend to associate","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_sedang_bercinta,_yang_dibuat_betul_belaka","k":"orang sedang bercinta, yang dibuat betul belaka","pos":["phrase"],"en":[{"def":"all's fair in love and war","note":"unpleasant behavior is acceptable during love or conflict","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_Sepanyol","k":"orang Sepanyol","pos":["adj"],"en":[{"def":"Spanish","note":"of or pertaining to the people or culture of Spain","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Serani","k":"orang Serani","en":[{"def":"Christian; Kristang person","src":"enwikt"}],"pri":4}
@@ -317,7 +317,7 @@
 {"id":"ms_orang_Tamil","k":"orang Tamil","pos":["noun"],"en":[{"def":"Tamil","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_tani","k":"orang tani","pos":["noun"],"en":[{"def":"farmer, peasant","src":"manual"}],"syn":["petani"],"pri":1}
 {"id":"ms_orang_tawanan","k":"orang tawanan","pos":["noun"],"en":[{"def":"captive","note":"a person who has been captured","src":"enwikt"}],"pri":8}
-{"id":"ms_orang_tebusan","k":"orang tebusan","pos":["noun"],"en":[{"def":"hostage","note":"person given as a pledge or security","src":"enwikt"}],"syn":["tahanan","sandera","tebusan"],"pri":8}
+{"id":"ms_orang_tebusan","k":"orang tebusan","pos":["noun"],"ms":[{"def":"Orang yang ditahan untuk mendapatkan tuntutan.","src":"manual"}],"en":[{"def":"hostage","note":"person given as a pledge or security","src":"enwikt"}],"syn":["tahanan","sandera","tebusan"],"pri":8}
 {"id":"ms_orang_Temiar","k":"orang Temiar","pos":["noun"],"en":[{"def":"Temiar","note":"ethnic group","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_tengah","k":"orang tengah","pos":["noun"],"ms":[{"def":"Orang yang menjadi perantara.","src":"manual"}],"en":[{"def":"middleman","note":"intermediate dealer between manufacturer and the retailer or customer","src":"enwikt"}],"syn":["pengantara","moderator"],"pri":11}
 {"id":"ms_orang_Thai","k":"orang Thai","pos":["noun"],"en":[{"def":"Thai","note":"person from Thailand or of Thai origin","src":"enwikt"}],"pri":5}
@@ -413,7 +413,7 @@
 {"id":"ms_oviduktus","k":"oviduktus","pos":["noun"],"en":[{"def":"oviduct","note":"duct through which an ovum passes","src":"enwikt"}],"pri":8}
 {"id":"ms_oviparus","k":"oviparus","pos":["adj"],"en":[{"def":"oviparous","note":"egg laying","src":"enwikt"}],"pri":8}
 {"id":"ms_ovoviviparus","k":"ovoviviparus","pos":["adj"],"en":[{"def":"ovoviviparous","note":"pertaining to animals whose eggs hatch inside their body","src":"enwikt"}],"pri":8}
-{"id":"ms_ovum","k":"ovum","pos":["noun"],"forms":["pengovuman"],"en":[{"def":"ovum (gamete)","tag":["cytology","embryology"],"src":"enwikt"}],"pri":8}
+{"id":"ms_ovum","k":"ovum","pos":["noun"],"forms":["pengovuman"],"ms":[{"def":"Sel telur perempuan.","src":"manual"}],"en":[{"def":"ovum (gamete)","tag":["cytology","embryology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_Owo","k":"Owo","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":4}
 {"id":"ms_oyen","k":"oyen","pos":["noun"],"ms":[{"def":"Panggilan kepada sebarang kucing berwarna oren.","src":"mswikt"}],"en":[{"def":"orange cat","tag":["slang","affectionate"],"src":"enwikt"}],"syn":["kucing oyen"],"pri":12}
 {"id":"ms_oyong","k":"oyong","pos":["adj"],"en":[{"def":"unsteady, swaying","src":"manual"}],"pri":2}

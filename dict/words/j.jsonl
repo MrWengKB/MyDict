@@ -1,4 +1,4 @@
-{"id":"ms_J","k":"J","pos":["character"],"ipa":"[d͡ʒe]","en":[{"def":"letter number 10 of the Malay alphabet","src":"enwikt"}],"pri":8}
+{"id":"ms_J","k":"J","pos":["character"],"ipa":"[d͡ʒe]","ms":[{"def":"Huruf kesepuluh dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 10 of the Malay alphabet","src":"enwikt"}],"pri":8}
 {"id":"ms_j","k":"j","pos":["character"],"ms":[{"def":"Huruf kesepuluh dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 10 of the Malay alphabet","src":"enwikt"}],"pri":12}
 {"id":"ms_jab","k":"jab","pos":["noun"],"en":[{"def":"jab, injection","src":"manual"}],"pri":1}
 {"id":"ms_jabanah","k":"jabanah","pos":["noun"],"ms":[{"def":"Laluan bawah tanah.","src":"manual"}],"en":[{"def":"subway","note":"underground walkway","src":"enwikt"},{"def":"underpass","note":"passage","src":"enwikt"}],"pri":9}
@@ -29,7 +29,7 @@
 {"id":"ms_jagal","k":"jagal","pos":["noun"],"en":[{"def":"butcher","src":"manual"},{"def":"petty trader","src":"manual"}],"pri":1}
 {"id":"ms_Jagat","k":"Jagat","pos":["noun"],"ipa":"/d͡ʒaɡat/","en":[{"def":"earth","src":"enwikt"}],"syn":["Bumi","Bentala","Buana"],"pri":4}
 {"id":"ms_jagat","k":"jagat","pos":["noun"],"ms":[{"def":"Dunia.","src":"manual"}],"en":[{"def":"world","src":"enwikt"}],"pri":9}
-{"id":"ms_jagat_katan","k":"jagat katan","pos":["noun"],"en":[{"def":"encyclopedia","note":"comprehensive reference work with articles on a range of topics","src":"enwikt"}],"pri":8}
+{"id":"ms_jagat_katan","k":"jagat katan","pos":["noun"],"ms":[{"def":"Ensiklopedia.","src":"manual"}],"en":[{"def":"encyclopedia","note":"comprehensive reference work with articles on a range of topics","src":"enwikt"}],"pri":8}
 {"id":"ms_jagat_raya","k":"jagat raya","pos":["noun"],"ms":[{"def":"Alam secara keseluruhan; alam semesta.","src":"mswikt"}],"en":[{"def":"universe","src":"enwikt"}],"pri":14}
 {"id":"ms_jageri","k":"jageri","pos":["noun"],"en":[{"def":"jaggery","src":"enwikt"}],"pri":8}
 {"id":"ms_jagoan","k":"jagoan","pos":["noun"],"ms":[{"def":"Orang yang handal.","src":"manual"}],"en":[{"def":"champion, tough guy, hero","tag":["Indonesian"],"src":"manual"}],"pri":10}
@@ -62,7 +62,7 @@
 {"id":"ms_jajaran","k":"jajaran","pos":["noun"],"ms":[{"def":"Laluan jalan atau landasan.","src":"manual"},{"def":"Deretan.","src":"manual"}],"en":[{"def":"route","note":"passing, course, road","src":"enwikt"}],"syn":["turus","lajur"],"pri":18}
 {"id":"ms_jajaran_genjang","k":"jajaran genjang","pos":["noun"],"en":[{"def":"parallelogram","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_jak","k":"jak","pos":["adv"],"en":[{"def":"alternative spelling of sahaja (only)","tag":["Pontianak"],"src":"enwikt","of":"sahaja"}],"pri":6}
-{"id":"ms_jaka","k":"jaka","pos":["noun"],"en":[{"def":"marble","note":"spherical ball","src":"enwikt"}],"pri":8}
+{"id":"ms_jaka","k":"jaka","pos":["noun"],"ms":[{"def":"Guli.","src":"manual"}],"en":[{"def":"marble","note":"spherical ball","src":"enwikt"}],"pri":8}
 {"id":"ms_jakal","k":"jakal","pos":["noun"],"ipa":"[d͡ʒakal]","en":[{"def":"jackal (wild canine)","src":"enwikt"}],"pri":8}
 {"id":"ms_jakal_berbelakang_hitam","k":"jakal berbelakang hitam","pos":["noun"],"en":[{"def":"black-backed jackal","note":"Canis mesomelas","src":"enwikt"}],"pri":8}
 {"id":"ms_jakal_betina","k":"jakal betina","pos":["noun"],"en":[{"def":"bitch","note":"female canine","src":"enwikt"}],"pri":8}
@@ -137,13 +137,13 @@
 {"id":"ms_jamban","k":"jamban","pos":["noun"],"forms":["berjamban"],"ms":[{"def":"Tempat membuang air.","src":"manual"}],"en":[{"def":"latrine; privy","src":"enwikt"},{"def":"bathroom; washroom","tag":["Pahang","Kelantan"],"src":"enwikt"},{"def":"ass; buttock","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["tandas","punggung","buntut"],"pri":9}
 {"id":"ms_jambang","k":"jambang","pos":["noun"],"ms":[{"def":"Bulu yang tumbuh di pipi.","src":"manual"}],"en":[{"def":"sideburns","src":"enwikt"}],"syn":["kumis"],"pri":15}
 {"id":"ms_jambangan","k":"jambangan","pos":["noun"],"ms":[{"def":"Bunga yang digubah.","src":"manual"},{"def":"Pasu bunga.","src":"manual"}],"en":[{"def":"flowerpot","src":"enwikt"}],"syn":["pasu","vas"],"pri":13}
-{"id":"ms_jambat","k":"jambat","pos":["noun"],"en":[{"def":"bridge","note":"construction or natural feature that spans a divide","src":"enwikt"}],"pri":8}
+{"id":"ms_jambat","k":"jambat","pos":["noun"],"ms":[{"def":"Jambatan.","src":"manual"}],"en":[{"def":"bridge","note":"construction or natural feature that spans a divide","src":"enwikt"}],"pri":8}
 {"id":"ms_jambatan","k":"jambatan","pos":["noun"],"forms":["menjambatani"],"ms":[{"def":"Suatu jalan atau titi yang dibina merentasi sungai, jalan atau sebarang halangan bagi tujuan lalu lintas.","src":"mswikt"}],"en":[{"def":"bridge","src":"enwikt"}],"syn":["jejantas"],"ex":[{"ms":"Jambatan kayu menyeberangi sungai Manjoi sedang giat di-bena oleh PLB bagl menggantikan jambatan lama yang sudah burok.","src":"mswikt","s":0}],"pri":42}
 {"id":"ms_jambatan_angkat-angkat","k":"jambatan angkat-angkat","pos":["noun"],"en":[{"def":"drawbridge","src":"manual"}],"pri":1}
 {"id":"ms_jambatan_Bailey","k":"jambatan Bailey","pos":["noun"],"ms":[{"def":"Sejenis jambatan mudah alih yang lazim digunakan dalam operasi tentera.","tag":["kejuruteraan","ketenteraan"],"src":"mswikt"}],"pri":4}
 {"id":"ms_Jambatan_Brooklyn","k":"Jambatan Brooklyn","pos":["noun"],"en":[{"def":"Brooklyn Bridge","src":"wn"}],"pri":0}
 {"id":"ms_jambatan_darat","k":"jambatan darat","pos":["noun"],"en":[{"def":"land bridge","note":"isthmus or other land connection between landmasses","src":"enwikt"}],"pri":8}
-{"id":"ms_jambatan_gantung","k":"jambatan gantung","pos":["noun"],"en":[{"def":"suspension bridge","src":"enwikt"}],"pri":8}
+{"id":"ms_jambatan_gantung","k":"jambatan gantung","pos":["noun"],"ms":[{"def":"Jambatan yang digantung dengan kabel.","src":"manual"}],"en":[{"def":"suspension bridge","src":"enwikt"}],"pri":8}
 {"id":"ms_jambatan_gerbang","k":"jambatan gerbang","pos":["noun"],"en":[{"def":"arch bridge","note":"bridge with abutments at each end shaped as an arch","src":"enwikt"}],"pri":8}
 {"id":"ms_Jambatan_Golden_Gate","k":"Jambatan Golden Gate","pos":["noun"],"en":[{"def":"Golden Gate Bridge","src":"wn"}],"pri":0}
 {"id":"ms_jambatan_kekuda","k":"jambatan kekuda","pos":["noun"],"en":[{"def":"truss bridge","note":"bridge","src":"enwikt"}],"pri":8}
@@ -163,7 +163,7 @@
 {"id":"ms_jambu-jambu","k":"jambu-jambu","pos":["noun"],"root":"jambu","en":[{"def":"crest, tuft, tassel","src":"manual"}],"pri":1}
 {"id":"ms_jambul","k":"jambul","pos":["noun"],"ms":[{"def":"Bulu atau rambut yang tegak di atas kepala.","src":"manual"}],"en":[{"def":"comb","note":"fleshy growth on the top of the head of some birds and reptiles","src":"enwikt"}],"pri":10}
 {"id":"ms_jambulan","k":"jambulan","pos":["noun"],"en":[{"def":"jambul","note":"fruit","src":"enwikt"}],"pri":8}
-{"id":"ms_jambu_madu","k":"jambu madu","pos":["noun"],"en":[{"def":"wax apple","note":"fruit","src":"enwikt"}],"pri":8}
+{"id":"ms_jambu_madu","k":"jambu madu","pos":["noun"],"ms":[{"def":"Jambu merah berair yang manis.","src":"manual"}],"en":[{"def":"wax apple","note":"fruit","src":"enwikt"}],"pri":8}
 {"id":"ms_jambu_monyet","k":"jambu monyet","pos":["noun"],"en":[{"def":"cashew, Anacardium occidentale, cashew tree","src":"wn"}],"syn":["gajus","janggus","ketereh"],"pri":1}
 {"id":"ms_Jambuwana","k":"Jambuwana","pos":["name"],"en":[{"def":"Jambavan","note":"sloth-bear in Hindu mythology","src":"enwikt"}],"pri":5}
 {"id":"ms_jam_cahaya","k":"jam cahaya","pos":["noun"],"en":[{"def":"light hour","note":"unit of distance","src":"enwikt"}],"pri":8}
@@ -222,7 +222,7 @@
 {"id":"ms_jangka_asid","k":"jangka asid","pos":["noun"],"en":[{"def":"acidimeter","note":"instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_audio","k":"jangka audio","pos":["noun"],"en":[{"def":"audiometer","note":"instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_bunyi","k":"jangka bunyi","pos":["noun"],"en":[{"def":"audiometer","note":"instrument","src":"enwikt"}],"pri":8}
-{"id":"ms_jangka_cahaya","k":"jangka cahaya","pos":["noun"],"en":[{"def":"photometer","note":"measuring instrument","src":"enwikt"}],"pri":8}
+{"id":"ms_jangka_cahaya","k":"jangka cahaya","pos":["noun"],"ms":[{"def":"Alat mengukur cahaya.","src":"manual"}],"en":[{"def":"photometer","note":"measuring instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_dedahan","k":"jangka dedahan","pos":["noun"],"en":[{"def":"exposure meter","note":"an instrument used in photography","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_dos","k":"jangka dos","pos":["noun"],"en":[{"def":"dosimeter","note":"device used to measure a dose","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_galvani","k":"jangka galvani","pos":["noun"],"en":[{"def":"galvanometer","note":"device to detect electric current","src":"enwikt"}],"pri":8}
@@ -245,7 +245,7 @@
 {"id":"ms_jangka_pecut","k":"jangka pecut","pos":["noun"],"en":[{"def":"accelerometer","note":"instrument for measuring acceleration","src":"enwikt"}],"pri":8}
 {"id":"ms_jangkar","k":"jangkar","pos":["noun"],"ms":[{"def":"Sauh.","src":"manual"}],"en":[{"def":"anchor","note":"tool to moor a vessel into sea bottom","src":"enwikt"}],"pri":9}
 {"id":"ms_jangka_sudut","k":"jangka sudut","pos":["noun"],"ms":[{"def":"Suatu alat tulis atau ukuran yang digunakan untuk mengukur sudut.","src":"mswikt"}],"en":[{"def":"protractor","note":"a circular or semicircular tool for measuring angles","src":"enwikt"}],"syn":["protraktor"],"pri":14}
-{"id":"ms_jangka_suhu","k":"jangka suhu","pos":["noun"],"en":[{"def":"thermometer","note":"apparatus used to measure temperature","src":"enwikt"}],"syn":["termometer"],"pri":8}
+{"id":"ms_jangka_suhu","k":"jangka suhu","pos":["noun"],"ms":[{"def":"Alat mengukur suhu.","src":"manual"}],"en":[{"def":"thermometer","note":"apparatus used to measure temperature","src":"enwikt"}],"syn":["termometer"],"pri":8}
 {"id":"ms_jangkat","k":"jangkat","pos":["adj"],"en":[{"def":"shallow","src":"manual"}],"pri":1}
 {"id":"ms_jangka_tekanan","k":"jangka tekanan","pos":["noun"],"en":[{"def":"barometer","note":"an instrument for measuring atmospheric pressure","src":"enwikt"}],"pri":8}
 {"id":"ms_jangka_tekanan_gas","k":"jangka tekanan gas","pos":["noun"],"en":[{"def":"manometer","note":"instrument to measure pressure","src":"enwikt"}],"pri":8}
@@ -306,14 +306,14 @@
 {"id":"ms_jari_kaki","k":"jari kaki","pos":["noun"],"ms":[{"def":"Jari pada kaki.","src":"manual"}],"en":[{"def":"toe","note":"1. each of the five digits on the end of the foot","src":"enwikt"}],"pri":8}
 {"id":"ms_jari_kelengkeng","k":"jari kelengkeng","pos":["noun"],"ipa":"/d͡ʒari kəleŋkeŋ/","en":[{"def":"the little finger or the pinky finger","tag":["anatomy"],"src":"enwikt"}],"syn":["kelengkeng"],"pri":8}
 {"id":"ms_jari_kelingking","k":"jari kelingking","pos":["noun"],"ms":[{"def":"Jari tangan bersebelahan jari manis.","src":"mswikt"}],"pri":6}
-{"id":"ms_jari_malang","k":"jari malang","pos":["noun"],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
-{"id":"ms_jari_manis","k":"jari manis","pos":["noun"],"ipa":"/d͡ʒari manis/","en":[{"def":"the ring finger (the finger between the middle finger and the little finger)","tag":["anatomy"],"src":"enwikt"}],"pri":8}
-{"id":"ms_jari_mati","k":"jari mati","pos":["noun"],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
+{"id":"ms_jari_malang","k":"jari malang","pos":["noun"],"ms":[{"def":"Jari tengah.","src":"manual"}],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
+{"id":"ms_jari_manis","k":"jari manis","pos":["noun"],"ipa":"/d͡ʒari manis/","ms":[{"def":"Jari di antara jari tengah dengan kelengkeng.","src":"manual"}],"en":[{"def":"the ring finger (the finger between the middle finger and the little finger)","tag":["anatomy"],"src":"enwikt"}],"pri":8}
+{"id":"ms_jari_mati","k":"jari mati","pos":["noun"],"ms":[{"def":"Jari tengah.","src":"manual"}],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
 {"id":"ms_jaring","k":"jaring","pos":["noun"],"ipa":"/d͡ʒariŋ/","forms":["jaringan","menjaringkan","menjaring","penjaring"],"ms":[{"def":"Benang yang disirat untuk menangkap haiwan","src":"mswikt"}],"en":[{"def":"net: a mesh of string, cord or rope","src":"enwikt"},{"def":"a device made from such mesh, used for catching fish, butterflies, etc.; a device made from such mesh, generally used for trapping something","src":"enwikt"},{"def":"a mesh stretched to divide the court in tennis, badminton, volleyball, etc.","tag":["sport"],"src":"enwikt"},{"def":"a framework backed by a mesh, serving as the goal in hockey, soccer, lacrosse, etc.","tag":["sport"],"src":"enwikt"},{"def":"trap","tag":["figurative"],"src":"enwikt"}],"syn":["net"],"pri":33}
 {"id":"ms_jaringan","k":"jaringan","pos":["noun"],"root":"jaring","ms":[{"def":"Rangkaian yang saling berhubungan.","src":"manual"}],"en":[{"def":"network (fabric or structure of fibrous elements)","src":"enwikt"},{"def":"network (interconnected group or system)","src":"enwikt"},{"def":"network (multiple computers and other devices connected together)","tag":["computing"],"src":"enwikt"},{"def":"score (number of points accrued)","tag":["soccer"],"src":"enwikt"}],"syn":["rangkaian"],"pri":23}
 {"id":"ms_Jaringan_Sejagat","k":"Jaringan Sejagat","pos":["noun"],"en":[{"def":"web, WWW, World Wide Web","src":"wn"}],"pri":0}
 {"id":"ms_jaringan_sejagat","k":"jaringan sejagat","pos":["name"],"en":[{"def":"World Wide Web","src":"enwikt"}],"pri":8}
-{"id":"ms_jari_panjang","k":"jari panjang","pos":["noun"],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
+{"id":"ms_jari_panjang","k":"jari panjang","pos":["noun"],"ms":[{"def":"Jari tengah.","src":"manual"}],"en":[{"def":"middle finger","note":"finger between the forefinger and the ring finger","src":"enwikt"}],"pri":8}
 {"id":"ms_jarit","k":"jarit","pos":["noun"],"ms":[{"def":"Selalu","src":"mswikt"}],"pri":6}
 {"id":"ms_jari_telunjuk","k":"jari telunjuk","pos":["noun"],"ms":[{"def":"Jari tangan bersebelahan ibu jari dan lazim digunakan untuk menunjuk ke arah sesuatu.","src":"mswikt"}],"en":[{"def":"the forefinger or index finger (first finger next to the thumb)","tag":["anatomy"],"src":"enwikt"}],"syn":["telunjuk"],"pri":14}
 {"id":"ms_jari_telunyok","k":"jari telunyok","pos":["noun"],"ms":[{"def":"Jari telunjuk","tag":["Kapuas Hulu"],"src":"mswikt"}],"ex":[{"ms":"Jari telunyoknya lentet","src":"mswikt","s":0}],"pri":6}
@@ -321,7 +321,7 @@
 {"id":"ms_jarum","k":"jarum","pos":["noun"],"forms":["jaruman","berjarum","dijarumi","jarumi","menjarum","menjarumi","penjaruman","terjarum"],"ms":[{"def":"Batang logam halus dan tajam yang digunakan untuk menjahit atau menyuntik.","src":"manual"},{"def":"Penunjuk pada jam atau kompas.","src":"manual"}],"en":[{"def":"needle (implement mainly for sewing)","src":"enwikt"}],"pri":36}
 {"id":"ms_jaruman","k":"jaruman","pos":["noun"],"root":"jarum","ms":[{"def":"Orang tengah dalam pelacuran.","src":"manual"}],"en":[{"def":"pimp","note":"prostitution solicitor","src":"enwikt"}],"pri":14}
 {"id":"ms_jarum_jam","k":"jarum jam","pos":["noun"],"ms":[{"def":"Jarum di jam yang mewakili atau menunjukkan unit jam, dan berpusing lengkap setiap 12 jam.","src":"mswikt"}],"pri":6}
-{"id":"ms_jarum_kait","k":"jarum kait","pos":["noun"],"en":[{"def":"knitting needle","note":"thin rod used to knit yarn","src":"enwikt"}],"pri":8}
+{"id":"ms_jarum_kait","k":"jarum kait","pos":["noun"],"ms":[{"def":"Jarum untuk mengait benang.","src":"manual"}],"en":[{"def":"knitting needle","note":"thin rod used to knit yarn","src":"enwikt"}],"pri":8}
 {"id":"ms_jarum_minit","k":"jarum minit","pos":["noun"],"ms":[{"def":"Jarum di jam yang mewakili atau menunjukkan unit minit, dan berpusing lengkap setiap satu jam.","src":"mswikt"}],"pri":6}
 {"id":"ms_jarum_penunjuk","k":"jarum penunjuk","pos":["noun"],"en":[{"def":"pointer","note":"needle of a timepiece or measuring device","src":"enwikt"}],"pri":8}
 {"id":"ms_jarum_penyemat","k":"jarum penyemat","en":[{"def":"pin","src":"enwikt"}],"pri":6}
@@ -383,7 +383,7 @@
 {"id":"ms_jayeng_seteru","k":"jayeng seteru","en":[{"def":"ability to conquer foes","src":"enwikt"}],"pri":6}
 {"id":"ms_jaz","k":"jaz","pos":["noun"],"ms":[{"def":"Jenis muzik yang berasal daripada masyarakat kulit hitam Amerika.","src":"manual"}],"en":[{"def":"jazz","note":"musical art form","src":"enwikt"}],"pri":15}
 {"id":"ms_jazam","k":"jazam","pos":["adj"],"en":[{"def":"firm, decided","src":"manual"}],"pri":1}
-{"id":"ms_jazirah","k":"jazirah","pos":["noun"],"en":[{"def":"peninsula","note":"piece of land projecting into water","src":"enwikt"}],"syn":["ujung","semenanjung"],"pri":8}
+{"id":"ms_jazirah","k":"jazirah","pos":["noun"],"ms":[{"def":"Semenanjung.","src":"manual"}],"en":[{"def":"peninsula","note":"piece of land projecting into water","src":"enwikt"}],"syn":["ujung","semenanjung"],"pri":8}
 {"id":"ms_JB","k":"JB","pos":["name"],"ms":[{"def":"Inisialisme bagi Johor Bharu.","of":"Johor Bharu","src":"mswikt"}],"en":[{"def":"initialism of Johor Bahru","src":"enwikt","of":"Johor Bahru"}],"pri":8}
 {"id":"ms_JBPM","k":"JBPM","pos":["name"],"en":[{"def":"initialism of ms:Jabatan Bomba dan Penyelamat Malaysia (Fire and Rescue Department of Malaysia)","tag":["Malaysia"],"src":"enwikt"}],"pri":4}
 {"id":"ms_jd","k":"jd","pos":["verb"],"ms":[{"def":"Singkatan bagi jadi","tag":["informal","mesej","slanga Internet"],"of":"jadi","src":"mswikt"}],"pri":2}
@@ -393,7 +393,7 @@
 {"id":"ms_jean_biru","k":"jean biru","pos":["noun"],"en":[{"def":"blue jeans","note":"denim trousers","src":"enwikt"}],"pri":8}
 {"id":"ms_jebak","k":"jebak","pos":["noun"],"ms":[{"def":"Sangkar perangkap burung.","src":"manual"}],"en":[{"def":"bird trap, cage trap","src":"manual"}],"pri":8}
 {"id":"ms_jebat","k":"jebat","pos":["noun"],"en":[{"def":"musk, civet","src":"manual"}],"pri":1}
-{"id":"ms_jebul","k":"jebul","pos":["noun"],"en":[{"def":"bottle (container used for holding liquids)","tag":["KPM"],"src":"enwikt"}],"syn":["botol","butul"],"pri":8}
+{"id":"ms_jebul","k":"jebul","pos":["noun"],"ms":[{"def":"Botol.","src":"manual"}],"en":[{"def":"bottle (container used for holding liquids)","tag":["KPM"],"src":"enwikt"}],"syn":["botol","butul"],"pri":8}
 {"id":"ms_jebung","k":"jebung","pos":["noun"],"comp":["jebung subang merah","jebung badut","jebung biasa","jebung birai kuning//jebung kuning ekor berduri","jebung bumerang","jebung gagak","jebung kelar jingga","jebung misai","jebung titan","jebung wau bulan//jebung perang ekor bercabang"],"ms":[{"def":"Sejenis ikan laut berkulit keras.","src":"manual"}],"en":[{"def":"triggerfish (any of several brightly coloured fish, of the family Balistidae, that inhabit tropical reefs and have an erectile spine on the dorsal fin)","src":"enwikt"}],"syn":["ayam-ayam","ikan kambing"],"ex":[{"ms":"Humuhumunukunukuāpua'a ialah sejenis ikan jebung yang menjadi ikan rasmi negeri Hawaii.","en":"The Humuhumunukunukuāpua'a is a type of triggerfish that is the official state fish of Hawaii.","src":"enwikt"}],"pri":20}
 {"id":"ms_jebung_badut","k":"jebung badut","en":[{"def":"Clown triggerfish (Balistoides conspicillum)","src":"enwikt"}],"pri":6}
 {"id":"ms_jebung_biasa","k":"jebung biasa","en":[{"def":"Starry triggerfish (Abalistes stelladis)","src":"enwikt"}],"pri":6}
@@ -402,7 +402,7 @@
 {"id":"ms_jebung_gagak","k":"jebung gagak","en":[{"def":"Halfmoon triggerfish (Sufflamen chrysopterum)","src":"enwikt"}],"pri":6}
 {"id":"ms_jebung_kelar_jingga","k":"jebung kelar jingga","en":[{"def":"Orange-lined triggerfish (Balistapus undulatus)","src":"enwikt"}],"pri":6}
 {"id":"ms_jebung_misai","k":"jebung misai","en":[{"def":"Masked triggerfish (Sufflamen fraenatum)","src":"enwikt"}],"pri":6}
-{"id":"ms_jebung_subang_merah","k":"jebung subang merah","en":[{"def":"Reef triggerfish (Rhinecanthus rectangulus)","src":"enwikt"}],"pri":8}
+{"id":"ms_jebung_subang_merah","k":"jebung subang merah","ms":[{"def":"Ikan karang berwarna terang daripada keluarga jebung.","src":"manual"}],"en":[{"def":"Reef triggerfish (Rhinecanthus rectangulus)","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_jebung_titan","k":"jebung titan","pos":["noun"],"en":[{"def":"Titan triggerfish (Balistoides viridescens)","src":"enwikt"}],"pri":6}
 {"id":"ms_jebung_wau_bulan//jebung_perang_ekor_bercabang","k":"jebung wau bulan//jebung perang ekor bercabang","en":[{"def":"Redtoothed triggerfish (Odonus niger)","src":"enwikt"}],"pri":6}
 {"id":"ms_jed","k":"jed","pos":["noun"],"en":[{"def":"jade","note":"gem","src":"enwikt"}],"syn":["zamrud"],"pri":8}
@@ -504,7 +504,7 @@
 {"id":"ms_jengger","k":"jengger","pos":["noun"],"en":[{"def":"comb, coxcomb, cockscomb","src":"wn","tag":["Indonesian"]}],"syn":["balung"],"pri":1}
 {"id":"ms_jeng_jeng_jeng","k":"jeng jeng jeng","pos":["intj"],"ms":[{"def":"Kata untuk menunjukkan atau memperkenalkan sesuatu yang telah muncul (terutamanya secara tiba-tiba).","src":"mswikt"}],"en":[{"def":"Used to present something intended to be surprising (especially something that has suddenly appeared); ta-da","src":"enwikt"}],"pri":12}
 {"id":"ms_jengkal","k":"jengkal","pos":["noun"],"ipa":"/d͡ʒəŋ.kal/","forms":["jengkalkan","menjengkal","sejengkal"],"ms":[{"def":"Ukuran dari hujung ibu jari hingga hujung jari kelengkeng yang direnggangkan.","src":"manual"}],"en":[{"def":"a span (between the tips of stretched thumb and little finger or index-finger)","src":"enwikt"}],"pri":14}
-{"id":"ms_jengkaut","k":"jengkaut","pos":["noun"],"en":[{"def":"excavator","note":"vehicle","src":"enwikt"}],"pri":8}
+{"id":"ms_jengkaut","k":"jengkaut","pos":["noun"],"ms":[{"def":"Jentera pengorek tanah.","src":"manual"}],"en":[{"def":"excavator","note":"vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_jengkerik","k":"jengkerik","pos":["noun"],"en":[{"def":"cricket","src":"wn"}],"syn":["cengkerik","keridik","jangkerik"],"pri":1}
 {"id":"ms_jenguk","k":"jenguk","pos":["verb"],"forms":["menjenguk","dijenguk","menjengukkan","terjenguk-jenguk"],"ms":[{"def":"Panjangkan leher untuk melihat.","src":"manual"},{"def":"Lawat seseorang.","src":"manual"}],"en":[{"def":"to peer; to peek; to look out (to look at something by extending the head or neck)","src":"enwikt"},{"def":"to visit (usually a brief visit to check on someone's condition, especially someone sick)","src":"enwikt"}],"syn":["intai","jengah","lawat","ziarah","tinjau"],"ex":[{"ms":"Jangan jenguk ke luar tingkap kereta.","en":"Do not peer out the car window.","src":"enwikt"},{"ms":"Petang ini saya mahu jenguk Ali di hospital.","en":"This evening I want to visit Ali at the hospital.","src":"enwikt"}],"pri":23}
 {"id":"ms_jenis","k":"jenis","pos":["noun"],"forms":["sejenis","berjenis-jenis","menjeniskan","penjenisan"],"ms":[{"def":"Kelompok suatu benda yang memiliki ciri yang sama.","src":"mswikt"},{"def":"Sifat kelamin; jantina.","src":"mswikt"}],"en":[{"def":"type","src":"enwikt"}],"pri":77}
@@ -525,7 +525,7 @@
 {"id":"ms_Jepang","k":"Jepang","pos":["name","adj"],"forms":["jepangkan","penjepangan","dijepangkan","menjepangkan"],"comp":["bahasa Jepang","orang Jepang"],"alt":["Jepun"],"en":[{"def":"Japan","src":"enwikt","pos":"name"},{"def":"Japanese (ethnic group)","src":"enwikt","pos":"name"},{"def":"Japanese (language)","src":"enwikt","pos":"name"},{"def":"of, from or relating to Japan","src":"enwikt","pos":"adj"}],"pri":5}
 {"id":"ms_jepangkan","k":"jepangkan","pos":["verb"],"root":"Jepang","en":[{"def":"japanize","src":"enwikt"}],"pri":6}
 {"id":"ms_jepitan","k":"jepitan","pos":["noun"],"en":[{"def":"pinch, grip","src":"manual"},{"def":"clip, tongs","src":"manual"}],"syn":["cubit","cubitan"],"pri":2}
-{"id":"ms_jepretan","k":"jepretan","pos":["noun"],"en":[{"def":"slingshot","src":"enwikt"}],"pri":8}
+{"id":"ms_jepretan","k":"jepretan","pos":["noun"],"ms":[{"def":"Lastik.","src":"manual"}],"en":[{"def":"slingshot","src":"enwikt"}],"pri":8}
 {"id":"ms_Jepun","k":"Jepun","pos":["name","adj"],"ipa":"/dʒəˈpon/","forms":["jepunkan","penjepunan","dijepunkan","menjepunkan"],"comp":["bahasa Jepun","orang Jepun","bunga Jepun","kachang Jepun","kain Jepun","kapak Jepun","limau Jepun","negeri Jepun"],"ms":[{"def":"Sebuah negara pulau Timur Jauh di Lautan Pasifik, terletak di timur China, Korea dan Rusia.","src":"mswikt","pos":"name"}],"en":[{"def":"Japan","src":"enwikt","pos":"name"},{"def":"Japanese (ethnic group)","src":"enwikt","pos":"name"},{"def":"Japanese (language)","src":"enwikt","pos":"name"},{"def":"of, from or relating to Japan","src":"enwikt","pos":"adj"}],"syn":["Jepang"],"pri":35}
 {"id":"ms_jepun","k":"jepun","pos":["noun"],"ipa":"/d͡ʒəpun/","ms":[{"def":"Sejenis tumbuhan hiasan berbunga kuning, Cascabela thevetia.","src":"manual"},{"def":"Sejenis ikan laut, Ariomma indica.","src":"manual"}],"en":[{"def":"an Indian driftfish (Ariomma indica)","src":"enwikt"},{"def":"a plant of species Cascabela thevetia","src":"enwikt"}],"syn":["jitung","zetun"],"pri":41}
 {"id":"ms_jepunkan","k":"jepunkan","pos":["verb"],"ipa":"/d͡ʒəpunkan/","root":"Jepun","en":[{"def":"to make something become Japanese; to Japanize","src":"enwikt"}],"pri":6}
@@ -590,7 +590,7 @@
 {"id":"ms_Jibouti","k":"Jibouti","pos":["noun"],"en":[{"def":"Djibouti","src":"manual"}],"pri":1}
 {"id":"ms_Jibril","k":"Jibril","pos":["name"],"en":[{"def":"Gabriel","note":"male given name","src":"enwikt"}],"pri":6}
 {"id":"ms_jidal","k":"jidal","pos":["noun"],"en":[{"def":"thimble","src":"manual"}],"pri":1}
-{"id":"ms_jidar","k":"jidar","pos":["noun"],"ipa":"/d͡ʒidar/","forms":["dijidari","menjidari"],"en":[{"def":"margin; border","tag":["computing"],"src":"enwikt"},{"def":"ruler (measuring or drawing device)","src":"enwikt"}],"syn":["garisan tepi","pembaris"],"pri":8}
+{"id":"ms_jidar","k":"jidar","pos":["noun"],"ipa":"/d͡ʒidar/","forms":["dijidari","menjidari"],"ms":[{"def":"Garis tepi halaman atau pembaris.","src":"manual"}],"en":[{"def":"margin; border","tag":["computing"],"src":"enwikt"},{"def":"ruler (measuring or drawing device)","src":"enwikt"}],"syn":["garisan tepi","pembaris"],"pri":8}
 {"id":"ms_jidat","k":"jidat","pos":["noun"],"ipa":"/d͡ʒi.dat/","ms":[{"def":"Dahi.","tag":["Deli","Jakarta"],"src":"mswikt"}],"en":[{"def":"forehead","note":"part of face above eyebrows","src":"enwikt"}],"pri":14}
 {"id":"ms_Jiddah","k":"Jiddah","pos":["noun"],"en":[{"def":"Jeddah","src":"manual"}],"syn":["Jeddah"],"pri":0}
 {"id":"ms_jihad","k":"jihad","pos":["noun"],"ms":[{"def":"Perjuangan pada jalan Allah.","src":"manual"}],"en":[{"def":"jihad","note":"holy war undertaken by Muslims","src":"enwikt"}],"pri":14}
@@ -651,7 +651,7 @@
 {"id":"ms_jodoh","k":"jodoh","pos":["noun","verb"],"ipa":"[ˈd͡ʒodɔh]","forms":["berjodoh","menjodohkan","perjodohan","memperjodohkan","penjodoh","penjodohan","sejodoh"],"comp":["penjodoh bilangan"],"ms":[{"def":"Pasangan hidup yang ditakdirkan.","src":"manual","pos":"noun"},{"def":"Benda yang sepadan.","src":"manual","pos":"noun"}],"en":[{"def":"mate; match; pair","src":"enwikt","pos":"noun"},{"def":"spouse","src":"enwikt","pos":"noun"},{"def":"destiny, fate","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"to pair a noun with its measure word or counter","tag":["~ ''bilangan''","linguistics"],"src":"enwikt","pos":"verb"},{"def":"to pair or match things together","src":"enwikt","pos":"verb"},{"def":"to matchmake","src":"enwikt","pos":"verb"},{"def":"to ship (i.e. pair) between two fictional characters in a fictional romantic relationship","tag":["fandom"],"src":"enwikt","pos":"verb"}],"syn":["pasangan","imbangan","pasangan hidup","nasib","takdir","tuah","pasang","suai"],"ex":[{"ms":"perang berjodoh","en":"combat ending in a tie or draw result (lit. 'matched battle')","src":"enwikt"}],"pri":32}
 {"id":"ms_joget","k":"joget","pos":["noun","verb"],"ipa":"[ˈdʒoˈɡɛt]","forms":["berjoget"],"ms":[{"def":"Sejenis tarian Melayu dengan irama rancak.","src":"mswikt","pos":"noun"},{"def":"Melakukan gerakan badan sebagai hiburan; menari.","src":"mswikt","pos":"verb"}],"en":[{"def":"to dance to joget","src":"enwikt","pos":"verb"},{"def":"to dance to any dance types","src":"enwikt","pos":"verb"},{"def":"a form of upbeat Malay dance and music","src":"enwikt","pos":"noun"}],"pri":22}
 {"id":"ms_joging","k":"joging","pos":["noun"],"ms":[{"def":"Lari perlahan untuk senaman.","src":"manual"}],"en":[{"def":"jogging","note":"form of exercise","src":"enwikt"}],"pri":10}
-{"id":"ms_Johan","k":"Johan","pos":["name"],"ipa":"[d͡ʒo.han]","alt":["Jihan"],"en":[{"def":"a male given name","src":"enwikt"}],"pri":8}
+{"id":"ms_Johan","k":"Johan","pos":["name"],"ipa":"[d͡ʒo.han]","alt":["Jihan"],"ms":[{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"a male given name","src":"enwikt"}],"pri":8}
 {"id":"ms_johan","k":"johan","pos":["noun"],"ipa":"/d͡ʒohan/","forms":["kejohanan"],"comp":["naib johan","johan pahlawan","johan arifin","johan tinju"],"ms":[{"def":"Pemenang tempat pertama.","src":"manual"},{"def":"Dunia.","src":"manual"}],"en":[{"def":"world","tag":["archaic"],"src":"enwikt"},{"def":"champion, winner (in a championship, competition, tournament, etc.)","src":"enwikt"}],"syn":["alam","dunia","juara","pemenang"],"pri":17}
 {"id":"ms_johan_pahlawan","k":"johan pahlawan","pos":["noun"],"en":[{"def":"great warrior, champion","src":"manual"}],"syn":["johan","pemenang"],"pri":1}
 {"id":"ms_johar","k":"johar","pos":["noun"],"en":[{"def":"Senna siamea; Siamese cassia","src":"enwikt"}],"syn":["guah hitam"],"pri":6}
@@ -738,11 +738,11 @@
 {"id":"ms_Jumaat","k":"Jumaat","pos":["name"],"ipa":"/d͡ʒuˈmaˈat̚/","forms":["berjumaat"],"ms":[{"def":"Hari di antara hari Khamis dan Sabtu.","src":"mswikt"}],"en":[{"def":"Friday (day of the week)","src":"enwikt"}],"pri":24}
 {"id":"ms_jumaat","k":"jumaat","pos":["noun"],"ms":[{"def":"Minggu.","src":"manual"},{"def":"Hari kelima selepas Ahad; hari umat Islam bersolat jemaah.","src":"manual"}],"en":[{"def":"week","note":"period of seven days","src":"enwikt"}],"pri":28}
 {"id":"ms_Jumaat_Agung","k":"Jumaat Agung","pos":["noun"],"ms":[{"def":"Hari Jumaat sebelum Paskah; hari suci Kristian yang diperuntukkan untuk memperingati penyaliban Yesus.","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"Good Friday","src":"enwikt"}],"syn":["Jumaat Besar"],"pri":9}
-{"id":"ms_jumantan","k":"jumantan","pos":["noun"],"en":[{"def":"emerald","note":"gemstone","src":"enwikt"}],"pri":8}
+{"id":"ms_jumantan","k":"jumantan","pos":["noun"],"ms":[{"def":"Zamrud.","src":"manual"}],"en":[{"def":"emerald","note":"gemstone","src":"enwikt"}],"pri":8}
 {"id":"ms_jumbai","k":"jumbai","pos":["noun"],"en":[{"def":"tassel, fringe","src":"manual"}],"pri":2}
 {"id":"ms_jumbo","k":"jumbo","pos":["adj"],"en":[{"def":"jumbo, giant","src":"manual"}],"syn":["raksasa","gergasi"],"pri":1}
 {"id":"ms_jumhur","k":"jumhur","pos":["noun"],"en":[{"def":"the majority","src":"enwikt"}],"pri":6}
-{"id":"ms_jumjumah","k":"jumjumah","pos":["noun"],"en":[{"def":"skull","note":"bones of the head: cranium and mandible","src":"enwikt"}],"pri":8}
+{"id":"ms_jumjumah","k":"jumjumah","pos":["noun"],"ms":[{"def":"Tengkorak.","src":"manual"}],"en":[{"def":"skull","note":"bones of the head: cranium and mandible","src":"enwikt"}],"pri":8}
 {"id":"ms_jumlah","k":"jumlah","pos":["noun"],"ipa":"/ˈd͡ʒumlah/","forms":["berjumlah","menjumlahkan","menjumlah","penjumlahan","penjumlah","terjumlah"],"comp":["jumlah keseluruhan","jumlah penduduk","jumlah wang"],"ms":[{"def":"Bilangan atau banyaknya kesemua sesuatu.","src":"manual"},{"def":"Hasil campuran beberapa nombor.","src":"manual"}],"en":[{"def":"sum; total","src":"enwikt"}],"pri":56}
 {"id":"ms_jumpa","k":"jumpa","pos":["verb"],"forms":["berjumpa","perjumpaan","menjumpai","terjumpa"],"ms":[{"def":"Bersua dengan seseorang.","src":"manual"},{"def":"Mendapat sesuatu yang dicari.","src":"manual"}],"en":[{"def":"to meet; to encounter","src":"enwikt"}],"ex":[{"ms":"Sampai jumpa nanti!","en":"See you later!","src":"enwikt"}],"pri":37}
 {"id":"ms_jumpaan","k":"jumpaan","pos":["noun"],"en":[{"def":"find, discovery","src":"manual"},{"def":"meeting","src":"manual"}],"syn":["menemukan","menjumpai"],"pri":3}
@@ -774,11 +774,11 @@
 {"id":"ms_juruanalisis","k":"juruanalisis","pos":["noun"],"en":[{"def":"analyst","src":"manual"}],"syn":["penganalisis"],"pri":1}
 {"id":"ms_juruanimasi","k":"juruanimasi","pos":["noun"],"root":"animasi","ms":[{"def":"Orang yang menghasilkan karya animasi serta kartun.","src":"mswikt"}],"en":[{"def":"animator","note":"Orang yang menghasilkan animasi","src":"mswikt"}],"pri":8}
 {"id":"ms_juruaudit","k":"juruaudit","pos":["noun"],"root":"audit","ms":[{"def":"Orang yang terlibat dalam audit bagi suatu akaun harta.","tag":["perakaunan"],"src":"mswikt"}],"en":[{"def":"auditor","note":"one who audits bookkeeping accounts","src":"enwikt"}],"pri":15}
-{"id":"ms_juruazan","k":"juruazan","pos":["noun"],"en":[{"def":"muezzin","note":"person who issues call to prayer","src":"enwikt"}],"pri":8}
+{"id":"ms_juruazan","k":"juruazan","pos":["noun"],"ms":[{"def":"Orang yang melaungkan azan.","src":"manual"}],"en":[{"def":"muezzin","note":"person who issues call to prayer","src":"enwikt"}],"pri":8}
 {"id":"ms_juru_bahasa","k":"juru bahasa","pos":["noun"],"en":[{"def":"alternative form of jurubahasa","of":"jurubahasa","src":"enwikt"}],"pri":2}
 {"id":"ms_jurubahasa","k":"jurubahasa","pos":["noun"],"root":"bahasa","alt":["juru bahasa"],"ms":[{"def":"Orang yang menterjemahkan kata-kata atau percakapan orang lain.","src":"mswikt"}],"en":[{"def":"interpreter","src":"enwikt"}],"syn":["pentafsir","penterjemah"],"pri":14}
-{"id":"ms_jurubang","k":"jurubang","pos":["noun"],"en":[{"def":"muezzin","note":"person who issues call to prayer","src":"enwikt"}],"pri":8}
-{"id":"ms_jurubank","k":"jurubank","pos":["noun"],"en":[{"def":"banker","note":"one who conducts the business of banking","src":"enwikt"}],"pri":8}
+{"id":"ms_jurubang","k":"jurubang","pos":["noun"],"ms":[{"def":"Orang yang melaungkan azan.","src":"manual"}],"en":[{"def":"muezzin","note":"person who issues call to prayer","src":"enwikt"}],"pri":8}
+{"id":"ms_jurubank","k":"jurubank","pos":["noun"],"ms":[{"def":"Orang yang menguruskan bank.","src":"manual"}],"en":[{"def":"banker","note":"one who conducts the business of banking","src":"enwikt"}],"pri":8}
 {"id":"ms_jurubicara","k":"jurubicara","pos":["noun"],"en":[{"def":"spokesman","src":"wn"}],"pri":1}
 {"id":"ms_jurubina","k":"jurubina","pos":["noun"],"root":"bina","ms":[{"def":"Orang yang dilantik untuk melakar dan mereka bentuk bangunan serta menyelia pembinaan bangunan dilakar.","src":"mswikt"}],"en":[{"def":"architect","note":"designer of buildings","src":"enwikt"}],"syn":["arkitek","pereka bentuk"],"pri":15}
 {"id":"ms_jurucakap","k":"jurucakap","pos":["noun"],"root":"cakap","ms":[{"def":"Orang yang dilantik untuk menyampaikan ucapan sebagai wakil pihak yang melantiknya.","src":"mswikt"}],"en":[{"def":"spokesperson","note":"person who acts as the voice of a group of people","src":"enwikt"}],"pri":14}
@@ -833,7 +833,7 @@
 {"id":"ms_jus_oren","k":"jus oren","pos":["noun"],"ms":[{"def":"Jus minuman yang terbit daripada buah oren.","src":"mswikt"}],"en":[{"def":"orange juice","note":"juice of squeezed oranges","src":"enwikt"}],"pri":14}
 {"id":"ms_justeru_itu","k":"justeru itu","pos":["adv"],"en":[{"def":"hence","note":"as a result, therefore","src":"enwikt"}],"pri":8}
 {"id":"ms_justifikasi","k":"justifikasi","pos":["noun"],"ipa":"/d͡ʒastifikasi/","forms":["justifikasikan","dijustifikasikan","menjustifikasikan"],"ms":[{"def":"Alasan yang wajar.","src":"manual"}],"en":[{"def":"justification","src":"enwikt"}],"pri":8}
-{"id":"ms_justifikasikan","k":"justifikasikan","pos":["verb"],"ipa":"/d͡ʒastifikasikan/","root":"justifikasi","en":[{"def":"to justify","tag":["transitive"],"src":"enwikt"}],"pri":8}
+{"id":"ms_justifikasikan","k":"justifikasikan","pos":["verb"],"ipa":"/d͡ʒastifikasikan/","root":"justifikasi","ms":[{"def":"Berikan alasan yang wajar.","src":"manual"}],"en":[{"def":"to justify","tag":["transitive"],"src":"enwikt"}],"pri":8}
 {"id":"ms_juta","k":"juta","pos":["num"],"ipa":"/d͡ʒu.ta/","forms":["sejuta","jutawan","jutaan"],"ms":[{"def":"Seribu ribu, 1,000,000.","src":"mswikt"}],"en":[{"def":"million","src":"enwikt"}],"pri":39}
 {"id":"ms_jutaan","k":"jutaan","pos":["num"],"root":"juta","ms":[{"def":"Beberapa juta sesuatu.","src":"mswikt"}],"pri":6}
 {"id":"ms_jutawan","k":"jutawan","pos":["noun"],"root":"juta","ms":[{"def":"Seseorang dengan nilai harta sekurang-kurangya satu juta dalam unit mata wang (lazimnya dolar Amerika sebagai ukuran piawai).","src":"mswikt"}],"en":[{"def":"millionaire","src":"enwikt"},{"def":"billionaire","src":"enwikt"}],"pri":15}

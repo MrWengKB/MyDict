@@ -48,7 +48,7 @@
 {"id":"ms_Venis","k":"Venis","pos":["name"],"ipa":"/venis/","en":[{"def":"Venice, a city","src":"enwikt"}],"pri":5}
 {"id":"ms_ventilasi","k":"ventilasi","pos":["noun"],"en":[{"def":"ventilation, airing","src":"wn"}],"pri":2}
 {"id":"ms_ventilator","k":"ventilator","pos":["noun"],"en":[{"def":"ventilator","src":"wn"}],"syn":["kipas angin"],"pri":1}
-{"id":"ms_ventrikel","k":"ventrikel","pos":["noun"],"en":[{"def":"ventricle","note":"one of two lower chambers of the heart","src":"enwikt"}],"pri":8}
+{"id":"ms_ventrikel","k":"ventrikel","pos":["noun"],"ms":[{"def":"Ruang bawah jantung.","src":"manual"}],"en":[{"def":"ventricle","note":"one of two lower chambers of the heart","src":"enwikt"}],"pri":8}
 {"id":"ms_ventrilokuisme","k":"ventrilokuisme","pos":["noun"],"en":[{"def":"ventriloquism, ventriloquy","src":"wn"}],"pri":1}
 {"id":"ms_Venus","k":"Venus","pos":["name"],"en":[{"def":"Venus","note":"goddess","src":"enwikt"}],"pri":5}
 {"id":"ms_verba","k":"verba","pos":["noun"],"en":[{"def":"verb","src":"wn","tag":["Indonesian"]}],"syn":["kata kerja"],"pri":1}
@@ -79,7 +79,7 @@
 {"id":"ms_videografik","k":"videografik","pos":["noun"],"en":[{"def":"videographic","note":"video recording","src":"enwikt"}],"pri":8}
 {"id":"ms_videokan","k":"videokan","pos":["verb"],"root":"video","en":[{"def":"bare form of memvideokan","of":"memvideokan","src":"enwikt"}],"pri":2}
 {"id":"ms_video_muzik","k":"video muzik","pos":["noun"],"en":[{"def":"music video","note":"motion picture accompanying a song","src":"enwikt"}],"pri":8}
-{"id":"ms_video_siar","k":"video siar","pos":["noun"],"ipa":"[vi.di.jo si.ja(r)]","en":[{"def":"a vodcast","tag":["uncommon","official"],"src":"enwikt"}],"syn":["audio siar","siniar"],"pri":8}
+{"id":"ms_video_siar","k":"video siar","pos":["noun"],"ipa":"[vi.di.jo si.ja(r)]","ms":[{"def":"Rancangan video bersiri di internet.","src":"manual"}],"en":[{"def":"a vodcast","tag":["uncommon","official"],"src":"enwikt"}],"syn":["audio siar","siniar"],"pri":8}
 {"id":"ms_Vienna","k":"Vienna","pos":["name"],"en":[{"def":"Vienna","note":"capital of Austria","src":"enwikt"}],"pri":5}
 {"id":"ms_Vientiane","k":"Vientiane","pos":["name"],"en":[{"def":"Vientiane","note":"capital of Laos","src":"enwikt"}],"pri":5}
 {"id":"ms_Viet_Nam","k":"Viet Nam","pos":["noun"],"en":[{"def":"Vietnam","src":"manual"}],"syn":["Vietnam"],"pri":0}

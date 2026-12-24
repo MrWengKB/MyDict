@@ -57,7 +57,7 @@
 {"id":"ms_udang_harimau","k":"udang harimau","ms":[{"def":"Udang besar yang berbelang.","src":"manual"}],"en":[{"def":"Giant tiger prawn (Penaeus monodon","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_udang_kara","k":"udang kara","pos":["noun"],"ms":[{"def":"Udang laut yang besar.","src":"manual"}],"en":[{"def":"lobster","note":"crustacean","src":"enwikt"}],"pri":9}
 {"id":"ms_udang_ketak","k":"udang ketak","pos":["noun"],"en":[{"def":"Moreton Bay bug","note":"Thenus orientalis","src":"enwikt"}],"pri":8}
-{"id":"ms_udang_lipan","k":"udang lipan","pos":["noun"],"comp":["udang lipan belang","udang lipan merah"],"en":[{"def":"mantis shrimp","src":"enwikt"}],"pri":8}
+{"id":"ms_udang_lipan","k":"udang lipan","pos":["noun"],"comp":["udang lipan belang","udang lipan merah"],"ms":[{"def":"Udang laut yang kakinya seperti lipan.","src":"manual"}],"en":[{"def":"mantis shrimp","src":"enwikt"}],"pri":8}
 {"id":"ms_udang_lipan_belang","k":"udang lipan belang","en":[{"def":"Zebra mantis shrimp (Lysiosquillia maculata)","src":"enwikt"}],"pri":6}
 {"id":"ms_udang_lipan_merah","k":"udang lipan merah","en":[{"def":"Peacock mantis shrimp (Odontodactylua scyllarus)","src":"enwikt"}],"pri":6}
 {"id":"ms_udang_lubuk","k":"udang lubuk","pos":["noun"],"en":[{"def":"Moreton Bay bug","note":"Thenus orientalis","src":"enwikt"}],"pri":8}
@@ -93,7 +93,7 @@
 {"id":"ms_uji_kaji","k":"uji kaji","pos":["noun"],"ms":[{"def":"Suatu ujian yang dilakukan untuk mengesahkan satu andaian awal berdasarkan pemerhatian atau kajian awal (hipotesis).","src":"mswikt"}],"en":[{"def":"research","src":"enwikt"}],"syn":["ujian","eksperimen","pengujikajian"],"pri":15}
 {"id":"ms_uji_koyak","k":"uji koyak","en":[{"def":"tear test","src":"enwikt"}],"pri":6}
 {"id":"ms_ujong","k":"ujong","pos":["adj","noun"],"en":[{"def":"obsolete spelling of ujung","tag":["pre-1972"],"src":"enwikt","of":"ujung","pos":"adj"}],"pri":2}
-{"id":"ms_ujrah","k":"ujrah","pos":["noun"],"ipa":"[ud͡ʒ(ə)rah]","alt":["ujrat"],"en":[{"def":"salary (fixed amount of money paid on monthly or annual basis)","src":"enwikt"}],"syn":["gaji"],"pri":8}
+{"id":"ms_ujrah","k":"ujrah","pos":["noun"],"ipa":"[ud͡ʒ(ə)rah]","alt":["ujrat"],"ms":[{"def":"Upah.","src":"manual"}],"en":[{"def":"salary (fixed amount of money paid on monthly or annual basis)","src":"enwikt"}],"syn":["gaji"],"pri":8}
 {"id":"ms_ujrat","k":"ujrat","pos":["noun"],"ipa":"[ud͡ʒ(ə)rat]","en":[{"def":"alternative form of ujrah","of":"ujrah","src":"enwikt"}],"pri":2}
 {"id":"ms_ujud","k":"ujud","pos":["noun"],"en":[{"def":"existence, form","src":"manual"}],"pri":1}
 {"id":"ms_ujung","k":"ujung","pos":["adj","noun"],"forms":["ujungan"],"alt":["ujong"],"en":[{"def":"alternative form of hujung","of":"hujung","src":"enwikt","pos":"adj"}],"pri":3}
@@ -132,14 +132,14 @@
 {"id":"ms_ular_kapak","k":"ular kapak","en":[{"def":"viper","src":"enwikt"}],"pri":6}
 {"id":"ms_ular_kapak_bakau","k":"ular kapak bakau","pos":["noun"],"en":[{"def":"shore pit viper","note":"Trimeresurus purpureomaculatus","src":"enwikt"}],"pri":8}
 {"id":"ms_ular_laju","k":"ular laju","en":[{"def":"racer","src":"enwikt"}],"pri":6}
-{"id":"ms_ular_laut","k":"ular laut","en":[{"def":"sea snake","src":"enwikt"}],"pri":8}
+{"id":"ms_ular_laut","k":"ular laut","ms":[{"def":"Ular berbisa yang hidup di laut.","src":"manual"}],"en":[{"def":"sea snake","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_ular_lidi","k":"ular lidi","en":[{"def":"bronzeback","src":"enwikt"}],"pri":6}
-{"id":"ms_ular_mengiang","k":"ular mengiang","pos":["noun"],"en":[{"def":"rainbow (multicoloured arch in the sky)","tag":["Minangkabau"],"src":"enwikt"}],"pri":8}
+{"id":"ms_ular_mengiang","k":"ular mengiang","pos":["noun"],"ms":[{"def":"Pelangi.","src":"manual"}],"en":[{"def":"rainbow (multicoloured arch in the sky)","tag":["Minangkabau"],"src":"enwikt"}],"pri":8}
 {"id":"ms_ular_naga","k":"ular naga","en":[{"def":"sea serpent","src":"enwikt"}],"pri":6}
-{"id":"ms_ular_orok-orok","k":"ular orok-orok","en":[{"def":"rattlesnake","src":"enwikt"}],"pri":8}
+{"id":"ms_ular_orok-orok","k":"ular orok-orok","ms":[{"def":"Ular berbisa yang ekornya berbunyi.","src":"manual"}],"en":[{"def":"rattlesnake","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_ular_padi","k":"ular padi","en":[{"def":"small harmless ricefield snake","src":"enwikt"}],"pri":6}
 {"id":"ms_ular_sampah","k":"ular sampah","en":[{"def":"wolf snake","src":"enwikt"}],"pri":6}
-{"id":"ms_ular_sawa","k":"ular sawa","pos":["noun"],"en":[{"def":"python","src":"enwikt"}],"pri":8}
+{"id":"ms_ular_sawa","k":"ular sawa","pos":["noun"],"ms":[{"def":"Ular besar yang membelit mangsanya.","src":"manual"}],"en":[{"def":"python","src":"enwikt"}],"pri":8}
 {"id":"ms_ular_sawa_rendam","k":"ular sawa rendam","pos":["noun"],"en":[{"def":"Python reticulatus, reticulated python","src":"wn"}],"pri":1}
 {"id":"ms_ular_tedung","k":"ular tedung","en":[{"def":"cobra","src":"enwikt"}],"pri":7}
 {"id":"ms_Ular_Tedung_India","k":"Ular Tedung India","pos":["noun"],"en":[{"def":"Indian cobra, Naja naja","src":"wn"}],"pri":0}
@@ -167,7 +167,7 @@
 {"id":"ms_ulir","k":"ulir","pos":["noun"],"en":[{"def":"screw thread","src":"manual"}],"pri":7}
 {"id":"ms_ulir_skru","k":"ulir skru","pos":["noun"],"ms":[{"def":"Ulir, bebenang atau ukiran pada skru yang membolehkan skru dipusing dipasang.","tag":["kejuruteraan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_ulit","k":"ulit","pos":["verb"],"ipa":"[ulɪt, -let, -le̞t]","forms":["menguliti","mengulit","pengulit","berulit","diulit","diulit-ulit","diuliti","diulitkan","mengulit-ulit","mengulitkan","terulit"],"ms":[{"def":"Dodoi atau tidurkan.","src":"manual"}],"en":[{"def":"to croon (someone to sleep)","src":"enwikt"},{"def":"to sleep with","src":"enwikt"}],"pri":12}
-{"id":"ms_ulna","k":"ulna","pos":["noun"],"en":[{"def":"ulna","note":"bone of the forearm","src":"enwikt"}],"syn":["tulang hasta"],"pri":8}
+{"id":"ms_ulna","k":"ulna","pos":["noun"],"ms":[{"def":"Tulang hasta.","src":"manual"}],"en":[{"def":"ulna","note":"bone of the forearm","src":"enwikt"}],"syn":["tulang hasta"],"pri":8}
 {"id":"ms_ulong","k":"ulong","pos":["pron"],"ms":[{"def":"Abang","tag":["Rokan Hulu"],"src":"mswikt"}],"ex":[{"ms":"Ko nyo ulong aku","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_ulou_ulou","k":"ulou ulou","pos":["noun"],"ms":[{"def":"Bahan penghias tabak; terbuat dari kertas mengkilap (kertas manila) yang ditebuk","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_ulser","k":"ulser","pos":["noun"],"en":[{"def":"ulcer","note":"open sore","src":"enwikt"}],"syn":["borok"],"pri":8}
@@ -195,7 +195,7 @@
 {"id":"ms_umbi","k":"umbi","pos":["noun"],"ipa":"/umbi/","forms":["pengumbian","umbi-umbian"],"comp":["akar umbi"],"ms":[{"def":"Bahagian tumbuhan di dalam tanah yang membesar dan menyimpan makanan.","src":"manual"}],"en":[{"def":"tuber","src":"enwikt"},{"def":"corm (underground stem of plant)","src":"enwikt"}],"pri":13}
 {"id":"ms_umbisi","k":"umbisi","pos":["noun"],"en":[{"def":"corm","src":"wn"}],"pri":7}
 {"id":"ms_umbra","k":"umbra","pos":["noun"],"en":[{"def":"umbra","src":"wn"}],"syn":["penumbra"],"pri":1}
-{"id":"ms_umbut","k":"umbut","pos":["noun","verb"],"forms":["mengumbut","berumbut","diumbut","terumbut"],"en":[{"def":"edible palm pith; palm cabbage; the soft heart of the upper portion of a palm","src":"enwikt","pos":"noun"},{"def":"to pull out gently","src":"enwikt","pos":"verb"},{"def":"to raise the line slightly in fishing","src":"enwikt","pos":"verb"}],"pri":8}
+{"id":"ms_umbut","k":"umbut","pos":["noun","verb"],"forms":["mengumbut","berumbut","diumbut","terumbut"],"ms":[{"def":"Isi lembut di pucuk pokok palma.","src":"manual","pos":"noun"}],"en":[{"def":"edible palm pith; palm cabbage; the soft heart of the upper portion of a palm","src":"enwikt","pos":"noun"},{"def":"to pull out gently","src":"enwikt","pos":"verb"},{"def":"to raise the line slightly in fishing","src":"enwikt","pos":"verb"}],"pri":8}
 {"id":"ms_umi","k":"umi","pos":["noun"],"ms":[{"def":"Ibuku.","src":"mswikt"}],"pri":6}
 {"id":"ms_ummah","k":"ummah","pos":["noun"],"ipa":"/ummah/","ms":[{"def":"Umat (biasanya dimaksudkan umat Islam).","src":"mswikt"}],"en":[{"def":"community (usually the Muslim community)","src":"enwikt"}],"syn":["umat"],"pri":23}
 {"id":"ms_ummi","k":"ummi","pos":["noun"],"en":[{"def":"mother (Arabic)","src":"manual"}],"pri":1}
@@ -213,7 +213,7 @@
 {"id":"ms_umum","k":"umum","pos":["noun","adj"],"forms":["mengumumkan","pengumuman","seumumnya","umumkan","keumuman","diumumkan"],"ms":[{"def":"Secara keseluruhan; tidak khas; am.","src":"mswikt","pos":"noun"},{"def":"Khalayak ramai; orang banyak; awam.","src":"mswikt","pos":"noun"},{"def":"Diketahui orang ramai; bukan rahsia lagi.","src":"mswikt","pos":"noun"}],"en":[{"def":"public","src":"enwikt","pos":"adj"},{"def":"common, regular","src":"enwikt","pos":"adj"}],"syn":["am","biasa","lazim","awam"],"ex":[{"ms":"untuk tontonan umum","en":"for general viewing","src":"enwikt"},{"ms":"secara umum dikenali sebagai","en":"commonly known as","src":"enwikt"}],"pri":59}
 {"id":"ms_umumkan","k":"umumkan","pos":["verb"],"root":"umum","en":[{"def":"to tell the public, to inform, to make public, to announce","src":"enwikt"},{"def":"(of newspapers, radio, etc.) to publish, to spread","src":"enwikt"}],"ex":[{"ms":"Beliau mengumumkan hari ini bahawa pelajaran sains akan diadakan menerusi televisyen.","en":"He announced today that science lessons are going to be conducted via television.","src":"enwikt"},{"ms":"Keputusan-keputusan lengkap peperiksaan akan diumumkan dlm akhbar-akhbar tempatan.","en":"The complete examination results will be published in local newspapers.","src":"enwikt"}],"pri":6}
 {"id":"ms_umur","k":"umur","pos":["noun"],"forms":["berumur"],"ms":[{"def":"Nilai tempoh seseorang atau sesuatu makhluk telah hidup, lazimnya diukur dalam unit tahun.","src":"mswikt"}],"en":[{"def":"age","src":"enwikt"}],"syn":["usia"],"ex":[{"ms":"Berapa umur anda?","en":"How old are you?","src":"enwikt"}],"pri":48}
-{"id":"ms_-una","k":"-una","pos":["suffix"],"en":[{"def":"-yne","note":"hydrocarbon with triple bonds","src":"enwikt"}],"pri":8}
+{"id":"ms_-una","k":"-una","pos":["suffix"],"ms":[{"def":"Akhiran nama sebatian kimia dengan ikatan ganda tiga.","src":"manual"}],"en":[{"def":"-yne","note":"hydrocarbon with triple bonds","src":"enwikt"}],"pri":8}
 {"id":"ms_unbibium","k":"unbibium","pos":["noun"],"en":[{"def":"unbibium","note":"element","src":"enwikt"}],"pri":8}
 {"id":"ms_unbiheksium","k":"unbiheksium","pos":["noun"],"en":[{"def":"unbihexium","note":"element","src":"enwikt"}],"pri":8}
 {"id":"ms_unbikuadium","k":"unbikuadium","pos":["noun"],"en":[{"def":"unbiquadium","note":"element","src":"enwikt"}],"pri":8}
@@ -248,8 +248,8 @@
 {"id":"ms_undi_pos","k":"undi pos","pos":["noun"],"ms":[{"def":"Undi yang dibuat di luar kawasan pilihan raya (mis. oleh sebab mastautin di luar) lalu dihantar ke kawasan berlakunya pilihan raya.","src":"mswikt"}],"pri":6}
 {"id":"ms_undi_proksi","k":"undi proksi","en":[{"def":"proxy vote","src":"enwikt"}],"pri":6}
 {"id":"ms_undi_rosak","k":"undi rosak","pos":["noun"],"ms":[{"def":"Undian yang tidak dapat dikira sebagai sah.","src":"mswikt"}],"pri":6}
-{"id":"ms_undi_tidak_percaya","k":"undi tidak percaya","pos":["noun"],"en":[{"def":"vote of no confidence","note":"parliamentary motion","src":"enwikt"}],"pri":8}
-{"id":"ms_unduk-unduk","k":"unduk-unduk","pos":["noun"],"en":[{"def":"sea horse","note":"fish","src":"enwikt"}],"pri":8}
+{"id":"ms_undi_tidak_percaya","k":"undi tidak percaya","pos":["noun"],"ms":[{"def":"Undi untuk menolak kepimpinan seseorang.","src":"manual"}],"en":[{"def":"vote of no confidence","note":"parliamentary motion","src":"enwikt"}],"pri":8}
+{"id":"ms_unduk-unduk","k":"unduk-unduk","pos":["noun"],"ms":[{"def":"Kuda laut.","src":"manual"}],"en":[{"def":"sea horse","note":"fish","src":"enwikt"}],"pri":8}
 {"id":"ms_undur","k":"undur","pos":["verb"],"ipa":"/undo(r)/","forms":["berundur","mengundurkan","pengunduran","mengundur","undur-undur","diundur","diundurkan","pengundur","terundur","undurkan"],"comp":["undur-undur"],"ms":[{"def":"Berjalan atau pergi ke belakang; secara terbalik daripada arah asal.","src":"mswikt"},{"def":"Menjauhkan diri daripada sesuatu tempat.","src":"mswikt"}],"en":[{"def":"to retreat","src":"enwikt"},{"def":"to move backwards","src":"enwikt"}],"syn":["berundur","mengundur"],"pri":21}
 {"id":"ms_undur-undur","k":"undur-undur","pos":["noun"],"root":"undur","ms":[{"def":"Larva serangga yang berjalan mengundur di pasir.","src":"manual"}],"en":[{"def":"antlion","note":"nocturnal insects","src":"enwikt"}],"pri":8}
 {"id":"ms_unggas","k":"unggas","pos":["noun"],"ms":[{"def":"Burung; kelompok haiwan Aves.","src":"mswikt"}],"en":[{"def":"bird, fowl","src":"manual"}],"pri":7}
@@ -310,7 +310,7 @@
 {"id":"ms_untok","k":"untok","pos":["conj"],"ms":[{"def":"Ejaan usang bagi untuk","tag":["ejaan 1924–1972"],"of":"untuk","src":"mswikt"}],"pri":8}
 {"id":"ms_untong","k":"untong","pos":["adj"],"ms":[{"def":"Ejaan usang bagi untung","tag":["ejaan 1924–1972"],"of":"untung","src":"mswikt"}],"pri":2}
 {"id":"ms_untuk","k":"untuk","pos":["prep"],"ipa":"/untoʔ/","forms":["diperuntukkan","peruntukan","menguntukkan"],"comp":["untuk apa","untuk selamanya","untuk sementara","untuk diri","untuk semua","untuk tujuan","untuk yang terbaik","untukmu","untuknya"],"ms":[{"def":"Kata hubung yang menandakan tujuan suatu benda dibuat.","src":"mswikt"}],"en":[{"def":"for (intended for; directed at; belonging to)","src":"enwikt"},{"def":"to; in order to; for the purpose of (indicating the aim or goal of an action)","src":"enwikt"},{"def":"for (indicating a specific duration of time)","src":"enwikt"},{"def":"as (in the capacity of; to be)","src":"enwikt"}],"syn":["bagi","demi","selama","sebagai"],"ex":[{"ms":"Saya pergi ke hospital untuk melawatnya.","src":"mswikt","s":0},{"ms":"Hadiah ini untuk kamu.","en":"This gift is for you.","src":"enwikt"},{"ms":"Kita makan untuk hidup.","en":"We eat to live.","src":"enwikt"},{"ms":"Dia datang ke sini untuk berjumpa awak.","en":"He came here to meet you.","src":"enwikt"},{"ms":"Saya akan bercuti untuk dua minggu.","en":"I will be on vacation for two weeks.","src":"enwikt"},{"ms":"Dia dipilih untuk menjadi ketua.","en":"He was chosen to be (as) the leader.","src":"enwikt"}],"pri":81}
-{"id":"ms_untuk_apa","k":"untuk apa","en":[{"def":"what for; why","src":"enwikt"}],"pri":8}
+{"id":"ms_untuk_apa","k":"untuk apa","ms":[{"def":"Dengan tujuan apa.","src":"manual"}],"en":[{"def":"what for; why","src":"enwikt"}],"pri":8,"pos":["adv"]}
 {"id":"ms_untuk_rekod","k":"untuk rekod","pos":["phrase"],"en":[{"def":"for the record","tag":["idiomatic"],"src":"enwikt"}],"pri":8}
 {"id":"ms_untuk_selamanya","k":"untuk selamanya","en":[{"def":"forever","src":"enwikt"}],"pri":6}
 {"id":"ms_untuk_sementara","k":"untuk sementara","en":[{"def":"for a while; temporary","src":"enwikt"}],"pri":6}
@@ -338,7 +338,7 @@
 {"id":"ms_upacara_konvokesyen","k":"upacara konvokesyen","pos":["noun"],"en":[{"def":"commencement","note":"graduation ceremony","src":"enwikt"}],"pri":8}
 {"id":"ms_upachara","k":"upachara","pos":["noun"],"ipa":"/u.pa.t͡ʃa.ra/","ms":[{"def":"Ejaan usang bagi upacara","tag":["ejaan sekolah"],"of":"upacara","src":"mswikt"}],"ex":[{"ms":"Mĕnggĕlĕtar badan Sindabad mĕlihat upachara yang dahshat, dan kĕjam itu.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_upah","k":"upah","pos":["noun","verb"],"ipa":"/upah/","forms":["mengupah","upahan","berupah","diupah","pengupah"],"comp":["orang upah"],"ms":[{"def":"Bayaran atas kerja yang dilakukan.","src":"manual","pos":"noun"}],"en":[{"def":"wage; compensation; a specified amount of money that is given to someone for doing a certain task","src":"enwikt","pos":"noun"},{"def":"to pay someone a wage or an upah","src":"enwikt","pos":"verb"}],"syn":["bayaran","pendapatan","gaji","bayar"],"ex":[{"ms":"Aku dapat upah RM20 sejam bila aku kerja sebagai pelayan dekat kedai makan tu.","en":"I got a wage of RM20 an hour working as a waiter at that restaurant.","src":"enwikt"},{"ms":"Saya mengupah pekerja saya sebanyak RM6 sejam.","en":"I pay my employees RM6 an hour.","src":"enwikt"}],"pri":25}
-{"id":"ms_upahan","k":"upahan","pos":["noun"],"root":"upah","en":[{"def":"hire","note":"the state of being hired, or having a job; employment","src":"enwikt"}],"pri":8}
+{"id":"ms_upahan","k":"upahan","pos":["noun"],"root":"upah","ms":[{"def":"Orang atau barang yang diupah atau disewa.","src":"manual"}],"en":[{"def":"hire","note":"the state of being hired, or having a job; employment","src":"enwikt"}],"pri":8}
 {"id":"ms_Upanishads","k":"Upanishads","pos":["noun"],"en":[{"def":"Upanishads","src":"manual"}],"pri":0}
 {"id":"ms_uparaja","k":"uparaja","pos":["noun"],"ms":[{"def":"Wakil raja di wilayah jajahan.","src":"manual"}],"en":[{"def":"crown prince","note":"next king","src":"enwikt"},{"def":"viceroy","note":"governor of a country","src":"enwikt"}],"pri":9}
 {"id":"ms_upas","k":"upas","pos":["noun"],"comp":["pokok upas"],"ms":[{"def":"Sejenis pokok beracun, Antiaris toxicaria.","src":"mswikt"},{"def":"Racun yang berasal daripada pokok ini.","src":"mswikt"}],"en":[{"def":"upas (poison from Antiaris toxicaria)","src":"enwikt"},{"def":"upas (poison from Strychnos tieute)","src":"enwikt"}],"syn":["ipuh","ipoh"],"pri":15}
@@ -432,8 +432,8 @@
 {"id":"ms_UTAR","k":"UTAR","pos":["name"],"en":[{"def":"acronym of Universiti Tunku Abdul Rahman (Tunku Abdul Rahman University)","src":"enwikt"}],"pri":4}
 {"id":"ms_utara","k":"utara","pos":["verb","noun","adj"],"forms":["mengutarakan"],"comp":["angin utara","utara barat laut","utara timur laut","bintang utara","musim utara","utara semata timur"],"alt":["utară"],"ms":[{"def":"[melahirkan apa yang tersemat di hati (pendapat, fikiran), mengatakan, menyatakan.","src":"mswikt","pos":"verb"},{"def":"Mengemukakan (cadangan), membentangkan, mencadangkan.","src":"mswikt","pos":"verb"},{"def":"Menunjukkan (berkenaan jarum jam).","src":"mswikt","pos":"verb"}],"en":[{"def":"north (compass point)","src":"enwikt","pos":"noun"},{"def":"north (of or pertaining to the north)","src":"enwikt","pos":"adj"},{"def":"north (toward the north)","src":"enwikt","pos":"adj"},{"def":"north (meteorology: of wind, from the north)","src":"enwikt","pos":"adj"}],"syn":["laut"],"ex":[{"ms":"Banyak sekali yang dapat dibicarakan dan diutarakan mengenai novel ini.","src":"mswikt","s":0},{"ms":"Dia mengutarakan supaya Amerika tidak lagi cuba mencampuri hal urusan di seluruh dunia.","src":"mswikt","s":1}],"pri":57}
 {"id":"ms_utară","k":"utară","pos":["noun","adj"],"ms":[{"def":"Ejaan lama bagi \"utara\".","src":"manual","pos":"noun"}],"en":[{"def":"obsolete spelling of utara","tag":["pre-1972"],"src":"enwikt","of":"utara","pos":"noun"}],"pri":12}
-{"id":"ms_utara_barat_laut","k":"utara barat laut","pos":["noun"],"en":[{"def":"north-northwest","note":"compass point","src":"enwikt"}],"pri":8}
-{"id":"ms_utara_timur_laut","k":"utara timur laut","pos":["noun"],"en":[{"def":"north-northeast","note":"compass point","src":"enwikt"}],"pri":8}
+{"id":"ms_utara_barat_laut","k":"utara barat laut","pos":["noun"],"ms":[{"def":"Arah antara utara dengan barat laut.","src":"manual"}],"en":[{"def":"north-northwest","note":"compass point","src":"enwikt"}],"pri":8}
+{"id":"ms_utara_timur_laut","k":"utara timur laut","pos":["noun"],"ms":[{"def":"Arah antara utara dengan timur laut.","src":"manual"}],"en":[{"def":"north-northeast","note":"compass point","src":"enwikt"}],"pri":8}
 {"id":"ms_Utarid","k":"Utarid","pos":["name"],"ms":[{"def":"Planet yang paling dekat dengan Matahari dalam Sistem Suria.","src":"mswikt"}],"en":[{"def":"Mercury (planet)","src":"enwikt"}],"pri":14}
 {"id":"ms_utas","k":"utas","pos":["clf","noun","adj"],"ms":[{"def":"Penjodoh bilangan benda yang berurai","src":"mswikt","pos":"clf"},{"def":"Tali","src":"mswikt","pos":"clf"},{"def":"Seorang yang pakar dalam bidangnya; ahli, tukang.","tag":["usang"],"src":"mswikt","pos":"noun"}],"en":[{"def":"strand, string","src":"manual","pos":"noun"},{"def":"skilled, expert","src":"manual","pos":"adj"}],"syn":["lembar"],"pri":19}
 {"id":"ms_uterus","k":"uterus","pos":["noun"],"ipa":"/utərus/","ms":[{"def":"Rahim.","src":"manual"}],"en":[{"def":"womb, uterus","tag":["anatomy"],"src":"enwikt"}],"syn":["peranakan","kandung","kandungan","rahim"],"pri":14}

@@ -18,7 +18,7 @@
 {"id":"ms_Edo","k":"Edo","pos":["noun"],"en":[{"def":"Edo","src":"manual"}],"pri":0}
 {"id":"ms_ee","k":"ee","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan rasa jijik.","src":"manual"}],"en":[{"def":"ugh","note":"to express disgust","src":"enwikt"}],"pri":17}
 {"id":"ms_ef","k":"ef","pos":["noun"],"en":[{"def":"name of the letter F","src":"enwikt"}],"pri":8}
-{"id":"ms_efek","k":"efek","pos":["noun"],"en":[{"def":"effect","note":"special effect in film","src":"enwikt"}],"pri":8}
+{"id":"ms_efek","k":"efek","pos":["noun"],"ms":[{"def":"Kesan.","src":"manual"}],"en":[{"def":"effect","note":"special effect in film","src":"enwikt"}],"pri":8}
 {"id":"ms_efektif","k":"efektif","pos":["adj"],"en":[{"def":"effective, effectual, efficacious","tag":["Indonesian"],"src":"wn"}],"syn":["berkesan","mujarab"],"pri":2}
 {"id":"ms_eferen","k":"eferen","pos":["adj"],"en":[{"def":"efferent","note":"carrying away from","src":"enwikt"}],"pri":8}
 {"id":"ms_Efesus","k":"Efesus","pos":["name"],"en":[{"def":"Ephesus","note":"ancient city","src":"enwikt"}],"pri":5}
@@ -109,7 +109,7 @@
 {"id":"ms_eksploitasi","k":"eksploitasi","pos":["noun"],"en":[{"def":"exploitation","src":"manual"}],"pri":7}
 {"id":"ms_eksplorasi","k":"eksplorasi","pos":["noun"],"en":[{"def":"exploration","src":"manual"}],"syn":["penerokaan"],"pri":1}
 {"id":"ms_ekspo","k":"ekspo","pos":["noun"],"en":[{"def":"exposition, expo, exhibition","src":"wn"}],"syn":["pameran","eksposisi"],"pri":1}
-{"id":"ms_eksponen","k":"eksponen","pos":["noun"],"en":[{"def":"exponent","src":"wn"}],"pri":8}
+{"id":"ms_eksponen","k":"eksponen","pos":["noun"],"ms":[{"def":"Kuasa nombor atau tokoh dalam sesuatu bidang.","src":"manual"}],"en":[{"def":"exponent","src":"wn"}],"pri":8}
 {"id":"ms_eksport","k":"eksport","pos":["noun","verb"],"ipa":"[ɛks.pɔt]","forms":["pengeksportan","pengeksport","dieksport","mengeksport"],"alt":["ekspot"],"ms":[{"def":"Barang yang dihantar untuk dijual ke negara lain.","src":"manual","pos":"noun"},{"def":"Menghantar barang untuk dijual ke negara lain.","src":"manual","pos":"verb"}],"en":[{"def":"Trading goods that are sold to foreign countries; export","src":"enwikt","pos":"noun"},{"def":"the action or process of exporting; exportation, export","src":"enwikt","pos":"noun"},{"def":"to export","src":"enwikt","pos":"verb"},{"def":"to sell goods to a foreign country","tag":["transitive"],"src":"enwikt","pos":"verb"},{"def":"to send (data) from one program to another","tag":["transitive","computing"],"src":"enwikt","pos":"verb"},{"def":"to cause to spread in another part of the world","tag":["transitive"],"src":"enwikt","pos":"verb"}],"syn":["mengeksport","pengeksportan","import"],"ex":[{"ms":"Antara eksport terutama Jepun termasuklah kereta dan litar bersepadu.","en":"Among Japan's main exports include cars and integrated circuits.","src":"enwikt"},{"ms":"Eksport mengatasi import di negara ini.","en":"The export tops the import in this country.","src":"enwikt"},{"ms":"Produk ini dieksport ke China.","en":"This product is exported to China.","src":"enwikt"},{"ms":"Kepercayaan Hinduisme dieksport ke Nusantara dari India.","en":"The Hindu faith was exported to Nusantara from India.","src":"enwikt"}],"pri":32}
 {"id":"ms_eksposisi","k":"eksposisi","pos":["noun"],"en":[{"def":"exposition, expounding","src":"wn"}],"pri":1}
 {"id":"ms_ekspot","k":"ekspot","pos":["noun","verb"],"en":[{"def":"dated form of eksport","tag":["pre-1972"],"src":"enwikt","of":"eksport","pos":"noun"}],"pri":2}
@@ -142,7 +142,7 @@
 {"id":"ms_elak","k":"elak","pos":["verb"],"ipa":"/e.lak/","forms":["mengelak","mengelakkan","elakkan"],"ms":[{"def":"Hindar","tag":["Deli"],"src":"mswikt"}],"en":[{"def":"to avoid","src":"enwikt"}],"syn":["hindar","sisi"],"pri":32}
 {"id":"ms_elakkan","k":"elakkan","pos":["verb"],"root":"elak","ms":[{"def":"Cegah daripada berlaku.","src":"manual"}],"en":[{"def":"to avoid","note":"to keep away from","src":"enwikt"}],"pri":20}
 {"id":"ms_elang","k":"elang","pos":["noun"],"ms":[{"def":"Burung pemangsa berkuku tajam; helang.","src":"manual"}],"en":[{"def":"eagle (Any of several large carnivorous birds in the family Accipitridae)","src":"enwikt"}],"syn":["helang","lang"],"pri":15}
-{"id":"ms_elastik","k":"elastik","pos":["adj"],"forms":["keelastikan"],"en":[{"def":"elastic, stretchy","src":"enwikt"}],"pri":8}
+{"id":"ms_elastik","k":"elastik","pos":["adj"],"forms":["keelastikan"],"ms":[{"def":"Dapat diregang dan kembali kepada bentuk asal.","src":"manual"}],"en":[{"def":"elastic, stretchy","src":"enwikt"}],"pri":8}
 {"id":"ms_elastis","k":"elastis","pos":["adj"],"en":[{"def":"elastic","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_elat","k":"elat","pos":["verb"],"ms":[{"def":"Mengelat melakukan sesuatu dengan tujuan menipu (dalam permainan dsb.)","src":"mswikt"},{"def":"Mencuri tulang","src":"mswikt"}],"pri":6}
 {"id":"ms_elaun","k":"elaun","pos":["noun"],"ms":[{"def":"Wang tambahan untuk perbelanjaan tertentu.","src":"manual"}],"en":[{"def":"allowance","src":"enwikt"}],"pri":18}
@@ -190,7 +190,7 @@
 {"id":"ms_em","k":"em","pos":["noun"],"en":[{"def":"em","note":"name of the letter M, m","src":"enwikt"}],"pri":8}
 {"id":"ms_emak","k":"emak","pos":["noun"],"ipa":"/əmaʔ/","alt":["mak","umak"],"ms":[{"def":"Ibu; wanita dengan anak.","src":"mswikt"}],"en":[{"def":"mother","src":"enwikt"},{"def":"woman","tag":["neologism"],"src":"enwikt"}],"syn":["ibu","embok","ina","induk","injin","mama","nyak","uai","umm"],"pri":39}
 {"id":"ms_emak_angkat","k":"emak angkat","pos":["noun"],"ipa":"/əmaʔ aŋkat/","comp":["mak angkat"],"en":[{"def":"adoptive mother","src":"enwikt"}],"pri":6}
-{"id":"ms_emak_ayah","k":"emak ayah","pos":["noun"],"ipa":"/əmaʔ ajah/","en":[{"def":"parent","src":"enwikt"}],"pri":8}
+{"id":"ms_emak_ayah","k":"emak ayah","pos":["noun"],"ipa":"/əmaʔ ajah/","ms":[{"def":"Ibu bapa.","src":"manual"}],"en":[{"def":"parent","src":"enwikt"}],"pri":8}
 {"id":"ms_emak_kandung","k":"emak kandung","pos":["noun"],"comp":["mak kandung"],"en":[{"def":"biological mother","src":"enwikt"}],"pri":6}
 {"id":"ms_emak_mertua","k":"emak mertua","pos":["noun"],"en":[{"def":"mother-in-law","note":"spouse's mother","src":"enwikt"}],"pri":8}
 {"id":"ms_emak_saudara","k":"emak saudara","pos":["noun"],"ms":[{"def":"Adik-beradik perempuan ibu atau bapa.","src":"manual"}],"en":[{"def":"aunt (a parent’s sister or sister-in-law)","src":"enwikt"}],"syn":["mak cik","tante"],"pri":8}
@@ -205,9 +205,9 @@
 {"id":"ms_embek","k":"embek","pos":["noun"],"ms":[{"def":"Bunyi kambing.","src":"manual"}],"en":[{"def":"bleat","note":"cry of a sheep or a goat","src":"enwikt"}],"pri":9}
 {"id":"ms_ember","k":"ember","pos":["noun"],"ms":[{"def":"Baldi.","src":"manual"}],"en":[{"def":"bucket","note":"container","src":"enwikt"}],"pri":14}
 {"id":"ms_embolik","k":"embolik","pos":["noun"],"en":[{"def":"embolism","note":"obstruction or occlusion of a blood vessel by an embolus","src":"enwikt"}],"pri":8}
-{"id":"ms_embrio","k":"embrio","pos":["noun"],"en":[{"def":"embryo","note":"fertilized egg before developing into a fetus","src":"enwikt"}],"syn":["lembaga","janin","mudigah"],"pri":8}
+{"id":"ms_embrio","k":"embrio","pos":["noun"],"ms":[{"def":"Peringkat awal perkembangan janin.","src":"manual"}],"en":[{"def":"embryo","note":"fertilized egg before developing into a fetus","src":"enwikt"}],"syn":["lembaga","janin","mudigah"],"pri":8}
 {"id":"ms_embriologi","k":"embriologi","pos":["noun"],"en":[{"def":"embryology","note":"the scientific study of embryos","src":"enwikt"}],"pri":8}
-{"id":"ms_embun","k":"embun","pos":["noun"],"forms":["mengembun"],"en":[{"def":"dew, moisture in the air that settles on plants, etc.","src":"enwikt"}],"pri":8}
+{"id":"ms_embun","k":"embun","pos":["noun"],"forms":["mengembun"],"ms":[{"def":"Titik air pada daun waktu pagi.","src":"manual"}],"en":[{"def":"dew, moisture in the air that settles on plants, etc.","src":"enwikt"}],"pri":8}
 {"id":"ms_embun_belum_kering_lagi","k":"embun belum kering lagi","pos":["adv"],"en":[{"def":"early in the morning","tag":["idiomatic"],"src":"enwikt"}],"pri":6}
 {"id":"ms_embus","k":"embus","pos":["verb"],"ms":[{"def":"Hembus","tag":["Deli"],"src":"mswikt"}],"pri":2}
 {"id":"ms_e-mel","k":"e-mel","pos":["noun"],"root":"mel","alt":["emel"],"ms":[{"def":"Surat elektronik, satu sistem penghantaran pesanan menggunakan komputer.","src":"mswikt"}],"en":[{"def":"email","src":"enwikt"}],"syn":["surat-e","surat elektronik","mel elektronik"],"pri":27}
@@ -246,7 +246,7 @@
 {"id":"ms_empat_puluh_tujuh","k":"empat puluh tujuh","pos":["num"],"en":[{"def":"forty-seven","src":"enwikt"}],"pri":8}
 {"id":"ms_empat_pupu","k":"empat pupu","en":[{"def":"fourth cousin","src":"enwikt"}],"pri":6}
 {"id":"ms_empat_ratus","k":"empat ratus","pos":["num"],"ms":[{"def":"Bilangan bersamaan empat kali seratus.","src":"manual"}],"en":[{"def":"four hundred","src":"enwikt"}],"pri":8}
-{"id":"ms_empat_ribu","k":"empat ribu","pos":["num"],"ipa":"/əmpat ribu/","en":[{"def":"four thousand","src":"enwikt"}],"pri":8}
+{"id":"ms_empat_ribu","k":"empat ribu","pos":["num"],"ipa":"/əmpat ribu/","ms":[{"def":"Bilangan bersamaan empat kali seribu.","src":"manual"}],"en":[{"def":"four thousand","src":"enwikt"}],"pri":8}
 {"id":"ms_empat_segi","k":"empat segi","en":[{"def":"quadrilateral; four-sided shape","src":"enwikt"}],"syn":["empat persegi","persegi"],"pri":7}
 {"id":"ms_empayar","k":"empayar","pos":["noun"],"forms":["berempayar"],"comp":["Empayar Rom"],"ms":[{"def":"Kawasan politik luas yang di bawah pemerintahan seseorang.","src":"mswikt"},{"def":"Pemerintahan yang mempunyai maharaja sebagai ketua negara.","src":"mswikt"},{"def":"Satu kumpulan syarikat yang berpengaruh ke atas sesuatu bidang kegiatan tertentu.","src":"mswikt"}],"en":[{"def":"empire","src":"enwikt"}],"pri":32}
 {"id":"ms_Empayar_Afrika_Tengah","k":"Empayar Afrika Tengah","pos":["name"],"en":[{"def":"Central African Empire","src":"enwikt"}],"pri":5}
@@ -266,8 +266,8 @@
 {"id":"ms_empelas","k":"empelas","pos":["noun"],"en":[{"def":"sandpaper","src":"manual"},{"def":"a plant with rough leaves","src":"manual"}],"pri":1}
 {"id":"ms_emper","k":"emper","pos":["noun"],"en":[{"def":"lean-to, veranda","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_emperit","k":"emperit","pos":["noun"],"ipa":"/əmpəret/","en":[{"def":"finch","tag":["Jakarta"],"src":"enwikt"}],"pri":6}
-{"id":"ms_emping_jagung","k":"emping jagung","pos":["noun"],"en":[{"def":"cornflakes","note":"breakfast cereal","src":"enwikt"}],"pri":8}
-{"id":"ms_emping_padi","k":"emping padi","en":[{"def":"flattened young rice flakes","src":"enwikt"}],"pri":8}
+{"id":"ms_emping_jagung","k":"emping jagung","pos":["noun"],"ms":[{"def":"Kepingan jagung rangup untuk sarapan.","src":"manual"}],"en":[{"def":"cornflakes","note":"breakfast cereal","src":"enwikt"}],"pri":8}
+{"id":"ms_emping_padi","k":"emping padi","ms":[{"def":"Padi muda yang ditumbuk leper.","src":"manual"}],"en":[{"def":"flattened young rice flakes","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_empis_selemo","k":"empis selemo","pos":["phrase"],"ms":[{"def":"Tindakan menghembuskan atau mengeluarkan lendir dari dalam hidung sewaktu selsema; buang ingus","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Pergilah ke bilik air tu kalau nak empis selemo.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_emporium","k":"emporium","pos":["noun"],"en":[{"def":"emporium, department store","src":"wn"}],"pri":1}
 {"id":"ms_empu","k":"empu","pos":["noun"],"forms":["perempuan","mampu","punya","empunya","mempunyai","keperempuanan","empuan","mengempu"],"ms":[{"def":"Gelaran lama bagi tukang yang mahir, terutamanya pembuat keris.","src":"manual"},{"def":"Tuan punya.","src":"manual"}],"en":[{"def":"owner, master","src":"enwikt"},{"def":"an honorific title applied to artists (especially craftsmen, as famous krismaker Empu Gandring) and scholars (or poets as Empu Tantular, Empu Sedah, Empu Panuluh) in ancient Javanese history","src":"enwikt"}],"pri":48}
@@ -302,7 +302,7 @@
 {"id":"ms_enam_puluh_tiga","k":"enam puluh tiga","pos":["num"],"en":[{"def":"sixty-three","src":"enwikt"}],"pri":8}
 {"id":"ms_enam_puluh_tujuh","k":"enam puluh tujuh","pos":["num"],"en":[{"def":"sixty-seven","src":"enwikt"}],"pri":8}
 {"id":"ms_enam_ratus","k":"enam ratus","pos":["num"],"ms":[{"def":"Bilangan bersamaan enam kali seratus.","src":"manual"}],"en":[{"def":"six hundred","src":"enwikt"}],"pri":8}
-{"id":"ms_enam_ribu","k":"enam ribu","pos":["num"],"ipa":"/ənam ribu/","en":[{"def":"six thousand","src":"enwikt"}],"pri":8}
+{"id":"ms_enam_ribu","k":"enam ribu","pos":["num"],"ipa":"/ənam ribu/","ms":[{"def":"Bilangan bersamaan enam kali seribu.","src":"manual"}],"en":[{"def":"six thousand","src":"enwikt"}],"pri":8}
 {"id":"ms_enantiomer","k":"enantiomer","pos":["noun"],"en":[{"def":"enantiomer","note":"one of a pair of mirror-image stereoisomers","src":"enwikt"}],"pri":8}
 {"id":"ms_enap","k":"enap","pos":["verb"],"en":[{"def":"to settle, form sediment","src":"manual"}],"pri":1}
 {"id":"ms_enapan","k":"enapan","pos":["noun"],"en":[{"def":"sediment, deposit","src":"manual"}],"pri":7}
@@ -345,10 +345,10 @@
 {"id":"ms_engsel","k":"engsel","pos":["noun"],"forms":["berengsel"],"ms":[{"def":"Besi yang membolehkan pintu dibuka dan ditutup.","src":"manual"}],"en":[{"def":"hinge (device for the pivoting of a door)","src":"enwikt"}],"pri":9}
 {"id":"ms_enigma","k":"enigma","pos":["noun"],"en":[{"def":"secret, enigma, mystery","src":"wn"}],"syn":["teka-teki"],"pri":1}
 {"id":"ms_enjak","k":"enjak","pos":["verb"],"en":[{"def":"to tread, step on","src":"manual"}],"pri":1}
-{"id":"ms_enjelai","k":"enjelai","pos":["noun"],"en":[{"def":"Job's tears","note":"Coix lacryma-jobi","src":"enwikt"}],"pri":8}
+{"id":"ms_enjelai","k":"enjelai","pos":["noun"],"ms":[{"def":"Tumbuhan berbiji keras yang dimakan atau dibuat manik.","src":"manual"}],"en":[{"def":"Job's tears","note":"Coix lacryma-jobi","src":"enwikt"}],"pri":8}
 {"id":"ms_enjin","k":"enjin","pos":["noun"],"ms":[{"def":"Sebuah mesin yang digunakan untuk menggerakkan suatu benda dengan menukarkan suatu bentuk tenaga kepada gerakan.","src":"mswikt"}],"en":[{"def":"engine","src":"enwikt"}],"pri":37}
 {"id":"ms_enjin_carian","k":"enjin carian","pos":["noun"],"en":[{"def":"search engine","note":"application that searches for data","src":"enwikt"}],"pri":8}
-{"id":"ms_enjin_diesel","k":"enjin diesel","pos":["noun"],"en":[{"def":"diesel engine","note":"type of engine","src":"enwikt"}],"syn":["diesel","mesin diesel"],"pri":8}
+{"id":"ms_enjin_diesel","k":"enjin diesel","pos":["noun"],"ms":[{"def":"Enjin yang menggunakan minyak diesel.","src":"manual"}],"en":[{"def":"diesel engine","note":"type of engine","src":"enwikt"}],"syn":["diesel","mesin diesel"],"pri":8}
 {"id":"ms_enjin_empat_lejang","k":"enjin empat lejang","pos":["noun"],"en":[{"def":"four-stroke engine","src":"enwikt"}],"pri":8}
 {"id":"ms_enjin_jejari","k":"enjin jejari","pos":["noun"],"ms":[{"def":"Sejenis enjin dengan silinder dipasang secara membulat dengan satu aci engkol pusat.","src":"mswikt"}],"pri":6}
 {"id":"ms_enjin_pembakaran_dalam","k":"enjin pembakaran dalam","pos":["noun"],"en":[{"def":"internal combustion engine","note":"a piston or a rotary heat engine","src":"enwikt"}],"pri":8}
@@ -357,10 +357,10 @@
 {"id":"ms_enjin_wap","k":"enjin wap","pos":["noun"],"en":[{"def":"steam engine","src":"wn"}],"pri":1}
 {"id":"ms_enklaf","k":"enklaf","pos":["noun"],"en":[{"def":"enclave","src":"wn"}],"pri":1}
 {"id":"ms_Enos","k":"Enos","pos":["name"],"en":[{"def":"Enos","note":"biblical character","src":"enwikt"}],"pri":5}
-{"id":"ms_-ens","k":"-ens","pos":["suffix"],"ipa":"[-əns]","en":[{"def":"-ence","tag":["non-productive"],"src":"enwikt"}],"pri":8}
+{"id":"ms_-ens","k":"-ens","pos":["suffix"],"ipa":"[-əns]","ms":[{"def":"Akhiran pembentuk kata nama pada kata pinjaman.","src":"manual"}],"en":[{"def":"-ence","tag":["non-productive"],"src":"enwikt"}],"pri":8}
 {"id":"ms_ensefalitis","k":"ensefalitis","pos":["noun"],"en":[{"def":"encephalitis","note":"inflammation of the brain","src":"enwikt"}],"pri":8}
 {"id":"ms_ensembel","k":"ensembel","pos":["noun"],"en":[{"def":"ensemble","note":"piece for several instrumentalists or vocalists","src":"enwikt"}],"pri":8}
-{"id":"ms_-ensi","k":"-ensi","pos":["suffix"],"ipa":"[-ən.si]","en":[{"def":"-ency","tag":["unproductive"],"src":"enwikt"}],"ex":[{"ms":"frekuensi","en":"frequency","src":"enwikt"},{"ms":"valensi","en":"valency","src":"enwikt"},{"ms":"residensi","en":"residency","src":"enwikt"}],"pri":8}
+{"id":"ms_-ensi","k":"-ensi","pos":["suffix"],"ipa":"[-ən.si]","ms":[{"def":"Akhiran pembentuk kata nama pada kata pinjaman.","src":"manual"}],"en":[{"def":"-ency","tag":["unproductive"],"src":"enwikt"}],"ex":[{"ms":"frekuensi","en":"frequency","src":"enwikt"},{"ms":"valensi","en":"valency","src":"enwikt"},{"ms":"residensi","en":"residency","src":"enwikt"}],"pri":8}
 {"id":"ms_ensiklopedia","k":"ensiklopedia","pos":["noun"],"alt":["ensaiklopedia"],"ms":[{"def":"Buku, biasanya dalam banyak jilid, yang mengandungi maklumat am tentang segala cabang pengetahuan atau maklumat tuntas tentang sesuatu cabang pengetahuan.","src":"mswikt"}],"en":[{"def":"encyclopedia","src":"enwikt"}],"syn":["jagat katan"],"pri":14}
 {"id":"ms_entah","k":"entah","pos":["adv"],"forms":["entah-entah","entahlah"],"ms":[{"def":"Kata yang menyatakan tidak tahu atau tidak pasti.","src":"manual"}],"en":[{"def":"I don't know; dunno; who knows (used to express ignorance, uncertainty, or doubt)","tag":["colloquial"],"src":"enwikt"},{"def":"whether... or (used in pairs to express alternative possibilities or doubt between two things)","src":"enwikt"}],"syn":["wallahuaklam","sama ada"],"ex":[{"ms":"Entah, saya pun tidak tahu.","en":"I don't know, I do not know either.","src":"enwikt"},{"ms":"Dia lari entah ke mana.","en":"He ran who knows where.","src":"enwikt"},{"ms":"Entah hidup entah mati, tiada siapa yang tahu.","en":"Whether alive or dead, no one knows.","src":"enwikt"},{"ms":"Entah betul entah tidak cerita itu.","en":"Whether that story is true or not.","src":"enwikt"}],"pri":36}
 {"id":"ms_entah-entah","k":"entah-entah","pos":["adv","noun"],"root":"entah","ms":[{"def":"Barangkali.","src":"manual","pos":"adv"}],"en":[{"def":"maybe; perhaps; what if (used to express a guess, suspicion, or a possible—often negative—outcome)","src":"enwikt","pos":"adv"},{"def":"great-great-great-great-grandchild (the child of one's great-great-great-grandchild)","src":"enwikt","pos":"noun"}],"syn":["jangan-jangan","mungkin","barangkali"],"ex":[{"ms":"Entah-entah dia sudah lupa janji kita.","en":"Maybe he has already forgotten our promise.","src":"enwikt"},{"ms":"Jangan makan, entah-entah beracun.","en":"Do not eat it, what if it is poisonous.","src":"enwikt"},{"ms":"Entah-entah dia yang curi duit itu.","en":"Perhaps he is the one who stole the money.","src":"enwikt"}],"pri":26}
@@ -402,7 +402,7 @@
 {"id":"ms_epitaf","k":"epitaf","pos":["noun"],"ms":[{"def":"Tulisan pada batu nisan.","src":"manual"}],"en":[{"def":"epitaph","note":"inscription on a gravestone","src":"enwikt"}],"pri":9}
 {"id":"ms_epitelium","k":"epitelium","pos":["noun"],"ms":[{"def":"Sejenis sel badan yang bertindak sebagai lapisan luaran atau dalaman anggota atau organ.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"epithelium","note":"membranous tissue","src":"enwikt"}],"pri":14}
 {"id":"ms_epitome","k":"epitome","pos":["noun"],"ms":[{"def":"Orang atau benda yang menjadi contoh unggul bagi sesuatu kelas atau jenis; Walaupun berada di bawah tekanan yang hebat, doktor bilik kecemasan ialah epitome bagi sebuah profesionalisme. Citah ialah epitome binatang yang berlari pantas.","src":"mswikt"},{"def":"Rumusan, ikhtisar, intisari Budaya makanan ialah epitome bagi sesebuah budaya etnik.","src":"mswikt"}],"pri":18}
-{"id":"ms_epok","k":"epok","pos":["noun"],"en":[{"def":"epoch","note":"particular period of history","src":"enwikt"}],"pri":8}
+{"id":"ms_epok","k":"epok","pos":["noun"],"ms":[{"def":"Zaman yang penting dalam sejarah.","src":"manual"}],"en":[{"def":"epoch","note":"particular period of history","src":"enwikt"}],"pri":8}
 {"id":"ms_epok-epok","k":"epok-epok","pos":["noun"],"ms":[{"def":"Karipap","tag":["Johor"],"src":"mswikt"}],"en":[{"def":"curry puff","note":"a small curry pie","src":"enwikt"}],"pri":14}
 {"id":"ms_eponim","k":"eponim","pos":["noun"],"en":[{"def":"eponym","note":"person who gave or supposedly gave their name","src":"enwikt"}],"pri":8}
 {"id":"ms_epsilon","k":"epsilon","pos":["noun"],"en":[{"def":"epsilon","note":"name for the fifth letter of the Greek alphabet","src":"enwikt"}],"pri":8}
@@ -436,7 +436,7 @@
 {"id":"ms_erti","k":"erti","pos":["noun","verb"],"ipa":"[ə(r).ˈti]","forms":["mengerti","pengertian","seerti","bererti","ertian","ertikan","keberertian","diertikan","dimengerti","mengertikan"],"comp":["erti kata","erti kiasan","erti mendatang"],"alt":["reti"],"ms":[{"def":"Maksud sesuatu kata atau perkara.","src":"manual","pos":"noun"},{"def":"Faham.","src":"manual","pos":"verb"}],"en":[{"def":"meaning","src":"enwikt","pos":"noun"},{"def":"to understand","src":"enwikt","pos":"verb"}],"syn":["makna","maksud","faham"],"ex":[{"ms":"Saya tak mengerti apa dia katakan.","en":"I don't understand what he's saying.","src":"enwikt"}],"pri":34}
 {"id":"ms_ertian","k":"ertian","pos":["noun"],"ipa":"[ə(r).ti.jan]","root":"erti","en":[{"def":"interpretation, explanation","src":"enwikt"}],"syn":["tafsiran"],"pri":6}
 {"id":"ms_ertikan","k":"ertikan","pos":["verb"],"ipa":"[ə(r).ti.kan]","root":"erti","en":[{"def":"to interpret","tag":["transitive"],"src":"enwikt"},{"def":"to make someone understand","tag":["transitive"],"src":"enwikt"}],"syn":["tafsirkan","fahamkan"],"pri":6}
-{"id":"ms_eru","k":"eru","pos":["noun"],"ipa":"/əru/","alt":["ru"],"en":[{"def":"casuarina (trees of the genus Casuarina)","src":"enwikt"}],"syn":["cemara"],"pri":8}
+{"id":"ms_eru","k":"eru","pos":["noun"],"ipa":"/əru/","alt":["ru"],"ms":[{"def":"Pokok berdaun halus seperti jarum di tepi pantai.","src":"manual"}],"en":[{"def":"casuarina (trees of the genus Casuarina)","src":"enwikt"}],"syn":["cemara"],"pri":8}
 {"id":"ms_es","k":"es","pos":["noun"],"ms":[{"def":"Nama huruf S.","src":"manual"},{"def":"Ais.","src":"manual"}],"en":[{"def":"name of the letter S","src":"enwikt"},{"def":"ice","tag":["Riau"],"src":"enwikt"}],"syn":["sin","air batu","ais"],"pri":15}
 {"id":"ms_esa","k":"esa","pos":["num","adj"],"ipa":"/əsə/","forms":["sa","keesaan"],"comp":["Maha Esa"],"alt":["ĕsă"],"ms":[{"def":"Satu; 1","src":"mswikt","pos":"num"},{"def":"Tunggal; hanya secara sendiri atau ada satu","src":"mswikt","pos":"adj"}],"en":[{"def":"synonym of satu (one)","tag":["archaic"],"src":"enwikt","of":"satu","pos":"num"},{"def":"(particulary for the Islamic God) one, sole","src":"enwikt","pos":"adj"}],"syn":["tunggal","satu"],"pri":37}
 {"id":"ms_ĕsă","k":"ĕsă","pos":["num"],"en":[{"def":"obsolete spelling of esa","tag":["pre-1972"],"src":"enwikt","of":"esa"}],"pri":8}

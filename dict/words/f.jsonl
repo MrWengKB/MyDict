@@ -21,7 +21,7 @@
 {"id":"ms_faham_kapitalis","k":"faham kapitalis","pos":["noun"],"ms":[{"def":"Sistem ekonomi berdasarkan modal persendirian.","src":"manual"}],"en":[{"def":"capitalism","note":"socio-economic system based on private property rights","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kebangsaan","k":"faham kebangsaan","pos":["adj"],"en":[{"def":"nationalist","note":"of or relating to nationalism","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_kedaerahan","k":"faham kedaerahan","pos":["noun"],"en":[{"def":"provincialism","note":"quality of being provincial","src":"enwikt"}],"pri":8}
-{"id":"ms_faham_kesejagatan","k":"faham kesejagatan","pos":["noun"],"en":[{"def":"globalism","note":"doctrine of globalization","src":"enwikt"}],"pri":8}
+{"id":"ms_faham_kesejagatan","k":"faham kesejagatan","pos":["noun"],"ms":[{"def":"Fahaman yang memandang dunia sebagai satu.","src":"manual"}],"en":[{"def":"globalism","note":"doctrine of globalization","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_keserantauan","k":"faham keserantauan","pos":["noun"],"en":[{"def":"regionalism","note":"political tendency","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_ketenteraan","k":"faham ketenteraan","pos":["noun"],"en":[{"def":"militarism","src":"enwikt"}],"pri":8}
 {"id":"ms_faham_ketimuran","k":"faham ketimuran","pos":["noun"],"en":[{"def":"orientalism","note":"the tendency to represent eastern subjects","src":"enwikt"}],"pri":8}
@@ -134,7 +134,7 @@
 {"id":"ms_feminis","k":"feminis","pos":["noun"],"en":[{"def":"a feminist","src":"enwikt"}],"pri":8}
 {"id":"ms_feminisme","k":"feminisme","pos":["noun"],"ipa":"[fɛ.mi.nis.ma]","en":[{"def":"Feminism","src":"enwikt"}],"pri":8}
 {"id":"ms_femto-","k":"femto-","pos":["prefix"],"en":[{"def":"femto-","note":"prefix","src":"enwikt"}],"pri":8}
-{"id":"ms_femur","k":"femur","pos":["noun"],"en":[{"def":"thighbone","note":"femur","src":"enwikt"}],"syn":["tulang paha"],"pri":8}
+{"id":"ms_femur","k":"femur","pos":["noun"],"ms":[{"def":"Tulang paha.","src":"manual"}],"en":[{"def":"thighbone","note":"femur","src":"enwikt"}],"syn":["tulang paha"],"pri":8}
 {"id":"ms_feng_syui","k":"feng syui","pos":["noun"],"en":[{"def":"feng shui","src":"wn"}],"pri":1}
 {"id":"ms_Feniks","k":"Feniks","pos":["noun"],"en":[{"def":"Phoenix","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_fenol","k":"fenol","pos":["noun"],"ms":[{"def":"Sejenis bahan kimia organik terbitan benzena, C₆H₅OH.","tag":["kimia organik","tidak berbilang"],"src":"mswikt"},{"def":"Kumpulan berfungsi terdiri daripada gelang benzena yang memiliki satu atau lebih kumpulan hidroksil yang terikat terus dengannya.","tag":["kimia organik","berbilang"],"src":"mswikt"}],"en":[{"def":"phenol","src":"manual"}],"pri":19}
@@ -148,7 +148,7 @@
 {"id":"ms_fermentasi","k":"fermentasi","pos":["noun"],"en":[{"def":"ferment, zymosis, fermenting","src":"wn"}],"syn":["penapaian"],"pri":1}
 {"id":"ms_fermium","k":"fermium","pos":["noun"],"ipa":"[fə(r)miom]","en":[{"def":"fermium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_feromon","k":"feromon","pos":["noun"],"en":[{"def":"pheromone","note":"chemical","src":"enwikt"}],"pri":8}
-{"id":"ms_ferum","k":"ferum","pos":["noun"],"ipa":"[fɛrom]","en":[{"def":"iron (element)","tag":["physics","chemistry","metallurgy"],"src":"enwikt"}],"syn":["besi"],"pri":8}
+{"id":"ms_ferum","k":"ferum","pos":["noun"],"ipa":"[fɛrom]","ms":[{"def":"Besi.","src":"manual"}],"en":[{"def":"iron (element)","tag":["physics","chemistry","metallurgy"],"src":"enwikt"}],"syn":["besi"],"pri":8}
 {"id":"ms_ferus","k":"ferus","pos":["adj"],"en":[{"def":"ferrous","note":"of or containing iron","src":"enwikt"}],"pri":8}
 {"id":"ms_festival","k":"festival","pos":["noun"],"ms":[{"def":"Suatu acara keraian atau hiburan besar-besaran, biasanya dengan tema dan dianjurkan secara berkala.","src":"mswikt"},{"def":"Suatu perayaan untuk meraikan sesuatu peristiwa penting.","src":"mswikt"}],"en":[{"def":"festival","note":"event or community gathering","src":"enwikt"}],"syn":["perayaan","keramaian","pesta ria"],"pri":14}
 {"id":"ms_festival_muzik","k":"festival muzik","pos":["noun"],"ms":[{"def":"Suatu acara yang menghimpunkan pelbagai pemuzik yang melakukan persembahan secara langsung di khalayak ramai, dan lazimnya dianjurkan selama beberapa hari.","src":"mswikt"}],"pri":6}
@@ -156,7 +156,7 @@
 {"id":"ms_fesyen_lama","k":"fesyen lama","pos":["adj"],"ms":[{"def":"Tidak lagi mengikut gaya semasa.","src":"manual"}],"en":[{"def":"old-fashioned","note":"outdated or no longer in vogue","src":"enwikt"}],"pri":9}
 {"id":"ms_fetisy","k":"fetisy","pos":["noun"],"en":[{"def":"fetish","src":"manual"}],"pri":1}
 {"id":"ms_fetus","k":"fetus","pos":["noun"],"en":[{"def":"fetus","note":"an unborn or unhatched vertebrate showing signs of the mature animal","src":"enwikt"}],"syn":["janin"],"pri":8}
-{"id":"ms_feudal","k":"feudal","pos":["adj"],"en":[{"def":"feudal","note":"of, or relating to feudalism","src":"enwikt"}],"syn":["kebangsawanan"],"pri":8}
+{"id":"ms_feudal","k":"feudal","pos":["adj"],"ms":[{"def":"Berkaitan dengan sistem tuan tanah dan hamba.","src":"manual"}],"en":[{"def":"feudal","note":"of, or relating to feudalism","src":"enwikt"}],"syn":["kebangsawanan"],"pri":8}
 {"id":"ms_feudalisme","k":"feudalisme","pos":["noun"],"en":[{"def":"feudalism","note":"social system","src":"enwikt"}],"syn":["feudal"],"pri":8}
 {"id":"ms_fi","k":"fi","pos":["noun"],"en":[{"def":"fee","src":"enwikt"}],"syn":["yuran","caj"],"pri":8}
 {"id":"ms_fibrinogen","k":"fibrinogen","pos":["noun"],"en":[{"def":"fibrinogen, factor I","src":"wn"}],"pri":1}
@@ -189,13 +189,13 @@
 {"id":"ms_filem_cetera","k":"filem cetera","pos":["noun"],"en":[{"def":"feature film","note":"the main, full-length film in a cinema program","src":"enwikt"}],"pri":8}
 {"id":"ms_filem_dokumentari","k":"filem dokumentari","pos":["noun"],"en":[{"def":"documentary","note":"documentary film","src":"enwikt"}],"pri":8}
 {"id":"ms_filem_pendek","k":"filem pendek","pos":["noun"],"forms":["filpen"],"ms":[{"def":"Suatu filem komersial yang berdurasi pendek.","src":"mswikt"}],"en":[{"def":"short film","note":"motion picture","src":"enwikt"}],"pri":14}
-{"id":"ms_filem_seram","k":"filem seram","en":[{"def":"horror movie","src":"enwikt"}],"pri":8}
+{"id":"ms_filem_seram","k":"filem seram","ms":[{"def":"Filem yang menakutkan.","src":"manual"}],"en":[{"def":"horror movie","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_filharmonik","k":"filharmonik","pos":["adj"],"en":[{"def":"philharmonic","src":"wn"}],"pri":1}
 {"id":"ms_-filia","k":"-filia","pos":["suffix"],"ms":[{"def":"Suka atau tertarik dengan sesuatu.","src":"mswikt"}],"en":[{"def":"-philia","note":"forming words denoting abnormal linking towards a given thing","src":"enwikt"}],"pri":14}
 {"id":"ms_Filipina","k":"Filipina","pos":["noun","name","adj"],"ms":[{"def":"Sebuah negara yang terletak di Asia Tenggara. Nama rasminya, Republik Filipina","src":"mswikt","pos":"noun"},{"def":"Kepulauan Filipina, kawasan kepulauan yang membentuk Filipina","src":"mswikt","pos":"noun"}],"en":[{"def":"Philippines","src":"enwikt","pos":"name"},{"def":"of or pertaining to the Philippines or its peoples, languages, and cultures","src":"enwikt","pos":"adj"}],"pri":26}
 {"id":"ms_fil_marsyal","k":"fil marsyal","pos":["noun"],"en":[{"def":"field marshal","note":"highest military rank after the commander-in-chief","src":"enwikt"}],"pri":8}
 {"id":"ms_filogeni","k":"filogeni","pos":["noun"],"en":[{"def":"phylogenesis, phylogeny, evolution","src":"wn"}],"syn":["evolusi"],"pri":1}
-{"id":"ms_filologi","k":"filologi","pos":["noun"],"ipa":"/filoloɡi/","en":[{"def":"philology (historical linguistics)","src":"enwikt"}],"syn":["kaji bahasa"],"pri":8}
+{"id":"ms_filologi","k":"filologi","pos":["noun"],"ipa":"/filoloɡi/","ms":[{"def":"Kajian bahasa berdasarkan teks lama.","src":"manual"}],"en":[{"def":"philology (historical linguistics)","src":"enwikt"}],"syn":["kaji bahasa"],"pri":8}
 {"id":"ms_filpen","k":"filpen","pos":["noun"],"ms":[{"def":"Akronim bagi filem pendek.","of":"filem pendek","src":"mswikt"}],"en":[{"def":"syllabic abbreviation of filem pendek","src":"enwikt","of":"filem pendek"}],"pri":14}
 {"id":"ms_filsafat","k":"filsafat","pos":["noun"],"en":[{"def":"philosophy (academic discipline)","tag":["Indonesia"],"src":"enwikt"}],"syn":["falsafah"],"pri":6}
 {"id":"ms_filsuf","k":"filsuf","pos":["noun"],"ms":[{"def":"Orang yang pakar dalam bidang falsafah; ahli falsafah.","src":"mswikt"}],"en":[{"def":"philosopher","note":"person devoted to studying philosophy","src":"enwikt"}],"pri":14}
@@ -306,12 +306,12 @@
 {"id":"ms_foton","k":"foton","pos":["noun"],"ms":[{"def":"Suatu zarah ringkas yang mewakili cahaya, dan tidak berjisim.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"photon","note":"quantum of light","src":"enwikt"}],"pri":24}
 {"id":"ms_fotoreseptor","k":"fotoreseptor","pos":["noun"],"root":"reseptor","ms":[{"def":"Sejenis sel khusus yang mengesan tenaga cahaya lalu menghasilkan isyarat saraf.","src":"mswikt"}],"pri":6}
 {"id":"ms_fotosintesis","k":"fotosintesis","pos":["noun"],"root":"sintesis","ms":[{"def":"Suatu proses metabolisme di kebanyakan tumbuhan yang menukarkan gas karbon dioksida kepada oksigen dengan bantuan tenaga cahaya.","tag":["biologi"],"src":"mswikt"}],"en":[{"def":"photosynthesis","src":"enwikt"}],"pri":26}
-{"id":"ms_fotostat","k":"fotostat","pos":["noun"],"en":[{"def":"photocopy","note":"copy made using a photocopier","src":"enwikt"}],"pri":8}
+{"id":"ms_fotostat","k":"fotostat","pos":["noun"],"ms":[{"def":"Salinan dokumen dengan mesin.","src":"manual"}],"en":[{"def":"photocopy","note":"copy made using a photocopier","src":"enwikt"}],"pri":8}
 {"id":"ms_fototerapi","k":"fototerapi","pos":["noun"],"root":"terapi","ms":[{"def":"Penggunaan cahaya dalam rawatan penyakit tertentu.","tag":["perubatan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_four_flat","k":"four flat","pos":["noun"],"en":[{"def":"a grade point average of 4.00","tag":["Malaysia","education"],"src":"enwikt"}],"pri":6}
 {"id":"ms_foyer","k":"foyer","pos":["noun"],"en":[{"def":"foyer, lobby","src":"manual"}],"syn":["ruang legar"],"pri":1}
 {"id":"ms_fragmen","k":"fragmen","pos":["noun"],"ms":[{"def":"Serpihan.","src":"manual"}],"en":[{"def":"fragment","note":"portion or segment of an object","src":"enwikt"}],"syn":["pecahan","serpihan","nukilan"],"pri":9}
-{"id":"ms_fragmentasi","k":"fragmentasi","pos":["noun"],"en":[{"def":"fragmentation","src":"enwikt"}],"pri":8}
+{"id":"ms_fragmentasi","k":"fragmentasi","pos":["noun"],"ms":[{"def":"Keadaan terpecah-pecah.","src":"manual"}],"en":[{"def":"fragmentation","src":"enwikt"}],"pri":8}
 {"id":"ms_fraktur","k":"fraktur","pos":["noun"],"ms":[{"def":"Kepatahan yang terdapat pada tulang akibat kemalangan atau kecederaan","src":"mswikt"}],"en":[{"def":"fracture","note":"(medicine) a break in a bone or cartilage","src":"enwikt"}],"syn":["patah tulang"],"pri":27}
 {"id":"ms_fraktur_enamel","k":"fraktur enamel","pos":["noun"],"ms":[{"def":"Enamel patah akibat kemalangan, karies atau gigitan yang terlampau kuat.","src":"mswikt"}],"pri":6}
 {"id":"ms_fraktur_guerin","k":"fraktur guerin","pos":["noun"],"ms":[{"def":"Fraktur yang terjadi di tulang rahang atas dan strukur sekeliling seperti gigi dalam keadaan tercuar","src":"mswikt"}],"syn":["fraktur Le Fort"],"pri":6}
@@ -321,7 +321,7 @@
 {"id":"ms_francais","k":"francais","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯s]","forms":["francaisi","francaisor","pemfrancaisan","francaiskan","difrancaiskan","memfrancaiskan"],"ms":[{"def":"Hak menjual barang atau perkhidmatan dengan nama syarikat lain.","src":"manual"}],"en":[{"def":"a franchise","src":"enwikt"},{"def":"Right granted by a government","src":"enwikt"},{"def":"Acknowledgement of a corporation's existence","src":"enwikt"},{"def":"Authorization granted for distribution of goods or services","src":"enwikt"},{"def":"a business operating under such authorization; a franchisee","src":"enwikt"},{"def":"Exemption from jurisdiction","src":"enwikt"},{"def":"Right to vote at an election","src":"enwikt"},{"def":"Collection of organizations in a sport team's history","tag":["sports"],"src":"enwikt"},{"def":"Positive influence on the buying behaviour of customers","tag":["business","marketing"],"src":"enwikt"},{"def":"Loose collection of fictional works pertaining to a particular universe","src":"enwikt"}],"syn":["francaisi"],"pri":22}
 {"id":"ms_francaisi","k":"francaisi","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.si]","root":"francais","ms":[{"def":"Orang yang membeli hak francais.","src":"manual"}],"en":[{"def":"a franchisee","src":"enwikt"}],"pri":20}
 {"id":"ms_francaiskan","k":"francaiskan","pos":["verb"],"ipa":"[frɛn.t͡ʃai̯s.kan]","root":"francais","en":[{"def":"to grant a franchise","tag":["transitive"],"src":"enwikt"},{"def":"to enfranchise","tag":["transitive"],"src":"enwikt"}],"pri":6}
-{"id":"ms_francaisor","k":"francaisor","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.sə(r)]","root":"francais","en":[{"def":"a franchisor","src":"enwikt"}],"pri":8}
+{"id":"ms_francaisor","k":"francaisor","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.sə(r)]","root":"francais","ms":[{"def":"Pemberi francais.","src":"manual"}],"en":[{"def":"a franchisor","src":"enwikt"}],"pri":8}
 {"id":"ms_Francis_Bacon","k":"Francis Bacon","pos":["noun"],"en":[{"def":"Bacon, 1st Baron Verulam, Baron Verulam","src":"wn"}],"pri":0}
 {"id":"ms_Frankfurt","k":"Frankfurt","pos":["name"],"en":[{"def":"Frankfurt","note":"Frankfurt-am-Main","src":"enwikt"}],"pri":5}
 {"id":"ms_fransisasi","k":"fransisasi","pos":["noun"],"en":[{"def":"Frenchification","note":"act or action of Frenchifying, something Frenchified","src":"enwikt"}],"pri":8}
