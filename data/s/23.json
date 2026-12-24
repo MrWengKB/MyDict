@@ -268,9 +268,9 @@
 {"k":"cendayam","pos":["adj"],"en":[{"def":"beautiful","src":"wn"}]},
 {"k":"cendekia","pos":["adj"],"forms":["cendekiawan"],"en":[{"def":"learned, clever","src":"manual"}]},
 {"k":"cendekiawan","pos":["noun"],"root":"cendekia","forms":["kecendekiawanan"],"ms":[{"def":"Orang dengan keilmuan tinggi secara am.","src":"mswikt"}],"en":[{"def":"scholar","src":"enwikt"},{"def":"intellectuals","tag":["loosely"],"src":"enwikt"}],"syn":["intelektual","inteligensia"]},
-{"k":"cendekiawati","pos":["noun"],"en":[{"def":"thinker","note":"intellectual","src":"enwikt"}]},
+{"k":"cendekiawati","pos":["noun"],"ms":[{"def":"Wanita yang berilmu dan pemikir.","src":"manual"}],"en":[{"def":"thinker","note":"intellectual","src":"enwikt"}]},
 {"k":"cendera","pos":["noun"],"ms":[{"def":"Bulan.","src":"manual"}],"en":[{"def":"moon","tag":["poetic"],"src":"enwikt"}],"syn":["bulan","purnama"],"ant":["matahari","suria"]},
 {"k":"cenderahati","pos":["noun"],"en":[{"def":"souvenir, gift","src":"manual"}]},
 {"k":"cenderamata","pos":["noun"],"ms":[{"def":"Barang kenang-kenangan.","src":"manual"}],"en":[{"def":"souvenir (an item of sentimental value to remember an event or location)","src":"enwikt"},{"def":"sweetheart; lover","src":"enwikt"}],"syn":["kenang-kenangan","tanda mata"]},
-{"k":"cenderawasih","pos":["noun"],"en":[{"def":"bird of paradise (Paradisaeidae)","src":"enwikt"}]},
+{"k":"cenderawasih","pos":["noun"],"ms":[{"def":"Burung Papua yang bulunya sangat cantik.","src":"manual"}],"en":[{"def":"bird of paradise (Paradisaeidae)","src":"enwikt"}]},
 {"k":"Cenderawasih","pos":["name"],"en":[{"def":"Apus","note":"constellation","src":"enwikt"}]}]
