@@ -27065,11 +27065,11 @@ nombor proton	noun	6	b
 nombor rangka	noun	6	b
 nombor rawak	noun	8	b
 nombor rujukan	verb	6	b
-nombor rumah		6	e
-nombor satu		6	e
-nombor serial		6	e
-nombor siri		6	e
-nombor tabii		6	e
+nombor rumah	noun	6	b
+nombor satu	adj	6	b
+nombor serial	noun	6	b
+nombor siri	noun	6	b
+nombor tabii	noun	6	b
 nombor telefon	noun	14	b
 nominal	adj	2	e
 nona	noun	8	b	nonah
@@ -27091,7 +27091,7 @@ nota bank	noun	8	b
 nota janji	noun	8	b
 nota janji hutang	noun	8	b
 nota kaki	noun	8	b
-nota pelekat		6	e
+nota pelekat	noun	6	b
 notari awam	noun	8	b
 notasi	noun	7	b
 notepaper	noun	6	m
@@ -27100,7 +27100,7 @@ Nov	name	9	b
 nova	noun	1	e
 novel	noun	27	b
 novel grafik	noun	8	b
-novel seram		6	e
+novel seram	noun	6	b
 november	name	20	b
 November	name	17	b
 novemdesilion	num	14	b
@@ -27169,7 +27169,7 @@ nyaman	adj	32	b		dinyamankan|dipernyaman|mempernyaman|nyamanan|nyamankan|penyama
 nyampelung	noun	6	b
 nyamuk	noun	30	b
 nyamuk aedes	noun	6	m
-nyamuk harimau		6	e
+nyamuk harimau	noun	6	b
 nyamur	noun	8	b
 nyannyan pengulit	noun	8	b
 nyanyi	verb	36	b		dinyanyikan|mempernyanyikan|ternyanyi
@@ -27179,7 +27179,7 @@ nyapu	noun	6	m
 nyaring	adj	23	b
 nyaris	adv	6	m
 nyata	adj	59	b
-nyata-nyata		6	e
+nyata-nyata	adv	6	b
 nyawa	noun	44	b
 nyawa-nyawa ikan	adj	6	e
 nyawa orang hitam penting	phrase	8	b
@@ -27215,7 +27215,7 @@ Obang	noun	1	m
 obeng	noun	1	e
 obes	adj	8	b
 obesiti	noun	8	b
-obeskan	verb	6	e
+obeskan	verb	6	b
 obi	noun	14	b
 obituari	noun	8	b
 objek	noun	57	b
@@ -27275,7 +27275,7 @@ oksalat	noun	8	b
 oksiasetilena	noun	16	m
 oksida	noun	26	b
 oksigen	noun	40	b
-oksigenkan	verb	6	e
+oksigenkan	verb	6	b
 oksihemoglobin	noun	6	b
 oksihidrogen	adj	8	b
 oksijan	noun	2	e
@@ -27297,11 +27297,11 @@ olah	noun	30	b
 olahan	noun	25	b
 olah gerak	noun	14	b
 olahraga	noun	38	b
-olah raga		6	e
+olah raga	noun	6	b
 olahragawan	noun	18	b
 olahragawati	noun	1	e
 olak	noun	23	b
-olak-alik		6	e
+olak-alik	adv	6	b
 olakan	verb	7	b
 olang olang	noun	2	m
 oleat	noun	8	b
@@ -27348,8 +27348,8 @@ onani	noun	20	b
 ondak	adj	5	m
 onderdil	noun	1	e
 oneng-oneng	noun	12	b
-oneng-oneng laki-laki	noun	6	e
-oneng-oneng lelaki	noun	6	e
+oneng-oneng laki-laki	noun	6	b
+oneng-oneng lelaki	noun	6	b
 oneng-oneng perempuan	noun	6	e
 ong	noun	8	b
 onggok	noun	1	e
@@ -27437,10 +27437,10 @@ orang Cyprus	noun	5	e
 orang Czech	noun	5	e
 orang dalam	noun	7	b
 orang Dalmatia	noun	5	e
-orang darat		6	e
+orang darat	noun	6	b
 orang dewasa	adj	8	b
 orang Dravidia	noun	5	e
-orang dulu-dulu		6	e
+orang dulu-dulu	noun	6	b
 orang gagap	noun	1	e
 orang gaji	noun	2	e
 orang gasar	noun	1	e
@@ -27472,7 +27472,7 @@ orang Kemboja	noun	5	e
 orang kenamaan	noun	3	e
 orang kena tuduh	noun	14	b
 Orang Kena Tuduh	noun	1	m
-orang kenit		6	e
+orang kenit	noun	6	b
 orang kepercayaan	noun	1	e
 orang ketiga	noun	8	b
 orang Korea	noun	5	e
@@ -27483,7 +27483,7 @@ Orang Laut	name	4	e
 orang liar	noun	1	e
 orang Maghribi	noun	5	e
 orang Malaysia	noun	5	e
-orang Melayu	adj	6	e
+orang Melayu	adj	6	b
 orang Mesir	adj	6	e
 orang Mongolia	noun	5	e
 orang muda	noun	1	e
@@ -27599,7 +27599,7 @@ osteosit	noun	8	b
 otai	noun	18	b
 otak	noun	42	b	hotak|otk|ox
 otak ayam	adj	1	e
-otak-otak	noun	6	e
+otak-otak	noun	6	b
 otak tengah	noun	8	b
 otak udang	adj	1	e
 otalgia	noun	1	e
@@ -27647,7 +27647,7 @@ padahal	conj	14	b
 pada jam satu	adv	8	b
 padam	verb	43	b
 pada masa yang sama	adv	9	b
-pada mulanya		6	e
+pada mulanya	adv	6	b
 padan	adj	37	b
 padanan	noun	8	b
 padang	noun	49	b		berpadang|memadang
@@ -27662,10 +27662,10 @@ padang tembak	noun	1	e
 padang terbang	noun	9	b
 padan muka!	verb	8	b
 padan muka	intj	6	b
-pada prinsipnya		6	e
+pada prinsipnya	adv	6	b
 pada pukul satu	adv	8	b
 pada suatu hari	adv	8	b
-pada suatu kala		6	e
+pada suatu kala	adv	6	b
 pada suatu masa	adv	8	b
 padat	adj	47	b
 padatan	noun	1	e
@@ -27675,12 +27675,12 @@ paderi	noun	34	b
 paderi tentera	noun	1	e
 paderi tinggi	noun	8	b
 padi	noun	53	b
-padi bukit		6	e
-padi gemal		6	e
+padi bukit	noun	6	b
+padi gemal	noun	6	b
 padi huma	noun	6	b
-padi-padi		6	e
-padi pulut		6	e
-padi sawah		6	e
+padi-padi	noun	6	b
+padi pulut	noun	6	b
+padi sawah	noun	6	b
 padisyah	noun	8	b
 pad prik	noun	6	e
 padsyah	noun	8	b
@@ -27690,8 +27690,8 @@ paduan suara	noun	8	b
 paduka	noun	16	b
 pagan	noun	1	e
 pagar	noun	41	b
-pagaran	noun	6	e
-pagar duri		6	e
+pagaran	noun	6	b
+pagar duri	noun	6	b
 pagar elektrik	noun	8	b	pagar listrik
 pagar hidup	noun	7	b
 pagar sesat	noun	9	b
@@ -27749,7 +27749,7 @@ pakar runding	noun	1	e
 pakar sakit puan	noun	8	b
 pakat	verb	22	b
 pakatan	noun	18	b
-pakatan bunuh diri		6	e
+pakatan bunuh diri	noun	6	b
 pakatan sulit	noun	2	e
 Pakatan Warsaw	name	5	e
 pakau	noun	1	e
@@ -27759,7 +27759,7 @@ pakcik	noun	2	e
 Pakcik Sam	name	5	e
 pak cu	noun	1	e
 pakej	noun	8	b
-pakejkan	verb	6	e
+pakejkan	verb	6	b
 paket	noun	3	e
 pakiderma	noun	1	e
 pakis	noun	2	e
@@ -27772,10 +27772,10 @@ Pak Pandir	noun	0	e
 paksa	verb	44	b		dipaksa|dipaksakan|keterpaksaan|paksakan|pemaksa
 paksaan	noun	15	b
 paksi	noun	35	b
-paksi dewata		6	e
-paksi kisaran	noun	6	e
-paksi mengufuk		6	e
-paksi optik		6	e
+paksi dewata	noun	6	b
+paksi kisaran	noun	6	b
+paksi mengufuk	noun	6	b
+paksi optik	noun	6	b
 paksi putaran	noun	8	b
 paksi simetri	noun	8	b
 paksi z	noun	8	b
@@ -27812,8 +27812,8 @@ Palestin	name	25	b
 Palestine	noun	0	e
 paliman	noun	8	b
 paling	adv	50	b		paling-paling|sepaling
-palingan	noun	6	e
-palingkan	verb	6	e
+palingan	noun	6	b
+palingkan	verb	6	b
 palit	noun	7	b
 palka	noun	1	e
 Pallava	name	5	e
@@ -27879,7 +27879,7 @@ pancitan	noun	1	e
 pancung	verb	20	b		berpancung|dipancung|pancungan|pemancung|pemancungan
 pancur	verb	1	e
 pancuran	noun	9	b
-pancuran meteor		6	e
+pancuran meteor	noun	6	b
 pancut	verb	26	b
 pancutan	noun	17	b
 panda	noun	18	b
@@ -27895,17 +27895,17 @@ pandangan	noun	57	b
 pandangan dunia	noun	8	b
 pandangan politik	noun	1	e
 pandang berat	verb	6	m
-pandang darat		6	e
-pandang hina	verb	6	e
-pandang remeh	verb	6	e
+pandang darat	noun	6	b
+pandang hina	verb	6	b
+pandang remeh	verb	6	b
 pandang rendah	verb	12	b
 pandang ringan	verb	6	m
-pandang serong	verb	6	e
+pandang serong	verb	6	b
 pandang tinggi	verb	6	m
 pandan hutan	noun	6	b
-pandan kuning	noun	6	e
-pandan laut	noun	6	e
-pandan wangi	noun	6	e
+pandan kuning	noun	6	b
+pandan laut	noun	6	b
+pandan wangi	noun	6	b
 pandemik	noun	22	b
 pandik	adj	8	b
 pandir	adj	8	b
@@ -27924,7 +27924,7 @@ Pangasinan	name	5	e
 pangeran	noun	14	b
 panggang	verb	30	b
 panggangan	noun	7	b
-panggangkan	verb	6	e
+panggangkan	verb	6	b
 panggau	noun	23	b
 panggil	verb	41	b		panggil-panggil|panggilkan|sepemanggil|terpanggil
 panggil ambulans	phrase	8	b
@@ -27933,7 +27933,7 @@ panggilan kejut	noun	9	b
 panggil polis	phrase	6	e
 panggul	noun	2	e
 panggung	noun	24	b
-panggungan	noun	6	e
+panggungan	noun	6	b
 panggung opera	noun	6	m
 panggung wayang	noun	7	b
 panggung wayang gambar	noun	8	b
@@ -27964,9 +27964,9 @@ panik	noun	13	b
 panir	noun	8	b
 panitia	noun	8	b
 panjang	adj	59	b	panjong	berkepanjangan|berpanjang|berpanjang-panjang|berpanjang-panjangan|dipanjangkan|diperpanjang|memanjangi|panjang-panjang|panjangan|panjangi|panjangkan
-panjang akal		6	e
+panjang akal	adj	6	b
 panjang gelombang	noun	7	b
-panjang langkah		6	e
+panjang langkah	adj	6	b
 panjang tangan	phrase	12	b
 panjang tangkai	noun	8	b
 panjang umur	verb	8	b
@@ -27997,7 +27997,7 @@ pantri	noun	6	m
 pantul	verb	19	b		dipantul|kepantulan|pantulkan|terpantul
 pantulan	noun	18	b
 pantun	noun	21	b
-pantun empat kerat		6	e
+pantun empat kerat	noun	6	b
 panu	noun	1	e
 papa	noun	23	b
 papain	noun	1	e
@@ -28023,12 +28023,12 @@ papan luncur	noun	8	b
 papan luncur salji	noun	8	b
 papan nada	noun	14	b
 papan pemuka	noun	1	e
-papan pintar		6	e
+papan pintar	noun	6	b
 papan putih	noun	14	b
 papan roda	noun	8	b
 papan selaju	noun	8	b
 papan tanda	noun	14	b
-papan terjun		6	e
+papan terjun	noun	6	b
 papan tulis	noun	1	e
 papar	adj	26	b		dipaparkan|kepaparan|terpapar
 Papar	name	17	b
@@ -28045,7 +28045,7 @@ par	noun	1	e
 para	particle	42	b
 parabola	noun	7	b
 paracut	noun	7	b
-para dewa		6	e
+para dewa	noun	6	b
 paradigma	noun	11	b
 paradoks	noun	13	b
 paraf	noun	2	e		berparaf|memaraf|pemarafan|terparaf
@@ -28090,10 +28090,10 @@ pari burung	noun	6	b
 pari gergaji	noun	6	e
 pari kaluk	noun	6	e
 pari karan	noun	6	e
-pari kebas	noun	6	e
+pari kebas	noun	6	b
 pari kelawar	noun	6	b
 pari lang	noun	6	e	pari helang|pari elang
-pari lendir		6	e
+pari lendir	noun	6	b
 pari-pari	noun	8	b
 pari-pari gigi	noun	8	b
 pari paus	noun	6	e
@@ -28132,7 +28132,7 @@ parti kerajaan	noun	6	b
 Parti Konservatif	name	6	e
 Parti Liberal	noun	0	e
 Parti Liberal Australia	noun	0	e
-parti pembangkang	noun	6	e
+parti pembangkang	noun	6	b
 parti pemerintah	noun	6	b
 parti politik	noun	14	b
 Parti Republikan	noun	0	e
@@ -28158,23 +28158,23 @@ pasang-surut anak	noun	8	b
 pasang telinga	verb	8	b
 pasar	noun	57	b
 pasaran	noun	35	b
-pasaran bebas		6	e
-pasaran buruh		6	e
-pasaran dalam negeri		6	e
-pasaran dunia		6	e
+pasaran bebas	noun	6	b
+pasaran buruh	noun	6	b
+pasaran dalam negeri	noun	6	b
+pasaran dunia	noun	6	b
 pasaran gelap	noun	8	b
 pasaran modal	noun	8	b
 pasaran pertukaran asing	noun	8	b
 pasaran saham	noun	10	b
-pasaran terbuka		6	e
-pasar basah		6	e
+pasaran terbuka	noun	6	b
+pasar basah	noun	6	b
 pasar borong	noun	7	b
 pasar gelap	noun	6	b
-pasarkan	verb	6	e
+pasarkan	verb	6	b
 pasar lambak	noun	8	b
 pasar malam	noun	8	b
 pasar raya	noun	14	b
-pasar tamu		6	e
+pasar tamu	noun	6	b
 pasar tani	noun	12	b
 pasar terapung	noun	8	b
 pasau	noun	6	m
@@ -28185,7 +28185,7 @@ pascakata	noun	12	m
 pascakemerdekaan	noun	6	m
 pascakolonial	adj	6	m
 pascal	noun	8	b
-pascamati	adj	6	e
+pascamati	adj	6	b
 pascanilai	adv	9	b
 pascasiswazah	adj	15	b
 pascatulisan	noun	9	b
@@ -28195,7 +28195,7 @@ pasif	adj	46	b		kepasifan|pasifkan
 pasifikasi	noun	8	b
 pasifisme	noun	8	b
 pasir	noun	45	b		berpasir
-pasir halus		6	e
+pasir halus	noun	6	b
 pasir jerlus	noun	14	b
 Pasir Panjang	name	4	e
 Pasir Ris	name	5	e
@@ -28208,7 +28208,7 @@ PASKAL	name	4	e
 pasli	noun	8	b
 pasni	prep	12	b
 paso	noun	16	m
-pas pelawat		6	e
+pas pelawat	noun	6	b
 pasport	noun	21	b
 passollek	noun	6	m
 pasta	noun	26	b
@@ -28230,35 +28230,35 @@ pasukan berkuda	noun	1	e
 pasukan berkuda husar	noun	8	b
 pasukan bomba	noun	8	b
 pasukan gerila		6	m
-pasukan konstabel		6	e
+pasukan konstabel	noun	6	b
 pasukan kuda	noun	8	b
 pasukan petugas	noun	8	b
 pasung	noun	1	e
 pasu-pasu	noun	8	b
 pat	num	8	b
 patah	verb	48	b		berpatah|mematah|mematah-matahkan|patah-mematahkan|patahan|pematah|terpatah
-patah balik	verb	6	e
-patah harapan	verb	6	e
+patah balik	verb	6	b
+patah harapan	verb	6	b
 patah hati	adj	13	b
 patah tulang	noun	8	b
 patang	noun	6	e
 Patani	name	12	b
 patela	noun	8	b
 paten	noun	9	b
-patera	noun	6	e
+patera	noun	6	b
 pateri	noun	1	e
 pati	noun	16	b
 PATI	noun	13	b
 patih	noun	1	e
 patik	pron	21	b
 patin	noun	22	b
-patin buah kemboja		6	e
+patin buah kemboja	noun	6	b
 patin Chao Phraya		4	e
 patin gergasi Mekong		4	e
-patin jambal		6	e
+patin jambal	noun	6	b
 patin Kemboja		4	e
 patin siam	noun	8	b
-patio	noun	6	e
+patio	noun	6	b
 patogen	noun	18	b
 patologi	noun	21	b
 patongko	noun	8	b
@@ -28275,7 +28275,7 @@ patuh	adj	18	b
 patuk	verb	28	b		pematuk|pematukan
 patukan	verb	6	b
 patung	noun	31	b
-patung kenit		6	e
+patung kenit	noun	6	b
 Patung Liberty	name	6	e
 patung-patung	noun	1	e
 Patung Raksasa Rhodes	noun	0	e
@@ -28320,7 +28320,7 @@ pawana	noun	14	b
 pawang	noun	34	b
 pawang buaya		6	m
 pawang hujan	noun	6	m
-pawitera	adj	6	e	pawitra
+pawitera	adj	6	b	pawitra
 paya	noun	34	b
 paya bakau	noun	8	b
 payah	adj	40	b
@@ -28347,26 +28347,26 @@ pecah	verb	57	b
 pecah amanah	noun	14	b
 pecahan	noun	38	b
 pecahan kasar	noun	8	b
-pecah-belah		6	e
+pecah-belah	adj	6	b
 pecah belah	adj	1	e
-pecah berita		6	e
-pecah darah		6	e
-pecah di perut		6	e
-pecah hati		6	e
-pecah kepala	verb	6	e
-pecah ketuban	noun	6	e
-pecah kongsi		6	e
-pecah lubang	verb	6	e
+pecah berita	noun	6	b
+pecah darah	noun	6	b
+pecah di perut	phrase	6	b
+pecah hati	adj	6	b
+pecah kepala	verb	6	b
+pecah ketuban	noun	6	b
+pecah kongsi	noun	6	b
+pecah lubang	verb	6	b
 pecah masuk	noun	15	b
-pecah mulut		6	e
+pecah mulut	noun	6	b
 pecah panggung	adj	6	m
 pecah-pecah	adj	7	b
-pecah perang		6	e
+pecah perang	noun	6	b
 pecah perut	adj	7	b
-pecah rahsia		6	e
-pecah rekod	verb	6	e
+pecah rahsia	noun	6	b
+pecah rekod	verb	6	b
 pecah rumah	verb	13	b
-pecah telur	verb	6	e
+pecah telur	verb	6	b
 pecak	adj	1	e
 pecat	verb	14	b
 pechahan	noun	2	m
@@ -28403,7 +28403,7 @@ peel	noun	2	m
 pegal	adj	1	e
 pegang	verb	41	b		dipegangkan|memegangkan|perpegangan|terpegang
 pegangan	noun	42	b
-pegangkan	verb	6	e
+pegangkan	verb	6	b
 pegar	noun	6	e
 pegas	noun	8	b
 pegawai	noun	46	b
@@ -28431,9 +28431,9 @@ pejal	adj	37	b
 pejalan	noun	36	b
 pejalan jari	noun	8	b
 pejalan kaki	noun	15	b
-pejalkan	verb	6	e
+pejalkan	verb	6	b
 pejam	verb	16	b
-pejam celik		6	e
+pejam celik	adv	6	b
 pejera	noun	1	e
 pejorasi	noun	6	e
 pejoratif	adj	19	b
@@ -28441,7 +28441,7 @@ pejuang	noun	12	b
 pek	noun	21	b
 peka	adj	2	e
 pekak	adj	37	b
-pekakkan	verb	6	e
+pekakkan	verb	6	b
 pekak labang	adj	1	e
 pekak nada	adj	8	b
 pekali	noun	7	b
@@ -28452,7 +28452,7 @@ pekanbaru	noun	8	m
 Pekan Cina	noun	5	e
 pekarangan	noun	10	b
 pekat	adj	40	b
-pek bateri		6	e
+pek bateri	noun	6	b
 pekebun	noun	15	b
 pekedai	noun	1	e
 pekeliling	noun	14	b
@@ -28471,11 +28471,11 @@ pekikan	noun	6	m
 Peking	noun	5	e
 pek jet	noun	8	b
 pekongsi tidur	noun	8	b
-pek roket		6	e
+pek roket	noun	6	b
 pektin	noun	1	e
 pekuburan	noun	8	b
-pekulit	noun	6	e
-pelabelan	noun	6	e
+pekulit	noun	6	b
+pelabelan	noun	6	b
 pelabu	verb	5	m
 pelabuhan	noun	22	b
 Pelabuhan Klang	name	5	e
@@ -28507,7 +28507,7 @@ pelalau	noun	6	m
 pelali	noun	14	b
 pelalian	noun	2	e
 pelalok	noun	6	m
-pelam	noun	6	e
+pelam	noun	6	b
 pelamar	noun	7	b
 pelambam	noun	2	e
 pelambat kebakaran	noun	8	b
@@ -28531,23 +28531,23 @@ pelanggar	noun	7	b
 pelanggaran	noun	21	b
 pelanggaran hak cipta	noun	8	b
 pelangi	noun	33	b		berpelangi
-pelangi bulan	noun	6	e
-pelangi kabut		6	e
-pelangi sekelamin		6	e
-pelangkah	noun	6	e
-pelangkahan	noun	6	e
+pelangi bulan	noun	6	b
+pelangi kabut	noun	6	b
+pelangi sekelamin	noun	6	b
+pelangkah	noun	6	b
+pelangkahan	noun	6	b
 pelangsingan	noun	1	e
-pelan induk		6	e
-pelanjut	noun	6	e
+pelan induk	noun	6	b
+pelanjut	noun	6	b
 pelanjutan	noun	8	b
-pelan lantai		6	e
-pelan-pelan	noun	6	e
+pelan lantai	noun	6	b
+pelan-pelan	noun	6	b
 pelantak	noun	8	b
 pelantar	noun	26	b
 pelantaran	noun	1	e
-pelantik	noun	6	e
+pelantik	noun	6	b
 pelantikan	noun	15	b
-pelan tindakan	verb	6	e
+pelan tindakan	verb	6	b
 pelanunan	noun	7	b
 pelanur	noun	8	b
 pelapik	noun	1	e
@@ -28560,7 +28560,7 @@ pelarangan	noun	7	b
 pelaras	noun	8	b
 pelarasan	noun	9	b
 pelarasan semula	noun	8	b
-pelaratan	noun	6	e
+pelaratan	noun	6	b
 pelari	noun	41	b
 pelarian	noun	35	b
 pelarik	noun	7	b
@@ -28579,13 +28579,13 @@ pelawak	noun	32	b
 pelawan	noun	7	b
 pelawas	noun	11	b
 pelawat	noun	33	b
-pelawat asing		6	e
-pelawat kehormat		6	e
+pelawat asing	noun	6	b
+pelawat kehormat	noun	6	b
 pelawat-pelawat	noun	6	b
 pelawo	verb	5	m
 pelayan	noun	31	b
 pelayanan	noun	1	e
-pelayan proksi		6	e
+pelayan proksi	noun	6	b
 pelayar	noun	27	b
 pelayaran	noun	11	b
 pelayar web	noun	8	b
@@ -28599,8 +28599,8 @@ peleburan	noun	24	b
 peleburan nuklear	noun	8	b
 peledak	noun	7	b
 peledakan	noun	1	e
-pelega	noun	6	e
-pelega kesakitan	noun	6	e
+pelega	noun	6	b
+pelega kesakitan	noun	6	b
 pelekat	noun	32	b
 pelelas	noun	1	e
 pelelasan	noun	8	b
@@ -28613,8 +28613,8 @@ pelembutan	noun	1	e
 pelempar	noun	7	b
 pelencongan	noun	1	e
 pelengah	noun	7	b
-pelengahan	noun	6	e
-pelengah masa		6	e
+pelengahan	noun	6	b
+pelengah masa	noun	6	b
 pelengkap	noun	15	b
 pelengkapan	noun	1	e
 pelengkung	noun	6	e
@@ -28625,7 +28625,7 @@ pelepasan	noun	27	b
 pelepasan cukai	noun	8	b
 peleraian	noun	11	b
 pelesapan	noun	1	e
-pelesen	noun	6	e
+pelesen	noun	6	b
 pelesit	noun	1	e
 pelestarian	noun	19	b
 pelet	noun	9	b
@@ -28645,7 +28645,7 @@ pelihatan	noun	6	b
 pelik	adj	31	b
 pelikan	noun	1	e
 pelik bin ajaib	phrase	12	b
-pelima	noun	6	e
+pelima	noun	6	b
 pelincir	noun	20	b
 pelinciran	noun	13	b
 pelindung	noun	16	b
@@ -28665,7 +28665,7 @@ peliukan	noun	1	e
 pelobi	noun	1	e
 pelombong	noun	9	b
 pelompat	noun	20	b
-pelompat tandu		6	e
+pelompat tandu	noun	6	b
 peloncat	noun	1	e
 pelonggaran	noun	7	b
 pelontar	noun	7	b
@@ -28681,7 +28681,7 @@ pelubangan	noun	1	e
 pelucu	noun	6	m
 pelucutan senjata	noun	1	e
 peluh	noun	32	b
-peluh renik		6	e
+peluh renik	noun	6	b
 peluit	noun	13	b
 peluk	verb	30	b		dipeluk
 pelukan	noun	33	b
@@ -28690,8 +28690,8 @@ Pelukis	name	9	b
 pelukisan	noun	7	b
 peluluhan	noun	1	e
 pelumba	noun	8	b
-pelumpuh	noun	6	e
-pelumpuhan	noun	6	e
+pelumpuh	noun	6	b
+pelumpuhan	noun	6	b
 pelunasan	noun	9	b
 peluncur	noun	1	e
 peluncuran	noun	1	e
@@ -28702,17 +28702,17 @@ pelupusan	noun	1	e
 peluru	noun	45	b
 peluru berpandu	noun	14	b
 peluru berpandu balistik	noun	8	b
-peluru bur		6	e
+peluru bur	noun	6	b
 peluruh	noun	2	e
-peluruhan	noun	6	e
+peluruhan	noun	6	b
 peluru kendali	noun	1	e
-peluru kosong		6	e
+peluru kosong	noun	6	b
 pelurusan	noun	1	e
 peluru sesat	noun	8	b
-peluru tajam		6	e
+peluru tajam	noun	6	b
 pelvis	noun	7	b
 pem-	prefix	2	e
-pemaaf	adj	6	e
+pemaaf	adj	6	b
 pemabuk	noun	11	b
 pemacu	noun	8	b
 pemacu peranti	noun	8	b
@@ -28722,8 +28722,8 @@ pemadam api	noun	8	b
 pemadanan	noun	13	b
 pemadatan	noun	7	b
 pemaduan	noun	1	e
-pemagaran	noun	6	e
-pemagnetan	noun	6	e
+pemagaran	noun	6	b
+pemagnetan	noun	6	b
 pemahaman	noun	23	b
 pemahat	noun	3	e
 pemain	noun	51	b
@@ -28746,12 +28746,12 @@ pemalam	noun	8	b
 pemalaman	noun	8	b
 pemalar	noun	24	b
 pemalas	noun	22	b
-pemalaysiaan	noun	6	e
+pemalaysiaan	noun	6	b
 pemali	noun	18	b
 pemalsu	noun	1	e
 pemalsuan	noun	17	b
 pemalu	adj	1	e
-pemampanan	noun	6	e
+pemampanan	noun	6	b
 pemampasan	noun	1	e
 pemampat	noun	1	e
 pemampatan	noun	7	b
@@ -28777,14 +28777,14 @@ pemanggil	noun	7	b
 pemangkin	noun	1	e
 pemangkinan	noun	8	b
 pemangku	noun	13	b
-pemangkuan	noun	6	e
+pemangkuan	noun	6	b
 pemangku raja	noun	8	b
 pemangsa	noun	30	b
 pemangsaan	noun	14	b
-pemangsangan	noun	6	e
-pemanipulasi	noun	6	e
+pemangsangan	noun	6	b
+pemanipulasi	noun	6	b
 pemanis	noun	8	b
-pemanjang	noun	6	e
+pemanjang	noun	6	b
 pemanjangan	noun	7	b
 pemanjat	noun	1	e
 pemansuhan	noun	3	e
@@ -28801,21 +28801,21 @@ pemantul cahaya	noun	8	b
 pemantun	noun	1	e
 pemaparan	noun	1	e
 pemarah	adj	2	e
-pemarak	noun	6	e
+pemarak	noun	6	b
 pemasa	noun	7	b
-pemasaan	noun	6	e
-pemasa bilang menurun		6	e
+pemasaan	noun	6	b
+pemasa bilang menurun	noun	6	b
 pemasak	noun	1	e
 pemasakan	noun	1	e
 pemasak nasi	noun	8	b
 pemasang	noun	10	b
 pemasangan	noun	25	b
-pemasar	noun	6	e
+pemasar	noun	6	b
 pemasaran	noun	25	b
 pemastautin	noun	1	e
 pemasukan	noun	27	b
 pemasyarakatan	noun	14	b
-pemasyhuran	noun	6	e
+pemasyhuran	noun	6	b
 pematahan	noun	1	e
 pematangan	noun	8	b
 pematuhan	noun	9	b
@@ -28825,10 +28825,10 @@ pembabad	noun	8	b
 pembabitan	noun	3	e
 pembaca	noun	26	b
 pembacaan	noun	27	b
-pembaca berita		6	e
+pembaca berita	noun	6	b
 pembahagi	noun	32	b
 pembahagian	noun	34	b
-pembahagian kuasa		6	e
+pembahagian kuasa	noun	6	b
 pembahagian sel	noun	8	b
 pembahagi dua sama	noun	9	b
 pembaharu	noun	8	b
@@ -28843,7 +28843,7 @@ pembajaan	noun	8	b
 pembajak	noun	1	e
 pembajakan	noun	1	e
 pembaka	noun	8	b
-pembakal	noun	6	e
+pembakal	noun	6	b
 pembakar	noun	11	b
 pembakaran	noun	36	b
 pembakar lanjut	noun	8	b
@@ -28852,19 +28852,19 @@ pembaktian	noun	1	e
 pembakuan	noun	6	b
 pembalak	noun	7	b
 pembalakan	noun	25	b
-pembalakan haram		6	e
-pembalakan liar		6	e
-pembalas	noun	6	e
+pembalakan haram	noun	6	b
+pembalakan liar	noun	6	b
+pembalas	noun	6	b
 pembalasan	noun	15	b
 pembalikan	noun	3	e
 pembaling	noun	1	e
 pembalut	noun	15	b
-pembalutan	noun	6	e
+pembalutan	noun	6	b
 pembanci	noun	6	m
 pembancian	noun	6	m
 pembancuhan	noun	1	e
 pembandaran	noun	8	b
-pembanding alamat		6	e
+pembanding alamat	noun	6	b
 pembandingan	noun	1	e
 pembangkang	noun	16	b
 pembangun	noun	9	b
@@ -28892,7 +28892,7 @@ pembasmian kuman	noun	8	b
 pembasuh	noun	1	e
 pembasuhan	noun	1	e
 pembasuh mulut	noun	7	b
-pembatal	noun	6	e
+pembatal	noun	6	b
 pembatalan	noun	24	b
 pembatas	noun	13	b
 pembatasan	noun	10	b
@@ -28935,11 +28935,11 @@ pembeli	noun	29	b
 pembelian	noun	18	b
 pembelian undi	noun	8	b
 pembeli-belah rahsia	noun	8	b
-pembelit	noun	6	e
+pembelit	noun	6	b
 pembelokan	noun	1	e
 pembelot	noun	10	b
 pembelotan	noun	2	e
-pembenaman	noun	6	e
+pembenaman	noun	6	b
 pembenaran	noun	1	e
 pembendung	noun	8	b
 pembendungan	noun	1	e
@@ -28979,7 +28979,7 @@ pembetulan	noun	20	b
 pembetulan berlebihan	noun	8	b
 pembetung	noun	7	b
 pembezaan	noun	22	b
-pembiak	noun	6	e
+pembiak	noun	6	b
 pembiakan	noun	48	b
 pembiakan seks	noun	8	b
 pembiak baka	noun	8	b
@@ -28988,20 +28988,20 @@ pembiakbakaan dalam	noun	1	e
 pembiakbakaan kacuk	noun	8	b
 pembiasan	noun	9	b
 pembiayaan	noun	20	b
-pembibitan	noun	6	e
+pembibitan	noun	6	b
 pembicara	noun	2	e
 pembicaraan	noun	7	b
 pembidik	noun	1	e
 pembilang	noun	7	b
 pembilangan	noun	16	b
 pembilasan	noun	2	e
-pembimbang	noun	6	e
+pembimbang	noun	6	b
 pembimbing	noun	3	e
 pembinaan	noun	39	b
 pembinasa	noun	9	b
 pembinasaan	noun	3	e
-pembincang	noun	6	e
-pembisik	noun	6	e
+pembincang	noun	6	b
+pembisik	noun	6	b
 pembiusan	noun	1	e
 pemblog	noun	8	b
 pemblokiran	noun	2	e
@@ -29019,8 +29019,8 @@ pembongkaran	noun	1	e
 pemborong	noun	8	b
 pemboros	adj	10	b
 pemborosan	noun	1	e
-pembosan	noun	6	e
-pembuahan	noun	6	e
+pembosan	noun	6	b
+pembuahan	noun	6	b
 pembual	noun	7	b
 pembuangan	noun	27	b
 pembuat	noun	14	b
@@ -29037,8 +29037,8 @@ pembukuan	noun	13	b
 pembuli	noun	6	m
 pembuluh	noun	8	b
 pembuluh darah	noun	9	b
-pembungkam	noun	6	e
-pembungkaman	noun	6	e
+pembungkam	noun	6	b
+pembungkaman	noun	6	b
 pembungkus	noun	10	b
 pembunuh	noun	32	b
 pembunuhan	noun	33	b
@@ -29062,8 +29062,8 @@ pemegang amanah harta	noun	8	b
 pemegangan	noun	1	e
 pemegang saham	noun	8	b
 pemegang taruh	noun	8	b
-pemejal	noun	6	e
-pemejalan	noun	6	e
+pemejal	noun	6	b
+pemejalan	noun	6	b
 pemejalwapan	noun	8	b
 pemekatan	noun	9	b
 pemelajaran	noun	6	m
@@ -29088,13 +29088,13 @@ pemerahan	noun	13	b
 pemerahan otak	noun	8	b
 pemerah pipi	noun	1	e
 pemeraman	noun	1	e
-pemerap	noun	6	e
-pemerapan	noun	6	e
+pemerap	noun	6	b
+pemerapan	noun	6	b
 pemeras	noun	1	e
 pemerasan	noun	2	e
 pemerbadanan	noun	1	e
 pemerdagangan	noun	6	m
-pemerdeka	noun	6	e
+pemerdeka	noun	6	b
 pemerdekaan	noun	13	b
 pemergian	noun	2	e
 pemerhati	noun	22	b
@@ -29117,10 +29117,10 @@ pemerkosaan	noun	1	e
 pemerolehan	noun	28	b
 pemersatuan	noun	6	m
 pemeruman	noun	8	b
-pemesan	noun	6	e
+pemesan	noun	6	b
 pemesongan	noun	8	b
 pemetaan	noun	9	b
-pemetakan	verb	6	e
+pemetakan	verb	6	b
 pemetang-metangkan	verb	6	m
 pemetik	noun	13	b
 pemetikan	noun	1	e
@@ -29129,12 +29129,12 @@ pemetilan	noun	8	b
 pemfaktoran	noun	8	b
 pemfibrilan	noun	8	b
 pemfitnah	noun	1	e
-pemformalan	noun	6	e
+pemformalan	noun	6	b
 pemfosforilan	noun	8	b
 pemfosforilan oksidaan	noun	8	b
 pemfrancaisan	noun	8	b
 pemiawaian	noun	7	b
-pemicit	noun	6	e
+pemicit	noun	6	b
 pemidato	noun	1	e
 pemijak kaki	noun	1	e
 pemikat	noun	7	b
@@ -29147,7 +29147,7 @@ pemikul	noun	1	e
 pemilih	noun	25	b
 pemilihan	noun	34	b
 pemilihan alamiah	noun	8	b
-pemilihan proksi		6	e
+pemilihan proksi	noun	6	b
 pemilihan semula jadi	noun	8	b
 pemilihan tanpa syarat	noun	8	b
 pemilihan umum	noun	1	e
@@ -29156,7 +29156,7 @@ pemilikan	noun	26	b
 pemiliknegaraan	noun	8	b
 pemimpin	noun	38	b
 Pemimpin Agung	noun	5	e
-peminang	noun	6	e
+peminang	noun	6	b
 peminangan	noun	1	e
 peminat	noun	44	b
 pemindaan	noun	2	e
@@ -29189,7 +29189,7 @@ pemonopoli	noun	1	e
 pemonopolian	noun	1	e
 pemotong	noun	20	b
 pemotongan	noun	10	b
-pemotong kuku		6	e
+pemotong kuku	noun	6	b
 pemotretan	noun	1	e
 pempamer	noun	1	e
 pempasteuran	noun	1	e
@@ -29219,8 +29219,8 @@ pemuja	noun	2	e
 pemujaan	noun	7	b
 pemuji	noun	1	e
 pemujukan	noun	1	e
-pemukau	noun	6	e
-pemuktamadan	noun	6	e
+pemukau	noun	6	b
+pemuktamadan	noun	6	b
 pemukul	noun	13	b
 pemula	noun	12	b
 pemulangan	noun	1	e
@@ -29230,7 +29230,7 @@ pemulihan	noun	31	b
 pemuliharaan	noun	9	b
 pemumiaan	noun	1	e
 pemunahan	noun	1	e
-pemuncak	noun	6	e
+pemuncak	noun	6	b
 pemunggahan	noun	8	b
 pemungkiran	noun	1	e
 pemungut	noun	10	b
@@ -29268,7 +29268,7 @@ penabur	noun	7	b
 penafian	noun	18	b
 penaga laut	noun	8	b
 penagih	noun	14	b
-penagihan	noun	6	e
+penagihan	noun	6	b
 penagih dadah	noun	9	b
 penah	noun	6	m
 penahan	noun	6	e
@@ -29278,9 +29278,9 @@ penaip	noun	1	e
 penaipan	noun	7	b
 penaja	noun	1	e
 penajaan jamin	noun	8	b
-penajak	noun	6	e
-penajam	noun	6	e
-penajaman	noun	6	e
+penajak	noun	6	b
+penajam	noun	6	b
+penajaman	noun	6	b
 penakan	noun	11	b
 penakbiran	noun	8	b
 penakik	noun	1	e
@@ -29291,7 +29291,7 @@ penaksiran	noun	7	b
 penaksiran risiko	noun	8	b
 penakung	noun	1	e
 penakut	noun	21	b
-penakutan	noun	6	e
+penakutan	noun	6	b
 penala	noun	1	e
 penalaan	noun	8	b
 pena laut	noun	8	b
@@ -29330,8 +29330,8 @@ penanganan	noun	6	m
 penanggalan	noun	15	b
 penanggapan	noun	1	e
 penangguhan	noun	13	b
-penangguk	noun	6	e
-penanggungjawab	noun	6	e
+penangguk	noun	6	b
+penanggungjawab	noun	6	b
 penangis	noun	1	e
 penangkal	noun	1	e
 penangkap	noun	1	e
@@ -29343,7 +29343,7 @@ penantang	noun	1	e
 penantian	noun	7	b
 penanya	noun	13	b
 penapaian	noun	24	b
-penapauan	noun	6	e
+penapauan	noun	6	b
 penapis	noun	17	b
 penapisan	noun	11	b
 penapis molekul	noun	8	b
@@ -29380,13 +29380,13 @@ pencairan	noun	24	b
 pencakar	noun	7	b
 pencakar langit	noun	8	b
 pencalonan	noun	3	e
-pencambukan	noun	6	e
-pencampur	noun	6	e
+pencambukan	noun	6	b
+pencampur	noun	6	b
 pencampuran	noun	13	b
 pencanai	noun	9	b
 pencanang	noun	1	e
 pencandu	noun	7	b
-pencantik	noun	6	e
+pencantik	noun	6	b
 pencapahan	noun	1	e
 pencapaian	noun	19	b
 pencari	noun	1	e
@@ -29394,8 +29394,8 @@ pencarian	noun	24	b
 pencari gali	noun	1	e
 pencari kerja	noun	8	b
 pencari nafkah	noun	8	b
-pencarta	noun	6	e
-pencartaan	noun	6	e
+pencarta	noun	6	b
+pencartaan	noun	6	b
 pencatat	noun	2	e
 pencatatan	noun	7	b
 pencatuan	noun	1	e
@@ -29408,7 +29408,7 @@ pencegahan	noun	28	b
 pencekik	noun	7	b
 pencela	noun	1	e
 pencelaan	noun	1	e
-pencelah	noun	6	e
+pencelah	noun	6	b
 pencelup	noun	10	b
 pencemar	noun	21	b
 pencemaran	noun	42	b
@@ -29418,11 +29418,11 @@ pencemaran udara	noun	8	b
 pencemas	noun	7	b
 pencen	adj	22	b
 pencengkam	noun	1	e
-pencenkan	verb	6	e
+pencenkan	verb	6	b
 pencepat	noun	9	b
 pencepatan	noun	1	e
 pencerahan	noun	7	b
-pencerai	noun	6	e
+pencerai	noun	6	b
 penceraian	noun	1	e
 penceramah	noun	15	b
 pencerapan	noun	11	b
@@ -29440,7 +29440,7 @@ pencetus	noun	7	b
 pencetusan	noun	1	e
 pencil	verb	8	b	pĕnchil	dipencil|kepencilan|memencil|pemencil|pencil-pencil|pencilan|pencilkan|perpencil
 pencinaan	noun	8	b
-pencincang	noun	6	e
+pencincang	noun	6	b
 pencinta	noun	19	b
 pencipta	noun	10	b
 Pencipta	name	5	e
@@ -29462,7 +29462,7 @@ penculikan	noun	16	b
 pencungkil gigi	noun	8	b
 pencuri	noun	46	b
 pencurian	noun	10	b
-pendadah	noun	6	e
+pendadah	noun	6	b
 pendaftar	noun	7	b
 pendaftaran	noun	29	b
 pendahagi	noun	1	e
@@ -29481,8 +29481,8 @@ pendalaman	noun	7	b
 pendam	adj	12	m
 pendamai	noun	2	e
 pendamaian	noun	9	b
-pendana	noun	6	e
-pendanaan	noun	6	e
+pendana	noun	6	b
+pendanaan	noun	6	b
 pendanaan awam	noun	8	b
 pendandan	noun	1	e
 pendandang	noun	9	b
@@ -29490,13 +29490,13 @@ pendap	verb	24	b
 pendapa	noun	6	e
 pendapat	noun	56	b
 pendapatan	noun	43	b
-pendapatan bersih		6	e
+pendapatan bersih	noun	6	b
 pendapat awam	noun	8	b
 pendapat umum	noun	8	b
 pendar	noun	6	b
 pendaraban	noun	28	b
 pendarahan	noun	16	b
-pendarat	noun	6	e
+pendarat	noun	6	b
 pendaratan	noun	15	b
 pendarfluor	noun	9	b
 pendarfosfor	adj	6	e
@@ -29511,12 +29511,12 @@ pendayaupayaan	noun	8	b
 pendayung	noun	2	e
 pendebungaan	noun	21	b
 pendedahan	noun	21	b
-pendegil	noun	6	e
+pendegil	noun	6	b
 pendek	noun	53	b
 pendekar	noun	13	b
 pendekatan	noun	15	b
 pendek cerita	adv	8	b
-pendekkan	verb	6	e
+pendekkan	verb	6	b
 pendek kata	adv	8	b
 pendeklamasian	noun	1	e
 pendeknya	adv	1	e
@@ -29544,7 +29544,7 @@ pendewasaan	noun	1	e
 pendiam	noun	17	b
 pendiang	noun	8	b
 pendiangan	noun	1	e
-pendidih	noun	6	e
+pendidih	noun	6	b
 pendidihan	noun	22	b
 pendidik	noun	12	b
 pendidikan	noun	53	b
@@ -29570,34 +29570,34 @@ pendudok	noun	6	m
 penduduk	noun	48	b
 pendudukan	noun	19	b
 penduduk bumi	noun	8	b
-penduga	noun	6	e
+penduga	noun	6	b
 pendukung	noun	24	b
-pendukungan	noun	6	e
+pendukungan	noun	6	b
 pendulum	noun	1	e
 pendusta	noun	1	e
 pendustaan	noun	1	e
-penebang kayu		6	e
-penebas	noun	6	e
+penebang kayu	noun	6	b
+penebas	noun	6	b
 penebat	noun	8	b
 penebatan	noun	1	e
 penebuk	noun	13	b
-penebuk peluru		6	e
+penebuk peluru	noun	6	b
 penebusan	noun	2	e
 penebusan terhad	noun	8	b
-penegah	noun	6	e
+penegah	noun	6	b
 penegakan	verb	7	b
 penegasan	noun	23	b
 peneguhan	noun	1	e
 penekan	noun	2	e
 penekanan	noun	31	b
-penekap	noun	6	e
+penekap	noun	6	b
 peneliti	noun	7	b
 penelitian	noun	20	b
 penembak	noun	2	e
 penembakan	noun	8	b
 penembak hendap	noun	8	b
 penembusan	noun	9	b
-penempah	noun	6	e
+penempah	noun	6	b
 penempahan	noun	1	e
 penempatan	noun	19	b
 penempatan semula	noun	8	b
@@ -29615,7 +29615,7 @@ penenteram	noun	8	b
 penenteraman	noun	7	b
 penentu	noun	8	b
 penentuan	noun	28	b
-penentusahan	noun	6	e
+penentusahan	noun	6	b
 penenun	noun	7	b
 penenunan	noun	7	b
 penepian	noun	11	b
@@ -29629,10 +29629,10 @@ penerbit	noun	12	b
 penerbitan	noun	28	b
 penerima	noun	33	b
 penerimaan	noun	32	b
-penerjah	noun	6	e
+penerjah	noun	6	b
 penerjangan	noun	1	e
 penerjun	noun	7	b
-penerjunan	noun	6	e
+penerjunan	noun	6	b
 penerobosan	noun	9	b
 peneroka	noun	3	e
 penerokaan	noun	10	b
@@ -29674,12 +29674,12 @@ pengait	noun	3	e
 pengajar	noun	13	b
 pengajaran	noun	35	b
 pengajian	noun	34	b
-pengajuan	noun	6	e
+pengajuan	noun	6	b
 pengakap	noun	9	b
 pengakhir	noun	1	e
 pengakhiran	noun	27	b
 pengaki	noun	8	b
-pengaksenan	noun	6	e
+pengaksenan	noun	6	b
 pengaktifan	noun	7	b
 pengakuan	noun	29	b
 pengakuan dosa	noun	8	b
@@ -29708,24 +29708,24 @@ peng- -an	affix	6	b
 penganalisis	noun	9	b
 penganalisisan	noun	7	b
 penganan	noun	14	b
-pengancam	noun	6	e
-pengancaman	noun	6	e
+pengancam	noun	6	b
+pengancaman	noun	6	b
 pengancing	noun	11	b
 pengandam	noun	1	e
-penganggap	noun	6	e
-penganggapan	noun	6	e
+penganggap	noun	6	b
+penganggapan	noun	6	b
 penganggaran	noun	9	b
 penganggur	noun	1	e
 pengangguran	noun	15	b
 pengangguran berstruktur	noun	8	b
-penganginan	noun	6	e
+penganginan	noun	6	b
 pengangka	noun	14	b
-pengangkat	noun	6	e
+pengangkat	noun	6	b
 pengangkatan	noun	30	b
 pengangkut	noun	12	b
 pengangkutan	noun	35	b
 pengangkutan awam	noun	14	b
-pengangkutan darat		6	e
+pengangkutan darat	noun	6	b
 pengangkutan rel	noun	6	m
 pengangoran	noun	2	m
 penganiaya	noun	7	b
@@ -29746,7 +29746,7 @@ penganut	noun	22	b
 penganyam	noun	1	e
 pengap	adj	1	e
 pengapit	noun	1	e
-pengaplikasian	noun	6	e
+pengaplikasian	noun	6	b
 pengaraban	noun	8	b
 pengarah	noun	30	b
 pengarah filem	noun	8	b
@@ -29767,7 +29767,7 @@ pengasetilan	noun	8	b
 pengasian	noun	8	b
 pengasid	noun	8	b
 pengasih	noun	15	b
-pengasimilasian	noun	6	e
+pengasimilasian	noun	6	b
 pengasingan	noun	27	b
 pengasingan kaum	verb	8	b
 pengasingan kuasa	noun	8	b
@@ -29833,9 +29833,9 @@ pengedar	noun	21	b
 pengedaran	noun	10	b
 pengedar dadah	noun	8	b
 pengedit	noun	15	b
-pengeditan	noun	6	e
+pengeditan	noun	6	b
 pengehadan	noun	1	e
-pengeja	noun	6	e
+pengeja	noun	6	b
 pengejaran	noun	2	e
 pengekalan	noun	8	b
 pengekangan	noun	7	b
@@ -29855,8 +29855,8 @@ pengelap cermin depan	noun	8	b
 pengelasan	noun	32	b
 Pengelasan Perpuluhan Dewey	noun	0	e
 pengelat	noun	1	e
-pengelip	noun	6	e
-pengelipan	noun	6	e
+pengelip	noun	6	b
+pengelipan	noun	6	b
 pengelola	noun	2	e
 pengelolaan	noun	8	b
 pengelompokan	verb	7	b
@@ -29894,7 +29894,7 @@ pengepit	noun	7	b
 pengepungan	noun	9	b
 pengerahan	noun	2	e
 pengeram	noun	1	e
-pengeramai	noun	6	e
+pengeramai	noun	6	b
 pengeraman	noun	1	e
 pengerasan	noun	2	e
 pengerat	noun	7	b
@@ -29927,7 +29927,7 @@ pengetuk	noun	1	e
 pengewangan	noun	8	b
 pengewapan	noun	1	e
 pengezonan	noun	6	m
-pengezuman	noun	6	e
+pengezuman	noun	6	b
 penggabungan	noun	34	b
 penggabungjalinan	noun	8	b
 penggajian	noun	1	e
@@ -29937,7 +29937,7 @@ penggalakan	verb	8	b
 penggali	noun	16	b
 penggalian	noun	16	b
 penggali emas	noun	8	b
-penggambar	noun	6	e
+penggambar	noun	6	b
 penggambaran	noun	20	b
 pengganas	noun	8	b
 pengganasan	noun	8	b
@@ -29984,12 +29984,12 @@ penggoda	noun	1	e
 penggodaan	noun	9	b
 penggodam	noun	14	b
 penggolongan	noun	3	e
-penggomolan	noun	6	e
+penggomolan	noun	6	b
 penggoncang	noun	1	e
 penggorengan	noun	1	e
 penggoreng udara	noun	8	b
 penggosokan	noun	1	e
-penggoyangan	noun	6	e
+penggoyangan	noun	6	b
 penggubah	noun	9	b
 penggubahan	noun	10	b
 penggubalan	noun	8	b
@@ -30014,7 +30014,7 @@ penghala	noun	14	b
 penghalang	noun	18	b
 penghalau	noun	1	e
 penghalauan	noun	2	e
-penghalus	noun	6	e
+penghalus	noun	6	b
 penghalusan	noun	7	b
 penghambaan	noun	1	e
 penghambat	noun	1	e
@@ -30032,9 +30032,9 @@ penghapusan	noun	13	b
 pengharaman	noun	16	b
 pengharapan	noun	7	b
 penghargaan	noun	36	b
-pengharu	noun	6	e
-pengharuan	noun	6	e
-pengharungan	noun	6	e
+pengharu	noun	6	b
+pengharuan	noun	6	b
+pengharungan	noun	6	b
 penghasil	noun	2	e
 penghasilan	noun	35	b
 penghasut	noun	2	e
@@ -30043,14 +30043,14 @@ penghayatan	noun	7	b
 penghematan	noun	1	e
 penghembus	noun	7	b
 penghentian	noun	7	b
-pengheret	noun	6	e
+pengheret	noun	6	b
 pengheretan	noun	1	e
 penghiasan	noun	8	b
 penghibur	noun	11	b
 penghiburan	noun	1	e
 penghidap	noun	7	b
 penghidratan	noun	14	b
-penghidu	noun	6	e
+penghidu	noun	6	b
 penghiduan	noun	8	b
 penghidupan	noun	1	e
 penghijaban	noun	8	b
@@ -30063,7 +30063,7 @@ penghindaran	noun	1	e
 penghisap	noun	8	b
 penghitung	verb	30	b
 penghitungan	noun	25	b
-penghitungkan	noun	6	e
+penghitungkan	noun	6	b
 penghormat	noun	1	e
 penghormatan	noun	23	b
 penghubung	noun	14	b
@@ -30084,7 +30084,7 @@ penghutanan	noun	14	b
 penghutanan semula	noun	6	e
 penghutang	noun	8	b
 pengiaan	noun	1	e
-pengigau	noun	6	e
+pengigau	noun	6	b
 pengijazahan	noun	1	e
 pengikat	noun	16	b
 pengikatan	noun	2	e
@@ -30102,7 +30102,7 @@ pengilustrasi	noun	1	e
 pengimbalan	noun	1	e
 pengimbang	noun	8	b
 pengimbangan	noun	2	e
-pengimbang balas	noun	6	e
+pengimbang balas	noun	6	b
 pengimbas	noun	14	b
 pengimbasan	noun	17	b
 pengimpal	noun	1	e
@@ -30111,12 +30111,12 @@ pengimport	noun	23	b	pĕngimpot
 pengimportan	noun	24	b	pĕngimpotan
 pengimunan	noun	1	e
 penginapan	noun	16	b
-pengindah	noun	6	e
-pengindahan	noun	6	e
+pengindah	noun	6	b
+pengindahan	noun	6	b
 pengindeksan	noun	1	e
 pengindustrian	noun	1	e
 pengingatan	noun	1	e
-penginggerisan	noun	6	e
+penginggerisan	noun	6	b
 pengingkar	noun	1	e
 pengingkaran	noun	2	e
 pengintai	noun	9	b
@@ -30135,7 +30135,7 @@ pengiriman	noun	11	b
 pengiring	noun	17	b
 pengiringan	noun	1	e
 pengisah	noun	9	b
-pengisahan	noun	6	e
+pengisahan	noun	6	b
 pengisar	noun	9	b
 pengisaran	noun	1	e
 pengisi	noun	1	e
@@ -30155,7 +30155,7 @@ pengkar	adj	7	b
 pengkarbonan	noun	8	b
 pengkarya	noun	12	m
 pengkaryaan	noun	6	m
-pengkategorian	noun	6	e
+pengkategorian	noun	6	b
 pengkelatan	noun	8	b
 pengkhayal	noun	2	e
 pengkhianat	noun	23	b
@@ -30172,13 +30172,13 @@ pengkristianan	noun	8	b
 Pengkristianan	noun	0	e
 pengkritik	noun	3	e
 penglibatan	noun	24	b
-penglihat	noun	6	e
+penglihat	noun	6	b
 penglihatan	noun	39	b
 penglima	noun	2	e
 pengokot	noun	8	b
 pengoksidaan	noun	27	b
-pengoksigenan	noun	6	e
-pengolah	noun	6	e
+pengoksigenan	noun	6	b
+pengolah	noun	6	b
 pengolahan	noun	13	b
 pengomel	noun	1	e
 pengoptimuman	noun	8	b
@@ -30189,12 +30189,12 @@ pengorek emas	noun	8	b
 pengorek empulur	noun	8	b
 pengorek-kaut	noun	8	b
 pengosmokawalaturan	noun	8	b
-pengosongan	noun	6	e
+pengosongan	noun	6	b
 pengota	adj	2	m
 pengotoran	noun	1	e
 pengovuman	noun	8	b
-pengoyak	noun	6	e
-pengoyakan	verb	6	e
+pengoyak	noun	6	b
+pengoyakan	verb	6	b
 pengsan	verb	11	b
 penguasa	noun	25	b
 penguasaan	noun	29	b
@@ -30208,7 +30208,7 @@ pengubah	noun	9	b
 pengubahan	noun	20	b
 pengubahan wang haram	noun	8	b
 pengubahsuaian	noun	17	b
-pengubahsuaian alamat		6	e
+pengubahsuaian alamat	noun	6	b
 pengubat	noun	14	b
 pengubatan	noun	8	b
 pengubuan	noun	8	b
@@ -30217,7 +30217,7 @@ pengucap	noun	13	b
 pengucapan	noun	9	b
 pengudaraan	noun	9	b
 penguin	noun	14	b
-penguja	noun	6	e
+penguja	noun	6	b
 penguji	noun	1	e
 pengujian	noun	1	e
 pengujikajian	noun	1	e
@@ -30233,7 +30233,7 @@ pengulangan	noun	10	b
 pengulas	noun	2	e
 pengulin	noun	8	b
 pengulit	noun	1	e
-pengulitan	noun	6	e
+pengulitan	noun	6	b
 pengulu	noun	2	m
 pengumbian	noun	8	b
 pengumpil	noun	9	b
@@ -30247,7 +30247,7 @@ pengundi	noun	30	b
 pengundian	noun	29	b
 pengundian awal	noun	6	m
 pengundi hantu	noun	6	m
-pengundi proksi		6	e
+pengundi proksi	noun	6	b
 pengunduran	noun	9	b
 pengungkapan	noun	1	e
 pengungkil	noun	8	b
@@ -30258,7 +30258,7 @@ pengunjung	noun	29	b
 pengupas	noun	7	b
 penguraian	noun	20	m
 pengurangan	noun	31	b
-pengurniaan	noun	6	e
+pengurniaan	noun	6	b
 pengurungan	noun	17	b
 pengurup wang	noun	8	b
 pengurus	noun	40	b
@@ -30284,7 +30284,7 @@ peni	noun	10	b
 peniadaan	noun	2	e
 peniaga	noun	24	b
 penidur	noun	13	b
-penikam	noun	6	e
+penikam	noun	6	b
 penikaman	noun	8	b
 penikmatan	noun	1	e
 penilai	noun	8	b
@@ -30297,18 +30297,18 @@ penimbang	noun	14	b
 penimbangan	noun	6	m
 penimbang tara	noun	1	e
 penimbangtaraan	noun	9	b
-penimbul	noun	6	e
-penindak	noun	6	e
+penimbul	noun	6	b
+penindak	noun	6	b
 penindas	noun	1	e
 penindasan	noun	13	b
-penindih	noun	6	e
-penindihan	noun	6	e
+penindih	noun	6	b
+penindihan	noun	6	b
 pening	noun	40	b
 peninggalan	noun	25	b
 peninggian	noun	8	b
-peningkan	verb	6	e
+peningkan	verb	6	b
 peningkatan	noun	30	b
-pening kepala	adj	6	e
+pening kepala	adj	6	b
 pening lalat	noun	6	m
 pening-pening lalat	adj	1	e
 peninjau	noun	8	b
@@ -30328,7 +30328,7 @@ peniup	noun	1	e
 peniupan	noun	1	e
 penjabatanan	noun	8	b
 penjadian	noun	12	b
-penjadual	noun	6	e
+penjadual	noun	6	b
 penjadualan	noun	13	b
 penjaga	noun	31	b
 penjagaan	noun	32	b
@@ -30354,7 +30354,7 @@ penjana	noun	23	b
 penjanaan	noun	15	b
 penjana gas	noun	6	m
 penjangkaan risiko	noun	8	b
-penjangkauan	noun	6	e
+penjangkauan	noun	6	b
 penjangkitan	noun	2	e
 penjara	noun	37	b		berpenjara|dipenjarakan|pemenjara
 penjarah	noun	1	e
@@ -30378,11 +30378,11 @@ penjelmaan semula	noun	8	b
 penjenayah	noun	42	b
 penjenayah berat	noun	8	b
 penjenayah perang	noun	8	b
-penjentik	noun	6	e
-penjenuhan	noun	6	e
-penjepangan	noun	6	e
+penjentik	noun	6	b
+penjenuhan	noun	6	b
+penjepangan	noun	6	b
 penjepit	noun	3	e
-penjepunan	noun	6	e
+penjepunan	noun	6	b
 penjeraitan	noun	8	b
 penjerapan	noun	1	e
 penjermanan	noun	8	b
@@ -30394,7 +30394,7 @@ penjinakan	noun	1	e
 penjiplak	noun	1	e
 penjiplakan	noun	1	e
 penjodoh bilangan	noun	9	b
-penjolok	noun	6	e
+penjolok	noun	6	b
 penjual	noun	26	b
 penjualan	noun	20	b
 penjual runcit	noun	1	e
@@ -30410,7 +30410,7 @@ pen mata	noun	8	b
 pen mata bola	noun	8	b
 pen mata bulat	noun	8	b
 penobatan	noun	1	e
-penodaan	noun	6	e
+penodaan	noun	6	b
 penolak	noun	6	m
 penolakan	noun	30	b
 penolong	noun	21	b
@@ -30418,7 +30418,7 @@ penolong guru besar	noun	8	b
 penolong kanan	noun	14	b
 penolong pengetua	noun	8	b
 penomboran	noun	12	b
-penongkat	noun	6	e
+penongkat	noun	6	b
 penonjolan	noun	1	e
 penonton	noun	45	b
 penontonan	noun	14	b
@@ -30430,7 +30430,7 @@ pensel	noun	39	b
 pensel tekan	noun	8	b
 pensel warna	noun	14	b
 penshen	adj	2	e
-pensil	noun	6	e
+pensil	noun	6	b
 pensil mekanikal	noun	8	b
 pensil tekan	noun	8	b
 pensintesis	noun	12	b
@@ -30447,7 +30447,7 @@ penswastaan	noun	14	b
 pensyair	noun	1	e
 pensyarah	noun	29	b
 penta-	prefix	6	m
-pentadang asing tapan izin		6	e
+pentadang asing tapan izin	noun	6	b
 pentadbir	noun	8	b
 pentadbiran	noun	45	b
 Pentadbiran Aeronautik dan Angkasa Lepas Kebangsaan Amerika	name	5	e
@@ -30498,7 +30498,7 @@ penuh sesak	adj	2	e
 penujuh	noun	6	m
 penukar	noun	1	e
 penukaran	noun	37	b
-penukaran alamat		6	e
+penukaran alamat	noun	6	b
 penukargantian	noun	8	b
 penukleusan	noun	8	b
 penukul	noun	9	b
@@ -30509,7 +30509,7 @@ penulisan	noun	37	b
 penulisan tangan	noun	8	b
 penulis iklan	noun	8	b
 penulis siluman	noun	8	b
-penumbangan	noun	6	e
+penumbangan	noun	6	b
 penumbra	noun	9	b
 penumbuhan	noun	1	e
 penumbuk	noun	9	b
@@ -30518,10 +30518,10 @@ penumpahan	noun	1	e
 penumpahan darah	noun	1	e
 penumpang	noun	39	b
 penumpangan	noun	1	e
-penumpu	noun	6	e
+penumpu	noun	6	b
 penumpuan	noun	18	b
 penumpuk	noun	15	b
-penunaian	noun	6	e
+penunaian	noun	6	b
 penundaan	noun	9	b
 penunggang	noun	30	b
 penunggang agama	noun	12	b
@@ -30548,7 +30548,7 @@ penutur	noun	37	b
 penutur asli	noun	1	e
 penutur jati	noun	8	b
 peny-	prefix	2	e
-penyabar	noun	6	e
+penyabar	noun	6	b
 penyabotan	noun	1	e
 penyabunan	noun	12	b
 penyaduran	noun	8	b
@@ -30558,11 +30558,11 @@ penyahgaraman	noun	8	b
 penyahgredan	noun	8	b
 penyahhutanan	noun	9	b
 penyahjajahan	noun	20	b
-penyahjangkit	noun	6	e
+penyahjangkit	noun	6	b
 penyahjangkitan	noun	8	b
 penyahkawalseliaan	noun	8	b
 penyahkuman	noun	8	b
-penyahkumanan	noun	6	e
+penyahkumanan	noun	6	b
 penyahlembapan	noun	8	b
 penyahmetilan	noun	8	b
 penyahnazian	noun	8	b
@@ -30572,10 +30572,10 @@ penyahpusatan	noun	8	b
 penyahserpihan	noun	8	b
 penyahtinjaan	noun	14	b
 penyahtoksikan	noun	9	b
-penyahut	noun	6	e
+penyahut	noun	6	b
 penyair	noun	9	b
 penyajak	noun	1	e
-penyaji	noun	6	e
+penyaji	noun	6	b
 penyajian	noun	8	b
 penyakit	noun	60	b
 Penyakit Addison	noun	0	e
@@ -30584,12 +30584,12 @@ penyakitan	noun	6	m
 penyakit anjing gila	noun	10	b
 penyakit berjangkit	noun	10	b
 Penyakit Huntington	noun	0	e
-penyakit jantung koronari		6	e
+penyakit jantung koronari	noun	6	b
 penyakit jiwa	noun	1	e
 Penyakit Kawasaki	noun	0	e
 penyakit kelamin	noun	1	e
 penyakit kotor	noun	1	e
-penyakit kulit		6	e
+penyakit kulit	noun	6	b
 penyakit kusta	noun	8	b
 penyakit lembu gila	noun	8	b
 Penyakit lembu gila	noun	5	e
@@ -30600,12 +30600,12 @@ Penyakit Rubela	noun	0	e
 penyakit saraf	noun	1	e
 penyakit taun	noun	8	b
 penyakit tidur	noun	1	e
-penyakit turun-temurun		6	e
+penyakit turun-temurun	noun	6	b
 penyaksian	noun	6	m
 penyalaan	noun	9	b
 penyalah guna	noun	8	b
 penyalahgunaan	noun	9	b
-penyalahgunaan kuasa		6	e
+penyalahgunaan kuasa	noun	6	b
 penyalai	noun	1	e
 penyaliban	noun	26	b
 penyalin	noun	1	e
@@ -30619,8 +30619,8 @@ penyaman udara	noun	9	b
 penyamar	noun	2	e
 penyamaran	noun	10	b
 penyamarataan	noun	1	e
-penyambar	noun	6	e
-penyambaran	noun	6	e
+penyambar	noun	6	b
+penyambaran	noun	6	b
 penyambung	noun	19	b
 penyambungan	noun	10	b
 penyambut	noun	15	b
@@ -30635,7 +30635,7 @@ penyangak	noun	28	b
 penyangga	noun	16	b
 penyanggah	noun	1	e
 penyanggahan	noun	1	e
-penyangka	noun	6	e
+penyangka	noun	6	b
 penyangkalan	noun	4	e
 penyangkut	noun	10	b
 penyangkut baju	noun	8	b
@@ -30663,7 +30663,7 @@ penyebaban	noun	12	m
 penyebar	noun	13	b
 penyebaran	noun	34	b
 penyebarisan	noun	1	e
-penyeberang	noun	6	e
+penyeberang	noun	6	b
 penyeberangan	noun	13	b
 penyebut	noun	14	b
 penyebutan	noun	8	b
@@ -30684,8 +30684,8 @@ penyejatan	noun	1	e
 penyejuk	noun	13	b
 penyejukan	noun	17	b
 penyeka	noun	23	b
-penyeka cermin		6	e
-penyeka peluh		6	e
+penyeka cermin	noun	6	b
+penyeka peluh	noun	6	b
 penyekat	noun	3	e
 penyekatan	noun	2	e
 penyeksa	noun	1	e
@@ -30699,7 +30699,7 @@ penyelaman	noun	1	e
 penyelamat	noun	23	b
 Penyelamat	name	9	b
 penyelamatan	noun	22	b
-penyelang	noun	6	e
+penyelang	noun	6	b
 penyelangan	noun	7	b
 penyelaras	noun	7	b
 penyelarasan	noun	10	b
@@ -30707,7 +30707,7 @@ penyelenggara	noun	7	b
 penyelenggaraan	noun	14	b
 penyelesai	noun	7	b
 penyelesaian	noun	44	b
-penyelesaian masalah		6	e
+penyelesaian masalah	noun	6	b
 penyeleweng	noun	1	e
 penyelewengan	noun	14	b
 penyelia	noun	3	e
@@ -30739,7 +30739,7 @@ penyempurnaan	noun	4	e
 penyendal	noun	10	b
 penyendiri	noun	9	b
 penyengat	noun	8	b
-penyengatan	noun	6	e
+penyengatan	noun	6	b
 penyenggaraan	noun	8	b
 penyepaduan	noun	1	e
 penyepit	noun	18	b
@@ -30758,7 +30758,7 @@ penyerbukan	noun	1	e
 penyerobotan	noun	1	e
 penyerpihan	noun	8	b
 penyertaan	noun	11	b
-penyeru	noun	6	e
+penyeru	noun	6	b
 penyesalan	noun	10	b
 penyesuai	noun	1	e
 penyesuaian	noun	30	b
@@ -30772,7 +30772,7 @@ penyiaran	noun	26	b
 penyiasat	noun	10	b
 penyiasatan	noun	23	b
 penyibuk	noun	1	e
-penyihatan	noun	6	e
+penyihatan	noun	6	b
 penyihir	noun	8	b
 penyihiran	noun	1	e
 penyihir memburu	noun	8	b
@@ -30797,25 +30797,25 @@ penyokong	noun	48	b
 penyombong	noun	1	e
 penyondol	noun	12	b
 penyongsangan	noun	1	e
-penyorak	noun	6	e
+penyorak	noun	6	b
 penyu	noun	34	b
-penyu agar	noun	6	e
+penyu agar	noun	6	b
 penyuapan	noun	1	e
 penyu belimbing	noun	6	b
 penyuburan	noun	1	e
 penyuci	noun	1	e
 penyucian	noun	11	b
 penyudahan	noun	1	e
-penyu hijau	noun	6	e
-penyu hijau//penyu agar		6	e
-penyu karah	noun	6	e
-penyu karah//penyu sisik		6	e
+penyu hijau	noun	6	b
+penyu hijau//penyu agar	noun	6	b
+penyu karah	noun	6	b
+penyu karah//penyu sisik	noun	6	b
 penyukat	noun	7	b
 penyukuan kata	noun	8	b
 penyuling	noun	9	b
 penyulingan	noun	23	b
 penyulingan berperingkat	noun	8	b
-penyu lipas	noun	6	e
+penyu lipas	noun	6	b
 penyu lipas Atlantik	noun	4	e
 penyu lipas Pasifik	noun	4	e
 penyulitan	noun	8	b
@@ -30825,26 +30825,26 @@ penyumbangan	noun	1	e
 penyumbat	noun	14	b
 penyumbat botol	noun	8	b
 penyumbat telinga	noun	8	b
-penyungguhan	noun	6	e
+penyungguhan	noun	6	b
 penyuntikan	noun	9	b
 penyunting	noun	16	b
-penyu-penyuan	noun	6	e
+penyu-penyuan	noun	6	b
 penyu pipih	noun	6	b
-penyusah	noun	6	e
-penyu sisik	noun	6	e
+penyusah	noun	6	b
+penyu sisik	noun	6	b
 penyusuan	noun	17	b
 penyusun	noun	8	b
 penyusunan	noun	29	b
 penyusunan semula	noun	8	b
 penyusun kamus	noun	8	b
 penyusupan	noun	15	b
-penyusut	noun	6	e
+penyusut	noun	6	b
 penyusutan	noun	9	b
-penyu tempayan	noun	6	e
+penyu tempayan	noun	6	b
 penziarah	noun	7	b
 penziarahan	noun	7	b
 peon	noun	6	m
-pepadi	noun	6	e
+pepadi	noun	6	b
 pepagi	adv	6	e
 pepak	adj	1	e
 pepaku	noun	1	e
@@ -30888,8 +30888,8 @@ peragawati	noun	11	b
 peragut	noun	1	e
 perah	verb	31	b
 perahan	noun	12	b
-perah keringat	verb	6	e
-perah otak	verb	6	e
+perah keringat	verb	6	b
+perah otak	verb	6	b
 perahu	noun	46	b
 perahu jalur	noun	1	e
 perahu layar	noun	8	b
@@ -30955,7 +30955,7 @@ Perang Enam Hari	noun	0	e
 perang gerila		6	m
 peranggi	noun	6	e	perenggi
 peranggu pipa	noun	8	b
-peranginan	noun	6	e
+peranginan	noun	6	b
 Perang Jepun-Rusia	noun	0	e
 perangkaan	noun	15	b
 perangkaian	noun	9	b
@@ -31026,7 +31026,7 @@ perasa	noun	26	b
 perasaan	noun	62	b
 perasan	verb	27	b
 perasmian	noun	4	e
-perasuah	noun	6	e
+perasuah	noun	6	b
 peras ugut	noun	10	b
 perat	adj	7	b
 perata	noun	6	e
@@ -31047,8 +31047,8 @@ perayu	noun	1	e
 perbabilan	noun	1	e
 perbadanan	noun	11	b
 Perbadanan Kewangan Antarabangsa	noun	0	e
-perbahagian	noun	6	e
-perbaharu	verb	6	e
+perbahagian	noun	6	b
+perbaharu	verb	6	b
 perbahasa	noun	6	m
 perbahasaan	noun	6	m
 perbahasan	noun	19	b
@@ -31070,7 +31070,7 @@ perbendaharaan	noun	14	b
 perbendaharaan kata terkawal	noun	8	b
 perbengkelan	noun	1	e
 perbenturan	noun	1	e
-perbesar	verb	6	e
+perbesar	verb	6	b
 perbezaan	noun	28	b
 perbicaraan	noun	22	b
 perbidanan	noun	8	b
@@ -31090,12 +31090,12 @@ percabangan	noun	1	e
 percakapan	noun	39	b
 percambahan	noun	9	b
 percambahan minda	noun	8	b
-percampuran	noun	6	e
+percampuran	noun	6	b
 percanggahan	noun	10	b
 percanggahan kepentingan	noun	8	b
 percantuman	noun	12	b
 percaya	adj	44	b		berkepercayaan|dipercayai|dipercayakan|percaya-mempercayai|percayai|percayakan
-percaya yakin		6	e
+percaya yakin	noun	6	b
 percayo	adj	2	m
 percekcokan	noun	2	e
 perceraian	noun	25	b
@@ -31106,7 +31106,7 @@ percik	verb	21	b		dipercik|diperciki|dipercikkan|pemercik|pemercikan|sepercik
 percikan	noun	21	b
 percintaan	noun	25	b
 percit	verb	15	b		dipercit|dipercitkan|memercit|memercitkan|pemercitan|terpercit
-percontohan	noun	6	e
+percontohan	noun	6	b
 percontohkan	verb	2	e
 percubaan	noun	33	b
 percukaian	noun	15	b
@@ -31127,7 +31127,7 @@ perdata	noun	6	e
 perdaya	verb	8	b
 perdayaan	noun	2	e
 perdebatan	noun	17	b
-perdengarkan	verb	6	e
+perdengarkan	verb	6	b
 perdu	noun	29	b
 perdua	noun	6	m
 perduaan	noun	9	b
@@ -31153,19 +31153,19 @@ perempuan	noun	57	b
 perempuan cabul	noun	1	e
 perempuan jalang	noun	4	e
 perempuan simpanan	noun	1	e
-perenam	noun	6	e
+perenam	noun	6	b
 perenang	noun	15	b
 perencah	noun	13	b
 perencat	noun	15	b
 perencatan	noun	1	e
 perendaman	noun	8	b
 perenggan	noun	30	b
-perenggang	noun	6	e
-perenggangan	noun	6	e
+perenggang	noun	6	b
+perenggangan	noun	6	b
 perengus	adj	3	e
 perentak jantung	noun	6	e
 perentas	noun	8	b
-perentasan	noun	6	e
+perentasan	noun	6	b
 pereputan	noun	32	b
 perestroika	noun	8	b
 peretakan	verb	8	b
@@ -31198,8 +31198,8 @@ pergi haji balik hari	phrase	6	m
 pergi mampus	verb	12	b
 pergola	noun	1	e
 pergolakan	noun	19	b
-pergomolan	noun	6	e
-pergunaan	noun	6	e
+pergomolan	noun	6	b
+pergunaan	noun	6	b
 pergundikan	noun	1	e
 pergunungan	noun	22	b
 Pergunungan Carpathia	noun	0	e
@@ -31208,17 +31208,17 @@ Pergunungan Ural	noun	0	e
 perhambaan	noun	9	b
 perhati	verb	38	b
 perhatian	noun	58	b
-perhatikan	verb	6	e
+perhatikan	verb	6	b
 perhentian	noun	25	b
 perhentian bas	noun	8	b
 perhiasan	noun	37	b
 PERHILITAN	name	13	b
 perhimpunan	noun	44	b
 Perhimpunan Agung Pertubuhan Bangsa-Bangsa Bersatu	name	5	e
-perhinggaan	noun	6	e
+perhinggaan	noun	6	b
 perhitungan	noun	37	b
 perhubungan	noun	41	b
-perhubungan awam		6	e
+perhubungan awam	noun	6	b
 perhutanan	noun	13	b
 peri	prep	11	b		berperi-peri|perikan|terperi|terperikan
 peria	noun	9	b
@@ -31246,7 +31246,7 @@ perilaku	noun	30	b
 perimbangan	noun	1	e
 perimeter	noun	1	e
 perincian	noun	11	b
-perindah	verb	6	e
+perindah	verb	6	b
 perinduk	noun	8	b
 perindustrian	noun	16	b
 perindustrian berat	noun	8	b
@@ -31266,7 +31266,7 @@ perintis	noun	13	b
 periode	noun	2	e
 periodontitis	noun	8	b
 peripanggil	noun	2	e	pripangil
-peri-peri	noun	6	e
+peri-peri	noun	6	b
 peripunya	noun	2	e	pripoenja
 perisa	noun	34	b
 perisai	noun	21	b
@@ -31294,20 +31294,20 @@ peristalsis	noun	1	e
 peristilahan	noun	10	b
 peristirahatan	noun	6	b
 peristiwa	noun	56	b
-peristiwa bersejarah		6	e
-peristiwa hitam		6	e
-peristiwa penting		6	e
+peristiwa bersejarah	noun	6	b
+peristiwa hitam	noun	6	b
+peristiwa penting	noun	6	b
 perisytiharan	noun	11	b
 perit	adj	14	b
 peritonitis	noun	1	e
 periuk	noun	39	b
 periuk api	noun	9	b
 periuk belanga	noun	6	b
-periuk hantu		6	e
+periuk hantu	noun	6	b
 periuk kera	noun	6	m
 periuk masak perlahan	noun	8	b
 periuk nasi	noun	8	b
-periuk tekanan	noun	6	e
+periuk tekanan	noun	6	b
 periwayat	noun	9	b
 perjalanan	noun	56	b
 perjalanan terakhir	noun	6	m
@@ -31320,12 +31320,12 @@ perjanjian damai	noun	8	b
 perjanjian internasional	noun	1	e
 Perjanjian Lama	name	9	b
 Perjanjian Lateran	noun	0	e
-perjelas	verb	6	e
+perjelas	verb	6	b
 perjodohan	noun	1	e
 perjuangan	noun	29	b
 perjudian	noun	25	b
 perjumpaan	noun	27	b
-perjumpaan sosial	noun	6	e
+perjumpaan sosial	noun	6	b
 perkadaran	noun	3	e
 perkaedahan	noun	8	b
 perkahwinan	noun	48	b
@@ -31344,7 +31344,7 @@ perkasa	adj	34	b
 perkataan	noun	57	b
 perkatakan	verb	4	e
 perkauman	noun	3	e
-perkayuan	noun	6	e
+perkayuan	noun	6	b
 perkebunan	noun	14	b
 perkecualian	noun	1	e
 perkelahan	noun	1	e
@@ -31391,13 +31391,13 @@ perlaksanaan	noun	14	b
 perlakuan	noun	24	b
 perlambangan	noun	1	e
 perlanggaran	noun	22	b
-perlanjutan	noun	6	e
+perlanjutan	noun	6	b
 perlanunan	noun	8	b
-perlapan	noun	6	e
+perlapan	noun	6	b
 perlawanan	noun	50	b
 perlawanan persahabatan	noun	8	b
-perlawatan	noun	6	e
-perlebar	verb	6	e
+perlawatan	noun	6	b
+perlebar	verb	6	b
 perlembagaan	noun	19	b
 Perlembagaan Amerika Syarikat	noun	0	e
 perlengkapan	noun	4	e
@@ -31419,11 +31419,11 @@ perluasan	noun	3	e
 perlu bantuan ke tak?	phrase	8	b
 perlucutan	noun	1	e
 perlumbaan	noun	41	b
-perlumbaan haram		6	e
+perlumbaan haram	noun	6	b
 perlumbaan perahu	noun	8	b
 perlumbaan senjata	noun	8	b
 Perm	name	5	e
-permaafan	noun	6	e
+permaafan	noun	6	b
 permai	adj	13	b
 permaidani	noun	26	b
 permainan	noun	59	b
@@ -31441,7 +31441,7 @@ permanen	adj	1	e
 permanganat	noun	1	e
 permanian	noun	8	b
 permanian beradas	noun	8	b
-permartabatan	noun	6	e
+permartabatan	noun	6	b
 permasalahan	noun	16	m
 permata	noun	36	b
 permatang	noun	30	b	pematang
@@ -31489,7 +31489,7 @@ perosak	noun	23	b
 perosakan	noun	2	e
 perot	noun	16	m
 perotan	noun	6	m
-perpadian	noun	6	e
+perpadian	noun	6	b
 perpaduan	noun	33	b
 perpaipan	noun	6	m
 perpautan	noun	1	e
@@ -31499,7 +31499,7 @@ perpisahan	noun	12	b
 perpuluhan	noun	35	b
 perpusaran	noun	1	e
 perpustakaan	noun	34	b
-perpustakaan awam		6	e
+perpustakaan awam	noun	6	b
 perputaran	noun	1	e
 persabungan	noun	1	e
 persahabatan	noun	32	b
@@ -31595,7 +31595,7 @@ pertama	adj	54	b		dipertamakan
 pertamanan	noun	1	e
 pertama-tama	adv	2	e
 pertambahan	noun	5	e
-pertanaman	noun	6	e
+pertanaman	noun	6	b
 pertanda	verb	16	b
 pertandingan	noun	55	b
 pertanggungan	noun	1	e
@@ -31633,14 +31633,14 @@ pertengkaran	noun	13	b
 pertentangan	noun	10	b
 pertiga	noun	26	b
 pertikaian	noun	27	b
-pertikaman	noun	6	e
+pertikaman	noun	6	b
 pertimbangan	noun	34	b
 pertindanan	noun	9	b
 pertindihan	noun	11	b
 pertolehan	noun	2	e
 pertolongan	noun	32	b
 pertolongan cemas	noun	8	b
-pertontonkan	verb	6	e
+pertontonkan	verb	6	b
 pertuan	verb	18	b
 pertubuhan	noun	52	b
 Pertubuhan Bangsa-Bangsa Bersatu	name	6	e
@@ -31657,10 +31657,10 @@ Pertubuhan Perdagangan Dunia	name	5	e
 Pertubuhan Perdagangan Sedunia	noun	0	e
 Pertubuhan Perjanjian Atlantik Utara	name	6	e
 pertuduhan	noun	8	b
-pertujuh	noun	6	e
+pertujuh	noun	6	b
 pertukangan	noun	9	b
 pertukaran	noun	35	b
-pertukaran fikiran	noun	6	e
+pertukaran fikiran	noun	6	b
 pertumbuhan	noun	33	b
 pertumbuhan eksponen	noun	8	b
 pertumpahan darah	noun	8	b
@@ -31668,8 +31668,8 @@ pertumpuan	noun	7	b
 pertunangan	noun	22	b
 pertunjukan	verb	32	b
 pertunjukan minstrel	noun	8	b
-pertunjukan perdana		6	e
-perturunan	noun	6	e
+pertunjukan perdana	noun	6	b
+perturunan	noun	6	b
 pertusis	noun	7	b
 pertuturan	noun	32	b
 Peru	name	6	e
@@ -31681,7 +31681,7 @@ perubatan dalaman	noun	8	b
 perubatan nuklear	noun	8	b
 perubatan tradisional	noun	14	b
 perubatan veterinar	noun	8	b
-perudangan	noun	6	e
+perudangan	noun	6	b
 perulangan	noun	1	e
 perumah	noun	14	b
 perumahan	noun	36	b
@@ -31704,7 +31704,7 @@ perusahaan	noun	27	b
 perusuh	noun	8	b
 perusuhan	noun	1	e
 perut	noun	54	b
-perut hijau	adj	6	e
+perut hijau	adj	6	b
 perut kapal	noun	1	e
 perutusan	noun	8	b
 perwakilan	noun	27	b
@@ -31727,7 +31727,7 @@ pesalah	noun	2	e
 pesam	adj	2	e
 pesan	noun	34	b
 pesanan	noun	34	b
-pesanggerahan	noun	6	e
+pesanggerahan	noun	6	b
 pesantren	noun	1	e
 pesara	noun	28	b
 pesari	noun	8	b
@@ -31783,7 +31783,7 @@ petai belalang	noun	1	e
 peta jalan	noun	8	b
 petak	noun	38	b
 petakan	verb	6	b
-petak letak kereta		6	e
+petak letak kereta	noun	6	b
 petak umpet	noun	1	e
 petala	noun	8	b
 petala elektron	noun	8	b
@@ -31799,7 +31799,7 @@ petaruh	noun	1	e
 petaruhan	noun	1	e
 petas	noun	1	e
 petasan	noun	1	e
-peta timbul		6	e
+peta timbul	noun	6	b
 petekia	noun	1	e
 petempatan	noun	36	b
 peterana	noun	1	e
@@ -31878,8 +31878,8 @@ picik	adj	2	e
 picing	verb	6	b
 picisan	adj	1	e
 picit	verb	28	b
-picitan	noun	6	e
-picit-picit	verb	6	e
+picitan	noun	6	b
+picit-picit	verb	6	b
 picu	noun	14	b
 pidato	noun	19	b		memidato|pemidatoan
 pidato umum	noun	8	b
@@ -31952,7 +31952,7 @@ pindah	verb	34	b
 pindah alam	verb	6	m
 pindahan	noun	4	e
 pindah milik	noun	7	b
-pindah randah	verb	6	e
+pindah randah	verb	6	b
 pinga	adj	12	b
 pingai	noun	8	b
 pingakanon	verb	6	m
@@ -31991,7 +31991,7 @@ pintu gerbang	noun	2	e
 pintu pagar	noun	8	b
 pintu rezeki	noun	6	b
 pintu sorong	noun	8	b
-pintu terbuka		6	e
+pintu terbuka	noun	6	b
 pinus	noun	8	b
 pion	noun	8	b
 pior	adj	16	m
@@ -32012,11 +32012,11 @@ pirana	noun	8	b	piranha
 pirau	adj	6	b
 pirheliometer	noun	8	b
 piring	noun	40	b
-piringan	noun	6	e
+piringan	noun	6	b
 piring batu	noun	6	m
 piring hitam	noun	16	b
 piring petri	noun	8	b
-piring-piring		6	e
+piring-piring	noun	6	b
 piring terbang	noun	1	e
 pirit	noun	6	e
 piro-	prefix	6	m
@@ -32034,12 +32034,12 @@ pisang kaki	noun	14	b
 pisang manila	noun	8	b
 pisang raja	noun	6	b
 pisang tali	noun	8	b
-pisang tidak akan berbuah dua kali	phrase	6	e
+pisang tidak akan berbuah dua kali	phrase	6	b
 pisau	noun	45	b
 pisau belati	noun	1	e
 pisau cukur	noun	10	b
 pisau paung	noun	6	b
-pisau roti	noun	6	e
+pisau roti	noun	6	b
 Pises	name	7	b
 pishang	verb	16	m
 pisivor	adj	8	b
@@ -32068,7 +32068,7 @@ piuria	noun	1	e
 piut	noun	23	b
 piutang	noun	7	b
 piuter	noun	8	b
-piut laki-laki	noun	6	e
+piut laki-laki	noun	6	b
 piut lelaki	noun	8	b
 piut-miut		6	m
 piut perempuan	noun	8	b
@@ -32083,7 +32083,7 @@ PKR	name	4	e
 PKS	noun	9	b
 plag	noun	1	e
 Plag Hitam	noun	0	e
-plagiarisme	noun	6	e
+plagiarisme	noun	6	b
 plagiat	verb	16	b
 plaintif	noun	8	b
 plak	noun	7	b
@@ -32111,21 +32111,21 @@ plato	noun	8	b
 platonik	adj	1	e
 platun	noun	8	b
 playar	noun	8	b
-playar buaya		6	e
-playar cengkam		6	e
-playar gabung		6	e
-playar hidung bengkok		6	e
-playar hidung bulat		6	e
-playar hidung panjang		6	e
-playar mancing		6	e
-playar muncung bulat		6	e
-playar muncung panjang		6	e
-playar pancaguna		6	e
-playar pemancing		6	e
-playar pencerut		6	e
-playar pepenjuru		6	e
-playar sendi gelincir		6	e
-playar sendi kalih		6	e
+playar buaya	noun	6	b
+playar cengkam	noun	6	b
+playar gabung	noun	6	b
+playar hidung bengkok	noun	6	b
+playar hidung bulat	noun	6	b
+playar hidung panjang	noun	6	b
+playar mancing	noun	6	b
+playar muncung bulat	noun	6	b
+playar muncung panjang	noun	6	b
+playar pancaguna	noun	6	b
+playar pemancing	noun	6	b
+playar pencerut	noun	6	b
+playar pepenjuru	noun	6	b
+playar sendi gelincir	noun	6	b
+playar sendi kalih	noun	6	b
 plaza	noun	1	e
 please	intj	6	m
 plebisit	noun	8	b
@@ -32133,7 +32133,7 @@ Plekoptera	noun	0	e
 plektrum	noun	8	b
 pleomorfisme	noun	1	e
 ploging	noun	8	b
-ploging kutip		6	e
+ploging kutip	noun	6	b
 plosif	noun	1	e
 plot kotak	noun	8	b
 plot selerak	noun	8	b
@@ -32174,7 +32174,7 @@ poin	noun	27	b
 pojok	noun	1	e
 pojol	particle	5	m
 pokah	adj	34	b
-pokah-pokah		6	e
+pokah-pokah	adj	6	b
 pokai	adj	19	b
 poker	noun	8	b
 poket	noun	21	b
@@ -32209,9 +32209,9 @@ pokok jati	noun	8	b
 pokok kacang cerdik	noun	8	b
 pokok kadok	noun	8	b
 pokok kalimat	noun	1	e
-pokok kapal terbang		6	e
+pokok kapal terbang	noun	6	b
 pokok kari	noun	6	m
-pokok kayu		6	e
+pokok kayu	noun	6	b
 pokok kelapa	noun	8	b
 Pokok Kelapa Laut	noun	5	e
 pokok keluarga	noun	8	b
@@ -32239,7 +32239,7 @@ Pokok Tebu	noun	0	e
 pokok teh	noun	1	e
 Pokok Telepok	noun	0	e
 pokok terung ungu	noun	8	b
-pokok tin		6	e
+pokok tin	noun	6	b
 Pokok Tunjuk Langit	noun	0	e
 pokok upas	noun	8	b
 pokok wal/walnat	noun	8	b
@@ -32274,14 +32274,14 @@ polisemi	noun	1	e
 polis hutan	noun	8	b
 polisi	noun	23	b
 polisi insurans	noun	8	b
-polis lalu lintas		6	e
-polis marin		6	e
-polis pencegah rusuhan	noun	6	e
-polis rahsia		6	e
-polis simpanan	noun	6	e
+polis lalu lintas	noun	6	b
+polis marin	noun	6	b
+polis pencegah rusuhan	noun	6	b
+polis rahsia	noun	6	b
+polis simpanan	noun	6	b
 polis tentera	noun	8	b
 polistirena	noun	14	b
-polis trafik		6	e
+polis trafik	noun	6	b
 polit	adj	6	m
 politahi	noun	6	m
 politaik	noun	12	m
@@ -32307,7 +32307,7 @@ ponat	adj	6	m
 ponco	noun	8	b
 pondan	noun	23	b
 pondok	noun	34	b		pemondokan|pondokan
-pondokkan	verb	6	e
+pondokkan	verb	6	b
 pondok pengundi	noun	8	b
 pondok telefon	noun	8	b
 pondok tol	noun	6	e
@@ -32414,7 +32414,7 @@ prang	noun	2	e
 Prang Besar	name	5	e
 prangko	noun	7	b
 Pra-Paskah	noun	9	b
-prapembayaran	noun	6	e
+prapembayaran	noun	6	b
 prarasa	noun	7	b
 prasangka	noun	14	b
 prasarana	noun	23	b
@@ -32613,8 +32613,8 @@ publik	adj	10	b
 publikasi	noun	1	e
 publisiti	noun	12	b
 pucat	adj	32	b
-pucat lesi		6	e
-pucat pudar		6	e
+pucat lesi	adj	6	b
+pucat pudar	adj	6	b
 puchokbiji	noun	2	m
 Puchong	name	5	e
 puchukbiji	noun	2	m
@@ -32637,7 +32637,7 @@ Puerto Galera	name	5	e
 Puerto Riko	noun	1	e
 puing	noun	12	b
 puisi	noun	42	b
-puisi naratif	noun	6	e
+puisi naratif	noun	6	b
 puitis	adj	2	e
 pujaan	noun	18	b
 pujangga	noun	7	b
@@ -32737,7 +32737,7 @@ pundek	intj	29	b
 pundi	noun	13	b
 pundi hempedu	noun	14	b
 pundi kencing	noun	14	b
-pundi-pundi	noun	6	e
+pundi-pundi	noun	6	b
 pundi renang	noun	8	b
 pundi udara	noun	6	e
 Punggol	name	12	b
@@ -32755,7 +32755,7 @@ Punjabi	adj	5	e
 punjung	noun	1	e
 punpun	verb	2	e
 puntalan	noun	1	e
-punti	noun	6	e
+punti	noun	6	b
 puntianak	noun	8	b
 puntuk	noun	6	e
 puntung	noun	14	b
@@ -32770,7 +32770,7 @@ pupogh	noun	6	e
 pupuh	noun	8	b
 pupuk	noun	7	b		dipupuk|pemupuk|pupukan
 pupuk kandang	noun	1	e
-pupur	noun	6	e		memupur|pupuran
+pupur	noun	6	b		memupur|pupuran
 pupus	adj	25	b
 puput	verb	26	b
 puputan	noun	7	b
@@ -32795,7 +32795,7 @@ purun tikus	noun	1	e
 puru sembilik	noun	1	e
 purut	adj	20	b
 pusaka	noun	41	b	pesaka
-pusaka turun-temurun		6	e
+pusaka turun-temurun	noun	6	b
 pusam	adj	1	e
 pusar	verb	29	b
 pusara	noun	9	b
@@ -32810,7 +32810,7 @@ pusat ilmu pengetahuan	noun	1	e
 pusat jagaan kanak-kanak	noun	8	b
 pusat kekuasaan	noun	8	b
 pusat mati	noun	6	m
-pusat pelawat		6	e
+pusat pelawat	noun	6	b
 pusat pengajian	noun	8	b
 pusat penjaja	noun	8	b
 pusat sumber	noun	6	m
@@ -32823,7 +32823,7 @@ pusing kepala	verb	1	e
 pusing-pusing	verb	8	b
 puso	noun	5	m
 puspa	noun	6	b
-puspa hati		6	e
+puspa hati	noun	6	b
 pusparagam	adj	1	e
 pustaka	noun	23	b
 pustakawan	noun	16	b
@@ -32852,7 +32852,7 @@ putih	noun	57	b		berputih|pemutihan|putihi
 Putih	name	31	b
 putih belepak	phrase	2	m
 putihkan	verb	8	b
-putihkan mata	verb	6	e
+putihkan mata	verb	6	b
 putih kuning	noun	8	b
 putih mata	adj	14	b
 putih melepak	adj	6	b
@@ -32873,10 +32873,10 @@ putus	verb	53	b		berkeputusan|berputusan|memutusi|perputusan
 putusan	noun	2	e
 putus asa	adj	9	b
 putus bekalan	noun	8	b
-putus bekalan air		6	e
-putus bekalan elektrik		6	e
-putus bekalan makanan	noun	6	e
-putus bekalan minyak		6	e
+putus bekalan air	noun	6	b
+putus bekalan elektrik	noun	6	b
+putus bekalan makanan	noun	6	b
+putus bekalan minyak	noun	6	b
 putus haid	noun	1	e
 putus harapan	noun	7	b
 putus jiwa	verb	6	m
@@ -33034,12 +33034,12 @@ rai	verb	28	b		meraikan
 rai bayi	noun	8	b
 raifal	noun	9	b
 raih	verb	6	m
-raih simpati	verb	6	e
+raih simpati	verb	6	b
 rai pengantin	noun	8	b
 rais	noun	6	b
 raja	noun	66	b		beraja-raja|berkerajaan|meraja
 Raja Arthur	name	5	e
-raja berpelembagaan	noun	6	e
+raja berpelembagaan	noun	6	b
 raja berperlembagaan	noun	14	b
 raja besar	noun	6	b
 raja binatang	noun	1	e
@@ -33086,7 +33086,7 @@ rakun	noun	9	b
 rakus	adj	16	b
 rakyat	noun	52	b
 rakyat jelata	noun	1	e
-rakyatkan	verb	6	e
+rakyatkan	verb	6	b
 ralat	noun	13	b
 ralat mutlak	noun	8	b
 ralat piawai	noun	8	b
@@ -33100,7 +33100,7 @@ Ramadhan	name	4	e
 ramah	noun	32	b
 ramah mesra	adj	1	e
 ramai	adj	67	b
-ramai-ramai		6	e
+ramai-ramai	adv	6	b
 ramal	verb	32	b
 ramalan	noun	37	b
 Ramalan	name	18	b
@@ -33167,7 +33167,7 @@ rangkaian persendirian maya	noun	8	b
 rangkaian sosial	noun	8	b
 rangkai kata	noun	1	e
 rangkak	adj	16	b
-rangkakan	verb	6	e
+rangkakan	verb	6	b
 rangka kerja	noun	8	b
 rangkap	noun	9	b
 rangkap pantun	noun	1	e
@@ -33183,8 +33183,8 @@ rangup	adj	20	b
 rani	noun	11	b
 ranjang	noun	15	b
 ranjau	noun	18	b
-ranjau darat		6	e
-ranjau laut		6	e
+ranjau darat	noun	6	b
+ranjau laut	noun	6	b
 ranjor	verb	6	m
 ransel	noun	8	b
 rantai	noun	34	b
@@ -33207,7 +33207,7 @@ raptai	noun	8	b
 rapuh	adj	32	b		dirapuhkan|perapuh
 ras	noun	28	b
 rasa	noun	69	b		berperasa|merasa|merasa-rasa|merasa-rasai
-rasa hati		6	e
+rasa hati	noun	6	b
 rasakan	verb	1	e
 rasa-rasa	verb	1	e
 rasi	noun	26	b		merasi|merasikan
@@ -33222,7 +33222,7 @@ rasisme	noun	15	b
 rasmi	adj	52	b
 raspberi	noun	1	e
 rasuah	noun	45	b
-rasuahi	verb	6	e
+rasuahi	verb	6	b
 rasuk	verb	21	b		dirasuk|dirasuki|merasuki|rasukan
 rasul	noun	22	b		rasuli
 Rasulullah	name	18	b
@@ -33285,8 +33285,8 @@ realiti maya	noun	8	b
 realiti terimbuh	noun	8	b
 realpolitik	noun	1	e
 rebah	verb	39	b
-rebah bangun		6	e
-rebah rempah		6	e
+rebah bangun	noun	6	b
+rebah rempah	adv	6	b
 rebak	verb	6	m
 reban	noun	10	b		merebankan
 reban ayam	noun	6	b
@@ -33316,8 +33316,8 @@ reflektometer	noun	8	b
 reflektor	noun	1	e
 reformasi	noun	26	b
 reformasi agraria	noun	6	b
-reformasi pendidikan	noun	6	e
-reformasi pengundian	noun	6	e
+reformasi pendidikan	noun	6	b
+reformasi pengundian	noun	6	b
 Reformasi Protestan	noun	0	e
 reformasi tanah	noun	6	b
 reformis	noun	10	b
@@ -33330,7 +33330,7 @@ regas	verb	6	b
 regat	verb	6	b
 regata	noun	14	b
 rege	noun	8	b
-regek	adj	6	e
+regek	adj	6	b
 regen	noun	8	b
 reges	adj	1	e
 reggae	noun	2	e
@@ -33339,7 +33339,7 @@ regresi	noun	2	e
 regresif	adj	1	e
 regresi linear	noun	8	b
 regu	noun	9	b
-reguk	verb	6	e
+reguk	verb	6	b
 rehabilitasi	noun	1	e
 rehat	noun	36	b
 rehat hidrasi	noun	8	b
@@ -33367,7 +33367,7 @@ reka letak	noun	1	e
 rekan	noun	7	b
 reka-rekaan	noun	1	e
 rekat	verb	1	e
-reken	verb	6	e
+reken	verb	6	b
 reklame	noun	1	e
 rekod	noun	41	b
 rekod batu	noun	6	m
@@ -33440,7 +33440,7 @@ rendahan	noun	2	e
 rendah diri	adj	6	e
 rendah hati	adj	1	e
 rendam	verb	24	b
-rendaman	noun	6	e
+rendaman	noun	6	b
 rendang	noun	25	b		direndang|perendangan
 rendidih	noun	8	b
 renek	noun	17	b
@@ -33449,15 +33449,15 @@ renga	noun	6	e
 rengak	adj	6	m
 rengga	noun	8	b
 renggang	adj	29	b
-renggang hati		6	e
-renggang mata		6	e
-renggang-renggang		6	e
+renggang hati	adj	6	b
+renggang mata	adj	6	b
+renggang-renggang	adj	6	b
 renggutan	noun	2	e
 rengit	noun	6	e
 rengkahan	noun	1	e
 rengsa	adj	1	e
 renik	adj	24	b
-renik-renik		6	e
+renik-renik	adj	6	b
 renin	noun	1	e
 renium	noun	8	b
 renjana	noun	1	e
@@ -33478,8 +33478,8 @@ rentas jarak	verb	8	b
 rentas kampong	noun	2	m
 rentas kampung	noun	14	b
 rentas negara	adj	8	b
-rentas negeri		6	e
-rentas sempadan	noun	6	e
+rentas negeri	verb	6	b
+rentas sempadan	noun	6	b
 rentetan	noun	24	b
 renung	verb	23	b
 renungan	noun	25	b
@@ -33580,7 +33580,7 @@ reruai foto	noun	8	b
 rerumputan	noun	1	e
 reruntuhan	noun	1	e
 resah	adj	27	b
-resah gelisah		6	e
+resah gelisah	adj	6	b
 resak	noun	6	m
 resam	noun	19	b		seresam
 resam tubuh	noun	8	b
@@ -33594,7 +33594,7 @@ resesi	noun	1	e
 resesif	adj	8	b
 resi	noun	1	e
 residen	noun	22	b		keresidenan
-residen jeneral		6	e
+residen jeneral	noun	6	b
 residu	noun	1	e
 resimen	noun	1	e
 resin	noun	7	b
@@ -33616,15 +33616,15 @@ restorasi	noun	7	b
 restu	noun	9	b
 retak	noun	45	b
 retakan	noun	18	b
-retak batu		6	e
-retak bulu ayam		6	e
-retak menanti belah		6	e
-retak rambut		6	e
-retak-retai		6	e
-retak-retak		6	e
+retak batu	noun	6	b
+retak bulu ayam	noun	6	b
+retak menanti belah	phrase	6	b
+retak rambut	noun	6	b
+retak-retai	adj	6	b
+retak-retak	noun	6	b
 retak seribu	noun	7	b
 retak tangan	noun	6	b
-retak tulang		6	e
+retak tulang	noun	6	b
 retal	noun	8	b
 reti	adj	36	b
 retikulasi	noun	1	e
@@ -33660,7 +33660,7 @@ reyot	adj	1	e
 rezab	noun	8	b
 rezeki	noun	34	b	rejeki|rezki
 rezeki harimau	noun	6	b
-rezeki terpijak		6	e
+rezeki terpijak	noun	6	b
 Rhine	name	5	e
 rhu	noun	6	m
 ria	adj	15	b
@@ -33671,7 +33671,7 @@ Rial Iran	noun	0	e
 riam	noun	8	b
 rian	noun	6	e
 riang	adj	30	b
-riang girang		6	e
+riang girang	adj	6	b
 riang-riang	noun	6	b
 riba	noun	31	b		ribaan
 ribawi	adj	6	m
@@ -33696,7 +33696,7 @@ rigor mortis	noun	8	b
 rih	noun	8	b
 riketsia	noun	1	e
 riki	verb	6	e	reki
-rilek	verb	6	e
+rilek	verb	6	b
 rima	noun	21	b
 rimas	adj	7	b
 rimau	noun	6	e
@@ -33732,7 +33732,7 @@ rintih	verb	19	b
 rintihan	noun	7	b
 rintik	noun	10	b
 rintis	noun	6	b		perintisan
-rintisan	noun	6	e
+rintisan	noun	6	b
 Rio de Janeiro	name	5	e
 ripresa	noun	8	b
 risalah	noun	11	b
@@ -33742,8 +33742,8 @@ risik	noun	30	b
 risikan	verb	7	b
 risiko	noun	33	b
 risiko pasaran	noun	8	b
-rista	verb	6	e		merista|perista
-ristaan	noun	6	e
+rista	verb	6	b		merista|perista
+ristaan	noun	6	b
 ritma	noun	8	b
 ritu	adv	6	e
 ritual	noun	13	b
@@ -33800,7 +33800,7 @@ Romanov	name	5	e
 romantik	adj	2	e
 romantis	adj	1	e
 romantisisme	noun	8	b
-roma tumbuhan	noun	6	e
+roma tumbuhan	noun	6	b
 rombak	verb	22	b		berombakan|dirombakkan|merombakkan|rombakkan
 rombakan	noun	7	b
 rombongan	noun	19	b
@@ -33827,14 +33827,14 @@ ronyok	adj	1	e
 ropol	noun	1	e
 ros	noun	8	b
 rosak	adj	55	b	rusak|nonstandard Malay	berosak|dirosak|dirosakkan|merosak|rosakan|terosak
-rosak susu sebelanga		6	e
+rosak susu sebelanga	phrase	6	b
 rosario	noun	22	b
 roset	noun	1	e
 rotan	noun	35	b		berotan
 rotcai	noun	6	e
 roti	noun	44	b
 roti bakar	noun	9	b
-roti banjir		6	e
+roti banjir	noun	6	b
 roti bawang putih	noun	8	b
 roti bulan sabit	noun	8	b
 roti canai	noun	15	b
@@ -33842,16 +33842,16 @@ roti capati	noun	8	b
 roti daging	noun	8	b
 roti gulung	noun	8	b
 roti john	noun	8	b
-roti kering		6	e
+roti kering	noun	6	b
 roti lapis	noun	8	b
 roti nan	noun	8	b
 roti panggang	noun	8	b
 roti paun	noun	6	b	roti paung
-roti perancis		6	e
+roti perancis	noun	6	b
 roti prata	noun	8	b
 roti tanduk	noun	8	b
 roti tempayan	noun	8	b
-roti tongkat		6	e
+roti tongkat	noun	6	b
 rotunda	noun	1	e
 royalti	noun	1	e
 royat	verb	6	b
@@ -33867,7 +33867,7 @@ ruai	noun	6	e
 ruak-ruak	noun	8	b
 ruam	noun	7	b
 ruang	noun	64	b
-ruang alamat		6	e
+ruang alamat	noun	6	b
 ruangan	noun	17	b
 ruang angkasa	noun	3	e
 ruang legar	noun	1	e
@@ -33920,16 +33920,16 @@ rumah ayam	noun	8	b
 rumah berhala	noun	1	e
 rumah besar	noun	1	e
 rumah dapur	noun	1	e
-rumah deret		6	e
+rumah deret	noun	6	b
 rumah gadai	noun	1	e
 rumah hijau	noun	9	b
 rumah ibadat bukan Islam		4	e
-rumah idaman	noun	6	e
+rumah idaman	noun	6	b
 rumah inap	noun	8	b
 rumah kaca	noun	1	e
 rumah kedai	noun	14	b
 rumah kemudi	noun	8	b
-rumah kongsi		6	e
+rumah kongsi	noun	6	b
 rumahku syurgaku	noun	8	b
 rumah ladang	noun	2	e
 rumah lebah	noun	8	b
@@ -33947,7 +33947,7 @@ rumah rehat	noun	6	b
 rumah sakit	noun	8	b
 rumah sembelih	noun	8	b
 rumah sembelihan	noun	8	b
-rumah sukan	noun	6	e
+rumah sukan	noun	6	b
 rumah tanaman	noun	1	e
 rumah tangga	noun	8	b
 rumah terbakar, tikus habis keluar	phrase	8	b
@@ -33972,7 +33972,7 @@ rumpayer	noun	6	m
 rumpil	adj	1	e
 rumpun	noun	33	b
 rumpun bahasa	noun	12	b
-rumpun bangsa		6	e
+rumpun bangsa	noun	6	b
 rumpun Melayu		4	e
 rumput	noun	44	b
 rumput kering	noun	8	b
@@ -33994,12 +33994,12 @@ runjung	verb	9	b
 runsing	verb	21	b
 runtuh	verb	42	b	runtoh	meruntuh|runtuhkan
 runtuhan	noun	17	b
-runtuh-rantah	verb	6	e
-runtuh ripuk	verb	6	e
+runtuh-rantah	verb	6	b
+runtuh ripuk	verb	6	b
 runtun vokal	noun	8	b
 runtut	adj	1	e
 runut	noun	9	b
-runuti	verb	6	e
+runuti	verb	6	b
 runyam	adj	2	e
 rupa	noun	52	b		diserupai|serupai
 rupa bentuk	noun	4	e
@@ -34043,7 +34043,7 @@ sa-	prefix	2	e
 să-	prefix	2	e
 Saabien	noun	4	e
 saat	noun	49	b		bersaat-saat|saat-saat
-saat cemas		6	e
+saat cemas	noun	6	b
 sab	name	2	m
 Sabah	name	27	b
 Sabahan	name	4	m
@@ -34112,7 +34112,7 @@ sahsiah	noun	7	b
 sahur	verb	26	b
 sahut	verb	25	b
 sahutan	noun	7	b
-sahut-menyahut		6	e
+sahut-menyahut	verb	6	b
 sahya	pron	5	m
 sai	noun	12	m
 saidi	noun	16	m
@@ -34150,15 +34150,15 @@ Saint Pierre dan Miquelon	name	5	e
 Saint Vincent dan Kepulauan Grenadine	name	9	b
 sais	noun	7	b
 saiz	noun	26	b
-saiz alamat		6	e
+saiz alamat	noun	6	b
 saja	adv	51	b
 sajak	noun	24	b
-saja-saja		6	e
+saja-saja	adv	6	b
 saji	noun	14	b
 sajian	noun	23	b
 sajikan	verb	2	e
 saka	noun	13	b
-sakai	noun	6	e
+sakai	noun	6	b
 sakal	verb	1	e
 sakan	adj	12	m
 sakar	noun	10	b
@@ -34201,22 +34201,22 @@ salad	noun	9	b
 Salafisme	noun	5	e
 salah	adj	66	b		bersalahan|menyalah
 salah agak	verb	1	e
-salah anggap		6	e
-salah bantal		6	e
+salah anggap	noun	6	b
+salah bantal	noun	6	b
 salah faham	noun	18	b
 salah guna	noun	14	b
 salahguna	verb	8	b
 salah jalan	verb	1	e
-salah kena	verb	6	e
+salah kena	verb	6	b
 salah kira	verb	6	m
 salah laku	noun	7	b
-salah langkah		6	e
-salah lihat		6	e
+salah langkah	noun	6	b
+salah lihat	noun	6	b
 salah mengerti	verb	1	e
-salah pendapat		6	e
-salah satu		6	e
-salah sebuah		6	e
-salah seorang		6	e
+salah pendapat	noun	6	b
+salah satu	det	6	b
+salah sebuah	det	6	b
+salah seorang	det	6	b
 salah tangkap	verb	2	e
 salah terima	verb	2	e
 salah urus	noun	1	e
@@ -34231,7 +34231,7 @@ salami	noun	1	e
 salam Jumaat	intj	4	m
 salam kaut	noun	6	m
 salam kenal	noun	6	m
-salam mesra		6	e
+salam mesra	noun	6	b
 salam sejahtera	phrase	12	b
 salam takziah	phrase	6	m
 salang	noun	8	b		menyalang|penyalang
@@ -34286,8 +34286,8 @@ sama	adj	72	b		kebersamaan|menyama-nyama|penyama|persama-samakan|persamakan|sama
 sama ada	conj	8	b
 samak	verb	14	b		bersamak|disamak|penyamakan
 samakah air hujan dengan air perigi?	phrase	8	b
-samak pulut		6	e
-samak ubar		6	e
+samak pulut	noun	6	b
+samak ubar	noun	6	b
 saman	noun	23	b
 Saman	noun	13	m
 samar	adj	29	b		bersamar
@@ -34303,8 +34303,8 @@ sambalewa	adj	7	b
 sambang	noun	1	e
 sambar	verb	33	b
 sambaran	noun	19	b
-sambar-menyambar	verb	6	e
-sambar-sambar	verb	6	e
+sambar-menyambar	verb	6	b
+sambar-sambar	verb	6	b
 sambat	noun	1	e
 sambil	conj	44	b
 sambilan	noun	15	b		menyambilkan
@@ -34313,9 +34313,9 @@ sambil lewa	adj	10	b
 sambil menyelam minum air	adv	9	b
 sambung	verb	30	b
 sambungan	noun	32	b
-sambung bayar		6	e
-sambung belajar		6	e
-sambung nyawa		6	e
+sambung bayar	verb	6	b
+sambung belajar	verb	6	b
+sambung nyawa	noun	6	b
 sambut	verb	28	b		bersambutan|disambuti|menyambuti|penyambutan|tersambut
 sambutan	noun	38	b
 sami	noun	11	b
@@ -34351,9 +34351,9 @@ samseng	noun	8	b
 samudera	noun	16	b
 samum	noun	8	b
 samun	noun	21	b
-samunan	noun	6	e
-samun gurun	noun	6	e
-samun sakal	noun	6	e
+samunan	noun	6	b
+samun gurun	noun	6	b
+samun sakal	noun	6	b
 samur	noun	9	b
 samurai	noun	9	b
 sana	pron	48	b
@@ -34369,18 +34369,18 @@ sandal	noun	1	e
 sandang	noun	2	e
 sandar	verb	22	b		disandarkan|penyandar
 sandaran	noun	9	b
-sandaran harapan	noun	6	e
+sandaran harapan	noun	6	b
 sandera	noun	1	e
 sandiwara	noun	15	b		persandiwaraan
-sandung	verb	6	e
+sandung	verb	6	b
 sandwic	noun	14	b
 sang	det	30	b
 sanga	noun	7	b
-sangai	verb	6	e	sangrai
+sangai	verb	6	b	sangrai
 sangap	verb	22	b
 sangat	adv	71	b
 sangat kecil	adj	8	b
-sangat-sangat	adv	6	e
+sangat-sangat	adv	6	b
 sangga	noun	2	e
 sanggah	verb	1	e
 sanggahan	noun	2	e
@@ -34395,16 +34395,16 @@ sanggurdi	noun	1	e
 sangha	noun	8	b
 sangka	verb	34	b
 sangkaan	noun	25	b
-sangka baik		6	e
-sangka buruk		6	e
+sangka baik	noun	6	b
+sangka buruk	noun	6	b
 sangkak	noun	1	e
 sangkakala	noun	6	b
 sangkal	verb	3	e
 sangkalan	noun	2	e
 sangkar	noun	35	b
-sangkar burung		6	e
-sangkar ikan		6	e
-sangka-sangka		6	e
+sangkar burung	noun	6	b
+sangkar ikan	noun	6	b
+sangka-sangka	noun	6	b
 sangkil	adj	1	e
 sangkur	noun	1	e
 sangkut	verb	31	b		disangkut|disangkutkan|penyangkutan|persangkutan
@@ -34429,7 +34429,7 @@ santan	noun	29	b
 santap	verb	24	b		disantap
 santapan	noun	9	b
 Santapan Terakhir	name	6	e
-santau	noun	6	e		disantau|menyantau
+santau	noun	6	b		disantau|menyantau
 santo	noun	15	b
 santun	adj	22	b
 sanubar	noun	20	b
@@ -34449,7 +34449,7 @@ sapta	num	6	e
 saptă	num	2	e
 sapu	noun	34	b		bersapu|disapu|disapukan|penyapuan|tersapu
 sapuan	noun	1	e
-sapu bersih	verb	6	e
+sapu bersih	verb	6	b
 sapuloh	num	2	e
 săpuloh	num	2	e
 saput	noun	1	e
@@ -34471,8 +34471,8 @@ sarana	noun	1	e
 saranan	noun	10	b
 saranan kendiri	noun	8	b
 sarang	noun	39	b		bersarang-sarang|menyarang
-sarang dadah		6	e
-sarang pengganas		6	e
+sarang dadah	noun	6	b
+sarang pengganas	noun	6	b
 sarap	verb	17	b		menyarapi
 sarapan	noun	34	b
 sarat	adj	10	b
@@ -34501,8 +34501,8 @@ sarung	noun	40	b		disarung|disarungi|disarungkan|menyarungi|menyarungkan|penyaru
 sarung bantal	noun	7	b
 sarung betis	noun	8	b
 sarung kaki	noun	8	b
-sarung kaku		6	e
-sarung surat		6	e
+sarung kaku	noun	6	b
+sarung surat	noun	6	b
 sarung tangan	noun	16	b
 sarung tinju	noun	8	b
 sarwajagat	adj	6	m		kesarwajagatan
@@ -34557,11 +34557,11 @@ satu puluh sembilan	num	8	b
 satu puluh telu	num	8	b
 satu puluh tiga	num	8	b
 satu puluh tujuh	num	8	b
-satu ratus	num	6	e
+satu ratus	num	6	b
 satu ratus ribu	num	6	e
-satu ribu	num	6	e
+satu ribu	num	6	b
 satu ribu juta	num	6	b
-satu sama lain		6	e
+satu sama lain	pron	6	b
 satu-satu	adv	49	b
 satu-satunya	adj	14	b
 satu trilion	num	6	e
@@ -34569,7 +34569,7 @@ satwa	noun	17	b
 saudagar	noun	17	b
 saudara	noun	43	b
 saudara baru	noun	1	e
-saudara hampir		6	e
+saudara hampir	noun	6	b
 saudara-mara	noun	1	e
 saudara pupu	noun	1	e
 saudara-saudari	noun	6	e
@@ -34699,7 +34699,7 @@ sayup	adj	1	e
 sayup-sayup	adj	1	e
 sayur	noun	50	b		bersayur|bersayurkan|disayur|disayurkan|menyayur|menyayurkan
 sayuran	noun	28	b
-sayur-mayur	noun	6	e
+sayur-mayur	noun	6	b
 sayur-sayuran	noun	26	b
 sbb	conj	12	b
 sblm	conj	6	e
@@ -34718,16 +34718,16 @@ se7	verb	12	b
 seadanya		6	m
 seafood	noun	6	m
 seagak	adj	6	m
-seakal-akal		6	e
+seakal-akal	adv	6	b
 sealam		6	m
 se- -an	det	8	b
 seantero	det	7	b
 searah	adj	1	e
-seba	verb	6	e		menyeba
+seba	verb	6	b		menyeba
 sebab	noun	63	b		sebab-musabab
 sebab dan akibat	noun	6	m
-sebabkan	verb	6	e
-sebab nila setitik		6	e
+sebabkan	verb	6	b
+sebab nila setitik	phrase	6	b
 sebab nila setitik, rosak susu sebelanga	phrase	14	b
 sebagai	prep	71	b	sbg
 sebagai contoh	phrase	6	b
@@ -34749,7 +34749,7 @@ sebalik mata	adj	2	e
 sebaliknya	adv	40	b
 sebam	adj	1	e
 sebanding	adj	2	e
-sebangsa		6	e
+sebangsa	adj	6	b
 sebanyak	adv	38	b
 sebanyak-banyak	adv	6	b
 sebanyak-banyaknya	adv	12	b
@@ -34768,9 +34768,9 @@ sebegitu	adv	7	b
 sebek	adj	16	m
 sebelah	noun	53	b
 sebelah-menyebelah	adv	6	b
-sebelah sana		6	e
+sebelah sana	adv	6	b
 sebelas	num	32	b
-sebelas dua belas		6	e
+sebelas dua belas	adj	6	b
 sebelas ribu	num	6	e
 sebelas-sebelas	adv	6	b
 sebelum	prep	63	b
@@ -34778,14 +34778,14 @@ Sebelum Masihi	adv	4	m
 sebenarnya	adv	41	b	senanya
 sebentar	noun	44	b
 sebentar lagi	adv	7	b
-sebentar-sebentar		6	e
+sebentar-sebentar	adv	6	b
 sebentar tadi	adv	6	b
 seberang	noun	30	b
 seberang laut	noun	7	b
 Seberang Perai	name	4	e
 seberapa	pron	14	b
-sebermula		6	e
-sebersih-bersihnya		6	e
+sebermula	adv	6	b
+sebersih-bersihnya	adv	6	b
 sebesar	adj	18	b
 sebetulnya	adv	18	b
 sebiji	num	30	b
@@ -34795,14 +34795,14 @@ sebilangan	num	31	m
 sebilion	num	6	b
 sebiru	adj	2	e
 sebisanya	adv	7	b
-seboleh-bolehnya		6	e
+seboleh-bolehnya	adv	6	b
 sebuah		63	b
-sebujur		6	e
+sebujur	num	6	b
 sebulat	adj	13	b
 sebulat suara	adj	6	m
 sebut	verb	49	b		disebut-sebut
 sebutan	noun	52	b
-sebutan baku	noun	6	e
+sebutan baku	noun	6	b
 sebut harga	noun	8	b
 sebutharga	noun	8	b
 secang	noun	8	b
@@ -34817,7 +34817,7 @@ secepat kilat	adv	1	e
 secepat mungkin	adv	8	b
 secocok	adj	9	b
 secubit	noun	1	e
-sedaerah	adj	6	e
+sedaerah	adj	6	b
 sedalam-dalamnya	adv	8	b
 sedan	noun	1	e
 sedang	adv	56	b		menyedang-nyedangkan|menyedangkan|sedang-menyedang
@@ -34829,27 +34829,27 @@ sedap malam	noun	1	e
 sedap mulut	noun	12	b
 sedar	verb	42	b
 sedarah	adj	7	b
-sedarat		6	e
+sedarat	adj	6	b
 sedare	adj	9	m
 sedari	verb	6	b
 sedatar	adj	1	e
 sedatif	noun	1	e
-sedegil	adj	6	e
+sedegil	adj	6	b
 sedegil-degil	adj	6	b
 sedekah	noun	35	b		sedekahkan
 sedekah wajib	noun	6	m
 sedekat	adj	18	b
-sedengar		6	e
-sedepa		6	e
+sedengar	adv	6	b
+sedepa	noun	6	b
 sederet	num	18	b
 sederhana	adj	46	b		disederhanakan
 sedia	adv	43	b		disediakan
 sedia ada	adj	6	m
 sediaan	noun	1	e
-sediakala		6	e
+sediakala	adv	6	b
 sediakan	verb	23	b
 sediakan payung sebelum hujan	verb	8	b
-sedia maklum		6	e
+sedia maklum	adj	6	b
 sedih	noun	53	b	sedeh	penyedih
 sedih hati	adj	1	e
 sedikit	adj	61	b
@@ -34867,8 +34867,8 @@ sedut	verb	24	b
 sedutan	noun	13	b
 se'eh	adj	6	m
 seekor	clf	37	b
-seekor kerbau membawa lumpur		6	e
-seela		6	e
+seekor kerbau membawa lumpur	phrase	6	b
+seela	noun	6	b
 seelok	prep	24	b
 seelok-elok	conj	18	b
 seelok-eloknya	adv	19	b
@@ -34877,18 +34877,18 @@ seerti	adj	22	b
 segah	adj	7	b
 segak	adj	12	b
 segala	pron	42	b
-segala apa		6	e
+segala apa	pron	6	b
 segala-galanya	pron	18	b
-segala macam		6	e
+segala macam	det	6	b
 segalanya	pron	16	b
-segala sesuatu		6	e
+segala sesuatu	pron	6	b
 segan	adj	34	b
 segan-segan	adj	1	e
 segar	adj	36	b		penyegaran|sesegar|tersegar
 segara	noun	9	b
 segar-bugar	adj	1	e
 segeh	adj	1	e
-segemal		6	e
+segemal	noun	6	b
 segenap	adj	1	e
 segenggam	noun	1	e
 segenting	noun	20	b
@@ -34906,7 +34906,7 @@ segi empat sama	noun	16	b
 segi empat selari	noun	8	b
 segiempat tepat	noun	8	b
 segi empat tepat	noun	7	b
-segi enam		6	e
+segi enam	noun	6	b
 segi lapan	noun	8	b
 segi lima	noun	8	b
 segi sepuluh	noun	8	b
@@ -34917,7 +34917,7 @@ Segi Tiga Bermuda	noun	0	e
 segitiga kakisama	noun	8	b
 Segi Tiga Selatan	name	5	e
 segi tiga tirus	noun	8	b
-segi tujuh		6	e
+segi tujuh	noun	6	b
 segmen	noun	7	b
 segok	verb	7	b
 Segorbe	name	5	e
@@ -34926,11 +34926,11 @@ segumpal	num	23	b
 sehabis	conj	8	b
 Sehak	name	4	e
 sehala	adj	23	b
-sehalus		6	e
-sehalus-halusnya		6	e
-sehampir		6	e
-sehampir-hampirnya		6	e
-seharga		6	e
+sehalus	adj	6	b
+sehalus-halusnya	adv	6	b
+sehampir	adj	6	b
+sehampir-hampirnya	adv	6	b
+seharga	adj	6	b
 sehari	noun	25	b
 seharian	adj	30	b
 sehari-hari	adv	7	b
@@ -34938,19 +34938,19 @@ sehari-harian	adv	7	b
 sehari selembar benang, lama-lama menjadi kain	phrase	8	b
 seharusnya	adv	18	b
 sehati	adj	7	b
-sehati sejiwa		6	e
+sehati sejiwa	adj	6	b
 sehelai	clf	20	b
 sehidup semati	adj	6	m
 sehingga	conj	53	b
 sehinggakan	verb	16	b
-sehingga kini		6	e
+sehingga kini	adv	6	b
 sei	noun	14	b
 seia sekata	adv	6	m
 seilometer	noun	8	b
 seiman	adj	6	m
 seimbang	adj	37	b
 seimbas		6	m
-seindah		6	e
+seindah	adj	6	b
 Seine	name	5	e
 seingat	adv	25	b
 seiras	adj	8	b
@@ -34963,24 +34963,24 @@ sejagat	adj	19	b
 sejahtera	adj	27	b		disejahterakan|menyejahterakan|penyejahteraan
 sejajar	adj	1	e
 sejak	conj	46	b
-sejak dulu lagi		6	e
+sejak dulu lagi	adv	6	b
 sejalan	noun	7	b
-sejangkau		6	e
+sejangkau	noun	6	b
 sejarah	noun	49	b
 sejarah-sejarah	noun	2	e
 sejarawan	noun	14	b
 sejarawi	adj	18	b
 sejat	verb	10	b
 sejati	adj	25	b
-sejaya		6	e
-sejelas		6	e
+sejaya	adj	6	b
+sejelas	adj	6	b
 sejelas-jelasnya	adv	6	b
 sejemang	adv	1	e
 sejemput	noun	7	b
 sejenak	adv	1	e
 sejenis	adj	63	m
-sejenuh-jenuhnya		6	e
-sejingga	adj	6	e
+sejenuh-jenuhnya	adv	6	b
+sejingga	adj	6	b
 Sejong	name	5	e
 sejuk	adj	54	b		sejukkan
 sejuk beku	adj	1	e
@@ -34992,7 +34992,7 @@ sejuta	num	33	b
 seka	verb	25	b
 sekadar	adv	32	b
 sekak	noun	8	b
-sekala		6	e
+sekala	adv	6	b
 sekali	adv	53	b
 sekalian	det	31	b
 sekali ganda	adj	2	e
@@ -35007,7 +35007,7 @@ sekam	noun	10	b
 sekan	noun	1	e
 sekangkang kera	phrase	6	m
 sekarang	adv	63	b
-sekarang besi		6	e
+sekarang besi	phrase	6	b
 sekat	verb	28	b		bersekat|bersekat-sekat|disekat|disekati|menyekati|tersekat-sekat
 sekata	adj	17	b
 sekatan	noun	40	b
@@ -35016,18 +35016,18 @@ sekatan pergerakan	noun	14	b
 sekat hidung		6	m
 sekawan	adj	12	m
 sekawanan	noun	8	b
-sekayu		6	e
-sekedip mata		6	e
-sekedudukan	adj	6	e
+sekayu	noun	6	b
+sekedip mata	adv	6	b
+sekedudukan	adj	6	b
 sekedup	noun	8	b
-sekeh	verb	6	e
+sekeh	verb	6	b
 sekehendak	adv	6	b
-sekehendak hati	verb	6	e
+sekehendak hati	verb	6	b
 sekejap	adj	43	b	kjp
 sekelamin	noun	1	e
 sekeliling	prep	43	b
 sekelip mata	adv	7	b
-sekeluarga	noun	6	e
+sekeluarga	noun	6	b
 sekelumit	noun	2	e
 sekeping	noun	30	b
 sekerat	noun	6	b
@@ -35087,11 +35087,11 @@ sekte	noun	8	b
 sektor	noun	22	b
 sektor awam	noun	8	b
 sektor swasta	noun	8	b
-sekuasa-kuasanya		6	e
+sekuasa-kuasanya	adv	6	b
 sekuel	noun	8	b
 sekuela	noun	8	b
 sekular	adj	8	b
-sekularisasi	noun	6	e
+sekularisasi	noun	6	b
 sekularisme	noun	8	b
 sekumit	noun	1	e
 sekunder	adj	7	b
@@ -35147,50 +35147,50 @@ selamat tinggal	intj	8	b
 selamba	adj	23	b
 sela-menyela	verb	3	e
 Selan	name	6	e
-selan	noun	6	e
+selan	noun	6	b
 selancang	noun	6	e	sĕlanchang
 selancar	adj	19	b
 Selandia Baru	noun	1	e
 selang	noun	30	b
-selang air		6	e
-selangan	noun	6	e
-selang bomba		6	e
-selang getah		6	e
-selang hari		6	e
+selang air	noun	6	b
+selangan	noun	6	b
+selang bomba	noun	6	b
+selang getah	noun	6	b
+selang hari	adv	6	b
 selangkah	noun	23	b
-selangkah demi selangkah		6	e
+selangkah demi selangkah	adv	6	b
 selang keyakinan	noun	6	b
-selang masa		6	e
+selang masa	noun	6	b
 Selangor	name	19	b
 Selangor Darul Ehsan	name	4	e
-selang-selang		6	e
+selang-selang	adv	6	b
 selang-seli	adj	6	b
-selang tahun		6	e
+selang tahun	adv	6	b
 selanjar	adj	1	e
 selanjutnya	adv	7	b
 selap	noun	1	e
 selapan	num	9	b
 sĕlapan	num	2	e
 selaput	noun	32	b
-selaputan	noun	6	e
-selaput benih		6	e
-selaput dada		6	e
+selaputan	noun	6	b
+selaput benih	noun	6	b
+selaput dada	noun	6	b
 selaput dara	noun	7	b
-selaput hingus		6	e
-selaput jala		6	e
-selaput jantung		6	e
+selaput hingus	noun	6	b
+selaput jala	noun	6	b
+selaput jantung	noun	6	b
 selaput lendir	noun	6	b
-selaput mata		6	e
-selaput otak		6	e
-selaput pelangi		6	e
-selaput perut		6	e
-selaput plasma		6	e
-selaput rawan	noun	6	e
-selaput sel		6	e
-selaput-selaput		6	e
-selaput suara		6	e
-selaput telinga		6	e
-selaput tulang		6	e
+selaput mata	noun	6	b
+selaput otak	noun	6	b
+selaput pelangi	noun	6	b
+selaput perut	noun	6	b
+selaput plasma	noun	6	b
+selaput rawan	noun	6	b
+selaput sel	noun	6	b
+selaput-selaput	noun	6	b
+selaput suara	noun	6	b
+selaput telinga	noun	6	b
+selaput tulang	noun	6	b
 selar	verb	8	b
 selaran	noun	1	e
 selaran matahari	noun	8	b
@@ -35242,14 +35242,14 @@ selenium	noun	8	b
 selenografi	noun	8	b
 selepas	prep	59	b
 selepas itu	adv	8	b
-selepas-lepas		6	e
+selepas-lepas	adv	6	b
 selera	noun	15	b
 selerak	adj	25	b
 seleret	noun	2	m
 selesa	adj	38	b
 selesai	verb	53	b		selesaikan
-selesai bicara		6	e
-selesai-selesai		6	e
+selesai bicara	noun	6	b
+selesai-selesai	adj	6	b
 selesema	noun	18	b
 selesma	noun	8	b
 seli	noun	6	e
@@ -35261,7 +35261,7 @@ selimbo	verb	18	m
 selimbor	verb	2	m
 selimut	noun	29	b
 selingan	noun	2	e
-selingkar		6	e
+selingkar	noun	6	b
 selingkuh	adj	7	b
 selintas	adv	1	e
 selipar	noun	35	b
@@ -35310,7 +35310,7 @@ semadi	verb	7	b
 semafor	noun	7	b
 semai	verb	29	b		penyemaian
 semaian	noun	12	m
-semaju		6	e
+semaju	adj	6	b
 semak	noun	46	b		bersemak|tersemak
 semakan	noun	11	b
 semakin	adv	46	b
@@ -35324,7 +35324,7 @@ semalu	noun	8	b
 semandar	noun	8	b
 semangat	noun	58	b		disemangati|semangati
 semangat juang	noun	1	e
-semanggang		6	e
+semanggang	noun	6	b
 semanggi	noun	8	b
 semangka	noun	17	b
 semangkuk	noun	1	e
@@ -35346,7 +35346,7 @@ sembahkan	verb	2	e
 sembah sujud	verb	1	e
 sembahyang	noun	40	b
 sembahyang Jumaat		4	e
-sembahyangkan	verb	6	e
+sembahyangkan	verb	6	b
 sembahyang zuhur	noun	6	e	sembahyang zohor|sembahyang lohor
 sembang	verb	36	b
 sembang dalam talian	noun	8	b
@@ -35378,10 +35378,10 @@ sembilan puluh tiga	num	8	b
 sembilan puluh tujuh	num	8	b
 sembilan ratus	num	8	b
 sembilan ribu	num	8	b
-sembilan-sembilan	noun	6	e
+sembilan-sembilan	noun	6	b
 sembilu	noun	29	b
-sembiluan	noun	6	e
-sembilu-sembilu		6	e
+sembiluan	noun	6	b
+sembilu-sembilu	noun	6	b
 semboyan	noun	18	b
 sembuh	verb	31	b
 sembunyi	verb	25	b		disembunyikan|penyembunyi|sembunyikan
@@ -35429,7 +35429,7 @@ seminar	noun	17	b
 seminari	noun	1	e
 semiotik	noun	7	b
 semir sepatu	noun	1	e
-semisal	prep	6	e
+semisal	prep	6	b
 Semitik	adj	5	e
 semoga	adv	34	b
 semoga berjaya	intj	14	b
@@ -35440,7 +35440,7 @@ semoga mimpi elok-elok	phrase	8	b
 semoga Tuhan merestui	intj	5	e
 semong	noun	8	b
 sempadan	noun	52	b
-sempadan negara		6	e
+sempadan negara	noun	6	b
 sempak	verb	6	m		bersempak-sempak
 sempang	noun	8	b
 sempat	verb	30	b
@@ -35461,25 +35461,25 @@ semput nafas	adj	2	m
 semu	adj	10	b
 semua	num	58	b
 semuanya	noun	37	b
-semuanya terpalit		6	e
-semua sekali		6	e
+semuanya terpalit	phrase	6	b
+semua sekali	det	6	b
 semula	adv	53	b
 semula jadi	adj	16	b
 semulajadi	noun	11	b
 semusim	adj	1	e
 semut	noun	31	b		bersemut
-semut api		6	e
+semut api	noun	6	b
 semutar	noun	6	m
 semut Charlie//semut kayap//semut semai		4	e
-semut gatal		6	e
-semut geramang		6	e
-semut gula//semut manisan	noun	6	e
-semut kayu		6	e
-semut mayat		6	e
-semut padi		6	e
-semut sabung//semut sabur		6	e
-semut temenggung//semut gajah		6	e
-semut tonggek		6	e
+semut gatal	noun	6	b
+semut geramang	noun	6	b
+semut gula//semut manisan	noun	6	b
+semut kayu	noun	6	b
+semut mayat	noun	6	b
+semut padi	noun	6	b
+semut sabung//semut sabur	noun	6	b
+semut temenggung//semut gajah	noun	6	b
+semut tonggek	noun	6	b
 sen	noun	33	b
 -sen	suffix	8	b
 senada	adj	7	b
@@ -35496,7 +35496,7 @@ senapang	noun	33	b
 senapang batu	noun	8	b
 senapang lantak	noun	8	b
 senapang patah	noun	15	b
-senapang penabur		6	e
+senapang penabur	noun	6	b
 senarai	noun	42	b
 senarai bacaan	noun	8	b
 senarai hitam	noun	8	b
@@ -35520,7 +35520,7 @@ sendi	noun	43	b
 sendi lesung	noun	8	b
 sendiri	adj	59	b		menyendiri
 sendirian	adv	7	b
-sendirian berhad	noun	6	e
+sendirian berhad	noun	6	b
 sendiri-sendiri	adv	1	e
 sendi tulang	noun	1	e
 sendu	adj	1	e
@@ -35533,7 +35533,7 @@ sengal	adj	8	b
 sengal-sengal ubi	adj	6	e
 sengat	noun	34	b
 sengatan	noun	9	b
-sengat-menyengat	verb	6	e
+sengat-menyengat	verb	6	b
 sengat pari	noun	6	b
 sengau	adj	7	b
 sengeh	adj	4	m		tersengeh-sengeh
@@ -35557,7 +35557,7 @@ sengkuang	noun	8	b	cengkuang|singkuang
 sengkuap	noun	9	b
 sengoti	adj	6	m
 sengsara	adj	31	b
-sengsengub	adj	6	e
+sengsengub	adj	6	b
 seni	noun	51	b
 seni bina	noun	14	b
 seni drama	noun	1	e
@@ -35616,7 +35616,7 @@ sentiampere	noun	8	b
 sentiasa	adv	49	b
 sentigram	noun	8	b
 sentigred	adj	8	b
-sentil	noun	6	e
+sentil	noun	6	b
 sentilion	num	8	b
 sentiliter	noun	1	e
 sentil tembakau	noun	1	e
@@ -35639,7 +35639,7 @@ sentuh	verb	32	b		bersentuh|disentuh|kesentuhan|menyentuhi|menyentuhkan|penyentu
 sentuhan	noun	5	e
 sentul	noun	8	b
 senuk	noun	8	b
-se- -nya	affix	6	e
+se- -nya	affix	6	b
 senyap	adj	35	b
 senyap-senyap	adv	1	e
 senyap sunyi	adj	1	e
@@ -35657,34 +35657,34 @@ Seoul	name	5	e
 sep	noun	9	b
 Sep	name	5	e
 sepadan	noun	28	b
-sepagian	noun	6	e
+sepagian	noun	6	b
 sepah	noun	1	e
 sepahat	noun	8	b
 sepak	verb	46	b		disepak|penyepak|tersepak
 sepakan	noun	14	b
-sepakan percuma	noun	6	e
+sepakan percuma	noun	6	b
 sepakat	adj	21	b
 sepak bola	noun	9	b
 sepak ghago	noun	2	m
-sepak raga		6	e
+sepak raga	noun	6	b
 sepak takraw	noun	8	b
 sepana	noun	21	b	sepanar
-sepana boleh laras		6	e
-sepana cangkuk		6	e
-sepana hidup		6	e
-sepana kotak		6	e
-sepana paip		6	e
-sepana soket		6	e
-sepana terbuka		6	e
+sepana boleh laras	noun	6	b
+sepana cangkuk	noun	6	b
+sepana hidup	noun	6	b
+sepana kotak	noun	6	b
+sepana paip	noun	6	b
+sepana soket	noun	6	b
+sepana terbuka	noun	6	b
 sepandai	adj	2	e
 sepandai-pandai tupai melompat, akhirnya jatuh ke tanah juga	phrase	6	e
 sepanduk	noun	17	b
 sepang	noun	8	b
 sepanjang	prep	41	b
-sepanjang hari		6	e
+sepanjang hari	adv	6	b
 sepanjang hayat	noun	8	b
 sepanjang hidup	adv	8	b
-sepanjang malam		6	e
+sepanjang malam	adv	6	b
 sepanjang masa	adv	9	b
 sepantasnya	adv	2	e
 Sepanyol	name	27	b
@@ -35698,8 +35698,8 @@ separuh hayat	noun	11	b
 separuh jalan	adv	1	e
 separuh masa	adj	15	b
 separuh masak	adj	8	b
-separuh masa kedua		6	e
-separuh masa pertama		6	e
+separuh masa kedua	noun	6	b
+separuh masa pertama	noun	6	b
 separuh mati	adv	2	e
 sepasang	noun	17	b
 sepat	noun	6	e
@@ -35710,48 +35710,48 @@ sepatu luncur	noun	1	e
 sepatutnya	adv	26	b
 sepeda	noun	5	e
 sepeda motor	noun	9	b
-sepelaung		6	e
+sepelaung	noun	6	b
 sepemeluk	noun	1	e
 sependa	noun	18	b
 sepenuh	adj	14	b
 sepenuh masa	adj	6	e
 seperahu	adj	8	b
 seperangkat	noun	1	e
-seperdu		6	e
+seperdu	noun	6	b
 seperdua	noun	1	e
 seperempat	num	8	b
-seperenam		6	e
+seperenam	num	6	b
 seperinduk	noun	8	b
 seperkara	adv	10	b
-seperlapan	noun	6	e
+seperlapan	noun	6	b
 seperlima		12	b
 sepermainan	verb	6	b
 sepersebelas	num	6	b
 sepersegi	adj	6	b
 sepersejuta	noun	8	b
-sepersembilan	noun	6	e
+sepersembilan	noun	6	b
 sepersepuluh	num	12	b
 sepersepuluh ribu	noun	8	b
 seperseratus ribu	noun	8	b
 seperseribu	noun	8	b
 seperti	prep	61	b	spt
-seperti angin lalu		6	e
-seperti disambar petir		6	e
-seperti disengat tebuan	noun	6	e
-seperti dulu		6	e
+seperti angin lalu	phrase	6	b
+seperti disambar petir	phrase	6	b
+seperti disengat tebuan	noun	6	b
+seperti dulu	adv	6	b
 sepertiga		13	b
 sepertigaan	noun	6	m
 seperti gergaji dua mata	phrase	6	e
 seperti kacang lupakan kulit	phrase	6	e
-seperti kayu buruk		6	e
+seperti kayu buruk	phrase	6	b
 seperti kera mendapat bunga	phrase	6	e
-seperti kerbau dicucuk hidung		6	e
+seperti kerbau dicucuk hidung	phrase	6	b
 seperti kuang memekik di puncak gunung	phrase	6	e
 seperti kuau memekik di puncak gunung	phrase	6	e
 sepertimana	adv	13	b
 sepertinya	adv	16	b
 seperti rusa masuk kampung	noun	8	b
-sepertujuh		6	e
+sepertujuh	num	6	b
 sepesan	noun	8	b
 sepesen	adj	18	m
 sepet	adj	15	b
@@ -35762,7 +35762,7 @@ sepina	noun	8	b
 sepintas lalu	adv	1	e
 sepit	noun	33	b
 sepital	noun	20	b
-sepit rambut		6	e
+sepit rambut	noun	6	b
 sepit udang	noun	6	m
 sepoi	adj	16	b
 sepoi-sepoi bahasa	adj	1	e
@@ -35795,7 +35795,7 @@ sepuluh ribu	num	14	b
 Sepuluh Rukun	name	6	b
 sepuluh satu	num	8	b
 sepuluh sembilan	num	8	b
-sepuluh-sepuluh		6	e
+sepuluh-sepuluh	adv	6	b
 sepuluh telu	num	8	b
 sepuluh tiga	num	8	b
 sepuluh tujuh	num	8	b
@@ -35807,7 +35807,7 @@ serabut	noun	8	b
 seragam	adj	23	b		berseragam
 serah	verb	31	b		serahkan
 serahan	noun	2	e
-serah terima		6	e
+serah terima	noun	6	b
 serai	noun	34	b
 serak	adj	25	b		berserakan|keberserakan|keterserakan|penyerak|penyerakan|serak-serakkan|serak-serik|serakan|terserak-serak
 serakah	adj	1	e
@@ -35821,25 +35821,25 @@ seramik	noun	14	b
 serampang	noun	9	b		diserampang|terserampang
 serampang dua mata	noun	8	b
 seram sejuk	adj	7	b
-seram-seram		6	e
+seram-seram	adj	6	b
 serang	verb	44	b		menyerangi|menyerangkan
 serangan	noun	52	b
 serangan balas	noun	6	m
 serangan hendap	verb	8	b
 serangan jantung	noun	14	b
-serangan panik		6	e
+serangan panik	noun	6	b
 serangan udara	noun	14	b
 serangga	noun	40	b
 serang hendap	noun	1	e
 serangkum	noun	1	e
-serang-menyerang	verb	6	e
+serang-menyerang	verb	6	b
 Serangoon	name	5	e
 Serani	name	5	e		keseranian|penyeranian|seranikan
 seranta	noun	8	b
 serantau	adj	17	b
 serap	verb	25	b		diserapkan|serapan
 serapah	noun	22	b
-serasa dihiris sembilu		6	e
+serasa dihiris sembilu	phrase	6	b
 serasah	noun	1	e
 serasi	adj	17	b
 serat	noun	28	b
@@ -35848,18 +35848,18 @@ seratus juta	num	14	b
 seratus ribu	num	6	e
 seraya	noun	12	m
 serba	adv	33	b
-serba aneka		6	e
-serba boleh		6	e
+serba aneka	adj	6	b
+serba boleh	adj	6	b
 serbaguna	adj	24	b
 serba guna	adj	7	b
 serba kekurangan	adj	1	e
-serba lengkap		6	e
+serba lengkap	adj	6	b
 serban	noun	14	b
 serbaneka	adj	13	b
 serba salah	adj	7	b
-serba sama		6	e
-serba sedikit		6	e
-serba serbi		6	e
+serba sama	adj	6	b
+serba sedikit	adv	6	b
+serba serbi	noun	6	b
 serbat	noun	9	b
 Serberus	noun	0	e
 serbet	noun	14	b
@@ -35891,7 +35891,7 @@ sergah	verb	1	e
 sergap	verb	8	b
 seri	noun	35	b		serikaya
 seriawan	noun	9	b
-seri begawan	noun	6	e
+seri begawan	noun	6	b
 seribu	num	28	b
 seribu juta	num	8	b
 seribu seratus	noun	8	b
@@ -35909,14 +35909,14 @@ serigala Mexico	noun	5	e
 serigala tundra	noun	8	b
 serik	adj	16	b
 serikandi	noun	1	e
-serikat	noun	6	e
+serikat	noun	6	b
 serikultur	noun	1	e
 Seri Langka	name	5	e
 serindit	noun	12	m
 sering	adv	54	b
 seringai	noun	2	e
 sering kali	adv	7	b
-sering-sering		6	e
+sering-sering	adv	6	b
 serious	adj	6	m
 seriously	intj	6	m
 serium	noun	8	b
@@ -35928,7 +35928,7 @@ seroja	noun	8	b
 serok	noun	1	e
 serokan	noun	10	b
 serombong	noun	32	b
-serombong asap		6	e
+serombong asap	noun	6	b
 serona		6	m
 serong	adj	22	b
 seronok	verb	38	b		berseronok
@@ -35960,9 +35960,9 @@ sesak nafas	noun	14	b
 sesal	noun	19	b
 sesalan	noun	7	b
 sesal dahulu pendapatan, sesal kemudian tak berguna	phrase	8	b
-sesali	verb	6	e
-sesalkan	verb	6	e
-sesal-menyesali	verb	6	e
+sesali	verb	6	b
+sesalkan	verb	6	b
+sesal-menyesali	verb	6	b
 sesama	adv	29	b
 sesangat	adv	6	e
 sesar	noun	10	b
@@ -35995,10 +35995,10 @@ sesuka hati	adv	1	e
 sesumbar	verb	1	e
 Sesumpah	name	5	e
 sesumpah	noun	2	e
-sesumpah//sumpah-sumpah		6	e
-sesungguh		6	e
+sesumpah//sumpah-sumpah	noun	6	b
+sesungguh	adj	6	b
 sesungguhnya	adv	15	b
-sesungguh-sungguhnya		6	e
+sesungguh-sungguhnya	adv	6	b
 sesungut	noun	9	b
 sesyen	noun	2	e
 set	noun	31	b
@@ -36006,16 +36006,16 @@ Set	name	20	b
 seta	noun	1	e
 setahun jagung	phrase	6	m
 setakat	prep	28	b
-setakat ini		6	e
+setakat ini	adv	6	b
 setal	noun	8	b
 Setambul	name	5	e
 setambun	noun	6	m
 setan	noun	36	b		kesetanan|persetan|persetankan
 setanding	adj	15	b
 setanggi	noun	8	b
-setangkap		6	e
+setangkap	noun	6	b
 setapak	noun	23	b
-setapak demi setapak		6	e
+setapak demi setapak	adv	6	b
 setara	adj	30	b
 setaraf	adj	13	b
 Setasea	noun	0	e
@@ -36049,22 +36049,22 @@ setiausaha	noun	32	b
 setiausaha agung	noun	9	b
 setiawan	adj	2	e
 setiba	prep	18	b
-setidak-kurangnya		6	e
+setidak-kurangnya	adv	6	b
 setimbal	adj	7	b
 setimpal	adj	2	e
-setin		6	e
+setin	noun	6	b
 seting	noun	1	e
 setinggan	noun	10	b
-setinggan liar		6	e
+setinggan liar	noun	6	b
 setinggi	adj	10	b
 setip	noun	1	e
 setir	noun	1	e
 set kosong	noun	6	m
-setrilion	num	6	e
+setrilion	num	6	b
 set semesta	noun	8	b
 settle	verb	6	m
 setuju	verb	39	b		kesetujuan
-setuju sebulat suara	verb	6	e
+setuju sebulat suara	verb	6	b
 setumpuk	noun	1	e
 seukur	noun	2	m
 seumpama	adv	7	b
@@ -36074,19 +36074,19 @@ sewa	noun	33	b
 sewaan	noun	7	b
 sewajar	adj	7	b
 sewajarnya	adv	15	b
-sewajibnya	adv	6	e
+sewajibnya	adv	6	b
 sewaktu	conj	29	b
 sewal	adj	1	e
 sewang	noun	6	m
 sewenang-wenang	adv	11	b
-seyakin-yakinnya		6	e
+seyakin-yakinnya	adv	6	b
 Seychelles	name	9	b
 seyogia		6	m
 sezaman	adj	16	b
-sezuriat	adj	6	e
+sezuriat	adj	6	b
 sfera	noun	37	b
 -sfera	suffix	14	b
-sfera awam		6	e
+sfera awam	noun	6	b
 sfera cakerawala	noun	8	b
 sferometer	noun	8	b
 sfigmomanometer	noun	8	b
@@ -36119,7 +36119,7 @@ siak	noun	31	b		garin|marbot|santri
 siakap	noun	8	b
 siakap hitam	noun	6	b
 siakap laut	noun	6	b
-siakap merah		6	e
+siakap merah	noun	6	b
 siakap putih	noun	8	b	kakap putih
 sial	adj	34	b
 sial!	intj	8	b
@@ -36142,7 +36142,7 @@ siapa nama anda?	phrase	8	b
 siapa nama awak?	phrase	8	b
 siapa nama kamu?	phrase	8	b
 siapa nama kamu	phrase	6	e
-siapa saja		6	e
+siapa saja	pron	6	b
 siapa-siapa	pron	27	b
 siapatah	pron	18	b
 siape	pron	6	e
@@ -36196,7 +36196,7 @@ signal	noun	1	e
 signifikan	adj	1	e
 sigung	noun	1	e
 sihat	adj	40	b
-sihatkan	verb	6	e
+sihatkan	verb	6	b
 sihir	noun	35	b
 sijil	noun	22	b
 sijil kelahiran	noun	8	b
@@ -36215,7 +36215,7 @@ sikse	noun	2	m
 siku	noun	32	b
 siku keluang	noun	1	e
 siku-siku	noun	1	e
-sil	noun	6	e
+sil	noun	6	b
 sila	adv	52	b
 sila belok ke kanan	phrase	8	b
 sila belok ke kiri	phrase	8	b
@@ -36250,7 +36250,7 @@ silsilah	noun	4	e
 siluet	noun	8	b
 Silures	noun	0	e
 silvikultur	noun	1	e
-sima	noun	6	e
+sima	noun	6	b
 si malu	noun	8	b
 si mati	noun	6	m
 simbah	verb	12	b		disimbahi|menyembahi
@@ -36272,12 +36272,12 @@ simpanan	noun	37	b
 simpang	noun	40	b		bersimpang|bersimpangan|menyimpangkan
 simpangan	noun	14	b
 simpang empat	noun	14	b
-simpang enam		6	e
-simpang lapan	noun	6	e
-simpang lima		6	e
+simpang enam	noun	6	b
+simpang lapan	noun	6	b
+simpang lima	noun	6	b
 simpang T	noun	4	m
 simpang tiga	noun	6	m
-simpang tujuh		6	e
+simpang tujuh	noun	6	b
 simpan sebagai	verb	8	b
 simpati	noun	28	b
 simpatisan	noun	1	e
@@ -36299,7 +36299,7 @@ sinaran	noun	41	b
 sinaran elektromagnet	noun	1	e
 sinar beta	noun	1	e
 sinar gama	noun	8	b
-sinar harapan	noun	6	e
+sinar harapan	noun	6	b
 sinar kosmos	noun	1	e
 sinar-X	noun	15	b
 since	prep	6	m
@@ -36316,10 +36316,10 @@ sindrom Guillain-Barré	noun	5	e
 sindrom Klinefelter	noun	5	e
 Sindrom Klinefelter	noun	0	e
 sindrom Marfan	noun	4	e
-sindrom tongkat		6	e
+sindrom tongkat	noun	6	b
 sindrom Tourette	noun	4	e
 Sindrom Williams	noun	0	e
-sinekologi	noun	6	e
+sinekologi	noun	6	b
 sinema	noun	14	b
 sinematografi	noun	14	b
 sineresis	noun	1	e
@@ -36397,7 +36397,7 @@ Siri Fourier	noun	0	e
 sirih	noun	29	b
 sirik	adj	1	e
 siri masa	noun	8	b
-siring	noun	6	e
+siring	noun	6	b
 sirip	noun	21	b
 Sirius	name	5	e
 sirkuit	noun	1	e
@@ -36419,7 +36419,7 @@ sisipan	noun	8	b
 sisir	noun	1	e
 sissy	noun	6	m
 sistem	noun	65	b		mensistemkan|pensisteman
-sistem amaran	noun	6	e
+sistem amaran	noun	6	b
 sistematik	adj	20	b
 sistematis	adj	1	e
 sistem dua parti	noun	8	b
@@ -36562,7 +36562,7 @@ soalan	noun	54	b
 soalan lazim	noun	8	b
 soalan pelbagai pilihan	noun	8	b
 soalan retorik	noun	8	b
-soal duga		6	e
+soal duga	noun	6	b
 soal jawab	noun	8	b
 soal selidik	noun	8	b
 soal siasat	noun	10	b
@@ -36571,10 +36571,10 @@ sobat	noun	12	b
 sobekan	noun	1	e
 soboleh	num	2	m
 sobut	adv	2	m
-socialisme antarabangsa		6	e
+socialisme antarabangsa	noun	6	b
 socialisme Buddha		4	e
 socialisme Islam		4	e
-socialisme negara		6	e
+socialisme negara	noun	6	b
 Socrates	name	6	e
 soda	noun	10	b
 soda kaustik	noun	8	b
@@ -36608,10 +36608,10 @@ solat	noun	47	b
 solat berjemaah	noun	6	m
 solat fardu	noun	6	m
 solat Jumaat	noun	4	m
-solat lima waktu		6	e
+solat lima waktu	noun	6	b
 solat maghrib	noun	8	b
 solat sunat	noun	6	m
-solat zuhur	noun	6	e	solat zohor|solat lohor
+solat zuhur	noun	6	b	solat zohor|solat lohor
 soldadu	noun	1	e
 solder	noun	1	e
 soleh	adj	16	b
@@ -36624,7 +36624,7 @@ solipsisme	noun	1	e
 solo	noun	1	e
 Solresol	name	5	e
 solstis	noun	14	b
-solusi	noun	6	e
+solusi	noun	6	b
 solution	noun	6	m
 Somalia	name	9	b
 sombam	noun	6	m
@@ -36659,7 +36659,7 @@ sopir	noun	6	e
 soprano	noun	9	b
 sorak	verb	36	b
 sorakan	noun	28	b
-sorak-sorai		6	e
+sorak-sorai	noun	6	b
 sorang	clf	37	b
 sore	noun	9	b
 sorg	pron	6	e
@@ -36679,23 +36679,23 @@ sos biji sawi	noun	8	b
 sos cili	noun	6	m
 sosej	noun	14	b
 sosial	adj	49	b
-sosial demokrasi	noun	6	e
-sosial demokrat	noun	6	e
+sosial demokrasi	noun	6	b
+sosial demokrat	noun	6	b
 sosialis	adj	25	b
 sosialisasi	noun	8	b
 sosialisasikan	verb	6	b
 sosialisme	noun	18	b
-sosialisme demokratik		6	e
+sosialisme demokratik	noun	6	b
 sosialisme Fabian	noun	4	e
-sosialisme gilda		6	e
-sosialisme global		6	e
-sosialisme kebangsaan	noun	6	e
+sosialisme gilda	noun	6	b
+sosialisme global	noun	6	b
+sosialisme kebangsaan	noun	6	b
 sosialisme Kristian	noun	4	e
-sosialisme liberal		6	e
+sosialisme liberal	noun	6	b
 sosialisme nasional	noun	8	b
-sosialisme palsu		6	e
-sosialisme saintifik		6	e
-sosialisme sayap kanan	noun	6	e
+sosialisme palsu	noun	6	b
+sosialisme saintifik	noun	6	b
+sosialisme sayap kanan	noun	6	b
 sosialisme utopia	noun	8	b
 sosialisme Yahudi		4	e
 sosialit	noun	19	b
@@ -36717,9 +36717,9 @@ soto	noun	23	m
 sotong	noun	29	b
 sotong gurita	noun	8	b
 Sotong Gurita	noun	0	e
-sotong gurita//sotong kurita		6	e
+sotong gurita//sotong kurita	noun	6	b
 sotong katak	noun	8	b
-sotong kering		6	e
+sotong kering	noun	6	b
 sotong kurita	noun	6	e
 Sotong Kurita	noun	0	e
 soviet	noun	8	b
@@ -36857,7 +36857,7 @@ storan	noun	7	b
 STP	noun	1	m
 STPM	name	1	m
 STR	name	13	b
-strata	noun	6	e
+strata	noun	6	b
 strategi	noun	23	b
 strategik	adj	15	b
 strategis	adj	1	e
@@ -36880,8 +36880,8 @@ strok	noun	25	b
 strontium	noun	8	b
 struktur	noun	51	b		penstrukturan
 struktural	adj	9	b
-struktur bantal		6	e
-strukturkan	verb	6	e
+struktur bantal	noun	6	b
+strukturkan	verb	6	b
 stu	noun	8	b
 studen	noun	6	e
 student	noun	6	m
@@ -36965,7 +36965,7 @@ suda	noun	12	b
 sudah	adv	66	b		berkesudahan|bersudah|bersudah-sudah|kesudah-sudahan|mempersudahkan|menyudahi|penyudah|sesudah-sudah|sesudah-sudahnya
 sudah jatuh, tertimpa tangga	phrase	6	e
 sudahlah	intj	12	b
-sudah lama		6	e
+sudah lama	adv	6	b
 sudahnya	adv	13	b
 sudah semestinya	adv	8	b
 sudah tentu	adv	8	b
@@ -36978,7 +36978,7 @@ sudu	noun	37	b
 sudu sup	noun	8	b
 sudut	noun	55	b		bersudut|menyudut|menyudutkan
 sudut cakah	noun	8	b
-sudut pandang		6	e
+sudut pandang	noun	6	b
 sudut satah	noun	8	b
 sudut selang-seli	noun	8	b
 sudut tegak	noun	7	b
@@ -37041,7 +37041,7 @@ sukudua	adj	12	b
 suku han	noun	8	b
 sukuk	noun	6	m
 suku kata	noun	12	b
-suku ketiga		6	e
+suku ketiga	noun	6	b
 sukun	noun	22	b
 sula	verb	13	b
 sulah	adj	1	e
@@ -37082,7 +37082,7 @@ sumbat botol	noun	1	e
 sumber	noun	53	b
 sumber khalayak	noun	8	b
 sumber manusia	noun	14	b
-sumber minyak		6	e
+sumber minyak	noun	6	b
 sumber semula jadi	noun	14	b
 sumbing	adj	7	b
 sumbu	noun	19	b
@@ -37093,7 +37093,7 @@ sumpah	noun	33	b		bersumpah-sumpahan|dipersumpahkan|disumpah|disumpahi|mempersum
 sumpahan	noun	9	b
 sumpah bohong	noun	1	e
 Sumpah Hippocrates	noun	0	e
-sumpah seranah	noun	6	e
+sumpah seranah	noun	6	b
 sumpah-sumpah	noun	25	b
 sumpal	verb	1	e
 sumpit	noun	24	b
@@ -37144,10 +37144,10 @@ Sungai Volga	noun	0	e
 Sungai Yangtze	noun	0	e
 sungei	noun	6	e
 sungguh	adj	47	b
-sungguh hati		6	e
-sungguh mati		6	e
+sungguh hati	adv	6	b
+sungguh mati	intj	6	b
 sungguhpun	adv	13	b
-sungguh pun		6	e
+sungguh pun	conj	6	b
 sungguh-sungguh	adv	26	b
 sungkai	noun	14	b		bersungkai|menyungkaikan|penyungkaian
 sungkawa	adj	1	e
@@ -37164,7 +37164,7 @@ suntingan	noun	23	b
 suntuk	adj	1	e
 suntuk fikiran	noun	8	b
 sunyi	adj	35	b		bersunyi
-sunyi sepi		6	e
+sunyi sepi	adj	6	b
 suok	adj	6	m
 sup	noun	34	b
 supaya	conj	48	b
@@ -37199,18 +37199,18 @@ surambi	noun	6	m
 surat	noun	56	b
 surat akuan	noun	7	b
 suratan	noun	8	b
-surat balas		6	e
+surat balas	noun	6	b
 surat beranak	noun	6	m
 surat berantai	noun	1	e
 surat cara	noun	1	e
 surat cinta	noun	8	b
 surat edaran	noun	7	b
-surati	verb	6	e
+surati	verb	6	b
 surat ikatan	noun	1	e
 suratkan	verb	2	e
 surat kawat	noun	8	b
 surat kebenaran	noun	1	e
-surat keliling//surat pekeliling		6	e
+surat keliling//surat pekeliling	noun	6	b
 surat keterangan	noun	1	e
 surat khabar	noun	17	b
 suratkhabar	noun	2	e
@@ -37223,7 +37223,7 @@ surat perjanjian	noun	1	e
 surat permohonan	noun	1	e
 surat rasmi	noun	6	m
 surat rayuan	noun	1	e
-surat terbang		6	e
+surat terbang	noun	6	b
 surat ubat	noun	8	b
 surau	noun	34	b
 surcaj	noun	1	e
@@ -37240,11 +37240,11 @@ suri teladan	noun	8	b
 surplus	noun	1	e
 suruh	verb	40	b		bersuruh|disuruh|disuruhkan|menyuruhkan|penyuruh|tersuruh
 suruhan	noun	39	b
-suruhan berkod		6	e
+suruhan berkod	noun	6	b
 suruhanjaya	noun	22	b
 suruhanjaya tinggi	noun	8	b
-suruhan mesin		6	e
-suruhan semu		6	e
+suruhan mesin	noun	6	b
+suruhan semu	noun	6	b
 suruhan-suruhan	noun	6	b
 surup	verb	13	b		kesurupan
 surut	verb	24	b
@@ -37255,7 +37255,7 @@ Suryani	adj	13	b
 susah	adj	59	b
 susah hati	adj	8	b
 susah payah	noun	6	b
-susah-susah		6	e
+susah-susah	verb	6	b
 sushi	noun	12	b
 susila	noun	19	b
 suspek	noun	36	b
@@ -37273,7 +37273,7 @@ susu ibu	noun	14	b
 susuk	noun	36	b
 susuk badan	noun	7	b
 susu kocak	noun	8	b
-susuk tubuh		6	e
+susuk tubuh	noun	6	b
 susul	verb	19	m
 susulan	noun	34	b
 susumangod id tindal	noun	6	m
@@ -37281,14 +37281,14 @@ susun	verb	44	b
 susunan	noun	50	b
 susun atur	noun	8	b
 susun lapis	noun	7	b
-susun paku		6	e
+susun paku	noun	6	b
 susun semula	noun	8	b
-susun sepuluh jari	verb	6	e
+susun sepuluh jari	verb	6	b
 susun suai gambar	noun	8	b
 susup	verb	12	m
 susu pekat	noun	14	b
 susur	noun	4	e
-susur bantal		6	e
+susur bantal	noun	6	b
 susur gajah	noun	6	m
 susur galur	noun	6	b
 susur-galur	noun	1	e
@@ -37300,14 +37300,14 @@ susu soya	noun	8	b
 susut	verb	36	b
 susutan	noun	11	b
 susu tanpa lemak	noun	1	e
-susut berat		6	e
+susut berat	noun	6	b
 susut bunyi	noun	8	b
-susut harga		6	e
-susut-menyusut		6	e
-susut modal		6	e
+susut harga	noun	6	b
+susut-menyusut	verb	6	b
+susut modal	noun	6	b
 susut nilai	noun	9	b
-susut perut		6	e
-susut-susut		6	e
+susut perut	noun	6	b
+susut-susut	adj	6	b
 susyi	noun	14	b
 sut	noun	9	b
 sŭtalah	prep	6	e
@@ -37323,7 +37323,7 @@ swacinta	noun	14	b
 swadaya	noun	6	m
 swafoto	noun	14	b
 swagambar	noun	8	b
-swalayan	noun	6	e
+swalayan	noun	6	b
 swapengubatan	noun	8	b
 swarga	noun	2	e
 swasta	adj	23	b
@@ -37345,7 +37345,7 @@ syagar	noun	2	e
 syah	intj	25	b	shah
 syahadah	noun	23	b
 syahadat	noun	13	b
-syah alam	noun	6	e
+syah alam	noun	6	b
 syahdu	adj	8	b
 syahid	noun	26	b		syuhada
 syahmat	noun	14	b
@@ -37410,9 +37410,9 @@ syisya	noun	8	b
 syiuh	intj	2	e
 syogun	noun	8	b
 syok	adj	29	b
-syok sendiri	adj	6	e
+syok sendiri	adj	6	b
 syor	noun	10	b
-syorkan	verb	6	e
+syorkan	verb	6	b
 syot	noun	7	b
 Syria	name	10	b
 syubhah	adj	26	b
@@ -37458,16 +37458,16 @@ taburan	noun	16	b
 taburan kebarangkalian	noun	8	b
 taburan normal	noun	8	b
 Taburan Poisson	noun	0	e
-tabur bakti	verb	6	e
-tabur budi	verb	6	e
-tabur wang	verb	6	e
+tabur bakti	verb	6	b
+tabur budi	verb	6	b
+tabur wang	verb	6	b
 Tabut Perjanjian	name	5	e
 tachod	intj	6	e
 taci	noun	6	e
 tacod	intj	6	e
 tadabbur	verb	6	m
 tadah	verb	8	b		bertadah|ditadah|ditadahkan|penadah|penadahan|tadahan|tertadah
-tadarus	noun	6	e
+tadarus	noun	6	b
 tadbir	verb	35	b
 tadbiran	noun	6	m
 tadbir urus	noun	12	b	urus tadbir
@@ -37485,7 +37485,7 @@ tah	adj	30	b
 -tah	particle	2	e
 tahallul	noun	6	m
 tahan	verb	56	b
-tahana	noun	6	e
+tahana	noun	6	b
 tahan air	adj	6	m
 tahanan	noun	29	b
 tahanan perang	noun	8	b
@@ -37500,7 +37500,7 @@ tahan uji	adj	3	e
 tahap	noun	57	b
 tah apa apa	phrase	2	m
 tahapan	noun	1	e
-tahap keyakinan	noun	6	e
+tahap keyakinan	noun	6	b
 tahfiz	noun	6	e
 tahi	noun	45	b
 tahi arak	noun	1	e
@@ -37559,9 +37559,9 @@ tajaka	noun	8	b
 tajam	adj	61	b
 tajam akal	adj	8	b
 tajam fikiran	noun	7	b
-tajam mata		6	e
+tajam mata	adj	6	b
 tajam mulut	adj	7	b
-tajam pendengaran	noun	6	e
+tajam pendengaran	noun	6	b
 tajam-tajam	adj	23	b
 taji	noun	14	b
 Tajikistan	name	15	b
@@ -37572,14 +37572,14 @@ tajwid	noun	26	b
 tak	adv	69	b	tk
 taka	noun	8	b
 tak ada	prep	4	b
-tak ada gading yang tak retak		6	e
+tak ada gading yang tak retak	phrase	6	b
 tak ado	verb	2	m
 takaful	noun	6	m
 takah	noun	6	e
 tak akan	adv	2	e
 takal	noun	8	b
-tak apa	intj	6	e
-tak apa-apa		6	e
+tak apa	intj	6	b
+tak apa-apa	phrase	6	b
 takar	noun	20	b		ditakar|ditakari|menakar|menakari|penakar|penakaran|takari
 takaran	noun	7	b
 takat	noun	42	b
@@ -37589,10 +37589,10 @@ takat didih	noun	13	b
 takat lebur	noun	14	b
 tak bekedak	adj	2	m
 tak ber-	prep	2	e
-tak berapa		6	e
+tak berapa	adv	6	b
 takbir	noun	23	b
 takbir raya	noun	12	b
-tak boleh bertemu roma		6	e
+tak boleh bertemu roma	phrase	6	b
 takbur	adj	1	e
 takda	prep	6	e
 TAK-DAN	noun	5	e
@@ -37614,24 +37614,24 @@ tak ingat dunia	adj	6	m
 takion	noun	8	b
 takjub	adj	16	b
 takkan	adv	2	e
-tak kena		6	e
+tak kena	adj	6	b
 tak kena tempat	phrase	2	e
 tak kisah	phrase	6	b
 tak lapuk dek hujan, tak lekang dek panas	phrase	6	m
 takleh	verb	16	b
 taklid	noun	1	e
 taklimat	noun	7	b
-takluk	verb	6	e
+takluk	verb	6	b
 taklukan	noun	1	e
-tak mahu koyak kulit		6	e
+tak mahu koyak kulit	phrase	6	b
 tak mandang	phrase	2	m
 taknak	adj	12	b
 takometer	noun	8	b
 tak organik	adj	8	b
 takoyaki	noun	6	e
 takpa	intj	6	e	takpe
-tak payah	adv	6	e
-tak perlu		6	e
+tak payah	adv	6	b
+tak perlu	adv	6	b
 tak pernah	adv	4	b
 tak pernah masuk gelanggang bergung	noun	8	b
 tak piawai	adj	9	b
@@ -37646,7 +37646,7 @@ taksir	verb	20	b		ditaksir|ditaksirkan|menaksirkan
 taksiran	noun	3	e
 taksiran risiko	noun	8	b
 taksonomi	noun	28	b
-tak sungguh tak kata		6	e
+tak sungguh tak kata	phrase	6	b
 tak tahu	contr	8	b
 tak tahu menari dikatakan lantai jongkang-jongket	phrase	8	b
 tak tahu menari dikatakan tanah tinggi rendah	phrase	8	b
@@ -37661,13 +37661,13 @@ takungan	noun	21	b
 tak usah diajar anak buaya berenang	phrase	2	m
 tak usah itik diajar berenang	phrase	6	m
 takut	adj	56	b
-takut bini		6	e
+takut bini	adj	6	b
 takut kalah	adj	8	b
-takutkan	verb	6	e
+takutkan	verb	6	b
 takut-takut	adv	8	b
-takut-takutan	noun	6	e
-takut-takut berani		6	e
-takwa	noun	6	e	taqwa	bertakwa
+takut-takutan	noun	6	b
+takut-takut berani	adj	6	b
+takwa	noun	6	b	taqwa	bertakwa
 takwim	noun	40	b
 takwim Gregory	noun	5	e
 takwim Hijrah	noun	4	m
@@ -37704,7 +37704,7 @@ tali kekang	noun	1	e
 tali kelat	noun	1	e
 tali leher	noun	8	b
 tali mangon	noun	12	b
-tali pancing		6	e
+tali pancing	noun	6	b
 tali perut	noun	1	e
 tali pinggang	noun	15	b
 tali pinggang keledar	noun	8	b
@@ -37724,9 +37724,9 @@ Tamadun Minoan	noun	0	e
 tamak	adj	28	b
 tamam	adj	2	e
 taman	noun	48	b
-taman asuhan kanak-kanak		6	e
+taman asuhan kanak-kanak	noun	6	b
 taman bimbingan kanak-kanak	noun	2	e
-taman binatang		6	e
+taman binatang	noun	6	b
 taman botani	noun	8	b
 taman didikan kanak-kanak	noun	2	e
 tamandua	noun	8	b
@@ -37734,21 +37734,21 @@ Taman Eden	noun	0	e
 taman haiwan	noun	9	b
 taman hiburan	noun	9	b
 Taman Hyde	name	5	e
-taman kebangsaan	noun	6	e
+taman kebangsaan	noun	6	b
 taman negara	noun	1	e
 Taman Negara Yellowstone	noun	0	e
 taman perindustrian	noun	8	b
 taman permainan	noun	8	b
 taman perniagaan	noun	8	b
-taman puspa//taman puspa sari		6	e
+taman puspa//taman puspa sari	noun	6	b
 taman safari	noun	1	e
-taman tema air	noun	6	e
+taman tema air	noun	6	b
 Taman Tergantung Babylon	noun	0	e
 tamar	noun	21	b
 tamar hindi		6	m
 tamat	verb	48	b
 tamat riwayatnya	verb	1	e
-tamat tempoh		6	e
+tamat tempoh	adj	6	b
 tamba	verb	2	e
 tambah	verb	53	b		bertambah-tambah|mempertambah|menambahi
 tambahan	noun	42	b
@@ -37792,8 +37792,8 @@ tampuong	verb	5	m
 tamsil	noun	6	m
 tamtama	noun	1	e
 tamu	noun	39	b
-tamu agung		6	e
-tamu kehormat		6	e
+tamu agung	noun	6	b
+tamu kehormat	noun	6	b
 tan	noun	22	b
 tanah	noun	71	b		bertanahkan|diketanahkan|pertanahan
 tanah air	noun	19	b
@@ -37803,12 +37803,12 @@ tanah besar	noun	8	b
 tanah besar China	name	5	e
 tanah datar	noun	2	e
 tanah gambut	noun	13	b
-tanah genting	noun	6	e
+tanah genting	noun	6	b
 tanah goyang	noun	8	b
 tanah haram	noun	6	m
 Tanah Haram		4	e
 Tanah Hijau	name	5	e
-tanah hitam		6	e
+tanah hitam	noun	6	b
 tanah jajahan	noun	2	e
 tanah kubur	noun	6	m
 tanah lapang	noun	1	e
@@ -37836,31 +37836,31 @@ tanah tumpah darah	noun	1	e
 tanak	verb	8	b		dipertanak|ditanak|ditanakkan|mempertanak|menanak|menanakkan|penanak|pertanak|petanakan|sepenanak|tanak-tanakan|tanakkan
 tanam	verb	45	b		ditanamkan|tanamkan
 tanaman	noun	42	b
-tanaman bergilir		6	e
-tanaman campur		6	e
-tanam anggur	verb	6	e
+tanaman bergilir	noun	6	b
+tanaman campur	noun	6	b
+tanam anggur	verb	6	b
 tanaman hiasan	noun	14	b
-tanaman industri		6	e
+tanaman industri	noun	6	b
 tanaman kontan	noun	7	b
-tanaman makanan	noun	6	e
-tanaman penutup bumi		6	e
-tanaman selingan	noun	6	e
-tanaman utama		6	e
-tanam budi	verb	6	e
+tanaman makanan	noun	6	b
+tanaman penutup bumi	noun	6	b
+tanaman selingan	noun	6	b
+tanaman utama	noun	6	b
+tanam budi	verb	6	b
 tanam cacar	verb	8	b
-tanam jasa	verb	6	e
+tanam jasa	verb	6	b
 tanam lalang takkan tumbuh padi	phrase	8	b
 tanam-menanam	noun	1	e
-tanam modal	verb	6	e
-tanam paksa		6	e
-tanam rapat		6	e
-tanam semula	verb	6	e
-tanam-tanam	verb	6	e
+tanam modal	verb	6	b
+tanam paksa	noun	6	b
+tanam rapat	noun	6	b
+tanam semula	verb	6	b
+tanam-tanam	verb	6	b
 tanam-tanaman	noun	6	b
 tanatologi	noun	8	b
 tanatosenosis	noun	8	b
 tanda	noun	69	b		penandaan|tertanda
-tanda amaran segitiga		6	e
+tanda amaran segitiga	noun	6	b
 tanda aras	noun	11	b
 tanda baca	noun	15	b
 tanda bahagi	noun	6	b
@@ -37871,7 +37871,7 @@ tanda dagang	noun	8	b
 tanda elipsis	noun	8	b
 tanda hormat	noun	1	e
 tandai	verb	1	e
-tanda ingatan	noun	6	e
+tanda ingatan	noun	6	b
 tanda kenangan	noun	1	e
 tanda koma	noun	1	e
 tanda kurung	noun	16	b
@@ -37890,8 +37890,8 @@ tanda pangkat	noun	1	e
 tanda penyingkat	noun	8	b
 tanda petik	noun	14	b
 tandas	noun	48	b
-tanda sambung		6	e
-tandas awam		6	e
+tanda sambung	noun	6	b
+tandas awam	noun	6	b
 tanda selar	noun	1	e
 tanda sempang	noun	1	e
 tanda sengkang	noun	1	e
@@ -37933,12 +37933,12 @@ tangge	noun	16	m
 tangguh	verb	1	e
 tangguhkan	verb	8	b
 tangguk	noun	24	b
-tanggukan	verb	6	e
+tanggukan	verb	6	b
 tanggul	noun	1	e
 tanggung	verb	27	b		ditanggung|ditanggungkan|penanggung|penanggungan
 tanggungan	noun	14	b
 tanggungjawab	noun	37	b
-tanggung kepalang		6	e
+tanggung kepalang	adj	6	b
 tangis	verb	38	b
 tangisan	noun	16	b
 tangkai	noun	29	b
@@ -37948,7 +37948,7 @@ tangkal	noun	8	b
 tangkap	noun	44	b
 tangkapan	noun	8	b
 tangkap dan lepas	noun	8	b
-tangkap gambar	verb	6	e
+tangkap gambar	verb	6	b
 tangkap layar	verb	14	b
 tangkap muat	adj	12	b
 tangkas	adj	24	b
@@ -37985,7 +37985,7 @@ tanpa biji	adj	8	b
 tanpa had	adj	8	b
 tanpa janji temu	adj	8	b
 tanpa mengira	prep	8	b
-tanpa sempadan	noun	6	e
+tanpa sempadan	noun	6	b
 Tan Sri	name	4	m
 tantalu	noun	6	m
 tantalum	noun	8	b
@@ -38004,7 +38004,7 @@ tapai	noun	21	b		penapai|petapaian|tapaian
 tapak	noun	51	b		tapaknya|tertapak
 tapak aktif	noun	6	m
 tapakan	noun	1	e
-tapak catur		6	e
+tapak catur	noun	6	b
 tapak jalan	noun	8	b
 tapak kaki	noun	15	b
 tapak kasut	noun	1	e
@@ -38077,9 +38077,9 @@ taru	noun	8	b
 taruh	verb	27	b		berpenaruhan|berpetaruh|bertaruhkan|dipertaruh|dipertaruhkan|ditaruh|ditaruhi|ditaruhkan|mempertaruh|pertaruh|pertaruhkan
 taruhan	noun	10	b
 taruk	noun	13	b		menaruk
-taruk angsoka	noun	6	e
-taruk baru		6	e
-taruk manis		6	e
+taruk angsoka	noun	6	b
+taruk baru	noun	6	b
+taruk manis	noun	6	b
 tarum	noun	7	b
 tarwiyah	noun	6	m
 tas	noun	9	b
@@ -38113,9 +38113,9 @@ tata	noun	7	b		kepenataan|ketertataan|penata|penataan|tataan|tertata
 tataayat	noun	1	e
 tatabahasa	noun	39	b
 tatabentuk	noun	8	b
-tatabunyi	noun	6	e
+tatabunyi	noun	6	b
 tatacara	noun	31	b
-tatacara kutip		6	e
+tatacara kutip	noun	6	b
 tatah	noun	7	b		bertatah|ditatah|tatahan
 tatakelola	noun	12	b
 tatal	noun	21	b		ditatal|penatal|penatalan
@@ -38149,7 +38149,7 @@ tauge	noun	9	b
 tauhid	noun	8	b
 tauhu	noun	20	b
 tauhu busuk	noun	8	b
-tauhu goreng		6	e
+tauhu goreng	noun	6	b
 tauk	verb	2	e
 tauke	noun	25	b	taoke|toke
 taukua	noun	7	b	takua|taokua
@@ -38202,7 +38202,7 @@ tebangan	noun	1	e
 tebaran	noun	2	e
 tebar layar	noun	1	e
 tebas	verb	12	b
-tebasan	noun	6	e
+tebasan	noun	6	b
 tebat	noun	28	b
 tebeng	verb	20	m
 teberau	noun	6	e	tambarau
@@ -38229,8 +38229,8 @@ tegah	verb	20	b
 tegahan	noun	6	b
 tegajai	verb	5	m
 tegak	adj	43	b
-tegak bulu roma	verb	6	e
-tegak lurus		6	e
+tegak bulu roma	verb	6	b
+tegak lurus	adj	6	b
 tegang	adj	35	b
 tegangan	noun	9	b
 tegangan permukaan	noun	1	e
@@ -38267,8 +38267,8 @@ teh susu	noun	6	m
 teh tarik	noun	14	b
 teisme	noun	9	b
 teja	noun	10	b
-teja selatan	noun	6	e
-teja utara		6	e
+teja selatan	noun	6	b
+teja utara	noun	6	b
 teju	noun	6	m
 tek	noun	2	e
 teka	verb	30	b		diteka|peneka|penekaan|terteka
@@ -38284,14 +38284,14 @@ tekanan suara	noun	1	e
 tekanan udara	noun	6	m
 tekan tubi	noun	8	b
 tekap	verb	26	b
-tekapan	noun	6	e
+tekapan	noun	6	b
 tekapow	verb	5	m
 tekaria	noun	6	m
 tekat	noun	8	b
 tekatan	noun	1	e
 teka-teki	noun	10	b
 tĕka-tĕki	noun	6	e
-tekcik	adj	6	e
+tekcik	adj	6	b
 tekek	noun	1	e
 tekelicik	verb	5	m
 tekelubus	verb	5	m		tertekelubus
@@ -38334,7 +38334,7 @@ telangkup	verb	8	b
 telanjang	adj	19	b
 telap	adj	20	b
 telapak	noun	23	b
-telapak kaki		6	e
+telapak kaki	noun	6	b
 telapak tangan	noun	8	b
 telapuk	noun	8	b
 telat	noun	1	e
@@ -38478,10 +38478,10 @@ tembolok	noun	7	b
 tembuk	verb	2	m
 tembun	adj	1	e
 tembung	verb	27	b
-tembuni	noun	6	e
+tembuni	noun	6	b
 tembus	verb	30	b
 tembusan	noun	8	b
-tembus cahaya		6	e
+tembus cahaya	adj	6	b
 tembus pandang	adj	6	b
 teme'e	adj	6	m
 temenggung	noun	16	b
@@ -38508,11 +38508,11 @@ tempat kejadian	noun	8	b
 tempat kerja	noun	8	b
 tempat kosong	noun	6	m
 tempat lahir	noun	8	b
-tempat lawatan	noun	6	e
+tempat lawatan	noun	6	b
 tempat letak kereta	noun	9	b
 tempat parkir	noun	8	b
 tempat peranginan	noun	9	b
-tempat percutian	noun	6	e
+tempat percutian	noun	6	b
 tempat perlindungan	noun	8	b
 tempat perlindungan anjing	noun	8	b
 tempat perpuluhan	noun	8	b
@@ -38551,30 +38551,30 @@ temu ramah	noun	13	b
 tenaga	noun	63	b
 tenaga atom	noun	7	b
 tenaga boleh baharu	noun	8	b
-tenaga buruh		6	e
+tenaga buruh	noun	6	b
 tenaga elektrik	noun	13	b
 tenaga gelap	noun	8	b
 tenaga gerak	noun	1	e
 tenaga kerja	noun	8	b
 tenaga keupayaan	noun	14	b
 tenaga kinetik	noun	14	b
-tenaga manusia		6	e
+tenaga manusia	noun	6	b
 tenaga mekanikal	noun	8	b
 tenaga nuklear	noun	14	b
-tenaga pakar		6	e
-tenaga pengajar		6	e
+tenaga pakar	noun	6	b
+tenaga pengajar	noun	6	b
 tenaga pengaktifan	noun	8	b
 tenaga suria	noun	13	b
 tenahak	adj	6	m
 tenang	verb	53	b		penenang
-tenang dan tenteram		6	e
-tenar	adj	6	e		ketenaran
+tenang dan tenteram	adj	6	b
+tenar	adj	6	b		ketenaran
 tenat	adj	2	e
 tenda	noun	15	b
 tendak	adj	6	m
 tendang	verb	25	b		bertendang|bertendang-tendang|bertendang-tendangan|ditendang|ditendang-tendang|ditendangkan|menendangkan|penendang|tendang-menendang|tendangkan
 tendangan	noun	22	b
-tendangan percuma	noun	6	e
+tendangan percuma	noun	6	b
 tendang letak	noun	8	b
 tender	noun	8	b
 tendon	noun	8	b
@@ -38608,11 +38608,11 @@ tengkok	noun	6	m
 tengkolok	noun	6	e	tengkuluk	bertengkolok
 tengkorak	noun	15	b
 tengku	noun	23	b		bertengku|bertengku-tengku
-tengku ampuan	noun	6	e
-tengku ampuan besar		6	e
+tengku ampuan	noun	6	b
+tengku ampuan besar	noun	6	b
 tengkujuh	noun	23	b
 tengkuk	noun	24	b
-tengkuk biawak		6	e
+tengkuk biawak	noun	6	b
 tengkulak	noun	1	e
 tengku mahkota	noun	6	b
 Tengku Mahkota	name	4	e
@@ -38628,15 +38628,15 @@ tentangan	noun	22	b
 tentatif	adj	1	e
 tentera	noun	52	b
 tentera bawang	noun	6	b
-tentera darat		6	e
+tentera darat	noun	6	b
 Tentera Darat Amerika Syarikat	noun	0	e
 tentera laut	noun	16	b
 Tentera Laut Amerika Syarikat	noun	0	e
 tenteram	adj	32	b
 Tentera Merah	name	5	e
-tenteram hati		6	e
-tenteramkan	verb	6	e
-tenteram-tenteram		6	e
+tenteram hati	noun	6	b
+tenteramkan	verb	6	b
+tenteram-tenteram	adj	6	b
 Tentera Pembebasan Rakyat	noun	0	e
 tentera udara	noun	14	b
 Tentera Udara Amerika Syarikat	noun	0	e
@@ -38649,8 +38649,8 @@ tentera upahan	noun	8	b
 tentu	adj	53	b
 tentukan	verb	26	b
 tenturun	noun	8	b
-tentu saja		6	e
-tentu sekali		6	e
+tentu saja	adv	6	b
+tentu sekali	adv	6	b
 tenuk	noun	8	b
 Tenuk Malaysia	noun	0	e
 tenun	noun	32	b		ditenun
@@ -38691,7 +38691,7 @@ tepat-tepat	adv	8	b
 tepaut	verb	6	m
 tepi	noun	58	b
 tepian	noun	21	b
-tepi kubur		6	e
+tepi kubur	noun	6	b
 tepi pantai	noun	8	b
 tepok	adj	1	e
 tepu	adj	26	b
@@ -38704,9 +38704,9 @@ tepung	noun	46	b		menepung|tepung-tepungan
 tepung beras	noun	6	m
 tepung berserbuk penaik	noun	6	e
 tepung gandum	noun	15	b
-tepung halus		6	e
+tepung halus	noun	6	b
 tepung jagung	noun	14	b
-tepung naik sendiri	noun	6	e
+tepung naik sendiri	noun	6	b
 tepung penaik	noun	6	e
 tepung terigu	noun	1	e
 tepus	noun	6	e
@@ -38720,7 +38720,7 @@ terabab	verb	6	m
 terabadi	adj	12	b
 terabai	verb	13	b
 terabait	noun	8	b
-teracun	verb	6	e
+teracun	verb	6	b
 teraduh	verb	6	m
 teraduk-aduk	verb	6	m
 teragak-agak	verb	9	b
@@ -38732,25 +38732,25 @@ terak	noun	6	m
 terakhir	adj	41	b
 terala	adj	2	e
 terali	noun	1	e
-teramai	verb	6	e
-terambang	verb	6	e
+teramai	verb	6	b
+terambang	verb	6	b
 terambang-ambang	verb	7	b
-terambil	verb	6	e
+terambil	verb	6	b
 terampai	adj	2	e
 terampil	adj	1	e
 terancam	adj	28	b
 terancang	adj	28	b
 terang	adj	57	b
-terang benderang		6	e
+terang benderang	adj	6	b
 terang-benderang	adj	2	e
 terang bulan	noun	6	m
-teranggap	verb	6	e
-terangguk-angguk	verb	6	e
+teranggap	verb	6	b
+terangguk-angguk	verb	6	b
 teranggul-anggul	verb	1	e
-terang hati		6	e
-terangin-angin	verb	6	e
-terangkak-rangkak	verb	6	e
-terangkat	verb	6	e
+terang hati	adj	6	b
+terangin-angin	verb	6	b
+terangkak-rangkak	verb	6	b
+terangkat	verb	6	b
 terangkum	adj	8	b
 terang lagi bersuluh	adj	6	m
 terangsang	adj	2	e
@@ -38782,10 +38782,10 @@ teratur	adj	32	b
 terawal	verb	20	b
 teraweh	noun	2	m
 terawih	noun	2	m
-terayun-ayun	verb	6	e
+terayun-ayun	verb	6	b
 terbabas	verb	2	e
 terbabit	adj	18	b
-terbaca	verb	6	e
+terbaca	verb	6	b
 terbagi	adj	1	e
 terbahagi	verb	19	b
 terbahak-bahak	adv	1	e
@@ -38816,7 +38816,7 @@ terbelalak	adj	1	e
 terbeliak	adj	8	b
 terbelit	verb	7	b
 terbenam	verb	38	b
-terbengang	verb	6	e
+terbengang	verb	6	b
 terbengkalai	adj	1	e
 terbentang	verb	36	b
 terbentuk	adj	30	b
@@ -38847,7 +38847,7 @@ terbujur	verb	10	b
 terbuka	adj	37	b
 terbukti	verb	18	b
 terbuku	verb	6	m
-terbungkam	verb	6	e
+terbungkam	verb	6	b
 terburai	verb	1	e
 terburu-buru	adj	18	b
 terburuk	adj	26	b
@@ -38867,7 +38867,7 @@ tercegah	verb	12	b
 tercekik	verb	8	b
 tercelus	verb	1	e
 tercemar	adj	1	e
-tercemas	verb	6	e
+tercemas	verb	6	b
 tercengang	adj	2	e
 tercengang-cengang	adj	1	e
 tercenung	verb	1	e
@@ -38877,13 +38877,13 @@ tercerai	verb	7	b
 tercermin	verb	1	e
 tercetek	adj	2	m
 terciduk	verb	6	m
-tercincang	verb	6	e
+tercincang	verb	6	b
 tercinta	verb	13	b
 tercipta	verb	1	e
 tercium	verb	1	e
 tercucuk	verb	14	b
 tercungap-cungap	verb	9	b
-tercurah	verb	6	e
+tercurah	verb	6	b
 terdaftar	adj	1	e
 terdaging	verb	6	m
 terdahsyat	adj	2	m
@@ -38897,21 +38897,21 @@ terdekat	adj	35	b
 terdengar	verb	36	b
 terdengar-dengar	verb	1	e
 terdengih-dengih	verb	1	e
-terdepan	noun	6	e
-terderet	verb	6	e
+terdepan	noun	6	b
+terderet	verb	6	b
 terdesak	adj	9	b
 terdiam	verb	17	b
-terdidih	verb	6	e
+terdidih	verb	6	b
 terdingin	adj	2	m
 terdiri	verb	42	b
 terdiri daripada	verb	8	b
-terdongak	verb	6	e
+terdongak	verb	6	b
 terdorong	adj	7	b
-terdua		6	e
+terdua	adj	6	b
 terduduk	verb	22	b
 terduga	verb	13	b
-terdulu	verb	6	e
-terebah	verb	6	e
+terdulu	verb	6	b
+terebah	verb	6	b
 teregang	adj	1	e
 terencat	adj	1	e
 terencat akal	adj	1	e
@@ -38929,7 +38929,7 @@ terentang	adj	1	e
 terenuk	noun	8	b
 teres	noun	9	b
 teresak-esak	verb	7	b
-terevolusi	verb	6	e
+terevolusi	verb	6	b
 terfikir	verb	12	b
 terfokus	adj	1	e
 terfosil	adj	8	b
@@ -38939,12 +38939,12 @@ tergalang	verb	2	e
 tergamam	adj	8	b
 tergambar	verb	7	b
 terganggu	adj	24	b
-terganjak	verb	6	e
+terganjak	verb	6	b
 terganjal	adj	1	e
 tergantung	verb	22	b
 tergegap-gegap	verb	1	e
 tergelap	adj	2	m
-tergeleng-geleng	verb	6	e
+tergeleng-geleng	verb	6	b
 tergeliat	adj	2	e
 tergelimpang	verb	1	e
 tergelincir	verb	28	b
@@ -38954,58 +38954,58 @@ tergemap	adj	1	e
 tergemuk	adj	2	m
 tergenang	adj	8	b
 tergendala	adj	2	e
-tergenyeh	verb	6	e
+tergenyeh	verb	6	b
 tergerai	adj	2	e
 tergerak	verb	7	b
 tergesa-gesa	adj	18	b
 tergesel	verb	1	e
 tergeser	verb	1	e
-tergewang-gewang	verb	6	e
+tergewang-gewang	verb	6	b
 tergigil	verb	1	e
 tergigit	verb	13	b
 tergila-gila	adj	1	e
 tergilas	verb	1	e
 tergoda	adj	1	e
 tergolong	verb	27	b
-tergomol	verb	6	e
+tergomol	verb	6	b
 tergontai-gontai	adv	1	e
 tergopoh-gopoh	adv	1	e
-tergoyang	verb	6	e
+tergoyang	verb	6	b
 tergugat	adj	1	e
 terguling	verb	10	b
 terguling-guling	verb	7	b
 tergulut-gulut	adv	1	e
 terhad	adj	28	b
 terhadap	prep	58	b
-terhairan-hairan	noun	6	e
+terhairan-hairan	noun	6	b
 terhakis	adj	1	e
 terhalang	adj	5	e
-terhalus	verb	6	e
+terhalus	verb	6	b
 terhambat	adj	2	e
 terhambur	adj	1	e
 terhampar	adj	2	e
-terhampir	verb	6	e
-terhancur	verb	6	e
+terhampir	verb	6	b
+terhancur	verb	6	b
 terhantuk	verb	14	b
-terharga	verb	6	e
-terhargai	verb	6	e
-terhargakan	verb	6	e
+terharga	verb	6	b
+terhargai	verb	6	b
+terhargakan	verb	6	b
 terharu	verb	23	b
 terharum	adj	2	m
-terharung	verb	6	e
+terharung	verb	6	b
 terhasil	verb	32	b
 terhebat	adj	4	m
-terhembus	verb	6	e
+terhembus	verb	6	b
 terhempas	verb	14	b
 terhendap-hendap	verb	1	e
 terhenti	verb	14	b
 terhenyak	verb	12	b
-terheret	verb	6	e
+terheret	verb	6	b
 terhibur	adj	1	e
 terhidu	verb	20	b
 terhimpit	adj	19	b
 terhingga	verb	8	b
-terhinggap	verb	6	e
+terhinggap	verb	6	b
 terhinggut-hinggut	verb	1	e
 terhisab	verb	6	m
 terhitung	adj	13	b
@@ -39023,15 +39023,15 @@ terhuyung-huyung	adj	10	b
 teri	noun	7	b
 teriak	verb	37	b		berteriakan
 teriakan	noun	15	b
-teriak-teriak	verb	6	e
+teriak-teriak	verb	6	b
 Terier Australia	noun	0	e
 Terier Bedlington	noun	0	e
 Terier Boston	noun	0	e
 Terier Scotland	noun	0	e
 Terier Sealyham	noun	0	e
 Terier Yorkshire	noun	0	e
-terigau	verb	6	e
-terigau-igau	verb	6	e
+terigau	verb	6	b
+terigau-igau	verb	6	b
 terigu	noun	8	b
 terik	adj	23	b
 terikat	adj	25	b
@@ -39040,8 +39040,8 @@ terima	verb	54	b
 terima kasih	intj	18	b	tĕrima kaseh|timekaseh|maseh
 terima kasih banyak-banyak	intj	8	b
 terima kasih kembali	phrase	8	b
-terimbuh	noun	6	e
-terindah	verb	6	e
+terimbuh	noun	6	b
+terindah	verb	6	b
 tering	noun	6	m
 teringat	verb	10	b
 teringat-ingat	verb	12	b
@@ -39058,52 +39058,52 @@ teriyaki	noun	8	b
 terjadi	verb	38	b
 terjaga	verb	21	b
 terjah	verb	26	b
-terjahan	noun	6	e
+terjahan	noun	6	b
 terjajah	verb	6	b
 terjal	adj	12	b
 terjalin	adj	1	e
 terjamin	adj	1	e
 terjangkau	verb	7	b
-terjanji	verb	6	e
+terjanji	verb	6	b
 terjatuh	verb	30	b
 terjawab	verb	18	b
-terjayakan	verb	6	e
+terjayakan	verb	6	b
 terjebak	adj	2	e
 terjeblos	verb	1	e
 terjejas	adj	21	b
 terjelapak	verb	1	e
-terjelas	verb	6	e
+terjelas	verb	6	b
 terjelir	verb	1	e
 terjelma	verb	7	b
 terjemah	verb	25	b		diterjemah|diterjemahkan|terjemahkan
 terjemahan	noun	35	b
 terjemahan mesin	noun	8	b
 terjengkang	verb	6	m
-terjenguk-jenguk	verb	6	e
-terjentik	verb	6	e
+terjenguk-jenguk	verb	6	b
+terjentik	verb	6	b
 terjepit	adj	1	e
 terjerat	adj	2	e
 terjerembat	verb	4	e
-terjerit	verb	6	e
+terjerit	verb	6	b
 terjerit-jerit	verb	7	b
 terjerojol	verb	3	e
 terjojol	verb	1	e
-terjolok	verb	6	e
+terjolok	verb	6	b
 terjongket	adj	1	e
-terjongkol	verb	6	e
+terjongkol	verb	6	b
 terjual	adj	1	e
 terjulayak	verb	16	m
 terjulur	verb	7	b
 terjumpa	verb	9	b
 terjun	verb	42	b
 terjunan	noun	12	b
-terjun bebas		6	e
+terjun bebas	noun	6	b
 terjungkal	verb	1	e
-terjun lelabah		6	e
-terjun payung		6	e
+terjun lelabah	noun	6	b
+terjun payung	noun	6	b
 terjuntai	verb	1	e
-terjun-terjun	verb	6	e
-terjun tiruk		6	e
+terjun-terjun	verb	6	b
+terjun tiruk	noun	6	b
 terjurai	verb	1	e
 terka	verb	1	e
 terkaan	noun	1	e
@@ -39114,10 +39114,10 @@ terkancing	adj	1	e
 terkandas	verb	3	e
 terkandung	verb	16	b
 terkangkang	adj	1	e
-terkantuk	verb	6	e
+terkantuk	verb	6	b
 terkapah-kapah	verb	1	e
 terkapar	verb	7	b
-terkapuk	verb	6	e
+terkapuk	verb	6	b
 terkapung-kapung	verb	2	e
 Terkarang	noun	3	m
 terkata	verb	23	b
@@ -39129,7 +39129,7 @@ terkaya	adj	5	m
 terkayan-kayan	verb	6	m
 terkebawah	adj	1	e
 terkebelakang	adj	7	b
-terkecai	verb	6	e
+terkecai	verb	6	b
 terkecil	adj	6	m
 terkecuali	adj	2	e
 terkedang	adj	1	e
@@ -39142,21 +39142,21 @@ terkelepai	adj	2	e
 terkelepek	verb	1	e
 terkelopak	adj	2	e
 terkeluar	verb	19	b
-terkeluh	verb	6	e
+terkeluh	verb	6	b
 terkelupas	adj	1	e
 terkembang	adj	1	e
 terkemuka	adj	14	b
 terkena	verb	27	b
 terkenal	adj	44	b
 terkenang	verb	10	b
-terkenangkan	verb	6	e
+terkenangkan	verb	6	b
 terkenang-kenang	verb	7	b
 terkencing	verb	8	b
 terkendalikan	adj	1	e
-terkepit	verb	6	e
+terkepit	verb	6	b
 terkeras	adj	2	m
 terkering	adj	2	m
-terkerling	verb	6	e
+terkerling	verb	6	b
 terkesan	adj	13	b
 terkesima	adj	1	e
 terketar-ketar	verb	14	b
@@ -39166,18 +39166,18 @@ terkilir	adj	10	b
 terkini	adj	28	b
 terkinja-kinja	verb	13	b
 terkira	verb	12	m
-terkocak	verb	6	e
-terkodek-kodek	verb	6	e
+terkocak	verb	6	b
+terkodek-kodek	verb	6	b
 terkontaminsi	adj	8	b
 terkopek	adj	1	e
 terkorban	adj	9	b
 terkotor	adj	2	m
 terkoyak	verb	12	b
 terkuak	verb	1	e
-terkuasa	verb	6	e
+terkuasa	verb	6	b
 terkubur	adj	3	e
 terkulai	verb	18	b
-terkulai layu	verb	6	e
+terkulai layu	verb	6	b
 terkumpul	adj	8	b
 terkupas	adj	1	e
 terkurung	adj	19	b
@@ -39196,16 +39196,16 @@ terlambung-lambung	verb	2	e
 terlampau	adv	18	b
 terlampaui	verb	1	e
 terlanda	verb	6	e
-terlangkah	verb	6	e
-terlangkahi	verb	6	e
+terlangkah	verb	6	b
+terlangkahi	verb	6	b
 terlangkup	adj	1	e
 terlanjur	verb	2	e
-terlanjut	verb	6	e
+terlanjut	verb	6	b
 terlantar	adj	1	e
 terlarang	adj	26	b
-terlarat-larat	verb	6	e
+terlarat-larat	verb	6	b
 terlatih	adj	7	b
-terlawat	verb	6	e
+terlawat	verb	6	b
 terlebat	adj	2	m
 terlebeh	noun	2	m
 terlebih	adv	18	b
@@ -39215,51 +39215,51 @@ terlelap	verb	1	e
 terlembut	adj	2	m
 terlempar	verb	16	b
 terlena	verb	1	e
-terlengah	verb	6	e
-terlengah-lengah	verb	6	e
-terlenggok-lenggok	verb	6	e
+terlengah	verb	6	b
+terlengah-lengah	verb	6	b
+terlenggok-lenggok	verb	6	b
 terlentang	verb	12	b
 terlentok	verb	1	e
 terlentur	adj	1	e
 terlepas	verb	44	b
 terlepas dari mulut buaya, masuk ke mulut harimau	verb	8	b
-terlepas dari mulut harimau	verb	6	e
-terlepas-lepas	verb	6	e
+terlepas dari mulut harimau	verb	6	b
+terlepas-lepas	verb	6	b
 terlepas perhatian	adj	1	e
 terletak	verb	45	b
 terlewat	adj	1	e
 terlibat	verb	40	b
 terlicin	adj	2	m
 terlihat	verb	17	b
-terlihatan	noun	6	e
+terlihatan	noun	6	b
 terlindung	adj	18	b
-terlingkar	verb	6	e
+terlingkar	verb	6	b
 terlingkung	adj	1	e
-terlintang	verb	6	e
+terlintang	verb	6	b
 terlintas	verb	2	e
 terlipat	verb	12	b
 terliur	verb	1	e
 terlompat	verb	4	e
 terlompat-lompat	verb	1	e
 terloncat-loncat	verb	1	e
-terlondeh	verb	6	e
+terlondeh	verb	6	b
 terlonjak-lonjak	verb	1	e
-terlontar	verb	6	e
+terlontar	verb	6	b
 terlopong	adj	1	e
 terluah	verb	6	m
 terluas	adj	2	m
 terlucut	verb	1	e
-terlumpuh	verb	6	e
+terlumpuh	verb	6	b
 terluncur	verb	1	e
 terlungkup	adj	1	e
 terlupa	verb	21	b
 terluput	verb	3	e
 terma	noun	16	b
 terma dan syarat	noun	8	b
-termagnet	verb	6	e
+termagnet	verb	6	b
 termahal	adj	2	m
 termakan	verb	6	m
-termaklum	verb	6	e
+termaklum	verb	6	b
 termaktub	adj	1	e
 termal	adj	1	e
 termangu-mangu	adj	7	b
@@ -39270,7 +39270,7 @@ termazkur	adj	1	e
 termengah-mengah	verb	1	e
 termengkelan	verb	1	e
 termenung	verb	27	b
-termesra	verb	6	e
+termesra	verb	6	b
 termimpi	verb	6	m
 termimpikan	verb	6	m
 terminal	noun	1	e
@@ -39287,13 +39287,13 @@ termoreseptor	noun	6	m
 termos	noun	15	b
 termosfera	noun	8	b
 termostat	noun	8	b
-termuat	verb	6	e
+termuat	verb	6	b
 termuda	adj	14	b
 termurah	adj	2	m
-ternaik	verb	6	e
+ternaik	verb	6	b
 ternak	noun	14	b
 ternakan	noun	33	b
-ternak lepas		6	e
+ternak lepas	noun	6	b
 ternama	adj	7	b
 ternampak	verb	24	b
 ternampak-nampak	verb	1	e
@@ -39336,18 +39336,18 @@ terpanas	adj	2	m
 terpancut	verb	1	e
 terpandai	adj	2	m
 terpandang	verb	6	b
-terpanggang	verb	6	e
+terpanggang	verb	6	b
 terpanjang	adj	2	m
 terpantas	adj	4	m
-terpantau	verb	6	e
-terpatuk	verb	6	e
+terpantau	verb	6	b
+terpatuk	verb	6	b
 terpecah	verb	12	b
-terpecah-pecah	verb	6	e
+terpecah-pecah	verb	6	b
 terpedaya	verb	7	b
 terpegun	adj	8	b
 terpejam	verb	12	b
-terpejam-pejam	verb	6	e
-terpekak	verb	6	e
+terpejam-pejam	verb	6	b
+terpekak	verb	6	b
 terpelajar	verb	14	b
 terpelanting	verb	1	e
 terpelecok	adj	1	e
@@ -39356,7 +39356,7 @@ terpelihara	verb	8	b
 terpencar	adj	1	e
 terpencil	adj	19	b
 terpendam	adj	13	b
-terpendap	verb	6	e
+terpendap	verb	6	b
 terpendek	adj	4	m
 terpengaruh	adj	20	b
 terpenggal	adj	1	e
@@ -39366,7 +39366,7 @@ terperangkap	adj	10	b
 terperanjat	adj	9	b
 terpercik	verb	13	b
 terperdaya	verb	23	b
-terperhati	verb	6	e
+terperhati	verb	6	b
 terperinci	adj	16	b
 terperosok	verb	11	b
 terpesong	verb	14	b
@@ -39376,22 +39376,22 @@ terpimpin	verb	18	b
 terpinga	verb	6	b
 terpinga-pinga	verb	18	b
 terpisah	adj	18	b
-terpokah	verb	6	e
+terpokah	verb	6	b
 terpotong	adj	8	b
 terpuji	adj	2	e
-terpukang	verb	6	e
+terpukang	verb	6	b
 terpukau	verb	13	b
-terpungut	verb	6	e
+terpungut	verb	6	b
 terpusat	adj	1	e
 terputus	adj	14	b
 terputus-putus	adj	9	b
-terrentas	verb	6	e
+terrentas	verb	6	b
 tersabar	verb	18	b
 tersadai	adj	1	e
 tersaji	verb	7	b
 tersalah	verb	1	e
 tersalur	verb	1	e
-tersambar	verb	6	e
+tersambar	verb	6	b
 tersambung	verb	12	b
 tersampir	adj	1	e
 tersandung	verb	20	b
@@ -39408,22 +39408,22 @@ tersebar luas	adj	1	e
 tersebut	det	48	b
 tersedak	verb	12	b
 tersedan-sedan	verb	1	e
-tersedar	verb	6	e
+tersedar	verb	6	b
 tersedia	verb	7	b
 tersedikit	adj	1	e
 tersedu	verb	1	e
 tersedu-sedu	verb	8	b
 tersedut	verb	1	e
 tersejuk	adj	2	m
-terseka	verb	6	e
+terseka	verb	6	b
 tersekat	adj	17	b
 terseksa	adj	1	e
 terselak	verb	1	e
 terselamat	verb	1	e
-terselang	verb	6	e
-terselerak	verb	6	e
-terselesai	verb	6	e
-terselesaikan	verb	6	e
+terselang	verb	6	b
+terselerak	verb	6	b
+terselesai	verb	6	b
+terselesaikan	verb	6	b
 terselindung	adj	1	e
 terseliuh	noun	14	b
 tersemat	verb	13	b
@@ -39433,8 +39433,8 @@ tersempil	verb	1	e
 tersendiri	adj	20	b
 tersengah-sengah	verb	1	e
 tersengal-sengal	verb	1	e
-tersengat	verb	6	e
-tersengat-sengat	verb	6	e
+tersengat	verb	6	b
+tersengat-sengat	verb	6	b
 tersengguk	verb	2	e
 tersengguk-sengguk	verb	3	e
 tersengih	verb	21	b
@@ -39445,15 +39445,15 @@ tersepit	verb	8	b
 tersepuk	verb	7	b
 terserah	verb	12	b
 terserandung	verb	1	e
-terserang	verb	6	e
+terserang	verb	6	b
 tersergam	adj	2	e
 terseringai	verb	1	e
 terserlah	adj	7	b
 tersesat	adj	1	e
-tersiar	verb	6	e
+tersiar	verb	6	b
 tersidai	adj	2	e
 tersilap	verb	18	b
-tersimbah	verb	6	e
+tersimbah	verb	6	b
 tersimpan	adj	17	b
 tersinggung	adj	11	b
 tersingkap	verb	1	e
@@ -39463,28 +39463,28 @@ tersirat	adj	12	b
 tersisih	verb	12	b
 tersobok	verb	1	e
 tersohor	adj	1	e
-tersondol	verb	6	e
+tersondol	verb	6	b
 tersorok	adj	2	e
 tersorong	verb	2	e
 tersumbat	verb	19	b
 tersungkur	verb	7	b
 tersurat	verb	7	b
-tersusah	verb	6	e
+tersusah	verb	6	b
 tersusun	verb	24	b
-tersusut	verb	6	e
+tersusut	verb	6	b
 tertabrak	verb	6	e
-tertabur	verb	6	e
+tertabur	verb	6	b
 tertadung	verb	1	e
 tertahan	noun	7	b
-tertajam	verb	6	e
-tertajamkan	verb	6	e
+tertajam	verb	6	b
+tertajamkan	verb	6	b
 tertakar	verb	6	m
 tertakluk	noun	29	b
 tertambat	adj	1	e
 tertampan	adj	23	b
 tertanam	verb	13	b
-tertanam ranjau di jalanan	noun	6	e
-tertangguk	verb	6	e
+tertanam ranjau di jalanan	noun	6	b
+tertangguk	verb	6	b
 tertanggung	adj	1	e
 tertangkap	verb	16	b
 tertanya-tanya	verb	1	e
@@ -39495,41 +39495,41 @@ tertawa kecil	verb	1	e
 tertawan	adj	1	e
 tertawa terbahak-bahak	verb	1	e
 tertawe	verb	2	m
-tertegak	verb	6	e
+tertegak	verb	6	b
 tertegun-tegun	verb	1	e
 tertekan	adj	7	b
 tertelungkup	adj	1	e
-tertembung	verb	6	e
+tertembung	verb	6	b
 tertendang	verb	5	e
-tertentang	verb	6	e
+tertentang	verb	6	b
 tertentu	adj	55	b
 tertera	adj	15	b
-terteriak	verb	6	e
-terterjun	verb	6	e
+terteriak	verb	6	b
+terterjun	verb	6	b
 tertiarap	adj	1	e
 tertib	adj	17	b
 tertidur	verb	20	b
 tertier	adj	14	b
 tertikam	verb	8	b
-tertimbul	verb	6	e
-tertindih	verb	6	e
+tertimbul	verb	6	b
+tertindih	verb	6	b
 tertinggal	verb	35	b
 tertinggi	adj	44	b
-tertinggung	verb	6	e
+tertinggung	verb	6	b
 tertipu	adj	22	b
-tertoleh-toleh	verb	6	e
+tertoleh-toleh	verb	6	b
 tertua	adj	7	b
 tertubruk	verb	1	e
 tertuduh	verb	22	b
-tertuju	verb	6	e
+tertuju	verb	6	b
 tertulis	adj	16	b
-tertumbang	verb	6	e
+tertumbang	verb	6	b
 tertumpah	adj	1	e
-tertumpang	verb	6	e
+tertumpang	verb	6	b
 tertumpu	verb	27	b
-tertunai	verb	6	e
+tertunai	verb	6	b
 tertunda	adj	1	e
-tertunjuk	verb	6	e
+tertunjuk	verb	6	b
 tertusuk	verb	11	b
 tertutup	adj	33	b
 teruja	adj	30	b
@@ -39544,10 +39544,10 @@ terumbu karang	noun	9	b
 Terumbu Sawar Besar	noun	0	e
 teruna	adj	7	b
 terung	noun	10	b
-terung asam		6	e
-terung bali		6	e
+terung asam	noun	6	b
+terung bali	noun	6	b
 terung belanda	noun	8	b
-terung hitam		6	e
+terung hitam	noun	6	b
 terungkai	adj	1	e
 terung masam	noun	8	b
 terung pipit	noun	6	b
@@ -39565,7 +39565,7 @@ Terusan Suez	name	6	e
 terusi	noun	15	b
 terusik	adj	1	e
 teruskan	verb	12	b
-terus-langsung		6	e
+terus-langsung	noun	6	b
 terus-menerus	adv	11	b
 terus terang	adv	8	b
 terutama	adv	29	b
@@ -39579,7 +39579,7 @@ tesepak	adj	2	m
 tesepoh	adj	2	m
 tesilap	adj	2	m
 tesis	noun	16	b
-tesis sarjana	noun	6	e
+tesis sarjana	noun	6	b
 tesla	noun	8	b
 testimoni	noun	8	b
 testimonial	noun	1	e
@@ -39589,15 +39589,15 @@ teta	noun	8	b
 tetak	verb	16	b		bertetak|bertetakan|ditetaki|ditetakkan|menetaki|penetakan|tertetak|tetaki|tetakkan
 tetakan	noun	2	e
 tetamu	noun	34	b
-tetamu kehormat		6	e
-tetamu tak diundang		6	e
-tetamu undangan	noun	6	e
+tetamu kehormat	noun	6	b
+tetamu tak diundang	noun	6	b
+tetamu undangan	noun	6	b
 tetangga	noun	25	b
 tetanus	noun	1	e
 tetap	adj	63	b		ditetap|ditetapi|ditetapkan|tertetap|tetapan|tetapkan
 tetap hati	adj	1	e
 tetapi	conj	50	b
-tetap juga	phrase	6	e
+tetap juga	phrase	6	b
 tetarik	noun	8	b
 tetas	verb	6	b		ditetaskan|penetas
 tetegou	verb	20	m

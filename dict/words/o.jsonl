@@ -9,7 +9,7 @@
 {"id":"ms_obeng","k":"obeng","pos":["noun"],"en":[{"def":"screwdriver","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_obes","k":"obes","pos":["adj"],"forms":["keobesan","obesiti","obeskan","diobeskan","mengobeskan"],"ms":[{"def":"Terlalu gemuk.","src":"manual"}],"en":[{"def":"obese","src":"enwikt"}],"pri":8}
 {"id":"ms_obesiti","k":"obesiti","pos":["noun"],"root":"obes","ms":[{"def":"Keadaan terlalu gemuk.","src":"manual"}],"en":[{"def":"obesity","src":"enwikt"}],"syn":["keobesan"],"pri":8}
-{"id":"ms_obeskan","k":"obeskan","pos":["verb"],"root":"obes","en":[{"def":"to make obese","src":"enwikt"}],"pri":6}
+{"id":"ms_obeskan","k":"obeskan","pos":["verb"],"root":"obes","ms":[{"def":"Jadikan terlalu gemuk.","src":"manual"}],"en":[{"def":"to make obese","src":"enwikt"}],"pri":6}
 {"id":"ms_obi","k":"obi","pos":["noun"],"ms":[{"def":"Sejenis tali pinggang Jepun yang dipakai bersama kimono.","src":"mswikt"}],"en":[{"def":"obi","note":"a kimono sash","src":"enwikt"}],"pri":14}
 {"id":"ms_obituari","k":"obituari","pos":["noun"],"ipa":"[o.bi.tu.wa.ri]","ms":[{"def":"Berita kematian dan riwayat si mati.","src":"manual"}],"en":[{"def":"obituary","src":"enwikt"}],"pri":8}
 {"id":"ms_objek","k":"objek","pos":["noun"],"ms":[{"def":"Benda yang dapat dilihat atau disentuh.","src":"manual"},{"def":"Kata atau frasa yang dikenai perbuatan dalam ayat.","src":"manual"}],"en":[{"def":"object","note":"3. in grammar","src":"enwikt"}],"pri":57}
@@ -69,7 +69,7 @@
 {"id":"ms_oksiasetilena","k":"oksiasetilena","pos":["noun"],"ipa":"/ok.sia.se.ti.le.na/","root":"asetilena","ms":[{"def":"Campuran oksigen dan asetilena yang membakar dengan nyalaan terang yang sangat panas dan digunakan untuk memotong dan mengimpal logam.","tag":["kimia organik"],"src":"mswikt"}],"ex":[{"ms":"Untuk melakukan kerja itu, mereka menggunakan sebuah pemotong nyala dari silinder oksiasetilena untuk memotong dan membuka paip-paip yang dipasang sebelum ini.","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_oksida","k":"oksida","pos":["noun"],"forms":["dioksida","pengoksidaan","hidroksida","monoksida","mengoksida","mengoksidakan"],"ms":[{"def":"Sebatian oksigen dengan unsur lain.","src":"manual"}],"en":[{"def":"oxide","src":"enwikt"}],"pri":26}
 {"id":"ms_oksigen","k":"oksigen","pos":["noun"],"ipa":"/ɔksiɡən/","forms":["beroksigen","oksigenkan","pengoksigenan","dioksigenkan","mengoksigenkan"],"ms":[{"def":"Suatu gas serta unsur kimia dengan nombor atom 8; gas yang dihirup dalam pernafasan manusia serta benda hidup.","src":"mswikt"}],"en":[{"def":"oxygen (chemical element)","src":"enwikt"}],"syn":["zat pembakar"],"pri":40}
-{"id":"ms_oksigenkan","k":"oksigenkan","pos":["verb"],"ipa":"[ɔk.si.d͡ʒən.kan]","root":"oksigen","en":[{"def":"to oxygenate","tag":["transitive"],"src":"enwikt"},{"def":"to oxidize","tag":["transitive"],"src":"enwikt"}],"pri":6}
+{"id":"ms_oksigenkan","k":"oksigenkan","pos":["verb"],"ipa":"[ɔk.si.d͡ʒən.kan]","root":"oksigen","ms":[{"def":"Bekalkan oksigen.","src":"manual"}],"en":[{"def":"to oxygenate","tag":["transitive"],"src":"enwikt"},{"def":"to oxidize","tag":["transitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_oksihemoglobin","k":"oksihemoglobin","pos":["noun"],"root":"hemoglobin","ms":[{"def":"Gabungan oksigen dengan molekul hemoglobin pada sel darah merah.","tag":["biokimia"],"src":"mswikt"}],"en":[{"def":"oxyhaemoglobin","note":"Form of haemoglobin","src":"mswikt"},{"def":"oxyhemoglobin","note":"Form of haemoglobin","src":"mswikt"}],"pri":6}
 {"id":"ms_oksihidrogen","k":"oksihidrogen","pos":["adj","noun"],"ms":[{"def":"Campuran gas hidrogen dan oksigen.","src":"manual","pos":"adj"}],"en":[{"def":"oxyhydrogen (using a mixture of hydrogen and oxygen)","tag":["chemistry"],"src":"enwikt","pos":"adj"},{"def":"oxyhydrogen (a mixture of hydrogen and oxygen)","tag":["chemistry"],"src":"enwikt","pos":"noun"}],"pri":8}
 {"id":"ms_oksijan","k":"oksijan","pos":["noun"],"en":[{"def":"obsolete spelling of oksigen","of":"oksigen","src":"enwikt"}],"pri":2}
@@ -90,12 +90,12 @@
 {"id":"ms_olah","k":"olah","pos":["noun","verb"],"forms":["mengolah","seolah-olah","olahan","pengolahan","berolah","pengolah"],"comp":["olah raga","tingkah olah"],"ms":[{"def":"Cara membuat sesuatu","src":"mswikt","pos":"noun"},{"def":"Perbuatan; perangai","src":"mswikt","pos":"noun"}],"en":[{"def":"manner; way; style (of doing something)","src":"enwikt","pos":"noun"},{"def":"whim; caprice; trick; attitude (often used in negative contexts like being fussy or difficult)","src":"enwikt","pos":"noun"},{"def":"to process; to cultivate; to work on (raw materials, data, or ideas)","tag":["root"],"src":"enwikt","pos":"verb"}],"syn":["cara","gaya","kerenah","ragam"],"ex":[{"ms":"Budak itu banyak olahnya.","en":"That child has many whims (is very fussy).","src":"enwikt"}],"pri":30}
 {"id":"ms_olahan","k":"olahan","pos":["noun"],"root":"olah","ms":[{"def":"Perbuatan mengolah sesuatu benda.","src":"mswikt"},{"def":"Gaya mengolah sesuatu benda.","src":"mswikt"}],"en":[{"def":"processed item; adaptation; arrangement","src":"enwikt"}],"pri":25}
 {"id":"ms_olah_gerak","k":"olah gerak","pos":["noun"],"ms":[{"def":"Cara pemanduan kenderaan dalam satu-satu situasi.","tag":["pengangkutan"],"src":"mswikt"}],"en":[{"def":"maneuver","note":"a movement, often one performed with difficulty","src":"enwikt"}],"pri":14}
-{"id":"ms_olah_raga","k":"olah raga","en":[{"def":"sports; athletics (usually spelled olahraga)","src":"enwikt"}],"pri":6}
+{"id":"ms_olah_raga","k":"olah raga","ms":[{"def":"Sukan seperti larian dan lompatan.","src":"manual"}],"en":[{"def":"sports; athletics (usually spelled olahraga)","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_olahraga","k":"olahraga","pos":["noun"],"ipa":"[o.lah.ra.ɡə]","forms":["olahragawan"],"ms":[{"def":"Sekumpulan pertandingan sukan melibatkan aktiviti fizikal berasaskan pergerakan semula jadi seperti berlari, melompat, melempar, dan berjalan kaki.","tag":["sukan"],"src":"mswikt"}],"en":[{"def":"a group of sporting activities including track and field, road running, cross country and racewalking; athletics","tag":["sport"],"src":"enwikt"}],"syn":["atletik"],"pri":38}
 {"id":"ms_olahragawan","k":"olahragawan","pos":["noun"],"root":"olahraga","ms":[{"def":"Orang yang mahir dan bergiat dalam bidang olahraga dan sukan secara am.","src":"mswikt"}],"en":[{"def":"sportsman","note":"(male) athlete","src":"enwikt"},{"def":"athlete","note":"person who actively participates in physical sports","src":"enwikt"},{"def":"sportsperson","note":"someone who plays sport, regardless of gender","src":"enwikt"}],"pri":18}
 {"id":"ms_olahragawati","k":"olahragawati","pos":["noun"],"en":[{"def":"sportswoman","src":"manual"}],"pri":1}
 {"id":"ms_olak","k":"olak","pos":["noun"],"forms":["berolak","olakan","perolakan","mengolak"],"comp":["arus olakan","olak-alik"],"ms":[{"def":"Pusaran air atau angin.","src":"manual"}],"en":[{"def":"eddy; whirlpool; wake (a circular movement of water, or the track left by a moving ship in the water)","src":"enwikt"},{"def":"downstream (the direction in which a stream or river flows)","src":"enwikt"}],"syn":["pusaran","riak","hilir"],"ant":["mudik","hulu"],"ex":[{"ms":"Balingan batu itu menghasilkan olak pada permukaan kolam.","en":"The throwing of the stone produced an eddy on the surface of the pond.","src":"enwikt"},{"ms":"Rumah nenek saya terletak agak jauh ke olak sungai, jadi kami terpaksa mendayung perahu selama hampir dua jam untuk sampai ke sana.","en":"My grandmother's house is located quite far downstream of the river, so we had to row the boat for almost two hours to get there.","src":"enwikt"}],"pri":23}
-{"id":"ms_olak-alik","k":"olak-alik","en":[{"def":"back and forth; to and fro","src":"enwikt"}],"pri":6}
+{"id":"ms_olak-alik","k":"olak-alik","ms":[{"def":"Pergi dan balik berulang kali.","src":"manual"}],"en":[{"def":"back and forth; to and fro","src":"enwikt"}],"pri":6,"pos":["adv"]}
 {"id":"ms_olakan","k":"olakan","pos":["verb","noun"],"root":"olak","ms":[{"def":"Pusaran air atau udara.","src":"manual","pos":"noun"}],"en":[{"def":"eddy; whirlpool; convection","src":"enwikt","pos":"verb"}],"syn":["berolak","berlingkar","berpusar"],"pri":7}
 {"id":"ms_olang_olang","k":"olang olang","pos":["noun"],"ms":[{"def":"Sejenis burung pemangsa daripada keluarga Accipitridae; elang, helang","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Tinggi betul burung olang-olang tu terbang kat atas langit.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_oleat","k":"oleat","pos":["noun"],"ms":[{"def":"Garam atau ester asid oleik.","src":"manual"}],"en":[{"def":"oleate","note":"salt or ester","src":"enwikt"}],"pri":8}
@@ -142,8 +142,8 @@
 {"id":"ms_ondak","k":"ondak","pos":["adj","adv"],"ms":[{"def":"Mau","tag":["Riau"],"src":"mswikt","pos":"adj"}],"ex":[{"ms":"Aku ondak poi.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_onderdil","k":"onderdil","pos":["noun"],"en":[{"def":"spare, spare part","src":"wn","tag":["Indonesian"]}],"pri":1}
 {"id":"ms_oneng-oneng","k":"oneng-oneng","pos":["noun"],"ms":[{"def":"Anak piut.","src":"mswikt"}],"en":[{"def":"great-great-great-grandchild (the child of one's great-great-grandchild)","src":"enwikt"}],"pri":12}
-{"id":"ms_oneng-oneng_laki-laki","k":"oneng-oneng laki-laki","pos":["noun"],"en":[{"def":"great-great-great-grandson","src":"enwikt"}],"syn":["oneng-oneng lelaki"],"pri":6}
-{"id":"ms_oneng-oneng_lelaki","k":"oneng-oneng lelaki","pos":["noun"],"en":[{"def":"great-great-great-grandson","src":"enwikt"}],"syn":["oneng-oneng laki-laki"],"pri":6}
+{"id":"ms_oneng-oneng_laki-laki","k":"oneng-oneng laki-laki","pos":["noun"],"ms":[{"def":"Keturunan lelaki lima lapis di bawah.","src":"manual"}],"en":[{"def":"great-great-great-grandson","src":"enwikt"}],"syn":["oneng-oneng lelaki"],"pri":6}
+{"id":"ms_oneng-oneng_lelaki","k":"oneng-oneng lelaki","pos":["noun"],"ms":[{"def":"Keturunan lelaki lima lapis di bawah.","src":"manual"}],"en":[{"def":"great-great-great-grandson","src":"enwikt"}],"syn":["oneng-oneng laki-laki"],"pri":6}
 {"id":"ms_oneng-oneng_perempuan","k":"oneng-oneng perempuan","pos":["noun"],"en":[{"def":"great-great-great-granddaughter","src":"enwikt"}],"pri":6}
 {"id":"ms_ong","k":"ong","pos":["noun"],"ms":[{"def":"Bunyi suci dalam agama Hindu dan Buddha.","src":"manual"}],"en":[{"def":"om","note":"sacred syllable","src":"enwikt"}],"pri":8}
 {"id":"ms_onggok","k":"onggok","pos":["noun"],"en":[{"def":"heap, pile","src":"manual"}],"pri":1}
@@ -231,10 +231,10 @@
 {"id":"ms_orang_Czech","k":"orang Czech","pos":["noun"],"en":[{"def":"Czech","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_dalam","k":"orang dalam","pos":["noun"],"ms":[{"def":"Orang yang bekerjasama dengan seseorang secara sulit untuk mencapai suatu hasrat.","src":"mswikt"},{"def":"Orang yang bekerja bersama-sama raja atau pihak istana.","src":"mswikt"}],"en":[{"def":"insider","src":"wn"}],"pri":7}
 {"id":"ms_orang_Dalmatia","k":"orang Dalmatia","pos":["noun"],"en":[{"def":"Dalmatian","note":"person from Dalmatia","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_darat","k":"orang darat","en":[{"def":"inlander; rural country folk","src":"enwikt"}],"pri":6}
+{"id":"ms_orang_darat","k":"orang darat","ms":[{"def":"Penduduk kawasan pedalaman.","src":"manual"}],"en":[{"def":"inlander; rural country folk","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_orang_dewasa","k":"orang dewasa","pos":["adj","noun"],"ms":[{"def":"Orang yang sudah cukup umur.","src":"manual","pos":"noun"}],"en":[{"def":"big","note":"adult","src":"enwikt","pos":"adj"}],"pri":8}
 {"id":"ms_orang_Dravidia","k":"orang Dravidia","pos":["noun"],"en":[{"def":"Dravidian","note":"person","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_dulu-dulu","k":"orang dulu-dulu","en":[{"def":"people of old; ancestors; elders of yesteryear","src":"enwikt"}],"pri":6}
+{"id":"ms_orang_dulu-dulu","k":"orang dulu-dulu","ms":[{"def":"Orang zaman dahulu.","src":"manual"}],"en":[{"def":"people of old; ancestors; elders of yesteryear","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_orang_gagap","k":"orang gagap","pos":["noun"],"en":[{"def":"stammerer","src":"manual"}],"pri":1}
 {"id":"ms_orang_gaji","k":"orang gaji","pos":["noun"],"en":[{"def":"maid, domestic servant","src":"manual"}],"pri":2}
 {"id":"ms_orang_gasar","k":"orang gasar","pos":["noun"],"en":[{"def":"savage, barbarian","src":"manual"}],"pri":1}
@@ -266,7 +266,7 @@
 {"id":"ms_orang_kenamaan","k":"orang kenamaan","pos":["noun"],"en":[{"def":"VIP, dignitary","src":"manual"}],"syn":["orang besar"],"pri":3}
 {"id":"ms_Orang_Kena_Tuduh","k":"Orang Kena Tuduh","pos":["noun"],"ms":[{"def":"Bentuk alternatif jenis huruf besar bagi orang kena tuduh.","of":"orang kena tuduh","src":"mswikt"}],"pri":1}
 {"id":"ms_orang_kena_tuduh","k":"orang kena tuduh","pos":["noun"],"alt":["OKT"],"ms":[{"def":"Orang yang dituduh atas suatu kesalahan undang-undang, tetapi masih tidak dijatuhkan keputusan sama ada bersalah atau tidak.","tag":["undang-undang"],"src":"mswikt"}],"en":[{"def":"the accused (person charged with an offence)","src":"enwikt"}],"syn":["tertuduh"],"pri":14}
-{"id":"ms_orang_kenit","k":"orang kenit","en":[{"def":"midget, dwarf, lilliputian","src":"enwikt"}],"pri":6}
+{"id":"ms_orang_kenit","k":"orang kenit","ms":[{"def":"Orang yang sangat kecil tubuhnya.","src":"manual"}],"en":[{"def":"midget, dwarf, lilliputian","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_orang_kepercayaan","k":"orang kepercayaan","pos":["noun"],"en":[{"def":"trusted person, confidant","src":"manual"}],"pri":1}
 {"id":"ms_orang_ketiga","k":"orang ketiga","pos":["noun"],"ms":[{"def":"Orang yang diperkatakan.","src":"manual"}],"en":[{"def":"third person","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_Korea","k":"orang Korea","pos":["noun"],"en":[{"def":"Korean","note":"person from Korea","src":"enwikt"}],"pri":5}
@@ -277,7 +277,7 @@
 {"id":"ms_orang_liar","k":"orang liar","pos":["noun"],"en":[{"def":"wild or uncivilised person","src":"manual"}],"pri":1}
 {"id":"ms_orang_Maghribi","k":"orang Maghribi","pos":["noun"],"en":[{"def":"Moroccan","note":"person from Morocco","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Malaysia","k":"orang Malaysia","pos":["noun"],"en":[{"def":"Malaysian","note":"a native of Malaysia","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_Melayu","k":"orang Melayu","pos":["adj"],"en":[{"def":"Malay","note":"of the Malay people","src":"enwikt"}],"pri":6}
+{"id":"ms_orang_Melayu","k":"orang Melayu","pos":["adj","noun"],"ms":[{"def":"Bangsa yang berbahasa Melayu dan mendiami Alam Melayu.","src":"manual","pos":"noun"}],"en":[{"def":"Malay","note":"of the Malay people","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_orang_Mesir","k":"orang Mesir","pos":["adj"],"en":[{"def":"Egyptian","note":"of, from, or pertaining to Egyptians","src":"enwikt"}],"pri":6}
 {"id":"ms_orang_Mongolia","k":"orang Mongolia","pos":["noun"],"en":[{"def":"Mongolian","note":"native or inhabitant of Mongolia","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_muda","k":"orang muda","pos":["noun"],"en":[{"def":"young person, youth","src":"manual"}],"pri":1}
@@ -393,7 +393,7 @@
 {"id":"ms_otai","k":"otai","pos":["noun"],"ms":[{"def":"Orang lama yang berpengalaman dalam sesuatu bidang.","src":"manual"}],"en":[{"def":"an oldtimer in a particular field or area","tag":["colloquial","slang"],"src":"enwikt"}],"ex":[{"ms":"otai masjid","en":"masjid oldtimer","src":"enwikt"}],"pri":18}
 {"id":"ms_otak","k":"otak","pos":["noun"],"forms":["berotak","otak-otak"],"comp":["kepala otak","otak beku","otak cair","otak geliga"],"alt":["hotak","otk","ox","utak"],"ms":[{"def":"Organ di dalam kepala yang berfungsi sebagai pengawal pemikiran dan koordinasi badan.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"brain (organ)","tag":["anatomy"],"src":"enwikt"}],"syn":["benak"],"pri":42}
 {"id":"ms_otak_ayam","k":"otak ayam","pos":["adj"],"en":[{"def":"stupid","src":"wn"}],"pri":1}
-{"id":"ms_otak-otak","k":"otak-otak","pos":["noun"],"ipa":"[ˈot̪äʔ ˌot̪äʔ]","root":"otak","en":[{"def":"plural of otak (brain)","of":"otak","src":"enwikt"},{"def":"otak-otak (snack)","src":"enwikt"}],"pri":6}
+{"id":"ms_otak-otak","k":"otak-otak","pos":["noun"],"ipa":"[ˈot̪äʔ ˌot̪äʔ]","root":"otak","ms":[{"def":"Makanan daripada ikan berempah yang dibungkus daun dan dibakar.","src":"manual"}],"en":[{"def":"plural of otak (brain)","of":"otak","src":"enwikt"},{"def":"otak-otak (snack)","src":"enwikt"}],"pri":6}
 {"id":"ms_otak_tengah","k":"otak tengah","pos":["noun"],"ms":[{"def":"Bahagian tengah otak.","src":"manual"}],"en":[{"def":"midbrain","note":"part of brain","src":"enwikt"}],"pri":8}
 {"id":"ms_otak_udang","k":"otak udang","pos":["adj"],"en":[{"def":"stupid","src":"wn"}],"pri":1}
 {"id":"ms_otalgia","k":"otalgia","pos":["noun"],"en":[{"def":"earache","src":"manual"}],"pri":1}

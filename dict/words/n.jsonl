@@ -512,11 +512,11 @@
 {"id":"ms_nombor_rangka","k":"nombor rangka","ms":[{"def":"Nombor pengenalan pada rangka kenderaan.","src":"manual"}],"en":[{"def":"frame number","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_nombor_rawak","k":"nombor rawak","pos":["noun"],"ms":[{"def":"Nombor yang dipilih tanpa aturan.","src":"manual"}],"en":[{"def":"random number","note":"number allotted randomly using a suitable generator","src":"enwikt"}],"pri":8}
 {"id":"ms_nombor_rujukan","k":"nombor rujukan","pos":["verb","noun"],"ms":[{"def":"Nombor untuk merujuk sesuatu dokumen.","src":"manual","pos":"noun"}],"en":[{"def":"reference number","src":"enwikt","pos":"verb"}],"pri":6}
-{"id":"ms_nombor_rumah","k":"nombor rumah","en":[{"def":"house number","src":"enwikt"}],"pri":6}
-{"id":"ms_nombor_satu","k":"nombor satu","en":[{"def":"number one","src":"enwikt"}],"pri":6}
-{"id":"ms_nombor_serial","k":"nombor serial","en":[{"def":"serial number","src":"enwikt"}],"pri":6}
-{"id":"ms_nombor_siri","k":"nombor siri","en":[{"def":"serial number","src":"enwikt"}],"pri":6}
-{"id":"ms_nombor_tabii","k":"nombor tabii","en":[{"def":"natural number","src":"enwikt"}],"pri":6}
+{"id":"ms_nombor_rumah","k":"nombor rumah","ms":[{"def":"Nombor pada alamat rumah.","src":"manual"}],"en":[{"def":"house number","src":"enwikt"}],"pri":6,"pos":["noun"]}
+{"id":"ms_nombor_satu","k":"nombor satu","ms":[{"def":"Paling utama atau paling baik.","src":"manual"}],"en":[{"def":"number one","src":"enwikt"}],"pri":6,"pos":["adj"]}
+{"id":"ms_nombor_serial","k":"nombor serial","ms":[{"def":"Nombor pengenalan setiap barang yang dibuat.","src":"manual"}],"en":[{"def":"serial number","src":"enwikt"}],"pri":6,"pos":["noun"]}
+{"id":"ms_nombor_siri","k":"nombor siri","ms":[{"def":"Nombor pengenalan setiap barang yang dibuat.","src":"manual"}],"en":[{"def":"serial number","src":"enwikt"}],"pri":6,"pos":["noun"]}
+{"id":"ms_nombor_tabii","k":"nombor tabii","ms":[{"def":"Nombor seperti 1, 2 dan 3.","src":"manual"}],"en":[{"def":"natural number","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_nombor_telefon","k":"nombor telefon","pos":["noun"],"ms":[{"def":"Suatu siri nombor yang terikat kepada suatu titik tujuan (mis. orang, syarikat) dalam jaringan telefon.","src":"mswikt"}],"en":[{"def":"telephone number; phone number; mobile number","src":"enwikt"}],"pri":14}
 {"id":"ms_nominal","k":"nominal","pos":["adj"],"en":[{"def":"nominal","src":"manual"}],"pri":2}
 {"id":"ms_nona","k":"nona","pos":["noun"],"alt":["nonah"],"ms":[{"def":"Gadis yang belum berkahwin.","src":"manual"},{"def":"Buah manis yang berkulit berlekuk.","src":"manual"}],"en":[{"def":"miss, lady (young unmarried woman)","src":"enwikt"},{"def":"custard apple or sugar apple (Annona squamosa)","src":"enwikt"},{"def":"glue berry or bird lime tree (Cordia dichotoma)","src":"enwikt"}],"syn":["cik","buah nona","serikaya","nona burung","petekat","pelekat","sekendal","sekendai"],"pri":8}
@@ -538,7 +538,7 @@
 {"id":"ms_nota_janji","k":"nota janji","pos":["noun"],"ms":[{"def":"Surat berjanji akan membayar hutang.","src":"manual"}],"en":[{"def":"promissory note","note":"document saying that someone owes a specific amount of money","src":"enwikt"}],"pri":8}
 {"id":"ms_nota_janji_hutang","k":"nota janji hutang","pos":["noun"],"ms":[{"def":"Surat berjanji akan membayar hutang.","src":"manual"}],"en":[{"def":"promissory note","note":"document saying that someone owes a specific amount of money","src":"enwikt"}],"pri":8}
 {"id":"ms_nota_kaki","k":"nota kaki","pos":["noun"],"ms":[{"def":"Catatan di bahagian bawah halaman.","src":"manual"}],"en":[{"def":"footnote","src":"enwikt"}],"pri":8}
-{"id":"ms_nota_pelekat","k":"nota pelekat","en":[{"def":"sticky note","src":"enwikt"}],"pri":6}
+{"id":"ms_nota_pelekat","k":"nota pelekat","ms":[{"def":"Kertas kecil bergam untuk menulis nota.","src":"manual"}],"en":[{"def":"sticky note","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_notari_awam","k":"notari awam","pos":["noun"],"ms":[{"def":"Orang yang berkuasa mengesahkan dokumen.","src":"manual"}],"en":[{"def":"notary public","tag":["law"],"src":"enwikt"}],"pri":8}
 {"id":"ms_notasi","k":"notasi","pos":["noun"],"ms":[{"def":"Sistem tanda untuk muzik atau matematik.","src":"manual"}],"en":[{"def":"notation","src":"manual"}],"pri":7}
 {"id":"ms_notepaper","k":"notepaper","pos":["noun"],"ms":[{"def":"Kertas catatan","src":"mswikt"}],"pri":6}
@@ -547,7 +547,7 @@
 {"id":"ms_nova","k":"nova","pos":["noun"],"en":[{"def":"nova","src":"wn"}],"pri":1}
 {"id":"ms_novel","k":"novel","pos":["noun"],"ms":[{"def":"Cerita rekaan yang panjang dalam bentuk buku.","src":"manual"}],"en":[{"def":"novel","note":"work of prose fiction","src":"enwikt"}],"pri":27}
 {"id":"ms_novel_grafik","k":"novel grafik","pos":["noun"],"ms":[{"def":"Novel dalam bentuk komik.","src":"manual"}],"en":[{"def":"graphic novel","note":"comic book","src":"enwikt"}],"pri":8}
-{"id":"ms_novel_seram","k":"novel seram","en":[{"def":"horror novel","src":"enwikt"}],"pri":6}
+{"id":"ms_novel_seram","k":"novel seram","ms":[{"def":"Novel yang menakutkan.","src":"manual"}],"en":[{"def":"horror novel","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_November","k":"November","pos":["name"],"ipa":"[novɛmbə(r)]","alt":["Nov"],"ms":[{"def":"Bulan kesebelas dalam tahun Masihi yang mengandungi 30 hari, antara Oktober dan Disember.","src":"mswikt"}],"en":[{"def":"November","src":"enwikt"}],"pri":17}
 {"id":"ms_november","k":"november","pos":["name"],"ms":[{"def":"Bulan kesebelas dalam setahun.","src":"manual"}],"en":[{"def":"November","note":"eleventh month of the Gregorian calendar","src":"enwikt"}],"pri":20}
 {"id":"ms_novemdesilion","k":"novemdesilion","pos":["num"],"ipa":"/novɛmdɛsilion/","ms":[{"def":"Nilai bersamaan satu dengan 18 digit sifat (10⁴⁵).","src":"mswikt"}],"en":[{"def":"novemdecillion","src":"enwikt"}],"pri":14}
@@ -616,7 +616,7 @@
 {"id":"ms_nyampelung","k":"nyampelung","pos":["noun"],"ipa":"/ɲam.pə.luŋ/","ms":[{"def":"Sejenis tumbuhan (pokok) bintangur, Calophyllum inophyllum.","src":"mswikt"}],"en":[{"def":"tamanu","note":"Sejenis tumbuhan bintangur","src":"mswikt"}],"pri":6}
 {"id":"ms_nyamuk","k":"nyamuk","pos":["noun"],"ipa":"/ɲamoʔ/","comp":["nyamuk aedes","nyamuk biasa","nyamuk mati","nyamuk pers","nyamuk tiruk"],"ms":[{"def":"Serangga kecil yang menghisap darah.","src":"manual"}],"en":[{"def":"mosquito (small flying insect of the family Culicidae, known for biting and sucking blood)","src":"enwikt"}],"pri":30}
 {"id":"ms_nyamuk_aedes","k":"nyamuk aedes","pos":["noun"],"ipa":"/ɲa.muʔ e.des/","ms":[{"def":"Nyamuk yang membawa demam denggi dan demam kuning, Aedes aegypti.","src":"mswikt"}],"pri":6}
-{"id":"ms_nyamuk_harimau","k":"nyamuk harimau","en":[{"def":"tiger mosquito","src":"enwikt"}],"pri":6}
+{"id":"ms_nyamuk_harimau","k":"nyamuk harimau","ms":[{"def":"Nyamuk belang yang membawa denggi.","src":"manual"}],"en":[{"def":"tiger mosquito","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_nyamur","k":"nyamur","pos":["noun"],"ms":[{"def":"Embun.","src":"manual"}],"en":[{"def":"dew","note":"moisture in the air that settles on plants, etc","src":"enwikt"}],"pri":8}
 {"id":"ms_nyannyan_pengulit","k":"nyannyan pengulit","pos":["noun"],"ms":[{"def":"Lagu untuk menidurkan anak.","src":"manual"}],"en":[{"def":"lullaby","note":"a soothing song to lull children to sleep","src":"enwikt"}],"pri":8}
 {"id":"ms_nyanyi","k":"nyanyi","pos":["verb","noun"],"forms":["penyanyi","nyanyian","menyanyi","menyanyikan","bernyanyi","dinyanyikan","mempernyanyikan","ternyanyi"],"ms":[{"def":"Melafazkan suatu lagu secara berirama.","src":"mswikt","pos":"verb"}],"en":[{"def":"to sing","src":"enwikt","pos":"verb"},{"def":"singing","src":"enwikt","pos":"noun"}],"pri":36}
@@ -626,7 +626,7 @@
 {"id":"ms_nyaring","k":"nyaring","pos":["adj"],"forms":["kenyaringan"],"ms":[{"def":"Tinggi dan jelas bunyinya.","src":"manual"}],"en":[{"def":"shrill, loud and clear","src":"manual"}],"pri":23}
 {"id":"ms_nyaris","k":"nyaris","pos":["adv"],"ms":[{"def":"Hampir atau sikit sahaja daripada berlaku sesuatu.","src":"mswikt"}],"pri":6}
 {"id":"ms_nyata","k":"nyata","pos":["adj"],"forms":["kenyataan","menyatakan","pernyataan","ternyata","dinyatakan","penyata","penyataan","menyata","nyata-nyata"],"comp":["alam nyata"],"ms":[{"def":"Wujud di dunia secara hakiki.","src":"mswikt"},{"def":"Dapat dilihat atau didapati dengan ketara.","src":"mswikt"}],"en":[{"def":"able to be seen or heard","src":"enwikt"},{"def":"clear and obvious","src":"enwikt"},{"def":"real and existing in the real world","src":"enwikt"}],"syn":["jelas","nampak","terang","ketara","maujud","wujud"],"ant":["kabur"],"ex":[{"ms":"Disebabkan jerebu, Menara KLCC hari ini tidak nyata sangat dari jarak jauh.","en":"Because of the haze, the KLCC Tower couldn't be seen that much from a far away distance.","src":"enwikt"},{"ms":"Semakin dia hampiri kereta itu, semakin nyata niat buruknya.","en":"The closer he got to the car, the more obvious his bad intentions were.","src":"enwikt"},{"ms":"Di alam nyata, lagi susah untuk mencapai cita-cita kita.","en":"In the real world, it's harder to achieve our dreams.","src":"enwikt"}],"pri":59}
-{"id":"ms_nyata-nyata","k":"nyata-nyata","root":"nyata","en":[{"def":"clearly; obviously","src":"enwikt"}],"pri":6}
+{"id":"ms_nyata-nyata","k":"nyata-nyata","root":"nyata","ms":[{"def":"Dengan jelas.","src":"manual"}],"en":[{"def":"clearly; obviously","src":"enwikt"}],"pri":6,"pos":["adv"]}
 {"id":"ms_nyawa","k":"nyawa","pos":["noun"],"ipa":"/ɲawə/","forms":["bernyawa"],"ms":[{"def":"Suatu benda yang menyebabkan suatu makhluk memiliki hidup.","src":"mswikt"}],"en":[{"def":"life","src":"enwikt"},{"def":"soul","src":"enwikt"},{"def":"breath","tag":["obsolete","dialectal"],"src":"enwikt"}],"syn":["hidup","kehidupan","hayat","roh","jiwa","atma","nafas","napas"],"ex":[{"ms":"Jika seseorang itu mati, nyawanya sudah tiada.","en":"If a person is dead, his soul has left.","src":"enwikt"}],"pri":44}
 {"id":"ms_nyawa-nyawa_ikan","k":"nyawa-nyawa ikan","pos":["adj"],"en":[{"def":"dying","tag":["figurative"],"src":"enwikt"}],"pri":6}
 {"id":"ms_nyawa_orang_hitam_penting","k":"nyawa orang hitam penting","pos":["phrase"],"ms":[{"def":"Slogan menentang keganasan terhadap orang kulit hitam.","src":"manual"}],"en":[{"def":"black lives matter","note":"statement of protest","src":"enwikt"}],"pri":8}
