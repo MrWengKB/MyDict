@@ -1,8 +1,4 @@
-[{"k":"Republik Sudan Selatan","pos":["name"],"ms":[{"def":"Nama rasmi negara Sudan Selatan.","src":"manual"}],"en":[{"def":"Republic of South Sudan","note":"official name of South Sudan","src":"enwikt"}]},
-{"k":"Republik Turki","pos":["name"],"ms":[{"def":"Nama rasmi negara Turki.","src":"manual"}],"en":[{"def":"Republic of Turkey","note":"former official name of the country of Turkey","src":"enwikt"}]},
-{"k":"Republik Vietnam","pos":["noun"],"ms":[{"def":"Negara Vietnam Selatan dahulu.","src":"manual"}],"en":[{"def":"Republic of Vietnam, South Vietnam","src":"manual"}],"syn":["Vietnam Selatan"]},
-{"k":"Republik Weimar","pos":["noun"],"ms":[{"def":"Negara Jerman dari 1919 hingga 1933.","src":"manual"}],"en":[{"def":"Weimar Republic","src":"wn"}]},
-{"k":"reput","pos":["adj","verb"],"forms":["pereputan"],"ms":[{"def":"Keadaan kayu atau kain yang rosak akibat terlerai secara perlahan-lahan.","src":"mswikt","pos":"adj"},{"def":"Menjadi sesuatu bahan menjadi reput.","src":"mswikt","pos":"adj"}],"en":[{"def":"rotten, decayed","src":"manual","pos":"adj"},{"def":"to rot, decay","src":"manual","pos":"verb"}]},
+[{"k":"reput","pos":["adj","verb"],"forms":["pereputan"],"ms":[{"def":"Keadaan kayu atau kain yang rosak akibat terlerai secara perlahan-lahan.","src":"mswikt","pos":"adj"},{"def":"Menjadi sesuatu bahan menjadi reput.","src":"mswikt","pos":"adj"}],"en":[{"def":"rotten, decayed","src":"manual","pos":"adj"},{"def":"to rot, decay","src":"manual","pos":"verb"}]},
 {"k":"reputan radioaktif","pos":["noun"],"ms":[{"def":"Perubahan atom yang mengeluarkan sinaran.","src":"manual"}],"en":[{"def":"radioactive decay","note":"physical process","src":"enwikt"}]},
 {"k":"reputasi","pos":["noun"],"ms":[{"def":"Nama baik atau pandangan umum tentang seseorang.","src":"manual"}],"en":[{"def":"reputation","note":"what somebody is known for","src":"enwikt"}],"syn":["nama baik"]},
 {"k":"reput fros","pos":["noun"],"ms":[{"def":"Kerosakan kulit kerana terlalu sejuk.","src":"manual"}],"en":[{"def":"frostbite","src":"manual"}]},
@@ -245,4 +241,7 @@
 {"k":"rombongan","pos":["noun"],"ms":[{"def":"Sekumpulan orang yang pergi bersama-sama.","src":"manual"}],"en":[{"def":"group, party, delegation","src":"manual"}]},
 {"k":"rombus","pos":["noun"],"ms":[{"def":"Bentuk empat sisi yang sama panjang.","src":"manual"}],"en":[{"def":"rhombus","src":"manual"}],"syn":["belah ketupat"]},
 {"k":"romen","pos":["verb"],"ms":[{"def":"Berdua-duaan bersama-sama pasangan; berasmara atau bercumbu-cumbuan antara pasangan.","tag":["slanga","tak transitif"],"src":"mswikt"},{"def":"Melakukan seks, bersetubuh.","tag":["slanga","tak transitif"],"src":"mswikt"}]},
-{"k":"Rom kuno","pos":["name"],"ms":[{"def":"Tamadun lama yang berpusat di kota Rom.","src":"manual"}],"en":[{"def":"Ancient Rome","src":"enwikt"}]}]
+{"k":"Rom kuno","pos":["name"],"ms":[{"def":"Tamadun lama yang berpusat di kota Rom.","src":"manual"}],"en":[{"def":"Ancient Rome","src":"enwikt"}]},
+{"k":"rompak","pos":["verb"],"forms":["rompakan","perompak","perompakan","dirompak","merompak"],"comp":["cetak rompak"],"ms":[{"def":"Mengambil atau mencuri harta atau barang milik seseorang secara paksa atau kekerasan.","tag":["pasif"],"src":"mswikt"}],"en":[{"def":"to rob","src":"enwikt"}],"syn":["samun","rampok"]},
+{"k":"rompakan","pos":["noun"],"ipa":"[rom.pa.kan]","root":"rompak","ms":[{"def":"Perbuatan rompak.","tag":["pasif"],"src":"mswikt"}],"en":[{"def":"a robbery","src":"enwikt"}],"syn":["samun"]},
+{"k":"rompi","pos":["noun"],"ms":[{"def":"Baju tanpa lengan yang dipakai di atas kemeja.","src":"manual"}],"en":[{"def":"waistcoat","note":"a sleeveless, collarless garment","src":"enwikt"}],"syn":["singlet"]}]

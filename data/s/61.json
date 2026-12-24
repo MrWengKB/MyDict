@@ -1,5 +1,4 @@
-[{"k":"kepala peledak","pos":["noun"],"ms":[{"def":"Bahagian peluru berpandu yang meletup.","src":"manual"}],"en":[{"def":"warhead","note":"part of a missile, projectile, torpedo, rocket, or other munition","src":"enwikt"}]},
-{"k":"kepala pusing","pos":["adj"],"ms":[{"def":"Rasa pening.","src":"manual"}],"en":[{"def":"dizzy; giddy","src":"enwikt"}]},
+[{"k":"kepala pusing","pos":["adj"],"ms":[{"def":"Rasa pening.","src":"manual"}],"en":[{"def":"dizzy; giddy","src":"enwikt"}]},
 {"k":"kepala rentas","pos":["noun"],"ms":[{"def":"Suatu batang yang menghubungkan omboh dengan rod penyambung.","tag":["kejuruteraan"],"src":"mswikt"}]},
 {"k":"kepala surat","pos":["noun"],"ms":[{"def":"Nama dan alamat yang tercetak di atas kertas surat.","src":"manual"}],"en":[{"def":"letterhead","src":"manual"}]},
 {"k":"kepala susu","pos":["noun"],"ms":[{"def":"Krim.","src":"manual"}],"en":[{"def":"cream","note":"fatty part of milk","src":"enwikt"}]},
@@ -277,4 +276,5 @@
 {"k":"kerdil","pos":["adj"],"ms":[{"def":"Amat kecil; lebih kecil daripada kelaziman.","src":"mswikt"}],"en":[{"def":"dwarfish, stunted, tiny","src":"manual"}]},
 {"k":"kerdipan","pos":["noun"],"ms":[{"def":"Kelipan mata atau cahaya.","src":"manual"}],"en":[{"def":"blink, flicker","src":"manual"}]},
 {"k":"kerdut","pos":["noun"],"ipa":"/kərədut/","alt":["kĕrdut"],"ms":[{"def":"Lipatan atau kerutan.","src":"manual"}],"en":[{"def":"a wrinkle or fold (of fabric, paper, or the skin); synonym of kedut","src":"enwikt"}]},
-{"k":"kereaktifan","pos":["noun"],"root":"reaktif","ms":[{"def":"Keupayaan suatu bahan untuk bertindak balas dengan bahan lain.","tag":["kimia"],"src":"mswikt"}]}]
+{"k":"kereaktifan","pos":["noun"],"root":"reaktif","ms":[{"def":"Keupayaan suatu bahan untuk bertindak balas dengan bahan lain.","tag":["kimia"],"src":"mswikt"}]},
+{"k":"keredaan","pos":["noun"],"root":"reda","ms":[{"def":"Penerimaan dengan rela hati.","src":"manual"}],"en":[{"def":"willingness, blessing, acceptance","src":"manual"}]}]

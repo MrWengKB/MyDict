@@ -1,6 +1,4 @@
-[{"k":"politahi","pos":["noun"],"ms":[{"def":"Budaya politik yang tidak baik; politaik.","tag":["Malaysia","kasar","politik"],"src":"mswikt"},{"def":"Ahli politik yang tidak baik.","tag":["Malaysia","kasar","politik"],"src":"mswikt"}]},
-{"k":"politaik","pos":["noun"],"ms":[{"def":"Politik yang berunsur korup, kotor atau tidak beretika.","tag":["Malaysia","kasar","politik"],"src":"mswikt"}]},
-{"k":"politburo","pos":["noun"],"ms":[{"def":"Jawatankuasa tertinggi parti komunis.","src":"manual"}],"en":[{"def":"politburo","src":"enwikt"}]},
+[{"k":"politburo","pos":["noun"],"ms":[{"def":"Jawatankuasa tertinggi parti komunis.","src":"manual"}],"en":[{"def":"politburo","src":"enwikt"}]},
 {"k":"politeisme","pos":["noun"],"root":"teisme","ms":[{"def":"Penyembahan atau kepercayaan kepada banyak dewa atau tuhan.","tag":["agama"],"src":"mswikt"}],"en":[{"def":"polytheism","src":"wn"}],"syn":["syirik"]},
 {"k":"politeknik","pos":["noun"],"ms":[{"def":"Institusi pengajian teknik.","src":"manual"}],"en":[{"def":"polytechnic","src":"manual"}]},
 {"k":"politik","pos":["noun"],"forms":["pempolitikan","geopolitik","berpolitik","mempolitikkan"],"comp":["ahli politik","parti politik"],"ms":[{"def":"Perihal berkenaan pemerintahan sesebuah negara serta hubungannya dengan negara lain.","src":"mswikt"}],"en":[{"def":"politics","src":"enwikt"}],"syn":["siasah"]},
@@ -268,4 +266,6 @@
 {"k":"protraktor","pos":["noun"],"ms":[{"def":"Jangka sudut; alat untuk mengukur sudut","src":"mswikt"}],"en":[{"def":"protractor","note":"a circular or semicircular tool for measuring angles","src":"enwikt"}],"syn":["jangka sudut"]},
 {"k":"Provence","pos":["name"],"ms":[{"def":"Kawasan di tenggara Perancis.","src":"manual"}],"en":[{"def":"Provence","note":"region in France","src":"enwikt"}]},
 {"k":"provide","pos":["verb"],"ms":[{"def":"Menyediakan, membekalkan","src":"mswikt"}]},
-{"k":"provinsi","pos":["noun"],"ms":[{"def":"Daerah atau wilayah yang diketuai oleh seorang gabenor","src":"mswikt"}],"en":[{"def":"province","note":"a subdivision of government usually one step below the national level","src":"enwikt"}],"syn":["negara","kawasan","negeri"]}]
+{"k":"provinsi","pos":["noun"],"ms":[{"def":"Daerah atau wilayah yang diketuai oleh seorang gabenor","src":"mswikt"}],"en":[{"def":"province","note":"a subdivision of government usually one step below the national level","src":"enwikt"}],"syn":["negara","kawasan","negeri"]},
+{"k":"provinsialisme","pos":["noun"],"ms":[{"def":"Fahaman yang mementingkan daerah sendiri.","src":"manual"}],"en":[{"def":"provincialism","note":"quality of being provincial","src":"enwikt"}]},
+{"k":"proviso","pos":["noun"],"ms":[{"def":"Syarat dalam perjanjian.","src":"manual"}],"en":[{"def":"provision, proviso","src":"wn"}],"syn":["peruntukan","syarat"]}]

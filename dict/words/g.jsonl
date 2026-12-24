@@ -277,7 +277,7 @@
 {"id":"ms_Gaza","k":"Gaza","pos":["name"],"ms":[{"def":"Kota dan wilayah di Palestin.","src":"manual"}],"en":[{"def":"Gaza","note":"city","src":"enwikt"},{"def":"Gaza Strip","src":"enwikt"}],"pri":6}
 {"id":"ms_gazel","k":"gazel","pos":["noun"],"ms":[{"def":"Kijang kecil di Afrika dan Asia.","src":"manual"}],"en":[{"def":"gazelle","src":"wn"}],"pri":1}
 {"id":"ms_gazetir","k":"gazetir","pos":["noun"],"ms":[{"def":"Suatu senarai atau indeks yang menyenaraikan ciri-ciri geografi suatu kawasan.","src":"mswikt"}],"en":[{"def":"gazetteer","note":"dictionary or index of geographical locations","src":"enwikt"}],"pri":14}
-{"id":"ms_GBS","k":"GBS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Bersatu Sabah\".","src":"manual"}],"en":[{"def":"initialism of ms:Gabungan Bersatu Sabah (United Alliance of Sabah)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
+{"id":"ms_GBS","k":"GBS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Bersatu Sabah\".","src":"manual"}],"en":[{"def":"initialism of Gabungan Bersatu Sabah (United Alliance of Sabah)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
 {"id":"ms_gear","k":"gear","pos":["noun"],"ms":[{"def":"Roda bergigi yang mengubah kelajuan enjin.","src":"manual"}],"en":[{"def":"gear","src":"enwikt"}],"pri":21}
 {"id":"ms_gebar","k":"gebar","pos":["noun"],"ms":[{"def":"Selimut.","src":"manual"}],"en":[{"def":"a blanket","tag":["Johor"],"src":"enwikt"}],"syn":["selimut"],"pri":7}
 {"id":"ms_geblek","k":"geblek","pos":["adj"],"ms":[{"def":"Bodoh.","src":"manual"}],"en":[{"def":"stupid","tag":["Indonesian"],"src":"manual"}],"syn":["dogol","beloh","tumpul","ayam kampung","pusung","tolol"],"pri":1}
@@ -872,7 +872,7 @@
 {"id":"ms_goyang_gerudi","k":"goyang gerudi","ms":[{"def":"Gaya tarian yang memutar pinggul.","src":"manual"}],"en":[{"def":"a type of dance move","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_goyang_kaki","k":"goyang kaki","pos":["verb"],"ms":[{"def":"Bersenang-senang tanpa bekerja.","src":"manual"}],"en":[{"def":"to laze about; relax (lit. to shake legs)","src":"enwikt"}],"pri":6}
 {"id":"ms_goyang_pinggul","k":"goyang pinggul","pos":["verb"],"ms":[{"def":"Menggerakkan pinggul ke kiri dan kanan.","src":"manual"}],"en":[{"def":"to sway hips","src":"enwikt"}],"pri":6}
-{"id":"ms_GPS","k":"GPS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Parti Sarawak\".","src":"manual"}],"en":[{"def":"initialism of ms:Gabungan Parti Sarawak (Sarawak Parties Alliance)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
+{"id":"ms_GPS","k":"GPS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Parti Sarawak\".","src":"manual"}],"en":[{"def":"initialism of Gabungan Parti Sarawak (Sarawak Parties Alliance)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
 {"id":"ms_graduan","k":"graduan","pos":["noun"],"ipa":"[ɡra.du.an]","ms":[{"def":"Orang yang telah tamat pengajian universiti.","src":"manual"}],"en":[{"def":"graduand","src":"enwikt"}],"pri":20}
 {"id":"ms_graduasi","k":"graduasi","pos":["noun"],"forms":["bergraduasi"],"comp":["majlis graduasi"],"ms":[{"def":"Hal menerima ijazah.","src":"manual"}],"en":[{"def":"graduation (action or process of graduating)","tag":["education"],"src":"enwikt"}],"syn":["pengijazahan"],"pri":8}
 {"id":"ms_-graf","k":"-graf","pos":["suffix"],"ms":[{"def":"Akhiran bagi tulisan atau alat merakam.","src":"manual"}],"en":[{"def":"-graph","note":"something related to writing etc.","src":"enwikt"}],"pri":8}
@@ -912,7 +912,7 @@
 {"id":"ms_gros","k":"gros","pos":["noun"],"ms":[{"def":"Seratus empat puluh empat.","src":"manual"}],"en":[{"def":"gross (144)","src":"manual"}],"pri":1}
 {"id":"ms_groto","k":"groto","pos":["noun"],"ipa":"/ɡroto/","ms":[{"def":"Gua kecil yang mempunyai ciri yang menarik.","src":"mswikt"}],"en":[{"def":"grotto","note":"Gua kecil","src":"mswikt"}],"pri":8}
 {"id":"ms_group","k":"group","pos":["noun"],"ms":[{"def":"Kumpulan, gerombolan","src":"mswikt"}],"pri":6}
-{"id":"ms_GRS","k":"GRS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Rakyat Sabah\".","src":"manual"}],"en":[{"def":"initialism of ms:Gabungan Rakyat Sabah (Sabah People's Coalition)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
+{"id":"ms_GRS","k":"GRS","pos":["name"],"ms":[{"def":"Singkatan bagi \"Gabungan Rakyat Sabah\".","src":"manual"}],"en":[{"def":"initialism of Gabungan Rakyat Sabah (Sabah People's Coalition)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
 {"id":"ms_grup","k":"grup","pos":["noun"],"ms":[{"def":"Kumpulan.","src":"manual"}],"en":[{"def":"group","tag":["informal"],"src":"enwikt"}],"syn":["kumpulan"],"pri":7}
 {"id":"ms_GST","k":"GST","pos":["noun"],"ms":[{"def":"Cukai barang dan perkhidmatan.","src":"manual"}],"en":[{"def":"GST","note":"initialism of goods and services tax","src":"enwikt"}],"pri":5}
 {"id":"ms_gua","k":"gua","pos":["pron","noun"],"ms":[{"def":"Lubang besar di bukit atau gunung.","src":"manual","pos":"noun"},{"def":"Bentuk percakapan bagi \"saya\".","src":"manual","pos":"pron"}],"en":[{"def":"I, me, my","tag":["Malaysia","Singapore"],"src":"enwikt","pos":"pron"},{"def":"cave","src":"enwikt","pos":"noun"}],"pri":33}

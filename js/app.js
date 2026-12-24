@@ -5,10 +5,12 @@ const $ = id => document.getElementById(id);
 const input = $('q'), box = $('suggest'), page = $('page'), tabs = $('modes');
 const HOME = page.innerHTML, TITLE = document.title;
 const ENDICT = 'https://endict.mrwengkb.com/#';
-const HINT = { all: 'Melayu atau Inggeris', mm: 'Perkataan Melayu', me: 'Perkataan Melayu', em: 'English word' };
+const HINT = { all: 'Melayu atau Inggeris', mm: 'Perkataan Melayu', me: 'Malay word', em: 'English word' };
 const LANGS = { all: ['ms', 'en'], mm: ['ms'], me: ['en'], em: ['ms', 'en'] };
 const HAS = { ms: 'mb', en: 'eb' }; // letters of the fourth column in words.txt
 let mode = 'all';
+/** Interface text: English in MS-EN, which is mostly for English speakers, Malay everywhere else */
+const t = (ms, en) => (mode === 'me' ? en : ms);
 
 let meta = null; // data/index.json
 let lines = null; // data/words.txt, sorted by key()
@@ -180,24 +182,24 @@ function example(x) {
 function examples(list, first = 1) {
   if (!list.length) return [];
   const rest = list.slice(first);
-  return [...list.slice(0, first).map(example), rest.length ? el('details', { class: 'morex' }, el('summary', {}, `Contoh lain (${rest.length})`), ...rest.map(example)) : null];
+  return [...list.slice(0, first).map(example), rest.length ? el('details', { class: 'morex' }, el('summary', {}, `${t('Contoh lain', 'More examples')} (${rest.length})`), ...rest.map(example)) : null];
 }
 function wordList(title, list, first = 24) {
   if (!list?.length) return null;
   const item = w => el('li', {}, wordLink(w)), ul = el('ul', { class: 'words' }, ...list.slice(0, first).map(item));
   const sec = el('section', {}, el('h2', {}, title), ul);
-  if (list.length > first) { const b = button(`Tunjuk semua (${list.length})`, () => { ul.append(...list.slice(first).map(item)); b.remove(); }); sec.append(b); }
+  if (list.length > first) { const b = button(`${t('Tunjuk semua', 'Show all')} (${list.length})`, () => { ul.append(...list.slice(first).map(item)); b.remove(); }); sec.append(b); }
   return sec;
 }
 /** (pen- -an) */
-const affixes = list => (list.length ? el('span', { class: 'say' }, ` (${[...list.filter(s => s.endsWith('-')), ...list.filter(s => !/-/.test(s)).map(() => 'kata ganda'), ...list.filter(s => s.startsWith('-')).reverse()].join(' ')})`) : null); // prefixes first
+const affixes = list => (list.length ? el('span', { class: 'say' }, ` (${[...list.filter(s => s.endsWith('-')), ...list.filter(s => !/-/.test(s)).map(() => t('kata ganda', 'reduplication')), ...list.filter(s => s.startsWith('-')).reverse()].join(' ')})`) : null); // prefixes first
 
 function entryView(e, langs) {
   const a = el('article', {}, el('h1', { class: e.k.length > 16 ? 'long' : null, lang: 'ms' }, e.k));
-  if (e.pos?.length) a.append(el('p', { class: 'meta' }, e.pos.map(p => posName(p)).join(', '), ' ', el('span', { class: 'say', lang: 'en' }, e.pos.map(p => posName(p, 1)).join(', '))));
+  if (e.pos?.length) a.append(el('p', { class: 'meta' }, ...(mode === 'me' ? [] : [e.pos.map(p => posName(p)).join(', '), ' ']), el('span', { class: mode === 'me' ? null : 'say', lang: 'en' }, e.pos.map(p => posName(p, 1)).join(', '))));
   if (e.ipa) a.append(el('p', { class: 'ipa' }, e.ipa));
-  if (e.root) a.append(el('p', { class: 'meta' }, 'Kata dasar: ', wordLink(e.root)));
-  if (e.alt?.length) a.append(el('p', { class: 'meta' }, 'Juga: ', ...joined(e.alt.map(wordLink), ', ')));
+  if (e.root) a.append(el('p', { class: 'meta' }, t('Kata dasar: ', 'Root word: '), wordLink(e.root)));
+  if (e.alt?.length) a.append(el('p', { class: 'meta' }, t('Juga: ', 'Also: '), ...joined(e.alt.map(wordLink), ', ')));
 
   const placed = new Set();
   if (langs.includes('ms') && e.ms?.length) {
@@ -213,14 +215,14 @@ function entryView(e, langs) {
       d.pos && d.pos !== e.en[s - 1]?.pos && el('span', { class: 'tag', lang: 'en' }, posName(d.pos, 1)),
       el('span', { lang: 'en' }, ...pointed(d, enText)),
       d.tag?.length ? el('span', { class: 'say', lang: 'en' }, ` (${d.tag.join(', ')})`) : null,
-      d.note ? el('span', { class: 'say' }, ` [${d.note}]`) : null)));
-    a.append(el('section', { class: 'lang-en' }, el('h2', {}, 'Inggeris ', el('span', { lang: 'en' }, 'English')), el('ol', {}, ...items)));
+      d.note && !(mode === 'me' && d.src === 'mswikt') ? el('span', { class: 'say' }, ` [${d.note}]`) : null)));
+    a.append(el('section', { class: 'lang-en' }, el('h2', {}, t('Inggeris ', ''), el('span', { lang: 'en' }, 'English')), el('ol', {}, ...items)));
   }
   const loose = (e.ex || []).filter(x => !placed.has(x) && (langs.includes('ms') || x.en));
-  if (loose.length) a.append(el('section', {}, el('h2', {}, 'Contoh'), ...examples(loose, 3).filter(Boolean)));
-  for (const s of [wordList('Sinonim', e.syn), wordList('Antonim', e.ant), wordList('Kata terbitan', e.forms), wordList('Kata majmuk dan frasa', e.comp, 16)]) if (s) a.append(s);
+  if (loose.length) a.append(el('section', {}, el('h2', {}, t('Contoh', 'Examples')), ...examples(loose, 3).filter(Boolean)));
+  for (const s of [wordList(t('Sinonim', 'Synonyms'), e.syn), wordList(t('Antonim', 'Antonyms'), e.ant), wordList(t('Kata terbitan', 'Derived words'), e.forms), wordList(t('Kata majmuk dan frasa', 'Compounds and phrases'), e.comp, 16)]) if (s) a.append(s);
   const src = [...new Set([...(e.ms || []), ...(e.en || []), ...(e.ex || [])].map(d => d.src))].filter(Boolean);
-  if (src.length) a.append(el('p', { class: 'out say' }, 'Sumber: ', src.map(s => meta.src[s] || s).join(', ')));
+  if (src.length) a.append(el('p', { class: 'out say' }, t('Sumber: ', 'Sources: '), src.map(s => meta.src[s] || s).join(', ')));
   return a;
 }
 const fits = (e, langs) => langs.some(l => e[l]?.length);
@@ -230,7 +232,7 @@ function group(title, ids, first = 20, step = 100) {
   if (!ids.length) return null;
   const ul = el('ul', { class: 'words' }), sec = el('section', { class: 'group' }, el('h2', {}, title, el('span', { class: 'count' }, ids.length)), ul);
   let shown = 0;
-  const more = button('Tunjuk lagi', () => add(step));
+  const more = button(t('Tunjuk lagi', 'Show more'), () => add(step));
   const add = n => { ul.append(...ids.slice(shown, shown + n).map(row)); shown += n; more.hidden = shown >= ids.length; };
   add(first);
   sec.append(more);
@@ -269,7 +271,7 @@ async function malay(q, langs) {
   if (f.from.length) { list.push(tip(...joined(f.from.map(x => arrow(x.form, x.i, x.steps)), ', '))); await onward(f.from.map(x => x.i)); }
   if (f.old) {
     const { word: w, ids, from } = f.old;
-    list.push(tip('Ejaan lama: ', el('span', { lang: 'ms' }, q), ' → ', ids.length ? link(head(ids[0]), 'ms') : el('span', { lang: 'ms' }, w), ...from.flatMap(x => [' → ', link(head(x.i), 'ms'), affixes(x.steps)])));
+    list.push(tip(t('Ejaan lama: ', 'Old spelling: '), el('span', { lang: 'ms' }, q), ' → ', ids.length ? link(head(ids[0]), 'ms') : el('span', { lang: 'ms' }, w), ...from.flatMap(x => [' → ', link(head(x.i), 'ms'), affixes(x.steps)])));
     await onward([...ids, ...from.map(x => x.i)]);
   }
   await full(f.ex.filter(x => x[1] > 1).map(x => x[0]), 4);
@@ -278,7 +280,7 @@ async function malay(q, langs) {
   const pre = prefix(q, 300, langs).filter(i => !taken.has(i));
   pre.forEach(i => taken.add(i));
   const mid = q.length >= 3 && pre.length < 8 ? substring(q, langs).filter(i => !taken.has(i)).slice(0, 300) : [];
-  return { list: hit ? list : [], hit, direct: direct.length > 0 && hit, guessed: !f.ex.length, more: [group('Bermula dengan', pre, hit ? 12 : 30), group('Mengandungi', mid, hit ? 8 : 20)].filter(Boolean) };
+  return { list: hit ? list : [], hit, direct: direct.length > 0 && hit, guessed: !f.ex.length, more: [group(t('Bermula dengan', 'Starting with'), pre, hit ? 12 : 30), group(t('Mengandungi', 'Containing'), mid, hit ? 8 : 20)].filter(Boolean) };
 }
 
 /* ---------- English → Malay ---------- */
@@ -350,7 +352,7 @@ async function suggest() {
       const f = find(q);
       f.ex.slice(0, 3).forEach(x => add(x[0]));
       f.from.forEach(x => push(head(x.i), `← ${x.form}`));
-      if (f.old) [...f.old.ids, ...f.old.from.map(x => x.i)].slice(0, 2).forEach(i => push(head(i), 'ejaan lama'));
+      if (f.old) [...f.old.ids, ...f.old.from.map(x => x.i)].slice(0, 2).forEach(i => push(head(i), t('ejaan lama', 'old spelling')));
       prefix(q, mode === 'all' ? 6 : 9, langs).forEach(add);
     }
     const k = enKey(q);
@@ -419,17 +421,20 @@ function setMode(m) {
   mode = m;
   for (const b of tabs.children) b.setAttribute('aria-pressed', String(b.dataset.mode === m));
   input.placeholder = HINT[m];
+  $('go').textContent = t('Cari', 'Search');
+  tabs.children[0].textContent = t('Semua', 'All');
   if (current()) show().catch(fail);
 }
 tabs.addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) setMode(b.dataset.mode); });
 
-const none = typed => el('article', {}, el('h1', { class: 'long' }, typed), el('p', { class: 'def' }, 'Tiada hasil. ', el('span', { class: 'say', lang: 'en' }, 'No results.')),
-  mode === 'all' ? el('p', { class: 'say' }, 'Gunakan ? untuk satu huruf atau * untuk beberapa huruf yang tidak pasti.') : el('p', {}, button('Cari dalam semua arah', () => setMode('all'))));
+const none = typed => el('article', {}, el('h1', { class: 'long' }, typed), el('p', { class: 'def' }, t('Tiada hasil. ', ''), el('span', { class: t('say', null), lang: 'en' }, 'No results.')),
+  mode === 'all' ? el('p', { class: 'say' }, 'Gunakan ? untuk satu huruf atau * untuk beberapa huruf yang tidak pasti.') : el('p', {}, button(t('Cari dalam semua arah', 'Search in all directions'), () => setMode('all'))));
 
 let seen = 0;
 async function show() {
   const mine = ++seen, typed = current(), q = clean(typed), m = mode, langs = LANGS[m];
   close();
+  page.lang = q ? t('ms', 'en') : 'ms'; // the home page stays in Malay
   if (!q) {
     page.innerHTML = HOME;
     input.value = '';
@@ -438,12 +443,12 @@ async function show() {
   }
   input.value = typed;
   document.title = typed + ' · MyDict';
-  const wait = setTimeout(() => { if (mine === seen) page.replaceChildren(el('p', { class: 'say' }, 'Memuatkan kamus …')); }, 250);
+  const wait = setTimeout(() => { if (mine === seen) page.replaceChildren(el('p', { class: 'say' }, t('Memuatkan kamus …', 'Loading the dictionary …'))); }, 250);
   let list = [];
   try {
     await ready;
     if (isWild(q)) {
-      list = [group(`Hasil untuk “${q}”`, wildcard(q, langs), 60)].filter(Boolean);
+      list = [group(`${t('Hasil untuk', 'Results for')} “${q}”`, wildcard(q, langs), 60)].filter(Boolean);
     } else if (m === 'em') {
       list = (await fromEnglish(q)).list;
     } else {
@@ -463,8 +468,8 @@ async function show() {
 
 function fail(err) {
   console.error(err);
-  page.replaceChildren(el('article', {}, el('p', { class: 'def' }, 'Kamus tidak dapat dimuatkan. Sila semak sambungan Internet.'),
-    button('Cuba lagi', () => (lines ? show() : load().then(show)).catch(fail))));
+  page.replaceChildren(el('article', {}, el('p', { class: 'def' }, t('Kamus tidak dapat dimuatkan. Sila semak sambungan Internet.', 'The dictionary could not be loaded. Please check your Internet connection.')),
+    button(t('Cuba lagi', 'Try again'), () => (lines ? show() : load().then(show)).catch(fail))));
 }
 
 addEventListener('hashchange', () => show().catch(fail));

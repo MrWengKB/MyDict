@@ -1,10 +1,4 @@
-[{"k":"syarikat berkaitan kerajaan","pos":["noun"],"ms":[{"def":"Syarikat yang dimiliki atau dikawal kerajaan.","src":"manual"}],"en":[{"def":"state-owned enterprise","note":"business","src":"enwikt"}]},
-{"k":"Syarikat Hindia Timur British","pos":["noun"],"ms":[{"def":"Syarikat dagang Inggeris di Asia dahulu.","src":"manual"}],"en":[{"def":"British East India Company","src":"manual"}]},
-{"k":"Syarikat Hindia Timur Inggeris","pos":["noun"],"ms":[{"def":"Syarikat dagang Inggeris di Asia dahulu.","src":"manual"}],"en":[{"def":"English East India Company","src":"manual"}]},
-{"k":"syarikat insurans","pos":["noun"],"ms":[{"def":"Syarikat yang menjual insurans.","src":"manual"}],"en":[{"def":"insurance company","note":"company that provides insurance policies","src":"enwikt"}]},
-{"k":"syarikat liabiliti terhad","pos":["noun"],"ms":[{"def":"Syarikat yang pemiliknya hanya menanggung setakat modal.","src":"manual"}],"en":[{"def":"limited liability company","note":"type of company","src":"enwikt"}]},
-{"k":"syarikat penerbangan","pos":["noun"],"ms":[{"def":"Syarikat yang mengendalikan kapal terbang.","src":"manual"}],"en":[{"def":"airline","src":"enwikt"}]},
-{"k":"syarikat permulaan","pos":["noun"],"ms":[{"def":"Syarikat perniagaan yang baru dibuka atau diasaskan","src":"mswikt"}],"en":[{"def":"startup","note":"new company or organization or business venture","src":"enwikt"}],"ex":[{"ms":"Syarikat permulaan selalunya memerlukan modal permulaan yang banyak untuk operasi dan pemasaran.","src":"mswikt","s":0}]},
+[{"k":"syarikat permulaan","pos":["noun"],"ms":[{"def":"Syarikat perniagaan yang baru dibuka atau diasaskan","src":"mswikt"}],"en":[{"def":"startup","note":"new company or organization or business venture","src":"enwikt"}],"ex":[{"ms":"Syarikat permulaan selalunya memerlukan modal permulaan yang banyak untuk operasi dan pemasaran.","src":"mswikt","s":0}]},
 {"k":"syarikat raksasa","ms":[{"def":"Syarikat yang sangat besar.","src":"manual"}],"en":[{"def":"megacompany; supercompany","src":"enwikt"}],"pos":["noun"]},
 {"k":"syarikat saham bersama","pos":["noun"],"ms":[{"def":"Syarikat yang modalnya dibahagi kepada saham.","src":"manual"}],"en":[{"def":"joint-stock company","note":"company with transferable ownership and limited shareholder liability","src":"enwikt"}]},
 {"k":"syarikat subsidiari","pos":["noun"],"ms":[{"def":"Syarikat yang dimiliki oleh syarikat lain.","src":"manual"}],"en":[{"def":"subsidiary company","src":"manual"}]},
@@ -227,4 +221,10 @@
 {"k":"takhta","pos":["noun"],"forms":["bertakhta"],"ms":[{"def":"Kerusi rasmi raja.","src":"manual"},{"def":"Kuasa sebagai raja.","src":"manual"}],"en":[{"def":"throne","src":"enwikt"}],"syn":["singgahsana"]},
 {"k":"takhta kerajaan","pos":["noun"],"ms":[{"def":"Kerusi atau kuasa raja.","src":"manual"}],"en":[{"def":"throne","src":"manual"}]},
 {"k":"takhta rawan","pos":["noun"],"ipa":"/ˈtaxta ˈrawan/ [ˈt̪ax.t̪a ˈra.wan]","ms":[{"def":"Usungan raja.","src":"manual"}],"en":[{"def":"king's palanquin","src":"enwikt"}],"syn":["tandu"]},
-{"k":"Takhta Suci","pos":["name"],"ms":[{"def":"Pemerintahan Paus di Vatikan.","src":"manual"}],"en":[{"def":"Holy See","note":"episcopal see of the Catholic Church","src":"enwikt"}]}]
+{"k":"Takhta Suci","pos":["name"],"ms":[{"def":"Pemerintahan Paus di Vatikan.","src":"manual"}],"en":[{"def":"Holy See","note":"episcopal see of the Catholic Church","src":"enwikt"}]},
+{"k":"takik","pos":["noun"],"ms":[{"def":"Potongan kecil pada kayu.","src":"manual"}],"en":[{"def":"notch","src":"manual"}],"syn":["takuk"]},
+{"k":"takikardia","pos":["noun"],"ms":[{"def":"Denyutan jantung yang terlalu laju.","src":"manual"}],"en":[{"def":"tachycardia","note":"rapid resting heart rate","src":"enwikt"}]},
+{"k":"takik turun","pos":["noun"],"ms":[{"def":"Kegiatan turun dari tebing dengan tali.","src":"manual"}],"en":[{"def":"abseil","note":"a descent by abseil","src":"enwikt"}]},
+{"k":"takimeter","pos":["noun"],"ms":[{"def":"Alat mengukur jarak dalam kerja ukur.","src":"manual"}],"en":[{"def":"tachymeter","note":"surveying instrument","src":"enwikt"}]},
+{"k":"tak ingat dunia","pos":["adj"],"ms":[{"def":"Terbawa-bawa atau leka dengan satu aktiviti.","tag":["bahasa basahan"],"src":"mswikt"}],"ex":[{"ms":"Hebat betul dia joget satu malam sampai tak ingat dunia dia!","src":"mswikt","s":0},{"ms":"Oh, sekarang baru nak atok-atok. Tadi main tak ingat dunia!","src":"mswikt","s":0}]},
+{"k":"takion","pos":["noun"],"ms":[{"def":"Zarah khayalan yang lebih laju daripada cahaya.","src":"manual"}],"en":[{"def":"tachyon","src":"enwikt"}]}]

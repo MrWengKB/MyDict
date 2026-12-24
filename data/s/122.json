@@ -1,9 +1,4 @@
-[{"k":"rebak","pos":["verb"],"ms":[{"def":"Menjadi lebih besar dalam kadar yang singkat.","src":"mswikt"},{"def":"Menjadi lebih meluas.","src":"mswikt"}]},
-{"k":"reban","pos":["noun"],"forms":["merebankan"],"comp":["reban ayam","reban itik"],"ms":[{"def":"Kandang ayam atau itik.","src":"manual"}],"en":[{"def":"a coop used to keep poultry, like chickens","src":"enwikt"}],"syn":["sarang"]},
-{"k":"reban ayam","ms":[{"def":"Kandang ayam.","src":"manual"}],"en":[{"def":"chicken coop","src":"enwikt"}],"pos":["noun"]},
-{"k":"rebat","pos":["noun"],"ms":[{"def":"Potongan atau pulangan bayaran.","src":"manual"}],"en":[{"def":"rebate","note":"A deduction from an amount to be paid; an abatement","src":"enwikt"}]},
-{"k":"reben","pos":["noun"],"ms":[{"def":"Pita kain untuk hiasan.","src":"manual"}],"en":[{"def":"ribbon","src":"manual"}]},
-{"k":"reben teben","pos":["adj"],"ms":[{"def":"Tak seimbang, tak teratur, selekeh, kucar kacir.","src":"mswikt"}],"ex":[{"ms":"Lepeh aje kejadian tu, reben teben aje ropenye.","src":"mswikt","s":0}]},
+[{"k":"reben teben","pos":["adj"],"ms":[{"def":"Tak seimbang, tak teratur, selekeh, kucar kacir.","src":"mswikt"}],"ex":[{"ms":"Lepeh aje kejadian tu, reben teben aje ropenye.","src":"mswikt","s":0}]},
 {"k":"rebet","pos":["noun"],"ms":[{"def":"Potongan atau pemulangan bayaran.","src":"manual"}],"en":[{"def":"rebate","src":"manual"}],"syn":["rebat"]},
 {"k":"rebewis","pos":["noun"],"ms":[{"def":"Lesen memandu.","src":"manual"}],"en":[{"def":"driver's license","src":"enwikt"}]},
 {"k":"rebung","pos":["noun"],"ipa":"/rəbuŋ/","forms":["merebung"],"ms":[{"def":"Tunas buluh yang dimakan sebagai sayur.","src":"manual"}],"en":[{"def":"bamboo shoot","src":"enwikt"}]},
@@ -269,4 +264,8 @@
 {"k":"Republik Singapura","pos":["name"],"ms":[{"def":"Nama rasmi negara Singapura.","src":"manual"}],"en":[{"def":"Republic of Singapore","note":"official name of Singapore","src":"enwikt"}]},
 {"k":"Republik Sosialis Persekutuan Soviet Rusia","pos":["name"],"ms":[{"def":"Republik terbesar dalam Kesatuan Soviet.","src":"manual"}],"en":[{"def":"Russian Soviet Federative Socialist Republic","src":"enwikt"}]},
 {"k":"Republik Sosialis Soviet","pos":["name"],"ms":[{"def":"Nama bagi setiap republik dalam Kesatuan Soviet.","src":"manual"}],"en":[{"def":"Soviet Socialist Republic","note":"any of the republics belonging to the former Soviet Union","src":"enwikt"}]},
-{"k":"Republik Sosialis Soviet Autonomi Abkhazia","pos":["name"],"ms":[{"def":"Abkhazia semasa menjadi wilayah autonomi Soviet.","src":"manual"}],"en":[{"def":"Abkhaz Autonomous Soviet Socialist Republic","note":"autonomous republic","src":"enwikt"}]}]
+{"k":"Republik Sosialis Soviet Autonomi Abkhazia","pos":["name"],"ms":[{"def":"Abkhazia semasa menjadi wilayah autonomi Soviet.","src":"manual"}],"en":[{"def":"Abkhaz Autonomous Soviet Socialist Republic","note":"autonomous republic","src":"enwikt"}]},
+{"k":"Republik Sudan Selatan","pos":["name"],"ms":[{"def":"Nama rasmi negara Sudan Selatan.","src":"manual"}],"en":[{"def":"Republic of South Sudan","note":"official name of South Sudan","src":"enwikt"}]},
+{"k":"Republik Turki","pos":["name"],"ms":[{"def":"Nama rasmi negara Turki.","src":"manual"}],"en":[{"def":"Republic of Turkey","note":"former official name of the country of Turkey","src":"enwikt"}]},
+{"k":"Republik Vietnam","pos":["noun"],"ms":[{"def":"Negara Vietnam Selatan dahulu.","src":"manual"}],"en":[{"def":"Republic of Vietnam, South Vietnam","src":"manual"}],"syn":["Vietnam Selatan"]},
+{"k":"Republik Weimar","pos":["noun"],"ms":[{"def":"Negara Jerman dari 1919 hingga 1933.","src":"manual"}],"en":[{"def":"Weimar Republic","src":"wn"}]}]
