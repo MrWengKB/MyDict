@@ -1,7 +1,7 @@
 {"id":"ms_Z","k":"Z","pos":["character"],"ipa":"[zɛt̚]","ms":[{"def":"Huruf kedua puluh enam dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 26 of the Malay alphabet","src":"enwikt"}],"pri":13}
 {"id":"ms_z","k":"z","pos":["noun","character"],"ms":[{"def":"Huruf ke-26 dan terakhir abjab Rumi; huruf konsonan selepas Yy","src":"mswikt","pos":"noun"}],"en":[{"def":"letter number 26 of the Malay alphabet","src":"enwikt","pos":"character"}],"ex":[{"ms":"Nama Zainal bermula daripada huruf z.","src":"mswikt","s":0}],"pri":24}
 {"id":"ms_zabad","k":"zabad","pos":["noun"],"ipa":"/zabad/","ms":[{"def":"Sejenis musang.","src":"mswikt"}],"pri":6}
-{"id":"ms_zabah","k":"zabah","pos":["noun"],"en":[{"def":"slaughter, slaughtering","tag":["chiefly","Islam"],"src":"enwikt"}],"syn":["penyembelihan","sembelih"],"pri":7}
+{"id":"ms_zabah","k":"zabah","pos":["noun"],"ms":[{"def":"Penyembelihan.","src":"manual"}],"en":[{"def":"slaughter, slaughtering","tag":["chiefly","Islam"],"src":"enwikt"}],"syn":["penyembelihan","sembelih"],"pri":7}
 {"id":"ms_Zabaniah","k":"Zabaniah","pos":["name"],"en":[{"def":"Zabaniyah (a group of angels in Islam who are tasked to torture the sinners in hell)","tag":["Islam"],"src":"enwikt"}],"pri":5}
 {"id":"ms_Zabedah","k":"Zabedah","pos":["name"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_zabib","k":"zabib","pos":["noun"],"ms":[{"def":"Buah anggur kering, kismis.","src":"mswikt"}],"en":[{"def":"raisin","src":"enwikt"}],"syn":["anggur kering","kismis"],"pri":14}
@@ -26,18 +26,18 @@
 {"id":"ms_zaman_air_batu","k":"zaman air batu","pos":["noun"],"ms":[{"def":"Zaman ketika ais menutupi banyak bahagian bumi.","src":"manual"}],"en":[{"def":"ice age","note":"any of several glacial periods","src":"enwikt"}],"pri":8}
 {"id":"ms_zaman_ais","k":"zaman ais","en":[{"def":"ice age","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Batu","k":"Zaman Batu","pos":["name"],"en":[{"def":"Stone Age","src":"enwikt"}],"pri":5}
-{"id":"ms_zaman_batu","k":"zaman batu","en":[{"def":"stone age","src":"enwikt"}],"pri":7}
+{"id":"ms_zaman_batu","k":"zaman batu","ms":[{"def":"Zaman manusia menggunakan alat batu.","src":"manual"}],"en":[{"def":"stone age","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Batu_Kapur","k":"Zaman Batu Kapur","pos":["noun"],"en":[{"def":"Cretaceous period","src":"manual"}],"syn":["Usia Kapur"],"pri":0}
 {"id":"ms_zaman-berzaman","k":"zaman-berzaman","pos":["adv"],"root":"zaman","alt":["berzaman-zaman"],"en":[{"def":"alternative form of berzaman-zaman","of":"berzaman-zaman","src":"enwikt"}],"pri":2}
 {"id":"ms_Zaman_Besi","k":"Zaman Besi","pos":["name"],"en":[{"def":"Iron Age","note":"archaeology","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_besi","k":"zaman besi","en":[{"def":"Iron Age","src":"enwikt"}],"pri":6}
-{"id":"ms_zaman_dahulu","k":"zaman dahulu","en":[{"def":"olden days; the past","src":"enwikt"}],"pri":7}
+{"id":"ms_zaman_dahulu","k":"zaman dahulu","ms":[{"def":"Masa yang sudah lama berlalu.","src":"manual"}],"en":[{"def":"olden days; the past","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Devon","k":"Zaman Devon","pos":["noun"],"en":[{"def":"Devonian period","src":"manual"}],"pri":0}
 {"id":"ms_zaman_dulu","k":"zaman dulu","en":[{"def":"olden times; bygone era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Gangsa","k":"Zaman Gangsa","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
 {"id":"ms_Zaman_Gelap","k":"Zaman Gelap","pos":["noun"],"en":[{"def":"Dark Ages","src":"manual"}],"syn":["Zaman Kelam"],"pri":0}
 {"id":"ms_zaman_gemilang","k":"zaman gemilang","pos":["noun"],"en":[{"def":"golden age, heyday","src":"manual"}],"pri":1}
-{"id":"ms_Zaman_Kelam","k":"Zaman Kelam","pos":["name"],"en":[{"def":"Dark Ages","note":"historic period","src":"enwikt"}],"pri":6}
+{"id":"ms_Zaman_Kelam","k":"Zaman Kelam","pos":["name"],"ms":[{"def":"Awal Zaman Pertengahan di Eropah.","src":"manual"}],"en":[{"def":"Dark Ages","note":"historic period","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_kini","k":"zaman kini","en":[{"def":"modern times, present day","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["kepurbaan"],"pri":2}
 {"id":"ms_Zaman_Mesolitik","k":"Zaman Mesolitik","pos":["noun"],"en":[{"def":"Mesolithic","src":"manual"}],"pri":0}
@@ -49,9 +49,9 @@
 {"id":"ms_Zaman_Paleolitik_Awal","k":"Zaman Paleolitik Awal","pos":["noun"],"en":[{"def":"Lower Palaeolithic","src":"manual"}],"pri":0}
 {"id":"ms_zaman_pendudukan_Jepun","k":"zaman pendudukan Jepun","en":[{"def":"Japanese occupation period","src":"enwikt"}],"pri":4}
 {"id":"ms_zaman_penjajahan","k":"zaman penjajahan","pos":["noun"],"en":[{"def":"colonial era","src":"enwikt"}],"pri":6}
-{"id":"ms_Zaman_Pertengahan","k":"Zaman Pertengahan","pos":["name"],"en":[{"def":"Middle Ages","note":"historical period","src":"enwikt"}],"pri":6}
+{"id":"ms_Zaman_Pertengahan","k":"Zaman Pertengahan","pos":["name"],"ms":[{"def":"Zaman di Eropah dari abad ke-5 hingga ke-15.","src":"manual"}],"en":[{"def":"Middle Ages","note":"historical period","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Perunggu","k":"Zaman Perunggu","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
-{"id":"ms_zaman_perunggu","k":"zaman perunggu","en":[{"def":"Bronze Age","src":"enwikt"}],"pri":7}
+{"id":"ms_zaman_perunggu","k":"zaman perunggu","ms":[{"def":"Zaman manusia menggunakan alat gangsa.","src":"manual"}],"en":[{"def":"Bronze Age","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene epoch","src":"manual"}],"pri":0}
 {"id":"ms_zaman_prasejarah","k":"zaman prasejarah","en":[{"def":"historical period","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_purba","k":"zaman purba","ms":[{"def":"Masa yang sangat lama dahulu.","src":"manual"}],"en":[{"def":"ancient times","src":"enwikt"}],"pri":8,"pos":["noun"]}
@@ -138,7 +138,7 @@
 {"id":"ms_zon_selesa","k":"zon selesa","pos":["noun"],"ms":[{"def":"Keadaan yang selesa sehingga tidak mahu mencuba yang baharu.","src":"manual"}],"en":[{"def":"comfort zone","note":"circumstances in which a person feels relaxed","src":"enwikt"}],"pri":8}
 {"id":"ms_zon_waktu","k":"zon waktu","pos":["noun"],"ms":[{"def":"Suatu julat longitud atau kelompok kawasan yang menuruti waktu piawai yang sama.","src":"mswikt"}],"en":[{"def":"time zone","tag":["geography"],"src":"enwikt"}],"pri":14}
 {"id":"ms_zoo","k":"zoo","pos":["noun"],"ipa":"/zu/","ms":[{"def":"Tempat di mana haiwan atau binatang dipelihara untuk dilihat oleh orang ramai","src":"mswikt"}],"en":[{"def":"zoo (park where live animals are exhibited)","src":"enwikt"}],"syn":["kebun binatang","taman haiwan"],"pri":14}
-{"id":"ms_zooekologi","k":"zooekologi","pos":["noun"],"ipa":"/zuekoloɡi/","root":"ekologi","en":[{"def":"zooecology (branch of ecology)","src":"enwikt"}],"syn":["kaji alam haiwan"],"pri":6}
+{"id":"ms_zooekologi","k":"zooekologi","pos":["noun"],"ipa":"/zuekoloɡi/","root":"ekologi","ms":[{"def":"Kajian tentang haiwan dengan persekitarannya.","src":"manual"}],"en":[{"def":"zooecology (branch of ecology)","src":"enwikt"}],"syn":["kaji alam haiwan"],"pri":6}
 {"id":"ms_zoofili","k":"zoofili","pos":["noun"],"ms":[{"def":"Proses pendebungaan melalui haiwan.","tag":["ekologi"],"src":"mswikt"}],"pri":6}
 {"id":"ms_zoofit","k":"zoofit","pos":["noun"],"ms":[{"def":"Haiwan yang dikatakan menyerupai tumbuhan.","tag":["biologi"],"src":"mswikt"}],"en":[{"def":"zoophyte","note":"invertebrate animal which resembles plants","src":"enwikt"}],"pri":14}
 {"id":"ms_zoofobia","k":"zoofobia","pos":["noun"],"en":[{"def":"zoophobia","src":"wn"}],"pri":1}

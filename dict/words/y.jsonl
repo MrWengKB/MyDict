@@ -5,11 +5,11 @@
 {"id":"ms_YAA","k":"YAA","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang Amat Arif.","of":"Yang Amat Arif","src":"mswikt"}],"pri":1}
 {"id":"ms_Yaacob","k":"Yaacob","pos":["name"],"en":[{"def":"James","note":"male given name (the standard form)","src":"enwikt"},{"def":"Jack","note":"anglicized form of Jacques","src":"enwikt"}],"pri":6}
 {"id":"ms_Ya'akub","k":"Ya'akub","pos":["name"],"en":[{"def":"alternative form of Yaakub","of":"Yaakub","src":"enwikt"}],"pri":1}
-{"id":"ms_Yaakub","k":"Yaakub","pos":["name"],"ipa":"[jaʔ.kop]","alt":["Ya'akub","Yakub","Yacob"],"en":[{"def":"Jacob","tag":["Abrahamism"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":7}
+{"id":"ms_Yaakub","k":"Yaakub","pos":["name"],"ipa":"[jaʔ.kop]","alt":["Ya'akub","Yakub","Yacob"],"ms":[{"def":"Nabi, anak Nabi Ishak.","src":"manual"},{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"Jacob","tag":["Abrahamism"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":7}
 {"id":"ms_ya_Allah","k":"ya Allah","pos":["intj"],"en":[{"def":"oh my God","src":"enwikt"}],"pri":5}
 {"id":"ms_YAB","k":"YAB","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang Amat Berhormat.","of":"Yang Amat Berhormat","src":"mswikt"}],"pri":1}
 {"id":"ms_yad","k":"yad","pos":["noun"],"ms":[{"def":"Tangan.","src":"manual"}],"en":[{"def":"hand","note":"part of the fore limb","src":"enwikt"}],"pri":8}
-{"id":"ms_yah","k":"yah","pos":["noun"],"ipa":"/jah/","en":[{"def":"father (male parent)","src":"enwikt"}],"syn":["ayah","ayahanda","aya","bapa","bapanda","bapai","bapak","bapang","baba","papa","abah","aba","bah","rama"],"pri":6}
+{"id":"ms_yah","k":"yah","pos":["noun"],"ipa":"/jah/","ms":[{"def":"Bentuk pendek bagi \"ayah\".","src":"manual"}],"en":[{"def":"father (male parent)","src":"enwikt"}],"syn":["ayah","ayahanda","aya","bapa","bapanda","bapai","bapak","bapang","baba","papa","abah","aba","bah","rama"],"pri":6}
 {"id":"ms_Yahoo!","k":"Yahoo!","pos":["name"],"en":[{"def":"Yahoo!","note":"a popular web portal","src":"enwikt"}],"pri":5}
 {"id":"ms_yahu","k":"yahu","pos":["verb","intj"],"ms":[{"def":"Sorakan gembira.","src":"manual","pos":"intj"}],"en":[{"def":"to whoopee","note":"spontaneous expression of delight or joy","src":"enwikt","pos":"verb"}],"pri":8}
 {"id":"ms_Yahudi","k":"Yahudi","pos":["noun","name"],"forms":["meyahudikan"],"ms":[{"def":"Orang Yahudi, bangsa keturunan Yuda, Bani Israel.","src":"mswikt","pos":"noun"},{"def":"Agama Yahudi, agama yang dianuti orang Yahudi.","src":"mswikt","pos":"noun"}],"en":[{"def":"Hebrews (people)","src":"enwikt","pos":"name"},{"def":"Jews","src":"enwikt","pos":"name"},{"def":"Judaism","src":"enwikt","pos":"name"}],"syn":["Ibrani"],"pri":27}
@@ -61,7 +61,7 @@
 {"id":"ms_Yehezkiel","k":"Yehezkiel","pos":["name"],"en":[{"def":"Ezekiel","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_Yehuda","k":"Yehuda","pos":["name"],"en":[{"def":"Judah","note":"fourth son of Jacob","src":"enwikt"}],"pri":5}
 {"id":"ms_yen","k":"yen","pos":["noun"],"ms":[{"def":"Mata wang Jepun.","src":"manual"}],"en":[{"def":"yen","note":"unit of Japanese currency","src":"enwikt"}],"pri":10}
-{"id":"ms_Yeremia","k":"Yeremia","pos":["name"],"en":[{"def":"Jeremiah","note":"biblical prophet","src":"enwikt"}],"pri":7}
+{"id":"ms_Yeremia","k":"Yeremia","pos":["name"],"ms":[{"def":"Nabi dan kitab dalam Alkitab.","src":"manual"}],"en":[{"def":"Jeremiah","note":"biblical prophet","src":"enwikt"}],"pri":7}
 {"id":"ms_Yerevan","k":"Yerevan","pos":["name"],"en":[{"def":"Yerevan","note":"the capital and largest city of Armenia","src":"enwikt"}],"pri":5}
 {"id":"ms_Yerusalem","k":"Yerusalem","pos":["name"],"ms":[{"def":"Baitulmuqaddis","tag":["Kristian"],"src":"mswikt"}],"en":[{"def":"Jerusalem","tag":["Christianity"],"src":"enwikt"}],"pri":9}
 {"id":"ms_Yesaya","k":"Yesaya","pos":["name"],"en":[{"def":"Isaiah","note":"book of the Bible","src":"enwikt"}],"pri":6}
@@ -113,6 +113,6 @@
 {"id":"ms_yuran_tahunan","k":"yuran tahunan","pos":["noun"],"ms":[{"def":"Yuran yang dikenakan pada tiap-tiap tahun.","src":"mswikt"}],"pri":6}
 {"id":"ms_Yusof","k":"Yusof","pos":["name"],"ipa":"[ju.sof]","en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
 {"id":"ms_Yusop","k":"Yusop","pos":["name"],"ipa":"[ju.sop]","en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
-{"id":"ms_Yusuf","k":"Yusuf","pos":["name"],"ipa":"[ju.sof]","alt":["Yusof","Yusop","Eusof","Euysof"],"en":[{"def":"Joseph","tag":["Abrahamism","religion"],"src":"enwikt"},{"def":"the 12th chapter of the Quran","src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":7}
+{"id":"ms_Yusuf","k":"Yusuf","pos":["name"],"ipa":"[ju.sof]","alt":["Yusof","Yusop","Eusof","Euysof"],"ms":[{"def":"Nabi, anak Nabi Yaakub.","src":"manual"},{"def":"Nama lelaki.","src":"manual"}],"en":[{"def":"Joseph","tag":["Abrahamism","religion"],"src":"enwikt"},{"def":"the 12th chapter of the Quran","src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":7}
 {"id":"ms_yu_todak","k":"yu todak","pos":["noun"],"en":[{"def":"sawfish","src":"wn"}],"pri":1}
 {"id":"ms_yuyu","k":"yuyu","pos":["noun"],"ms":[{"def":"Ketam","src":"mswikt"}],"en":[{"def":"a freshwater crab, in Gecarcinidae","tag":["Jakarta"],"src":"enwikt"},{"def":"a crab","tag":["Jakarta","in general"],"src":"enwikt"}],"pri":14}

@@ -84,8 +84,8 @@
 {"id":"ms_Vientiane","k":"Vientiane","pos":["name"],"en":[{"def":"Vientiane","note":"capital of Laos","src":"enwikt"}],"pri":5}
 {"id":"ms_Viet_Nam","k":"Viet Nam","pos":["noun"],"en":[{"def":"Vietnam","src":"manual"}],"syn":["Vietnam"],"pri":0}
 {"id":"ms_Vietnam","k":"Vietnam","pos":["name"],"ms":[{"def":"Sebuah negara di Asia Tenggara di timur Indochina.","src":"mswikt"}],"en":[{"def":"Vietnam","note":"country in Southeast Asia","src":"enwikt"}],"pri":14}
-{"id":"ms_Vietnam_Selatan","k":"Vietnam Selatan","pos":["name"],"en":[{"def":"South Vietnam","note":"former Asian country","src":"enwikt"}],"pri":6}
-{"id":"ms_Vietnam_Utara","k":"Vietnam Utara","pos":["name"],"en":[{"def":"North Vietnam","src":"enwikt"}],"pri":6}
+{"id":"ms_Vietnam_Selatan","k":"Vietnam Selatan","pos":["name"],"ms":[{"def":"Negara lama yang bersatu dengan utara pada 1976.","src":"manual"}],"en":[{"def":"South Vietnam","note":"former Asian country","src":"enwikt"}],"pri":6}
+{"id":"ms_Vietnam_Utara","k":"Vietnam Utara","pos":["name"],"ms":[{"def":"Negara komunis lama yang berpusat di Hanoi.","src":"manual"}],"en":[{"def":"North Vietnam","src":"enwikt"}],"pri":6}
 {"id":"ms_vigintilion","k":"vigintilion","pos":["num"],"ms":[{"def":"Nilai bersamaan satu dengan 18 digit sifat (10⁴⁷).","src":"mswikt"}],"en":[{"def":"vigintillion","src":"enwikt"}],"pri":14}
 {"id":"ms_vila","k":"vila","pos":["noun"],"ms":[{"def":"Rumah besar untuk percutian.","src":"manual"}],"en":[{"def":"villa","note":"a house used as a retreat","src":"enwikt"}],"pri":10}
 {"id":"ms_vilayet","k":"vilayet","pos":["noun"],"ms":[{"def":"Wilayah kerajaan Uthmaniyah.","src":"manual"}],"en":[{"def":"vilayet","src":"enwikt"}],"pri":8}
@@ -118,7 +118,7 @@
 {"id":"ms_vokasional","k":"vokasional","pos":["adj"],"ms":[{"def":"Berkaitan dengan kemahiran kerja.","src":"manual"}],"en":[{"def":"vocational","src":"wn"}],"syn":["pekerjaan"],"pri":10}
 {"id":"ms_vokeshenal","k":"vokeshenal","pos":["adj"],"ms":[{"def":"Ejaan usang bagi vokasional","tag":["ejaan 1924–1972"],"of":"vokasional","src":"mswikt"}],"pri":2}
 {"id":"ms_volenter","k":"volenter","pos":["noun"],"ms":[{"def":"Sukarelawan.","src":"manual"}],"en":[{"def":"volunteer","note":"one who voluntarily offers themselves for service","src":"enwikt"}],"pri":8}
-{"id":"ms_voli","k":"voli","pos":["noun"],"en":[{"def":"volleyball","tag":["Indonesian"],"src":"manual"}],"pri":7}
+{"id":"ms_voli","k":"voli","pos":["noun"],"ms":[{"def":"Bola tampar.","src":"manual"}],"en":[{"def":"volleyball","tag":["Indonesian"],"src":"manual"}],"pri":7}
 {"id":"ms_volkano","k":"volkano","pos":["noun"],"en":[{"def":"volcano","src":"manual"}],"syn":["gunung berapi"],"pri":1}
 {"id":"ms_volt","k":"volt","pos":["noun"],"forms":["voltan","abvolt"],"ms":[{"def":"Unit voltan elektrik.","src":"manual"}],"en":[{"def":"volt","note":"unit of measure","src":"enwikt"}],"pri":16}
 {"id":"ms_voltan","k":"voltan","pos":["noun"],"root":"volt","ms":[{"def":"Daya yang menggerakkan arus elektrik, diukur dalam volt.","src":"manual"}],"en":[{"def":"voltage","src":"enwikt"}],"syn":["beza keupayaan"],"pri":19}

@@ -1,7 +1,7 @@
 {"id":"ms_O","k":"O","pos":["adj","character"],"ipa":"[o]","comp":["kopi o","teh o"],"ms":[{"def":"Perihal minuman tanpa dicampur susu","src":"mswikt","pos":"adj"}],"en":[{"def":"letter number 15 of the Malay alphabet","src":"enwikt","pos":"character"},{"def":"with sugar and no milk added","tag":["colloquial"],"src":"enwikt","pos":"adj"}],"ex":[{"ms":"Teh O, kopi O","src":"mswikt","s":0}],"pri":23}
 {"id":"ms_o","k":"o","pos":["character"],"ms":[{"def":"Huruf kelima belas dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 15 of the Malay alphabet","src":"enwikt"}],"pri":29}
 {"id":"ms_oak","k":"oak","pos":["noun"],"ms":[{"def":"Pokok besar kawasan sederhana yang kayunya keras.","src":"manual"}],"en":[{"def":"oak","note":"tree or shrub of the genus Quercus","src":"enwikt"}],"pri":8}
-{"id":"ms_oasis","k":"oasis","pos":["noun"],"en":[{"def":"oasis","src":"enwikt"}],"syn":["wahah"],"pri":7}
+{"id":"ms_oasis","k":"oasis","pos":["noun"],"ms":[{"def":"Kawasan berair di padang pasir.","src":"manual"}],"en":[{"def":"oasis","src":"enwikt"}],"syn":["wahah"],"pri":7}
 {"id":"ms_oat","k":"oat","pos":["noun"],"ms":[{"def":"Bijirin untuk bubur sarapan.","src":"manual"}],"en":[{"def":"oat","note":"widely cultivated cereal grass","src":"enwikt"}],"pri":9}
 {"id":"ms_Obaja","k":"Obaja","pos":["name"],"en":[{"def":"Obadiah","note":"book of the Old Testament","src":"enwikt"}],"pri":5}
 {"id":"ms_Obang","k":"Obang","pos":["noun"],"ms":[{"def":"Azan","tag":["Riau"],"src":"mswikt"}],"pri":1}
@@ -36,7 +36,7 @@
 {"id":"ms_ocehan","k":"ocehan","pos":["noun"],"en":[{"def":"babble, chatter","src":"manual"}],"syn":["celoteh"],"pri":1}
 {"id":"ms_ocu","k":"ocu","pos":["noun"],"ms":[{"def":"Sapaan anak laki laki nomor empat","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_oda","k":"oda","pos":["noun"],"en":[{"def":"ode","src":"wn"}],"syn":["lirik"],"pri":1}
-{"id":"ms_oder","k":"oder","pos":["verb"],"forms":["mengoder","dioder"],"en":[{"def":"to order","tag":["informal"],"src":"enwikt"},{"def":"to command someone to do something","src":"enwikt"},{"def":"to ask for a food item (at a restaurant)","src":"enwikt"}],"syn":["arahkan","suruh","pesan","tempah"],"pri":6}
+{"id":"ms_oder","k":"oder","pos":["verb"],"forms":["mengoder","dioder"],"ms":[{"def":"Pesan makanan atau beri perintah.","src":"manual"}],"en":[{"def":"to order","tag":["informal"],"src":"enwikt"},{"def":"to command someone to do something","src":"enwikt"},{"def":"to ask for a food item (at a restaurant)","src":"enwikt"}],"syn":["arahkan","suruh","pesan","tempah"],"pri":6}
 {"id":"ms_odoh","k":"odoh","pos":["adj"],"ms":[{"def":"Hodoh.","src":"manual"}],"en":[{"def":"ugly","note":"displeasing to the eye; not aesthetically pleasing","src":"enwikt"}],"pri":8}
 {"id":"ms_odometer","k":"odometer","pos":["noun"],"ms":[{"def":"Alat mengukur jarak perjalanan kenderaan.","src":"manual"}],"en":[{"def":"odometer","note":"instrument in a vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_odontalgia","k":"odontalgia","pos":["noun"],"en":[{"def":"toothache","src":"manual"}],"pri":1}
@@ -96,13 +96,13 @@
 {"id":"ms_olahragawati","k":"olahragawati","pos":["noun"],"en":[{"def":"sportswoman","src":"manual"}],"pri":1}
 {"id":"ms_olak","k":"olak","pos":["noun"],"forms":["berolak","olakan","perolakan","mengolak"],"comp":["arus olakan","olak-alik"],"ms":[{"def":"Pusaran air atau angin.","src":"manual"}],"en":[{"def":"eddy; whirlpool; wake (a circular movement of water, or the track left by a moving ship in the water)","src":"enwikt"},{"def":"downstream (the direction in which a stream or river flows)","src":"enwikt"}],"syn":["pusaran","riak","hilir"],"ant":["mudik","hulu"],"ex":[{"ms":"Balingan batu itu menghasilkan olak pada permukaan kolam.","en":"The throwing of the stone produced an eddy on the surface of the pond.","src":"enwikt"},{"ms":"Rumah nenek saya terletak agak jauh ke olak sungai, jadi kami terpaksa mendayung perahu selama hampir dua jam untuk sampai ke sana.","en":"My grandmother's house is located quite far downstream of the river, so we had to row the boat for almost two hours to get there.","src":"enwikt"}],"pri":23}
 {"id":"ms_olak-alik","k":"olak-alik","en":[{"def":"back and forth; to and fro","src":"enwikt"}],"pri":6}
-{"id":"ms_olakan","k":"olakan","pos":["verb"],"root":"olak","en":[{"def":"eddy; whirlpool; convection","src":"enwikt"}],"syn":["berolak","berlingkar","berpusar"],"pri":7}
+{"id":"ms_olakan","k":"olakan","pos":["verb","noun"],"root":"olak","ms":[{"def":"Pusaran air atau udara.","src":"manual","pos":"noun"}],"en":[{"def":"eddy; whirlpool; convection","src":"enwikt","pos":"verb"}],"syn":["berolak","berlingkar","berpusar"],"pri":7}
 {"id":"ms_olang_olang","k":"olang olang","pos":["noun"],"ms":[{"def":"Sejenis burung pemangsa daripada keluarga Accipitridae; elang, helang","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Tinggi betul burung olang-olang tu terbang kat atas langit.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_oleat","k":"oleat","pos":["noun"],"ms":[{"def":"Garam atau ester asid oleik.","src":"manual"}],"en":[{"def":"oleate","note":"salt or ester","src":"enwikt"}],"pri":8}
 {"id":"ms_oleh","k":"oleh","pos":["adv","prep","conj","noun"],"forms":["boleh","memperoleh","pemerolehan","perolehan","peroleh","beroleh","oleh-oleh"],"comp":["oleh sebab itu","oleh itu"],"ms":[{"def":"Kata yang menunjukkan pelaku dalam ayat pasif.","src":"manual","pos":"prep"},{"def":"Kerana; disebabkan.","src":"manual","pos":"conj"}],"en":[{"def":"because","src":"enwikt","pos":"adv"},{"def":"by (indicates the actor in a clause with its verb in the passive voice)","src":"enwikt","pos":"prep"},{"def":"because of","src":"enwikt","pos":"prep"},{"def":"with","src":"enwikt","pos":"prep"},{"def":"because; because of","src":"enwikt","pos":"conj"},{"def":"means","src":"enwikt","pos":"noun"}],"syn":["sebab","dengan","serta","akibat","hasil","dapatan"],"ex":[{"ms":"Surat ini ditulis oleh aku.","en":"This letter was written by mine.","src":"enwikt"}],"pri":64}
 {"id":"ms_oleh_itu","k":"oleh itu","pos":["conj"],"ms":[{"def":"Sebab itu.","src":"manual"}],"en":[{"def":"contraction of oleh sebab itu","src":"enwikt","of":"oleh sebab itu"}],"pri":8}
 {"id":"ms_oleh-oleh","k":"oleh-oleh","pos":["noun"],"root":"oleh","en":[{"def":"souvenir, gift from a trip","src":"manual"}],"syn":["cenderamata","buah tangan"],"pri":1}
-{"id":"ms_oleh_sebab","k":"oleh sebab","pos":["prep"],"en":[{"def":"because of, due to, thanks to","src":"enwikt"}],"pri":6}
+{"id":"ms_oleh_sebab","k":"oleh sebab","pos":["prep"],"ms":[{"def":"Kerana.","src":"manual"}],"en":[{"def":"because of, due to, thanks to","src":"enwikt"}],"pri":6}
 {"id":"ms_oleh_sebab_itu","k":"oleh sebab itu","pos":["adv"],"alt":["oleh itu"],"ms":[{"def":"Kerana hal tersebut.","src":"manual"}],"en":[{"def":"so, therefore, thus; consequently","src":"enwikt"}],"syn":["jadi","oleh itu"],"ex":[{"ms":"Dia malas belajar; oleh sebab itu, dia gagal dalam peperiksaan.","en":"He was lazy to study; therefore, he failed the test.","src":"enwikt"}],"pri":9}
 {"id":"ms_oleh_sebab_yang_demikian","k":"oleh sebab yang demikian","pos":["adv"],"ms":[{"def":"Kerana hal itu.","src":"manual"}],"en":[{"def":"then","note":"in that case","src":"enwikt"}],"pri":8}
 {"id":"ms_olfaksi","k":"olfaksi","pos":["adj","noun"],"ms":[{"def":"Deria bau.","src":"manual","pos":"noun"}],"en":[{"def":"olfactory","note":"concerning the sense of smell","src":"enwikt","pos":"adj"}],"pri":8}
@@ -183,7 +183,7 @@
 {"id":"ms_opsyen","k":"opsyen","pos":["noun"],"forms":["opsyenal"],"alt":["opsen","opshen","opsi"],"ms":[{"def":"Hak (kebebasan) untuk memilih; pilihan.","src":"mswikt"}],"en":[{"def":"option","src":"enwikt"}],"ex":[{"ms":"Adake awak sebarang opsyen?","en":"Do you have any options?","src":"enwikt"}],"pri":32}
 {"id":"ms_opsyenal","k":"opsyenal","pos":["adj"],"alt":["opshenal","opsional"],"ms":[{"def":"Boleh dipilih dan tidak wajib.","src":"manual"}],"en":[{"def":"optional","src":"enwikt"}],"ant":["wajib"],"ex":[{"ms":"Penglibatan dalam permainan ini adalah opsyenal.","en":"Involvement in this game is optional.","src":"enwikt"}],"pri":18}
 {"id":"ms_optik","k":"optik","pos":["noun","adj"],"ms":[{"def":"Bidang fizik berkenaan cahaya.","tag":["fizik"],"src":"mswikt","pos":"noun"},{"def":"Berkenaan bidang optik.","src":"mswikt","pos":"adj"},{"def":"Berkenaan cahaya.","src":"mswikt","pos":"adj"}],"en":[{"def":"optic, optical (of, or relating to the eye or optical instruments)","src":"enwikt","pos":"adj"},{"def":"optics: the physics of light and vision","src":"enwikt","pos":"noun"}],"pri":37}
-{"id":"ms_optimis","k":"optimis","pos":["adj","noun"],"ipa":"/optimis/","en":[{"def":"optimistic","src":"enwikt","pos":"adj"},{"def":"an optimist","src":"enwikt","pos":"noun"}],"syn":["optimistik"],"ant":["pesimis","pesimistik"],"pri":7}
+{"id":"ms_optimis","k":"optimis","pos":["adj","noun"],"ipa":"/optimis/","ms":[{"def":"Orang yang yakin akan kebaikan masa depan.","src":"manual","pos":"noun"}],"en":[{"def":"optimistic","src":"enwikt","pos":"adj"},{"def":"an optimist","src":"enwikt","pos":"noun"}],"syn":["optimistik"],"ant":["pesimis","pesimistik"],"pri":7}
 {"id":"ms_optimisme","k":"optimisme","pos":["noun"],"en":[{"def":"optimism","src":"wn"}],"pri":1}
 {"id":"ms_optimistik","k":"optimistik","pos":["adj"],"ipa":"/optimistik/","ms":[{"def":"Penuh harapan akan hasil yang baik.","src":"manual"}],"en":[{"def":"optimistic","src":"enwikt"}],"syn":["optimis"],"ant":["pesimis","pesimistik"],"pri":19}
 {"id":"ms_optimum","k":"optimum","pos":["adj"],"en":[{"def":"optimum, optimal","src":"manual"}],"pri":1}
@@ -214,7 +214,7 @@
 {"id":"ms_orang_Benggali","k":"orang Benggali","pos":["noun"],"en":[{"def":"Bengali","note":"person from Bengal","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_berdosa","k":"orang berdosa","pos":["noun"],"ms":[{"def":"Orang yang melanggar perintah Tuhan.","src":"manual"}],"en":[{"def":"sinner","note":"person who has sinned","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_besar","k":"orang besar","ms":[{"def":"Orang yang berpangkat tinggi.","src":"manual"}],"en":[{"def":"dignitary; VIP","src":"enwikt"}],"syn":["orang kenamaan"],"pri":8,"pos":["noun"]}
-{"id":"ms_orang_Betawi","k":"orang Betawi","pos":["noun","adj"],"en":[{"def":"Betawi","note":"Indonesian ethnic group","src":"enwikt","pos":"noun"},{"def":"Batavian","note":"Pertaining to an Indonesian ethnic group","src":"enwikt","pos":"adj"}],"pri":7}
+{"id":"ms_orang_Betawi","k":"orang Betawi","pos":["noun","adj"],"ms":[{"def":"Penduduk asal Jakarta.","src":"manual","pos":"noun"}],"en":[{"def":"Betawi","note":"Indonesian ethnic group","src":"enwikt","pos":"noun"},{"def":"Batavian","note":"Pertaining to an Indonesian ethnic group","src":"enwikt","pos":"adj"}],"pri":7}
 {"id":"ms_orang_biasa","k":"orang biasa","pos":["noun"],"en":[{"def":"ordinary person, commoner","src":"manual"}],"syn":["orang kebanyakan"],"pri":1}
 {"id":"ms_orang_Bosnia","k":"orang Bosnia","pos":["noun"],"en":[{"def":"Bosnian","note":"the people","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_buangan","k":"orang buangan","pos":["noun"],"en":[{"def":"exile","src":"manual"}],"pri":1}
@@ -246,7 +246,7 @@
 {"id":"ms_orang_India","k":"orang India","pos":["noun"],"en":[{"def":"Indian","note":"a person from India","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Indonesia","k":"orang Indonesia","pos":["noun"],"en":[{"def":"Indonesian","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Inggeris","k":"orang Inggeris","en":[{"def":"English person","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_Inggeris_Saxon","k":"orang Inggeris Saxon","pos":["noun"],"en":[{"def":"Anglo-Saxon","src":"enwikt"}],"pri":7}
+{"id":"ms_orang_Inggeris_Saxon","k":"orang Inggeris Saxon","pos":["noun"],"ms":[{"def":"Bangsa Jerman yang menduduki England dahulu.","src":"manual"}],"en":[{"def":"Anglo-Saxon","src":"enwikt"}],"pri":7}
 {"id":"ms_orang_Islam","k":"orang Islam","pos":["noun"],"ipa":"[o.raŋ ʔis.lam]","en":[{"def":"Muslim person","src":"enwikt"},{"def":"the Muslim community or ummah","src":"enwikt"}],"syn":["umat Islam"],"pri":4}
 {"id":"ms_orang_Itali","k":"orang Itali","pos":["adj"],"en":[{"def":"Italian","note":"of or pertaining to Italians","src":"enwikt"}],"pri":6}
 {"id":"ms_orang_Jawa","k":"orang Jawa","pos":["noun"],"en":[{"def":"Javanese","note":"person","src":"enwikt"}],"pri":5}
@@ -271,7 +271,7 @@
 {"id":"ms_orang_ketiga","k":"orang ketiga","pos":["noun"],"ms":[{"def":"Orang yang diperkatakan.","src":"manual"}],"en":[{"def":"third person","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_Korea","k":"orang Korea","pos":["noun"],"en":[{"def":"Korean","note":"person from Korea","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Kristian","k":"orang Kristian","pos":["noun"],"en":[{"def":"Christian","src":"enwikt"}],"pri":4}
-{"id":"ms_orang_lama","k":"orang lama","en":[{"def":"veteran; old-timer","src":"enwikt"}],"syn":["veteran"],"pri":7}
+{"id":"ms_orang_lama","k":"orang lama","ms":[{"def":"Orang yang sudah lama berpengalaman.","src":"manual"}],"en":[{"def":"veteran; old-timer","src":"enwikt"}],"syn":["veteran"],"pri":7,"pos":["noun"]}
 {"id":"ms_orang_lame","k":"orang lame","pos":["adj"],"ms":[{"def":"Veteran, senior, orang yang telah berkhidmat dengan lama, orang tua yang mempunyai buah fikiran.","src":"mswikt"}],"ex":[{"ms":"Deme tu orang lame, barangkali deme ade nasehat yang elok","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_Orang_Laut","k":"Orang Laut","pos":["name"],"ipa":"[o.raŋ laut]","en":[{"def":"Any of several seafaring ethnic groups and tribes living around Singapore, peninsular Malaysia and the Indonesian Riau Islands","src":"enwikt"}],"pri":4}
 {"id":"ms_orang_liar","k":"orang liar","pos":["noun"],"en":[{"def":"wild or uncivilised person","src":"manual"}],"pri":1}
@@ -348,7 +348,7 @@
 {"id":"ms_organisasi","k":"organisasi","pos":["noun","adj"],"ms":[{"def":"Kumpulan orang yang tersusun untuk mencapai tujuan bersama.","src":"manual","pos":"noun"}],"en":[{"def":"organization","src":"enwikt","pos":"noun"},{"def":"organizational","note":"relating to the action of organizing something","src":"enwikt","pos":"adj"}],"syn":["pertubuhan","berorganisasi"],"pri":39}
 {"id":"ms_organisma","k":"organisma","pos":["noun"],"root":"organ","forms":["mikroorganisma"],"ms":[{"def":"Sebarang makhluk bernyawa.","tag":["biologi"],"src":"mswikt"}],"en":[{"def":"an organism","tag":["biology"],"src":"enwikt"}],"pri":44}
 {"id":"ms_organoboronat","k":"organoboronat","pos":["noun"],"ms":[{"def":"Sebatian organik yang mengandungi boron.","src":"manual"}],"en":[{"def":"organoboronate","note":"organic boronate","src":"enwikt"}],"pri":8}
-{"id":"ms_orgasma","k":"orgasma","pos":["noun"],"en":[{"def":"orgasm","src":"manual"}],"pri":7}
+{"id":"ms_orgasma","k":"orgasma","pos":["noun"],"ms":[{"def":"Kemuncak nikmat seks.","src":"manual"}],"en":[{"def":"orgasm","src":"manual"}],"pri":7}
 {"id":"ms_orgi","k":"orgi","pos":["noun"],"en":[{"def":"orgy","src":"manual"}],"pri":1}
 {"id":"ms_ori","k":"ori","pos":["adj"],"ipa":"[o.ri]","en":[{"def":"apocopic form of original","src":"enwikt","of":"original"}],"pri":6}
 {"id":"ms_orientalisme","k":"orientalisme","pos":["noun"],"ms":[{"def":"Pandangan Barat tentang dunia Timur.","src":"manual"}],"en":[{"def":"orientalism","note":"the tendency to represent eastern subjects","src":"enwikt"}],"pri":8}
@@ -356,13 +356,13 @@
 {"id":"ms_orientasi","k":"orientasi","pos":["noun"],"en":[{"def":"orientation","src":"manual"}],"pri":2}
 {"id":"ms_orientasi_seksual","k":"orientasi seksual","pos":["noun"],"ms":[{"def":"Kecenderungan seksual terhadap jantina tertentu.","src":"manual"}],"en":[{"def":"sexual orientation","src":"enwikt"}],"pri":8}
 {"id":"ms_origami","k":"origami","pos":["noun"],"ms":[{"def":"Seni melipat kertas dari Jepun.","src":"mswikt"},{"def":"Hasil lipatan kertas.","src":"mswikt"}],"en":[{"def":"origami","note":"Japanese art of paper folding","src":"enwikt"}],"pri":14}
-{"id":"ms_original","k":"original","pos":["adj"],"ipa":"[ɔ.ri.d͡ʒi.nəl]","alt":["ori"],"en":[{"def":"not fake; original","tag":["informal"],"src":"enwikt"}],"syn":["asli","tulen"],"ant":["tiruan"],"pri":7}
+{"id":"ms_original","k":"original","pos":["adj"],"ipa":"[ɔ.ri.d͡ʒi.nəl]","alt":["ori"],"ms":[{"def":"Asli.","src":"manual"}],"en":[{"def":"not fake; original","tag":["informal"],"src":"enwikt"}],"syn":["asli","tulen"],"ant":["tiruan"],"pri":7}
 {"id":"ms_oriks","k":"oriks","pos":["noun"],"ms":[{"def":"Antelop bertanduk panjang dan lurus.","src":"manual"}],"en":[{"def":"oryx","note":"antelope","src":"enwikt"}],"pri":8}
 {"id":"ms_Orion","k":"Orion","pos":["name"],"en":[{"def":"Orion","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_orkes","k":"orkes","pos":["noun"],"en":[{"def":"orchestra, band","src":"manual"}],"pri":1}
 {"id":"ms_orkestra","k":"orkestra","pos":["noun"],"ms":[{"def":"Kumpulan pemuzik yang besar.","src":"manual"}],"en":[{"def":"orchestra","src":"enwikt"}],"pri":14}
 {"id":"ms_orkestra_simfoni","k":"orkestra simfoni","pos":["noun"],"ms":[{"def":"Orkestra besar untuk muzik klasik.","src":"manual"}],"en":[{"def":"symphony orchestra","src":"enwikt"}],"pri":8}
-{"id":"ms_Orkid","k":"Orkid","pos":["noun"],"en":[{"def":"Orchidaceae, family Orchidaceae, orchid family","src":"wn"}],"pri":7}
+{"id":"ms_Orkid","k":"Orkid","pos":["noun"],"ms":[{"def":"Keluarga tumbuhan orkid.","src":"manual"}],"en":[{"def":"Orchidaceae, family Orchidaceae, orchid family","src":"wn"}],"pri":7}
 {"id":"ms_orkid","k":"orkid","pos":["noun"],"ms":[{"def":"Suatu kelompok tumbuhan bunga dalam keluarga Orchidaceae; anggerik.","src":"mswikt"}],"en":[{"def":"orchid","note":"plant","src":"enwikt"}],"syn":["anggerik"],"pri":24}
 {"id":"ms_orkitis","k":"orkitis","pos":["noun"],"ms":[{"def":"Radang buah zakar.","src":"manual"}],"en":[{"def":"orchitis","note":"painful inflammation of one or both testes","src":"enwikt"}],"pri":8}
 {"id":"ms_ornamen","k":"ornamen","pos":["noun"],"en":[{"def":"ornament","src":"manual"}],"pri":1}
@@ -406,10 +406,10 @@
 {"id":"ms_otot_jantung","k":"otot jantung","ms":[{"def":"Otot yang membentuk jantung.","src":"manual"}],"en":[{"def":"cardiac muscle; heart muscle","src":"enwikt"}],"pri":9,"pos":["noun"]}
 {"id":"ms_otot_licin","k":"otot licin","pos":["noun"],"ms":[{"def":"Otot yang bergerak tanpa disedari, contohnya di usus.","src":"manual"}],"en":[{"def":"smooth muscle","note":"involuntary muscle","src":"enwikt"}],"pri":8}
 {"id":"ms_Ottawa","k":"Ottawa","pos":["name"],"ms":[{"def":"Ibu negara Kanada.","src":"manual"}],"en":[{"def":"Ottawa","note":"capital of Canada","src":"enwikt"}],"pri":9}
-{"id":"ms_ovari","k":"ovari","pos":["noun"],"en":[{"def":"ovary","src":"enwikt"}],"pri":7}
+{"id":"ms_ovari","k":"ovari","pos":["noun"],"ms":[{"def":"Organ yang menghasilkan telur.","src":"manual"}],"en":[{"def":"ovary","src":"enwikt"}],"pri":7}
 {"id":"ms_overdraf","k":"overdraf","pos":["noun"],"ms":[{"def":"Pengeluaran wang melebihi baki akaun bank.","src":"manual"}],"en":[{"def":"overdraft","note":"act of overdrawing a bank account","src":"enwikt"}],"pri":8}
 {"id":"ms_overhed","k":"overhed","pos":["noun"],"en":[{"def":"overhead","src":"manual"}],"pri":1}
-{"id":"ms_overtur","k":"overtur","pos":["noun"],"ipa":"[o.vər.tur]","en":[{"def":"overture","tag":["music"],"src":"enwikt"}],"pri":7}
+{"id":"ms_overtur","k":"overtur","pos":["noun"],"ipa":"[o.vər.tur]","ms":[{"def":"Muzik pembukaan opera.","src":"manual"}],"en":[{"def":"overture","tag":["music"],"src":"enwikt"}],"pri":7}
 {"id":"ms_oviduktus","k":"oviduktus","pos":["noun"],"ms":[{"def":"Saluran telur dari ovari ke rahim.","src":"manual"}],"en":[{"def":"oviduct","note":"duct through which an ovum passes","src":"enwikt"}],"pri":8}
 {"id":"ms_oviparus","k":"oviparus","pos":["adj"],"ms":[{"def":"Bertelur.","src":"manual"}],"en":[{"def":"oviparous","note":"egg laying","src":"enwikt"}],"pri":8}
 {"id":"ms_ovoviviparus","k":"ovoviviparus","pos":["adj"],"ms":[{"def":"Menetaskan telur di dalam badan.","src":"manual"}],"en":[{"def":"ovoviviparous","note":"pertaining to animals whose eggs hatch inside their body","src":"enwikt"}],"pri":8}

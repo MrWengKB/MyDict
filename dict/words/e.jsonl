@@ -31,7 +31,7 @@
 {"id":"ms_egos","k":"egos","pos":["verb"],"en":[{"def":"to dodge, evade","src":"enwikt"}],"pri":6}
 {"id":"ms_egosentrik","k":"egosentrik","pos":["adj"],"ipa":"[e.ɡo.sen.trik]","ms":[{"def":"Mementingkan diri sendiri.","src":"manual"}],"en":[{"def":"egocentric","src":"enwikt"}],"pri":8}
 {"id":"ms_egosentrisme","k":"egosentrisme","pos":["noun"],"ipa":"[e.ɡo.sen.tris.mə]","alt":["egosentrisisme"],"en":[{"def":"egocentrism","src":"enwikt"}],"pri":6}
-{"id":"ms_egotisme","k":"egotisme","pos":["noun"],"ipa":"[e.ɡo.tis.mə]","en":[{"def":"egotism","tag":["psychology"],"src":"enwikt"}],"syn":["keegoan"],"pri":7}
+{"id":"ms_egotisme","k":"egotisme","pos":["noun"],"ipa":"[e.ɡo.tis.mə]","ms":[{"def":"Sikap terlalu mementingkan diri.","src":"manual"}],"en":[{"def":"egotism","tag":["psychology"],"src":"enwikt"}],"syn":["keegoan"],"pri":7}
 {"id":"ms_eh,_eh","k":"eh, eh","pos":["intj"],"ms":[{"def":"Kata seru kerana hairan.","src":"manual"}],"en":[{"def":"why","note":"exclamation of surprise","src":"enwikt"}],"pri":8}
 {"id":"ms_Ehsan","k":"Ehsan","pos":["name"],"ms":[{"def":"Bahagian daripada \"Darul Ehsan\", gelaran negeri Selangor.","src":"manual"}],"en":[{"def":"only used in Darul Ehsan","src":"enwikt"}],"pri":11}
 {"id":"ms_einsteinium","k":"einsteinium","pos":["noun"],"ipa":"[einsteiniom]","ms":[{"def":"Unsur kimia radioaktif, lambangnya Es.","src":"manual"}],"en":[{"def":"einsteinium (chemical element)","src":"enwikt"}],"pri":8}
@@ -254,7 +254,7 @@
 {"id":"ms_Empayar_Byzantine","k":"Empayar Byzantine","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
 {"id":"ms_Empayar_Jerman","k":"Empayar Jerman","pos":["name"],"en":[{"def":"German Empire","note":"Germany between 1871 and 1918","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_Parsi","k":"Empayar Parsi","pos":["noun"],"en":[{"def":"Persia, Persian Empire","src":"wn"}],"syn":["Persia","Parsi","Persian Empire"],"pri":0}
-{"id":"ms_Empayar_Rom","k":"Empayar Rom","pos":["name"],"en":[{"def":"Roman Empire","note":"ancient Latin empire","src":"enwikt"}],"pri":6}
+{"id":"ms_Empayar_Rom","k":"Empayar Rom","pos":["name"],"ms":[{"def":"Empayar besar yang berpusat di Rom.","src":"manual"}],"en":[{"def":"Roman Empire","note":"ancient Latin empire","src":"enwikt"}],"pri":6}
 {"id":"ms_Empayar_Rom_Barat","k":"Empayar Rom Barat","pos":["noun"],"en":[{"def":"Western Empire, Western Roman Empire","src":"wn"}],"syn":["Western Empire","Western Roman Empire"],"pri":0}
 {"id":"ms_Empayar_Rom_Timur","k":"Empayar Rom Timur","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
 {"id":"ms_Empayar_Rusia","k":"Empayar Rusia","pos":["name"],"en":[{"def":"Russian Empire","note":"state","src":"enwikt"}],"pri":5}
@@ -456,7 +456,7 @@
 {"id":"ms_esofagus","k":"esofagus","pos":["noun"],"ms":[{"def":"Suatu saluran di dalam badan yang menyalur makanan dari rongga mulut ke perut.","src":"mswikt"}],"en":[{"def":"oesophagus","note":"the tube that carries food from the pharynx to the stomach","src":"enwikt"}],"pri":14}
 {"id":"ms_esok","k":"esok","pos":["noun","adv"],"ipa":"/esoʔ/","forms":["esok-esok","besok"],"comp":["esok lusa"],"alt":["besok","beresok","esuk"],"ms":[{"def":"Hari selepas hari ini.","src":"mswikt","pos":"noun"}],"en":[{"def":"tomorrow (The day after the present day.)","src":"enwikt","pos":"noun"},{"def":"tomorrow (On the day after the present day.)","src":"enwikt","pos":"adv"}],"syn":["besok","besar-besaran"],"pri":47}
 {"id":"ms_esok-esok","k":"esok-esok","pos":["adv"],"root":"esok","alt":["seksok"],"ms":[{"def":"Pada hari kemudian.","src":"manual"}],"en":[{"def":"later, next time","src":"enwikt"}],"syn":["esok lusa"],"pri":18}
-{"id":"ms_esok_lusa","k":"esok lusa","pos":["noun","adv"],"en":[{"def":"tomorrow or overmorrow","src":"enwikt","pos":"noun"},{"def":"later","src":"enwikt","pos":"noun"}],"syn":["esok-esok","nanti"],"pri":6}
+{"id":"ms_esok_lusa","k":"esok lusa","pos":["noun","adv"],"ms":[{"def":"Pada masa terdekat.","src":"manual","pos":"adv"}],"en":[{"def":"tomorrow or overmorrow","src":"enwikt","pos":"noun"},{"def":"later","src":"enwikt","pos":"noun"}],"syn":["esok-esok","nanti"],"pri":6}
 {"id":"ms_espionaj","k":"espionaj","pos":["noun"],"en":[{"def":"espionage","src":"wn"}],"syn":["pengintipan","perisikan"],"pri":1}
 {"id":"ms_espionaj_industri","k":"espionaj industri","pos":["noun"],"ms":[{"def":"Pencurian rahsia syarikat pesaing.","src":"manual"}],"en":[{"def":"industrial espionage","src":"enwikt"}],"pri":8}
 {"id":"ms_espionaj_perindustrian","k":"espionaj perindustrian","pos":["noun"],"ms":[{"def":"Pencurian rahsia syarikat pesaing.","src":"manual"}],"en":[{"def":"industrial espionage","src":"enwikt"}],"pri":8}
