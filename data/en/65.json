@@ -1,6 +1,4 @@
-{"pongo pygmaeus":{"w":[["Pongo pygmaeus","noun","large long-armed ape of Borneo and Sumatra having arboreal habits",[20667],1]]},
-"pontiff":{"w":[["pontiff","noun","the head of the Roman Catholic Church",[28291],1]]},
-"pontifical":{"w":[["pontifical","adj","proceeding from or ordered by or subject to a pope or the papacy regarded as the successor of the Apostles",[28291],1],["pontifical","adj","denoting or governed by or relating to a bishop or bishops",[17157],1],["pontifical","adj","puffed up with vanity",[36631],1]]},
+{"pontifical":{"w":[["pontifical","adj","proceeding from or ordered by or subject to a pope or the papacy regarded as the successor of the Apostles",[28291],1],["pontifical","adj","denoting or governed by or relating to a bishop or bishops",[17157],1],["pontifical","adj","puffed up with vanity",[36631],1]]},
 "pontoon":{"w":[["pontoon","noun","(nautical) a floating structure (as a flat-bottomed boat) that serves as a dock or to support a bridge",[32319],1]]},
 "pontus":{"w":[["Pontus","noun","an ancient region of northern Asia Minor on the Black Sea",[["Pontus",""]],1]]},
 "pony":{"w":[["pony","noun","small horse",[18224],0]]},
@@ -310,7 +308,7 @@
 "prawn":{"w":[["prawn","noun","large shrimp",[[40616,"also shrimp"]],0]],"t":[40618,16610]},
 "prawn cracker":{"w":[["prawn cracker","noun","Light, deep-fried snack made from shrimp and starch",[16608],0]]},
 "praxis":{"w":[["praxis","noun","translating an idea into action",[18946],1]]},
-"pray":{"w":[["pray","verb","to petition a higher being",[4229],0],["pray","verb","to talk to God",[35342,35346],0]],"g":[9149,5341,22857]},
+"pray":{"w":[["pray","verb","to petition a higher being",[4229],0],["pray","verb","to talk to God",[35342,35346],0]],"g":[5341,22857]},
 "prayer":{"w":[["prayer","noun","practice of communicating with one's God",[35346,36606],0]],"g":[9149],"t":[26062,2969,2121,13057,34960,41755,3090,39750,41216,35347,2411,35348,34239,5726,2000,41207,41217,9150]},
 "prayer beads":{"w":[["prayer beads","noun","a string of beads used in counting prayers (especially by Catholics)",[33830,38087],1]]},
 "prayer mat":{"w":[["prayer mat","noun","a small rug used by Muslims during their devotions",[34960],1]],"g":[39750]},
@@ -473,4 +471,6 @@
 "present tense":{"w":[["present tense","noun","form of language",[14243],0]]},
 "present times":{"w":[["present times","noun","",[41656],2]]},
 "present-day":{"w":[["present-day","adj","belonging to the present time",[17784,26531],1]]},
-"presentable":{"g":[35255]}}
+"presentable":{"g":[35255]},
+"presentation":{"w":[["presentation","noun","a show or display",[30884,29034,30627,31539],1],["presentation","noun","the act of making something publicly available",[30627,31539],1]],"g":[3732,34157,28949,30578,36809],"t":[28950,15838]},
+"presenter":{"w":[["presenter","noun","person who makes a gift of property",[28959,29537],1]],"g":[30626]}}

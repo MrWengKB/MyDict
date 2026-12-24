@@ -1,4 +1,6 @@
-[{"k":"GERAKAN","pos":["name"],"ms":[{"def":"Parti Gerakan Rakyat Malaysia, sebuah parti politik.","src":"manual"}],"en":[{"def":"acronym of Parti Gerakan Rakyat Malaysia (Malaysian People's Movement Party)","tag":["politics"],"src":"enwikt"}]},
+[{"k":"gerak","pos":["noun","verb"],"forms":["bergerak","gerakan","pergerakan","menggerakkan","digerakkan","gerak-geri","penggerak","tergerak","penggerakan","penyegerakan"],"comp":["gerak kerja","gerak balas","gerak hati","gerak khas"],"ms":[{"def":"Perpindahan tempat","src":"mswikt","pos":"noun"},{"def":"Denyut","src":"mswikt","pos":"noun"}],"en":[{"def":"movement; motion; action (the act or process of moving)","src":"enwikt","pos":"noun"},{"def":"to move; to stir (to change position or posture)","of":"bergerak","tag":["colloquial"],"src":"enwikt","pos":"verb"},{"def":"to leave; to depart; to go (to start a journey)","of":"bergerak","tag":["colloquial"],"src":"enwikt","pos":"verb"}],"syn":["pergerakan","alih","kisar","pergi","bertolak"],"ex":[{"ms":"Setiap gerak musuh sedang dipantau.","en":"Every movement of the enemy is being monitored.","src":"enwikt"},{"ms":"Gerak tari gadis itu sangat lembut.","en":"The movement of the girl's dance is very gentle.","src":"enwikt"},{"ms":"Tolong jangan gerak.","en":"Please do not move.","src":"enwikt"},{"ms":"Kami nak gerak sekarang.","en":"We want to leave now.","src":"enwikt"}]},
+{"k":"gerakan","pos":["noun"],"root":"gerak","ms":[{"def":"Segala perbuatan gerak oleh seseorang atau sesuatu.","src":"mswikt"}],"en":[{"def":"movement; motion","src":"enwikt"}]},
+{"k":"GERAKAN","pos":["name"],"ms":[{"def":"Parti Gerakan Rakyat Malaysia, sebuah parti politik.","src":"manual"}],"en":[{"def":"acronym of Parti Gerakan Rakyat Malaysia (Malaysian People's Movement Party)","tag":["politics"],"src":"enwikt"}]},
 {"k":"gerakan bawah tanah","pos":["noun"],"en":[{"def":"underground movement","src":"manual"}]},
 {"k":"Gerakan Brown","pos":["noun"],"en":[{"def":"pedesis, Brownian motion, Brownian movement","src":"wn"}],"syn":["Pergerakan Brown"]},
 {"k":"gerakan harmonik mudah","pos":["noun"],"ms":[{"def":"Gerakan ulang-alik yang teratur seperti bandul.","src":"manual"}],"en":[{"def":"simple harmonic motion","note":"oscillating motion","src":"enwikt"}]},
@@ -285,9 +287,4 @@
 {"k":"goniometer","pos":["noun"],"ms":[{"def":"Alat mengukur sudut.","src":"manual"}],"en":[{"def":"goniometer","note":"device to measure angles","src":"enwikt"}]},
 {"k":"gonorea","pos":["noun"],"ms":[{"def":"Penyakit kelamin yang menyebabkan nanah.","src":"manual"}],"en":[{"def":"gonorrhea","tag":["pathology"],"src":"enwikt"}],"syn":["kencing nanah"]},
 {"k":"gontai","pos":["adj"],"en":[{"def":"slow, unsteady (of walking)","tag":["Indonesian"],"src":"manual"}],"syn":["lambat","lamban"]},
-{"k":"gonyek","pos":["adj"],"ms":[{"def":"Jijik","tag":["Riau"],"src":"mswikt"}]},
-{"k":"Google","pos":["name"],"ms":[{"def":"Syarikat teknologi dan enjin carian internet.","src":"manual"}],"en":[{"def":"Google","src":"enwikt"}]},
-{"k":"goopan","pos":["verb"],"en":[{"def":"to burnish","src":"enwikt"}],"syn":["upam"]},
-{"k":"gopoh","pos":["adj"],"ms":[{"def":"Tergesa-gesa.","src":"manual"}],"en":[{"def":"hurried, hasty","src":"manual"}],"syn":["terburu-buru"]},
-{"k":"gopoh-gapah","pos":["adv","adj"],"en":[{"def":"in a great hurry","src":"manual","pos":"adv"},{"def":"hasty","src":"manual","pos":"adj"}],"syn":["terburu-buru"]},
-{"k":"gopuak","pos":["adj"],"ms":[{"def":"Gendut","tag":["Kampar"],"src":"mswikt"}],"ex":[{"ms":"Jan makan jo le, gopuak kau beko","src":"mswikt","s":0}]}]
+{"k":"gonyek","pos":["adj"],"ms":[{"def":"Jijik","tag":["Riau"],"src":"mswikt"}]}]

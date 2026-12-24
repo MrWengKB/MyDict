@@ -1,4 +1,9 @@
-[{"k":"insolvensi","pos":["noun"],"ipa":"/insolvənsi/","ms":[{"def":"Keadaan tidak mampu membayar hutang.","src":"manual"}],"en":[{"def":"the state or condition of being insolvent; insolvency","tag":["finance"],"src":"enwikt"}],"syn":["ketakmampuan bayar"]},
+[{"k":"insiden","pos":["noun"],"ipa":"[in.si.dən]","ms":[{"def":"Kejadian.","src":"manual"}],"en":[{"def":"an incident","src":"enwikt"}],"syn":["kejadian","peristiwa"]},
+{"k":"insinyur","pos":["noun"],"ipa":"[ɪnˈsiɲʊr]","ms":[{"def":"Jurutera.","src":"manual"}],"en":[{"def":"engineer, a person who is qualified or professionally engaged in any branch of engineering","tag":["Indonesia"],"src":"enwikt"}],"syn":["jurutera"]},
+{"k":"insisi","pos":["noun"],"en":[{"def":"incision, surgical incision","src":"wn"}]},
+{"k":"insisor","pos":["noun"],"en":[{"def":"incisor","src":"wn"}],"syn":["gigi seri","gigi kacip"]},
+{"k":"inskripsi","pos":["noun"],"en":[{"def":"inscription, lettering","src":"wn"}]},
+{"k":"insolvensi","pos":["noun"],"ipa":"/insolvənsi/","ms":[{"def":"Keadaan tidak mampu membayar hutang.","src":"manual"}],"en":[{"def":"the state or condition of being insolvent; insolvency","tag":["finance"],"src":"enwikt"}],"syn":["ketakmampuan bayar"]},
 {"k":"insomnia","pos":["noun"],"ms":[{"def":"Masalah sukar tidur.","src":"manual"}],"en":[{"def":"insomnia","note":"sleeping disorder","src":"enwikt"}]},
 {"k":"inspeksi","pos":["noun"],"ms":[{"def":"Pemeriksaan.","src":"manual"}],"en":[{"def":"inspection","note":"the act of examining something, often closely","src":"enwikt"}]},
 {"k":"inspektor","pos":["noun"],"en":[{"def":"inspector","src":"wn"}],"syn":["pemeriksa"]},
@@ -299,6 +304,4 @@
 {"k":"jaguh catur","ms":[{"def":"Pemain catur yang sangat handal.","src":"manual"}],"en":[{"def":"Grandmaster","src":"enwikt"}],"pos":["noun"]},
 {"k":"jaguh serbawan","pos":["noun"],"ms":[{"def":"Orang yang tahu membuat banyak kerja.","src":"manual"}],"en":[{"def":"jack of all trades","src":"enwikt"}]},
 {"k":"jaguh siber","pos":["noun"],"ms":[{"def":"Orang yang berani hanya di internet.","src":"manual"}],"en":[{"def":"keyboard warrior","note":"person who behaves aggressively in online discussions","src":"enwikt"}]},
-{"k":"jagung","pos":["noun"],"comp":["tepung jagung","bertih jagung","emping jagung"],"ms":[{"def":"Suatu tumbuhan bijirin, Zea mays dan bijirinnya.","src":"mswikt"}],"en":[{"def":"maize; corn","src":"enwikt"},{"def":"sorghum","tag":["obsolete"],"src":"enwikt"}]},
-{"k":"jagung manis","pos":["noun"],"ms":[{"def":"Jagung yang bijinya lembut dan manis.","src":"manual"}],"en":[{"def":"sweet corn","note":"corn suitable for eating by humans","src":"enwikt"}]},
-{"k":"jagus","pos":["noun"],"ms":[{"def":"Biji gajus.","src":"manual"}],"en":[{"def":"cashew nut","note":"the seed of the cashew tree","src":"enwikt"}]}]
+{"k":"jagung","pos":["noun"],"comp":["tepung jagung","bertih jagung","emping jagung"],"ms":[{"def":"Suatu tumbuhan bijirin, Zea mays dan bijirinnya.","src":"mswikt"}],"en":[{"def":"maize; corn","src":"enwikt"},{"def":"sorghum","tag":["obsolete"],"src":"enwikt"}]}]

@@ -1,8 +1,4 @@
-{"rassling":{"w":[["rassling","noun","the sport of hand-to-hand struggle between unarmed contestants who try to throw each other down",[11373],1]]},
-"rat":{"w":[["rat","noun","rodent",[39756],0]],"t":[32955,39763,8131,8130,39761,39757,39764]},
-"rat poison":{"w":[["rat poison","noun","poison for killing rats, etc.",[32955],0]]},
-"ratatouille":{"w":[["ratatouille","noun","a vegetable stew",[18565],1]]},
-"rate":{"w":[["rate","noun","the proportional relationship between one amount, value etc. and another",[14033],0],["rate","noun","the relative speed of change or progress",[14033],0],["rate","verb","assign a rank or rating to",[30290,38111,21880],1],["rate","verb","be worthy of or have a certain rating",[14033],1]],"g":[38054],"t":[6023,14035,14042,14043,27004,14038,14039,14040,14041,31544]},
+{"rate":{"w":[["rate","noun","the proportional relationship between one amount, value etc. and another",[14033],0],["rate","noun","the relative speed of change or progress",[14033],0],["rate","verb","assign a rank or rating to",[30290,38111,21880],1],["rate","verb","be worthy of or have a certain rating",[14033],1]],"g":[38054],"t":[6023,14035,14042,14043,27004,14038,14039,14040,14041,31544]},
 "rate of return":{"w":[["rate of return","noun","",[["kadar pulangan",""]],2]]},
 "rates":{"t":[38054]},
 "rather":{"w":[["rather","adv","on the contrary",[32986,382],1],["rather","adv","to some (great or small) extent",[34741,34873,34748,13833,32986,382],1],["rather","adv","more readily or willingly",[32986,382],1]],"g":[7683],"t":[7956,17061,12966]},
@@ -451,4 +447,7 @@
 "regina":{"w":[["Regina","noun","the provincial capital of Saskatchewan",[["Regina",""]],1]]},
 "region":{"w":[["region","noun","any considerable and connected part of a space or surface",[33194,14852],0]],"g":[7770,19562],"t":[37797,41393,41413,41397,41400,41415,41416,28244,15232,28199,13881,41396,41399,41408,7773,34819,40212,41477,3699]},
 "regional":{"w":[["regional","adj","pertaining to a specific region",[35838],0]],"g":[15232],"t":[2609]},
-"regionalism":{"w":[["regionalism","noun","political tendency",[33336,9988],0]]}}
+"regionalism":{"w":[["regionalism","noun","political tendency",[33336,9988],0]]},
+"register":{"w":[["register","noun","formal recording",[7780],0],["register","noun","book of such entries",[6613],0],["register","noun","entry in such a book",[6899],0],["register","noun","act of registering",[22708,22538],0],["register","noun","device that automatically records a quantity",[880],0],["register","noun","computing: part of the central processing unit used to store and manipulate numbers",[31013],0],["register","noun","telecommunications: list of received calls",[7783],0],["register","noun","printing: exact alignment of lines, margins and colors",[7784],0],["register","noun","music: range of a voice or instrument",[39854,39857,[39855,"of an instrument"]],0],["register","noun","music: organ stop",[30956,36853],0],["register","noun","linguistics: style of a language used in a particular context",[18903],0],["register","noun","grille at the outflow of a ventilation duct",[13663],0],["register","verb","transitive: to enter in a register",[7780],0]],"g":[18902,22709,15670,22539],"t":[7786,25807,7781]},
+"registered":{"w":[["registered","adj","listed or recorded officially",[4121],1]],"g":[38886]},
+"registrar":{"w":[["registrar","noun","the administrator responsible for student records",[29465],1],["registrar","noun","someone responsible for keeping records",[30903,29465],1]]}}

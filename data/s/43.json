@@ -1,4 +1,9 @@
-[{"k":"ikhwan","pos":["noun"],"en":[{"def":"brothers, brethren","src":"manual"}]},
+[{"k":"ikhtiar hidup","pos":["noun"],"ms":[{"def":"Daya usaha yang dilakukan untuk meneruskan kelangsungan hidup","src":"mswikt"}],"en":[{"def":"survival","note":"Terjemahan","src":"mswikt"}]},
+{"k":"ikhtilaf","pos":["noun"],"ms":[{"def":"Perbezaan faham/pendapat mengenai sesuatu perkara, selisih, beza.","src":"mswikt"}]},
+{"k":"ikhtisar","pos":["noun"],"ms":[{"def":"Ringkasan.","src":"manual"}],"en":[{"def":"summary, sum-up","src":"wn"},{"def":"abstract, outline, precis","src":"wn"}]},
+{"k":"ikhtisas","pos":["adj"],"en":[{"def":"professional, specialist","src":"manual"}]},
+{"k":"ikhtiyat","pos":["noun"],"en":[{"def":"a precaution or reminder","src":"enwikt"}]},
+{"k":"ikhwan","pos":["noun"],"en":[{"def":"brothers, brethren","src":"manual"}]},
 {"k":"iklan","pos":["noun"],"ipa":"[ik.län]","forms":["periklanan","beriklan","pengiklanan","iklankan","pengiklan","mengiklankan","diiklankan"],"ms":[{"def":"Bahan atau kenyataan yang diutarakan untuk memasyhurkan atau memasarkan suatu barang, perkhidmatan atau acara.","src":"mswikt"}],"en":[{"def":"advertisement (commercial solicitation)","src":"enwikt"}]},
 {"k":"iklan acah","pos":["noun"],"ms":[{"def":"Iklan pendek untuk menimbulkan rasa ingin tahu.","src":"manual"}],"en":[{"def":"teaser","note":"preview of a product","src":"enwikt"}]},
 {"k":"iklankan","pos":["verb"],"ipa":"[i.klan]","root":"iklan","ms":[{"def":"Hebahkan melalui iklan.","src":"manual"}],"en":[{"def":"to advertise (provide information about a product, service, etc.)","tag":["transitive"],"src":"enwikt"}]},
@@ -297,9 +302,4 @@
 {"k":"insektivor","pos":["adj"],"en":[{"def":"insectivorous","src":"wn"}]},
 {"k":"inseminasi","pos":["noun"],"ms":[{"def":"Permanian.","src":"manual"}],"en":[{"def":"insemination","note":"introduction of sperm into a female's reproductive system","src":"enwikt"}],"syn":["permanian"]},
 {"k":"insentif","pos":["noun"],"en":[{"def":"incentive","src":"manual"}]},
-{"k":"inses","pos":["noun"],"en":[{"def":"incest","src":"manual"}]},
-{"k":"insiden","pos":["noun"],"ipa":"[in.si.dən]","ms":[{"def":"Kejadian.","src":"manual"}],"en":[{"def":"an incident","src":"enwikt"}],"syn":["kejadian","peristiwa"]},
-{"k":"insinyur","pos":["noun"],"ipa":"[ɪnˈsiɲʊr]","ms":[{"def":"Jurutera.","src":"manual"}],"en":[{"def":"engineer, a person who is qualified or professionally engaged in any branch of engineering","tag":["Indonesia"],"src":"enwikt"}],"syn":["jurutera"]},
-{"k":"insisi","pos":["noun"],"en":[{"def":"incision, surgical incision","src":"wn"}]},
-{"k":"insisor","pos":["noun"],"en":[{"def":"incisor","src":"wn"}],"syn":["gigi seri","gigi kacip"]},
-{"k":"inskripsi","pos":["noun"],"en":[{"def":"inscription, lettering","src":"wn"}]}]
+{"k":"inses","pos":["noun"],"en":[{"def":"incest","src":"manual"}]}]

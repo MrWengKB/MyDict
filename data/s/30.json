@@ -1,4 +1,10 @@
-[{"k":"dikuasai","pos":["verb"],"root":"kuasa","ms":[{"def":"Berada di bawah kuasa seseorang.","src":"manual"}],"en":[{"def":"to be controlled; to be dominated; to be mastered","src":"enwikt"}]},
+[{"k":"dikotiledon","pos":["noun"],"en":[{"def":"dicot, dicotyledon, exogen","src":"wn"}]},
+{"k":"dikotomi","pos":["noun"],"en":[{"def":"duality, dichotomy","src":"wn"}]},
+{"k":"dikoyak","pos":["verb"],"root":"koyak","ms":[{"def":"Dicarik sehingga terpisah.","src":"manual"}],"en":[{"def":"to be torn; to be ripped","src":"enwikt"}]},
+{"k":"dikoyakkan","pos":["verb"],"root":"koyak","ms":[{"def":"Dijadikan koyak.","src":"manual"}],"en":[{"def":"to be torn (by someone)","src":"enwikt"}]},
+{"k":"diktator","pos":["noun"],"ms":[{"def":"Pemerintah yang berkuasa mutlak.","src":"manual"}],"en":[{"def":"dictator","note":"authoritarian leader of a dictatorship","src":"enwikt"}]},
+{"k":"diktatur","pos":["noun"],"ms":[{"def":"Pemerintahan oleh diktator.","src":"manual"}],"en":[{"def":"dictatorship","note":"a government led by a dictator","src":"enwikt"}]},
+{"k":"dikuasai","pos":["verb"],"root":"kuasa","ms":[{"def":"Berada di bawah kuasa seseorang.","src":"manual"}],"en":[{"def":"to be controlled; to be dominated; to be mastered","src":"enwikt"}]},
 {"k":"dikuasakan","pos":["verb"],"root":"kuasa","ms":[{"def":"Pasif transitif diri ketiga bagi kuasa","of":"kuasa","src":"mswikt"}],"en":[{"def":"to be authorized; to be empowered","src":"enwikt"}]},
 {"k":"dikukur","pos":["verb"],"root":"kukur","ms":[{"def":"Diparut.","src":"manual"}],"en":[{"def":"to be grated","src":"enwikt"}]},
 {"k":"dikuliti","pos":["verb"],"root":"kulit","ms":[{"def":"Dibuang kulitnya.","src":"manual"}],"en":[{"def":"to be skinned; to be peeled","src":"enwikt"}]},
@@ -347,10 +353,4 @@
 {"k":"disosialkan","pos":["verb"],"ipa":"[di.so.ʃə.li.sa.si.kan]","root":"sosialisasikan","en":[{"def":"third-person passive of sosialisasikan","of":"sosialisasikan","src":"enwikt"}]},
 {"k":"dispensasi","pos":["noun"],"en":[{"def":"dispensation, exemption","tag":["Indonesian"],"src":"manual"}]},
 {"k":"dispepsia","pos":["noun"],"en":[{"def":"dyspepsia, indigestion, stomach upset","src":"wn"}]},
-{"k":"disprosium","pos":["noun"],"ipa":"[disprosiom]","ms":[{"def":"Unsur logam nadir bumi, lambangnya Dy.","src":"manual"}],"en":[{"def":"dysprosium (chemical element)","src":"enwikt"}]},
-{"k":"distingtif","pos":["adj"],"en":[{"def":"distinctive","src":"manual"}]},
-{"k":"distres","pos":["noun"],"ms":[{"def":"Keadaan sangat tertekan.","src":"manual"}],"en":[{"def":"distress","src":"enwikt"}]},
-{"k":"distribusi","pos":["noun"],"en":[{"def":"distribution, dispersion","src":"wn","tag":["Indonesian"]}]},
-{"k":"distrik","pos":["noun"],"en":[{"def":"district","tag":["Indonesian"],"src":"manual"}]},
-{"k":"distrim","pos":["verb"],"ipa":"[di.strim]","root":"strim","en":[{"def":"third-person passive of strim","of":"strim","src":"enwikt"}]},
-{"k":"distrukturkan","pos":["adj","verb"],"ms":[{"def":"Diberi struktur.","src":"manual","pos":"verb"}],"en":[{"def":"structured","note":"having structure; organized","src":"enwikt","pos":"adj"}]}]
+{"k":"disprosium","pos":["noun"],"ipa":"[disprosiom]","ms":[{"def":"Unsur logam nadir bumi, lambangnya Dy.","src":"manual"}],"en":[{"def":"dysprosium (chemical element)","src":"enwikt"}]}]

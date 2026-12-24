@@ -342,7 +342,7 @@
 "pashto":{"w":[["Pashto","name","official language of Afghanistan and Khyber Pakhtunkhwa, Pakistan",[28192],0],["Pashto","noun","an Iranian language spoken in Afghanistan and Pakistan",[28192],1]]},
 "pashtu":{"w":[["Pashtu","noun","an Iranian language spoken in Afghanistan and Pakistan",[28192],1]]},
 "pasir ris":{"w":[["Pasir Ris","name","town in Singapore",[28200],0]]},
-"pass":{"w":[["pass","verb","to go through any inspection or test successfully",[19847],0],["pass","noun","(military) a written leave of absence",[28146],1],["pass","noun","(American football) a play that involves one player throwing the ball to a teammate",[11614],1],["pass","noun","the location in a range of mountains of a geological formation that is lower than the surrounding peaks",[10854],1]],"g":[13197,18675,4877,21029,12299,15898,19578,21059,21175,7223,24287,24289],"t":[20592,19409,24499,34331,19332,18799,24872,20332,21099,16183,24500,41171,6492,21060,21098,5213,19341,20845,28210,23400]},
+"pass":{"w":[["pass","verb","to go through any inspection or test successfully",[19847],0],["pass","noun","(military) a written leave of absence",[28146],1],["pass","noun","(American football) a play that involves one player throwing the ball to a teammate",[11614],1],["pass","noun","the location in a range of mountains of a geological formation that is lower than the surrounding peaks",[10854],1]],"g":[18675,4877,21029,12299,15898,19578,21059,21175,7223,24287,24289],"t":[20592,19409,24499,34331,19332,18799,24872,20332,21099,16183,24500,41171,6492,21060,21098,5213,19341,20845,28210,23400]},
 "pass across":{"w":[["pass across","verb","make a passage or journey from one place to another",[25026,21099],1]]},
 "pass along":{"w":[["pass along","verb","transmit information",[4482,24077,21607],1]]},
 "pass away":{"w":[["pass away","verb","to die (euphemistic)",[24500],0]],"g":[20592,24499,20332,41171,5213,19341,24013,24888]},
@@ -462,4 +462,5 @@
 "patsy":{"w":[["patsy","noun","a person who is gullible and easy to take advantage of",[2762,3647,9367,6230],1]]},
 "patten":{"w":[["patten","noun","footwear usually with wooden soles",[10966],1]]},
 "patter":{"w":[["patter","verb","rain gently",[31105,25655,25656],1]],"g":[8292]},
-"pattering":{"g":[8292]}}
+"pattering":{"g":[8292]},
+"pattern":{"w":[["pattern","noun","a perceptual structure",[7614],1],["pattern","noun","a customary way of operation or behavior",[32246,7614,15741,15088],1],["pattern","noun","a decorative or artistic work",[7614],1],["pattern","noun","something regarded as a normative example",[31833,15741,252,33584],1]],"g":[22654],"t":[6722,29820,7616,30846,36215]}}

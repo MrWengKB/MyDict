@@ -1,4 +1,8 @@
-[{"k":"debak","pos":["noun"],"ms":[{"def":"Bunyi benda berat jatuh.","src":"manual"}],"en":[{"def":"thud (the sound of a dull impact)","src":"enwikt"}],"syn":["lebak"]},
+[{"k":"DBP","pos":["name"],"ms":[{"def":"Dewan Bahasa dan Pustaka.","src":"manual"}],"en":[{"def":"initialism of ms:Dewan Bahasa dan Pustaka (Institute of Language and Literature)","tag":["Malaysia"],"src":"enwikt"},{"def":"initialism of ms:Dewan Bahasa dan Pustaka Brunei (Language and Literature Bureau)","tag":["Brunei"],"src":"enwikt"}]},
+{"k":"dbyr","pos":["conj"],"en":[{"def":"abbreviation of dibayar (paid, payable)","tag":["Internet slang","texting"],"src":"enwikt","of":"dibayar"}]},
+{"k":"de-","pos":["prefix"],"ipa":"/de/","en":[{"def":"de- (reversal, undoing or removing)","tag":["obsolete"],"src":"enwikt"}],"syn":["nyah-"],"ex":[{"ms":"deaktifkan","en":"deactivate","src":"enwikt"}]},
+{"k":"debab","pos":["adj"],"ipa":"/debap/","ms":[{"def":"Gemuk.","src":"manual"}],"en":[{"def":"fat","tag":["colloquial"],"src":"enwikt"}],"syn":["berisi","gemuk","tambun"]},
+{"k":"debak","pos":["noun"],"ms":[{"def":"Bunyi benda berat jatuh.","src":"manual"}],"en":[{"def":"thud (the sound of a dull impact)","src":"enwikt"}],"syn":["lebak"]},
 {"k":"debar","pos":["noun"],"ms":[{"def":"Denyutan jantung yang kuat.","src":"manual"}],"en":[{"def":"beating","note":"the pulsation of the heart","src":"enwikt"}]},
 {"k":"debaran","pos":["noun"],"en":[{"def":"heartbeat, throbbing","src":"manual"},{"def":"thrill","src":"manual"}]},
 {"k":"debat","pos":["noun"],"ipa":"/dəbat/","forms":["perdebatan","berdebat","memperdebatkan","mendebat","mendebatkan","berdebat-debatan","debatkan","didebatkan","diperdebatkan","pendebat","pendebatan","perdebatkan"],"ms":[{"def":"Pertukaran hujah antara dua pihak.","src":"manual"}],"en":[{"def":"a debate","src":"enwikt"}],"syn":["bahas"]},
@@ -269,10 +273,4 @@
 {"k":"detergen","pos":["noun"],"en":[{"def":"detergent","src":"wn"}]},
 {"k":"determinisme","pos":["noun"],"ms":[{"def":"Fahaman bahawa segala kejadian telah ditentukan sebabnya.","src":"manual"}],"en":[{"def":"determinism","note":"notion in ethics","src":"enwikt"}]},
 {"k":"detik","pos":["noun"],"ipa":"[dəteʔ]","forms":["berdetik","mendetik"],"ms":[{"def":"Masa suatu kejadian berlaku.","src":"mswikt"},{"def":"Saat","src":"mswikt"}],"en":[{"def":"second (unit of time)","src":"enwikt"},{"def":"moment","src":"enwikt"}],"syn":["saat"]},
-{"k":"deting","pos":["noun"],"en":[{"def":"tinkle, clink","src":"manual"}],"syn":["dentingan"]},
-{"k":"detoksifikasi","pos":["noun"],"en":[{"def":"detoxification","src":"wn"}],"syn":["penyahtoksikan"]},
-{"k":"detritivor","pos":["noun"],"ms":[{"def":"Haiwan yang makan bahan reput.","src":"manual"}],"en":[{"def":"detritivore","note":"organism that feeds on detritus","src":"enwikt"}]},
-{"k":"detup","pos":["noun"],"en":[{"def":"pop, crack","src":"manual"}]},
-{"k":"deuterium","pos":["noun"],"ipa":"[deutəriom]","ms":[{"def":"Isotop hidrogen yang lebih berat.","src":"manual"}],"en":[{"def":"deuterium (isotope of hydrogen)","tag":["isotope"],"src":"enwikt"}]},
-{"k":"devaluasi","pos":["noun"],"en":[{"def":"devaluation","src":"wn"}]},
-{"k":"devians","pos":["noun"],"ms":[{"def":"Tingkah laku yang menyimpang.","src":"manual"}],"en":[{"def":"deviance","note":"variation from expected behavior or form","src":"enwikt"}]}]
+{"k":"deting","pos":["noun"],"en":[{"def":"tinkle, clink","src":"manual"}],"syn":["dentingan"]}]

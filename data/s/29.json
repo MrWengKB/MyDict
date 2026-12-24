@@ -1,4 +1,10 @@
-[{"k":"dewa","pos":["noun"],"forms":["mendewakan","kedewaan","pendewaan","dewaraja"],"comp":["para dewa"],"ms":[{"def":"Makhluk yang disembah kerana dipercayai berkuasa.","src":"manual"}],"en":[{"def":"god (deity)","src":"enwikt"}],"syn":["tuhan","hiang","yang","yang-yang","ilah"]},
+[{"k":"detoksifikasi","pos":["noun"],"en":[{"def":"detoxification","src":"wn"}],"syn":["penyahtoksikan"]},
+{"k":"detritivor","pos":["noun"],"ms":[{"def":"Haiwan yang makan bahan reput.","src":"manual"}],"en":[{"def":"detritivore","note":"organism that feeds on detritus","src":"enwikt"}]},
+{"k":"detup","pos":["noun"],"en":[{"def":"pop, crack","src":"manual"}]},
+{"k":"deuterium","pos":["noun"],"ipa":"[deutəriom]","ms":[{"def":"Isotop hidrogen yang lebih berat.","src":"manual"}],"en":[{"def":"deuterium (isotope of hydrogen)","tag":["isotope"],"src":"enwikt"}]},
+{"k":"devaluasi","pos":["noun"],"en":[{"def":"devaluation","src":"wn"}]},
+{"k":"devians","pos":["noun"],"ms":[{"def":"Tingkah laku yang menyimpang.","src":"manual"}],"en":[{"def":"deviance","note":"variation from expected behavior or form","src":"enwikt"}]},
+{"k":"dewa","pos":["noun"],"forms":["mendewakan","kedewaan","pendewaan","dewaraja"],"comp":["para dewa"],"ms":[{"def":"Makhluk yang disembah kerana dipercayai berkuasa.","src":"manual"}],"en":[{"def":"god (deity)","src":"enwikt"}],"syn":["tuhan","hiang","yang","yang-yang","ilah"]},
 {"k":"dewadaru","pos":["noun"],"en":[{"def":"ironwood, ironwood tree, Mesua ferrea","src":"wn"}]},
 {"k":"dewan","pos":["noun"],"forms":["ekadewan"],"comp":["Dewan Rakyat","Dewan Negara"],"ms":[{"def":"Balai atau ruang tempat diadakan majlis-majlis forum (tari-menari, perbahasan dll).","src":"mswikt"}],"en":[{"def":"hall","src":"enwikt"},{"def":"council","src":"enwikt"},{"def":"institute","src":"enwikt"}]},
 {"k":"dewan dansa","pos":["noun"],"en":[{"def":"ballroom, dance hall, dance palace","src":"wn"}]},
@@ -340,10 +346,4 @@
 {"k":"dikodek","pos":["verb"],"root":"kodek","ms":[{"def":"Digodek.","src":"manual"}],"en":[{"def":"to be tinkered with; to be wiggled","src":"enwikt"}]},
 {"k":"dikorup","pos":["verb"],"root":"korup","ms":[{"def":"Diselewengkan.","src":"manual"}],"en":[{"def":"embezzled","src":"enwikt"}]},
 {"k":"dikotai","pos":["verb"],"ipa":"[di.ko.tə.ʔi]","root":"mengotai","en":[{"def":"third-person passive of mengotai","of":"mengotai","src":"enwikt"}]},
-{"k":"dikotakan","pos":["verb"],"ipa":"[di.ko.tə.kan]","root":"mengotakan","en":[{"def":"third-person passive of mengotakan","of":"mengotakan","src":"enwikt"}]},
-{"k":"dikotiledon","pos":["noun"],"en":[{"def":"dicot, dicotyledon, exogen","src":"wn"}]},
-{"k":"dikotomi","pos":["noun"],"en":[{"def":"duality, dichotomy","src":"wn"}]},
-{"k":"dikoyak","pos":["verb"],"root":"koyak","ms":[{"def":"Dicarik sehingga terpisah.","src":"manual"}],"en":[{"def":"to be torn; to be ripped","src":"enwikt"}]},
-{"k":"dikoyakkan","pos":["verb"],"root":"koyak","ms":[{"def":"Dijadikan koyak.","src":"manual"}],"en":[{"def":"to be torn (by someone)","src":"enwikt"}]},
-{"k":"diktator","pos":["noun"],"ms":[{"def":"Pemerintah yang berkuasa mutlak.","src":"manual"}],"en":[{"def":"dictator","note":"authoritarian leader of a dictatorship","src":"enwikt"}]},
-{"k":"diktatur","pos":["noun"],"ms":[{"def":"Pemerintahan oleh diktator.","src":"manual"}],"en":[{"def":"dictatorship","note":"a government led by a dictator","src":"enwikt"}]}]
+{"k":"dikotakan","pos":["verb"],"ipa":"[di.ko.tə.kan]","root":"mengotakan","en":[{"def":"third-person passive of mengotakan","of":"mengotakan","src":"enwikt"}]}]

@@ -1,4 +1,6 @@
-[{"k":"hermafrodit","pos":["adj"],"ms":[{"def":"Mempunyai alat jantan dan betina.","src":"manual"}],"en":[{"def":"hermaphrodite","note":"having both male and female gonads","src":"enwikt"}]},
+[{"k":"hering","pos":["noun"],"comp":["ada bangkai","adalah hering","hering paruh panjang","hering tongkeng putih"],"alt":["hĕreng","hĕring"],"ms":[{"def":"Burung besar pemakan bangkai.","src":"manual"}],"en":[{"def":"vulture (any of several carrion-eating birds of the families Accipitridae and Cathartidae)","src":"enwikt"}],"syn":["burung bangkai","nasar"]},
+{"k":"hering berjanggut","pos":["noun"],"ms":[{"def":"Burung hering besar yang memakan tulang.","src":"manual"}],"en":[{"def":"lammergeier","note":"Gypaetus barbatus","src":"enwikt"}]},
+{"k":"hermafrodit","pos":["adj"],"ms":[{"def":"Mempunyai alat jantan dan betina.","src":"manual"}],"en":[{"def":"hermaphrodite","note":"having both male and female gonads","src":"enwikt"}]},
 {"k":"hermeneutik","pos":["noun"],"ms":[{"def":"Ilmu mentafsir teks.","src":"manual"}],"en":[{"def":"hermeneutics","note":"art and science of text interpretation","src":"enwikt"}]},
 {"k":"hernia","pos":["noun"],"en":[{"def":"hernia, herniation","src":"wn"}],"syn":["burut","turun berok"]},
 {"k":"hero","pos":["noun"],"ms":[{"def":"Wira.","src":"manual"}],"en":[{"def":"hero","src":"wn"}]},
@@ -278,8 +280,4 @@
 {"k":"hujan asid","pos":["noun"],"ms":[{"def":"Hujan yang tercemar oleh asid.","src":"manual"}],"en":[{"def":"acid rain","tag":["geology"],"src":"enwikt"}]},
 {"k":"hujan batu","pos":["noun"],"ms":[{"def":"Butir ais yang jatuh dari langit.","src":"manual"}],"en":[{"def":"hail","note":"balls of ice","src":"enwikt"}]},
 {"k":"hujan curah","pos":["noun"],"ms":[{"def":"Hujan sangat lebat yang turun tiba-tiba.","src":"manual"}],"en":[{"def":"cloudburst","note":"sudden heavy rainstorm","src":"enwikt"}]},
-{"k":"hujan gerimis","pos":["noun"],"en":[{"def":"drizzle, mizzle","src":"wn"}],"syn":["gerimis","hujan rintik-rintik"]},
-{"k":"hujan lebat","pos":["noun"],"ms":[{"def":"Hujan yang sangat banyak.","src":"manual"}],"en":[{"def":"downpour","src":"enwikt"}]},
-{"k":"hujan panas","pos":["noun"],"ms":[{"def":"Hujan ketika matahari bersinar.","src":"manual"}],"en":[{"def":"sun shower","src":"enwikt"}]},
-{"k":"hujan renik","ms":[{"def":"Hujan yang sangat halus.","src":"manual"}],"en":[{"def":"drizzle; fine rain","src":"enwikt"}],"pos":["noun"]},
-{"k":"hujan ribut","pos":["noun"],"ms":[{"def":"Hujan yang disertai angin kuat.","src":"manual"}],"en":[{"def":"rainstorm","src":"enwikt"}]}]
+{"k":"hujan gerimis","pos":["noun"],"en":[{"def":"drizzle, mizzle","src":"wn"}],"syn":["gerimis","hujan rintik-rintik"]}]

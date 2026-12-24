@@ -1,4 +1,5 @@
-[{"k":"dahlah","pos":["intj"],"ms":[{"def":"Bentuk percakapan bagi \"sudahlah\".","src":"manual"}],"en":[{"def":"apheretic form of sudahlah","tag":["colloquial"],"src":"enwikt","of":"sudahlah"},{"def":"Not only","tag":["colloquial"],"src":"enwikt"}],"ex":[{"ms":"Dahlah kotak tu besar, berat pulak tu!","en":"Not only that the box is big, it's also heavy!","src":"enwikt"}]},
+[{"k":"dahi","pos":["noun"],"ipa":"/da.hi/","comp":["bulu dahi","dahi layar","dahinya kiliran taji","dahinya sehari bulan","siapa pun jadi raja","tangan aku ke dahi juga"],"ms":[{"def":"Bahagian muka di antara kening dengan kaki rambut.","tag":["anatomi"],"src":"mswikt"},{"def":"Bahagian depan (sesuatu) yang boleh disifatkan sebagai dahi.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"forehead (part of face above eyebrows)","tag":["anatomy"],"src":"enwikt"}],"syn":["alis","kening"],"ex":[{"ms":"Pinta-ku sepoi menchumbu dahi di-waktu tunas diri melepas mati","src":"mswikt","s":0}]},
+{"k":"dahlah","pos":["intj"],"ms":[{"def":"Bentuk percakapan bagi \"sudahlah\".","src":"manual"}],"en":[{"def":"apheretic form of sudahlah","tag":["colloquial"],"src":"enwikt","of":"sudahlah"},{"def":"Not only","tag":["colloquial"],"src":"enwikt"}],"ex":[{"ms":"Dahlah kotak tu besar, berat pulak tu!","en":"Not only that the box is big, it's also heavy!","src":"enwikt"}]},
 {"k":"dahlia","pos":["noun"],"en":[{"def":"dahlia, Dahlia pinnata","src":"wn"}]},
 {"k":"dah nak","pos":["adv"],"ms":[{"def":"Hampir; semakin mencapai suatu tahap.","tag":["bahasa basahan"],"src":"mswikt"}]},
 {"k":"Dahomey","pos":["name"],"en":[{"def":"Dahomey","note":"former country in Africa","src":"enwikt"}]},
@@ -252,8 +253,4 @@
 {"k":"dayu","pos":["verb"],"ms":[{"def":"Mengayun","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Miko becakap mendayu beno.","src":"mswikt","s":0}]},
 {"k":"dayung","pos":["noun"],"forms":["mendayung","pendayung","berdayung"],"ms":[{"def":"Alat untuk mengayuh perahu.","src":"manual"}],"en":[{"def":"paddle","src":"enwikt"}]},
 {"k":"dayung-mayung","pos":["noun"],"en":[{"def":"various kinds of paddles","src":"enwikt"}]},
-{"k":"DBKL","pos":["name"],"en":[{"def":"initialism of ms:Dewan Bandaraya Kuala Lumpur (Kuala Lumpur City Hall)","src":"enwikt"}]},
-{"k":"DBP","pos":["name"],"ms":[{"def":"Dewan Bahasa dan Pustaka.","src":"manual"}],"en":[{"def":"initialism of ms:Dewan Bahasa dan Pustaka (Institute of Language and Literature)","tag":["Malaysia"],"src":"enwikt"},{"def":"initialism of ms:Dewan Bahasa dan Pustaka Brunei (Language and Literature Bureau)","tag":["Brunei"],"src":"enwikt"}]},
-{"k":"dbyr","pos":["conj"],"en":[{"def":"abbreviation of dibayar (paid, payable)","tag":["Internet slang","texting"],"src":"enwikt","of":"dibayar"}]},
-{"k":"de-","pos":["prefix"],"ipa":"/de/","en":[{"def":"de- (reversal, undoing or removing)","tag":["obsolete"],"src":"enwikt"}],"syn":["nyah-"],"ex":[{"ms":"deaktifkan","en":"deactivate","src":"enwikt"}]},
-{"k":"debab","pos":["adj"],"ipa":"/debap/","ms":[{"def":"Gemuk.","src":"manual"}],"en":[{"def":"fat","tag":["colloquial"],"src":"enwikt"}],"syn":["berisi","gemuk","tambun"]}]
+{"k":"DBKL","pos":["name"],"en":[{"def":"initialism of ms:Dewan Bandaraya Kuala Lumpur (Kuala Lumpur City Hall)","src":"enwikt"}]}]

@@ -1,4 +1,10 @@
-[{"k":"fungsi","pos":["noun"],"ipa":"/foŋ.si/","forms":["berfungsi","fungsian"],"ms":[{"def":"Sebab apa suatu benda atau perkara dibina.","src":"mswikt"},{"def":"Hubungan antara suatu set dengan set yang lain.","tag":["matematik"],"src":"mswikt"},{"def":"Unit kelompok tulisan hujah yang dijalankan untuk memperoleh suatu output.","tag":["pengkomputeran"],"src":"mswikt"}],"en":[{"def":"function","src":"enwikt"},{"def":"role","src":"enwikt"},{"def":"function (a relation in which each element of the domain is associated with exactly one element of the codomain)","tag":["math"],"src":"enwikt"}],"syn":["peranan"]},
+[{"k":"fulkrum","pos":["noun"],"ms":[{"def":"Titik sokongan tuas.","src":"manual"}],"en":[{"def":"fulcrum","note":"support about which a lever pivots","src":"enwikt"}]},
+{"k":"full","pos":["adj"],"ms":[{"def":"Lengkap","src":"mswikt"},{"def":"Penuh","src":"mswikt"}]},
+{"k":"fulus","pos":["noun"],"ms":[{"def":"Wang.","src":"manual"}],"en":[{"def":"copper coin","tag":["archaic"],"src":"enwikt"},{"def":"money","tag":["colloquial","slang"],"src":"enwikt"}],"syn":["doh","roti","kubis"]},
+{"k":"fundamental","pos":["adj"],"en":[{"def":"fundamental, basic","src":"manual"}]},
+{"k":"fundamentalisme","pos":["noun"],"ms":[{"def":"Fahaman yang berpegang teguh pada asas agama.","src":"manual"}],"en":[{"def":"fundamentalism","note":"religion","src":"enwikt"}]},
+{"k":"fungisid","pos":["noun"],"ms":[{"def":"Racun kulat.","src":"manual"}],"en":[{"def":"fungicide","note":"substance used to kill fungus","src":"enwikt"}]},
+{"k":"fungsi","pos":["noun"],"ipa":"/foŋ.si/","forms":["berfungsi","fungsian"],"ms":[{"def":"Sebab apa suatu benda atau perkara dibina.","src":"mswikt"},{"def":"Hubungan antara suatu set dengan set yang lain.","tag":["matematik"],"src":"mswikt"},{"def":"Unit kelompok tulisan hujah yang dijalankan untuk memperoleh suatu output.","tag":["pengkomputeran"],"src":"mswikt"}],"en":[{"def":"function","src":"enwikt"},{"def":"role","src":"enwikt"},{"def":"function (a relation in which each element of the domain is associated with exactly one element of the codomain)","tag":["math"],"src":"enwikt"}],"syn":["peranan"]},
 {"k":"fungsian","pos":["noun"],"root":"fungsi","ms":[{"def":"Berkenaan atau perihal fungsi","src":"mswikt"}]},
 {"k":"fungsional","pos":["adj"],"en":[{"def":"functional","src":"wn"}],"syn":["fungsi"]},
 {"k":"fungsionalisme","pos":["noun"],"ms":[{"def":"Fahaman yang mementingkan fungsi.","src":"manual"}],"en":[{"def":"functionalism","note":"architecture","src":"enwikt"}]},
@@ -281,9 +287,4 @@
 {"k":"gaya hidup","pos":["noun"],"ms":[{"def":"Cara seseorang menjalani kehidupan.","src":"manual"}],"en":[{"def":"lifestyle","src":"enwikt"}]},
 {"k":"gaya kupu-kupu","pos":["noun"],"en":[{"def":"butterfly, butterfly stroke","src":"wn"}],"syn":["rama-rama"]},
 {"k":"gayal","pos":["adj"],"en":[{"def":"tough, rubbery","src":"manual"}]},
-{"k":"gayam","pos":["noun"],"ms":[{"def":"Pokok yang bijinya boleh dimakan.","src":"manual"}],"en":[{"def":"Tahitian chestnut","note":"Inocarpus fagifer","src":"enwikt"}]},
-{"k":"gaya menurun","ms":[{"def":"Muzik yang semakin perlahan bunyinya.","src":"manual"}],"en":[{"def":"diminuendo","src":"enwikt"}],"pos":["noun"]},
-{"k":"gayang","pos":["noun"],"ms":[{"def":"Pokok yang bijinya boleh dimakan.","src":"manual"}],"en":[{"def":"Tahitian chestnut","note":"Inocarpus fagifer","src":"enwikt"}]},
-{"k":"gaya rambut","pos":["noun"],"ms":[{"def":"Bentuk atau potongan rambut.","src":"manual"}],"en":[{"def":"hairstyle","src":"enwikt"}]},
-{"k":"gaya rangkak","pos":["noun"],"ms":[{"def":"Gaya berenang dengan tangan silih berganti.","src":"manual"}],"en":[{"def":"crawl","note":"swimming stroke","src":"enwikt"}]},
-{"k":"gayat","pos":["adj"],"en":[{"def":"afraid of heights, dizzy","src":"manual"}],"syn":["pening"]}]
+{"k":"gayam","pos":["noun"],"ms":[{"def":"Pokok yang bijinya boleh dimakan.","src":"manual"}],"en":[{"def":"Tahitian chestnut","note":"Inocarpus fagifer","src":"enwikt"}]}]

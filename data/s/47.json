@@ -1,4 +1,6 @@
-[{"k":"jerung","pos":["noun"],"ipa":"/d͡ʒəruŋ/","ms":[{"def":"Sejenis ikan daripada superorder Selachimorpha; ikan yu.","src":"mswikt"}],"en":[{"def":"a shark","src":"enwikt"},{"def":"a corner (of a room, house and so on)","tag":["dialectal","Kelantan"],"src":"enwikt"}],"syn":["yu","sudut","bucu","penjuru"],"ex":[{"ms":"Ikan jerung ialah seekor haiwan akuatik.","en":"The shark is an aquatic animal.","src":"enwikt"}]},
+[{"k":"jeruk nipis","pos":["noun"],"en":[{"def":"lime","tag":["Indonesian"],"src":"manual"}]},
+{"k":"jerumun","pos":["noun"],"en":[{"def":"den, lair of a wild boar","src":"manual"}],"syn":["sarang"]},
+{"k":"jerung","pos":["noun"],"ipa":"/d͡ʒəruŋ/","ms":[{"def":"Sejenis ikan daripada superorder Selachimorpha; ikan yu.","src":"mswikt"}],"en":[{"def":"a shark","src":"enwikt"},{"def":"a corner (of a room, house and so on)","tag":["dialectal","Kelantan"],"src":"enwikt"}],"syn":["yu","sudut","bucu","penjuru"],"ex":[{"ms":"Ikan jerung ialah seekor haiwan akuatik.","en":"The shark is an aquatic animal.","src":"enwikt"}]},
 {"k":"jerung harimau","pos":["noun"],"ms":[{"def":"Jerung besar yang berbelang.","src":"manual"}],"en":[{"def":"tiger shark","note":"Galeocerdo cuvier","src":"enwikt"}]},
 {"k":"Jerusalem","pos":["name"],"en":[{"def":"Jerusalem","note":"city in the Holy Land","src":"enwikt"}]},
 {"k":"jerutan","pos":["noun"],"en":[{"def":"noose, strangling","src":"manual"},{"def":"tightening","src":"manual"}]},
@@ -272,5 +274,4 @@
 {"k":"kabab","pos":["noun"],"ms":[{"def":"Bentuk alternatif bagi kebab.","src":"mswikt"}]},
 {"k":"kabana","pos":["noun"],"ms":[{"def":"Pondok kecil di tepi pantai atau kolam.","src":"manual"}],"en":[{"def":"cabana","note":"a cabin or hut, shelter on a beach","src":"enwikt"}]},
 {"k":"kabar","pos":["noun"],"ms":[{"def":"Berita.","src":"manual"}],"en":[{"def":"word","note":"news, tidings","src":"enwikt"}]},
-{"k":"kabaret","pos":["noun"],"ms":[{"def":"Persembahan hiburan yang dimainkan secara langsung di tempat-tempat istirahat, mis. restoran, kelab malam.","src":"mswikt"},{"def":"Tempat-tempat istirahat di mana kabaret dilangsungkan.","src":"mswikt"}],"en":[{"def":"cabaret","note":"live entertainment held in a restaurant or nightclub","src":"enwikt"}],"syn":["kelab malam","disko"]},
-{"k":"kabar gembira","pos":["noun"],"ms":[{"def":"Berita yang menyenangkan.","src":"manual"}],"en":[{"def":"good news","note":"something positive","src":"enwikt"}]}]
+{"k":"kabaret","pos":["noun"],"ms":[{"def":"Persembahan hiburan yang dimainkan secara langsung di tempat-tempat istirahat, mis. restoran, kelab malam.","src":"mswikt"},{"def":"Tempat-tempat istirahat di mana kabaret dilangsungkan.","src":"mswikt"}],"en":[{"def":"cabaret","note":"live entertainment held in a restaurant or nightclub","src":"enwikt"}],"syn":["kelab malam","disko"]}]

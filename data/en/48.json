@@ -315,7 +315,7 @@
 "leather":{"w":[["leather","noun","material produced by tanning animal skin",[18306],0]],"t":[34286,31388]},
 "leatherback":{"t":[14801,387,14337,14338,30803]},
 "leathery":{"g":[19424],"t":[21064]},
-"leave":{"w":[["leave","verb","to cause to remain as available, not take away, refrain from depleting",[39838],0],["leave","noun","the period of time during which you are absent from work or duty",[7725],1],["leave","noun","the act of departing politely",[3841,5629],1]],"g":[15872,10883,24499,4251,4877,4938],"t":[16707,18908,24501,6933,4116,5833,21639,23609,1461,21529,7729,7739,7728,7731,7732,7734,7737,7738,7741,7742]},
+"leave":{"w":[["leave","verb","to cause to remain as available, not take away, refrain from depleting",[39838],0],["leave","noun","the period of time during which you are absent from work or duty",[7725],1],["leave","noun","the act of departing politely",[3841,5629],1]],"g":[15872,24499,4251,4877,4938],"t":[16707,18908,24501,6933,4116,5833,21639,23609,1461,21529,7729,7739,7728,7731,7732,7734,7737,7738,7741,7742]},
 "leave alone":{"g":[5833,21639]},
 "leave behind":{"g":[39838,24501]},
 "leave of absence":{"w":[["leave of absence","noun","the period of time during which you are absent from work or duty",[7725],1]]},
@@ -476,4 +476,5 @@
 "leonine":{"w":[["leonine","adj","of, pertaining to, or characteristic of a lion",[36327,16841],0]]},
 "leopard":{"w":[["leopard","noun","a large wild cat with a spotted coat, Panthera pardus",[11729,19952],0]],"g":[11730],"t":[11732,18170,11723,11735,19949,11731,11734,11733,5848,9520,11395,12529,13532,34005,37021,37851,18183]},
 "leopard cannot change its spots":{"w":[["a leopard cannot change its spots","phrase","one cannot change one's own nature",[5848,37851,13532,34005,12529,37021,9520,11395],0]]},
-"leopard cat":{"w":[["leopard cat","noun","wild cat",[18170],0]],"g":[11731,11734,18183]}}
+"leopard cat":{"w":[["leopard cat","noun","wild cat",[18170],0]],"g":[11731,11734,18183]},
+"leopoldville":{"w":[["Leopoldville","noun","the capital of the Democratic Republic of the Congo on the Congo river opposite Brazzaville",[["Kinshasa",""],["Leopoldville",""]],1]]}}

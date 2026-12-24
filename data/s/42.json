@@ -1,4 +1,8 @@
-[{"k":"hujan rintik-rintik","pos":["noun"],"en":[{"def":"drizzle, mizzle","src":"wn"}],"syn":["gerimis"]},
+[{"k":"hujan lebat","pos":["noun"],"ms":[{"def":"Hujan yang sangat banyak.","src":"manual"}],"en":[{"def":"downpour","src":"enwikt"}]},
+{"k":"hujan panas","pos":["noun"],"ms":[{"def":"Hujan ketika matahari bersinar.","src":"manual"}],"en":[{"def":"sun shower","src":"enwikt"}]},
+{"k":"hujan renik","ms":[{"def":"Hujan yang sangat halus.","src":"manual"}],"en":[{"def":"drizzle; fine rain","src":"enwikt"}],"pos":["noun"]},
+{"k":"hujan ribut","pos":["noun"],"ms":[{"def":"Hujan yang disertai angin kuat.","src":"manual"}],"en":[{"def":"rainstorm","src":"enwikt"}]},
+{"k":"hujan rintik-rintik","pos":["noun"],"en":[{"def":"drizzle, mizzle","src":"wn"}],"syn":["gerimis"]},
 {"k":"hujan sudah turun","pos":["phrase"],"ms":[{"def":"Ungkapan bahawa hujan sedang turun.","src":"manual"}],"en":[{"def":"it's raining","src":"enwikt"}]},
 {"k":"hujong","pos":["adj","noun"],"forms":["penghujong"],"alt":["hujung","ujung","ujong"],"en":[{"def":"obsolete spelling of hujung","of":"hujung","src":"enwikt","pos":"adj"}]},
 {"k":"hujung","pos":["noun","adj"],"ipa":"/hud͡ʒoŋ/","forms":["penghujung"],"alt":["ujung","hujong"],"ms":[{"def":"Titik akhir suatu objek atau perkara.","src":"mswikt","pos":"noun"}],"en":[{"def":"endmost (last in a series, furthest away)","src":"enwikt","pos":"adj"},{"def":"tip (extreme top of something)","src":"enwikt","pos":"noun"}],"ex":[{"ms":"hujung minggu","en":"end of the week","src":"enwikt"}]},
@@ -272,9 +276,4 @@
 {"k":"ikat pinggang","pos":["noun"],"en":[{"def":"belt","src":"manual"}],"syn":["sabuk","tali pinggang"]},
 {"k":"ikebana","pos":["noun"],"ms":[{"def":"Seni gubahan bunga Jepun.","src":"manual"}],"en":[{"def":"ikebana","note":"Japanese art of flower arrangement","src":"enwikt"}]},
 {"k":"ikhlas","pos":["adj"],"forms":["keikhlasan"],"ms":[{"def":"Berhati jujur dan tidak mengharapkan balasan.","src":"manual"}],"en":[{"def":"sincere","src":"enwikt"}],"syn":["lurus","amanah"]},
-{"k":"ikhtiar","pos":["noun"],"forms":["berikhtiar","mengikhtiarkan"],"ms":[{"def":"Usaha untuk mencari jalan.","src":"manual"}],"en":[{"def":"effort; endeavour; initiative","src":"enwikt"}],"syn":["usaha","inisiatif"]},
-{"k":"ikhtiar hidup","pos":["noun"],"ms":[{"def":"Daya usaha yang dilakukan untuk meneruskan kelangsungan hidup","src":"mswikt"}],"en":[{"def":"survival","note":"Terjemahan","src":"mswikt"}]},
-{"k":"ikhtilaf","pos":["noun"],"ms":[{"def":"Perbezaan faham/pendapat mengenai sesuatu perkara, selisih, beza.","src":"mswikt"}]},
-{"k":"ikhtisar","pos":["noun"],"ms":[{"def":"Ringkasan.","src":"manual"}],"en":[{"def":"summary, sum-up","src":"wn"},{"def":"abstract, outline, precis","src":"wn"}]},
-{"k":"ikhtisas","pos":["adj"],"en":[{"def":"professional, specialist","src":"manual"}]},
-{"k":"ikhtiyat","pos":["noun"],"en":[{"def":"a precaution or reminder","src":"enwikt"}]}]
+{"k":"ikhtiar","pos":["noun"],"forms":["berikhtiar","mengikhtiarkan"],"ms":[{"def":"Usaha untuk mencari jalan.","src":"manual"}],"en":[{"def":"effort; endeavour; initiative","src":"enwikt"}],"syn":["usaha","inisiatif"]}]

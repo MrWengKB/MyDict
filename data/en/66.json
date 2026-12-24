@@ -1,6 +1,4 @@
-{"presentation":{"w":[["presentation","noun","a show or display",[30884,29034,30627,31539],1],["presentation","noun","the act of making something publicly available",[30627,31539],1]],"g":[3732,34157,28949,30578,36809],"t":[28950,15838]},
-"presenter":{"w":[["presenter","noun","person who makes a gift of property",[28959,29537],1]],"g":[30626]},
-"presentiment":{"w":[["presentiment","noun","a feeling of evil to come",[32417],1]]},
+{"presentiment":{"w":[["presentiment","noun","a feeling of evil to come",[32417],1]]},
 "presenting":{"t":[3732,32086,32085]},
 "presently":{"w":[["presently","adv","in the near future",[34779,34778,26680],1]]},
 "presentment":{"w":[["presentment","noun","a show or display",[30884,29034,31539],1]]},
@@ -430,4 +428,7 @@
 "proportionality":{"w":[["proportionality","noun","harmonious arrangement or relation of parts or elements within a whole (as in a design)",[16861,16755],1]]},
 "proportionate":{"w":[["proportionate","adj","exhibiting equivalence or correspondence among constituents of an entity or between different entities",[11791],1]],"g":[36052]},
 "proposal":{"w":[["proposal","noun","something proposed (such as a plan or assumption)",[40974,1600,34470,6964],1],["proposal","noun","an offer of marriage",[18698,31944],1],["proposal","noun","the act of making a proposal",[31944],1]],"g":[40975,29676],"t":[29159]},
-"proposal of marriage":{"w":[["proposal of marriage","noun","an offer of marriage",[18698,31944],1]]}}
+"proposal of marriage":{"w":[["proposal of marriage","noun","an offer of marriage",[18698,31944],1]]},
+"propose":{"w":[["propose","verb","make a proposal, declare a plan for something",[23401,21948,22437],1],["propose","verb","present for consideration, examination, criticism, etc.",[21948,24450,23264],1],["propose","verb","propose or intend",[24811],1]],"g":[26062,31943,24455,628,18697,23143,22479,25329,25330,20808,34468]},
+"proposed":{"g":[8413],"t":[8717,8910,36626]},
+"proposer":{"w":[["proposer","noun","someone who advances a suggestion or proposal",[29375],1],["proposer","noun","(parliamentary procedure) someone who makes a formal motion",[30273,29375],1]]}}
