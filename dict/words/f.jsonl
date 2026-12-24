@@ -82,7 +82,7 @@
 {"id":"ms_Farhanah","k":"Farhanah","pos":["name"],"alt":["Farhana"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_faringitis","k":"faringitis","pos":["noun"],"ipa":"[fɛ.rin.d͡ʒai̯.tes]","ms":[{"def":"Radang tekak.","src":"manual"}],"en":[{"def":"pharyngitis","tag":["pathology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_farinks","k":"farinks","pos":["noun"],"ipa":"[fɛ.reŋks]","ms":[{"def":"Bahagian tekak di belakang mulut dan hidung.","src":"manual"}],"en":[{"def":"pharynx","tag":["anatomy","zootomy"],"src":"enwikt"}],"pri":8}
-{"id":"ms_Farisi","k":"Farisi","pos":["noun"],"en":[{"def":"Pharisee","note":"member of an ancient Jewish political party, social movement, etc","src":"enwikt"}],"pri":5}
+{"id":"ms_Farisi","k":"Farisi","pos":["noun"],"ms":[{"def":"Ahli golongan agama Yahudi zaman dahulu.","src":"manual"}],"en":[{"def":"Pharisee","note":"member of an ancient Jewish political party, social movement, etc","src":"enwikt"}],"pri":5}
 {"id":"ms_farisi","k":"farisi","pos":["noun"],"alt":["Farisi"],"ms":[{"def":"Ahli golongan agama Yahudi zaman dahulu.","src":"manual"}],"en":[{"def":"Pharisee","src":"enwikt"}],"pri":6}
 {"id":"ms_farmakodinamik","k":"farmakodinamik","pos":["noun"],"root":"dinamik","ms":[{"def":"Cabang farmakologi berkenaan kesan sesuatu ubat terhadap sistem-sistem dalam badan.","src":"mswikt"}],"pri":6}
 {"id":"ms_farmakokinetik","k":"farmakokinetik","pos":["noun"],"root":"kinetik","ms":[{"def":"Cabang farmakologi berkenaan kadar sesuatu ubat diperoleh, diproses dan dikumuhkan oleh badan.","src":"mswikt"},{"def":"Perihal atau kadar ubat diproses dalam badan.","src":"mswikt"}],"pri":6}
@@ -136,7 +136,7 @@
 {"id":"ms_femto-","k":"femto-","pos":["prefix"],"ms":[{"def":"Awalan bagi satu per seribu trilion.","src":"manual"}],"en":[{"def":"femto-","note":"prefix","src":"enwikt"}],"pri":8}
 {"id":"ms_femur","k":"femur","pos":["noun"],"ms":[{"def":"Tulang paha.","src":"manual"}],"en":[{"def":"thighbone","note":"femur","src":"enwikt"}],"syn":["tulang paha"],"pri":8}
 {"id":"ms_feng_syui","k":"feng syui","pos":["noun"],"en":[{"def":"feng shui","src":"wn"}],"pri":1}
-{"id":"ms_Feniks","k":"Feniks","pos":["noun"],"en":[{"def":"Phoenix","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Feniks","k":"Feniks","pos":["noun"],"ms":[{"def":"Burung dongeng yang hidup semula daripada abunya.","src":"manual"}],"en":[{"def":"Phoenix","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_fenol","k":"fenol","pos":["noun"],"ms":[{"def":"Sejenis bahan kimia organik terbitan benzena, C₆H₅OH.","tag":["kimia organik","tidak berbilang"],"src":"mswikt"},{"def":"Kumpulan berfungsi terdiri daripada gelang benzena yang memiliki satu atau lebih kumpulan hidroksil yang terikat terus dengannya.","tag":["kimia organik","berbilang"],"src":"mswikt"}],"en":[{"def":"phenol","src":"manual"}],"pri":19}
 {"id":"ms_fenomena","k":"fenomena","pos":["noun"],"ms":[{"def":"Kejadian atau gejala yang dapat diperhatikan.","src":"manual"}],"en":[{"def":"phenomenon","note":"observable fact or occurrence","src":"enwikt"}],"syn":["keajaiban","fenomenon"],"pri":30}
 {"id":"ms_fenomenon","k":"fenomenon","pos":["noun"],"en":[{"def":"phenomenon","src":"wn"}],"syn":["fenomena"],"pri":1}
@@ -200,9 +200,9 @@
 {"id":"ms_filsafat","k":"filsafat","pos":["noun"],"ms":[{"def":"Falsafah.","src":"manual"}],"en":[{"def":"philosophy (academic discipline)","tag":["Indonesia"],"src":"enwikt"}],"syn":["falsafah"],"pri":6}
 {"id":"ms_filsuf","k":"filsuf","pos":["noun"],"ms":[{"def":"Orang yang pakar dalam bidang falsafah; ahli falsafah.","src":"mswikt"}],"en":[{"def":"philosopher","note":"person devoted to studying philosophy","src":"enwikt"}],"pri":14}
 {"id":"ms_filum","k":"filum","pos":["noun"],"ms":[{"def":"Tingkat pengelasan benda hidup di bawah alam dan di atas kelas.","src":"manual"}],"en":[{"def":"phylum","src":"enwikt"}],"syn":["filamen"],"pri":24}
-{"id":"ms_Finiq","k":"Finiq","pos":["name"],"en":[{"def":"Phoenicia","note":"land of the Phoenicians","src":"enwikt"}],"pri":5}
+{"id":"ms_Finiq","k":"Finiq","pos":["name"],"ms":[{"def":"Negeri pedagang laut zaman purba di Lubnan.","src":"manual"}],"en":[{"def":"Phoenicia","note":"land of the Phoenicians","src":"enwikt"}],"pri":5}
 {"id":"ms_Finland","k":"Finland","pos":["name"],"ms":[{"def":"Sebuah negara di utara Eropah (negara Nord) dengan sempadan dengan Sweden, Norway dan Rusia.","src":"mswikt"}],"en":[{"def":"Finland","note":"Nordic country","src":"enwikt"},{"def":"Finnish","note":"of Finland","src":"enwikt"}],"pri":20}
-{"id":"ms_Finlandia","k":"Finlandia","pos":["noun"],"en":[{"def":"Finnish","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_Finlandia","k":"Finlandia","pos":["noun","name"],"ms":[{"def":"Negara Finland.","src":"manual","pos":"name"}],"en":[{"def":"Finnish","note":"language","src":"enwikt","pos":"noun"}],"pri":5}
 {"id":"ms_fiord","k":"fiord","pos":["noun"],"ms":[{"def":"Teluk sempit yang diapit tebing tinggi.","src":"manual"}],"en":[{"def":"fjord","note":"long, narrow, deep inlet","src":"enwikt"}],"pri":8}
 {"id":"ms_fiqah","k":"fiqah","pos":["noun"],"ms":[{"def":"Ilmu hukum Islam.","src":"manual"}],"en":[{"def":"fiqh","note":"Jurisprudence in the Islamic law","src":"enwikt"}],"pri":8}
 {"id":"ms_firasat","k":"firasat","pos":["noun"],"ms":[{"def":"Ilmu meramal kelakuan atau perkara yang akan berlaku.","src":"mswikt"},{"def":"Perasaan bahawa sesuatu perkara akan berlaku pada masa hadapan.","src":"mswikt"},{"def":"Tanda-tanda yang digunakan untuk meramal masa depan.","src":"mswikt"}],"en":[{"def":"premonition, intuition","src":"manual"},{"def":"physiognomy","src":"manual"}],"syn":["prarasa"],"pri":14}
@@ -323,7 +323,7 @@
 {"id":"ms_francaiskan","k":"francaiskan","pos":["verb"],"ipa":"[frɛn.t͡ʃai̯s.kan]","root":"francais","ms":[{"def":"Beri hak francais.","src":"manual"}],"en":[{"def":"to grant a franchise","tag":["transitive"],"src":"enwikt"},{"def":"to enfranchise","tag":["transitive"],"src":"enwikt"}],"pri":6}
 {"id":"ms_francaisor","k":"francaisor","pos":["noun"],"ipa":"[frɛn.t͡ʃai̯.sə(r)]","root":"francais","ms":[{"def":"Pemberi francais.","src":"manual"}],"en":[{"def":"a franchisor","src":"enwikt"}],"pri":8}
 {"id":"ms_Francis_Bacon","k":"Francis Bacon","pos":["noun"],"en":[{"def":"Bacon, 1st Baron Verulam, Baron Verulam","src":"wn"}],"pri":0}
-{"id":"ms_Frankfurt","k":"Frankfurt","pos":["name"],"en":[{"def":"Frankfurt","note":"Frankfurt-am-Main","src":"enwikt"}],"pri":5}
+{"id":"ms_Frankfurt","k":"Frankfurt","pos":["name"],"ms":[{"def":"Bandar pusat kewangan di Jerman.","src":"manual"}],"en":[{"def":"Frankfurt","note":"Frankfurt-am-Main","src":"enwikt"}],"pri":5}
 {"id":"ms_fransisasi","k":"fransisasi","pos":["noun"],"ms":[{"def":"Proses menjadikan bersifat Perancis.","src":"manual"}],"en":[{"def":"Frenchification","note":"act or action of Frenchifying, something Frenchified","src":"enwikt"}],"pri":8}
 {"id":"ms_fransium","k":"fransium","pos":["noun"],"ms":[{"def":"Unsur logam radioaktif, lambangnya Fr.","src":"manual"}],"en":[{"def":"francium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_frasa","k":"frasa","pos":["noun"],"ms":[{"def":"Kumpulan kata yang membentuk satu unit tetapi bukan ayat lengkap.","src":"manual"}],"en":[{"def":"phrase","note":"short written or spoken expression","src":"enwikt"}],"syn":["rangkai kata"],"pri":38}
@@ -342,7 +342,7 @@
 {"id":"ms_fuh","k":"fuh","pos":["intj"],"ipa":"[ˈfuh]","ms":[{"def":"Kata seru untuk menyatakan rasa lega atau kagum.","src":"manual"}],"en":[{"def":"an exclamation to express astonishment","src":"enwikt"},{"def":"exclamation to express relief from tension: phew, whew","src":"enwikt"}],"ex":[{"ms":"Fuh, laju Aziz kayuh basikal!","en":"Whew, Aziz pedals his bike fast!","src":"enwikt"},{"ms":"Fuh, nasib baik sempat tangkap telefon tercicir nak jatuh.","en":"Phew, got lucky grabbing my dropped phone from hitting the ground in time.","src":"enwikt"}],"pri":27}
 {"id":"ms_Fuji","k":"Fuji","pos":["noun"],"en":[{"def":"Fuji-san, Fujinoyama, Fujiyama","src":"wn"}],"pri":0}
 {"id":"ms_fukosa","k":"fukosa","pos":["noun"],"ms":[{"def":"Sejenis karbohidrat yang wujud dalam glikan.","tag":["karbohidrat"],"src":"mswikt"}],"pri":6}
-{"id":"ms_Fulanah","k":"Fulanah","pos":["noun"],"en":[{"def":"Jane Doe","note":"any unknown or anonymous female person","src":"enwikt"}],"pri":5}
+{"id":"ms_Fulanah","k":"Fulanah","pos":["noun"],"ms":[{"def":"Kata ganti nama perempuan yang tidak dikenali.","src":"manual"}],"en":[{"def":"Jane Doe","note":"any unknown or anonymous female person","src":"enwikt"}],"pri":5}
 {"id":"ms_fulkrum","k":"fulkrum","pos":["noun"],"ms":[{"def":"Titik sokongan tuas.","src":"manual"}],"en":[{"def":"fulcrum","note":"support about which a lever pivots","src":"enwikt"}],"pri":8}
 {"id":"ms_full","k":"full","pos":["adj"],"ms":[{"def":"Lengkap","src":"mswikt"},{"def":"Penuh","src":"mswikt"}],"pri":6}
 {"id":"ms_fulus","k":"fulus","pos":["noun"],"ms":[{"def":"Wang.","src":"manual"}],"en":[{"def":"copper coin","tag":["archaic"],"src":"enwikt"},{"def":"money","tag":["colloquial","slang"],"src":"enwikt"}],"syn":["doh","roti","kubis"],"pri":7}
@@ -354,7 +354,7 @@
 {"id":"ms_fungsional","k":"fungsional","pos":["adj"],"en":[{"def":"functional","src":"wn"}],"syn":["fungsi"],"pri":1}
 {"id":"ms_fungsionalisme","k":"fungsionalisme","pos":["noun"],"ms":[{"def":"Fahaman yang mementingkan fungsi.","src":"manual"}],"en":[{"def":"functionalism","note":"architecture","src":"enwikt"}],"pri":9}
 {"id":"ms_fungus","k":"fungus","pos":["noun"],"en":[{"def":"fungus","src":"wn"}],"syn":["kulat"],"pri":1}
-{"id":"ms_Furat","k":"Furat","pos":["name"],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
+{"id":"ms_Furat","k":"Furat","pos":["name"],"ms":[{"def":"Sungai Euphrates.","src":"manual"}],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
 {"id":"ms_fusi","k":"fusi","pos":["noun"],"en":[{"def":"fusion","src":"manual"}],"pri":2}
 {"id":"ms_futanari","k":"futanari","pos":["noun"],"ms":[{"def":"Watak dwijantina dalam komik dewasa Jepun.","src":"manual"}],"en":[{"def":"futanari (pornography genre featuring intersex characters)","src":"enwikt"},{"def":"futanari (intersex character in such works)","src":"enwikt"}],"pri":6}
 {"id":"ms_futuh","k":"futuh","pos":["noun"],"ms":[{"def":"Pembukaan","src":"mswikt"}],"pri":6}
@@ -363,4 +363,4 @@
 {"id":"ms_futurisme","k":"futurisme","pos":["noun"],"en":[{"def":"futurism","src":"wn"}],"pri":1}
 {"id":"ms_futuristik","k":"futuristik","pos":["adj"],"en":[{"def":"futurist, futuristic","src":"wn"}],"pri":1}
 {"id":"ms_fuyoh","k":"fuyoh","pos":["intj"],"ms":[{"def":"Wow; ungkapan untuk menunjukkan kekaguman seseorang individu kepada individu yang lain.","tag":["slanga"],"src":"mswikt"}],"en":[{"def":"an exclamation to express confirmation or admiration","src":"enwikt"}],"ex":[{"ms":"Fuyoh! Nasi lemak ini sangat sedap!","src":"mswikt","s":0},{"ms":"Fuyoh, lawa gila jaket denim kau!","en":"Fuyoh, your denim jacket is snazzy!","src":"enwikt"}],"pri":28}
-{"id":"ms_Fu_Yong","k":"Fu Yong","pos":["name"],"ipa":"/fu joŋ/","en":[{"def":"Seremban, a capital city in Negeri Sembilan, Malaysia","tag":["colloquial"],"src":"enwikt"}],"syn":["Seremban","Sungai Ujong"],"pri":5}
+{"id":"ms_Fu_Yong","k":"Fu Yong","pos":["name"],"ipa":"/fu joŋ/","ms":[{"def":"Nama Cina bagi Seremban.","src":"manual"}],"en":[{"def":"Seremban, a capital city in Negeri Sembilan, Malaysia","tag":["colloquial"],"src":"enwikt"}],"syn":["Seremban","Sungai Ujong"],"pri":5}

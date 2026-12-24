@@ -1,16 +1,16 @@
 {"id":"ms_E","k":"E","pos":["character"],"ipa":"[i]","ms":[{"def":"Huruf kelima dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 5 of the Malay alphabet","src":"enwikt"}],"pri":20}
 {"id":"ms_e","k":"e","pos":["character"],"ms":[{"def":"Huruf kelima dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 5 of the Malay alphabet","src":"enwikt"}],"pri":30}
-{"id":"ms_Ĕ","k":"Ĕ","pos":["character"],"ipa":"[ə]","en":[{"def":"the seventh letter of the 1927 – 1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}],"pri":6}
+{"id":"ms_Ĕ","k":"Ĕ","pos":["character"],"ipa":"[ə]","ms":[{"def":"Huruf dalam ejaan Rumi lama bagi bunyi e pepet.","src":"manual"}],"en":[{"def":"the seventh letter of the 1927 – 1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}],"pri":6}
 {"id":"ms_ĕ","k":"ĕ","pos":["character"],"ms":[{"def":"Huruf ketujuh dalam ejaan Melayu 1927 hingga 1972.","src":"manual"}],"en":[{"def":"the seventh letter of the 1927–1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}],"pri":8}
 {"id":"ms_ebonit","k":"ebonit","pos":["noun"],"ms":[{"def":"Getah hitam yang keras.","src":"manual"}],"en":[{"def":"ebonite","note":"product of vulcanizing rubber with sulfur","src":"enwikt"}],"pri":8}
 {"id":"ms_eceran","k":"eceran","pos":["adj"],"en":[{"def":"retail","tag":["Indonesian"],"src":"manual"}],"syn":["runcit"],"pri":1}
-{"id":"ms_Ecuador","k":"Ecuador","pos":["name"],"en":[{"def":"Ecuador","note":"country in South America","src":"enwikt"}],"pri":5}
+{"id":"ms_Ecuador","k":"Ecuador","pos":["name"],"ms":[{"def":"Sebuah negara di Amerika Selatan.","src":"manual"}],"en":[{"def":"Ecuador","note":"country in South America","src":"enwikt"}],"pri":5}
 {"id":"ms_e-dagang","k":"e-dagang","pos":["noun"],"en":[{"def":"e-commerce","src":"wn"}],"pri":1}
 {"id":"ms_edan","k":"edan","pos":["adj"],"en":[{"def":"crazy, mad","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_edar","k":"edar","pos":["verb"],"forms":["beredar","peredaran","pengedar","mengedar","pengedaran","mengedarkan","edaran","mengedari","diedar","diedari","diedarkan"],"ms":[{"def":"Bergerak mengelilingi sesuatu.","src":"manual"},{"def":"Sebarkan kepada orang ramai.","src":"manual"}],"en":[{"def":"to turn, to revolve","src":"enwikt"},{"def":"to oscillate, to circulate","src":"enwikt"},{"def":"to distribute","src":"enwikt"}],"pri":23}
 {"id":"ms_edaran","k":"edaran","pos":["noun"],"root":"edar","ms":[{"def":"Sesuatu yang diedarkan.","src":"manual"}],"en":[{"def":"circulation, distribution","src":"manual"},{"def":"circular","src":"manual"}],"pri":7}
 {"id":"ms_edema","k":"edema","pos":["noun"],"en":[{"def":"dropsy, edema, hydrops","src":"wn"}],"pri":1}
-{"id":"ms_Edinburgh","k":"Edinburgh","pos":["name"],"en":[{"def":"Edinburgh","note":"capital of Scotland","src":"enwikt"}],"pri":5}
+{"id":"ms_Edinburgh","k":"Edinburgh","pos":["name"],"ms":[{"def":"Ibu kota Scotland.","src":"manual"}],"en":[{"def":"Edinburgh","note":"capital of Scotland","src":"enwikt"}],"pri":5}
 {"id":"ms_edisi","k":"edisi","pos":["noun"],"alt":["edisyen"],"ms":[{"def":"Bentuk atau keluaran tertentu bagi sesuatu terbitan.","src":"manual"}],"en":[{"def":"edition","src":"enwikt"}],"syn":["cetakan"],"ex":[{"ms":"edisi terbatas","en":"limited edition","src":"enwikt"}],"pri":27}
 {"id":"ms_edit","k":"edit","pos":["verb"],"ipa":"[ɛ.dit]","forms":["pengedit","pengeditan","mengedit","diedit"],"ms":[{"def":"Sunting.","src":"manual"}],"en":[{"def":"to edit","src":"enwikt"}],"syn":["sunting"],"pri":8}
 {"id":"ms_editor","k":"editor","pos":["noun"],"ms":[{"def":"Penyunting.","src":"manual"}],"en":[{"def":"editor","note":"person who edits","src":"enwikt"}],"syn":["penyunting","pengarang"],"pri":16}
@@ -21,7 +21,7 @@
 {"id":"ms_efek","k":"efek","pos":["noun"],"ms":[{"def":"Kesan.","src":"manual"}],"en":[{"def":"effect","note":"special effect in film","src":"enwikt"}],"pri":8}
 {"id":"ms_efektif","k":"efektif","pos":["adj"],"en":[{"def":"effective, effectual, efficacious","tag":["Indonesian"],"src":"wn"}],"syn":["berkesan","mujarab"],"pri":2}
 {"id":"ms_eferen","k":"eferen","pos":["adj"],"ms":[{"def":"Membawa keluar dari pusat.","src":"manual"}],"en":[{"def":"efferent","note":"carrying away from","src":"enwikt"}],"pri":8}
-{"id":"ms_Efesus","k":"Efesus","pos":["name"],"en":[{"def":"Ephesus","note":"ancient city","src":"enwikt"}],"pri":5}
+{"id":"ms_Efesus","k":"Efesus","pos":["name"],"ms":[{"def":"Kota Yunani lama di Turki.","src":"manual"}],"en":[{"def":"Ephesus","note":"ancient city","src":"enwikt"}],"pri":5}
 {"id":"ms_efisien","k":"efisien","pos":["adj"],"ms":[{"def":"Cekap.","src":"manual"}],"en":[{"def":"efficient","note":"making good use of resources","src":"enwikt"}],"syn":["cekap","pandai"],"pri":9}
 {"id":"ms_efisiensi","k":"efisiensi","pos":["noun"],"ms":[{"def":"Kecekapan.","src":"manual"}],"en":[{"def":"efficiency","note":"extent to which a resource is used for the intended purpose","src":"enwikt"}],"pri":8}
 {"id":"ms_egalitarianisme","k":"egalitarianisme","pos":["noun"],"en":[{"def":"egalitarianism, equalitarianism","src":"wn"}],"pri":1}
@@ -174,7 +174,7 @@
 {"id":"ms_elipsis","k":"elipsis","pos":["noun"],"en":[{"def":"eclipsis, ellipsis","src":"wn"}],"pri":1}
 {"id":"ms_elipsoid","k":"elipsoid","pos":["noun"],"ms":[{"def":"Bentuk seperti bola yang bujur.","src":"manual"}],"en":[{"def":"ellipsoid","src":"enwikt"}],"pri":12}
 {"id":"ms_elir","k":"elir","pos":["adj"],"ms":[{"def":"Licin","tag":["Deli"],"src":"mswikt"}],"pri":2}
-{"id":"ms_Elisium","k":"Elisium","pos":["name"],"en":[{"def":"Elysium","note":"home of the blessed after death in Greek and Roman mythology","src":"enwikt"}],"pri":5}
+{"id":"ms_Elisium","k":"Elisium","pos":["name"],"ms":[{"def":"Syurga dalam mitos Yunani.","src":"manual"}],"en":[{"def":"Elysium","note":"home of the blessed after death in Greek and Roman mythology","src":"enwikt"}],"pri":5}
 {"id":"ms_elit","k":"elit","pos":["noun"],"forms":["mengelit"],"ms":[{"def":"Golongan terpilih dalam masyarakat.","src":"manual"}],"en":[{"def":"elite","src":"enwikt"}],"pri":14}
 {"id":"ms_elitis","k":"elitis","pos":["noun"],"en":[{"def":"elitist","src":"manual"}],"pri":1}
 {"id":"ms_elk","k":"elk","pos":["noun"],"ms":[{"def":"Sejenis rusa besar yang menetap di Amerika Utara, Eropah Utara dan Asia Utara.","src":"mswikt"}],"en":[{"def":"moose","note":"largest member of the deer family (Alces alces)","src":"enwikt"}],"pri":14}
@@ -184,7 +184,7 @@
 {"id":"ms_elok-elok","k":"elok-elok","pos":["adv","phrase"],"root":"elok","ms":[{"def":"Dengan cara yang baik atau berhati-hati.","src":"manual","pos":"adv"}],"en":[{"def":"in a good manner; properly","src":"enwikt","pos":"adv"},{"def":"Used to wish someone well upon parting; have a good one","src":"enwikt","pos":"phrase"}],"ex":[{"ms":"Baca skrip kau elok-elok.","en":"Read your script properly.","src":"enwikt"},{"ms":"Jumpa lagi, elok-elok.","en":"See you, have a good one.","src":"enwikt"}],"pri":35}
 {"id":"ms_elokkan","k":"elokkan","pos":["verb"],"ipa":"[e.loʔ.kan]","root":"elok","en":[{"def":"infinitive of mengelokkan","of":"mengelokkan","src":"enwikt"}],"pri":2}
 {"id":"ms_elop","k":"elop","pos":["verb"],"ms":[{"def":"Masuk","tag":["Deli"],"src":"mswikt"}],"pri":2}
-{"id":"ms_Elsagate","k":"Elsagate","pos":["name"],"en":[{"def":"Elsagate","note":"Internet controversy","src":"enwikt"}],"pri":5}
+{"id":"ms_Elsagate","k":"Elsagate","pos":["name"],"ms":[{"def":"Isu video tidak sesuai yang disamarkan sebagai video kanak-kanak.","src":"manual"}],"en":[{"def":"Elsagate","note":"Internet controversy","src":"enwikt"}],"pri":5}
 {"id":"ms_elusi","k":"elusi","pos":["noun"],"ms":[{"def":"Proses mengeluarkan bahan yang terserap dengan pelarut.","src":"manual"}],"en":[{"def":"elution","note":"process of separating solvent and dissolved material","src":"enwikt"}],"pri":8}
 {"id":"ms_-em-","k":"-em-","pos":["infix"],"ipa":"/əm/","ms":[{"def":"Sisipan yang membentuk kata baharu, biasanya dengan makna banyak atau berulang.","src":"manual"}],"en":[{"def":"used to form a numeral (set, many, or various)","src":"enwikt"},{"def":"used to form an adjective (repeatedly or continuously)","src":"enwikt"},{"def":"verbal infix marking actor or active voice","tag":["fossilised","historically"],"src":"enwikt"}],"pri":6}
 {"id":"ms_em","k":"em","pos":["noun"],"ms":[{"def":"Nama huruf M.","src":"manual"}],"en":[{"def":"em","note":"name of the letter M, m","src":"enwikt"}],"pri":8}
@@ -249,17 +249,17 @@
 {"id":"ms_empat_ribu","k":"empat ribu","pos":["num"],"ipa":"/əmpat ribu/","ms":[{"def":"Bilangan bersamaan empat kali seribu.","src":"manual"}],"en":[{"def":"four thousand","src":"enwikt"}],"pri":8}
 {"id":"ms_empat_segi","k":"empat segi","ms":[{"def":"Rajah yang mempunyai empat sisi.","src":"manual"}],"en":[{"def":"quadrilateral; four-sided shape","src":"enwikt"}],"syn":["empat persegi","persegi"],"pri":7,"pos":["noun"]}
 {"id":"ms_empayar","k":"empayar","pos":["noun"],"forms":["berempayar"],"comp":["Empayar Rom"],"ms":[{"def":"Kawasan politik luas yang di bawah pemerintahan seseorang.","src":"mswikt"},{"def":"Pemerintahan yang mempunyai maharaja sebagai ketua negara.","src":"mswikt"},{"def":"Satu kumpulan syarikat yang berpengaruh ke atas sesuatu bidang kegiatan tertentu.","src":"mswikt"}],"en":[{"def":"empire","src":"enwikt"}],"pri":32}
-{"id":"ms_Empayar_Afrika_Tengah","k":"Empayar Afrika Tengah","pos":["name"],"en":[{"def":"Central African Empire","src":"enwikt"}],"pri":5}
+{"id":"ms_Empayar_Afrika_Tengah","k":"Empayar Afrika Tengah","pos":["name"],"ms":[{"def":"Nama Republik Afrika Tengah dari tahun 1976 hingga 1979.","src":"manual"}],"en":[{"def":"Central African Empire","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_British","k":"Empayar British","pos":["name"],"ms":[{"def":"Semua tanah jajahan yang pernah diperintah Britain.","src":"manual"}],"en":[{"def":"British Empire","note":"United Kingdom and its colonial empire(s)","src":"enwikt"}],"pri":6}
 {"id":"ms_Empayar_Byzantine","k":"Empayar Byzantine","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
-{"id":"ms_Empayar_Jerman","k":"Empayar Jerman","pos":["name"],"en":[{"def":"German Empire","note":"Germany between 1871 and 1918","src":"enwikt"}],"pri":5}
+{"id":"ms_Empayar_Jerman","k":"Empayar Jerman","pos":["name"],"ms":[{"def":"Negara Jerman dari tahun 1871 hingga 1918.","src":"manual"}],"en":[{"def":"German Empire","note":"Germany between 1871 and 1918","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_Parsi","k":"Empayar Parsi","pos":["noun"],"en":[{"def":"Persia, Persian Empire","src":"wn"}],"syn":["Persia","Parsi","Persian Empire"],"pri":0}
 {"id":"ms_Empayar_Rom","k":"Empayar Rom","pos":["name"],"ms":[{"def":"Empayar besar yang berpusat di Rom.","src":"manual"}],"en":[{"def":"Roman Empire","note":"ancient Latin empire","src":"enwikt"}],"pri":6}
 {"id":"ms_Empayar_Rom_Barat","k":"Empayar Rom Barat","pos":["noun"],"en":[{"def":"Western Empire, Western Roman Empire","src":"wn"}],"syn":["Western Empire","Western Roman Empire"],"pri":0}
 {"id":"ms_Empayar_Rom_Timur","k":"Empayar Rom Timur","pos":["noun"],"en":[{"def":"Byzantium, Byzantine Empire, Eastern Roman Empire","src":"wn"}],"pri":0}
-{"id":"ms_Empayar_Rusia","k":"Empayar Rusia","pos":["name"],"en":[{"def":"Russian Empire","note":"state","src":"enwikt"}],"pri":5}
+{"id":"ms_Empayar_Rusia","k":"Empayar Rusia","pos":["name"],"ms":[{"def":"Negara Rusia yang diperintah tsar hingga tahun 1917.","src":"manual"}],"en":[{"def":"Russian Empire","note":"state","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_Suci_Rom","k":"Empayar Suci Rom","pos":["noun"],"en":[{"def":"Holy Roman Empire","src":"wn"}],"pri":0}
-{"id":"ms_Empayar_Uthmaniyah","k":"Empayar Uthmaniyah","pos":["name"],"en":[{"def":"Ottoman Empire","note":"Turkish empire","src":"enwikt"}],"pri":5}
+{"id":"ms_Empayar_Uthmaniyah","k":"Empayar Uthmaniyah","pos":["name"],"ms":[{"def":"Empayar Turki yang berakhir pada tahun 1922.","src":"manual"}],"en":[{"def":"Ottoman Empire","note":"Turkish empire","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_Uthmaniyyah","k":"Empayar Uthmaniyyah","pos":["noun"],"en":[{"def":"Ottoman Empire, Turkish Empire","src":"wn"}],"syn":["Ottoman Empire","Turkish Empire"],"pri":0}
 {"id":"ms_empedal","k":"empedal","pos":["noun"],"alt":["ĕmpĕdal"],"ms":[{"def":"Bentuk lain bagi \"hempedal\".","src":"manual"}],"en":[{"def":"nonstandard form of hempedal","tag":["anatomy"],"src":"enwikt","of":"hempedal"}],"pri":6}
 {"id":"ms_empedu","k":"empedu","pos":["noun"],"en":[{"def":"gall, bile","src":"wn","tag":["Indonesian"]}],"syn":["hempedu"],"pri":1}
@@ -356,7 +356,7 @@
 {"id":"ms_Enjin_Wankel","k":"Enjin Wankel","pos":["noun"],"en":[{"def":"Wankel engine, Wankel rotary engine, epitrochoidal engine","src":"wn"}],"pri":0}
 {"id":"ms_enjin_wap","k":"enjin wap","pos":["noun"],"en":[{"def":"steam engine","src":"wn"}],"pri":1}
 {"id":"ms_enklaf","k":"enklaf","pos":["noun"],"en":[{"def":"enclave","src":"wn"}],"pri":1}
-{"id":"ms_Enos","k":"Enos","pos":["name"],"en":[{"def":"Enos","note":"biblical character","src":"enwikt"}],"pri":5}
+{"id":"ms_Enos","k":"Enos","pos":["name"],"ms":[{"def":"Cucu Nabi Adam menurut Alkitab.","src":"manual"}],"en":[{"def":"Enos","note":"biblical character","src":"enwikt"}],"pri":5}
 {"id":"ms_-ens","k":"-ens","pos":["suffix"],"ipa":"[-əns]","ms":[{"def":"Akhiran pembentuk kata nama pada kata pinjaman.","src":"manual"}],"en":[{"def":"-ence","tag":["non-productive"],"src":"enwikt"}],"pri":8}
 {"id":"ms_ensefalitis","k":"ensefalitis","pos":["noun"],"ms":[{"def":"Radang otak.","src":"manual"}],"en":[{"def":"encephalitis","note":"inflammation of the brain","src":"enwikt"}],"pri":8}
 {"id":"ms_ensembel","k":"ensembel","pos":["noun"],"ms":[{"def":"Kumpulan pemuzik atau penari.","src":"manual"}],"en":[{"def":"ensemble","note":"piece for several instrumentalists or vocalists","src":"enwikt"}],"pri":8}
@@ -418,14 +418,14 @@
 {"id":"ms_ereksi","k":"ereksi","pos":["noun"],"ms":[{"def":"Keadaan zakar menjadi keras.","src":"manual"}],"en":[{"def":"erection","note":"rigid state of penis or clitoris","src":"enwikt"}],"pri":8}
 {"id":"ms_ergometer","k":"ergometer","pos":["noun"],"ms":[{"def":"Alat mengukur kerja otot.","src":"manual"}],"en":[{"def":"ergometer","note":"dynamometer used for muscles","src":"enwikt"}],"pri":8}
 {"id":"ms_ergonomik","k":"ergonomik","pos":["adj","noun"],"ms":[{"def":"Direka supaya selesa dan selamat digunakan.","src":"manual","pos":"adj"}],"en":[{"def":"ergonomic","note":"of, or relating to the science of ergonomics","src":"enwikt","pos":"adj"},{"def":"ergonomics","note":"science of the design of equipment","src":"enwikt","pos":"noun"}],"pri":10}
-{"id":"ms_Eris","k":"Eris","pos":["name"],"en":[{"def":"Eris","note":"dwarf planet","src":"enwikt"}],"pri":5}
+{"id":"ms_Eris","k":"Eris","pos":["name"],"ms":[{"def":"Planet kerdil yang jauh dari Matahari.","src":"manual"}],"en":[{"def":"Eris","note":"dwarf planet","src":"enwikt"}],"pri":5}
 {"id":"ms_Eritrea","k":"Eritrea","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Timur.","src":"mswikt"}],"en":[{"def":"Eritrea","note":"country in Eastern Africa","src":"enwikt"}],"pri":9}
 {"id":"ms_eritrosit","k":"eritrosit","pos":["noun"],"en":[{"def":"RBC, erythrocyte, red blood cell","src":"wn"}],"pri":1}
 {"id":"ms_e-rokok","k":"e-rokok","pos":["noun"],"ms":[{"def":"Alat elektronik yang mengeluarkan wap untuk dihisap.","src":"manual"}],"en":[{"def":"electronic cigarette","src":"enwikt"}],"pri":8}
 {"id":"ms_Eropah","k":"Eropah","pos":["name"],"ipa":"[e.ro.pah]","ms":[{"def":"Sebuah benua di kawasan utara Bumi, secara khususnya di utara Afrika.","src":"mswikt"}],"en":[{"def":"Europe","src":"enwikt"}],"pri":36}
-{"id":"ms_Eropah_Barat","k":"Eropah Barat","pos":["name"],"en":[{"def":"Western Europe","src":"enwikt"}],"pri":5}
-{"id":"ms_Eropah_Tengah","k":"Eropah Tengah","pos":["name"],"en":[{"def":"Central Europe","note":"geographical region in the center of Europe","src":"enwikt"}],"pri":5}
-{"id":"ms_Eropah_Timur","k":"Eropah Timur","pos":["name"],"en":[{"def":"Eastern Europe","src":"enwikt"}],"pri":5}
+{"id":"ms_Eropah_Barat","k":"Eropah Barat","pos":["name"],"ms":[{"def":"Negara-negara di barat Eropah.","src":"manual"}],"en":[{"def":"Western Europe","src":"enwikt"}],"pri":5}
+{"id":"ms_Eropah_Tengah","k":"Eropah Tengah","pos":["name"],"ms":[{"def":"Negara-negara di tengah Eropah.","src":"manual"}],"en":[{"def":"Central Europe","note":"geographical region in the center of Europe","src":"enwikt"}],"pri":5}
+{"id":"ms_Eropah_Timur","k":"Eropah Timur","pos":["name"],"ms":[{"def":"Negara-negara di timur Eropah.","src":"manual"}],"en":[{"def":"Eastern Europe","src":"enwikt"}],"pri":5}
 {"id":"ms_Eropah_Utara","k":"Eropah Utara","pos":["noun"],"en":[{"def":"northern Europe","src":"wn"}],"syn":["Eropa Utara"],"pri":0}
 {"id":"ms_Eropa_Utara","k":"Eropa Utara","pos":["noun"],"en":[{"def":"northern Europe","src":"wn","tag":["Indonesian"]}],"syn":["Eropah Utara"],"pri":0}
 {"id":"ms_eropium","k":"eropium","pos":["noun"],"ms":[{"def":"Unsur logam nadir bumi, lambangnya Eu.","src":"manual"}],"en":[{"def":"europium","note":"chemical element","src":"enwikt"}],"pri":8}
@@ -440,7 +440,7 @@
 {"id":"ms_es","k":"es","pos":["noun"],"ms":[{"def":"Nama huruf S.","src":"manual"},{"def":"Ais.","src":"manual"}],"en":[{"def":"name of the letter S","src":"enwikt"},{"def":"ice","tag":["Riau"],"src":"enwikt"}],"syn":["sin","air batu","ais"],"pri":15}
 {"id":"ms_esa","k":"esa","pos":["num","adj"],"ipa":"/əsə/","forms":["sa","keesaan"],"comp":["Maha Esa"],"alt":["ĕsă"],"ms":[{"def":"Satu; 1","src":"mswikt","pos":"num"},{"def":"Tunggal; hanya secara sendiri atau ada satu","src":"mswikt","pos":"adj"}],"en":[{"def":"synonym of satu (one)","tag":["archaic"],"src":"enwikt","of":"satu","pos":"num"},{"def":"(particulary for the Islamic God) one, sole","src":"enwikt","pos":"adj"}],"syn":["tunggal","satu"],"pri":37}
 {"id":"ms_ĕsă","k":"ĕsă","pos":["num"],"ms":[{"def":"Ejaan lama bagi \"esa\".","src":"manual"}],"en":[{"def":"obsolete spelling of esa","tag":["pre-1972"],"src":"enwikt","of":"esa"}],"pri":8}
-{"id":"ms_Esau","k":"Esau","pos":["name"],"en":[{"def":"Esau","note":"son of Isaac and Rebekah","src":"enwikt"}],"pri":5}
+{"id":"ms_Esau","k":"Esau","pos":["name"],"ms":[{"def":"Abang kembar Nabi Yaakub.","src":"manual"}],"en":[{"def":"Esau","note":"son of Isaac and Rebekah","src":"enwikt"}],"pri":5}
 {"id":"ms_esbok","k":"esbok","pos":["noun"],"ms":[{"def":"Peti sejuk","tag":["dialek"],"src":"mswikt"}],"pri":2}
 {"id":"ms_escudo","k":"escudo","pos":["noun"],"ms":[{"def":"Mata wang lama Portugal.","src":"manual"}],"en":[{"def":"escudo","note":"former currency of Portugal","src":"enwikt"}],"pri":8}
 {"id":"ms_esei","k":"esei","pos":["noun"],"en":[{"def":"essay","src":"wn"}],"syn":["karangan"],"pri":2}
@@ -504,9 +504,9 @@
 {"id":"ms_euglena","k":"euglena","pos":["noun"],"en":[{"def":"euglena","src":"wn"}],"pri":1}
 {"id":"ms_Eukaris","k":"Eukaris","pos":["noun"],"en":[{"def":"Eucharist, Liturgy, Lord's Supper","src":"wn"}],"syn":["Perjamuan Tuhan"],"pri":0}
 {"id":"ms_eulogi","k":"eulogi","pos":["noun"],"en":[{"def":"eulogy","src":"manual"}],"pri":1}
-{"id":"ms_Euphrates","k":"Euphrates","pos":["name"],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
+{"id":"ms_Euphrates","k":"Euphrates","pos":["name"],"ms":[{"def":"Sungai besar di Turki, Syria dan Iraq.","src":"manual"}],"en":[{"def":"Euphrates","note":"river in West Asia","src":"enwikt"}],"pri":5}
 {"id":"ms_Eurasia","k":"Eurasia","pos":["name"],"ms":[{"def":"Benua Eropah dan Asia.","src":"manual"}],"en":[{"def":"Eurasia","note":"the largest landmass on Earth, consisting of Europe and Asia","src":"enwikt"}],"pri":9}
-{"id":"ms_Euro-","k":"Euro-","pos":["prefix"],"en":[{"def":"Euro-","note":"pertaining to Europe","src":"enwikt"}],"pri":5}
+{"id":"ms_Euro-","k":"Euro-","pos":["prefix"],"ms":[{"def":"Awalan yang berkaitan dengan Eropah.","src":"manual"}],"en":[{"def":"Euro-","note":"pertaining to Europe","src":"enwikt"}],"pri":5}
 {"id":"ms_euro","k":"euro","pos":["noun"],"ms":[{"def":"Mata wang Kesatuan Eropah.","src":"manual"}],"en":[{"def":"euro","note":"currency unit of the European Monetary Union","src":"enwikt"}],"pri":8}
 {"id":"ms_europium","k":"europium","pos":["noun"],"ipa":"[europiom]","ms":[{"def":"Unsur logam nadir bumi, lambangnya Eu.","src":"manual"}],"en":[{"def":"europium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_Eurovision","k":"Eurovision","pos":["name"],"ms":[{"def":"Pertandingan lagu tahunan antara negara Eropah.","src":"manual"}],"en":[{"def":"Eurovision","note":"television network","src":"enwikt"}],"pri":6}

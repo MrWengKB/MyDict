@@ -9,7 +9,7 @@
 {"id":"ms_Gabon","k":"Gabon","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Gabon","src":"manual"}],"pri":5}
 {"id":"ms_gabung","k":"gabung","pos":["verb"],"forms":["gabungan","penggabungan","menggabungkan","bergabung","menggabung"],"ms":[{"def":"Membentuk satu benda atau kumpulan besar bersama-sama daripada dua atau lebih kumpulan kecil.","src":"mswikt"},{"def":"Menuruti atau menyertai suatu kelompok.","src":"mswikt"}],"en":[{"def":"to combine","src":"enwikt"}],"pri":34}
 {"id":"ms_gabungan","k":"gabungan","pos":["noun"],"root":"gabung","ms":[{"def":"Dua atau lebih benda atau perkara yang bergabung dalam kumpulan.","src":"mswikt"}],"en":[{"def":"combination","note":"mathematics: one or more elements selected without regard of the order","src":"enwikt"},{"def":"coalition","note":"group of organizations","src":"enwikt"},{"def":"confederation","note":"union or alliance","src":"enwikt"}],"pri":53}
-{"id":"ms_Gabungan_Switzerland","k":"Gabungan Switzerland","pos":["name"],"en":[{"def":"Swiss Confederation","note":"official name of Switzerland","src":"enwikt"}],"pri":5}
+{"id":"ms_Gabungan_Switzerland","k":"Gabungan Switzerland","pos":["name"],"ms":[{"def":"Nama rasmi negara Switzerland.","src":"manual"}],"en":[{"def":"Swiss Confederation","note":"official name of Switzerland","src":"enwikt"}],"pri":5}
 {"id":"ms_gabus","k":"gabus","pos":["noun"],"ms":[{"def":"Bahan ringan daripada kulit pokok yang dibuat penyumbat.","src":"manual"}],"en":[{"def":"cork","note":"phellem of the cork oak","src":"enwikt"}],"pri":11}
 {"id":"ms_gad","k":"gad","pos":["noun"],"en":[{"def":"guard","src":"manual"}],"pri":1}
 {"id":"ms_gada","k":"gada","pos":["noun"],"en":[{"def":"club, mace, cudgel","src":"manual"}],"syn":["belantan"],"pri":2}
@@ -30,7 +30,7 @@
 {"id":"ms_gaek","k":"gaek","pos":["adj","noun"],"ms":[{"def":"Orang tua","tag":["Siak"],"src":"mswikt","pos":"adj"},{"def":"Sebutan atau panggilan untuk orang tua, terutamanya ibu atau ayah; orang tua, ibu bapa","tag":["Pekanbaru"],"src":"mswikt","pos":"noun"}],"ex":[{"ms":"Minta izin dulu kat gaek sebelum nak pergi jalan.","src":"mswikt","s":1}],"pri":5}
 {"id":"ms_gagah","k":"gagah","pos":["adj"],"forms":["kegagahan","menggagahi","bergagah-gagahan","digagahi","digagahkan","menggagah","menggagahkan"],"ms":[{"def":"Kuat dan berani.","src":"manual"}],"en":[{"def":"gallant; brave; strong; mighty","src":"enwikt"}],"pri":30}
 {"id":"ms_gagah_berani","k":"gagah berani","pos":["adj"],"en":[{"def":"brave, courageous","src":"wn"}],"syn":["gagah"],"pri":2}
-{"id":"ms_Gagak","k":"Gagak","pos":["name"],"en":[{"def":"Corvus","note":"constellation of the southern sky","src":"enwikt"}],"pri":5}
+{"id":"ms_Gagak","k":"Gagak","pos":["name"],"ms":[{"def":"Buruj Corvus.","src":"manual"}],"en":[{"def":"Corvus","note":"constellation of the southern sky","src":"enwikt"}],"pri":5}
 {"id":"ms_gagak","k":"gagak","pos":["noun"],"ipa":"/ɡaɡaʔ/","ms":[{"def":"Sejenis burung berwarna hitam di bawah genus Corvus.","src":"mswikt"}],"en":[{"def":"crow (any bird of the genus Corvus)","src":"enwikt"}],"pri":15}
 {"id":"ms_gagal","k":"gagal","pos":["verb"],"forms":["kegagalan","menggagalkan"],"ms":[{"def":"Tidak berjaya; tidak menepati kehendak minimum atau yang diingini.","tag":["tak transitif"],"src":"mswikt"}],"en":[{"def":"to fail","src":"enwikt"}],"ant":["lulus"],"ex":[{"ms":"Dia gagal dalam ujian lagi.","en":"He fails the test again.","src":"enwikt"}],"pri":48}
 {"id":"ms_gagal_jantung_kongestif","k":"gagal jantung kongestif","ms":[{"def":"Keadaan jantung lemah sehingga cecair terkumpul.","src":"manual"}],"en":[{"def":"congestive heart failure","src":"enwikt"}],"pri":6,"pos":["noun"]}
@@ -77,7 +77,7 @@
 {"id":"ms_galeri","k":"galeri","pos":["noun"],"ipa":"[ɡɛ.lə.ri]","ms":[{"def":"Tempat mempamerkan hasil seni.","src":"manual"}],"en":[{"def":"a building or room for displaying works of art and others; a gallery","src":"enwikt"}],"syn":["balai"],"pri":10}
 {"id":"ms_gali","k":"gali","pos":["verb"],"forms":["galian","penggali","penggalian","menggali","bergali","digali","gali-galian","menggali-gali","tergali"],"alt":["kali"],"ms":[{"def":"Korek tanah untuk membuat lubang.","src":"manual"}],"en":[{"def":"to dig (to move hard-packed earth out of the way)","src":"enwikt"}],"syn":["korek"],"pri":24}
 {"id":"ms_galian","k":"galian","pos":["noun"],"root":"gali","alt":["kelian"],"ms":[{"def":"Sebarang bahan yang dapat ditemui apabila tanah digali.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"mineral","src":"enwikt"},{"def":"alluvial mine; surface-mine","src":"enwikt"}],"syn":["logam","mineral"],"pri":32}
-{"id":"ms_Galilea","k":"Galilea","pos":["name"],"en":[{"def":"Galilee","note":"region of northern Israel","src":"enwikt"}],"pri":5}
+{"id":"ms_Galilea","k":"Galilea","pos":["name"],"ms":[{"def":"Kawasan di utara Palestin.","src":"manual"}],"en":[{"def":"Galilee","note":"region of northern Israel","src":"enwikt"}],"pri":5}
 {"id":"ms_galir","k":"galir","pos":["noun","adj"],"forms":["menggalirkan"],"ms":[{"def":"Longgar atau lancar bercakap.","src":"manual","pos":"adj"}],"en":[{"def":"loose because of wear","tag":["of a key or screw"],"src":"enwikt","pos":"noun"},{"def":"not tight","src":"enwikt","pos":"noun"},{"def":"fluent or glib in speech","tag":["figurative"],"src":"enwikt","pos":"noun"},{"def":"able to move quickly and easily; agile","src":"enwikt","pos":"noun"}],"pri":9}
 {"id":"ms_galisisme","k":"galisisme","pos":["noun"],"ms":[{"def":"Kata atau gaya Perancis dalam bahasa lain.","src":"manual"}],"en":[{"def":"Gallicism","note":"a loanword borrowed from French","src":"enwikt"}],"pri":8}
 {"id":"ms_galium","k":"galium","pos":["noun"],"ipa":"[ɡaliom]","ms":[{"def":"Sejenis unsur kimia logam dengan nombor atom 31.","src":"mswikt"}],"en":[{"def":"gallium (chemical element)","src":"enwikt"}],"pri":14}
@@ -132,7 +132,7 @@
 {"id":"ms_gandul","k":"gandul","pos":["noun"],"ms":[{"def":"Betik; papaya","tag":["Selangor"],"src":"mswikt"}],"pri":6}
 {"id":"ms_gandum","k":"gandum","pos":["noun"],"comp":["tepung gandum"],"alt":["gandoem"],"ms":[{"def":"Bijirin yang dikisar menjadi tepung untuk membuat roti.","src":"manual"}],"en":[{"def":"wheat","src":"enwikt"}],"syn":["terigu"],"pri":26}
 {"id":"ms_gang","k":"gang","pos":["noun"],"en":[{"def":"alley, lane","src":"manual"},{"def":"gang","src":"manual"}],"pri":1}
-{"id":"ms_Gangga","k":"Gangga","pos":["name"],"en":[{"def":"Ganges, a river in South Asia","src":"enwikt"}],"syn":["Ganges"],"pri":5}
+{"id":"ms_Gangga","k":"Gangga","pos":["name"],"ms":[{"def":"Sungai suci orang Hindu di India.","src":"manual"}],"en":[{"def":"Ganges, a river in South Asia","src":"enwikt"}],"syn":["Ganges"],"pri":5}
 {"id":"ms_ganggang","k":"ganggang","pos":["noun"],"ipa":"/ɡaŋ.ɡaŋ/","forms":["mengganggangkan"],"ms":[{"def":"Alga.","src":"manual"}],"en":[{"def":"algae","src":"enwikt"},{"def":"water plant","src":"enwikt"}],"syn":["alga","rumpair"],"pri":7}
 {"id":"ms_ganggu","k":"ganggu","pos":["verb"],"ipa":"[ɡaŋ.ɡu]","forms":["gangguan","mengganggu","terganggu","penggangguan","pengganggu","diganggu"],"comp":["gangguan seksual","gangguan mental","gangguan emosi"],"ms":[{"def":"Usik atau kacau.","src":"manual"}],"en":[{"def":"to disturb; to bother; to interfere; to annoy (to interrupt someone's peace, attention, or activity)","src":"enwikt"}],"syn":["kacau","usik"],"ex":[{"ms":"Tolong jangan ganggu saya sedang belajar.","en":"Please do not disturb me while I am studying.","src":"enwikt"},{"ms":"Bunyi bising itu ganggu tidur saya.","en":"That loud noise disturbs my sleep.","src":"enwikt"}],"pri":32}
 {"id":"ms_gangguan","k":"gangguan","pos":["noun"],"root":"ganggu","comp":["gangguan seksual","gangguan mental","gangguan bekalan","gangguan fikiran"],"ms":[{"def":"Apa-apa perkara yang mengganggu sesuatu.","src":"mswikt"},{"def":"Apa-apa perkara yang terbit daripada perbuatan ganggu.","src":"mswikt"},{"def":"Suatu keadaan kesihatan pada jasmani atau jiwa yang tidak betul.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"an act of disturbing or bothering","src":"enwikt"},{"def":"an annoyance or nuisance","src":"enwikt"},{"def":"a hindrance","src":"enwikt"},{"def":"an impairment","src":"enwikt"},{"def":"a disorder","tag":["medicine"],"src":"enwikt"}],"syn":["usikan","godaan","halangan","rintangan"],"ex":[{"ms":"gangguan mental","en":"mental disorder","src":"enwikt"}],"pri":47}
@@ -182,7 +182,7 @@
 {"id":"ms_garing","k":"garing","pos":["adj"],"ms":[{"def":"Rangup kerana digoreng atau dibakar.","src":"manual"}],"en":[{"def":"crispy","src":"enwikt"}],"syn":["rangup"],"ex":[{"ms":"Ayam goreng ini garing.","en":"This fried chicken is crispy.","src":"enwikt"}],"pri":21}
 {"id":"ms_garis","k":"garis","pos":["noun"],"ipa":"[ˈɡarɪs -es]","forms":["garisan","bergaris","menggaris","menggariskan","penggaris"],"ms":[{"def":"Suatu tanda di permukaan yang bermula dari satu titik ke suatu titik akhir.","src":"mswikt"},{"def":"Tetapan yang tidak sepatutnya dilanggar atau ditembusi; batasan, had.","src":"mswikt"},{"def":"Sempadan kawasan pertahanan (cth. kubu).","tag":["ketenteraan"],"src":"mswikt"}],"en":[{"def":"line, dash, stripe","src":"enwikt"},{"def":"limit","src":"enwikt"}],"pri":56}
 {"id":"ms_garisan","k":"garisan","pos":["noun"],"root":"garis","ms":[{"def":"Kumpulan titik selari atau sebaris yang bersambung.","tag":["geometri"],"src":"mswikt"}],"en":[{"def":"linear","note":"of or relating to lines","src":"enwikt"},{"def":"line","note":"path through two or more points, threadlike mark","src":"enwikt"}],"pri":56}
-{"id":"ms_Garisan_Antartik","k":"Garisan Antartik","pos":["name"],"en":[{"def":"Antarctic Circle","note":"geographical line","src":"enwikt"}],"pri":5}
+{"id":"ms_Garisan_Antartik","k":"Garisan Antartik","pos":["name"],"ms":[{"def":"Garis lintang yang mengelilingi Antartika.","src":"manual"}],"en":[{"def":"Antarctic Circle","note":"geographical line","src":"enwikt"}],"pri":5}
 {"id":"ms_Garisan_Artik","k":"Garisan Artik","pos":["noun"],"en":[{"def":"Arctic Circle","src":"wn"}],"pri":0}
 {"id":"ms_garisan_bujur","k":"garisan bujur","ms":[{"def":"Garis khayalan dari utara ke selatan pada peta.","src":"manual"}],"en":[{"def":"longitude","src":"enwikt"}],"syn":["membujur","longitud"],"pri":8,"pos":["noun"]}
 {"id":"ms_Garisan_Jadi","k":"Garisan Jadi","pos":["name"],"ms":[{"def":"Garis lintang 23.5 darjah di selatan Khatulistiwa.","src":"manual"}],"en":[{"def":"Tropic of Capricorn","note":"the parallel south of the equator, marking the boundary of the tropics","src":"enwikt"}],"pri":6}
@@ -273,7 +273,7 @@
 {"id":"ms_gaya_rangkak","k":"gaya rangkak","pos":["noun"],"ms":[{"def":"Gaya berenang dengan tangan silih berganti.","src":"manual"}],"en":[{"def":"crawl","note":"swimming stroke","src":"enwikt"}],"pri":8}
 {"id":"ms_gayat","k":"gayat","pos":["adj"],"en":[{"def":"afraid of heights, dizzy","src":"manual"}],"syn":["pening"],"pri":1}
 {"id":"ms_gayung","k":"gayung","pos":["noun"],"ipa":"/ɡajuŋ/","forms":["bergayung","digayung","menggayung"],"ms":[{"def":"Alat bertangkai untuk menceduk air.","src":"manual"}],"en":[{"def":"a kind of water dipper; a ladle made of a bowl of a coconut shell with a wooden handle attached","src":"enwikt"},{"def":"a quarterstaff or a singlestick used as a weapon","src":"enwikt"}],"syn":["sibur","timba","cebok","batok"],"pri":12}
-{"id":"ms_Gayung_Kecil","k":"Gayung Kecil","pos":["name"],"en":[{"def":"Little Dipper","note":"bright circumpolar asterism","src":"enwikt"}],"pri":5}
+{"id":"ms_Gayung_Kecil","k":"Gayung Kecil","pos":["name"],"ms":[{"def":"Kumpulan bintang dalam Buruj Beruang Kecil.","src":"manual"}],"en":[{"def":"Little Dipper","note":"bright circumpolar asterism","src":"enwikt"}],"pri":5}
 {"id":"ms_Gaza","k":"Gaza","pos":["name"],"ms":[{"def":"Kota dan wilayah di Palestin.","src":"manual"}],"en":[{"def":"Gaza","note":"city","src":"enwikt"},{"def":"Gaza Strip","src":"enwikt"}],"pri":6}
 {"id":"ms_gazel","k":"gazel","pos":["noun"],"en":[{"def":"gazelle","src":"wn"}],"pri":1}
 {"id":"ms_gazetir","k":"gazetir","pos":["noun"],"ms":[{"def":"Suatu senarai atau indeks yang menyenaraikan ciri-ciri geografi suatu kawasan.","src":"mswikt"}],"en":[{"def":"gazetteer","note":"dictionary or index of geographical locations","src":"enwikt"}],"pri":14}
@@ -319,7 +319,7 @@
 {"id":"ms_gegigit","k":"gegigit","pos":["noun"],"ms":[{"def":"Mainan untuk digigit bayi yang tumbuh gigi.","src":"manual"}],"en":[{"def":"teether","note":"device given to infants to help soothe inflamed gums during teething","src":"enwikt"}],"pri":8}
 {"id":"ms_gegor","k":"gegor","pos":["verb"],"ms":[{"def":"Membangunkan seseorang dari tidur.","src":"mswikt"}],"ex":[{"ms":"Gegorkan aok besok pagi.","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_gegunungan","k":"gegunungan","pos":["noun"],"ms":[{"def":"Bukit kecil atau binaan seperti gunung.","src":"manual"}],"en":[{"def":"artificial mound; small hill","src":"enwikt"}],"pri":6}
-{"id":"ms_Gehena","k":"Gehena","pos":["name"],"en":[{"def":"Gehenna","note":"where the wicked go","src":"enwikt"}],"pri":5}
+{"id":"ms_Gehena","k":"Gehena","pos":["name"],"ms":[{"def":"Neraka dalam ajaran Yahudi dan Kristian.","src":"manual"}],"en":[{"def":"Gehenna","note":"where the wicked go","src":"enwikt"}],"pri":5}
 {"id":"ms_geiser","k":"geiser","pos":["noun"],"ms":[{"def":"Mata air panas yang memancut.","src":"manual"}],"en":[{"def":"geyser","note":"boiling spring","src":"enwikt"}],"pri":8}
 {"id":"ms_geisya","k":"geisya","pos":["noun"],"ipa":"[ɡe(ʔ)iʃɐ]","ms":[{"def":"Wanita penghibur tradisional Jepun.","src":"manual"}],"en":[{"def":"geisha (a Japanese entertainer)","src":"enwikt"}],"pri":8}
 {"id":"ms_gejala","k":"gejala","pos":["noun"],"ms":[{"def":"Tanda-tanda sesuatu penyakit.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"symptom","src":"enwikt"},{"def":"phenomenon","src":"enwikt"}],"syn":["simptom","fenomena"],"pri":27}
@@ -425,7 +425,7 @@
 {"id":"ms_gemang","k":"gemang","pos":["verb"],"en":[{"def":"to shudder, bristle","src":"manual"}],"pri":1}
 {"id":"ms_gemar","k":"gemar","pos":["verb","adj"],"forms":["kegemaran","penggemar","kepenggemaran"],"ms":[{"def":"Suka.","src":"manual","pos":"verb"}],"en":[{"def":"to like, be fond of","src":"manual","pos":"verb"},{"def":"fond","src":"manual","pos":"adj"}],"syn":["suka","menyukai"],"pri":23}
 {"id":"ms_gemas","k":"gemas","pos":["adj"],"en":[{"def":"annoyed, exasperated","src":"manual"},{"def":"longing to pinch or squeeze","src":"manual"}],"pri":1}
-{"id":"ms_Gembala","k":"Gembala","pos":["name"],"en":[{"def":"Boötes","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Gembala","k":"Gembala","pos":["name"],"ms":[{"def":"Buruj Boötes.","src":"manual"}],"en":[{"def":"Boötes","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_gembala","k":"gembala","pos":["noun"],"forms":["penggembala","menggembala","bergembala","penggembalaan"],"comp":["gembala kuda","budak gembala","gembala gajah","gembala kambing","gembala kera","gembala kerbau","gembala pelanduk","gembala rajawali","gembala rimau","gembala unta","bagai gembala diberi keris","gajah seekor gembala dua"],"alt":["kembala","kombala"],"ms":[{"def":"Orang yang menjaga ternakan.","src":"manual"}],"en":[{"def":"herder","src":"enwikt"},{"def":"saviour","tag":["figurative"],"src":"enwikt"},{"def":"a term for certain birds that frequent or follow herds of animals","src":"enwikt"}],"syn":["kambing"],"pri":10}
 {"id":"ms_gembala_gajah","k":"gembala gajah","ms":[{"def":"Orang yang menjaga gajah.","src":"manual"}],"en":[{"def":"mahout; Malayan black magpie","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_gembala_kambing","k":"gembala kambing","ms":[{"def":"Orang yang menjaga kambing.","src":"manual"}],"en":[{"def":"shepherd","src":"enwikt"}],"pri":6,"pos":["noun"]}
@@ -485,7 +485,7 @@
 {"id":"ms_generalisasi","k":"generalisasi","pos":["noun"],"ms":[{"def":"Kesimpulan umum daripada beberapa contoh.","src":"manual"}],"en":[{"def":"generalisation","note":"formulation of general concepts","src":"enwikt"},{"def":"generalization","note":"formulation of general concepts","src":"enwikt"}],"pri":13}
 {"id":"ms_generalisimo","k":"generalisimo","pos":["noun"],"en":[{"def":"generalissimo, commander in chief","src":"wn"}],"pri":1}
 {"id":"ms_generasi","k":"generasi","pos":["noun"],"ipa":"[d͡ʒɛ.nə.ra.si]","comp":["generasi baru"],"ms":[{"def":"Orang yang lahir dan hidup pada masa yang hampir sama.","src":"manual"}],"en":[{"def":"a generation","src":"enwikt"},{"def":"a group of people born in a specific range of years and whose members can relate culturally to one another","src":"enwikt"},{"def":"a set stage in the development of computing or of a specific technology","src":"enwikt"}],"syn":["angkatan"],"pri":20}
-{"id":"ms_Generasi_X","k":"Generasi X","pos":["name"],"en":[{"def":"Generation X","src":"enwikt"}],"pri":5}
+{"id":"ms_Generasi_X","k":"Generasi X","pos":["name"],"ms":[{"def":"Orang yang lahir antara tahun 1965 dengan 1980.","src":"manual"}],"en":[{"def":"Generation X","src":"enwikt"}],"pri":5}
 {"id":"ms_generatif","k":"generatif","pos":["adj"],"en":[{"def":"productive, generative","src":"wn"}],"syn":["produktif"],"pri":1}
 {"id":"ms_generator","k":"generator","pos":["noun"],"en":[{"def":"generator","src":"wn"}],"syn":["penjana"],"pri":1}
 {"id":"ms_generik","k":"generik","pos":["adj"],"en":[{"def":"generic","src":"wn"}],"pri":1}
@@ -540,7 +540,7 @@
 {"id":"ms_geomorfologi","k":"geomorfologi","pos":["noun"],"root":"morfologi","ms":[{"def":"Bidang geologi berkenaan pembentukan dan ciri-ciri bentuk muka bumi.","tag":["geologi"],"src":"mswikt"}],"en":[{"def":"geomorphology","note":"the study of landforms","src":"enwikt"}],"pri":24}
 {"id":"ms_geopegun","k":"geopegun","pos":["adj"],"ms":[{"def":"Tetap di atas satu tempat di bumi.","src":"manual"}],"en":[{"def":"geostationary","note":"fixed distance orbit","src":"enwikt"}],"pri":8}
 {"id":"ms_geopolitik","k":"geopolitik","pos":["noun"],"root":"politik","ms":[{"def":"Bidang politik berkenaan kajian kesan geografi terhadap keadaan politik suatu tempat.","src":"mswikt"}],"en":[{"def":"geopolitics","src":"wn"}],"pri":7}
-{"id":"ms_George_Town","k":"George Town","pos":["name"],"en":[{"def":"George Town, a capital in Penang, Malaysia","src":"enwikt"},{"def":"George Town, a capital in Cayman Islands","src":"enwikt"}],"pri":5}
+{"id":"ms_George_Town","k":"George Town","pos":["name"],"ms":[{"def":"Ibu negeri Pulau Pinang.","src":"manual"}],"en":[{"def":"George Town, a capital in Penang, Malaysia","src":"enwikt"},{"def":"George Town, a capital in Cayman Islands","src":"enwikt"}],"pri":5}
 {"id":"ms_Georgia","k":"Georgia","pos":["name"],"ms":[{"def":"Sebuah negara di kawasan Kaukasus Eropah.","src":"mswikt"},{"def":"Sebuah negeri di Amerika Syarikat.","src":"mswikt"}],"en":[{"def":"Georgian","note":"pertaining to the country, people or language of Georgia","src":"enwikt"},{"def":"Georgia","note":"country of the Caucasus","src":"enwikt"}],"pri":16}
 {"id":"ms_Georgia,_Amerika_Syarikat","k":"Georgia, Amerika Syarikat","pos":["noun"],"en":[{"def":"Georgia (US state)","src":"manual"}],"syn":["Georgia","Republik Georgia"],"pri":0}
 {"id":"ms_geosains","k":"geosains","pos":["noun"],"root":"sains","ms":[{"def":"Kumpulan subbidang sains berkenaan Bumi seperti geologi dan petrologi; sains bumi.","tag":["sains"],"src":"mswikt"}],"pri":6}
@@ -581,8 +581,8 @@
 {"id":"ms_Gereja_Ortodoks_Timur","k":"Gereja Ortodoks Timur","pos":["noun"],"en":[{"def":"Eastern Church, Eastern Orthodox, Eastern Orthodox Church","src":"wn"}],"pri":0}
 {"id":"ms_Gereja_Presbiterian","k":"Gereja Presbiterian","pos":["noun"],"en":[{"def":"Presbyterian Church","src":"manual"}],"pri":0}
 {"id":"ms_Gereja_Roman_Katolik","k":"Gereja Roman Katolik","pos":["name"],"ms":[{"def":"Gereja Kristian yang diketuai Paus.","src":"manual"}],"en":[{"def":"Roman Catholic Church","note":"Catholic Church","src":"enwikt"}],"pri":6}
-{"id":"ms_Gereja_Scotland","k":"Gereja Scotland","pos":["name"],"en":[{"def":"Church of Scotland","note":"national Presbyterian church of Scotland","src":"enwikt"}],"pri":5}
-{"id":"ms_Gereja_Yesus_Kristus_Orang_Suci_Zaman_Akhir","k":"Gereja Yesus Kristus Orang Suci Zaman Akhir","pos":["name"],"en":[{"def":"Church of Jesus Christ of Latter-day Saints","note":"major denomination of the Latter Day Saint movement","src":"enwikt"}],"pri":5}
+{"id":"ms_Gereja_Scotland","k":"Gereja Scotland","pos":["name"],"ms":[{"def":"Gereja Protestan utama di Scotland.","src":"manual"}],"en":[{"def":"Church of Scotland","note":"national Presbyterian church of Scotland","src":"enwikt"}],"pri":5}
+{"id":"ms_Gereja_Yesus_Kristus_Orang_Suci_Zaman_Akhir","k":"Gereja Yesus Kristus Orang Suci Zaman Akhir","pos":["name"],"ms":[{"def":"Gereja penganut Mormon.","src":"manual"}],"en":[{"def":"Church of Jesus Christ of Latter-day Saints","note":"major denomination of the Latter Day Saint movement","src":"enwikt"}],"pri":5}
 {"id":"ms_gerek","k":"gerek","pos":["verb","adj","noun"],"ipa":"/ɡe.reʔ/","forms":["menggerek","penggerek","penggerekan","menggerekkan","bergerek-gerek"],"ms":[{"def":"Buat lubang dengan alat.","src":"manual","pos":"verb"},{"def":"Hebat; seronok.","src":"manual","pos":"adj"}],"en":[{"def":"to bore (to make a hole through something)","src":"enwikt","pos":"verb"},{"def":"awesome; cool","tag":["Singapore","colloquial"],"src":"enwikt","pos":"adj"},{"def":"only used in rumput gerek telinga (Ischaemum aristatum)","src":"enwikt","pos":"noun"}],"pri":14}
 {"id":"ms_gerencang","k":"gerencang","pos":["adj","noun"],"en":[{"def":"jangling, jangly","src":"wn","pos":"adj"},{"def":"crash, clash, clangor","src":"wn","pos":"noun"}],"pri":1}
 {"id":"ms_gerenti","k":"gerenti","pos":["noun","adv"],"ipa":"/ɡe.ren.ti/","forms":["menggerenti"],"ms":[{"def":"Jaminan; kepastian.","tag":["bahasa percakapan"],"src":"mswikt","pos":"noun"}],"en":[{"def":"definitely, totally, for sure","tag":["Malaysian","informal"],"src":"enwikt","pos":"adv"}],"syn":["mesti","pasti"],"ex":[{"ms":"Dengar saja berita Wong pelupuh babi, setengah jam sudah gerenti habis satu ekor.","src":"mswikt","s":0},{"ms":"Stik kalau harganya nampak mahal melampau, gerenti masak tak sedap.","en":"If a steak seems overpriced, it's totally cooked into tasting bad.","src":"enwikt"}],"pri":29}
@@ -657,7 +657,7 @@
 {"id":"ms_getuk","k":"getuk","pos":["noun"],"ms":[{"def":"Sayur","src":"mswikt"}],"pri":6}
 {"id":"ms_getun","k":"getun","pos":["adj"],"en":[{"def":"regretful, disappointed","src":"manual"}],"pri":1}
 {"id":"ms_gewang","k":"gewang","pos":["noun"],"forms":["tergewang-gewang"],"ms":[{"def":"Kulit siput yang berkilat.","src":"manual"},{"def":"Umpan tiruan untuk memancing.","src":"manual"}],"en":[{"def":"mother-of-pearl; nacre","tag":["literary"],"src":"enwikt"},{"def":"small earring","tag":["classical"],"src":"enwikt"},{"def":"lure (artificial)","tag":["fishing"],"src":"enwikt"}],"syn":["siput mutiara","umpan tiruan"],"ex":[{"ms":"Saya nak beli gewang baru untuk memancing ikan kerapu.","en":"I want to buy a new lure to fish for grouper.","src":"enwikt"}],"pri":19}
-{"id":"ms_Geylang","k":"Geylang","pos":["name"],"en":[{"def":"Geylang","note":"town in Singapore","src":"enwikt"}],"pri":5}
+{"id":"ms_Geylang","k":"Geylang","pos":["name"],"ms":[{"def":"Kawasan di timur Singapura.","src":"manual"}],"en":[{"def":"Geylang","note":"town in Singapore","src":"enwikt"}],"pri":5}
 {"id":"ms_ghagam","k":"ghagam","pos":["noun"],"ms":[{"def":"Tingkah laku, pelbagai jenis, atau tingkah yang bukan-bukan; ragam","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Banyak betul ghagam budak tu hari ni.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_ghago","k":"ghago","pos":["noun"],"ms":[{"def":"Keranjang; biasanya dibuat dari daun rotan","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_ghaib","k":"ghaib","pos":["adj","verb"],"ms":[{"def":"Tiada atau hilang di penglihatan mata.","src":"mswikt","pos":"adj"}],"en":[{"def":"invisible, unseen, supernatural","src":"manual","pos":"adj"},{"def":"to vanish, disappear","src":"manual","pos":"verb"}],"syn":["hilang","hirap","menghilang"],"pri":30}
@@ -679,7 +679,7 @@
 {"id":"ms_gi","k":"gi","pos":["noun","verb"],"ms":[{"def":"Minyak sapi.","src":"manual","pos":"noun"},{"def":"Bentuk percakapan bagi \"pergi\".","src":"manual","pos":"verb"}],"en":[{"def":"ghee","tag":["archaic"],"src":"enwikt","pos":"noun"},{"def":"apheretic form of pergi","tag":["colloquial"],"src":"enwikt","of":"pergi","pos":"verb"}],"syn":["minyak sapi"],"ex":[{"ms":"Kau gi ngan siapa?","en":"Who are you going with?","src":"enwikt"}],"pri":39}
 {"id":"ms_giang","k":"giang","pos":["noun"],"ipa":"/ɡiaŋ/","ms":[{"def":"Rasa gatal.","src":"manual"}],"en":[{"def":"itch","src":"enwikt"}],"pri":6}
 {"id":"ms_giat","k":"giat","pos":["adj"],"forms":["kegiatan","bergiat","menggiatkan","mempergiat"],"ms":[{"def":"Memberi tumpuan yang ketara dalam satu-satu perbuatan.","src":"mswikt"},{"def":"Kata-kata untuk merendahkan sesuatu; ejekan.","src":"mswikt"}],"en":[{"def":"active","note":"having the quality or power of acting","src":"enwikt"}],"pri":45}
-{"id":"ms_Gibraltar","k":"Gibraltar","pos":["name"],"en":[{"def":"Gibraltar","note":"British overseas territory","src":"enwikt"}],"pri":5}
+{"id":"ms_Gibraltar","k":"Gibraltar","pos":["name"],"ms":[{"def":"Wilayah British di selatan Sepanyol.","src":"manual"}],"en":[{"def":"Gibraltar","note":"British overseas territory","src":"enwikt"}],"pri":5}
 {"id":"ms_giga-","k":"giga-","pos":["prefix"],"ms":[{"def":"Awalan unit SI bersaamaan nilai satu bilion (10⁹).","src":"mswikt"}],"en":[{"def":"giga-","note":"SI prefix","src":"enwikt"}],"pri":14}
 {"id":"ms_gigabait","k":"gigabait","pos":["noun"],"ms":[{"def":"Unit data bersamaan satu bilion bait.","src":"manual"}],"en":[{"def":"gigabyte","note":"one billion bytes","src":"enwikt"}],"pri":8}
 {"id":"ms_gigahertz","k":"gigahertz","pos":["noun"],"en":[{"def":"GHz, Gc, gigacycle","src":"wn"}],"pri":1}
@@ -787,7 +787,7 @@
 {"id":"ms_Gnostikisme","k":"Gnostikisme","pos":["noun"],"en":[{"def":"Gnosticism","src":"wn"}],"pri":0}
 {"id":"ms_gnu","k":"gnu","pos":["noun"],"ms":[{"def":"Antelop besar Afrika.","src":"manual"}],"en":[{"def":"gnu","note":"large antelope of the genus Connochaetes","src":"enwikt"}],"pri":8}
 {"id":"ms_go","k":"go","pos":["noun"],"ms":[{"def":"Permainan papan dengan batu hitam dan putih.","src":"manual"}],"en":[{"def":"go","note":"board game","src":"enwikt"}],"pri":8}
-{"id":"ms_Goa","k":"Goa","pos":["name"],"en":[{"def":"Goa","note":"state in western India","src":"enwikt"}],"pri":5}
+{"id":"ms_Goa","k":"Goa","pos":["name"],"ms":[{"def":"Negeri di barat India yang pernah dijajah Portugal.","src":"manual"}],"en":[{"def":"Goa","note":"state in western India","src":"enwikt"}],"pri":5}
 {"id":"ms_goa","k":"goa","pos":["noun"],"en":[{"def":"cave","src":"manual"}],"syn":["gua"],"pri":1}
 {"id":"ms_gobar","k":"gobar","pos":["adj"],"en":[{"def":"gloomy","src":"manual"}],"pri":1}
 {"id":"ms_gobek","k":"gobek","pos":["noun"],"ms":[{"def":"Alat yang berbentuk seperti tabung kecil dikhususkan untuk melumatkan sirih","src":"mswikt"}],"pri":6}
@@ -803,15 +803,15 @@
 {"id":"ms_goiter","k":"goiter","pos":["noun"],"en":[{"def":"goitre, goiter","src":"manual"}],"syn":["beguk","gondok"],"pri":1}
 {"id":"ms_go-kart","k":"go-kart","pos":["noun"],"ms":[{"def":"Kereta lumba kecil yang rendah.","src":"manual"}],"en":[{"def":"go-cart","note":"a racing vehicle","src":"enwikt"}],"pri":8}
 {"id":"ms_gol","k":"gol","pos":["noun"],"ms":[{"def":"Suatu ruang atau tempat sasaran menghantar bola untuk memperoleh mata pertandingan; gawang.","tag":["sukan"],"src":"mswikt"},{"def":"Mata yang diperoleh apabila memasukkan bola ke gol.","src":"mswikt"}],"en":[{"def":"goal","src":"manual"}],"pri":31}
-{"id":"ms_Golaghat","k":"Golaghat","pos":["name"],"en":[{"def":"Golaghat","note":"city","src":"enwikt"}],"pri":5}
+{"id":"ms_Golaghat","k":"Golaghat","pos":["name"],"ms":[{"def":"Bandar dan daerah di Assam, India.","src":"manual"}],"en":[{"def":"Golaghat","note":"city","src":"enwikt"}],"pri":5}
 {"id":"ms_golak","k":"golak","pos":["verb","adj"],"forms":["pergolakan"],"ms":[{"def":"Menjadi kacau-bilau apabila dipanaskan.","tag":["tak transitif"],"src":"mswikt","pos":"verb"},{"def":"Menjadi kacau-bilau; menjadi tidak tenang.","tag":["kiasan","tak transitif"],"src":"mswikt","pos":"verb"},{"def":"Ketawa","tag":["Riau"],"src":"mswikt","pos":"adj"}],"pri":12}
 {"id":"ms_golang","k":"golang","pos":["noun"],"ms":[{"def":"Gelang","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
 {"id":"ms_gole","k":"gole","pos":["noun"],"ms":[{"def":"Gelas","tag":["Kampar"],"src":"mswikt"}],"ex":[{"ms":"Iko gole sapo","src":"mswikt","s":0}],"pri":6}
 {"id":"ms_goleh","k":"goleh","pos":["noun"],"ms":[{"def":"Gelas","tag":["Rokan Hulu"],"src":"mswikt"}],"ex":[{"ms":"Mano goleh ang?.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_golek","k":"golek","pos":["verb","noun"],"en":[{"def":"to roll","src":"manual","pos":"verb"},{"def":"wooden puppet","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_golf","k":"golf","pos":["noun"],"ms":[{"def":"Permainan memukul bola kecil ke dalam lubang.","src":"manual"}],"en":[{"def":"golf","note":"ball game","src":"enwikt"}],"pri":9}
-{"id":"ms_Golgota","k":"Golgota","pos":["name"],"en":[{"def":"Golgotha","note":"the crucifixion hill","src":"enwikt"}],"pri":5}
-{"id":"ms_Goliat","k":"Goliat","pos":["name"],"en":[{"def":"Goliath","note":"biblical giant","src":"enwikt"}],"pri":5}
+{"id":"ms_Golgota","k":"Golgota","pos":["name"],"ms":[{"def":"Bukit tempat Nabi Isa disalib menurut Alkitab.","src":"manual"}],"en":[{"def":"Golgotha","note":"the crucifixion hill","src":"enwikt"}],"pri":5}
+{"id":"ms_Goliat","k":"Goliat","pos":["name"],"ms":[{"def":"Gergasi yang dikalahkan oleh Nabi Daud.","src":"manual"}],"en":[{"def":"Goliath","note":"biblical giant","src":"enwikt"}],"pri":5}
 {"id":"ms_Golok","k":"Golok","pos":["name"],"ms":[{"def":"Sungai di sempadan Malaysia dengan Thailand.","src":"manual"}],"en":[{"def":"Golok River, a river Malaysia and in Thailand that flows north-eastwards on the border of both countries","src":"enwikt"}],"pri":9}
 {"id":"ms_golok","k":"golok","pos":["noun"],"forms":["menggolok","bergolok"],"ms":[{"def":"Sejenis parang.","src":"mswikt"}],"en":[{"def":"a cutting tool, similar to a machete, used in agriculture and as a weapon","src":"enwikt"}],"pri":19}
 {"id":"ms_golong","k":"golong","pos":["verb"],"forms":["golongan"],"ms":[{"def":"Menyusun atau bahagi sebahagian benda menjadi beberapa kumpulan berdasarkan ciri tertentu.","src":"mswikt"}],"pri":34}
@@ -890,7 +890,7 @@
 {"id":"ms_gram","k":"gram","pos":["noun"],"ms":[{"def":"Unit berat bersamaan satu perseribu kilogram.","src":"manual"}],"en":[{"def":"gram","note":"unit of mass","src":"enwikt"}],"syn":["gm"],"pri":25}
 {"id":"ms_gramatis","k":"gramatis","pos":["adj"],"ipa":"/ɡramatis/","forms":["kegramatisan"],"ms":[{"def":"Mengikut peraturan tatabahasa.","src":"manual"}],"en":[{"def":"grammatical","src":"enwikt"}],"pri":20}
 {"id":"ms_gramofon","k":"gramofon","pos":["noun"],"ms":[{"def":"Alat memainkan piring hitam.","src":"manual"}],"en":[{"def":"record player","note":"analogue electronic device for playing gramophone records","src":"enwikt"}],"syn":["peti nyanyi"],"pri":9}
-{"id":"ms_Grand_Prix","k":"Grand Prix","pos":["noun"],"en":[{"def":"Grand Prix","note":"motorsport race","src":"enwikt"}],"pri":5}
+{"id":"ms_Grand_Prix","k":"Grand Prix","pos":["noun"],"ms":[{"def":"Perlumbaan kereta atau motosikal bertaraf dunia.","src":"manual"}],"en":[{"def":"Grand Prix","note":"motorsport race","src":"enwikt"}],"pri":5}
 {"id":"ms_granit","k":"granit","pos":["noun"],"ms":[{"def":"Batu yang sangat keras.","src":"manual"}],"en":[{"def":"granite","note":"type of rock","src":"enwikt"}],"pri":8}
 {"id":"ms_grasi","k":"grasi","pos":["noun"],"en":[{"def":"clemency, pardon","tag":["Indonesian"],"src":"manual"}],"syn":["pengampunan"],"pri":1}
 {"id":"ms_gratifikasi","k":"gratifikasi","pos":["noun"],"en":[{"def":"satisfaction, gratification","src":"wn","tag":["Indonesian"]}],"syn":["kepuasan","puas hati"],"pri":1}
@@ -900,11 +900,11 @@
 {"id":"ms_graviti","k":"graviti","pos":["noun"],"ipa":"[ɡraviti]","ms":[{"def":"Suatu daya yang dikenakan jirim terhadap jirim lain yang menarik jirim itu ke arahnya.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"gravity (resultant force on Earth's surface)","src":"enwikt"}],"pri":36}
 {"id":"ms_graviti_tentu","k":"graviti tentu","pos":["noun"],"ms":[{"def":"Perbandingan ketumpatan bahan dengan air.","src":"manual"}],"en":[{"def":"specific gravity","src":"enwikt"},{"def":"relative density","note":"ratio of the mass of a substance to that of an equal volume of water","src":"enwikt"}],"pri":9}
 {"id":"ms_gray","k":"gray","pos":["noun"],"ms":[{"def":"Unit dos sinaran.","src":"manual"}],"en":[{"def":"gray","note":"SI unit of absorbed radiation","src":"enwikt"}],"pri":8}
-{"id":"ms_Great_Britain","k":"Great Britain","pos":["name"],"en":[{"def":"Great Britain","note":"island","src":"enwikt"}],"pri":5}
+{"id":"ms_Great_Britain","k":"Great Britain","pos":["name"],"ms":[{"def":"Pulau yang merangkumi England, Scotland dan Wales.","src":"manual"}],"en":[{"def":"Great Britain","note":"island","src":"enwikt"}],"pri":5}
 {"id":"ms_gred","k":"gred","pos":["noun"],"forms":["menggredkan","bergred"],"comp":["menggredkan","penggredan"],"ms":[{"def":"Tingkat mutu atau pencapaian.","src":"manual"}],"en":[{"def":"grade","src":"enwikt"}],"syn":["tahap","peringkat","tingkat","taraf"],"pri":23}
-{"id":"ms_Greece","k":"Greece","pos":["name"],"en":[{"def":"Greece","note":"country in Southeastern Europe","src":"enwikt"}],"pri":5}
-{"id":"ms_Greece_Klasik","k":"Greece Klasik","pos":["noun"],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_Greenland","k":"Greenland","pos":["name"],"en":[{"def":"Greenland","note":"a large self-governing island in North America","src":"enwikt"}],"pri":5}
+{"id":"ms_Greece","k":"Greece","pos":["name"],"ms":[{"def":"Sebuah negara di tenggara Eropah.","src":"manual"}],"en":[{"def":"Greece","note":"country in Southeastern Europe","src":"enwikt"}],"pri":5}
+{"id":"ms_Greece_Klasik","k":"Greece Klasik","pos":["noun"],"ms":[{"def":"Bahasa atau tamadun Yunani purba.","src":"manual"}],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_Greenland","k":"Greenland","pos":["name"],"ms":[{"def":"Pulau terbesar di dunia.","src":"manual"}],"en":[{"def":"Greenland","note":"a large self-governing island in North America","src":"enwikt"}],"pri":5}
 {"id":"ms_grenad","k":"grenad","pos":["noun"],"en":[{"def":"grenade","src":"wn"}],"pri":1}
 {"id":"ms_Grenada","k":"Grenada","pos":["name"],"ms":[{"def":"Sebuah negara di Karibia.","src":"mswikt"}],"pri":4}
 {"id":"ms_griffin","k":"griffin","pos":["noun"],"ms":[{"def":"Makhluk dongeng berbadan singa dan berkepala helang.","src":"manual"}],"en":[{"def":"griffin","src":"enwikt"}],"pri":8}
@@ -915,13 +915,13 @@
 {"id":"ms_group","k":"group","pos":["noun"],"ms":[{"def":"Kumpulan, gerombolan","src":"mswikt"}],"pri":6}
 {"id":"ms_GRS","k":"GRS","pos":["name"],"en":[{"def":"initialism of ms:Gabungan Rakyat Sabah (Sabah People's Coalition)","tag":["Malaysian politics"],"src":"enwikt"}],"pri":4}
 {"id":"ms_grup","k":"grup","pos":["noun"],"ms":[{"def":"Kumpulan.","src":"manual"}],"en":[{"def":"group","tag":["informal"],"src":"enwikt"}],"syn":["kumpulan"],"pri":7}
-{"id":"ms_GST","k":"GST","pos":["noun"],"en":[{"def":"GST","note":"initialism of goods and services tax","src":"enwikt"}],"pri":5}
+{"id":"ms_GST","k":"GST","pos":["noun"],"ms":[{"def":"Cukai barang dan perkhidmatan.","src":"manual"}],"en":[{"def":"GST","note":"initialism of goods and services tax","src":"enwikt"}],"pri":5}
 {"id":"ms_gua","k":"gua","pos":["pron","noun"],"ms":[{"def":"Lubang besar di bukit atau gunung.","src":"manual","pos":"noun"},{"def":"Bentuk percakapan bagi \"saya\".","src":"manual","pos":"pron"}],"en":[{"def":"I, me, my","tag":["Malaysia","Singapore"],"src":"enwikt","pos":"pron"},{"def":"cave","src":"enwikt","pos":"noun"}],"pri":33}
 {"id":"ms_guam","k":"guam","pos":["noun"],"forms":["peguam","berguam","guaman","perguaman"],"ms":[{"def":"Perselisihan atau pertelingkahan.","tag":["sastera"],"src":"mswikt"},{"def":"Sejenis penyakit dalam mulut.","src":"mswikt"}],"en":[{"def":"thrush; a disease of the sprue type attacking children","src":"enwikt"},{"def":"dispute; conflict; disagreement","tag":["archaic"],"src":"enwikt"},{"def":"lawsuit","src":"enwikt"}],"syn":["telingkah","sanggah","bicara","dakwa"],"pri":23}
 {"id":"ms_guaman","k":"guaman","pos":["noun","adj"],"root":"guam","en":[{"def":"legal proceedings, litigation","src":"manual","pos":"noun"},{"def":"legal","src":"manual","pos":"adj"}],"pri":1}
 {"id":"ms_guano","k":"guano","pos":["noun"],"en":[{"def":"guano","src":"wn"}],"pri":1}
 {"id":"ms_guar","k":"guar","pos":["noun"],"ms":[{"def":"Bukit kecil.","src":"manual"}],"en":[{"def":"mound, hillock","src":"enwikt"}],"syn":["anak bukit"],"pri":7}
-{"id":"ms_Guatemala","k":"Guatemala","pos":["name"],"en":[{"def":"Guatemala","note":"country in Central America","src":"enwikt"}],"pri":5}
+{"id":"ms_Guatemala","k":"Guatemala","pos":["name"],"ms":[{"def":"Sebuah negara di Amerika Tengah.","src":"manual"}],"en":[{"def":"Guatemala","note":"country in Central America","src":"enwikt"}],"pri":5}
 {"id":"ms_gubahan","k":"gubahan","pos":["noun"],"ms":[{"def":"Hasil mengarang lagu atau menyusun bunga.","src":"manual"}],"en":[{"def":"composition, arrangement","src":"manual"}],"pri":12}
 {"id":"ms_gubra","k":"gubra","pos":["adj"],"ipa":"/ɡäbˈräː/","ms":[{"def":"Gugup.","src":"manual"},{"def":"Bodoh atau gila.","src":"manual"}],"en":[{"def":"nervous; anxious","src":"enwikt"},{"def":"stupid; idiotic; out of one's mind","src":"enwikt"},{"def":"crazy","src":"enwikt"}],"syn":["gugup"],"pri":6}
 {"id":"ms_gubuk","k":"gubuk","pos":["noun"],"en":[{"def":"shack, shanty, hovel","src":"wn","tag":["Indonesian"]}],"syn":["pondok"],"pri":1}
@@ -940,7 +940,7 @@
 {"id":"ms_Guinea_Bissau","k":"Guinea Bissau","pos":["noun"],"en":[{"def":"Guinea-Bissau","src":"manual"}],"pri":0}
 {"id":"ms_Guinea-Bissau","k":"Guinea-Bissau","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"pri":4}
 {"id":"ms_Guinea_Khatulistiwa","k":"Guinea Khatulistiwa","pos":["name"],"ipa":"[ɡini katulisˈtiwa]","ms":[{"def":"Sebuah negara di Afrika Barat.","src":"mswikt"}],"en":[{"def":"Equatorial Guinea","src":"enwikt"}],"pri":10}
-{"id":"ms_Gujarati","k":"Gujarati","pos":["name"],"en":[{"def":"Gujarati","note":"language","src":"enwikt"}],"pri":5}
+{"id":"ms_Gujarati","k":"Gujarati","pos":["name"],"ms":[{"def":"Bahasa atau orang Gujarat di India.","src":"manual"}],"en":[{"def":"Gujarati","note":"language","src":"enwikt"}],"pri":5}
 {"id":"ms_guk","k":"guk","pos":["noun"],"ms":[{"def":"Gema.","src":"manual"}],"en":[{"def":"echo","src":"enwikt"}],"syn":["gaung","gema"],"pri":8}
 {"id":"ms_gula","k":"gula","pos":["noun"],"ipa":"/ɡulə/","forms":["gula-gula","bergula","menggulakan","menggula","pengulaan"],"comp":["gula melaka","gula kapas","gula perang"],"ms":[{"def":"Suatu serbuk berperisa manis yang lazimnya terbit daripada tumbuhan seperti tebu.","src":"mswikt"}],"en":[{"def":"sugar (sucrose from sugar cane or sugar beet and used to sweeten food and drink)","src":"enwikt"}],"syn":["sakar"],"pri":51}
 {"id":"ms_gula_anggur","k":"gula anggur","pos":["noun"],"en":[{"def":"dextroglucose, dextrose, grape sugar","src":"wn"}],"pri":1}
@@ -1005,7 +1005,7 @@
 {"id":"ms_Gunung_Berapi_Mauna_Loa","k":"Gunung Berapi Mauna Loa","pos":["noun"],"en":[{"def":"Mauna Loa","src":"wn"}],"pri":0}
 {"id":"ms_Gunung_Berapi_Shasta","k":"Gunung Berapi Shasta","pos":["noun"],"en":[{"def":"Shasta, Mount Shasta","src":"wn"}],"pri":0}
 {"id":"ms_Gunung_Berapi_St._Helens","k":"Gunung Berapi St. Helens","pos":["noun"],"en":[{"def":"Mount Saint Helens, Mount St. Helens, Mt. St. Helens","src":"wn"}],"syn":["Gunung St. Helens"],"pri":0}
-{"id":"ms_Gunung_Datar","k":"Gunung Datar","pos":["name"],"en":[{"def":"Mensa","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Gunung_Datar","k":"Gunung Datar","pos":["name"],"ms":[{"def":"Buruj Mensa di langit selatan.","src":"manual"}],"en":[{"def":"Mensa","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_Gunung_Everest","k":"Gunung Everest","pos":["name"],"ms":[{"def":"Gunung yang tertinggi di dunia.","src":"manual"}],"en":[{"def":"Mount Everest","note":"world’s highest mountain above sea level, located in the Himalayas","src":"enwikt"}],"pri":6}
 {"id":"ms_Gunung_Fuji","k":"Gunung Fuji","pos":["noun"],"en":[{"def":"Mount Fuji","src":"manual"}],"pri":0}
 {"id":"ms_gunung-ganang","k":"gunung-ganang","forms":["bergunung-ganang"],"ms":[{"def":"Banyak gunung.","src":"manual"}],"en":[{"def":"plural form of gunung","src":"enwikt","of":"gunung"}],"pri":12,"pos":["noun"]}
@@ -1042,6 +1042,6 @@
 {"id":"ms_gusar","k":"gusar","pos":["adj"],"ms":[{"def":"Bimbang; risau","src":"mswikt"}],"en":[{"def":"angry, annoyed","src":"manual"},{"def":"worried","src":"manual"}],"syn":["berang","marah"],"pri":14}
 {"id":"ms_gusi","k":"gusi","pos":["noun"],"ms":[{"def":"Bahagian daging di sekitar gigi.","src":"mswikt"}],"en":[{"def":"gum","tag":["anatomy"],"src":"enwikt"}],"pri":26}
 {"id":"ms_gusti","k":"gusti","pos":["noun"],"forms":["bergusti"],"ms":[{"def":"Sukan bergomol untuk menjatuhkan lawan.","src":"manual"}],"en":[{"def":"wrestling","src":"enwikt"}],"pri":10}
-{"id":"ms_Guyana","k":"Guyana","pos":["name"],"en":[{"def":"Guyana","note":"country","src":"enwikt"}],"pri":5}
+{"id":"ms_Guyana","k":"Guyana","pos":["name"],"ms":[{"def":"Sebuah negara di utara Amerika Selatan.","src":"manual"}],"en":[{"def":"Guyana","note":"country","src":"enwikt"}],"pri":5}
 {"id":"ms_guyir","k":"guyir","pos":["adj"],"ms":[{"def":"Guyir; mudah rapuh","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Malin awas, kayu tu dah guyir.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_guyon","k":"guyon","pos":["noun"],"ms":[{"def":"Bergurau","tag":["Selangor"],"src":"mswikt"}],"ex":[{"ms":"Kue nek guyon.","src":"mswikt","s":0}],"pri":16}

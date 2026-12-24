@@ -1,6 +1,6 @@
 {"id":"ms_V","k":"V","pos":["character"],"ipa":"[vi]","ms":[{"def":"Huruf kedua puluh dua dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 22 of the Malay alphabet","src":"enwikt"}],"pri":13}
 {"id":"ms_v","k":"v","pos":["character"],"ms":[{"def":"Huruf kedua puluh dua dalam abjad Rumi.","src":"manual"}],"en":[{"def":"letter number 22 of the Malay alphabet","src":"enwikt"}],"pri":18}
-{"id":"ms_vadei","k":"vadei","pos":["noun"],"alt":["wade"],"en":[{"def":"vada","src":"enwikt"}],"pri":6}
+{"id":"ms_vadei","k":"vadei","pos":["noun"],"alt":["wade"],"ms":[{"def":"Kuih India daripada kacang dal yang digoreng.","src":"manual"}],"en":[{"def":"vada","src":"enwikt"}],"pri":6}
 {"id":"ms_Vaduz","k":"Vaduz","pos":["name"],"en":[{"def":"Vaduz","note":"capital of Liechtenstein","src":"enwikt"}],"pri":5}
 {"id":"ms_vagina","k":"vagina","pos":["noun"],"ms":[{"def":"Organ pembiakan wanita; liang peranakan; faraj.","tag":["anatomi"],"src":"mswikt"}],"en":[{"def":"vagina","note":"anatomical sense","src":"enwikt"}],"syn":["faraj"],"pri":14}
 {"id":"ms_vaginitis","k":"vaginitis","pos":["noun"],"en":[{"def":"vaginitis","src":"wn"}],"pri":1}
@@ -34,8 +34,8 @@
 {"id":"ms_vaskulitis","k":"vaskulitis","pos":["noun"],"ms":[{"def":"Radang pada saluran darah.","src":"manual"}],"en":[{"def":"vasculitis","note":"group of diseases featuring inflammation of the wall of blood vessels","src":"enwikt"}],"pri":8}
 {"id":"ms_Vatikan","k":"Vatikan","pos":["name"],"ms":[{"def":"Negara kecil di Rom, pusat Gereja Katolik.","src":"manual"}],"en":[{"def":"Vatican City","note":"state","src":"enwikt"},{"def":"Vatican","note":"state","src":"enwikt"}],"pri":6}
 {"id":"ms_vatikan","k":"vatikan","pos":["noun"],"en":[{"def":"Vatican","src":"manual"}],"pri":1}
-{"id":"ms_vegan","k":"vegan","pos":["noun"],"ipa":"[ve.ɡən]","en":[{"def":"a vegan","src":"enwikt"}],"pri":6}
-{"id":"ms_veganisme","k":"veganisme","pos":["noun"],"ipa":"[ve.ɡa.niz.ma]","en":[{"def":"the practice of veganism","src":"enwikt"}],"pri":6}
+{"id":"ms_vegan","k":"vegan","pos":["noun"],"ipa":"[ve.ɡən]","ms":[{"def":"Orang yang tidak menggunakan apa-apa hasil haiwan.","src":"manual"}],"en":[{"def":"a vegan","src":"enwikt"}],"pri":6}
+{"id":"ms_veganisme","k":"veganisme","pos":["noun"],"ipa":"[ve.ɡa.niz.ma]","ms":[{"def":"Amalan tidak menggunakan apa-apa hasil haiwan.","src":"manual"}],"en":[{"def":"the practice of veganism","src":"enwikt"}],"pri":6}
 {"id":"ms_vegetarian","k":"vegetarian","pos":["noun"],"ipa":"[vɛ.d͡ʒi.tɛ.ri.jən]","ms":[{"def":"Orang yang tidak makan daging, ikan dan sebagainya tetapi hanya memakan sayur-sayuran atas sebab-sebab peribadi, kepercayaan dan lain-lain.","src":"mswikt"}],"en":[{"def":"a vegetarian","src":"enwikt"}],"syn":["pemayur"],"pri":16}
 {"id":"ms_vegetarianisme","k":"vegetarianisme","pos":["noun"],"ipa":"[vɛ.d͡ʒi.tɛ.ri.a.niz.ma]","ms":[{"def":"Amalan tidak memakan daging, ikan dan sebagainya berdasarkan kepercayaan agama, kepentingan kesihatan dan lain-lain tetapi sebaliknya hanya memakan sayur-sayuran sahaja.","tag":["végétarianisme"],"src":"mswikt"}],"en":[{"def":"the practice of vegetarianism","src":"enwikt"}],"pri":12}
 {"id":"ms_vegetasi","k":"vegetasi","pos":["noun"],"ms":[{"def":"Tumbuhan di sesuatu kawasan.","src":"manual"}],"en":[{"def":"vegetation","note":"plants","src":"enwikt"}],"syn":["tumbuhan"],"pri":8}
@@ -74,7 +74,7 @@
 {"id":"ms_vi","k":"vi","pos":["noun"],"ms":[{"def":"Nama huruf V.","src":"manual"}],"en":[{"def":"vee","note":"name of the letter V, v","src":"enwikt"}],"pri":8}
 {"id":"ms_Victoria","k":"Victoria","pos":["name"],"ms":[{"def":"Negeri di Australia.","src":"manual"},{"def":"Nama perempuan.","src":"manual"}],"en":[{"def":"Victoria","note":"female given name","src":"enwikt"}],"pri":11}
 {"id":"ms_video","k":"video","pos":["noun"],"forms":["memvideokan","videografi","videokan"],"ms":[{"def":"Suatu bahan digital berupakan gambar-gambar yang bergerak dalam satu tempoh tertentu.","src":"mswikt"}],"en":[{"def":"video","src":"enwikt"},{"def":"recording of moving visual images","src":"enwikt"},{"def":"video recorder","src":"enwikt"},{"def":"videotape","src":"enwikt"}],"syn":["filem video","alat video","pita video"],"pri":47}
-{"id":"ms_videofon","k":"videofon","pos":["noun"],"en":[{"def":"videophone","src":"enwikt"}],"pri":6}
+{"id":"ms_videofon","k":"videofon","pos":["noun"],"ms":[{"def":"Telefon yang menunjukkan gambar orang yang bercakap.","src":"manual"}],"en":[{"def":"videophone","src":"enwikt"}],"pri":6}
 {"id":"ms_videografi","k":"videografi","pos":["noun"],"root":"video","ms":[{"def":"Seni atau kerja merakam video.","src":"manual"}],"en":[{"def":"videography","src":"enwikt"}],"pri":6}
 {"id":"ms_videografik","k":"videografik","pos":["noun"],"ms":[{"def":"Gambar yang dihasilkan untuk video.","src":"manual"}],"en":[{"def":"videographic","note":"video recording","src":"enwikt"}],"pri":8}
 {"id":"ms_videokan","k":"videokan","pos":["verb"],"root":"video","en":[{"def":"bare form of memvideokan","of":"memvideokan","src":"enwikt"}],"pri":2}

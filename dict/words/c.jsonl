@@ -50,7 +50,7 @@
 {"id":"ms_cadangan","k":"cadangan","pos":["noun"],"root":"cadang","ms":[{"def":"Perbuatan dan gaya cadang.","src":"mswikt"},{"def":"Perkara yang dicadang.","src":"mswikt"}],"en":[{"def":"suggestion, something suggested","src":"enwikt"},{"def":"backup, reserve or substitute","src":"enwikt"},{"def":"plan, a set of intended actions, usually mutually related, through which one expects to achieve a goal","src":"enwikt"}],"syn":["anjuran","usul","saranan","persediaan","rancangan","rencana"],"pri":43}
 {"id":"ms_cadar","k":"cadar","pos":["noun"],"ms":[{"def":"Suatu kain yang menutup kepala wanita","src":"mswikt"},{"def":"Suatu helaian kain untuk menutup sesuatu; terutamanya tilam.","src":"mswikt"}],"en":[{"def":"bed sheet, bedspread","src":"manual"},{"def":"veil","src":"manual"}],"pri":14}
 {"id":"ms_cadi","k":"cadi","pos":["noun"],"ms":[{"def":"Kayu atau buluh yang dipasang di kiri kanan perahu supaya seimbang.","src":"mswikt"}],"syn":["cadik","katir"],"pri":6}
-{"id":"ms_Caesar","k":"Caesar","pos":["name"],"en":[{"def":"Caesar","note":"ancient Roman family name","src":"enwikt"}],"pri":5}
+{"id":"ms_Caesar","k":"Caesar","pos":["name"],"ms":[{"def":"Gelaran maharaja Rom.","src":"manual"}],"en":[{"def":"Caesar","note":"ancient Roman family name","src":"enwikt"}],"pri":5}
 {"id":"ms_cagak","k":"cagak","pos":["noun"],"ms":[{"def":"Batang bercabang untuk menyokong.","src":"manual"}],"en":[{"def":"branch","src":"enwikt"},{"def":"pole","src":"enwikt"}],"syn":["penggembur"],"pri":8}
 {"id":"ms_cagar","k":"cagar","pos":["noun"],"en":[{"def":"deposit, pledge","src":"manual"}],"pri":1}
 {"id":"ms_cagaran","k":"cagaran","pos":["noun"],"en":[{"def":"security, collateral","src":"manual"},{"def":"deposit","src":"manual"}],"pri":4}
@@ -100,7 +100,7 @@
 {"id":"ms_calak","k":"calak","pos":["adj"],"en":[{"def":"good at talking, glib","src":"manual"}],"pri":1}
 {"id":"ms_calang","k":"calang","pos":["adj"],"en":[{"def":"weak, feeble","src":"manual"},{"def":"ordinary (in: bukan calang-calang)","src":"manual"}],"pri":1}
 {"id":"ms_calang-calang","k":"calang-calang","pos":["det","noun"],"ms":[{"def":"Sembarangan; biasa sahaja (dalam ayat nafi).","src":"manual","pos":"det"}],"en":[{"def":"Any","tag":["chiefly in the negative"],"src":"enwikt","pos":"det"},{"def":"Something or someone of average level","tag":["chiefly in the negative"],"src":"enwikt","pos":"noun"}],"syn":["kaleng-kaleng"],"ex":[{"ms":"Ronaldo bukan calang-calang pemain bola sepak.","en":"Ronaldo wasn't just any footballer.","src":"enwikt"},{"ms":"Jaga-jaga dengan dia, dia bukan calang-calang.","en":"Careful with him, he's not your average guy.","src":"enwikt"}],"pri":23}
-{"id":"ms_Calapan","k":"Calapan","pos":["name"],"en":[{"def":"Calapan","note":"city in the Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_Calapan","k":"Calapan","pos":["name"],"ms":[{"def":"Bandar di Filipina.","src":"manual"}],"en":[{"def":"Calapan","note":"city in the Philippines","src":"enwikt"}],"pri":5}
 {"id":"ms_calar","k":"calar","pos":["noun"],"ms":[{"def":"Garis luka pada kulit atau permukaan.","src":"manual"}],"en":[{"def":"scratch","src":"manual"}],"pri":16}
 {"id":"ms_calar-balar","k":"calar-balar","pos":["adj"],"root":"balar","ms":[{"def":"Penuh dengan calar.","src":"manual"}],"en":[{"def":"intensively scratched, having a lot of scratches","src":"enwikt"}],"pri":12}
 {"id":"ms_calau","k":"calau","pos":["adj"],"ms":[{"def":"Calar","tag":["Melaka"],"src":"mswikt"}],"pri":6}
@@ -215,7 +215,7 @@
 {"id":"ms_casis","k":"casis","pos":["noun"],"en":[{"def":"chassis","src":"wn"}],"pri":1}
 {"id":"ms_cat","k":"cat","pos":["noun"],"forms":["bercat","pengecat","mengecat","catan","pengecatan","dicat"],"ms":[{"def":"Bahan cecair yang digunakan untuk melindungi dan menambah warna kepada suatu objek atau permukaan dengan melitupnya dengan lapisan pigmen.","src":"mswikt"}],"en":[{"def":"paint (substance)","src":"enwikt"}],"pri":41}
 {"id":"ms_cat_air","k":"cat air","pos":["noun"],"ms":[{"def":"Cat yang dicampur dengan air.","src":"manual"}],"en":[{"def":"watercolour","note":"pigment","src":"enwikt"}],"pri":9}
-{"id":"ms_Catalonia","k":"Catalonia","pos":["adj"],"en":[{"def":"Catalan","note":"of or pertaining to Catalonia","src":"enwikt"}],"pri":5}
+{"id":"ms_Catalonia","k":"Catalonia","pos":["adj","name"],"ms":[{"def":"Wilayah di timur laut Sepanyol.","src":"manual","pos":"name"}],"en":[{"def":"Catalan","note":"of or pertaining to Catalonia","src":"enwikt","pos":"adj"}],"pri":5}
 {"id":"ms_catan","k":"catan","pos":["noun"],"root":"cat","ms":[{"def":"Lukisan.","src":"mswikt"}],"pri":6}
 {"id":"ms_catat","k":"catat","pos":["verb"],"forms":["catatan","mencatat"],"ms":[{"def":"Menulis suatu benda untuk menyimpan maklumat.","src":"mswikt"}],"pri":19}
 {"id":"ms_catatan","k":"catatan","pos":["noun"],"root":"catat","ms":[{"def":"Perbuatan catat.","src":"mswikt"},{"def":"Perkara yang dicatat.","src":"mswikt"}],"en":[{"def":"note","src":"enwikt"},{"def":"remark","src":"enwikt"},{"def":"entry: a formal record that documents a transaction","tag":["accounting"],"src":"enwikt"}],"pri":38}
@@ -244,7 +244,7 @@
 {"id":"ms_cawan","k":"cawan","pos":["noun"],"ipa":"/t͡ʃa.wan/","forms":["bercawan-cawan"],"ms":[{"def":"Bekas cengkung untuk minum dan biasanya diperbuat daripada bahan yang legap.","src":"mswikt"}],"en":[{"def":"cup (vessel for drinking)","src":"enwikt"}],"syn":["cangkir"],"pri":38}
 {"id":"ms_cawang","k":"cawang","pos":["noun"],"ipa":"/t͡ʃawaŋ/","forms":["cawangan","pencawang","bercawangan"],"comp":["cawang tengkorak"],"ms":[{"def":"Bahagian daripada sesuatu yang lebih besar.","src":"mswikt"}],"en":[{"def":"bifurcating, branch","src":"enwikt"},{"def":"tributary","tag":["of river"],"src":"enwikt"},{"def":"junction","tag":["medical","engineering"],"src":"enwikt"}],"syn":["cabang"],"pri":24}
 {"id":"ms_cawangan","k":"cawangan","pos":["noun"],"ipa":"/t͡ʃawaŋan/","root":"cawang","forms":["bercawangan"],"ms":[{"def":"Bahagian (daripada pertubuhan, persatuan, syarikat dan sebagainya).","src":"mswikt"}],"en":[{"def":"branch, a location of an organization with several locations","src":"enwikt"}],"syn":["cabang"],"pri":32}
-{"id":"ms_Cawangan_Khas","k":"Cawangan Khas","pos":["name"],"en":[{"def":"Special Branch","note":"specialized police unit","src":"enwikt"}],"pri":5}
+{"id":"ms_Cawangan_Khas","k":"Cawangan Khas","pos":["name"],"ms":[{"def":"Bahagian risikan polis.","src":"manual"}],"en":[{"def":"Special Branch","note":"specialized police unit","src":"enwikt"}],"pri":5}
 {"id":"ms_cawang_tengkorak","k":"cawang tengkorak","ms":[{"def":"Cabang batang tengkorak.","src":"mswikt"}],"pri":6}
 {"id":"ms_cawat","k":"cawat","pos":["noun"],"ms":[{"def":"Suatu pakaian dahulukala yang dipakai untuk menutup alat sulit.","src":"mswikt"}],"en":[{"def":"loincloth","src":"enwikt"}],"pri":12}
 {"id":"ms_cawi-cawi","k":"cawi-cawi","pos":["noun"],"ipa":"/t͡ʃawi/","ms":[{"def":"Burung hitam yang berekor panjang.","src":"manual"}],"en":[{"def":"the drongo, Dicrurus spp","src":"enwikt"}],"pri":6}
@@ -256,8 +256,8 @@
 {"id":"ms_cebis","k":"cebis","pos":["noun","clf","verb"],"forms":["cebisan","secebis","bercebis-cebis","mencebis","mencebis-cebiskan"],"ms":[{"def":"Carikan yang kecil","src":"mswikt","pos":"noun"}],"en":[{"def":"scrap; fragment; shred; small piece (especially of torn material like cloth or paper)","src":"enwikt","pos":"noun"},{"def":"classifier for small, torn pieces of material","src":"enwikt","pos":"clf"},{"def":"to tear into small pieces; to shred","src":"enwikt","pos":"verb"}],"syn":["carik","serpih","cabik","koyak"],"ex":[{"ms":"Angin menerbangkan cebis kertas itu.","en":"The wind blew the scraps of paper away.","src":"enwikt"},{"ms":"Ada tiga cebis kain di atas meja.","en":"There are three scraps of cloth on the table.","src":"enwikt"},{"ms":"Dia menulis nota pada secebis kertas.","en":"He wrote a note on a scrap of paper.","src":"enwikt"},{"ms":"Jangan cebis dokumen penting ini.","en":"Do not tear this important document into pieces.","src":"enwikt"}],"pri":37}
 {"id":"ms_cebisan","k":"cebisan","pos":["noun"],"root":"cebis","ms":[{"def":"Hasil suatu bahan yang dicebis-cebis atau dipotong kepada kepingan-kepingan kecil.","src":"mswikt"}],"en":[{"def":"a fragment; a piece; a scrap","src":"enwikt"}],"pri":32}
 {"id":"ms_cebong","k":"cebong","pos":["noun"],"ms":[{"def":"Berudu.","src":"manual"}],"en":[{"def":"tadpole","note":"toad or frog larva","src":"enwikt"}],"pri":8}
-{"id":"ms_Cebu","k":"Cebu","pos":["name"],"en":[{"def":"Cebu","note":"island in central Philippines","src":"enwikt"}],"pri":5}
-{"id":"ms_Cebuano","k":"Cebuano","pos":["adj"],"en":[{"def":"Cebuano","note":"pertaining to the language or its speakers","src":"enwikt"}],"pri":5}
+{"id":"ms_Cebu","k":"Cebu","pos":["name"],"ms":[{"def":"Pulau dan bandar di Filipina.","src":"manual"}],"en":[{"def":"Cebu","note":"island in central Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_Cebuano","k":"Cebuano","pos":["adj"],"ms":[{"def":"Berkaitan dengan orang atau bahasa Cebu.","src":"manual"}],"en":[{"def":"Cebuano","note":"pertaining to the language or its speakers","src":"enwikt"}],"pri":5}
 {"id":"ms_cecadu","k":"cecadu","pos":["noun"],"en":[{"def":"small bat","src":"manual"}],"pri":1}
 {"id":"ms_cecah","k":"cecah","pos":["verb"],"ms":[{"def":"Celup sedikit atau sentuh.","src":"manual"}],"en":[{"def":"to dip","note":"to lower into a liquid","src":"enwikt"}],"pri":8}
 {"id":"ms_cecair","k":"cecair","pos":["noun"],"ipa":"/t͡ʃə.t͡ʃa.ir/","alt":["cairan"],"ms":[{"def":"Salah satu fasa jirim asas, di antara pepejal dan gas. Bahan yang mengalir bebas, dan bentuknya mengikut bekas, cairan.","src":"mswikt"}],"en":[{"def":"liquid (substance that is liquid)","tag":["physics"],"src":"enwikt"}],"syn":["bendalir","cairan","likuida"],"ant":["keras","konkrit","pepejal"],"pri":56}
@@ -376,7 +376,7 @@
 {"id":"ms_cendera","k":"cendera","pos":["noun"],"ms":[{"def":"Bulan.","src":"manual"}],"en":[{"def":"moon","tag":["poetic"],"src":"enwikt"}],"syn":["bulan","purnama"],"ant":["matahari","suria"],"pri":9}
 {"id":"ms_cenderahati","k":"cenderahati","pos":["noun"],"en":[{"def":"souvenir, gift","src":"manual"}],"pri":1}
 {"id":"ms_cenderamata","k":"cenderamata","pos":["noun"],"ms":[{"def":"Barang kenang-kenangan.","src":"manual"}],"en":[{"def":"souvenir (an item of sentimental value to remember an event or location)","src":"enwikt"},{"def":"sweetheart; lover","src":"enwikt"}],"syn":["kenang-kenangan","tanda mata"],"pri":14}
-{"id":"ms_Cenderawasih","k":"Cenderawasih","pos":["name"],"en":[{"def":"Apus","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Cenderawasih","k":"Cenderawasih","pos":["name"],"ms":[{"def":"Buruj Apus di langit selatan.","src":"manual"}],"en":[{"def":"Apus","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_cenderawasih","k":"cenderawasih","pos":["noun"],"ms":[{"def":"Burung Papua yang bulunya sangat cantik.","src":"manual"}],"en":[{"def":"bird of paradise (Paradisaeidae)","src":"enwikt"}],"pri":8}
 {"id":"ms_cenderung","k":"cenderung","pos":["adj","verb"],"forms":["kecenderungan","bercenderung","berkecenderungan","cenderungan","dicenderungkan"],"comp":["cenderung hati"],"alt":["chĕndĕrong"],"ms":[{"def":"Berminat atau condong kepada sesuatu.","src":"manual","pos":"adj"}],"en":[{"def":"inclined; slanted; sloped","src":"enwikt","pos":"adj"},{"def":"steep: An elevated surface that proceeds upward at an angle near vertical","tag":["classical","of hills","mountains"],"src":"enwikt","pos":"adj"},{"def":"to lean: To inclined, bend from a vertical position","src":"enwikt","pos":"verb"},{"def":"to be interested (in s.o., smth.)","src":"enwikt","pos":"verb"},{"def":"to be biased (toward s.o., smth, etc.)","src":"enwikt","pos":"verb"}],"syn":["condong","cerun","curam","minat","suka","menyebelahi"],"pri":22}
 {"id":"ms_cendol","k":"cendol","pos":["noun"],"ms":[{"def":"Minuman santan dan gula melaka dengan tepung hijau.","src":"manual"}],"en":[{"def":"cendol","note":"Bali-Java dessert","src":"enwikt"}],"pri":8}
@@ -396,7 +396,7 @@
 {"id":"ms_cengkol","k":"cengkol","pos":["adj"],"en":[{"def":"crooked, bent","src":"manual"}],"pri":1}
 {"id":"ms_cengkolong","k":"cengkolong","pos":["verb"],"en":[{"def":"to deduct","src":"manual"}],"pri":1}
 {"id":"ms_cengkung","k":"cengkung","pos":["adj"],"ms":[{"def":"Lekuk ke dalam (tentang mata dan pipi).","src":"manual"}],"en":[{"def":"sunken, hollow (of the eyes, cheeks)","src":"manual"}],"pri":11}
-{"id":"ms_Centaurus","k":"Centaurus","pos":["name"],"en":[{"def":"Centaurus","note":"spring constellation of the northern sky","src":"enwikt"}],"pri":5}
+{"id":"ms_Centaurus","k":"Centaurus","pos":["name"],"ms":[{"def":"Buruj terang di langit selatan.","src":"manual"}],"en":[{"def":"Centaurus","note":"spring constellation of the northern sky","src":"enwikt"}],"pri":5}
 {"id":"ms_centeng","k":"centeng","pos":["noun"],"en":[{"def":"watchman","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_centu","k":"centu","pos":["prep"],"ms":[{"def":"Macam itu.","tag":["bahasa basahan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_cenuram","k":"cenuram","pos":["noun"],"ms":[{"def":"Tebing yang curam.","src":"manual"}],"en":[{"def":"cliff (a (near) vertical rock face)","src":"enwikt"}],"syn":["tebing","jurang"],"pri":8}
@@ -410,7 +410,7 @@
 {"id":"ms_ceper","k":"ceper","pos":["adj","noun"],"en":[{"def":"shallow, flat","src":"manual","pos":"adj"},{"def":"flat plate, tray","src":"manual","pos":"noun"}],"pri":2}
 {"id":"ms_ceper_pengenalan","k":"ceper pengenalan","pos":["noun"],"ms":[{"def":"Kepingan logam pengenalan diri askar.","src":"manual"}],"en":[{"def":"dog tag","note":"identification tag worn around the neck by military personnel","src":"enwikt"}],"pri":8}
 {"id":"ms_ceper_petri","k":"ceper petri","pos":["noun"],"ms":[{"def":"Piring kaca untuk membiak kuman di makmal.","src":"manual"}],"en":[{"def":"Petri dish","note":"dish used to culture bacteria","src":"enwikt"}],"pri":8}
-{"id":"ms_Cepheus","k":"Cepheus","pos":["name"],"en":[{"def":"Cepheus","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Cepheus","k":"Cepheus","pos":["name"],"ms":[{"def":"Buruj di langit utara.","src":"manual"}],"en":[{"def":"Cepheus","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_Cepoh","k":"Cepoh","pos":["verb"],"ms":[{"def":"Campur","tag":["Riau"],"src":"mswikt"}],"pri":1}
 {"id":"ms_ceporah","k":"ceporah","pos":["adj"],"en":[{"def":"untidy, dirty","src":"manual"}],"pri":1}
 {"id":"ms_cepu","k":"cepu","pos":["noun"],"ipa":"/t͡ʃəpu/","ms":[{"def":"Bekas bulat bertutup untuk alat menyirih.","src":"manual"}],"en":[{"def":"a round-lidded vessel made out of silver or wood etc. to store betel, tobacco, gambier etc.","src":"enwikt"}],"syn":["anter"],"pri":7}
@@ -433,7 +433,7 @@
 {"id":"ms_cerapan","k":"cerapan","pos":["noun"],"en":[{"def":"observation","src":"manual"}],"pri":2}
 {"id":"ms_cerat","k":"cerat","pos":["noun","verb"],"ms":[{"def":"Muncung cerek.","src":"manual","pos":"noun"}],"en":[{"def":"plughole of a liquid vessel","src":"enwikt","pos":"noun"},{"def":"spout","src":"enwikt","pos":"noun"},{"def":"tap, faucet","src":"enwikt","pos":"noun"},{"def":"to siphon off liquid, to flow liquid away","src":"enwikt","pos":"verb"},{"def":"to drink directly out of a spout","src":"enwikt","pos":"verb"}],"syn":["muncung","kepala","pancur"],"pri":11}
 {"id":"ms_cerawat","k":"cerawat","pos":["noun"],"alt":["ceruat"],"ms":[{"def":"Roket atau panah berapi.","src":"manual"}],"en":[{"def":"fire arrow, rocket","tag":["classical"],"src":"enwikt"}],"pri":8}
-{"id":"ms_Cerberus","k":"Cerberus","pos":["name"],"en":[{"def":"Cerberus","note":"mythological three-headed dog","src":"enwikt"}],"pri":5}
+{"id":"ms_Cerberus","k":"Cerberus","pos":["name"],"ms":[{"def":"Anjing berkepala tiga dalam mitos Yunani.","src":"manual"}],"en":[{"def":"Cerberus","note":"mythological three-headed dog","src":"enwikt"}],"pri":5}
 {"id":"ms_cerca","k":"cerca","pos":["verb"],"ms":[{"def":"Menghina atau merendah-rendahkan seseorang.","src":"mswikt"}],"en":[{"def":"to revile, insult, abuse","src":"manual"}],"syn":["memaki","caci maki","hamun"],"pri":7}
 {"id":"ms_cercaan","k":"cercaan","pos":["noun"],"en":[{"def":"insult, scorn, abuse","src":"manual"}],"pri":3}
 {"id":"ms_cerdas","k":"cerdas","pos":["adj"],"forms":["kecerdasan","mencerdaskan"],"ms":[{"def":"Berupaya untuk berfikir dengan baik dan mantap; pandai.","src":"mswikt"},{"def":"Memiliki pertumbuhan badan yang baik.","src":"mswikt"}],"en":[{"def":"intelligent","note":"of high or especially quick cognitive capacity, bright","src":"enwikt"}],"pri":31}
@@ -442,7 +442,7 @@
 {"id":"ms_cereka","k":"cereka","pos":["noun"],"forms":["mencerekakan","pencerekaan"],"ms":[{"def":"Sebarang cerita yang dikarang menggunakan imaginasi, dan bukannya fakta atau peristiwa sebenar yang telah berlaku, kisah rekaan yang tidak benar atau separuh sahaja benar.","src":"mswikt"}],"en":[{"def":"syllabic abbreviation of cerita rekaan (fiction)","tag":["literature"],"src":"enwikt","of":"cerita rekaan"}],"syn":["rekaan","cerita","fiksyen"],"pri":24}
 {"id":"ms_cereka_sains","k":"cereka sains","pos":["noun"],"en":[{"def":"science fiction","src":"wn"}],"pri":1}
 {"id":"ms_ceremeh","k":"ceremeh","pos":["verb"],"ms":[{"def":"Cerewet, banyak songeh","src":"mswikt"}],"ex":[{"ms":"Ceremeh le deme ni. Cakap melengko","src":"mswikt","s":0}],"pri":16}
-{"id":"ms_Ceres","k":"Ceres","pos":["name"],"en":[{"def":"Ceres","note":"asteroid","src":"enwikt"}],"pri":5}
+{"id":"ms_Ceres","k":"Ceres","pos":["name"],"ms":[{"def":"Planet kerdil di antara Marikh dengan Musytari.","src":"manual"}],"en":[{"def":"Ceres","note":"asteroid","src":"enwikt"}],"pri":5}
 {"id":"ms_cerewet","k":"cerewet","pos":["adj"],"ms":[{"def":"Banyak kerenah dan sukar dipuaskan.","src":"manual"}],"en":[{"def":"fussy, fastidious, nagging","src":"manual"}],"pri":14}
 {"id":"ms_cergas","k":"cergas","pos":["adj"],"forms":["kecergasan"],"ms":[{"def":"Aktif dan bertenaga.","src":"manual"}],"en":[{"def":"active, energetic, lively","src":"manual"}],"pri":21}
 {"id":"ms_ceri","k":"ceri","pos":["noun"],"ms":[{"def":"Buah merah kecil berbiji satu.","src":"manual"}],"en":[{"def":"cherry","note":"fruit","src":"enwikt"}],"pri":9}
@@ -512,8 +512,8 @@
 {"id":"ms_chalet","k":"chalet","pos":["noun"],"ipa":"/ʃale/","ms":[{"def":"Rumah kecil daripada kayu di tempat peranginan.","src":"manual"}],"en":[{"def":"chalet (wooden house)","src":"enwikt"}],"pri":8}
 {"id":"ms_cham","k":"cham","pos":["noun"],"ms":[{"def":"Minuman campuran teh dengan kopi.","src":"manual"}],"en":[{"def":"a drink that is a mixture of tea and coffee","src":"enwikt"}],"pri":6}
 {"id":"ms_champagne","k":"champagne","pos":["noun"],"ipa":"/ʃempen/","ms":[{"def":"Wain berbuih dari Perancis.","src":"manual"}],"en":[{"def":"champagne (sparkling wine made in Champagne)","src":"enwikt"}],"pri":9}
-{"id":"ms_Changi","k":"Changi","pos":["name"],"en":[{"def":"Changi","note":"planning area","src":"enwikt"}],"pri":5}
-{"id":"ms_Changlun","k":"Changlun","pos":["name"],"en":[{"def":"Changlun, a town in Kubang Pasu, Kedah, Malaysia","src":"enwikt"}],"pri":5}
+{"id":"ms_Changi","k":"Changi","pos":["name"],"ms":[{"def":"Kawasan lapangan terbang di timur Singapura.","src":"manual"}],"en":[{"def":"Changi","note":"planning area","src":"enwikt"}],"pri":5}
+{"id":"ms_Changlun","k":"Changlun","pos":["name"],"ms":[{"def":"Pekan di Kubang Pasu, Kedah.","src":"manual"}],"en":[{"def":"Changlun, a town in Kubang Pasu, Kedah, Malaysia","src":"enwikt"}],"pri":5}
 {"id":"ms_channel","k":"channel","pos":["noun"],"ms":[{"def":"Saluran (televisyen, video, dll.)","src":"mswikt"}],"pri":6}
 {"id":"ms_chantek","k":"chantek","pos":["adj"],"en":[{"def":"obsolete spelling of cantik","tag":["pre-1972"],"src":"enwikt","of":"cantik"}],"pri":5}
 {"id":"ms_chapel","k":"chapel","pos":["noun"],"ms":[{"def":"Gereja kecil","src":"mswikt"}],"pri":6}
@@ -522,7 +522,7 @@
 {"id":"ms_check","k":"check","pos":["verb"],"ms":[{"def":"Semak","src":"mswikt"},{"def":"Selidik","src":"mswikt"}],"pri":6}
 {"id":"ms_chedera","k":"chedera","pos":["adv"],"ms":[{"def":"Dengan cepat.","src":"manual"}],"en":[{"def":"quickly","note":"rapidly, fast","src":"enwikt"}],"pri":8}
 {"id":"ms_chengyu","k":"chengyu","pos":["noun"],"ms":[{"def":"Simpulan bahasa Cina empat aksara.","src":"manual"}],"en":[{"def":"chengyu","note":"certain kind of Chinese set phrase","src":"enwikt"}],"pri":8}
-{"id":"ms_Cheras","k":"Cheras","pos":["name"],"en":[{"def":"Cheras","note":"sururb in Kuala Lumpur","src":"enwikt"}],"pri":5}
+{"id":"ms_Cheras","k":"Cheras","pos":["name"],"ms":[{"def":"Kawasan di Kuala Lumpur dan Selangor.","src":"manual"}],"en":[{"def":"Cheras","note":"sururb in Kuala Lumpur","src":"enwikt"}],"pri":5}
 {"id":"ms_Chicago","k":"Chicago","pos":["name"],"ms":[{"def":"Bandar raya di negeri Illinois, Amerika Syarikat.","src":"manual"}],"en":[{"def":"Chicago","note":"large US city","src":"enwikt"}],"pri":14}
 {"id":"ms_Chihuahua","k":"Chihuahua","pos":["name"],"ms":[{"def":"Negeri di utara Mexico.","src":"manual"}],"en":[{"def":"Chihuahua","note":"state","src":"enwikt"}],"pri":7}
 {"id":"ms_Chile","k":"Chile","pos":["noun"],"ms":[{"def":"Sebuah negara yang terletak di Amerika Selatan. Nama rasminya, Republik Chile","src":"mswikt"}],"en":[{"def":"Chile","note":"country in South America","src":"enwikt"}],"pri":14}
@@ -530,12 +530,12 @@
 {"id":"ms_China","k":"China","pos":["name"],"ms":[{"def":"Sebuah negara atau benua di Asia Timur.","src":"mswikt"},{"def":"Negara Republik Rakyat China.","src":"mswikt"}],"en":[{"def":"China, a country in eastern in Asia","src":"enwikt"}],"pri":32}
 {"id":"ms_chinta","k":"chinta","pos":["noun"],"ms":[{"def":"Ejaan usang bagi cinta","tag":["ejaan 1924–1972"],"of":"cinta","src":"mswikt"}],"pri":2}
 {"id":"ms_Chipsmore","k":"Chipsmore","pos":["name"],"ms":[{"def":"Bentuk alternatif bagi Chips More!.","src":"mswikt"},{"def":"Benda atau orang yang mudah hilang.","tag":["slanga","Malaysia"],"src":"mswikt"}],"syn":["biskut"],"ex":[{"ms":"Kawan tidak boleh begitu. Dia tidak boleh ada masa senang saja. Apabila masa susah, dia menghilang. Macam Chipsmore. Kawan kena macam tugu negara. Kukuh dan bersedia setiap masa.","src":"mswikt","s":1}],"pri":11}
-{"id":"ms_Chișinău","k":"Chișinău","pos":["name"],"en":[{"def":"Chișinău","note":"capital city and a municipality of Moldova","src":"enwikt"}],"pri":5}
-{"id":"ms_Choa_Chu_Kang","k":"Choa Chu Kang","pos":["name"],"en":[{"def":"Choa Chu Kang","note":"town in Singapore","src":"enwikt"}],"pri":5}
+{"id":"ms_Chișinău","k":"Chișinău","pos":["name"],"ms":[{"def":"Ibu negara Moldova.","src":"manual"}],"en":[{"def":"Chișinău","note":"capital city and a municipality of Moldova","src":"enwikt"}],"pri":5}
+{"id":"ms_Choa_Chu_Kang","k":"Choa Chu Kang","pos":["name"],"ms":[{"def":"Kawasan bandar di barat laut Singapura.","src":"manual"}],"en":[{"def":"Choa Chu Kang","note":"town in Singapore","src":"enwikt"}],"pri":5}
 {"id":"ms_choi","k":"choi","pos":["intj"],"ms":[{"def":"Kata seru untuk menolak sial.","src":"manual"}],"en":[{"def":"knock on wood","note":"hopefully; used when undertaking such a customary action","src":"enwikt"}],"pri":8}
 {"id":"ms_chontoh","k":"chontoh","pos":["noun"],"ms":[{"def":"Ejaan usang bagi contoh","of":"contoh","src":"mswikt"}],"pri":2}
 {"id":"ms_chuchok","k":"chuchok","pos":["verb"],"ms":[{"def":"Ejaan usang bagi cucuk","tag":["ejaan sekolah"],"of":"cucuk","src":"mswikt"}],"pri":2}
-{"id":"ms_Chukai","k":"Chukai","pos":["name"],"alt":["Cukai","Cuka"],"en":[{"def":"Chukai, a town and capital in Kemaman, Terengganu, Malaysia","src":"enwikt"}],"pri":5}
+{"id":"ms_Chukai","k":"Chukai","pos":["name"],"alt":["Cukai","Cuka"],"ms":[{"def":"Pekan utama daerah Kemaman, Terengganu.","src":"manual"}],"en":[{"def":"Chukai, a town and capital in Kemaman, Terengganu, Malaysia","src":"enwikt"}],"pri":5}
 {"id":"ms_ci","k":"ci","pos":["noun"],"ipa":"/t͡ʃi/","ms":[{"def":"Sungai.","src":"manual"}],"en":[{"def":"river (large stream which drains a landmass)","src":"enwikt"}],"syn":["alir","alur","batang","bengawan","kali","sungai","wai"],"pri":14}
 {"id":"ms_ciak","k":"ciak","pos":["noun"],"en":[{"def":"sparrow","src":"manual"},{"def":"chirp","src":"manual"}],"pri":1}
 {"id":"ms_ciak-ciak","k":"ciak-ciak","pos":["noun"],"ms":[{"def":"Bunyi burung kecil.","src":"manual"}],"en":[{"def":"tweet","note":"sound","src":"enwikt"}],"pri":8}
@@ -631,7 +631,7 @@
 {"id":"ms_ckp","k":"ckp","pos":["verb"],"ms":[{"def":"Singkatan bagi cakap","tag":["informal","mesej","slanga Internet"],"of":"cakap","src":"mswikt"}],"pri":2}
 {"id":"ms_claim","k":"claim","pos":["adj"],"ms":[{"def":"Menuntut, mendakwa","src":"mswikt"},{"def":"Menebus","src":"mswikt"}],"pri":6}
 {"id":"ms_clash","k":"clash","pos":["verb"],"ms":[{"def":"Putus hubungan cinta.","src":"manual"}],"en":[{"def":"to break up (of relationship)","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["putus","putus hubungan"],"pri":6}
-{"id":"ms_Clementi","k":"Clementi","pos":["name"],"en":[{"def":"Clementi","note":"town","src":"enwikt"}],"pri":5}
+{"id":"ms_Clementi","k":"Clementi","pos":["name"],"ms":[{"def":"Kawasan bandar di barat Singapura.","src":"manual"}],"en":[{"def":"Clementi","note":"town","src":"enwikt"}],"pri":5}
 {"id":"ms_Clement_Richard_Attlee","k":"Clement Richard Attlee","pos":["noun"],"en":[{"def":"Clement Attlee","src":"manual"}],"pri":0}
 {"id":"ms_cni","k":"cni","pos":["pron"],"ms":[{"def":"Singkatan bagi sini","tag":["mesej"],"of":"sini","src":"mswikt"}],"pri":2}
 {"id":"ms_Coca-Cola","k":"Coca-Cola","pos":["name"],"ms":[{"def":"Jenama minuman ringan berkarbonat.","src":"manual"}],"en":[{"def":"Coca-Cola","note":"particular carbonated soft drink","src":"enwikt"}],"pri":14}
@@ -642,7 +642,7 @@
 {"id":"ms_cogan_alam","k":"cogan alam","ms":[{"def":"Alat kebesaran raja pada tongkat panjang.","src":"manual"}],"en":[{"def":"a kind of ceremonial sceptre","src":"enwikt"}],"pri":7,"pos":["noun"]}
 {"id":"ms_cogan_kata","k":"cogan kata","pos":["noun"],"comp":["bercogan kata","bercogan katakan"],"ms":[{"def":"Kata-kata pendek yang menjadi pegangan atau seruan.","src":"manual"}],"en":[{"def":"slogan","src":"enwikt"}],"syn":["cogan","kata-kata keramat","kata-kata semboyan","moto","slogan"],"pri":10}
 {"id":"ms_cognac","k":"cognac","pos":["noun"],"ms":[{"def":"Brandi dari kawasan Cognac di Perancis.","src":"manual"}],"en":[{"def":"cognac","note":"type of brandy","src":"enwikt"}],"pri":8}
-{"id":"ms_Coimbra","k":"Coimbra","pos":["name"],"en":[{"def":"Coimbra","note":"city and municipality in Coimbra, Portugal","src":"enwikt"}],"pri":5}
+{"id":"ms_Coimbra","k":"Coimbra","pos":["name"],"ms":[{"def":"Bandar universiti lama di Portugal.","src":"manual"}],"en":[{"def":"Coimbra","note":"city and municipality in Coimbra, Portugal","src":"enwikt"}],"pri":5}
 {"id":"ms_cok","k":"cok","pos":["noun"],"ms":[{"def":"Kata kasar bagi zakar.","src":"manual"}],"en":[{"def":"penis","note":"male organ for copulation and urination","src":"enwikt"}],"pri":8}
 {"id":"ms_cokak","k":"cokak","pos":["noun"],"ms":[{"def":"Tengkar","tag":["Riau"],"src":"mswikt"}],"pri":2}
 {"id":"ms_cokelat","k":"cokelat","pos":["noun"],"en":[{"def":"alternative form of coklat (chocolate)","of":"coklat","src":"enwikt"}],"pri":2}
@@ -662,7 +662,7 @@
 {"id":"ms_collie_sempadan","k":"collie sempadan","pos":["noun"],"ms":[{"def":"Baka anjing gembala yang sangat cerdik.","src":"manual"}],"en":[{"def":"border collie","src":"enwikt"}],"pri":8}
 {"id":"ms_colok","k":"colok","pos":["noun","adj","verb"],"forms":["mencolok"],"comp":["mencolok mata"],"ms":[{"def":"Suluh yang dibuat daripada kain buruk yang dililitkan pada batang dan dicelup ke dalam minyak.","src":"mswikt","pos":"noun"},{"def":"Pewangi.","src":"mswikt","pos":"noun"},{"def":"Mencucuk/menyakitkan mata (asal dari perkataan jolok tetapi telah diubah).","src":"mswikt","pos":"adj"}],"en":[{"def":"joss stick; incense stick","src":"enwikt","pos":"noun"},{"def":"to poke; prod something","src":"enwikt","pos":"verb"}],"syn":["suluh","setanggi","hio"],"ex":[{"ms":"Orang yang beragama Buddha bersembahyang pada tuhan mereka setiap pagi menggunakan colok.","src":"mswikt","s":1},{"ms":"Remaja sekarang lebih suka memakai pakaian yang mencolok mata.","src":"mswikt","s":2}],"pri":28}
 {"id":"ms_Colombia","k":"Colombia","pos":["name"],"ipa":"/ko.lom.bi.ja/","ms":[{"def":"Negara di Amerika Selatan. Nama rasmi: Republik Colombia. Ibu Negara: Bogotá.","src":"mswikt"}],"en":[{"def":"Colombia","src":"enwikt"}],"pri":14}
-{"id":"ms_Colombo","k":"Colombo","pos":["name"],"en":[{"def":"Colombo","note":"capital of Sri Lanka","src":"enwikt"}],"pri":5}
+{"id":"ms_Colombo","k":"Colombo","pos":["name"],"ms":[{"def":"Bandar terbesar di Sri Lanka.","src":"manual"}],"en":[{"def":"Colombo","note":"capital of Sri Lanka","src":"enwikt"}],"pri":5}
 {"id":"ms_combol","k":"combol","pos":["noun"],"ms":[{"def":"Tombol pintu.","src":"manual"}],"en":[{"def":"doorknob","src":"enwikt"}],"syn":["cembul","tombol"],"pri":7}
 {"id":"ms_comeh","k":"comeh","pos":["verb"],"ms":[{"def":"Hampir","tag":["Batu bara"],"src":"mswikt"}],"pri":6}
 {"id":"ms_comel","k":"comel","pos":["adj"],"forms":["kecomelan","mencomel"],"ms":[{"def":"Cantik dan menarik serta kecil","src":"mswikt"}],"en":[{"def":"cute","src":"enwikt"},{"def":"grumbling; nagging","src":"enwikt"}],"ex":[{"ms":"Budak ni comel.","src":"mswikt","s":0}],"pri":38}
@@ -696,7 +696,7 @@
 {"id":"ms_cop","k":"cop","pos":["noun"],"ms":[{"def":"Alat atau tanda cetakan rasmi.","src":"manual"}],"en":[{"def":"stamp","note":"indentation or imprint made by stamping","src":"enwikt"}],"pri":8}
 {"id":"ms_copat","k":"copat","pos":["adj"],"ms":[{"def":"Cepat","tag":["Serdang Bedagai"],"src":"mswikt"}],"pri":6}
 {"id":"ms_copek","k":"copek","pos":["adj"],"ms":[{"def":"Cepat","tag":["Riau"],"src":"mswikt"}],"pri":2}
-{"id":"ms_Copenhagen","k":"Copenhagen","pos":["name"],"en":[{"def":"Copenhagen","note":"capital of Denmark","src":"enwikt"}],"pri":5}
+{"id":"ms_Copenhagen","k":"Copenhagen","pos":["name"],"ms":[{"def":"Ibu negara Denmark.","src":"manual"}],"en":[{"def":"Copenhagen","note":"capital of Denmark","src":"enwikt"}],"pri":5}
 {"id":"ms_corak","k":"corak","pos":["noun"],"forms":["bercorak"],"ms":[{"def":"Lukisan atau susunan bentuk pada kain dan sebagainya.","src":"manual"},{"def":"Bentuk atau sifat sesuatu.","src":"manual"}],"en":[{"def":"pattern, form","src":"wn"}],"syn":["bentuk"],"pri":33}
 {"id":"ms_coraketeng","k":"coraketeng","pos":["noun"],"ms":[{"def":"Bulan purnama","src":"mswikt"}],"pri":6}
 {"id":"ms_corak_larat","k":"corak larat","ms":[{"def":"Corak tumbuhan menjalar yang bersambung.","src":"manual"}],"en":[{"def":"continuous creeping vine pattern","src":"enwikt"}],"pri":6,"pos":["noun"]}
@@ -705,11 +705,11 @@
 {"id":"ms_Corgi_Wales_Pembroke","k":"Corgi Wales Pembroke","pos":["noun"],"en":[{"def":"Pembroke, Pembroke Welsh corgi","src":"wn"}],"pri":0}
 {"id":"ms_corong","k":"corong","pos":["noun"],"forms":["mencorong","mencorongkan"],"ms":[{"def":"Suatu saluran berlubang yang menguncup di satu hujung untuk memudahkan perbuatan mengalirkan cecair tanpa tumpah.","src":"mswikt"}],"en":[{"def":"funnel","note":"utensil used to guide poured liquids","src":"enwikt"}],"pri":22}
 {"id":"ms_corot","k":"corot","pos":["adj","noun"],"en":[{"def":"last, lowest (in a class or list)","src":"manual","pos":"adj"},{"def":"spout","src":"manual","pos":"noun"}],"syn":["muncung","cerat","curat"],"pri":1}
-{"id":"ms_Corsica","k":"Corsica","pos":["name"],"en":[{"def":"Corsica","note":"island in the Mediterranean","src":"enwikt"}],"pri":5}
-{"id":"ms_Costa_Rica","k":"Costa Rica","pos":["name"],"en":[{"def":"Costa Rica","note":"country","src":"enwikt"}],"pri":5}
+{"id":"ms_Corsica","k":"Corsica","pos":["name"],"ms":[{"def":"Pulau Perancis di Laut Mediterranean.","src":"manual"}],"en":[{"def":"Corsica","note":"island in the Mediterranean","src":"enwikt"}],"pri":5}
+{"id":"ms_Costa_Rica","k":"Costa Rica","pos":["name"],"ms":[{"def":"Sebuah negara di Amerika Tengah.","src":"manual"}],"en":[{"def":"Costa Rica","note":"country","src":"enwikt"}],"pri":5}
 {"id":"ms_cota","k":"cota","pos":["noun"],"ms":[{"def":"Tongkat pendek polis.","src":"manual"}],"en":[{"def":"baton","note":"club of the police","src":"enwikt"}],"pri":8}
-{"id":"ms_Cotabato","k":"Cotabato","pos":["name"],"en":[{"def":"Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
-{"id":"ms_Cotabato_Selatan","k":"Cotabato Selatan","pos":["name"],"en":[{"def":"South Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_Cotabato","k":"Cotabato","pos":["name"],"ms":[{"def":"Wilayah dan bandar di selatan Filipina.","src":"manual"}],"en":[{"def":"Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_Cotabato_Selatan","k":"Cotabato Selatan","pos":["name"],"ms":[{"def":"Wilayah di selatan Filipina.","src":"manual"}],"en":[{"def":"South Cotabato","note":"province of the Philippines","src":"enwikt"}],"pri":5}
 {"id":"ms_cotok","k":"cotok","pos":["noun"],"ms":[{"def":"Paruh.","src":"manual"}],"en":[{"def":"beak","note":"structure projecting from a bird's face","src":"enwikt"}],"syn":["paruh"],"pri":9}
 {"id":"ms_coulomb","k":"coulomb","pos":["noun"],"ms":[{"def":"Unit cas elektrik.","src":"manual"}],"en":[{"def":"coulomb","note":"unit of electrical charge","src":"enwikt"}],"pri":8}
 {"id":"ms_count","k":"count","pos":["noun"],"ms":[{"def":"Gelaran bangsawan Eropah.","src":"manual"}],"en":[{"def":"count","note":"ruler of a county (male)","src":"enwikt"}],"pri":8}
@@ -791,7 +791,7 @@
 {"id":"ms_cuping_hidung","k":"cuping hidung","ms":[{"def":"Bahagian tepi lubang hidung.","src":"manual"}],"en":[{"def":"nostril wing; ala of the nose","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_cuping_telinga","k":"cuping telinga","ms":[{"def":"Bahagian bawah telinga yang lembut.","src":"manual"}],"en":[{"def":"earlobe","src":"enwikt"}],"pri":8,"pos":["noun"]}
 {"id":"ms_cupu","k":"cupu","pos":["noun"],"ms":[{"def":"Lemah, tak berguna. Contoh: Cupu lah kau ni","src":"mswikt"}],"pri":12}
-{"id":"ms_Curaçao","k":"Curaçao","pos":["name"],"en":[{"def":"Curaçao","note":"Dutch island in the Caribbean","src":"enwikt"}],"pri":5}
+{"id":"ms_Curaçao","k":"Curaçao","pos":["name"],"ms":[{"def":"Pulau Belanda di Laut Caribbean.","src":"manual"}],"en":[{"def":"Curaçao","note":"Dutch island in the Caribbean","src":"enwikt"}],"pri":5}
 {"id":"ms_curah","k":"curah","pos":["verb"],"forms":["mencurahkan","curahan","mencurah","mencurah-curah","dicurahkan","tercurah","mencurahi"],"comp":["mencurah air ke daun keladi"],"ms":[{"def":"Tuang keluar dengan banyak.","src":"manual"}],"en":[{"def":"to pour; to spill; to empty out (to cause liquid or loose substance to flow in a steady stream)","src":"enwikt"},{"def":"to pour out; to devote; to lavish (of feelings, attention, wealth, or secrets)","tag":["figuratively"],"src":"enwikt"}],"syn":["tuang","simbah"],"ex":[{"ms":"Tolong curah air ini ke dalam baldi.","en":"Please pour this water into the bucket.","src":"enwikt"},{"ms":"Ibu bapa curah kasih sayang kepada anak mereka.","en":"Parents pour out love onto their children.","src":"enwikt"}],"pri":23}
 {"id":"ms_curahan","k":"curahan","pos":["noun"],"root":"curah","ms":[{"def":"Sesuatu yang dicurahkan.","src":"manual"}],"en":[{"def":"downpour; outpouring","src":"enwikt"}],"syn":["alir"],"pri":8}
 {"id":"ms_curah_pendapat","k":"curah pendapat","pos":["noun"],"ms":[{"def":"Perbincangan untuk mengumpul idea.","src":"manual"}],"en":[{"def":"brainstorming","note":"method of problem solving","src":"enwikt"}],"pri":8}
@@ -829,10 +829,10 @@
 {"id":"ms_cuti_umum","k":"cuti umum","pos":["noun"],"ms":[{"def":"Hari cuti yang ditetapkan oleh pemerintah suatu kawasan, dan lazimnya untuk meraikan suatu peristiwa atau perayaan.","src":"mswikt"}],"en":[{"def":"public holiday","src":"enwikt"}],"pri":14}
 {"id":"ms_Cyber","k":"Cyber","pos":["name"],"en":[{"def":"clip of Cyberjaya","src":"enwikt"}],"pri":4}
 {"id":"ms_Cyberjaya","k":"Cyberjaya","pos":["name"],"en":[{"def":"a city in Sepang, Selangor, Malaysia","src":"enwikt"}],"pri":4}
-{"id":"ms_Cygnus","k":"Cygnus","pos":["name"],"en":[{"def":"Cygnus","note":"constellation","src":"enwikt"}],"pri":5}
+{"id":"ms_Cygnus","k":"Cygnus","pos":["name"],"ms":[{"def":"Buruj Angsa di langit utara.","src":"manual"}],"en":[{"def":"Cygnus","note":"constellation","src":"enwikt"}],"pri":5}
 {"id":"ms_Cyprus","k":"Cyprus","pos":["name"],"ms":[{"def":"Sebuah negara di Laut Mediterranean, yakni di antara benua Eropah dengan kawasan Timur Tengah.","src":"mswikt"}],"en":[{"def":"Cyprus","src":"enwikt"}],"pri":9}
-{"id":"ms_Cyprus_Utara","k":"Cyprus Utara","pos":["name"],"en":[{"def":"Northern Cyprus","src":"enwikt"}],"pri":5}
+{"id":"ms_Cyprus_Utara","k":"Cyprus Utara","pos":["name"],"ms":[{"def":"Wilayah orang Turki di utara Cyprus.","src":"manual"}],"en":[{"def":"Northern Cyprus","src":"enwikt"}],"pri":5}
 {"id":"ms_czar","k":"czar","pos":["noun"],"ms":[{"def":"Maharaja Rusia zaman dahulu.","src":"manual"}],"en":[{"def":"tsar","note":"an emperor","src":"enwikt"}],"syn":["Tsar Rusia","tsar"],"pri":8}
 {"id":"ms_czarina","k":"czarina","pos":["noun"],"ms":[{"def":"Permaisuri czar.","src":"manual"}],"en":[{"def":"tsarina","note":"empress or wife of a tsar","src":"enwikt"}],"pri":8}
 {"id":"ms_Czech","k":"Czech","pos":["name","adj"],"ms":[{"def":"Negara di Eropah tengah.","src":"manual","pos":"name"}],"en":[{"def":"Czech Republic","note":"country in Central Europe","src":"enwikt","pos":"name"},{"def":"Czech","note":"of, from, or pertaining to the country, people, culture or language","src":"enwikt","pos":"adj"},{"def":"Czechia","note":"country in Europe","src":"enwikt","pos":"name"}],"pri":7}
-{"id":"ms_Czechia","k":"Czechia","pos":["name"],"en":[{"def":"Czechia","src":"enwikt"}],"syn":["Republik Czech"],"pri":5}
+{"id":"ms_Czechia","k":"Czechia","pos":["name"],"ms":[{"def":"Sebuah negara di Eropah Tengah.","src":"manual"}],"en":[{"def":"Czechia","src":"enwikt"}],"syn":["Republik Czech"],"pri":5}

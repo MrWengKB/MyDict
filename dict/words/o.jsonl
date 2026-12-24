@@ -3,7 +3,7 @@
 {"id":"ms_oak","k":"oak","pos":["noun"],"ms":[{"def":"Pokok besar kawasan sederhana yang kayunya keras.","src":"manual"}],"en":[{"def":"oak","note":"tree or shrub of the genus Quercus","src":"enwikt"}],"pri":8}
 {"id":"ms_oasis","k":"oasis","pos":["noun"],"ms":[{"def":"Kawasan berair di padang pasir.","src":"manual"}],"en":[{"def":"oasis","src":"enwikt"}],"syn":["wahah"],"pri":7}
 {"id":"ms_oat","k":"oat","pos":["noun"],"ms":[{"def":"Bijirin untuk bubur sarapan.","src":"manual"}],"en":[{"def":"oat","note":"widely cultivated cereal grass","src":"enwikt"}],"pri":9}
-{"id":"ms_Obaja","k":"Obaja","pos":["name"],"en":[{"def":"Obadiah","note":"book of the Old Testament","src":"enwikt"}],"pri":5}
+{"id":"ms_Obaja","k":"Obaja","pos":["name"],"ms":[{"def":"Nama seorang nabi dan kitab dalam Alkitab.","src":"manual"}],"en":[{"def":"Obadiah","note":"book of the Old Testament","src":"enwikt"}],"pri":5}
 {"id":"ms_Obang","k":"Obang","pos":["noun"],"ms":[{"def":"Azan","tag":["Riau"],"src":"mswikt"}],"pri":1}
 {"id":"ms_obang","k":"obang","pos":["noun"],"forms":["abang","bang"],"ms":[{"def":"Azan","tag":["Riau"],"src":"mswikt"}],"pri":10}
 {"id":"ms_obeng","k":"obeng","pos":["noun"],"en":[{"def":"screwdriver","src":"wn","tag":["Indonesian"]}],"pri":1}
@@ -20,7 +20,7 @@
 {"id":"ms_oblast","k":"oblast","pos":["noun"],"ms":[{"def":"Wilayah pentadbiran di Rusia dan Ukraine.","src":"manual"}],"en":[{"def":"oblast","note":"region or province","src":"enwikt"}],"pri":8}
 {"id":"ms_obligasi","k":"obligasi","pos":["noun"],"ms":[{"def":"Kewajipan atau surat hutang.","src":"manual"}],"en":[{"def":"obligation","src":"enwikt"},{"def":"bond","tag":["finance","Indonesia"],"src":"enwikt"}],"syn":["kewajipan","bon"],"pri":8}
 {"id":"ms_obo","k":"obo","pos":["noun"],"en":[{"def":"oboe","src":"manual"}],"pri":1}
-{"id":"ms_Obon","k":"Obon","pos":["name"],"en":[{"def":"Obon","note":"a Japanese festival","src":"enwikt"}],"pri":5}
+{"id":"ms_Obon","k":"Obon","pos":["name"],"ms":[{"def":"Perayaan Jepun untuk menghormati roh nenek moyang.","src":"manual"}],"en":[{"def":"Obon","note":"a Japanese festival","src":"enwikt"}],"pri":5}
 {"id":"ms_obong","k":"obong","pos":["verb"],"ms":[{"def":"Rebung","tag":["Riau"],"src":"mswikt"}],"ex":[{"ms":"Aku nak masak lauk obong.","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_obor","k":"obor","pos":["noun"],"ipa":"[o.bor]","forms":["obor-obor","mengobor","mengobori"],"ms":[{"def":"Sesuatu yang hujungnya dinyalakan api untuk dijadikan sumber cahaya, andang, jamung, suluh.","src":"mswikt"},{"def":"Penerang, penunjuk jalan.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"torch","src":"enwikt"}],"syn":["damar","jamung","suluh","andang"],"pri":24}
 {"id":"ms_obor-obor","k":"obor-obor","pos":["noun"],"root":"obor","ms":[{"def":"Ubur-ubur.","src":"manual"}],"en":[{"def":"jellyfish","note":"aquatic animal","src":"enwikt"}],"pri":8}
@@ -31,7 +31,7 @@
 {"id":"ms_obsesif","k":"obsesif","pos":["adj"],"ms":[{"def":"Terlalu memikirkan sesuatu.","src":"manual"}],"en":[{"def":"obsessive","src":"enwikt"},{"def":"prone to cause obsession","src":"enwikt"},{"def":"having one thought or pursuing one activity to the absolute or nearly absolute exclusion of all others","src":"enwikt"}],"pri":6}
 {"id":"ms_obstetrik","k":"obstetrik","pos":["noun"],"ms":[{"def":"Cabang perubatan berkenaan penjagaan semasa dan selepas kehamilan.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"obstetrics","src":"enwikt"}],"pri":14}
 {"id":"ms_obvious","k":"obvious","pos":["adj"],"ms":[{"def":"Tidak perlu diterangkan lagi, jelas","src":"mswikt"}],"pri":6}
-{"id":"ms_Occidental_Mindoro","k":"Occidental Mindoro","pos":["name"],"en":[{"def":"Occidental Mindoro","note":"province of the Philippines","src":"enwikt"}],"pri":5}
+{"id":"ms_Occidental_Mindoro","k":"Occidental Mindoro","pos":["name"],"ms":[{"def":"Wilayah di Pulau Mindoro, Filipina.","src":"manual"}],"en":[{"def":"Occidental Mindoro","note":"province of the Philippines","src":"enwikt"}],"pri":5}
 {"id":"ms_Oceania","k":"Oceania","pos":["name"],"ms":[{"def":"Sebuah benua terdiri daripada kepulauan (Melanesia, Mikronesia dan Polinesia) dan Australasia.","src":"mswikt"}],"pri":11}
 {"id":"ms_ocehan","k":"ocehan","pos":["noun"],"en":[{"def":"babble, chatter","src":"manual"}],"syn":["celoteh"],"pri":1}
 {"id":"ms_ocu","k":"ocu","pos":["noun"],"ms":[{"def":"Sapaan anak laki laki nomor empat","tag":["Siak"],"src":"mswikt"}],"pri":2}
@@ -51,7 +51,7 @@
 {"id":"ms_ogah-ogah","k":"ogah-ogah","pos":["verb"],"ms":[{"def":"Perbuatan menggoyang-goyangkan atau menggoncang-goncangkan sesuatu secara berulang-ulang; goncang-goncang, goyang-goyang","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Jangankan ko ogah-ogah tiang tu, karang tumbang pulo!","src":"mswikt","s":0}],"pri":5}
 {"id":"ms_ogah-ogahan","k":"ogah-ogahan","pos":["adj"],"en":[{"def":"reluctant, half-hearted","tag":["Indonesian"],"src":"manual"}],"syn":["enggan","keberatan"],"pri":1}
 {"id":"ms_oghak","k":"oghak","pos":["adj"],"ms":[{"def":"Rusak","tag":["Kampar"],"src":"mswikt"}],"ex":[{"ms":"Lah oghak umah ko dek ang.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_Ogo","k":"Ogo","pos":["name"],"en":[{"def":"abbreviation of Ogos (August)","src":"enwikt","of":"Ogos"}],"pri":5}
+{"id":"ms_Ogo","k":"Ogo","pos":["name","abbrev"],"ms":[{"def":"Singkatan bagi \"Ogos\".","src":"manual","pos":"abbrev"}],"en":[{"def":"abbreviation of Ogos (August)","src":"enwikt","of":"Ogos","pos":"name"}],"pri":5}
 {"id":"ms_Ogos","k":"Ogos","pos":["name"],"ipa":"/ɔɡos/","alt":["Ogo","Agus"],"ms":[{"def":"Bulan kelapan dalam tahun Masihi yang mengandungi 31 hari.","src":"mswikt"}],"en":[{"def":"August","src":"enwikt"}],"pri":14}
 {"id":"ms_oh","k":"oh","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan rasa terkejut, faham atau sedih.","src":"manual"}],"en":[{"def":"oh","note":"expression of surprise","src":"enwikt"}],"pri":27}
 {"id":"ms_ohm","k":"ohm","pos":["noun"],"ms":[{"def":"Unit rintangan elektrik.","src":"manual"}],"en":[{"def":"ohm","note":"the derived unit of electrical resistance","src":"enwikt"}],"pri":9}
@@ -61,7 +61,7 @@
 {"id":"ms_OK","k":"OK","pos":["verb"],"ms":[{"def":"Setuju atau meluluskan.","src":"manual"}],"en":[{"def":"to OK","note":"computing: to activate the OK button","src":"enwikt"}],"pri":16}
 {"id":"ms_okapi","k":"okapi","pos":["noun"],"ms":[{"def":"Haiwan Afrika berkaki belang yang sekeluarga dengan zirafah.","src":"manual"}],"en":[{"def":"okapi","note":"Okapia johnstoni","src":"enwikt"}],"pri":8}
 {"id":"ms_okarina","k":"okarina","pos":["noun"],"en":[{"def":"ocarina","src":"manual"}],"pri":1}
-{"id":"ms_OKB","k":"OKB","pos":["noun"],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":5}
+{"id":"ms_OKB","k":"OKB","pos":["noun"],"ms":[{"def":"Singkatan bagi \"orang kaya baru\".","src":"manual"}],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":5}
 {"id":"ms_oker","k":"oker","pos":["noun"],"ms":[{"def":"Bahan warna kuning kecoklatan.","src":"manual"}],"en":[{"def":"ochre","note":"yellowish-orange colour","src":"enwikt"}],"pri":9}
 {"id":"ms_okey","k":"okey","pos":["intj"],"ipa":"/oke/","ms":[{"def":"Setuju atau baiklah.","src":"manual"}],"en":[{"def":"okay (Used to indicate agreement or acceptance)","src":"enwikt"}],"syn":["baik"],"pri":8}
 {"id":"ms_OKL","k":"OKL","pos":["noun"],"en":[{"def":"initialism of orang kaya baru (nouveau riche, new money)","src":"enwikt","of":"orang kaya baru"}],"pri":4}
@@ -198,7 +198,7 @@
 {"id":"ms_orang_Albania","k":"orang Albania","pos":["noun"],"en":[{"def":"Albanian","note":"person from Albania","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_am","k":"orang am","pos":["noun"],"en":[{"def":"the general public","src":"manual"}],"pri":1}
 {"id":"ms_orang_Amerika","k":"orang Amerika","pos":["noun"],"en":[{"def":"American","note":"person born in, or a citizen of, the U.S.","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_Arab","k":"orang Arab","pos":["noun"],"en":[{"def":"Arabian","note":"person","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Arab","k":"orang Arab","pos":["noun"],"ms":[{"def":"Bangsa yang berbahasa Arab.","src":"manual"}],"en":[{"def":"Arabian","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Armenia","k":"orang Armenia","pos":["noun"],"en":[{"def":"Armenian","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_asing","k":"orang asing","pos":["noun"],"ms":[{"def":"Orang dari negara lain atau yang tidak dikenali.","src":"manual"}],"en":[{"def":"foreigner","note":"person in a foreign land","src":"enwikt"}],"syn":["pendatang","orang gasar","asing","luar biasa"],"pri":10}
 {"id":"ms_Orang_Asli","k":"Orang Asli","pos":["name"],"ipa":"[o.raŋ ʔas.li]","en":[{"def":"the several different non-Malay indigenous peoples of the Malay Peninsula that are of either Austroasiatic (e.g. Semang) or Austronesian (e.g. Jakun) descent","src":"enwikt"}],"pri":4}
@@ -211,14 +211,14 @@
 {"id":"ms_orang_Barat","k":"orang Barat","pos":["noun"],"en":[{"def":"westerner","src":"wn"}],"pri":0}
 {"id":"ms_orang_barat","k":"orang barat","pos":["noun"],"ms":[{"def":"Orang Eropah atau Amerika.","src":"manual"}],"en":[{"def":"westerner","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_Belanda","k":"orang Belanda","pos":["noun"],"en":[{"def":"Dutchman, Dutch person","src":"manual"}],"pri":1}
-{"id":"ms_orang_Benggali","k":"orang Benggali","pos":["noun"],"en":[{"def":"Bengali","note":"person from Bengal","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Benggali","k":"orang Benggali","pos":["noun"],"ms":[{"def":"Bangsa yang berasal dari Benggala.","src":"manual"}],"en":[{"def":"Bengali","note":"person from Bengal","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_berdosa","k":"orang berdosa","pos":["noun"],"ms":[{"def":"Orang yang melanggar perintah Tuhan.","src":"manual"}],"en":[{"def":"sinner","note":"person who has sinned","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_besar","k":"orang besar","ms":[{"def":"Orang yang berpangkat tinggi.","src":"manual"}],"en":[{"def":"dignitary; VIP","src":"enwikt"}],"syn":["orang kenamaan"],"pri":8,"pos":["noun"]}
 {"id":"ms_orang_Betawi","k":"orang Betawi","pos":["noun","adj"],"ms":[{"def":"Penduduk asal Jakarta.","src":"manual","pos":"noun"}],"en":[{"def":"Betawi","note":"Indonesian ethnic group","src":"enwikt","pos":"noun"},{"def":"Batavian","note":"Pertaining to an Indonesian ethnic group","src":"enwikt","pos":"adj"}],"pri":7}
 {"id":"ms_orang_biasa","k":"orang biasa","pos":["noun"],"en":[{"def":"ordinary person, commoner","src":"manual"}],"syn":["orang kebanyakan"],"pri":1}
 {"id":"ms_orang_Bosnia","k":"orang Bosnia","pos":["noun"],"en":[{"def":"Bosnian","note":"the people","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_buangan","k":"orang buangan","pos":["noun"],"en":[{"def":"exile","src":"manual"}],"pri":1}
-{"id":"ms_orang_bukan_Islam","k":"orang bukan Islam","pos":["noun"],"en":[{"def":"a non-Muslim","tag":["Islam"],"src":"enwikt"}],"syn":["orang bukan Muslim","kafir"],"pri":5}
+{"id":"ms_orang_bukan_Islam","k":"orang bukan Islam","pos":["noun"],"ms":[{"def":"Orang yang tidak beragama Islam.","src":"manual"}],"en":[{"def":"a non-Muslim","tag":["Islam"],"src":"enwikt"}],"syn":["orang bukan Muslim","kafir"],"pri":5}
 {"id":"ms_orang_bukan_Muslim","k":"orang bukan Muslim","pos":["noun"],"en":[{"def":"a non-Muslim","tag":["Islam"],"src":"enwikt"}],"syn":["orang bukan Islam","kafir"],"pri":4}
 {"id":"ms_orang_Bulgaria","k":"orang Bulgaria","pos":["noun"],"en":[{"def":"Bulgarian","note":"native of Bulgaria","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_bumi","k":"orang bumi","pos":["noun"],"ms":[{"def":"Penghuni bumi.","src":"manual"}],"en":[{"def":"Earthling","note":"inhabitant of Earth, as opposed to one of another planet","src":"enwikt"}],"pri":8}
@@ -230,7 +230,7 @@
 {"id":"ms_orang_Cyprus","k":"orang Cyprus","pos":["noun"],"en":[{"def":"Cypriot","note":"person from Cyprus","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Czech","k":"orang Czech","pos":["noun"],"en":[{"def":"Czech","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_dalam","k":"orang dalam","pos":["noun"],"ms":[{"def":"Orang yang bekerjasama dengan seseorang secara sulit untuk mencapai suatu hasrat.","src":"mswikt"},{"def":"Orang yang bekerja bersama-sama raja atau pihak istana.","src":"mswikt"}],"en":[{"def":"insider","src":"wn"}],"pri":7}
-{"id":"ms_orang_Dalmatia","k":"orang Dalmatia","pos":["noun"],"en":[{"def":"Dalmatian","note":"person from Dalmatia","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Dalmatia","k":"orang Dalmatia","pos":["noun"],"ms":[{"def":"Orang yang berasal dari Dalmatia di Croatia.","src":"manual"}],"en":[{"def":"Dalmatian","note":"person from Dalmatia","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_darat","k":"orang darat","ms":[{"def":"Penduduk kawasan pedalaman.","src":"manual"}],"en":[{"def":"inlander; rural country folk","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_orang_dewasa","k":"orang dewasa","pos":["adj","noun"],"ms":[{"def":"Orang yang sudah cukup umur.","src":"manual","pos":"noun"}],"en":[{"def":"big","note":"adult","src":"enwikt","pos":"adj"}],"pri":8}
 {"id":"ms_orang_Dravidia","k":"orang Dravidia","pos":["noun"],"en":[{"def":"Dravidian","note":"person","src":"enwikt"}],"pri":5}
@@ -243,16 +243,16 @@
 {"id":"ms_orang_hulu","k":"orang hulu","pos":["noun"],"en":[{"def":"upriver people","src":"manual"}],"pri":1}
 {"id":"ms_orang_hutan","k":"orang hutan","pos":["noun"],"en":[{"def":"orang-utan","src":"manual"},{"def":"jungle dweller","src":"manual"}],"pri":1}
 {"id":"ms_orang_Ibrani","k":"orang Ibrani","pos":["adj","noun"],"ms":[{"def":"Bangsa Yahudi pada zaman dahulu.","src":"manual","pos":"noun"}],"en":[{"def":"Hebrew","note":"pertaining to the people","src":"enwikt","pos":"adj"}],"pri":6}
-{"id":"ms_orang_India","k":"orang India","pos":["noun"],"en":[{"def":"Indian","note":"a person from India","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_India","k":"orang India","pos":["noun"],"ms":[{"def":"Bangsa yang berasal dari India.","src":"manual"}],"en":[{"def":"Indian","note":"a person from India","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Indonesia","k":"orang Indonesia","pos":["noun"],"en":[{"def":"Indonesian","note":"person","src":"enwikt"}],"pri":5}
-{"id":"ms_orang_Inggeris","k":"orang Inggeris","en":[{"def":"English person","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Inggeris","k":"orang Inggeris","ms":[{"def":"Bangsa yang berasal dari England.","src":"manual"}],"en":[{"def":"English person","src":"enwikt"}],"pri":5,"pos":["noun"]}
 {"id":"ms_orang_Inggeris_Saxon","k":"orang Inggeris Saxon","pos":["noun"],"ms":[{"def":"Bangsa Jerman yang menduduki England dahulu.","src":"manual"}],"en":[{"def":"Anglo-Saxon","src":"enwikt"}],"pri":7}
 {"id":"ms_orang_Islam","k":"orang Islam","pos":["noun"],"ipa":"[o.raŋ ʔis.lam]","en":[{"def":"Muslim person","src":"enwikt"},{"def":"the Muslim community or ummah","src":"enwikt"}],"syn":["umat Islam"],"pri":4}
 {"id":"ms_orang_Itali","k":"orang Itali","pos":["adj","noun"],"ms":[{"def":"Orang yang berasal dari Itali.","src":"manual","pos":"noun"}],"en":[{"def":"Italian","note":"of or pertaining to Italians","src":"enwikt","pos":"adj"}],"pri":6}
 {"id":"ms_orang_Jawa","k":"orang Jawa","pos":["noun"],"en":[{"def":"Javanese","note":"person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_jemputan","k":"orang jemputan","pos":["noun"],"en":[{"def":"invited guest","src":"manual"}],"pri":1}
 {"id":"ms_orang_Jepang","k":"orang Jepang","en":[{"def":"Japanese people","src":"enwikt"}],"pri":4}
-{"id":"ms_orang_Jepun","k":"orang Jepun","pos":["noun"],"en":[{"def":"Japanese","note":"person from Japan","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Jepun","k":"orang Jepun","pos":["noun"],"ms":[{"def":"Bangsa yang berasal dari Jepun.","src":"manual"}],"en":[{"def":"Japanese","note":"person from Japan","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Jerman","k":"orang Jerman","pos":["adj"],"en":[{"def":"German","note":"of or relating to the German people","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_kampung","k":"orang kampung","pos":["noun"],"en":[{"def":"villager","src":"manual"}],"pri":2}
 {"id":"ms_orang_kanan","k":"orang kanan","pos":["noun"],"ms":[{"def":"Orang yang membantu seseorang dalam suatu tugas.","src":"mswikt"}],"en":[{"def":"right hand","note":"trusted assistant","src":"enwikt"}],"pri":14}
@@ -309,7 +309,7 @@
 {"id":"ms_orang_Sepanyol","k":"orang Sepanyol","pos":["adj"],"en":[{"def":"Spanish","note":"of or pertaining to the people or culture of Spain","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Serani","k":"orang Serani","en":[{"def":"Christian; Kristang person","src":"enwikt"}],"pri":4}
 {"id":"ms_orang_setangga","k":"orang setangga","pos":["noun"],"en":[{"def":"neighbour","src":"manual"}],"pri":1}
-{"id":"ms_orang_Siam","k":"orang Siam","pos":["noun"],"en":[{"def":"Thai","note":"person from Thailand or of Thai origin","src":"enwikt"}],"pri":5}
+{"id":"ms_orang_Siam","k":"orang Siam","pos":["noun"],"ms":[{"def":"Bangsa Thai.","src":"manual"}],"en":[{"def":"Thai","note":"person from Thailand or of Thai origin","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_Singapura","k":"orang Singapura","pos":["noun"],"en":[{"def":"Singaporean","note":"person from Singapore, or descended from such a person","src":"enwikt"}],"pri":5}
 {"id":"ms_orang_skema","k":"orang skema","pos":["noun"],"ms":[{"def":"Orang yang terlalu mengikut peraturan.","src":"manual"}],"en":[{"def":"square","note":"slang: socially conventional person","src":"enwikt"}],"pri":8}
 {"id":"ms_orang_suruhan","k":"orang suruhan","pos":["noun"],"ms":[{"def":"Orang yang menjalankan perintah orang lain.","src":"manual"}],"en":[{"def":"lackey; henchman; servant","src":"enwikt"}],"pri":10}
