@@ -55,7 +55,7 @@
 {"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene epoch","src":"manual"}],"pri":0}
 {"id":"ms_zaman_prasejarah","k":"zaman prasejarah","ms":[{"def":"Zaman sebelum ada catatan bertulis.","src":"manual"}],"en":[{"def":"historical period","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_zaman_purba","k":"zaman purba","ms":[{"def":"Masa yang sangat lama dahulu.","src":"manual"}],"en":[{"def":"ancient times","src":"enwikt"}],"pri":8,"pos":["noun"]}
-{"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["zaman kuno"],"pri":1}
+{"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"ms":[{"def":"Zaman dahulu kala.","src":"manual"}],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["zaman kuno"],"pri":1}
 {"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"the present day, nowadays","src":"manual"}],"pri":1}
 {"id":"ms_zaman_silam","k":"zaman silam","ms":[{"def":"Masa yang telah berlalu.","src":"manual"}],"en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6,"pos":["noun"]}
 {"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian period","src":"manual"}],"pri":0}
@@ -63,7 +63,7 @@
 {"id":"ms_zamin","k":"zamin","pos":["noun"],"ms":[{"def":"Tanah; negeri.","src":"manual"}],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
 {"id":"ms_zamindar","k":"zamindar","pos":["noun"],"ms":[{"def":"Tuan tanah di India zaman dahulu.","src":"manual"}],"en":[{"def":"zamindar","tag":["historical"],"src":"enwikt"}],"pri":6}
 {"id":"ms_zamrud","k":"zamrud","pos":["noun"],"ipa":"[zamɾud̚]","ms":[{"def":"Batu permata hijau.","src":"manual"}],"en":[{"def":"emerald","src":"enwikt"}],"syn":["jumantan","jumanten"],"pri":9}
-{"id":"ms_zan","k":"zan","pos":["noun"],"en":[{"def":"doubt, suspicion","tag":["Islam","very rare or obsolete"],"src":"enwikt"}],"syn":["keraguan","kesangsian","kewas-wasan"],"pri":2}
+{"id":"ms_zan","k":"zan","pos":["noun"],"ms":[{"def":"Syak atau sangkaan.","src":"manual"}],"en":[{"def":"doubt, suspicion","tag":["Islam","very rare or obsolete"],"src":"enwikt"}],"syn":["keraguan","kesangsian","kewas-wasan"],"pri":2}
 {"id":"ms_zanggi","k":"zanggi","pos":["noun"],"alt":["janggi","zenggi"],"ms":[{"def":"Orang kulit hitam dari Afrika.","src":"manual"}],"en":[{"def":"(orang~) a black person from Africa; specifically, an Ethiopian","tag":["chiefly","classical"],"src":"enwikt"},{"def":"genie, giant","tag":["classical","loosely"],"src":"enwikt"}],"syn":["Habsyi"],"pri":6}
 {"id":"ms_zapin","k":"zapin","pos":["noun"],"ms":[{"def":"Sejenis tarian Melayu.","src":"mswikt"}],"pri":6}
 {"id":"ms_zarah","k":"zarah","pos":["noun"],"forms":["zarahan","sezarah"],"ms":[{"def":"Habuk yang halus sekali, hama.","src":"mswikt"},{"def":"Bahagian kecil sesuatu jirim.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"particle, speck","src":"manual"}],"syn":["partikel"],"pri":34}
@@ -75,7 +75,7 @@
 {"id":"ms_zat_air","k":"zat air","pos":["noun"],"ms":[{"def":"Hidrogen.","src":"manual"}],"en":[{"def":"hydrogen","note":"lightest chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_hijau","k":"zat hijau","pos":["noun"],"ms":[{"def":"Klorofil.","src":"manual"}],"en":[{"def":"chlorophyll","note":"green pigment","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_kapur","k":"zat kapur","pos":["noun"],"ms":[{"def":"Kalsium.","src":"manual"}],"en":[{"def":"calcium (chemical element)","src":"enwikt"}],"syn":["kalsium"],"pri":8}
-{"id":"ms_zat_lemas","k":"zat lemas","pos":["noun"],"en":[{"def":"synonym of nitrogen","tag":["Indonesia","obsolete"],"src":"enwikt","of":"nitrogen"}],"pri":2}
+{"id":"ms_zat_lemas","k":"zat lemas","pos":["noun"],"ms":[{"def":"Nitrogen.","src":"manual"}],"en":[{"def":"synonym of nitrogen","tag":["Indonesia","obsolete"],"src":"enwikt","of":"nitrogen"}],"pri":2}
 {"id":"ms_zat_makanan","k":"zat makanan","pos":["noun"],"ms":[{"def":"Bahan dalam makanan yang diperlukan badan.","src":"manual"}],"en":[{"def":"nutrient","src":"manual"}],"pri":2}
 {"id":"ms_zat_pembakar","k":"zat pembakar","pos":["noun"],"ipa":"/zat pəmbaka(r)/","ms":[{"def":"Oksigen.","src":"manual"}],"en":[{"def":"synonym of oksigen (oxygen)","tag":["Indonesia"],"src":"enwikt","of":"oksigen"}],"pri":8}
 {"id":"ms_zat_putih_telur","k":"zat putih telur","pos":["noun"],"ms":[{"def":"Protein","tag":["arkaik"],"src":"mswikt"}],"pri":2}
@@ -84,7 +84,7 @@
 {"id":"ms_zeal","k":"zeal","pos":["noun"],"ms":[{"def":"Seluruh kehidupan batin manusia","src":"mswikt"}],"pri":6}
 {"id":"ms_zebra","k":"zebra","pos":["noun"],"ms":[{"def":"Haiwan seperti kuda yang berbelang hitam putih.","src":"manual"}],"en":[{"def":"zebra","note":"African animal","src":"enwikt"}],"syn":["kuda habluk"],"pri":22}
 {"id":"ms_zed","k":"zed","pos":["noun"],"ms":[{"def":"Nama huruf Z.","src":"manual"}],"en":[{"def":"name of the letter Z","src":"enwikt"}],"syn":["zain"],"pri":8}
-{"id":"ms_zenggi","k":"zenggi","pos":["noun"],"en":[{"def":"alternative form of zanggi","of":"zanggi","src":"enwikt"}],"pri":2}
+{"id":"ms_zenggi","k":"zenggi","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"zanggi\".","src":"manual"}],"en":[{"def":"alternative form of zanggi","of":"zanggi","src":"enwikt"}],"pri":2}
 {"id":"ms_zenit","k":"zenit","pos":["noun"],"ms":[{"def":"Titik yang berada tegak di atas pemerhati atau kedudukan tertentu; bertentangan dengan nadir","tag":["astronomi"],"src":"mswikt"},{"def":"Titik tertinggi di langit yang dicapai oleh jasad samawi","tag":["astronomi"],"src":"mswikt"}],"en":[{"def":"zenith","note":"astronomy: point vertically above a position or observer","src":"enwikt"}],"pri":15}
 {"id":"ms_zeolit","k":"zeolit","pos":["noun"],"ms":[{"def":"Mineral berliang yang menapis bahan.","src":"manual"}],"en":[{"def":"zeolite","note":"mineral","src":"enwikt"}],"pri":8}
 {"id":"ms_zepto-","k":"zepto-","pos":["prefix"],"ms":[{"def":"Awalan bagi satu per seribu juta trilion.","src":"manual"}],"en":[{"def":"zepto-","note":"10sup|−21","src":"enwikt"}],"pri":8}
@@ -98,7 +98,7 @@
 {"id":"ms_zigoma","k":"zigoma","pos":["noun"],"ms":[{"def":"Tulang pipi.","src":"manual"}],"en":[{"def":"cheekbone","note":"bone","src":"enwikt"}],"pri":8}
 {"id":"ms_zigot","k":"zigot","pos":["noun"],"ipa":"[ziɡɔt]","ms":[{"def":"Telur yang sudah disenyawakan.","src":"manual"}],"en":[{"def":"zygote (fertilized egg cell)","src":"enwikt"}],"pri":8}
 {"id":"ms_zikir","k":"zikir","pos":["noun"],"ms":[{"def":"Perbuatan mengingati Allah sebagai suatu ibadah.","tag":["Islam"],"src":"mswikt"},{"def":"Perbuatan menyebut nama serta memuji Allah dengan berulang-ulang sebagai suatu ibadah.","tag":["Islam"],"src":"mswikt"},{"def":"Perbuatan mengingati Allah dalam hati.","tag":["Islam"],"src":"mswikt"},{"def":"Perihal frasa yang disebut secara berulang-ulang.","tag":["kiasan"],"src":"mswikt"}],"en":[{"def":"dhikr","src":"enwikt"}],"pri":34}
-{"id":"ms_zilofon","k":"zilofon","pos":["noun"],"en":[{"def":"alternative form of xilofon","of":"xilofon","src":"enwikt"}],"pri":2}
+{"id":"ms_zilofon","k":"zilofon","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"xilofon\".","src":"manual"}],"en":[{"def":"alternative form of xilofon","of":"xilofon","src":"enwikt"}],"pri":2}
 {"id":"ms_zimase","k":"zimase","pos":["noun"],"ms":[{"def":"Enzim yang menukar gula kepada alkohol.","src":"manual"}],"en":[{"def":"zymase","note":"enzyme that catalyzes fermentation","src":"enwikt"}],"pri":8}
 {"id":"ms_Zimbabwe","k":"Zimbabwe","pos":["name"],"ms":[{"def":"Sebuah negara di selatan Afrika.","src":"mswikt"}],"en":[{"def":"Zimbabwe","note":"Republic of Zimbabwe","src":"enwikt"}],"pri":9}
 {"id":"ms_zimmi","k":"zimmi","pos":["noun"],"comp":["kafir zimmi"],"ms":[{"def":"Orang bukan Islam yang dilindungi kerajaan Islam.","src":"manual"}],"en":[{"def":"a non-Muslim subject of a Muslim government","tag":["Islam"],"src":"enwikt"}],"ant":["kafir","harbi"],"pri":6}
@@ -150,9 +150,9 @@
 {"id":"ms_Zubaidah","k":"Zubaidah","pos":["name"],"ms":[{"def":"Nama perempuan.","src":"manual"}],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_Zuhal","k":"Zuhal","pos":["name"],"ms":[{"def":"Planet keenam terdekat dengan Matahari dalam Sistem Suria, di antara Musytari dan Uranus.","src":"mswikt"}],"en":[{"def":"Saturn","src":"enwikt"}],"pri":19}
 {"id":"ms_Zuhara","k":"Zuhara","pos":["name"],"ms":[{"def":"Bentuk alternatif bagi Zuhrah","src":"mswikt"}],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":8}
-{"id":"ms_Zuharah","k":"Zuharah","pos":["name"],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":1}
+{"id":"ms_Zuharah","k":"Zuharah","pos":["name"],"ms":[{"def":"Bentuk lain bagi \"Zuhrah\".","src":"manual"}],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":1}
 {"id":"ms_Zuhrah","k":"Zuhrah","pos":["name"],"alt":["Zuhrat","Zuhara","Zuharah"],"ms":[{"def":"Planet kedua terdekat dengan Matahari dalam Sistem Suria, antara Utarid dan Bumi.","src":"mswikt"}],"en":[{"def":"Venus","src":"enwikt"}],"pri":14}
-{"id":"ms_Zuhrat","k":"Zuhrat","pos":["name"],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":1}
+{"id":"ms_Zuhrat","k":"Zuhrat","pos":["name"],"ms":[{"def":"Bentuk lain bagi \"Zuhrah\".","src":"manual"}],"en":[{"def":"alternative form of Zuhrah","of":"Zuhrah","src":"enwikt"}],"pri":1}
 {"id":"ms_zuhud","k":"zuhud","pos":["adj","noun"],"forms":["berzuhud","kezuhudan","zuhudkan"],"ms":[{"def":"Tidak mementingkan kesenangan dunia.","src":"manual","pos":"adj"},{"def":"Sikap tidak mementingkan kesenangan dunia.","src":"manual","pos":"noun"}],"en":[{"def":"ascetic","src":"enwikt","pos":"adj"},{"def":"ascesis, asceticism","src":"enwikt","pos":"noun"}],"pri":6}
 {"id":"ms_Zuhur","k":"Zuhur","pos":["noun"],"ms":[{"def":"Solat pada waktu tengah hari.","src":"manual"}],"en":[{"def":"the midday Islamic prayer; dhuhr","tag":["Islam"],"src":"enwikt"}],"pri":11}
 {"id":"ms_zuhur","k":"zuhur","pos":["noun"],"ipa":"[zu.ho(r)]","comp":["sembahyang","solat zuhur"],"alt":["zohor","lohor"],"ms":[{"def":"Solat atau waktu solat pada tengah hari.","src":"manual"}],"en":[{"def":"midday, noon","tag":["uncommon"],"src":"enwikt"},{"def":"dhuhr (midday Islamic prayer)","tag":["Islam"],"src":"enwikt"}],"syn":["tengah hari"],"pri":16}

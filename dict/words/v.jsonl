@@ -47,7 +47,7 @@
 {"id":"ms_Venezuela","k":"Venezuela","pos":["name"],"ms":[{"def":"Sebuah negara di utara Amerika Selatan.","src":"manual"}],"en":[{"def":"Venezuela","note":"country","src":"enwikt"}],"pri":6}
 {"id":"ms_Venis","k":"Venis","pos":["name"],"ipa":"/venis/","ms":[{"def":"Bandar di Itali yang terkenal dengan terusannya.","src":"manual"}],"en":[{"def":"Venice, a city","src":"enwikt"}],"pri":5}
 {"id":"ms_ventilasi","k":"ventilasi","pos":["noun"],"ms":[{"def":"Pengaliran udara.","src":"manual"}],"en":[{"def":"ventilation, airing","src":"wn"}],"pri":2}
-{"id":"ms_ventilator","k":"ventilator","pos":["noun"],"en":[{"def":"ventilator","src":"wn"}],"syn":["kipas angin"],"pri":1}
+{"id":"ms_ventilator","k":"ventilator","pos":["noun"],"ms":[{"def":"Alat bantuan pernafasan atau pengaliran udara.","src":"manual"}],"en":[{"def":"ventilator","src":"wn"}],"syn":["kipas angin"],"pri":1}
 {"id":"ms_ventrikel","k":"ventrikel","pos":["noun"],"ms":[{"def":"Ruang bawah jantung.","src":"manual"}],"en":[{"def":"ventricle","note":"one of two lower chambers of the heart","src":"enwikt"}],"pri":8}
 {"id":"ms_ventrilokuisme","k":"ventrilokuisme","pos":["noun"],"en":[{"def":"ventriloquism, ventriloquy","src":"wn"}],"pri":1}
 {"id":"ms_Venus","k":"Venus","pos":["name"],"ms":[{"def":"Planet Zuhrah.","src":"manual"},{"def":"Dewi cinta dalam mitos Rom.","src":"manual"}],"en":[{"def":"Venus","note":"goddess","src":"enwikt"}],"pri":5}
@@ -119,7 +119,7 @@
 {"id":"ms_vokeshenal","k":"vokeshenal","pos":["adj"],"ms":[{"def":"Ejaan usang bagi vokasional","tag":["ejaan 1924–1972"],"of":"vokasional","src":"mswikt"}],"pri":2}
 {"id":"ms_volenter","k":"volenter","pos":["noun"],"ms":[{"def":"Sukarelawan.","src":"manual"}],"en":[{"def":"volunteer","note":"one who voluntarily offers themselves for service","src":"enwikt"}],"pri":8}
 {"id":"ms_voli","k":"voli","pos":["noun"],"ms":[{"def":"Bola tampar.","src":"manual"}],"en":[{"def":"volleyball","tag":["Indonesian"],"src":"manual"}],"pri":7}
-{"id":"ms_volkano","k":"volkano","pos":["noun"],"en":[{"def":"volcano","src":"manual"}],"syn":["gunung berapi"],"pri":1}
+{"id":"ms_volkano","k":"volkano","pos":["noun"],"ms":[{"def":"Gunung berapi.","src":"manual"}],"en":[{"def":"volcano","src":"manual"}],"syn":["gunung berapi"],"pri":1}
 {"id":"ms_volt","k":"volt","pos":["noun"],"forms":["voltan","abvolt"],"ms":[{"def":"Unit voltan elektrik.","src":"manual"}],"en":[{"def":"volt","note":"unit of measure","src":"enwikt"}],"pri":16}
 {"id":"ms_voltan","k":"voltan","pos":["noun"],"root":"volt","ms":[{"def":"Daya yang menggerakkan arus elektrik, diukur dalam volt.","src":"manual"}],"en":[{"def":"voltage","src":"enwikt"}],"syn":["beza keupayaan"],"pri":19}
 {"id":"ms_voltase","k":"voltase","pos":["noun"],"ms":[{"def":"Kekuatan dorongan arus elektrik.","src":"manual"}],"en":[{"def":"voltage","note":"difference in electrostatic potential","src":"enwikt"}],"pri":8}

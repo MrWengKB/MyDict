@@ -3,7 +3,7 @@
 {"id":"ms_Ĕ","k":"Ĕ","pos":["character"],"ipa":"[ə]","ms":[{"def":"Huruf dalam ejaan Rumi lama bagi bunyi e pepet.","src":"manual"}],"en":[{"def":"the seventh letter of the 1927 – 1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}],"pri":6}
 {"id":"ms_ĕ","k":"ĕ","pos":["character"],"ms":[{"def":"Huruf ketujuh dalam ejaan Melayu 1927 hingga 1972.","src":"manual"}],"en":[{"def":"the seventh letter of the 1927–1972 Malay alphabet, written in Latin script","tag":["obsolete"],"src":"enwikt"}],"pri":8}
 {"id":"ms_ebonit","k":"ebonit","pos":["noun"],"ms":[{"def":"Getah hitam yang keras.","src":"manual"}],"en":[{"def":"ebonite","note":"product of vulcanizing rubber with sulfur","src":"enwikt"}],"pri":8}
-{"id":"ms_eceran","k":"eceran","pos":["adj"],"en":[{"def":"retail","tag":["Indonesian"],"src":"manual"}],"syn":["runcit"],"pri":1}
+{"id":"ms_eceran","k":"eceran","pos":["adj"],"ms":[{"def":"Dijual sedikit-sedikit kepada pembeli.","src":"manual"}],"en":[{"def":"retail","tag":["Indonesian"],"src":"manual"}],"syn":["runcit"],"pri":1}
 {"id":"ms_Ecuador","k":"Ecuador","pos":["name"],"ms":[{"def":"Sebuah negara di Amerika Selatan.","src":"manual"}],"en":[{"def":"Ecuador","note":"country in South America","src":"enwikt"}],"pri":5}
 {"id":"ms_e-dagang","k":"e-dagang","pos":["noun"],"en":[{"def":"e-commerce","src":"wn"}],"pri":1}
 {"id":"ms_edan","k":"edan","pos":["adj"],"en":[{"def":"crazy, mad","tag":["Indonesian"],"src":"manual"}],"pri":1}
@@ -14,7 +14,7 @@
 {"id":"ms_edisi","k":"edisi","pos":["noun"],"alt":["edisyen"],"ms":[{"def":"Bentuk atau keluaran tertentu bagi sesuatu terbitan.","src":"manual"}],"en":[{"def":"edition","src":"enwikt"}],"syn":["cetakan"],"ex":[{"ms":"edisi terbatas","en":"limited edition","src":"enwikt"}],"pri":27}
 {"id":"ms_edit","k":"edit","pos":["verb"],"ipa":"[ɛ.dit]","forms":["pengedit","pengeditan","mengedit","diedit"],"ms":[{"def":"Sunting.","src":"manual"}],"en":[{"def":"to edit","src":"enwikt"}],"syn":["sunting"],"pri":8}
 {"id":"ms_editor","k":"editor","pos":["noun"],"ms":[{"def":"Penyunting.","src":"manual"}],"en":[{"def":"editor","note":"person who edits","src":"enwikt"}],"syn":["penyunting","pengarang"],"pri":16}
-{"id":"ms_editorial","k":"editorial","pos":["adj","noun"],"en":[{"def":"editorial","src":"wn","pos":"adj"},{"def":"column, editorial, newspaper column","src":"wn","pos":"noun"}],"syn":["kolum","lidah pengarang","rencana pengarang"],"pri":1}
+{"id":"ms_editorial","k":"editorial","pos":["adj","noun"],"ms":[{"def":"Berkaitan dengan penyuntingan.","src":"manual","pos":"adj"},{"def":"Rencana pengarang akhbar.","src":"manual","pos":"noun"}],"en":[{"def":"editorial","src":"wn","pos":"adj"},{"def":"column, editorial, newspaper column","src":"wn","pos":"noun"}],"syn":["kolum","lidah pengarang","rencana pengarang"],"pri":1}
 {"id":"ms_Edo","k":"Edo","pos":["noun"],"en":[{"def":"Edo","src":"manual"}],"pri":0}
 {"id":"ms_ee","k":"ee","pos":["intj"],"ms":[{"def":"Kata seru untuk menyatakan rasa jijik.","src":"manual"}],"en":[{"def":"ugh","note":"to express disgust","src":"enwikt"}],"pri":17}
 {"id":"ms_ef","k":"ef","pos":["noun"],"ms":[{"def":"Nama huruf F.","src":"manual"}],"en":[{"def":"name of the letter F","src":"enwikt"}],"pri":8}
@@ -47,12 +47,12 @@
 {"id":"ms_ejen_provokasi","k":"ejen provokasi","pos":["noun"],"ms":[{"def":"Orang yang menghasut supaya orang lain berbuat salah.","src":"manual"}],"en":[{"def":"agent provocateur","note":"a person who disrupts a group's activities from within","src":"enwikt"}],"pri":8}
 {"id":"ms_eka","k":"eka","pos":["num"],"alt":["ekă"],"ms":[{"def":"Satu.","src":"manual"}],"en":[{"def":"one","src":"enwikt"}],"syn":["satu","esa","tunggal","ahad"],"pri":8}
 {"id":"ms_eka-","k":"eka-","pos":["prefix"],"alt":["ekă-"],"ms":[{"def":"Satu, 1","src":"mswikt"},{"def":"Tunggal","src":"mswikt"}],"en":[{"def":"uni-, mono-","src":"enwikt"}],"syn":["satu","esa","se-","tunggal","ahad"],"ex":[{"ms":"ekasuku","en":"monosyllabic","src":"enwikt"}],"pri":15}
-{"id":"ms_ekă","k":"ekă","pos":["num"],"en":[{"def":"obsolete spelling of eka","tag":["pre-1972"],"src":"enwikt","of":"eka"}],"pri":2}
-{"id":"ms_ekă-","k":"ekă-","pos":["prefix"],"en":[{"def":"obsolete spelling of eka-","tag":["pre-1972"],"src":"enwikt","of":"eka-"}],"pri":2}
+{"id":"ms_ekă","k":"ekă","pos":["num"],"ms":[{"def":"Ejaan lama bagi \"eka\".","src":"manual"}],"en":[{"def":"obsolete spelling of eka","tag":["pre-1972"],"src":"enwikt","of":"eka"}],"pri":2}
+{"id":"ms_ekă-","k":"ekă-","pos":["prefix"],"ms":[{"def":"Ejaan lama bagi \"eka-\".","src":"manual"}],"en":[{"def":"obsolete spelling of eka-","tag":["pre-1972"],"src":"enwikt","of":"eka-"}],"pri":2}
 {"id":"ms_ekaatom","k":"ekaatom","pos":["adj"],"en":[{"def":"monatomic, monoatomic","src":"wn"}],"pri":1}
 {"id":"ms_ekabahasa","k":"ekabahasa","pos":["adj"],"ipa":"[e.ka.ba.ha.sa]","root":"bahasa","forms":["berekabahasa"],"ms":[{"def":"Perihal satu bahasa.","src":"mswikt"},{"def":"Dapat bertutur dalam satu bahasa.","src":"mswikt"}],"en":[{"def":"monolingual","src":"enwikt"},{"def":"having the ability to speak only one language","src":"enwikt"},{"def":"written in only one language (of a dictionary)","src":"enwikt"}],"ant":["dwibahasa"],"ex":[{"ms":"pelajar ekabahasa","en":"monolingual student","src":"enwikt"},{"ms":"kamus ekabahasa","en":"monolingual dictionary","src":"enwikt"}],"pri":30}
 {"id":"ms_ekadasa","k":"ekadasa","pos":["num"],"root":"dasa","alt":["ekădasă"],"ms":[{"def":"Sebelas.","src":"manual"}],"en":[{"def":"synonym of sepuluh: ten","src":"enwikt"}],"pri":8}
-{"id":"ms_ekădasă","k":"ekădasă","pos":["num"],"en":[{"def":"obsolete spelling of ekadasa","tag":["pre-1972"],"src":"enwikt","of":"ekadasa"}],"pri":2}
+{"id":"ms_ekădasă","k":"ekădasă","pos":["num"],"ms":[{"def":"Ejaan lama bagi \"ekadasa\".","src":"manual"}],"en":[{"def":"obsolete spelling of ekadasa","tag":["pre-1972"],"src":"enwikt","of":"ekadasa"}],"pri":2}
 {"id":"ms_ekadewan","k":"ekadewan","pos":["adj"],"root":"dewan","ms":[{"def":"Perihal sistem perundangan dengan satu dewan.","tag":["pemerintahan"],"src":"mswikt"}],"pri":6}
 {"id":"ms_ekakutub","k":"ekakutub","pos":["adj"],"ms":[{"def":"Mempunyai satu kutub.","src":"manual"}],"en":[{"def":"unipolar","note":"having a single pole","src":"enwikt"}],"pri":8}
 {"id":"ms_ekar","k":"ekar","pos":["noun"],"ms":[{"def":"Unit luas bersamaan 4,047 meter persegi.","src":"manual"}],"en":[{"def":"acre","note":"unit of surface area","src":"enwikt"}],"pri":8}
@@ -68,8 +68,8 @@
 {"id":"ms_ekonomi","k":"ekonomi","pos":["noun"],"forms":["mikroekonomi","makroekonomi","sosioekonomi","berekonomi","keekonomian"],"ms":[{"def":"Ilmu berkenaan pengurusan dan pengagihan harta suatu perkara.","src":"mswikt"},{"def":"Ilmu berkenaan pengurusan hal-ehwal seharian.","src":"mswikt"},{"def":"Ilmu berkenaan pengurusan rumah tangga; ekonomi rumah tangga.","src":"mswikt"},{"def":"Keadaan kekayaan atau kebendaan suatu perkara.","src":"mswikt"}],"en":[{"def":"economy","src":"enwikt"}],"pri":52}
 {"id":"ms_ekonomi_campuran","k":"ekonomi campuran","pos":["noun"],"en":[{"def":"mixed economy","src":"wn"}],"pri":1}
 {"id":"ms_ekonomi_kitaran","k":"ekonomi kitaran","pos":["noun"],"ms":[{"def":"Ekonomi yang mengguna semula bahan.","src":"manual"}],"en":[{"def":"circular economy","note":"economy","src":"enwikt"}],"pri":8}
-{"id":"ms_ekonomi_makro","k":"ekonomi makro","pos":["noun"],"en":[{"def":"macroeconomics","src":"wn"}],"syn":["makroekonomi"],"pri":1}
-{"id":"ms_ekonomi_mikro","k":"ekonomi mikro","pos":["noun"],"en":[{"def":"microeconomics","src":"wn"}],"syn":["mikroekonomi"],"pri":1}
+{"id":"ms_ekonomi_makro","k":"ekonomi makro","pos":["noun"],"ms":[{"def":"Kajian ekonomi negara secara keseluruhan.","src":"manual"}],"en":[{"def":"macroeconomics","src":"wn"}],"syn":["makroekonomi"],"pri":1}
+{"id":"ms_ekonomi_mikro","k":"ekonomi mikro","pos":["noun"],"ms":[{"def":"Kajian ekonomi isi rumah dan firma.","src":"manual"}],"en":[{"def":"microeconomics","src":"wn"}],"syn":["mikroekonomi"],"pri":1}
 {"id":"ms_ekonomi_rumah_tangga","k":"ekonomi rumah tangga","pos":["noun"],"ms":[{"def":"Bidang pengurusan kehidupan isi rumah di rumah/tempat tinggal seperti memasak dan menjahit.","src":"mswikt"}],"pri":6}
 {"id":"ms_ekonomi_terancang","k":"ekonomi terancang","pos":["noun"],"ms":[{"def":"Ekonomi yang dirancang oleh kerajaan.","src":"manual"}],"en":[{"def":"planned economy","src":"enwikt"}],"pri":8}
 {"id":"ms_ekopelancongan","k":"ekopelancongan","pos":["noun"],"root":"pelancongan","ms":[{"def":"Pelancongan yang melibatkan alam semula jadi sebagai tarikan pelancong.","src":"mswikt"}],"en":[{"def":"ecotourism","src":"wn"}],"pri":7}
@@ -107,14 +107,14 @@
 {"id":"ms_eksperimental","k":"eksperimental","pos":["adj"],"en":[{"def":"experimental","src":"wn"}],"pri":1}
 {"id":"ms_eksplisit","k":"eksplisit","pos":["adj"],"en":[{"def":"explicit, expressed","src":"wn"}],"pri":1}
 {"id":"ms_eksploitasi","k":"eksploitasi","pos":["noun"],"ms":[{"def":"Penggunaan untuk keuntungan sendiri.","src":"manual"}],"en":[{"def":"exploitation","src":"manual"}],"pri":7}
-{"id":"ms_eksplorasi","k":"eksplorasi","pos":["noun"],"en":[{"def":"exploration","src":"manual"}],"syn":["penerokaan"],"pri":1}
+{"id":"ms_eksplorasi","k":"eksplorasi","pos":["noun"],"ms":[{"def":"Penjelajahan.","src":"manual"}],"en":[{"def":"exploration","src":"manual"}],"syn":["penerokaan"],"pri":1}
 {"id":"ms_ekspo","k":"ekspo","pos":["noun"],"en":[{"def":"exposition, expo, exhibition","src":"wn"}],"syn":["pameran","eksposisi"],"pri":1}
 {"id":"ms_eksponen","k":"eksponen","pos":["noun"],"ms":[{"def":"Kuasa nombor atau tokoh dalam sesuatu bidang.","src":"manual"}],"en":[{"def":"exponent","src":"wn"}],"pri":8}
 {"id":"ms_eksport","k":"eksport","pos":["noun","verb"],"ipa":"[ɛks.pɔt]","forms":["pengeksportan","pengeksport","dieksport","mengeksport"],"alt":["ekspot"],"ms":[{"def":"Barang yang dihantar untuk dijual ke negara lain.","src":"manual","pos":"noun"},{"def":"Menghantar barang untuk dijual ke negara lain.","src":"manual","pos":"verb"}],"en":[{"def":"Trading goods that are sold to foreign countries; export","src":"enwikt","pos":"noun"},{"def":"the action or process of exporting; exportation, export","src":"enwikt","pos":"noun"},{"def":"to export","src":"enwikt","pos":"verb"},{"def":"to sell goods to a foreign country","tag":["transitive"],"src":"enwikt","pos":"verb"},{"def":"to send (data) from one program to another","tag":["transitive","computing"],"src":"enwikt","pos":"verb"},{"def":"to cause to spread in another part of the world","tag":["transitive"],"src":"enwikt","pos":"verb"}],"syn":["mengeksport","pengeksportan","import"],"ex":[{"ms":"Antara eksport terutama Jepun termasuklah kereta dan litar bersepadu.","en":"Among Japan's main exports include cars and integrated circuits.","src":"enwikt"},{"ms":"Eksport mengatasi import di negara ini.","en":"The export tops the import in this country.","src":"enwikt"},{"ms":"Produk ini dieksport ke China.","en":"This product is exported to China.","src":"enwikt"},{"ms":"Kepercayaan Hinduisme dieksport ke Nusantara dari India.","en":"The Hindu faith was exported to Nusantara from India.","src":"enwikt"}],"pri":32}
-{"id":"ms_eksposisi","k":"eksposisi","pos":["noun"],"en":[{"def":"exposition, expounding","src":"wn"}],"pri":1}
-{"id":"ms_ekspot","k":"ekspot","pos":["noun","verb"],"en":[{"def":"dated form of eksport","tag":["pre-1972"],"src":"enwikt","of":"eksport","pos":"noun"}],"pri":2}
+{"id":"ms_eksposisi","k":"eksposisi","pos":["noun"],"ms":[{"def":"Penerangan yang terperinci.","src":"manual"}],"en":[{"def":"exposition, expounding","src":"wn"}],"pri":1}
+{"id":"ms_ekspot","k":"ekspot","pos":["noun","verb"],"ms":[{"def":"Bentuk lama bagi \"eksport\".","src":"manual","pos":"noun"}],"en":[{"def":"dated form of eksport","tag":["pre-1972"],"src":"enwikt","of":"eksport","pos":"noun"}],"pri":2}
 {"id":"ms_ekspres","k":"ekspres","pos":["adj"],"ms":[{"def":"Cepat dan tidak banyak berhenti.","src":"manual"}],"en":[{"def":"express, fast","src":"enwikt"}],"pri":8}
-{"id":"ms_ekspresi","k":"ekspresi","pos":["noun"],"en":[{"def":"expression, reflexion, reflection","src":"wn"}],"syn":["ungkapan"],"pri":2}
+{"id":"ms_ekspresi","k":"ekspresi","pos":["noun"],"ms":[{"def":"Pernyataan perasaan melalui muka atau kata.","src":"manual"}],"en":[{"def":"expression, reflexion, reflection","src":"wn"}],"syn":["ungkapan"],"pri":2}
 {"id":"ms_ekspresionis","k":"ekspresionis","pos":["noun"],"en":[{"def":"expressionist","src":"manual"}],"pri":1}
 {"id":"ms_ekspresionisme","k":"ekspresionisme","pos":["noun"],"en":[{"def":"expressionism","src":"wn"}],"pri":1}
 {"id":"ms_ekspreswe","k":"ekspreswe","pos":["noun"],"ms":[{"def":"Lebuh raya","tag":["Singapura"],"src":"mswikt"}],"en":[{"def":"expressway","tag":["Singapore"],"src":"enwikt"}],"syn":["lebuh raya ekspres","jalan ekspres"],"pri":12}
@@ -148,7 +148,7 @@
 {"id":"ms_elaun","k":"elaun","pos":["noun"],"ms":[{"def":"Wang tambahan untuk perbelanjaan tertentu.","src":"manual"}],"en":[{"def":"allowance","src":"enwikt"}],"pri":18}
 {"id":"ms_elaun_perjalanan","k":"elaun perjalanan","pos":["noun"],"en":[{"def":"travelling allowance","src":"manual"}],"pri":1}
 {"id":"ms_election","k":"election","pos":["noun"],"ms":[{"def":"Pilihan raya","src":"mswikt"}],"pri":6}
-{"id":"ms_elegan","k":"elegan","pos":["adj"],"en":[{"def":"elegant","src":"wn"}],"syn":["anggun"],"pri":1}
+{"id":"ms_elegan","k":"elegan","pos":["adj"],"ms":[{"def":"Anggun.","src":"manual"}],"en":[{"def":"elegant","src":"wn"}],"syn":["anggun"],"pri":1}
 {"id":"ms_elektif","k":"elektif","pos":["adj"],"en":[{"def":"elective","src":"wn"}],"pri":1}
 {"id":"ms_elektrik","k":"elektrik","pos":["noun","adj"],"forms":["hidroelektrik","keelektrikan","juruelektrik","fotoelektrik","termoelektrik","pengelektrikan"],"comp":["gitar elektrik","litar elektrik","elektrik statik","kejuruteraan elektrik","kenderaan elektrik","kereta elektrik","grid elektrik","pita elektrik"],"ms":[{"def":"Suatu fenomena penghasilan dan pengaliran cas elektrik di antara dua tempat yang dijadikan sebagai bentuk tenaga.","src":"mswikt","pos":"noun"},{"def":"Bidang ilmu berkenaan elektrik; keelektrikan.","src":"mswikt","pos":"noun"}],"en":[{"def":"electricity","src":"enwikt","pos":"noun"},{"def":"electric; electrical","src":"enwikt","pos":"adj"}],"syn":["api","karan"],"pri":56}
 {"id":"ms_elektrik_statik","k":"elektrik statik","pos":["noun"],"ms":[{"def":"Cas elektrik yang tidak mengalir.","src":"manual"}],"en":[{"def":"static electricity","src":"enwikt"}],"pri":9}
@@ -170,7 +170,7 @@
 {"id":"ms_elektroskop","k":"elektroskop","pos":["noun"],"en":[{"def":"electroscope","src":"wn"}],"pri":1}
 {"id":"ms_elektrostatik","k":"elektrostatik","pos":["noun"],"root":"statik","comp":["daya elektrostatik"],"ms":[{"def":"Kajian fizik mengenai cas elektrik yang berada dalam keadaan tidak bergerak atau rehat, serta daya yang terhasil di antara cas-cas sebegitu (daya elektrostatik).","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"electrostatics","note":"Cabang fizik","src":"mswikt"}],"pri":16}
 {"id":"ms_elemen","k":"elemen","pos":["noun"],"ms":[{"def":"Perkara-perkara yang mempengaruhi sesuatu keadaan; unsur.","src":"mswikt"},{"def":"Zat kimia teringkas yang terdiri daripada sekumpulan atom/zarah sama yang tidak boleh lagi dipisahkan kepada bahagian-bahagian lebih kecil secara kimia; unsur kimia.","tag":["kimia"],"src":"mswikt"},{"def":"Empat bahan asas semula jadi yang dikatakan membentuk asas alam semesta, iaitu api, air, tanah dan angin.","tag":["falsafah"],"src":"mswikt"}],"en":[{"def":"elemental","note":"relating to a chemical element, as opposed to a compound","src":"enwikt"}],"syn":["unsur","unsur kimia"],"pri":21}
-{"id":"ms_elips","k":"elips","pos":["noun"],"en":[{"def":"oval, ellipse","src":"wn"}],"syn":["bujur telur","bulat panjang","lonjong"],"pri":1}
+{"id":"ms_elips","k":"elips","pos":["noun"],"ms":[{"def":"Bentuk bujur.","src":"manual"}],"en":[{"def":"oval, ellipse","src":"wn"}],"syn":["bujur telur","bulat panjang","lonjong"],"pri":1}
 {"id":"ms_elipsis","k":"elipsis","pos":["noun"],"en":[{"def":"eclipsis, ellipsis","src":"wn"}],"pri":1}
 {"id":"ms_elipsoid","k":"elipsoid","pos":["noun"],"ms":[{"def":"Bentuk seperti bola yang bujur.","src":"manual"}],"en":[{"def":"ellipsoid","src":"enwikt"}],"pri":12}
 {"id":"ms_elir","k":"elir","pos":["adj"],"ms":[{"def":"Licin","tag":["Deli"],"src":"mswikt"}],"pri":2}
@@ -194,10 +194,10 @@
 {"id":"ms_emak_kandung","k":"emak kandung","pos":["noun"],"comp":["mak kandung"],"ms":[{"def":"Ibu yang melahirkan.","src":"manual"}],"en":[{"def":"biological mother","src":"enwikt"}],"pri":6}
 {"id":"ms_emak_mertua","k":"emak mertua","pos":["noun"],"ms":[{"def":"Ibu kepada suami atau isteri.","src":"manual"}],"en":[{"def":"mother-in-law","note":"spouse's mother","src":"enwikt"}],"pri":8}
 {"id":"ms_emak_saudara","k":"emak saudara","pos":["noun"],"ms":[{"def":"Adik-beradik perempuan ibu atau bapa.","src":"manual"}],"en":[{"def":"aunt (a parent’s sister or sister-in-law)","src":"enwikt"}],"syn":["mak cik","tante"],"pri":8}
-{"id":"ms_emansipasi","k":"emansipasi","pos":["noun"],"en":[{"def":"emancipation","src":"wn"}],"syn":["kemerdekaan"],"pri":1}
+{"id":"ms_emansipasi","k":"emansipasi","pos":["noun"],"ms":[{"def":"Pembebasan daripada kongkongan.","src":"manual"}],"en":[{"def":"emancipation","src":"wn"}],"syn":["kemerdekaan"],"pri":1}
 {"id":"ms_emas","k":"emas","pos":["noun","adj"],"ipa":"/ə.mas/","forms":["keemasan","mengemas","beremas","mengemasi","peremasan"],"alt":["mas"],"ms":[{"def":"Sejenis logam berwarna kekuningan berkilau yang amat bernilai, unsur kimia Au.","src":"mswikt","pos":"noun"},{"def":"Warna emas.","src":"mswikt","pos":"adj"},{"def":"Tinggi nilainya.","src":"mswikt","pos":"adj"}],"en":[{"def":"gold (element)","src":"enwikt","pos":"noun"}],"syn":["aurum","kencana"],"ex":[{"ms":"pingat emas","en":"gold medal","src":"enwikt"}],"pri":56}
 {"id":"ms_emas_pulut_dakap","k":"emas pulut dakap","pos":["noun"],"ms":[{"def":"Sejenis gelang emas yang bercorak seperti bungkusan pulut dakap.","tag":["barang kemas"],"src":"mswikt"}],"pri":6}
-{"id":"ms_emas_putih","k":"emas putih","pos":["noun"],"en":[{"def":"Pt, platinum, atomic number 78","src":"wn"}],"syn":["platinum"],"pri":1}
+{"id":"ms_emas_putih","k":"emas putih","pos":["noun"],"ms":[{"def":"Platinum.","src":"manual"}],"en":[{"def":"Pt, platinum, atomic number 78","src":"wn"}],"syn":["platinum"],"pri":1}
 {"id":"ms_embacang","k":"embacang","pos":["noun"],"ipa":"/em.ba.t͡ʃaŋ/","alt":["embachang"],"ms":[{"def":"Sejenis mangga yang kuat baunya.","src":"manual"}],"en":[{"def":"a type of mango, Mangifera foetida","src":"enwikt"}],"pri":6}
 {"id":"ms_embai","k":"embai","pos":["noun"],"ms":[{"def":"Emak,ibu","tag":["Deli"],"src":"mswikt"}],"pri":2}
 {"id":"ms_emban","k":"emban","pos":["noun"],"ipa":"/əmban/","forms":["beremban"],"ms":[{"def":"Tali yang mengelilingi badan.","src":"manual"}],"en":[{"def":"band going around the body","src":"enwikt"}],"pri":6}
@@ -211,15 +211,15 @@
 {"id":"ms_embun_belum_kering_lagi","k":"embun belum kering lagi","pos":["adv"],"ms":[{"def":"Awal pagi.","src":"manual"}],"en":[{"def":"early in the morning","tag":["idiomatic"],"src":"enwikt"}],"pri":6}
 {"id":"ms_embus","k":"embus","pos":["verb"],"ms":[{"def":"Hembus","tag":["Deli"],"src":"mswikt"}],"pri":2}
 {"id":"ms_e-mel","k":"e-mel","pos":["noun"],"root":"mel","alt":["emel"],"ms":[{"def":"Surat elektronik, satu sistem penghantaran pesanan menggunakan komputer.","src":"mswikt"}],"en":[{"def":"email","src":"enwikt"}],"syn":["surat-e","surat elektronik","mel elektronik"],"pri":27}
-{"id":"ms_emel","k":"emel","pos":["noun"],"en":[{"def":"alternative form of e-mel","of":"e-mel","src":"enwikt"}],"pri":2}
+{"id":"ms_emel","k":"emel","pos":["noun"],"ms":[{"def":"Bentuk lain bagi \"e-mel\".","src":"manual"}],"en":[{"def":"alternative form of e-mel","of":"e-mel","src":"enwikt"}],"pri":2}
 {"id":"ms_emeritus","k":"emeritus","pos":["adj","noun"],"ms":[{"def":"Gelaran bagi profesor yang telah bersara dengan penghormatan.","src":"manual","pos":"adj"}],"en":[{"def":"emeritus","src":"wn","pos":"adj"}],"pri":13}
 {"id":"ms_emfisema","k":"emfisema","pos":["noun"],"en":[{"def":"emphysema, pulmonary emphysema","src":"wn"}],"pri":1}
-{"id":"ms_emigran","k":"emigran","pos":["noun"],"en":[{"def":"emigrant, emigre, emigree","src":"wn"}],"pri":1}
+{"id":"ms_emigran","k":"emigran","pos":["noun"],"ms":[{"def":"Orang yang berpindah ke negara lain.","src":"manual"}],"en":[{"def":"emigrant, emigre, emigree","src":"wn"}],"pri":1}
 {"id":"ms_emigrasi","k":"emigrasi","pos":["noun"],"ms":[{"def":"Perpindahan ke luar negara.","src":"manual"}],"en":[{"def":"emigration","note":"act of emigrating","src":"enwikt"}],"syn":["penghijrahan"],"pri":9}
 {"id":"ms_emiriah","k":"emiriah","pos":["noun"],"ms":[{"def":"Negara yang diperintah oleh amir.","src":"manual"}],"en":[{"def":"emirate","note":"country ruled by an emir","src":"enwikt"}],"pri":14}
 {"id":"ms_Emiriah_Arab_Bersatu","k":"Emiriah Arab Bersatu","pos":["name"],"ipa":"[emiriah arab bərˈsatu]","ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"United Arab Emirates","src":"enwikt"}],"pri":10}
 {"id":"ms_Emiriah_Islam_Afghanistan","k":"Emiriah Islam Afghanistan","pos":["name"],"ms":[{"def":"Nama rasmi bagi entiti pemerintahan negara Afghanistan sejak tahun 2021.","src":"mswikt"}],"en":[{"def":"Islamic Emirate of Afghanistan","note":"official name of Afghanistan under Taliban rule","src":"enwikt"}],"pri":9}
-{"id":"ms_emisi","k":"emisi","pos":["noun"],"en":[{"def":"emission, emanation","src":"wn"}],"syn":["pengeluaran"],"pri":1}
+{"id":"ms_emisi","k":"emisi","pos":["noun"],"ms":[{"def":"Pengeluaran gas atau cahaya.","src":"manual"}],"en":[{"def":"emission, emanation","src":"wn"}],"syn":["pengeluaran"],"pri":1}
 {"id":"ms_emo","k":"emo","pos":["noun"],"ms":[{"def":"Ibu, emak","tag":["dialek","Medan"],"src":"mswikt"}],"pri":2}
 {"id":"ms_emolumen","k":"emolumen","pos":["noun"],"ipa":"/e.mo.lu.mən/","ms":[{"def":"Wang atau bayaran yang diperoleh daripada sesuatu pekerjaan, gaji.","src":"mswikt"}],"en":[{"def":"emolument","note":"payment for an office or employment","src":"enwikt"}],"syn":["upah"],"pri":14}
 {"id":"ms_emosi","k":"emosi","pos":["noun"],"ipa":"/emosi/","forms":["beremosi"],"ms":[{"def":"Perasaan yang kuat, seperti marah, sedih dan gembira.","src":"manual"}],"en":[{"def":"emotion","src":"enwikt"}],"syn":["perasaan"],"pri":31}
@@ -230,10 +230,10 @@
 {"id":"ms_ĕmpat","k":"ĕmpat","pos":["num"],"ms":[{"def":"Ejaan lama bagi \"empat\".","src":"manual"}],"en":[{"def":"obsolete spelling of empat","tag":["pre-1972"],"src":"enwikt","of":"empat"}],"pri":14}
 {"id":"ms_empat_belas","k":"empat belas","pos":["num"],"ipa":"/əmpat bəlas/","ms":[{"def":"Empat ditambah kepada sepuluh; 14.","src":"mswikt"}],"en":[{"def":"fourteen","src":"enwikt"}],"syn":["sepuluh empat","satu puluh empat"],"pri":14}
 {"id":"ms_empat-empat","k":"empat-empat","root":"empat","ms":[{"def":"Empat setiap kali atau semua empat.","src":"manual"}],"en":[{"def":"four by four; all four","src":"enwikt"}],"pri":6,"pos":["adv"]}
-{"id":"ms_empati","k":"empati","pos":["noun"],"en":[{"def":"empathy","src":"wn"}],"pri":1}
+{"id":"ms_empati","k":"empati","pos":["noun"],"ms":[{"def":"Kebolehan merasai perasaan orang lain.","src":"manual"}],"en":[{"def":"empathy","src":"wn"}],"pri":1}
 {"id":"ms_empat_likur","k":"empat likur","pos":["num"],"ms":[{"def":"Dua puluh empat.","src":"manual"}],"en":[{"def":"twenty-four","src":"enwikt"}],"syn":["dua puluh empat"],"pri":8}
 {"id":"ms_empat_mata","k":"empat mata","ms":[{"def":"Berdua sahaja.","src":"manual"}],"en":[{"def":"face-to-face; in private (literally: four eyes)","src":"enwikt"}],"pri":6,"pos":["adv"]}
-{"id":"ms_empat_persegi","k":"empat persegi","pos":["noun","adj"],"en":[{"def":"quadrilateral, square","src":"manual","pos":"noun"},{"def":"square","src":"manual","pos":"adj"}],"syn":["persegi","empat segi"],"pri":1}
+{"id":"ms_empat_persegi","k":"empat persegi","pos":["noun","adj"],"ms":[{"def":"Bentuk yang mempunyai empat sisi.","src":"manual","pos":"noun"},{"def":"Berbentuk segi empat.","src":"manual","pos":"adj"}],"en":[{"def":"quadrilateral, square","src":"manual","pos":"noun"},{"def":"square","src":"manual","pos":"adj"}],"syn":["persegi","empat segi"],"pri":1}
 {"id":"ms_empat_puluh","k":"empat puluh","pos":["num"],"ipa":"/əmpat puloh/","ms":[{"def":"Nombor sepuluh ditambah empat kali; 40.","src":"mswikt"}],"en":[{"def":"forty","src":"enwikt"}],"pri":14}
 {"id":"ms_empat_puluh_dua","k":"empat puluh dua","pos":["num"],"ms":[{"def":"Bilangan selepas empat puluh satu.","src":"manual"}],"en":[{"def":"forty-two","src":"enwikt"}],"pri":8}
 {"id":"ms_empat_puluh_empat","k":"empat puluh empat","pos":["num"],"ms":[{"def":"Bilangan selepas empat puluh tiga.","src":"manual"}],"en":[{"def":"forty-four","src":"enwikt"}],"pri":8}
@@ -262,7 +262,7 @@
 {"id":"ms_Empayar_Uthmaniyah","k":"Empayar Uthmaniyah","pos":["name"],"ms":[{"def":"Empayar Turki yang berakhir pada tahun 1922.","src":"manual"}],"en":[{"def":"Ottoman Empire","note":"Turkish empire","src":"enwikt"}],"pri":5}
 {"id":"ms_Empayar_Uthmaniyyah","k":"Empayar Uthmaniyyah","pos":["noun"],"en":[{"def":"Ottoman Empire, Turkish Empire","src":"wn"}],"syn":["Ottoman Empire","Turkish Empire"],"pri":0}
 {"id":"ms_empedal","k":"empedal","pos":["noun"],"alt":["ĕmpĕdal"],"ms":[{"def":"Bentuk lain bagi \"hempedal\".","src":"manual"}],"en":[{"def":"nonstandard form of hempedal","tag":["anatomy"],"src":"enwikt","of":"hempedal"}],"pri":6}
-{"id":"ms_empedu","k":"empedu","pos":["noun"],"en":[{"def":"gall, bile","src":"wn","tag":["Indonesian"]}],"syn":["hempedu"],"pri":1}
+{"id":"ms_empedu","k":"empedu","pos":["noun"],"ms":[{"def":"Hempedu.","src":"manual"}],"en":[{"def":"gall, bile","src":"wn","tag":["Indonesian"]}],"syn":["hempedu"],"pri":1}
 {"id":"ms_empelas","k":"empelas","pos":["noun"],"en":[{"def":"sandpaper","src":"manual"},{"def":"a plant with rough leaves","src":"manual"}],"pri":1}
 {"id":"ms_emper","k":"emper","pos":["noun"],"en":[{"def":"lean-to, veranda","tag":["Indonesian"],"src":"manual"}],"pri":1}
 {"id":"ms_emperit","k":"emperit","pos":["noun"],"ipa":"/əmpəret/","ms":[{"def":"Burung kecil pemakan biji.","src":"manual"}],"en":[{"def":"finch","tag":["Jakarta"],"src":"enwikt"}],"pri":6}
@@ -283,7 +283,7 @@
 {"id":"ms_en","k":"en","pos":["noun"],"ms":[{"def":"Nama huruf N.","src":"manual"}],"en":[{"def":"en","note":"name of the letter N, n","src":"enwikt"}],"pri":17}
 {"id":"ms_-ena","k":"-ena","pos":["suffix"],"ms":[{"def":"Akhiran menandakan molekul hidrokarbon (hanya memiliki atom karbon dan hidrogen) tak tepu dengan ikatan ganda dua antara atom karbon; alkena.","tag":["kimia organik"],"src":"mswikt"}],"pri":6}
 {"id":"ms_enak","k":"enak","pos":["adj"],"forms":["keenakan","mengenakkan","berenak-enak"],"ms":[{"def":"Sedap dimakan.","src":"manual"},{"def":"Menyenangkan.","src":"manual"}],"en":[{"def":"delicious; tasty; yummy (of food)","src":"enwikt"},{"def":"pleasant; comfortable; nice (of a feeling or situation)","src":"enwikt"}],"syn":["sedap","lazat","selesa","nyaman"],"ant":["tawar","hambar"],"ex":[{"ms":"Kuih ini rasanya sangat enak.","en":"This cake tastes very delicious.","src":"enwikt"},{"ms":"Angin sepoi-sepoi bahasa membuatkan suasana menjadi enak.","en":"The gentle breeze made the atmosphere pleasant.","src":"enwikt"}],"pri":34}
-{"id":"ms_enak_hati","k":"enak hati","pos":["adj"],"en":[{"def":"pleased, in good spirits","src":"manual"}],"pri":2}
+{"id":"ms_enak_hati","k":"enak hati","pos":["adj"],"ms":[{"def":"Berasa senang hati.","src":"manual"}],"en":[{"def":"pleased, in good spirits","src":"manual"}],"pri":2}
 {"id":"ms_enakmen","k":"enakmen","pos":["noun"],"ms":[{"def":"Undang-undang yang diluluskan dewan negeri.","src":"manual"}],"en":[{"def":"enactment","src":"enwikt"}],"pri":8}
 {"id":"ms_enam","k":"enam","pos":["num"],"ipa":"/ənam/","forms":["keenam","berenam","keenam-enam","berenam-enam","enam-enam","keenam-enamnya","perenam","seperenam"],"comp":["enam belas","enam puluh","enam ratus","enam ribu","segi enam","simpang enam","Rukun Iman enam perkara"],"alt":["ĕnam","anam","ănam","nam"],"ms":[{"def":"Angka keenam, 6; (jumlah yang besarnya sama dengan) bilangan lima dicampur satu, bilangan di antara lima dengan tujuh; satu kurang daripada tujuh.","src":"mswikt"}],"en":[{"def":"six","src":"enwikt"}],"pri":45}
 {"id":"ms_ĕnam","k":"ĕnam","pos":["num"],"ms":[{"def":"Ejaan lama bagi \"enam\".","src":"manual"}],"en":[{"def":"obsolete spelling of enam","tag":["pre-1972"],"src":"enwikt","of":"enam"}],"pri":11}
@@ -311,12 +311,12 @@
 {"id":"ms_Encik","k":"Encik","pos":["noun"],"ms":[{"def":"Panggilan hormat bagi lelaki.","src":"manual"}],"en":[{"def":"Mr.","note":"abbreviation of mister","src":"enwikt"}],"pri":20}
 {"id":"ms_encik","k":"encik","pos":["noun"],"ms":[{"def":"Panggilan hormat bagi lelaki.","src":"manual"}],"en":[{"def":"term of address conferred on an adult male of moderate or unknown position, usually when the name is unknown; mister","src":"enwikt"},{"def":"term of address used before a man's name, who do not have any titles such as Datuk, Tengku, etc.; Mister","src":"enwikt"},{"def":"term of address for a male ethnic Chinese person","src":"enwikt"},{"def":"term of address for a mother","src":"enwikt"}],"syn":["tuan"],"pri":30}
 {"id":"ms_encik_bos","k":"encik bos","ms":[{"def":"Panggilan bergurau bagi ketua.","src":"manual"}],"en":[{"def":"mr. bos","src":"enwikt"}],"pri":6,"pos":["noun"]}
-{"id":"ms_encok","k":"encok","pos":["noun"],"en":[{"def":"rheumatism, gout","tag":["Indonesian"],"src":"manual"}],"syn":["pirai","gout"],"pri":1}
+{"id":"ms_encok","k":"encok","pos":["noun"],"ms":[{"def":"Penyakit sakit sendi.","src":"manual"}],"en":[{"def":"rheumatism, gout","tag":["Indonesian"],"src":"manual"}],"syn":["pirai","gout"],"pri":1}
 {"id":"ms_endah","k":"endah","pos":["verb"],"forms":["mengendahkan","diendahkan","pengendahan","perendahan"],"comp":["endah tak endah"],"ms":[{"def":"Hiraukan; ambil peduli.","src":"manual"}],"en":[{"def":"to care; to heed; to pay attention","tag":["chiefly in the negative"],"src":"enwikt"}],"syn":["peduli","hirau"],"ex":[{"ms":"Dia tidak endah akan nasihat gurunya.","en":"He does not care about his teacher's advice.","src":"enwikt"},{"ms":"Sikap tak endah boleh membawa padah.","en":"An uncaring attitude can bring disaster.","src":"enwikt"}],"pri":27}
 {"id":"ms_endah_tak_endah","k":"endah tak endah","ms":[{"def":"Tidak begitu mempedulikan.","src":"manual"}],"en":[{"def":"indifferent; half-hearted","src":"enwikt"}],"pri":7,"pos":["adj"]}
 {"id":"ms_endak","k":"endak","pos":["adv"],"ipa":"/əndaʔ/","ms":[{"def":"Tidak.","src":"manual"}],"en":[{"def":"not","tag":["Pontianak"],"src":"enwikt"}],"pri":16}
 {"id":"ms_endapan","k":"endapan","pos":["noun"],"ms":[{"def":"Benda yang mendap di dasar cecair.","src":"manual"}],"en":[{"def":"sediment, deposit","src":"manual"}],"syn":["sedimen","mendapan"],"pri":3}
-{"id":"ms_endemik","k":"endemik","pos":["adj"],"en":[{"def":"endemic","src":"manual"}],"pri":2}
+{"id":"ms_endemik","k":"endemik","pos":["adj"],"ms":[{"def":"Hanya terdapat di sesuatu kawasan.","src":"manual"}],"en":[{"def":"endemic","src":"manual"}],"pri":2}
 {"id":"ms_endogenik","k":"endogenik","pos":["adj"],"ms":[{"def":"Sifat pengaruh geologi yang datang dari luar permukaan tanah.","tag":["geologi"],"src":"mswikt"}],"ant":["eksogenik"],"pri":6}
 {"id":"ms_endokarditis","k":"endokarditis","pos":["noun"],"en":[{"def":"endocarditis","src":"wn"}],"pri":1}
 {"id":"ms_endokrin","k":"endokrin","pos":["adj"],"en":[{"def":"endocrine, endocrinal","src":"wn"}],"pri":1}
@@ -324,7 +324,7 @@
 {"id":"ms_endoskopi","k":"endoskopi","pos":["noun"],"ms":[{"def":"Pemeriksaan dalam badan dengan tiub berkamera.","src":"manual"}],"en":[{"def":"endoscopy","note":"examination using an endoscope","src":"enwikt"}],"pri":8}
 {"id":"ms_endosperma","k":"endosperma","pos":["noun"],"en":[{"def":"endosperm","src":"wn"}],"pri":1}
 {"id":"ms_endowmen","k":"endowmen","pos":["noun"],"ms":[{"def":"Dana atau harta yang didermakan kepada institusi.","src":"manual"}],"en":[{"def":"endowment","note":"form of life insurance","src":"enwikt"}],"pri":8}
-{"id":"ms_endul","k":"endul","pos":["noun"],"en":[{"def":"cradle, hammock","src":"manual"}],"syn":["buaian"],"pri":1}
+{"id":"ms_endul","k":"endul","pos":["noun"],"ms":[{"def":"Buaian kain.","src":"manual"}],"en":[{"def":"cradle, hammock","src":"manual"}],"syn":["buaian"],"pri":1}
 {"id":"ms_endut","k":"endut","pos":["noun"],"forms":["berendut"],"ms":[{"def":"Seseorang yang menjalinkan cinta dengan seseorang lain; kekasih.","tag":["bahasa basahan"],"src":"mswikt"}],"en":[{"def":"sweetheart, lover","src":"manual"}],"pri":16}
 {"id":"ms_enek","k":"enek","pos":["noun"],"ms":[{"def":"Sapaan untuk adik paling kecil","tag":["Siak"],"src":"mswikt"},{"def":"Sapaan untuk adik dari ayah/ibu","tag":["Siak"],"src":"mswikt"}],"pri":2}
 {"id":"ms_enema","k":"enema","pos":["verb","noun"],"ms":[{"def":"Cecair yang dimasukkan melalui dubur untuk membersihkan usus.","src":"manual","pos":"noun"}],"en":[{"def":"to enema","note":"injection of fluid into the rectum","src":"enwikt","pos":"verb"}],"pri":8}
@@ -367,7 +367,7 @@
 {"id":"ms_entahlah","k":"entahlah","root":"entah","ms":[{"def":"Ungkapan tidak tahu.","src":"manual"}],"en":[{"def":"I don't know (often expressing resignation, a sigh, or lack of interest)","src":"enwikt"}],"pri":6,"pos":["intj"]}
 {"id":"ms_entak","k":"entak","pos":["verb"],"ipa":"/əntaʔ/","forms":["rentak","pengentak"],"ms":[{"def":"Jatuhkan atau hentikan dengan kuat ke bawah.","src":"manual"}],"en":[{"def":"to let something drop or fall on another, to put something down with force","tag":["obsolete"],"src":"enwikt"},{"def":"to stamp down on something, to pound","tag":["obsolete"],"src":"enwikt"}],"pri":4}
 {"id":"ms_entang","k":"entang","pos":["conj"],"ms":[{"def":"Menunjukkan kedudukan atau lokasi yang berhampiran; di, dekat, berdekatan, sekitar","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Dio tinggal entang kedai makan tu.","src":"mswikt","s":0},{"ms":"Kat entang mana ko letak kunci tadi?","src":"mswikt","s":0}],"pri":6}
-{"id":"ms_entar","k":"entar","pos":["adv"],"en":[{"def":"later, in a moment","tag":["Indonesian"],"src":"manual"}],"syn":["jemah","kelak","nanti"],"pri":1}
+{"id":"ms_entar","k":"entar","pos":["adv"],"ms":[{"def":"Sebentar lagi.","src":"manual"}],"en":[{"def":"later, in a moment","tag":["Indonesian"],"src":"manual"}],"syn":["jemah","kelak","nanti"],"pri":1}
 {"id":"ms_enteng","k":"enteng","pos":["adj"],"ms":[{"def":"Ringan atau mudah.","src":"manual"}],"en":[{"def":"light, easy","tag":["Indonesian"],"src":"manual"}],"syn":["gampang"],"pri":7}
 {"id":"ms_enteritis","k":"enteritis","pos":["noun"],"ms":[{"def":"Radang usus kecil.","src":"manual"}],"en":[{"def":"enteritis","note":"intestinal disease","src":"enwikt"}],"pri":8}
 {"id":"ms_entiti","k":"entiti","pos":["noun"],"ms":[{"def":"Sesuatu yang wujud sebagai satu unit tersendiri.","src":"manual"}],"en":[{"def":"entity","src":"enwikt"}],"syn":["maujud"],"pri":31}
@@ -396,7 +396,7 @@
 {"id":"ms_episiotomi","k":"episiotomi","pos":["noun"],"en":[{"def":"episiotomy","src":"wn"}],"pri":1}
 {"id":"ms_episod","k":"episod","pos":["noun"],"ms":[{"def":"Satu bahagian dalam cerita bersiri.","src":"manual"}],"en":[{"def":"episode: an incident, action, or time period standing out by itself, but more or less connected with a complete series of events","src":"enwikt"}],"syn":["peristiwa"],"pri":10}
 {"id":"ms_episode","k":"episode","pos":["noun"],"en":[{"def":"episode","src":"manual"}],"pri":1}
-{"id":"ms_epistaksis","k":"epistaksis","pos":["noun"],"en":[{"def":"epistaxis, nosebleed","src":"wn"}],"syn":["mimisan"],"pri":1}
+{"id":"ms_epistaksis","k":"epistaksis","pos":["noun"],"ms":[{"def":"Hidung berdarah.","src":"manual"}],"en":[{"def":"epistaxis, nosebleed","src":"wn"}],"syn":["mimisan"],"pri":1}
 {"id":"ms_epistemologi","k":"epistemologi","pos":["noun"],"ms":[{"def":"Cabang falsafah tentang ilmu pengetahuan.","src":"manual"}],"en":[{"def":"epistemology","note":"branch of philosophy dealing with the study of knowledge","src":"enwikt"}],"pri":14}
 {"id":"ms_epistrofeus","k":"epistrofeus","pos":["noun"],"ms":[{"def":"Tulang leher yang kedua.","src":"manual"}],"en":[{"def":"axis","note":"second cervical vertebra","src":"enwikt"}],"pri":8}
 {"id":"ms_epitaf","k":"epitaf","pos":["noun"],"ms":[{"def":"Tulisan pada batu nisan.","src":"manual"}],"en":[{"def":"epitaph","note":"inscription on a gravestone","src":"enwikt"}],"pri":9}
@@ -411,7 +411,7 @@
 {"id":"ms_era","k":"era","pos":["noun"],"ms":[{"def":"Suatu jangka masa yang bermula dari masa suatu peristiwa, zaman, waktu","src":"mswikt"}],"en":[{"def":"epoch, era","src":"wn"}],"syn":["zaman"],"pri":8}
 {"id":"ms_era_kuno","k":"era kuno","pos":["noun"],"ms":[{"def":"Zaman Yunani dan Rom purba.","src":"manual"}],"en":[{"def":"antiquity","note":"ancient times","src":"enwikt"}],"pri":8}
 {"id":"ms_erang","k":"erang","pos":["noun"],"forms":["erangan"],"ms":[{"def":"Bunyi keluhan kerana sakit.","src":"manual"}],"en":[{"def":"groan, sound made by groaning","src":"enwikt"}],"pri":7}
-{"id":"ms_erangan","k":"erangan","pos":["noun"],"root":"erang","en":[{"def":"groan, moan","src":"wn"}],"syn":["keluhan","mengerang","rintihan"],"pri":1}
+{"id":"ms_erangan","k":"erangan","pos":["noun"],"root":"erang","ms":[{"def":"Suara orang kesakitan.","src":"manual"}],"en":[{"def":"groan, moan","src":"wn"}],"syn":["keluhan","mengerang","rintihan"],"pri":1}
 {"id":"ms_erat","k":"erat","pos":["adv","adj"],"ipa":"/ərat/","forms":["mengerat","mengeratkan","pengerat","mempererat","keeratan","dierat","dieratkan","dipererat","erat-erat","pengeratan"],"ms":[{"def":"Kuat dan rapat.","src":"manual","pos":"adj"},{"def":"Dengan kuat.","src":"manual","pos":"adv"}],"en":[{"def":"tightly, firmly","src":"enwikt","pos":"adv"},{"def":"tight, firm","src":"enwikt","pos":"adj"}],"ex":[{"ms":"Mereka berpelukan erat-erat.","en":"They held each other tightly.","src":"enwikt"},{"ms":"Saya memegang erat tangan anak saya semasa kami melintasi jalan yang sibuk itu.","en":"I kept a firm hold of my daughter’s hand as we crossed the busy street.","src":"enwikt"},{"ms":"Dia berasa selamat dalam pelukannya yang erat.","en":"She felt safe in his firm embrace.","src":"enwikt"}],"pri":30}
 {"id":"ms_erbium","k":"erbium","pos":["noun"],"ipa":"[ə(r)biom]","ms":[{"def":"Unsur logam nadir, lambangnya Er.","src":"manual"}],"en":[{"def":"erbium (chemical element)","src":"enwikt"}],"pri":9}
 {"id":"ms_ercis","k":"ercis","pos":["noun"],"en":[{"def":"pea","src":"manual"}],"syn":["kacang polong"],"pri":1}
@@ -420,7 +420,7 @@
 {"id":"ms_ergonomik","k":"ergonomik","pos":["adj","noun"],"ms":[{"def":"Direka supaya selesa dan selamat digunakan.","src":"manual","pos":"adj"}],"en":[{"def":"ergonomic","note":"of, or relating to the science of ergonomics","src":"enwikt","pos":"adj"},{"def":"ergonomics","note":"science of the design of equipment","src":"enwikt","pos":"noun"}],"pri":10}
 {"id":"ms_Eris","k":"Eris","pos":["name"],"ms":[{"def":"Planet kerdil yang jauh dari Matahari.","src":"manual"}],"en":[{"def":"Eris","note":"dwarf planet","src":"enwikt"}],"pri":5}
 {"id":"ms_Eritrea","k":"Eritrea","pos":["name"],"ms":[{"def":"Sebuah negara di Afrika Timur.","src":"mswikt"}],"en":[{"def":"Eritrea","note":"country in Eastern Africa","src":"enwikt"}],"pri":9}
-{"id":"ms_eritrosit","k":"eritrosit","pos":["noun"],"en":[{"def":"RBC, erythrocyte, red blood cell","src":"wn"}],"pri":1}
+{"id":"ms_eritrosit","k":"eritrosit","pos":["noun"],"ms":[{"def":"Sel darah merah.","src":"manual"}],"en":[{"def":"RBC, erythrocyte, red blood cell","src":"wn"}],"pri":1}
 {"id":"ms_e-rokok","k":"e-rokok","pos":["noun"],"ms":[{"def":"Alat elektronik yang mengeluarkan wap untuk dihisap.","src":"manual"}],"en":[{"def":"electronic cigarette","src":"enwikt"}],"pri":8}
 {"id":"ms_Eropah","k":"Eropah","pos":["name"],"ipa":"[e.ro.pah]","ms":[{"def":"Sebuah benua di kawasan utara Bumi, secara khususnya di utara Afrika.","src":"mswikt"}],"en":[{"def":"Europe","src":"enwikt"}],"pri":36}
 {"id":"ms_Eropah_Barat","k":"Eropah Barat","pos":["name"],"ms":[{"def":"Negara-negara di barat Eropah.","src":"manual"}],"en":[{"def":"Western Europe","src":"enwikt"}],"pri":5}
@@ -443,7 +443,7 @@
 {"id":"ms_Esau","k":"Esau","pos":["name"],"ms":[{"def":"Abang kembar Nabi Yaakub.","src":"manual"}],"en":[{"def":"Esau","note":"son of Isaac and Rebekah","src":"enwikt"}],"pri":5}
 {"id":"ms_esbok","k":"esbok","pos":["noun"],"ms":[{"def":"Peti sejuk","tag":["dialek"],"src":"mswikt"}],"pri":2}
 {"id":"ms_escudo","k":"escudo","pos":["noun"],"ms":[{"def":"Mata wang lama Portugal.","src":"manual"}],"en":[{"def":"escudo","note":"former currency of Portugal","src":"enwikt"}],"pri":8}
-{"id":"ms_esei","k":"esei","pos":["noun"],"en":[{"def":"essay","src":"wn"}],"syn":["karangan"],"pri":2}
+{"id":"ms_esei","k":"esei","pos":["noun"],"ms":[{"def":"Karangan tentang sesuatu perkara.","src":"manual"}],"en":[{"def":"essay","src":"wn"}],"syn":["karangan"],"pri":2}
 {"id":"ms_eselon","k":"eselon","pos":["noun"],"en":[{"def":"echelon, rank","tag":["Indonesian"],"src":"manual"}],"syn":["pangkat"],"pri":1}
 {"id":"ms_-esen","k":"-esen","pos":["suffix"],"ipa":"/-esen/","ms":[{"def":"Akhiran pinjaman yang membentuk kata nama.","src":"manual"}],"en":[{"def":"-ation","src":"enwikt"}],"syn":["peng- -an"],"pri":6}
 {"id":"ms_esen","k":"esen","pos":["noun"],"ms":[{"def":"Pati atau juzuk utama suatu bahan alami yang digunakan dalam masakan.","src":"mswikt"}],"en":[{"def":"essence (flavouring)","src":"manual"}],"pri":7}
@@ -478,7 +478,7 @@
 {"id":"ms_Eswatini","k":"Eswatini","pos":["name"],"ms":[{"def":"Sebuah negara di selatan Afrika.","src":"mswikt"}],"en":[{"def":"Eswatini","note":"country in Southern Africa","src":"enwikt"}],"pri":18}
 {"id":"ms_-esyen","k":"-esyen","pos":["suffix"],"ipa":"/-eʃən/","ms":[{"def":"Akhiran pinjaman yang membentuk kata nama.","src":"manual"}],"en":[{"def":"-ation","src":"enwikt"}],"syn":["peng- -an"],"pri":6}
 {"id":"ms_eta","k":"eta","pos":["noun"],"ms":[{"def":"Huruf ketujuh dalam abjad Yunani.","src":"manual"}],"en":[{"def":"eta","note":"Greek letter","src":"enwikt"}],"pri":8}
-{"id":"ms_etalase","k":"etalase","pos":["noun"],"en":[{"def":"shop window, display case","tag":["Indonesian"],"src":"manual"}],"pri":2}
+{"id":"ms_etalase","k":"etalase","pos":["noun"],"ms":[{"def":"Almari atau tingkap kaca tempat mempamerkan barang.","src":"manual"}],"en":[{"def":"shop window, display case","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_etana","k":"etana","pos":["noun"],"ms":[{"def":"Sebatian hidrokarbon terdiri daripada dua atom karbon, C₂H₆, dan wujud sebagai sebatian utama dalam gas asli.","tag":["kimia organik"],"src":"mswikt"}],"pri":12}
 {"id":"ms_etanol","k":"etanol","pos":["noun"],"ms":[{"def":"Sebatian kimia alkohol dengan dua atom karbon, sebatian lazim dalam minuman keras.","tag":["kimia"],"src":"mswikt"}],"en":[{"def":"ethanol, ethyl alcohol, fermentation alcohol","src":"wn"}],"pri":7}
 {"id":"ms_eter","k":"eter","pos":["noun"],"ms":[{"def":"Cecair mudah meruap yang dahulu digunakan sebagai ubat bius.","src":"manual"}],"en":[{"def":"ether","note":"(organic chemistry) diethyl ether","src":"enwikt"}],"pri":15}
@@ -510,12 +510,12 @@
 {"id":"ms_euro","k":"euro","pos":["noun"],"ms":[{"def":"Mata wang Kesatuan Eropah.","src":"manual"}],"en":[{"def":"euro","note":"currency unit of the European Monetary Union","src":"enwikt"}],"pri":8}
 {"id":"ms_europium","k":"europium","pos":["noun"],"ipa":"[europiom]","ms":[{"def":"Unsur logam nadir bumi, lambangnya Eu.","src":"manual"}],"en":[{"def":"europium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_Eurovision","k":"Eurovision","pos":["name"],"ms":[{"def":"Pertandingan lagu tahunan antara negara Eropah.","src":"manual"}],"en":[{"def":"Eurovision","note":"television network","src":"enwikt"}],"pri":6}
-{"id":"ms_Eusof","k":"Eusof","pos":["name"],"ipa":"[ju.sof]","en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
+{"id":"ms_Eusof","k":"Eusof","pos":["name"],"ipa":"[ju.sof]","ms":[{"def":"Bentuk lain bagi \"Yusuf\".","src":"manual"}],"en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
 {"id":"ms_eutanasia","k":"eutanasia","pos":["noun"],"en":[{"def":"euthanasia, mercy killing","src":"wn"}],"pri":1}
-{"id":"ms_Euysof","k":"Euysof","pos":["name"],"ipa":"[ju.sof]","en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
+{"id":"ms_Euysof","k":"Euysof","pos":["name"],"ipa":"[ju.sof]","ms":[{"def":"Bentuk lain bagi \"Yusuf\".","src":"manual"}],"en":[{"def":"alternative form of Yusuf","of":"Yusuf","src":"enwikt"}],"pri":1}
 {"id":"ms_evolusi","k":"evolusi","pos":["noun","verb"],"ipa":"/ˌe.ˈvɔ.lu.sɪ/","forms":["berevolusi","terevolusi","dievolusi","mengevolusi"],"ms":[{"def":"Perubahan secara beransur-ansur pada binatang atau tumbuhan, daripada satu lapisan kepada lapisan lain.","src":"mswikt","pos":"noun"},{"def":"Perkembangan secara beransur-ansur, lebih-lebih lagi pada bentuk yang lebih rumit.","src":"mswikt","pos":"noun"}],"en":[{"def":"evolution","src":"enwikt","pos":"noun"},{"def":"a process of gradual change in a given system, subject, product etc., especially from simpler to more complex forms","tag":["systems theory"],"src":"enwikt","pos":"noun"},{"def":"the transformation of animals, plants and other living things into different forms (now understood as a change in genetic composition) by the accumulation of changes over successive generations","tag":["biology","evolutionary theory"],"src":"enwikt","pos":"noun"},{"def":"to evolve (develop) something","src":"enwikt","pos":"verb"}],"syn":["ubah ansur"],"pri":29}
 {"id":"ms_evolusi_keseirasan","k":"evolusi keseirasan","pos":["noun"],"ms":[{"def":"Perkembangan ciri serupa pada hidupan yang tidak berkaitan.","src":"manual"}],"en":[{"def":"convergent evolution","src":"enwikt"}],"pri":8}
 {"id":"ms_ewah","k":"ewah","pos":["intj"],"ms":[{"def":"Seruan tanda kagum atau mengusik.","src":"manual"}],"en":[{"def":"a word to express amusement, astonishment, or praise","src":"enwikt"},{"def":"a word used to express dismay, satire, or even insult","src":"enwikt"}],"pri":6}
-{"id":"ms_ewang","k":"ewang","pos":["noun"],"alt":["oewang","uwang"],"en":[{"def":"alternative form of wang (money)","of":"wang","src":"enwikt"}],"pri":2}
+{"id":"ms_ewang","k":"ewang","pos":["noun"],"alt":["oewang","uwang"],"ms":[{"def":"Bentuk lain bagi \"wang\".","src":"manual"}],"en":[{"def":"alternative form of wang (money)","of":"wang","src":"enwikt"}],"pri":2}
 {"id":"ms_eyalet","k":"eyalet","pos":["noun"],"ms":[{"def":"Wilayah kerajaan Uthmaniyah.","src":"manual"}],"en":[{"def":"eyalet","src":"enwikt"}],"pri":8}
 {"id":"ms_eyopos","k":"eyopos","pos":["adj"],"ms":[{"def":"Basah","src":"mswikt"}],"pri":6}
