@@ -11,14 +11,13 @@
 {"id":"ms_xenotransplan","k":"xenotransplan","pos":["noun"],"en":[{"def":"xenotransplantation","note":"transplantation between species","src":"enwikt"}],"pri":8}
 {"id":"ms_xerofit","k":"xerofit","pos":["noun"],"ms":[{"def":"Sebarang tumbuhan yang memerlukan air yang sedikit, tinggal di kawasan dengan jumlah air yang terhad seperti gurun dan caparal","tag":["botani"],"src":"mswikt"},{"def":"Tumbuhan gurun","src":"mswikt"}],"en":[{"def":"xerophyte","note":"Tumbuhan yang tinggal di kawasan dengan air yang terhad","src":"mswikt"}],"pri":8}
 {"id":"ms_xerografi","k":"xerografi","pos":["noun"],"ms":[{"def":"Proses fotokopi atau pencetakan kering yang menggunakan daya elektrostatis tanpa menggunakan dakwat cecair; fotokopi kering, cetakan kering","tag":["Pekanbaru"],"src":"mswikt"}],"ex":[{"ms":"Mesin fotokopi moden menggunakan prinsip xerografi untuk mencetak dokumen.","src":"mswikt","s":0}],"pri":5}
-{"id":"ms_xerostomia","k":"xerostomia","pos":["noun"],"en":[{"def":"xerostomia, dry mouth","src":"wn"}],"pri":1}
+{"id":"ms_xerostomia","k":"xerostomia","pos":["noun"],"en":[{"def":"dry mouth, xerostomia","src":"manual"}],"pri":1}
 {"id":"ms_xi","k":"xi","pos":["noun"],"en":[{"def":"xi","note":"Greek letter","src":"enwikt"}],"pri":8}
-{"id":"ms_Xian","k":"Xian","pos":["noun"],"en":[{"def":"Changan, Hsian, Sian","src":"wn"}],"syn":["Changan","Hsian","Singan"],"pri":0}
+{"id":"ms_Xian","k":"Xian","pos":["noun"],"en":[{"def":"Xi'an","src":"manual"}],"pri":0}
 {"id":"ms_xilem","k":"xilem","pos":["noun"],"forms":["metaxilem","protoxilem"],"ms":[{"def":"Tisu vaskular tumbuhan yang bertanggungjawab untuk membawa air dan galian yang diambil daripada akar.","tag":["botani"],"src":"mswikt"}],"en":[{"def":"xylem","note":"botany: vascular tissue in land plants","src":"enwikt"}],"pri":14}
 {"id":"ms_xilofaj","k":"xilofaj","pos":["noun"],"ms":[{"def":"Serangga pemakan kayu.","src":"mswikt"}],"pri":6}
 {"id":"ms_xilofon","k":"xilofon","pos":["noun"],"ipa":"/zi.lo.fon/","alt":["zilofon"],"ms":[{"def":"Sejenis alat muzik yang terdiri daripada bar-bar kayu (biasanya dibunyikan dengan menggunakan dua batang pemukul kayu yang kecil).","tag":["muzik"],"src":"mswikt"}],"en":[{"def":"xylophone (musical instrument)","src":"enwikt"}],"syn":["gambang"],"ex":[{"ms":"The Overture ditulis berdasarkan kehidupan pemain alat muzik xilofon dari Thailand, Luang Pradit Phairao, yang mempunyai bakat","src":"mswikt","s":0}],"pri":30}
 {"id":"ms_xilosa","k":"xilosa","pos":["noun"],"ms":[{"def":"Gula yang terdapat dalam tumbuhan, khususnya di bahagian yang berkayu.","src":"mswikt"}],"en":[{"def":"xylose","note":"Gula dalam tumbuhan","src":"mswikt"}],"pri":7}
-{"id":"ms_Xinjiang_Uyghur","k":"Xinjiang Uyghur","pos":["noun"],"en":[{"def":"Sinkiang, Xinjiang, Xinjiang Uighur Autonomous Region","src":"wn"}],"pri":0}
-{"id":"ms_Xizang","k":"Xizang","pos":["noun"],"en":[{"def":"Sitsang, Thibet, Tibet","src":"wn"}],"syn":["Sitsang","Thibet","Tibet"],"pri":0}
+{"id":"ms_Xinjiang_Uyghur","k":"Xinjiang Uyghur","pos":["noun"],"en":[{"def":"Xinjiang Uyghur Autonomous Region","src":"manual"}],"pri":0}
 {"id":"ms_xmo","k":"xmo","pos":["verb"],"ms":[{"def":"Singkatan bagi tak mahu","tag":["mesej"],"of":"tak mahu","src":"mswikt"}],"pri":2}
 {"id":"ms_X-ray","k":"X-ray","pos":["noun"],"ms":[{"def":"Sinar-X","src":"mswikt"}],"en":[{"def":"X-ray","note":"short wavelength electromagnetic radiation","src":"enwikt"}],"pri":9}

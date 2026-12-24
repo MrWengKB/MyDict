@@ -14,7 +14,6 @@
 {"id":"ms_yahu","k":"yahu","pos":["verb"],"en":[{"def":"to whoopee","note":"spontaneous expression of delight or joy","src":"enwikt"}],"pri":8}
 {"id":"ms_Yahudi","k":"Yahudi","pos":["noun","name"],"forms":["meyahudikan"],"ms":[{"def":"Orang Yahudi, bangsa keturunan Yuda, Bani Israel.","src":"mswikt","pos":"noun"},{"def":"Agama Yahudi, agama yang dianuti orang Yahudi.","src":"mswikt","pos":"noun"}],"en":[{"def":"Hebrews (people)","src":"enwikt","pos":"name"},{"def":"Jews","src":"enwikt","pos":"name"},{"def":"Judaism","src":"enwikt","pos":"name"}],"syn":["Ibrani"],"pri":27}
 {"id":"ms_Yahya","k":"Yahya","pos":["name"],"en":[{"def":"John","note":"male given name","src":"enwikt"}],"pri":6}
-{"id":"ms_yais","k":"yais","pos":["noun"],"en":[{"def":"menopause, climacteric, change of life","src":"wn"}],"syn":["mati haid","menopaus","putus haid"],"pri":1}
 {"id":"ms_yak","k":"yak","pos":["noun","verb","adj"],"forms":["beryak-yak","teryak-yak"],"ms":[{"def":"Mamalia berbulu seperti lembu yang berasal dari Himalaya dan Tibet, dengan bulu yang panjang dan hitam, ekor seperti kuda, dan surai yang penuh.","src":"mswikt","pos":"noun"}],"en":[{"def":"yak","tag":["zoology"],"src":"enwikt","pos":"noun"},{"def":"poo","tag":["childish"],"src":"enwikt","pos":"noun"},{"def":"to defecate, to poop","tag":["childish"],"src":"enwikt","pos":"verb"},{"def":"(belacak ~), (melacak ~); to be abundant","src":"enwikt","pos":"adj"}],"pri":14}
 {"id":"ms_yakah?","k":"yakah?","pos":["phrase"],"en":[{"def":"is that so","note":"really?","src":"enwikt"}],"pri":8}
 {"id":"ms_yakbokte","k":"yakbokte","pos":["noun"],"ms":[{"def":"Maksud.","src":"mswikt"}],"pri":6}
@@ -27,7 +26,7 @@
 {"id":"ms_yaksa","k":"yaksa","pos":["noun"],"en":[{"def":"yaksha","note":"(Hinduism, Buddhism, Jainism) a kind of supernatural being","src":"enwikt"}],"pri":8}
 {"id":"ms_Yakub","k":"Yakub","pos":["name"],"en":[{"def":"alternative form of Yaakub","of":"Yaakub","src":"enwikt"}],"pri":2}
 {"id":"ms_Yakut","k":"Yakut","pos":["name"],"en":[{"def":"Yakut","note":"language","src":"enwikt"}],"pri":5}
-{"id":"ms_yakut","k":"yakut","pos":["noun"],"en":[{"def":"jewel, gem, precious stone","src":"wn"}],"syn":["manikam","mestika","permata"],"pri":1}
+{"id":"ms_yakut","k":"yakut","pos":["noun"],"en":[{"def":"ruby, precious stone","src":"manual"}],"syn":["manikam","mestika"],"pri":1}
 {"id":"ms_yakuza","k":"yakuza","pos":["noun"],"en":[{"def":"yakuza","note":"Japanese organized crime gang","src":"enwikt"}],"pri":9}
 {"id":"ms_Yaman","k":"Yaman","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Yemen","src":"enwikt"}],"pri":14}
 {"id":"ms_Yaman_Selatan","k":"Yaman Selatan","pos":["name"],"en":[{"def":"South Yemen","note":"country","src":"enwikt"}],"pri":5}
@@ -59,7 +58,6 @@
 {"id":"ms_YB","k":"YB","pos":["name","noun"],"ms":[{"def":"Inisialisme bagi Yang Berhormat.","of":"Yang Berhormat","src":"mswikt","pos":"name"},{"def":"Wakil rakyat; ahli-ahli politik berjawatan dalam perundangan.","tag":["Malaysia","tidak formal","politik"],"src":"mswikt","pos":"noun"}],"en":[{"def":"initialism of Yang Berhormat","src":"enwikt","of":"Yang Berhormat","pos":"noun"}],"pri":15}
 {"id":"ms_YDPA","k":"YDPA","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang di-Pertuan Agong.","of":"Yang di-Pertuan Agong","src":"mswikt"}],"en":[{"def":"initialism of Yang di-Pertuan Agong","tag":["Malaysia","Malaysian politics"],"src":"enwikt","of":"Yang di-Pertuan Agong"}],"pri":8}
 {"id":"ms_YDPN","k":"YDPN","pos":["name"],"ms":[{"def":"Inisialisme bagi Yang di-Pertua Negeri.","of":"Yang di-Pertua Negeri","src":"mswikt"}],"pri":1}
-{"id":"ms_Yedo","k":"Yedo","pos":["noun"],"en":[{"def":"Tokio, Tokyo, Yeddo","src":"wn"}],"pri":0}
 {"id":"ms_Yehezkiel","k":"Yehezkiel","pos":["name"],"en":[{"def":"Ezekiel","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_Yehuda","k":"Yehuda","pos":["name"],"en":[{"def":"Judah","note":"fourth son of Jacob","src":"enwikt"}],"pri":5}
 {"id":"ms_yen","k":"yen","pos":["noun"],"en":[{"def":"yen","note":"unit of Japanese currency","src":"enwikt"}],"pri":10}
@@ -69,14 +67,12 @@
 {"id":"ms_Yesaya","k":"Yesaya","pos":["name"],"en":[{"def":"Isaiah","note":"book of the Bible","src":"enwikt"}],"pri":6}
 {"id":"ms_Yesus","k":"Yesus","pos":["name"],"ipa":"[je.sus]","en":[{"def":"Jesus","tag":["Christianity"],"src":"enwikt"}],"syn":["Isa"],"pri":18}
 {"id":"ms_Yesus_Kristus","k":"Yesus Kristus","pos":["name"],"en":[{"def":"Jesus Christ","note":"Jesus of Nazareth","src":"enwikt"}],"pri":5}
-{"id":"ms_yeti","k":"yeti","pos":["noun"],"en":[{"def":"yeti, abominable snowman","src":"wn"}],"pri":1}
+{"id":"ms_yeti","k":"yeti","pos":["noun"],"en":[{"def":"yeti","src":"manual"}],"pri":1}
 {"id":"ms_yg","k":"yg","pos":["conj"],"ms":[{"def":"Singkatan bagi yang.","tag":["slanga"],"of":"yang","src":"mswikt"}],"en":[{"def":"abbreviation of yang (that; which)","src":"enwikt","of":"yang"}],"pri":43}
 {"id":"ms_yg_kelima_puluh","k":"yg kelima puluh","pos":["adj"],"en":[{"def":"fiftieth","note":"the ordinal form of the number fifty","src":"enwikt"}],"pri":8}
-{"id":"ms_yg_tertuduh","k":"yg tertuduh","pos":["noun"],"en":[{"def":"suspect, defendant","src":"wn"}],"pri":1}
 {"id":"ms_yilek","k":"yilek","pos":["adv"],"ms":[{"def":"Tiada, tidak ada","tag":["Malaysia","slanga"],"src":"mswikt"}],"en":[{"def":"there is/are no","tag":["Malaysia","slang"],"src":"enwikt"}],"syn":["tiada","tidak ada"],"pri":12}
 {"id":"ms_yis","k":"yis","pos":["noun"],"en":[{"def":"yeast","note":"fungus","src":"enwikt"}],"syn":["ragi"],"pri":10}
 {"id":"ms_Yishun","k":"Yishun","pos":["name"],"en":[{"def":"Yishun","src":"enwikt"}],"pri":5}
-{"id":"ms_Yisrael","k":"Yisrael","pos":["noun"],"en":[{"def":"Israel, Sion, Zion","src":"wn"}],"syn":["Israel","Sion"],"pri":0}
 {"id":"ms_Yo'el","k":"Yo'el","pos":["name"],"en":[{"def":"Joel","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_yoga","k":"yoga","pos":["noun"],"en":[{"def":"yoga","note":"Hindu discipline","src":"enwikt"}],"pri":8}
 {"id":"ms_yogi","k":"yogi","pos":["noun"],"en":[{"def":"yogi","src":"wn"}],"pri":1}
@@ -104,7 +100,6 @@
 {"id":"ms_Yudas","k":"Yudas","pos":["name"],"en":[{"def":"Jude","note":"book of the Bible","src":"enwikt"}],"pri":5}
 {"id":"ms_yu_garang","k":"yu garang","pos":["noun"],"ms":[{"def":"Sejenis ikan yu; Carcharhinus leucas.","src":"mswikt"}],"pri":6}
 {"id":"ms_Yugoslavia","k":"Yugoslavia","pos":["name"],"en":[{"def":"Yugoslavia","note":"former country in the Balkans","src":"enwikt"}],"pri":10}
-{"id":"ms_Yule","k":"Yule","pos":["noun"],"en":[{"def":"Christmas, Christmastide, Christmastime","src":"wn"}],"pri":0}
 {"id":"ms_Yunan","k":"Yunan","pos":["noun"],"ms":[{"def":"Sebuah wilayah di barat daya negara China.","src":"mswikt"}],"en":[{"def":"archaic form of Yunani","of":"Yunani","src":"enwikt"}],"syn":["Yunnan","Wilayah Yunan"],"pri":9}
 {"id":"ms_Yunani","k":"Yunani","pos":["name","adj"],"comp":["bahasa Yunani","orang Yunani"],"alt":["Yunan"],"ms":[{"def":"Negara beribu kota Athens terletak di rantau Balkan, Eropah, orang atau bangsanya.","src":"mswikt","pos":"name"}],"en":[{"def":"Greece","src":"enwikt","pos":"name"},{"def":"Greek, relating to Greece, the Greek people, or the Greek language","tag":["relational"],"src":"enwikt","pos":"adj"}],"pri":27}
 {"id":"ms_Yunani_Klasik","k":"Yunani Klasik","pos":["noun"],"en":[{"def":"Classical Greek","note":"language","src":"enwikt"}],"pri":5}

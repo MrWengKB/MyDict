@@ -19,7 +19,7 @@
 {"id":"ms_zakat_fitrah","k":"zakat fitrah","pos":["noun"],"ms":[{"def":"Jenis zakat pada bulan Ramadan yang wajib dibayar dan tertakluk kepada semua Muslim yang hidup, sama ada secara sendiri atau melalui wakil (seperti bapa).","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_zakat_harta","k":"zakat harta","pos":["noun"],"ms":[{"def":"Jenis zakat lazim yang wajib dibuat oleh seseorang Muslim apabila nilai hartanya cukup syarat.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Zakharia","k":"Zakharia","pos":["name"],"en":[{"def":"Zechariah","note":"king of Israel","src":"enwikt"}],"pri":6}
-{"id":"ms_zakiah","k":"zakiah","pos":["adj"],"en":[{"def":"pure","src":"wn"},{"def":"clean","src":"wn"},{"def":"sincere","src":"wn"}],"syn":["bersih","suci","khalis","safi","tahir"],"pri":2}
+{"id":"ms_zakiah","k":"zakiah","pos":["adj"],"en":[{"def":"pure","src":"manual"}],"syn":["bersih","suci","khalis","safi","tahir"],"pri":2}
 {"id":"ms_Zaleha","k":"Zaleha","pos":["name"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":4}
 {"id":"ms_zalim","k":"zalim","pos":["adj"],"ipa":"/za.lim/","forms":["kezaliman","menzalimi"],"ms":[{"def":"Tidak mempunyai belas kasihan; tidak berlaku adil; kejam: Rakyat sangat benci kpd raja yg zalim.","tag":["sifat"],"src":"mswikt"},{"def":"Menzalimi berlaku zalim terhadap: Berdosa besar jika kamu zalim anak-anak yatim.","tag":["perbuatan"],"src":"mswikt"},{"def":"Kezaliman, hal atau sifat zalim","src":"mswikt"}],"en":[{"def":"cruel","src":"enwikt"}],"syn":["tidak berperikemanusiaan","tidak adil","bengis","kejam","buas","tiada belas kasihan","tidak berhati perut","buta hati"],"ant":["berhati baik"],"pri":38}
 {"id":"ms_zaman","k":"zaman","pos":["noun"],"ipa":"/zaman/","forms":["berzaman","sezaman","berzaman-zaman","zaman-berzaman"],"comp":["akhir zaman","zaman purba","zaman batu","zaman dahulu","zaman perunggu","zaman ais","zaman besi","zaman kini","zaman moden","zaman penjajahan","zaman prasejarah","zaman silam","zaman pendudukan Jepun","zaman batu baru","zaman batu tua","zaman keemasan"],"ms":[{"def":"Umur (jangka masa dalam sejarah)","src":"mswikt"}],"en":[{"def":"era; age; epoch; period; time (a distinct period of time in history or a person's life)","src":"enwikt"}],"syn":["masa","waktu","era","epok"],"ex":[{"ms":"Kita sekarang hidup pada zaman moden.","en":"We now live in the modern era.","src":"enwikt"},{"ms":"Muzium itu menyimpan artifak dari zaman batu.","en":"The museum keeps artifacts from the stone age.","src":"enwikt"},{"ms":"Dia teringat kenangan pada zaman kanak-kanaknya.","en":"He remembered memories from his childhood time.","src":"enwikt"}],"pri":59}
@@ -27,38 +27,38 @@
 {"id":"ms_zaman_ais","k":"zaman ais","en":[{"def":"ice age","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Batu","k":"Zaman Batu","pos":["name"],"en":[{"def":"Stone Age","src":"enwikt"}],"pri":5}
 {"id":"ms_zaman_batu","k":"zaman batu","en":[{"def":"stone age","src":"enwikt"}],"pri":7}
-{"id":"ms_Zaman_Batu_Kapur","k":"Zaman Batu Kapur","pos":["noun"],"en":[{"def":"Cretaceous, Cretaceous period","src":"wn"}],"syn":["Usia Kapur"],"pri":0}
+{"id":"ms_Zaman_Batu_Kapur","k":"Zaman Batu Kapur","pos":["noun"],"en":[{"def":"Cretaceous period","src":"manual"}],"syn":["Usia Kapur"],"pri":0}
 {"id":"ms_zaman-berzaman","k":"zaman-berzaman","pos":["adv"],"root":"zaman","alt":["berzaman-zaman"],"en":[{"def":"alternative form of berzaman-zaman","of":"berzaman-zaman","src":"enwikt"}],"pri":2}
 {"id":"ms_Zaman_Besi","k":"Zaman Besi","pos":["name"],"en":[{"def":"Iron Age","note":"archaeology","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_besi","k":"zaman besi","en":[{"def":"Iron Age","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_dahulu","k":"zaman dahulu","en":[{"def":"olden days; the past","src":"enwikt"}],"pri":7}
-{"id":"ms_Zaman_Devon","k":"Zaman Devon","pos":["noun"],"en":[{"def":"Devonian, Age of Fishes, Devonian period","src":"wn"}],"syn":["Devonian"],"pri":0}
+{"id":"ms_Zaman_Devon","k":"Zaman Devon","pos":["noun"],"en":[{"def":"Devonian period","src":"manual"}],"pri":0}
 {"id":"ms_zaman_dulu","k":"zaman dulu","en":[{"def":"olden times; bygone era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Gangsa","k":"Zaman Gangsa","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
-{"id":"ms_Zaman_Gelap","k":"Zaman Gelap","pos":["noun"],"en":[{"def":"Dark Ages, Middle Ages","src":"wn"}],"syn":["Zaman Kelam","Zaman Pertengahan"],"pri":0}
-{"id":"ms_zaman_gemilang","k":"zaman gemilang","pos":["noun"],"en":[{"def":"flush, peak, prime","src":"wn"}],"pri":1}
+{"id":"ms_Zaman_Gelap","k":"Zaman Gelap","pos":["noun"],"en":[{"def":"Dark Ages","src":"manual"}],"syn":["Zaman Kelam"],"pri":0}
+{"id":"ms_zaman_gemilang","k":"zaman gemilang","pos":["noun"],"en":[{"def":"golden age, heyday","src":"manual"}],"pri":1}
 {"id":"ms_Zaman_Kelam","k":"Zaman Kelam","pos":["name"],"en":[{"def":"Dark Ages","note":"historic period","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_kini","k":"zaman kini","en":[{"def":"modern times, present day","src":"enwikt"}],"pri":6}
-{"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"en":[{"def":"antiquity","src":"wn"},{"def":"ancientness","src":"wn"}],"syn":["kepurbaan"],"pri":2}
-{"id":"ms_Zaman_Mesolitik","k":"Zaman Mesolitik","pos":["noun"],"en":[{"def":"Epipaleolithic, Mesolithic, Mesolithic Age","src":"wn"}],"pri":0}
+{"id":"ms_zaman_kuno","k":"zaman kuno","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["kepurbaan"],"pri":2}
+{"id":"ms_Zaman_Mesolitik","k":"Zaman Mesolitik","pos":["noun"],"en":[{"def":"Mesolithic","src":"manual"}],"pri":0}
 {"id":"ms_zaman_moden","k":"zaman moden","en":[{"def":"modern times","src":"enwikt"}],"pri":6}
-{"id":"ms_Zaman_Neolitik","k":"Zaman Neolitik","pos":["noun"],"en":[{"def":"Neolithic, Neolithic Age, New Stone Age","src":"wn"}],"pri":0}
-{"id":"ms_Zaman_Ordovisi","k":"Zaman Ordovisi","pos":["noun"],"en":[{"def":"Ordovician, Ordovician period","src":"wn"}],"syn":["Ordovisi"],"pri":0}
-{"id":"ms_Zaman_Paleolitik","k":"Zaman Paleolitik","pos":["noun"],"en":[{"def":"Palaeolithic, Paleolithic, Paleolithic Age","src":"wn"}],"syn":["paleolitik"],"pri":0}
-{"id":"ms_Zaman_Paleolitik_Akhir","k":"Zaman Paleolitik Akhir","pos":["noun"],"en":[{"def":"Upper Paleolithic","src":"wn"}],"pri":0}
-{"id":"ms_Zaman_Paleolitik_Awal","k":"Zaman Paleolitik Awal","pos":["noun"],"en":[{"def":"Lower Paleolithic","src":"wn"}],"pri":0}
+{"id":"ms_Zaman_Neolitik","k":"Zaman Neolitik","pos":["noun"],"en":[{"def":"Neolithic, New Stone Age","src":"manual"}],"pri":0}
+{"id":"ms_Zaman_Ordovisi","k":"Zaman Ordovisi","pos":["noun"],"en":[{"def":"Ordovician period","src":"manual"}],"pri":0}
+{"id":"ms_Zaman_Paleolitik","k":"Zaman Paleolitik","pos":["noun"],"en":[{"def":"Palaeolithic, Old Stone Age","src":"manual"}],"syn":["paleolitik"],"pri":0}
+{"id":"ms_Zaman_Paleolitik_Akhir","k":"Zaman Paleolitik Akhir","pos":["noun"],"en":[{"def":"Upper Palaeolithic","src":"manual"}],"pri":0}
+{"id":"ms_Zaman_Paleolitik_Awal","k":"Zaman Paleolitik Awal","pos":["noun"],"en":[{"def":"Lower Palaeolithic","src":"manual"}],"pri":0}
 {"id":"ms_zaman_pendudukan_Jepun","k":"zaman pendudukan Jepun","en":[{"def":"Japanese occupation period","src":"enwikt"}],"pri":4}
 {"id":"ms_zaman_penjajahan","k":"zaman penjajahan","pos":["noun"],"en":[{"def":"colonial era","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Pertengahan","k":"Zaman Pertengahan","pos":["name"],"en":[{"def":"Middle Ages","note":"historical period","src":"enwikt"}],"pri":6}
 {"id":"ms_Zaman_Perunggu","k":"Zaman Perunggu","pos":["name"],"en":[{"def":"Bronze Age","note":"archaeology","src":"enwikt"}],"pri":5}
 {"id":"ms_zaman_perunggu","k":"zaman perunggu","en":[{"def":"Bronze Age","src":"enwikt"}],"pri":7}
-{"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene, Pleistocene epoch, Glacial epoch","src":"wn"}],"pri":0}
+{"id":"ms_Zaman_Pleistosen","k":"Zaman Pleistosen","pos":["noun"],"en":[{"def":"Pleistocene epoch","src":"manual"}],"pri":0}
 {"id":"ms_zaman_prasejarah","k":"zaman prasejarah","en":[{"def":"historical period","src":"enwikt"}],"pri":6}
 {"id":"ms_zaman_purba","k":"zaman purba","en":[{"def":"ancient times","src":"enwikt"}],"pri":8}
-{"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"en":[{"def":"antiquity","src":"wn"}],"syn":["zaman kuno","purba"],"pri":1}
-{"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"contemporary world, modern times, modern world","src":"wn"}],"pri":1}
+{"id":"ms_zaman_purbakala","k":"zaman purbakala","pos":["noun"],"en":[{"def":"ancient times, antiquity","src":"manual"}],"syn":["zaman kuno"],"pri":1}
+{"id":"ms_zaman_sekarang","k":"zaman sekarang","pos":["noun"],"en":[{"def":"the present day, nowadays","src":"manual"}],"pri":1}
 {"id":"ms_zaman_silam","k":"zaman silam","en":[{"def":"the past; bygone era","src":"enwikt"}],"pri":6}
-{"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian, Silurian period","src":"wn"}],"syn":["Silures"],"pri":0}
+{"id":"ms_Zaman_Silures","k":"Zaman Silures","pos":["noun"],"en":[{"def":"Silurian period","src":"manual"}],"pri":0}
 {"id":"ms_Zambia","k":"Zambia","pos":["name"],"ms":[{"def":"Suatu negara di selatan Afrika; nama rasmi: Republik Zambia.","src":"mswikt"}],"en":[{"def":"Zambian","src":"wn"}],"pri":9}
 {"id":"ms_zamin","k":"zamin","pos":["noun"],"en":[{"def":"land; soil","tag":["classical"],"src":"enwikt"}],"syn":["tanah"],"pri":16}
 {"id":"ms_zamindar","k":"zamindar","pos":["noun"],"en":[{"def":"zamindar","tag":["historical"],"src":"enwikt"}],"pri":6}
@@ -70,13 +70,13 @@
 {"id":"ms_zarah_alfa","k":"zarah alfa","pos":["noun"],"en":[{"def":"alpha particle","note":"positively charged nucleus","src":"enwikt"}],"pri":8}
 {"id":"ms_zarahan","k":"zarahan","pos":["noun"],"root":"zarah","ms":[{"def":"Suatu zarah atau benda halus yang wujud dalam udara sebagai bahan pencemar.","src":"mswikt"}],"pri":16}
 {"id":"ms_zarah_beta","k":"zarah beta","pos":["noun"],"en":[{"def":"beta particle","note":"energetic electron or positron","src":"enwikt"}],"pri":8}
-{"id":"ms_zarah_subatom","k":"zarah subatom","pos":["noun"],"en":[{"def":"particle, subatomic particle","src":"wn"}],"syn":["partikel","zarah"],"pri":1}
+{"id":"ms_zarah_subatom","k":"zarah subatom","pos":["noun"],"en":[{"def":"subatomic particle","src":"manual"}],"syn":["zarah"],"pri":1}
 {"id":"ms_zat","k":"zat","pos":["noun"],"ipa":"/zat̚/","forms":["berzat"],"ms":[{"def":"Sesuatu yang menyebabkan wujudnya sesuatu benda atau yang menjadi bahagian daripada sesuatu yang lain; unsur.","src":"mswikt"},{"def":"Pati atau inti daripada sesuatu.","src":"mswikt"}],"en":[{"def":"substance","note":"physical matter; material","src":"enwikt"},{"def":"essence","note":"inherent nature","src":"enwikt"}],"syn":["jirim","urusan"],"pri":43}
 {"id":"ms_zat_air","k":"zat air","pos":["noun"],"en":[{"def":"hydrogen","note":"lightest chemical element","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_hijau","k":"zat hijau","pos":["noun"],"en":[{"def":"chlorophyll","note":"green pigment","src":"enwikt"}],"pri":8}
 {"id":"ms_zat_kapur","k":"zat kapur","pos":["noun"],"en":[{"def":"calcium (chemical element)","src":"enwikt"}],"syn":["kalsium"],"pri":8}
 {"id":"ms_zat_lemas","k":"zat lemas","pos":["noun"],"en":[{"def":"synonym of nitrogen","tag":["Indonesia","obsolete"],"src":"enwikt","of":"nitrogen"}],"pri":2}
-{"id":"ms_zat_makanan","k":"zat makanan","pos":["noun","verb","adj"],"en":[{"def":"food, nutrient","src":"wn","pos":"noun"},{"def":"victual, comestible, eatable","src":"wn","pos":"noun"},{"def":"to suffer, sustain","src":"wn","pos":"verb"},{"def":"nutrient, alimental, alimentary","src":"wn","pos":"adj"}],"syn":["menghidap","menghidapi"],"pri":2}
+{"id":"ms_zat_makanan","k":"zat makanan","pos":["noun"],"en":[{"def":"nutrient","src":"manual"}],"pri":2}
 {"id":"ms_zat_pembakar","k":"zat pembakar","pos":["noun"],"ipa":"/zat pəmbaka(r)/","en":[{"def":"synonym of oksigen (oxygen)","tag":["Indonesia"],"src":"enwikt","of":"oksigen"}],"pri":8}
 {"id":"ms_zat_putih_telur","k":"zat putih telur","pos":["noun"],"ms":[{"def":"Protein","tag":["arkaik"],"src":"mswikt"}],"pri":2}
 {"id":"ms_zaujah","k":"zaujah","pos":["noun"],"ipa":"/zaʊd͡ʒah/","ms":[{"def":"Isteri.","src":"mswikt"}],"en":[{"def":"wife","src":"enwikt"}],"syn":["bini","encik perempuan","gerha","induk beras","induk nasi","isteri","orang belakang","orang dapur","orang rumah","padusi","suri rumah"],"pri":12}

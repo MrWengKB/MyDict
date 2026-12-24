@@ -11,12 +11,12 @@
 {"id":"ms_iatrogenesis","k":"iatrogenesis","pos":["noun"],"en":[{"def":"iatrogenesis","note":"any adverse effect resulting from medical treatment","src":"enwikt"}],"pri":8}
 {"id":"ms_iatrogenik","k":"iatrogenik","pos":["adj"],"en":[{"def":"iatrogenic","note":"induced by physician or medical treatment","src":"enwikt"}],"pri":8}
 {"id":"ms_iau","k":"iau","pos":["noun","verb"],"ipa":"/iau̯/","forms":["mengiau","pengiau"],"en":[{"def":"sound of a cat meowing","tag":["onomatopoeia"],"src":"enwikt","pos":"noun"},{"def":"to meow","src":"enwikt","pos":"verb"}],"pri":6}
-{"id":"ms_iba","k":"iba","pos":["adj"],"en":[{"def":"compassionate","src":"wn"}],"syn":["bersimpati"],"pri":7}
+{"id":"ms_iba","k":"iba","pos":["adj"],"en":[{"def":"moved with pity, touched","src":"manual"}],"pri":7}
 {"id":"ms_ibadah","k":"ibadah","pos":["noun","verb"],"ms":[{"def":"Suatu perbuatan yang ditujukan untuk sembah atau menghormati Tuhan.","tag":["agama"],"src":"mswikt","pos":"noun"},{"def":"Melakukan ibadah.","src":"mswikt","pos":"verb"}],"en":[{"def":"religious, spiritual","src":"wn","pos":"adj"}],"syn":["keagamaan","agama"],"pri":32}
 {"id":"ms_ibadah_khusus","k":"ibadah khusus","pos":["noun"],"ms":[{"def":"Ibadah-ibadah yang tertakrif dan tertakluk pada peraturan agama Islam seperti solat dan puasa.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_ibadah_umum","k":"ibadah umum","pos":["noun"],"ms":[{"def":"Jenis ibadah yang merangkumi perbuatan-perbuatan harian (seperti makan dan tidur) yang dilakukan dengan niat mencari keredaan Allah, dan tidak tertakluk kepada peraturan khusus dalam agama Islam.","tag":["Islam"],"src":"mswikt"}],"pri":6}
 {"id":"ms_Iban","k":"Iban","pos":["noun","name"],"ipa":"/i.ban/","ms":[{"def":"Suku peribumi di Pulau Borneo yang turut dikenali dengan nama Dayak Laut.","src":"mswikt","pos":"noun"},{"def":"Bahasa yang dituturkan oleh suku ini.","src":"mswikt","pos":"noun"}],"en":[{"def":"Iban (a member of a branch of the Dayak peoples of Borneo)","src":"enwikt","pos":"name"},{"def":"the Malayic language of these people","src":"enwikt","pos":"name"}],"pri":8}
-{"id":"ms_ibarat","k":"ibarat","pos":["noun","adj"],"en":[{"def":"analogy","src":"wn","pos":"noun"},{"def":"allegory, parable, fable","src":"wn","pos":"noun"},{"def":"figurative, nonliteral","src":"wn","pos":"adj"}],"syn":["kiasan","perbandingan","analogi","cerita ibarat"],"pri":20}
+{"id":"ms_ibarat","k":"ibarat","pos":["noun","adv"],"en":[{"def":"analogy, comparison, parable","src":"manual","pos":"noun"},{"def":"like, as","src":"manual","pos":"adv"}],"syn":["kiasan","perbandingan","analogi","cerita ibarat"],"pri":20}
 {"id":"ms_iblis","k":"iblis","pos":["noun","name"],"en":[{"def":"demon","note":"evil being","src":"enwikt","pos":"noun"},{"def":"devil","note":"evil creature","src":"enwikt","pos":"noun"},{"def":"Iblis","note":"(Islam) Satan; the Devil","src":"enwikt","pos":"name"}],"syn":["setan","hantu","syaitan"],"pri":12}
 {"id":"ms_Ibnu_Rushd","k":"Ibnu Rushd","pos":["noun"],"en":[{"def":"Averroes, ibn-Roshd, Abul-Walid Mohammed ibn-Ahmad Ibn-Mohammed ibn-Roshd","src":"wn"}],"syn":["Averroes","Abul Waleed Muhammad Ibn Rushd"],"pri":0}
 {"id":"ms_ibo","k":"ibo","pos":["adj"],"ms":[{"def":"Perasaan sedih, kasihan, atau terharu yang mendalam; hiba, iba","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Ibo pulo ati nengouk budak kecil tu sorang-sorang kat tepi jalan.","src":"mswikt","s":0}],"pri":5}
@@ -45,7 +45,7 @@
 {"id":"ms_ibunda","k":"ibunda","pos":["noun"],"root":"ibu","comp":["bahasa ibunda"],"en":[{"def":"mother","tag":["honorific","royal"],"src":"enwikt"}],"syn":["bonda"],"ex":[{"ms":"Kedua-dua umat Islam dan Kristian memberi penghormatan kepada Maryam ibunda Isa, namun tahap yang diberikan berbeza.","en":"Both Muslims and Christians venerate Mary mother of Jesus, though to different degrees.","src":"enwikt"}],"pri":20}
 {"id":"ms_ibu_negara","k":"ibu negara","pos":["noun"],"ms":[{"def":"Suatu bandar yang dijadikan pusat pemerintahan atau kepentingan negara.","src":"mswikt"}],"en":[{"def":"a capital city (of the country)","src":"enwikt"}],"syn":["ibu kota"],"ex":[{"ms":"Kuala Lumpur merupakan ibu negara Malaysia.","en":"Kuala Lumpur is the capital city of Malaysia.","src":"enwikt"}],"pri":14}
 {"id":"ms_ibu_negeri","k":"ibu negeri","pos":["noun"],"ipa":"[i.bu nə.ɡə.ri]","en":[{"def":"a state capital","src":"enwikt"}],"syn":["ibu kota"],"pri":8}
-{"id":"ms_ibu_panah","k":"ibu panah","pos":["noun"],"en":[{"def":"bow","src":"wn"}],"pri":1}
+{"id":"ms_ibu_panah","k":"ibu panah","pos":["noun"],"en":[{"def":"bow (for arrows)","src":"manual"}],"pri":1}
 {"id":"ms_ibu_pejabat","k":"ibu pejabat","pos":["noun"],"ms":[{"def":"Suatu cawangan atau tempat yang bertindak sebagai pusat pentadbiran terpenting suatu syarikat atau pertubuhan.","src":"mswikt"}],"en":[{"def":"headquarters; main office","src":"enwikt"}],"syn":["markas"],"pri":15}
 {"id":"ms_ibu_pertiwi","k":"ibu pertiwi","pos":["noun"],"en":[{"def":"homeland, motherland","src":"enwikt"}],"syn":["tanah bijana","watan","janabijana","tanah air","tanah tumpah darah"],"pri":8}
 {"id":"ms_ibuprofen","k":"ibuprofen","pos":["noun"],"en":[{"def":"ibuprofen","note":"anti-inflammatory drug","src":"enwikt"}],"pri":8}
@@ -55,10 +55,10 @@
 {"id":"ms_ibu_sawat_telefon","k":"ibu sawat telefon","pos":["noun"],"en":[{"def":"telephone exchange","note":"equipment","src":"enwikt"}],"pri":9}
 {"id":"ms_ibu_sungai","k":"ibu sungai","ms":[{"def":"Sungai yang mempunyai beberapa anak sungai.","src":"mswikt"}],"pri":6}
 {"id":"ms_ibu_suri","k":"ibu suri","pos":["noun"],"en":[{"def":"queen mother","src":"wn"}],"pri":1}
-{"id":"ms_ibu_susu","k":"ibu susu","pos":["noun"],"en":[{"def":"amah, wet-nurse, wetnurse","src":"wn"}],"pri":1}
+{"id":"ms_ibu_susu","k":"ibu susu","pos":["noun"],"en":[{"def":"wet nurse","src":"manual"}],"pri":1}
 {"id":"ms_ibu_susuan","k":"ibu susuan","pos":["noun"],"en":[{"def":"wet nurse","note":"woman hired to suckle another woman's child","src":"enwikt"}],"pri":8}
 {"id":"ms_ibu_tiri","k":"ibu tiri","pos":["noun"],"ms":[{"def":"Isteri bapa yang bukan ibu kandung.","src":"mswikt"}],"en":[{"def":"mother-in-law","src":"wn"},{"def":"stepmother","src":"wn"}],"pri":7}
-{"id":"ms_IC","k":"IC","pos":["noun"],"en":[{"def":"microcircuit, integrated circuit","src":"wn"},{"def":"I.D., ID","src":"wn"}],"pri":7}
+{"id":"ms_IC","k":"IC","pos":["noun"],"en":[{"def":"identity card","src":"manual"},{"def":"integrated circuit","src":"manual"}],"pri":7}
 {"id":"ms_Iceland","k":"Iceland","pos":["name"],"ms":[{"def":"Sebuah negara pulau di barat laut Eropah, yakni di kawasan utara Lautan Atlantik.","src":"mswikt"}],"en":[{"def":"Iceland","note":"country in Europe","src":"enwikt"}],"pri":9}
 {"id":"ms_ichibos","k":"ichibos","pos":["noun"],"en":[{"def":"alternative spelling of icibos","src":"enwikt","of":"icibos"}],"pri":6}
 {"id":"ms_icibos","k":"icibos","pos":["noun"],"alt":["ichibos"],"en":[{"def":"Male genital","tag":["Internet slang","humorous","social media","euphemism"],"src":"enwikt"}],"pri":6}
@@ -70,19 +70,19 @@
 {"id":"ms_idaman","k":"idaman","pos":["noun"],"root":"idam","forms":["idam-idaman"],"comp":["gadis idaman","jejaka idaman","lelaki idaman","masyarakat idaman","rumah idaman","wanita idaman"],"en":[{"def":"desire; wish; aspiration; longing (a strong desire or yearning for something)","src":"enwikt"},{"def":"dream; ideal; object of desire (someone or something deeply coveted or regarded as ideal)","src":"enwikt"}],"syn":["dambaan","hasrat","impian","keinginan","kemahuan","pujaan"],"ex":[{"ms":"Kemenangan itu menjadi idaman setiap pasukan.","en":"That victory is every team's aspiration.","src":"enwikt"},{"ms":"Kereta mewah itu ialah idaman setiap pemandu.","en":"That luxury car is every driver's dream.","src":"enwikt"}],"pri":27}
 {"id":"ms_idam-idaman","k":"idam-idaman","pos":["noun"],"root":"idam","en":[{"def":"desire; aspiration; dream; something eagerly longed for","src":"enwikt"}],"pri":6}
 {"id":"ms_idap","k":"idap","pos":["noun"],"en":[{"def":"eyelash","note":"hair growing on the edge of an eyelid","src":"enwikt"}],"pri":8}
-{"id":"ms_ide","k":"ide","pos":["noun"],"en":[{"def":"idea, thought","src":"wn"},{"def":"estimate, approximation, estimation","src":"wn"}],"syn":["gagasan","fikiran","idea"],"pri":2}
+{"id":"ms_ide","k":"ide","pos":["noun"],"en":[{"def":"idea","tag":["Indonesian"],"src":"manual"}],"syn":["gagasan","idea"],"pri":2}
 {"id":"ms_idea","k":"idea","pos":["noun"],"en":[{"def":"idea","src":"enwikt"}],"syn":["gagasan","pendapat","fikiran","ide","angan"],"pri":25}
-{"id":"ms_ideal","k":"ideal","pos":["adj"],"forms":["idealisme"],"en":[{"def":"ideal","src":"wn"},{"def":"idealistic","src":"wn"}],"pri":11}
+{"id":"ms_ideal","k":"ideal","pos":["adj"],"forms":["idealisme"],"en":[{"def":"ideal","src":"wn"}],"pri":11}
 {"id":"ms_idealis","k":"idealis","pos":["noun"],"en":[{"def":"dreamer, idealist","src":"wn"}],"syn":["pengkhayal"],"pri":1}
 {"id":"ms_idealisme","k":"idealisme","pos":["noun"],"ipa":"/idealismə/","root":"ideal","en":[{"def":"idealism","src":"enwikt"},{"def":"the practice or habit of giving or attributing ideal form or character to things; treatment of things in art or literature according to ideal standards or patterns;—opposed to realism","src":"enwikt"},{"def":"an approach to philosophical enquiry, which asserts that direct and immediate knowledge can only be had of ideas or mental pictures","tag":["philosophy"],"src":"enwikt"}],"ant":["realisme","materialisme"],"pri":7}
-{"id":"ms_idealistik","k":"idealistik","pos":["adj"],"en":[{"def":"ideal, idealistic","src":"wn"}],"syn":["ideal"],"pri":1}
+{"id":"ms_idealistik","k":"idealistik","pos":["adj"],"en":[{"def":"idealistic","src":"manual"}],"pri":1}
 {"id":"ms_identifikasi","k":"identifikasi","pos":["noun"],"en":[{"def":"identification","note":"act of identifying, or proving to be the same","src":"enwikt"}],"pri":9}
 {"id":"ms_identiti","k":"identiti","pos":["noun"],"forms":["beridentiti","beridentitikan"],"en":[{"def":"identity","src":"enwikt"}],"syn":["pengenalan"],"pri":26}
 {"id":"ms_ideologi","k":"ideologi","pos":["noun"],"ipa":"[aj.di.o.lo.d͡ʒi]","forms":["berideologi","berideologikan"],"en":[{"def":"ideology","tag":["politics"],"src":"enwikt"}],"syn":["faham"],"pri":28}
 {"id":"ms_idgham","k":"idgham","pos":["noun"],"ms":[{"def":"Suatu hukum tajwid yang melibatkan bunyi \"dimasukkan\" ke dalam nun mati atau tanwin.","src":"mswikt"}],"pri":6}
-{"id":"ms_idil","k":"idil","pos":["adj"],"en":[{"def":"idyllic","src":"wn"}],"syn":["kedesaan"],"pri":1}
+{"id":"ms_idil","k":"idil","pos":["adj"],"en":[{"def":"idyllic","src":"wn"}],"pri":1}
 {"id":"ms_idiolek","k":"idiolek","pos":["noun"],"en":[{"def":"idiolect","note":"variant of a language used by a particular individual","src":"enwikt"}],"pri":8}
-{"id":"ms_idiomatik","k":"idiomatik","pos":["adj"],"en":[{"def":"idiomatic, idiomatical","src":"wn"}],"syn":["berbunga-bunga","ungkapan","simpulan bahasa"],"pri":1}
+{"id":"ms_idiomatik","k":"idiomatik","pos":["adj"],"en":[{"def":"idiomatic, idiomatical","src":"wn"}],"syn":["ungkapan","simpulan bahasa"],"pri":1}
 {"id":"ms_idiosinkratik","k":"idiosinkratik","pos":["adj"],"en":[{"def":"idiosyncratic","src":"wn"}],"pri":1}
 {"id":"ms_idola","k":"idola","pos":["noun"],"en":[{"def":"idol","note":"cultural icon, especially popular person","src":"enwikt"}],"pri":14}
 {"id":"ms_idong","k":"idong","pos":["noun"],"ms":[{"def":"Hidung","tag":["Kapuas Hulu"],"src":"mswikt"}],"ex":[{"ms":"Idongnya mancong","src":"mswikt","s":0}],"pri":16}
@@ -93,7 +93,7 @@
 {"id":"ms_-if","k":"-if","pos":["suffix"],"ipa":"/-if/","en":[{"def":"-ive","src":"enwikt"}],"ex":[{"ms":"pasif","en":"passive","src":"enwikt"},{"ms":"normatif","en":"normative","src":"enwikt"},{"ms":"agresif","en":"aggressive","src":"enwikt"}],"pri":8}
 {"id":"ms_ifrit","k":"ifrit","pos":["noun"],"en":[{"def":"ifrit","tag":["Islamic mythology"],"src":"enwikt"}],"pri":8}
 {"id":"ms_iftar","k":"iftar","pos":["noun"],"ms":[{"def":"Aktiviti berbuka atau membatalkan puasa secara sah ketika matahari terbenam (maghrib), terutamanya pada bulan Ramadan.","tag":["Islam"],"src":"mswikt"}],"en":[{"def":"iftar","src":"enwikt"}],"syn":["buka puasa"],"ant":["sahur"],"pri":14}
-{"id":"ms_igal","k":"igal","pos":["verb"],"en":[{"def":"to dance, trip the light fantastic, trip the light fantastic toe","src":"wn"}],"pri":1}
+{"id":"ms_igal","k":"igal","pos":["verb"],"en":[{"def":"to strut, display (of a peacock)","src":"manual"},{"def":"to dance","src":"manual"}],"pri":1}
 {"id":"ms_igau","k":"igau","pos":["verb","noun"],"forms":["igauan","mengigau","igau-igauan","diigaukan","igau-igau","mengigau-igau","mengigaukan","pengigau","terigau","terigau-igau"],"en":[{"def":"to talk in one's sleep; to somniloquize; to rave (to utter incoherent words while asleep, feverish, or delirious)","src":"enwikt","pos":"verb"},{"def":"to daydream; to be in a reverie (to speak nonsense or indulge in wild fantasies while awake)","tag":["figuratively"],"src":"enwikt","pos":"verb"},{"def":"sleep-talking; delirium; babble (incoherent words uttered while asleep or delirious)","src":"enwikt","pos":"noun"}],"syn":["mengigau","meracau","merepek","berangan-angan","mengelamun","igauan","racauan"],"ex":[{"ms":"Dia kerap igau semasa demam panas.","en":"He often talks in his sleep during a high fever.","src":"enwikt"},{"ms":"Jangan igau pada waktu siang begini.","en":"Don't daydream during the day like this.","src":"enwikt"},{"ms":"Saya terdengar bunyi igau dari biliknya.","en":"I heard the sound of sleep-talking from his room.","src":"enwikt"}],"pri":26}
 {"id":"ms_igauan","k":"igauan","pos":["noun"],"root":"igau","en":[{"def":"sleep-talking; delirium; wild fancy","src":"enwikt"}],"pri":8}
 {"id":"ms_igau-igau","k":"igau-igau","root":"igau","en":[{"def":"in a state of sleep-talking / half-awake","src":"enwikt"}],"pri":6}
@@ -122,12 +122,12 @@
 {"id":"ms_ijtimak","k":"ijtimak","pos":["noun"],"ipa":"/ʔid͡ʒ.ti.maʕ/","comp":["ijtimak besar"],"ms":[{"def":"Perhimpunan, perkumpulan","src":"mswikt"},{"def":"Kejadian astronomi apabila dua objek samawi berada segaris ke hadapan dari titik pandangan (seperti dari Bumi); dalam jarak hamal atau garis bujur ekliptik sama.","tag":["astronomi"],"src":"mswikt"}],"en":[{"def":"conjunction","src":"enwikt"}],"ant":["istiqbal"],"pri":14}
 {"id":"ms_ijuk","k":"ijuk","pos":["noun"],"ipa":"/id͡ʒoʔ/","alt":["ijok","Ijok"],"ms":[{"def":"Sejenis serabut berwarna hitam yang terdapat pada pangkal pelepah enau (boleh dibuat tali-temali dan atap).","src":"mswikt"}],"en":[{"def":"gomuti (Arenga pinnata)","src":"enwikt"}],"syn":["enau","nibung","nira"],"pri":14}
 {"id":"ms_-ik","k":"-ik","pos":["suffix"],"en":[{"def":"-ic","src":"enwikt"},{"def":"-ics","src":"enwikt"},{"def":"-ique","src":"enwikt"}],"ex":[{"ms":"saintifik","en":"scientific","src":"enwikt"},{"ms":"linguistik","en":"linguistics","src":"enwikt"},{"ms":"unik","en":"unique","src":"enwikt"}],"pri":8}
-{"id":"ms_ikal","k":"ikal","pos":["noun","adj"],"en":[{"def":"curl, coil, ringlet","src":"wn","pos":"noun"},{"def":"lock","src":"wn","pos":"noun"},{"def":"rippled, crinkled, crinkly","src":"wn","pos":"adj"},{"def":"curly","src":"wn","pos":"adj"}],"syn":["keriting","gelung","kerinting"],"pri":2}
+{"id":"ms_ikal","k":"ikal","pos":["adj"],"en":[{"def":"curly, wavy","src":"manual"}],"syn":["keriting","kerinting"],"pri":2}
 {"id":"ms_Ikan","k":"Ikan","pos":["name"],"en":[{"def":"Pisces","note":"constellation","src":"enwikt"}],"pri":37}
 {"id":"ms_ikan","k":"ikan","pos":["noun"],"ipa":"/i.kan/","forms":["berikan","perikanan","ikan-ikan"],"comp":["ikan duyung","ikan emas","ikan bandaraya","ikan basah","ikan kuning","ikan asin","ikan asap","ikan belukang","ikan masin"],"ms":[{"def":"Sejenis haiwan yang hidup dalam air dan bernafas melalui insang (bertulang belakang).","src":"mswikt"},{"def":"Daging haiwan ini sebagai makanan.","src":"mswikt"}],"en":[{"def":"fish (vertebrate animal)","src":"enwikt"}],"ex":[{"ms":"Ikan itu berwarna biru.","en":"That fish is blue.","src":"enwikt"}],"pri":59}
-{"id":"ms_ikan_air_tawar","k":"ikan air tawar","pos":["noun"],"en":[{"def":"trout","src":"wn"},{"def":"freshwater fish","src":"wn"}],"pri":2}
+{"id":"ms_ikan_air_tawar","k":"ikan air tawar","pos":["noun"],"en":[{"def":"freshwater fish","src":"wn"}],"pri":2}
 {"id":"ms_ikan_alu-alu","k":"ikan alu-alu","pos":["noun"],"en":[{"def":"barracuda","note":"marine fish","src":"enwikt"}],"pri":8}
-{"id":"ms_ikan_asin","k":"ikan asin","pos":["noun"],"en":[{"def":"stockfish","src":"wn"}],"pri":1}
+{"id":"ms_ikan_asin","k":"ikan asin","pos":["noun"],"en":[{"def":"salted fish","src":"manual"}],"pri":1}
 {"id":"ms_ikan_aya","k":"ikan aya","pos":["noun"],"en":[{"def":"skipjack tuna","note":"Katsuwonus pelamis","src":"enwikt"}],"pri":8}
 {"id":"ms_ikan_badut","k":"ikan badut","pos":["noun"],"en":[{"def":"clownfish; anemonefish","src":"enwikt"}],"syn":["inggu","giru"],"pri":8}
 {"id":"ms_ikan_bandaraya","k":"ikan bandaraya","pos":["noun"],"alt":["ikan bandar raya"],"en":[{"def":"pleco, pleco fish or plec: any of several Central & South American fish, of the family Loricariidae, popular in aquaria for their ability to clean tanks by eating algae growth","src":"enwikt"}],"syn":["tombot","sapu-sapu"],"pri":6}
@@ -140,7 +140,6 @@
 {"id":"ms_ikan_goreng","k":"ikan goreng","en":[{"def":"fried fish","src":"enwikt"}],"pri":6}
 {"id":"ms_ikan-ikan","k":"ikan-ikan","pos":["noun"],"root":"ikan","ms":[{"def":"Jamak bagi ikan","of":"ikan","src":"mswikt"}],"pri":2}
 {"id":"ms_ikan_kayu","k":"ikan kayu","pos":["noun"],"en":[{"def":"skipjack tuna","note":"Katsuwonus pelamis","src":"enwikt"}],"pri":8}
-{"id":"ms_Ikan_Kedemut","k":"Ikan Kedemut","pos":["noun"],"en":[{"def":"Caranx, genus Caranx","src":"wn"}],"pri":0}
 {"id":"ms_ikan_kedemut","k":"ikan kedemut","pos":["noun"],"en":[{"def":"caranx","note":"fish of the genus Caranx","src":"enwikt"}],"pri":8}
 {"id":"ms_ikan_keli","k":"ikan keli","pos":["noun"],"en":[{"def":"sheatfish","note":"fish of the genus Silurus","src":"enwikt"}],"pri":8}
 {"id":"ms_ikan_kering","k":"ikan kering","pos":["noun"],"en":[{"def":"dried fish","src":"enwikt"}],"pri":6}
@@ -161,10 +160,9 @@
 {"id":"ms_ikan_pelaga","k":"ikan pelaga","pos":["noun"],"en":[{"def":"Siamese fighting fish","note":"a freshwater fish","src":"enwikt"}],"pri":8}
 {"id":"ms_ikan_pendap","k":"ikan pendap","en":[{"def":"salted and preserved fish","src":"enwikt"}],"pri":6}
 {"id":"ms_ikan_pirana","k":"ikan pirana","pos":["noun"],"en":[{"def":"piranha","src":"enwikt"}],"pri":8}
-{"id":"ms_Ikan_Puyu","k":"Ikan Puyu","pos":["noun"],"en":[{"def":"Anabas, genus Anabas","src":"wn"}],"pri":0}
-{"id":"ms_ikan_puyu","k":"ikan puyu","pos":["noun"],"en":[{"def":"A. testudineus, Anabas testudineus, climbing perch","src":"wn"}],"pri":1}
+{"id":"ms_ikan_puyu","k":"ikan puyu","pos":["noun"],"en":[{"def":"climbing perch","src":"manual"}],"pri":1}
 {"id":"ms_ikan_salmon","k":"ikan salmon","pos":["noun"],"en":[{"def":"salmon","src":"wn"}],"syn":["salmon"],"pri":1}
-{"id":"ms_ikan_sebelah","k":"ikan sebelah","pos":["noun"],"en":[{"def":"plaice, Pleuronectes platessa","src":"wn"},{"def":"flounder","src":"wn"}],"pri":1}
+{"id":"ms_ikan_sebelah","k":"ikan sebelah","pos":["noun"],"en":[{"def":"flatfish, flounder","src":"manual"}],"pri":1}
 {"id":"ms_ikan_sengat","k":"ikan sengat","en":[{"def":"stinging catfish","src":"enwikt"}],"pri":6}
 {"id":"ms_ikan_sumpit","k":"ikan sumpit","pos":["noun"],"en":[{"def":"archerfish","note":"fish in the family Toxotidae","src":"enwikt"}],"pri":8}
 {"id":"ms_ikan_tamban","k":"ikan tamban","pos":["noun"],"ms":[{"def":"Sejenis ikan laut yang banyak terdapat di pesisir pantai dalam keluarga Dorosomatidae; nama saintifiknya Sardinella gibbosa","src":"mswikt"},{"def":"Spesies ikan yang dijual secara komersial sebagai makanan malah sering digunakan dalam produk hiliran","src":"mswikt"}],"en":[{"def":"goldstripe sardinella","note":"Sardinella gibbosa","src":"mswikt"}],"pri":6}
@@ -184,18 +182,18 @@
 {"id":"ms_ikatan_kovalen","k":"ikatan kovalen","pos":["noun"],"ms":[{"def":"Sejenis ikatan kimia yang terhasil melalui perkongsian elektron sesama atom.","tag":["kimia"],"src":"mswikt"}],"en":[{"def":"covalent bond","note":"bond in which atoms are connected by shared pairs of electrons","src":"enwikt"}],"syn":["ikatan tunggal"],"pri":14}
 {"id":"ms_ikatan_peptida","k":"ikatan peptida","pos":["noun"],"en":[{"def":"peptide bond, peptide linkage","src":"wn"}],"pri":1}
 {"id":"ms_ikatan_tunggal","k":"ikatan tunggal","pos":["noun"],"ms":[{"def":"Ikatan kovalen di mana sepasang elektron dikongsi sesama atom.","tag":["kimia"],"src":"mswikt"}],"en":[{"def":"single bond","tag":["physical chemistry"],"src":"enwikt"}],"syn":["ikatan kovalen"],"pri":14}
-{"id":"ms_ikat_jamin","k":"ikat jamin","pos":["noun"],"en":[{"def":"bail, bond, bail bond","src":"wn"},{"def":"guarantee, guaranty","src":"wn"}],"pri":2}
-{"id":"ms_ikat_kepala","k":"ikat kepala","pos":["noun"],"en":[{"def":"headband","src":"wn"}],"syn":["cekak rambut"],"pri":1}
-{"id":"ms_ikat_pinggang","k":"ikat pinggang","pos":["noun"],"en":[{"def":"belt","src":"wn"},{"def":"girdle, cincture, waistband","src":"wn"}],"syn":["sabuk","tali pinggang"],"pri":2}
+{"id":"ms_ikat_jamin","k":"ikat jamin","pos":["noun","verb"],"en":[{"def":"bail","src":"manual","pos":"noun"},{"def":"to post bail","src":"manual","pos":"verb"}],"pri":2}
+{"id":"ms_ikat_kepala","k":"ikat kepala","pos":["noun"],"en":[{"def":"headband, headcloth","src":"manual"}],"syn":["cekak rambut"],"pri":1}
+{"id":"ms_ikat_pinggang","k":"ikat pinggang","pos":["noun"],"en":[{"def":"belt","src":"manual"}],"syn":["sabuk","tali pinggang"],"pri":2}
 {"id":"ms_ikebana","k":"ikebana","pos":["noun"],"en":[{"def":"ikebana","note":"Japanese art of flower arrangement","src":"enwikt"}],"pri":8}
 {"id":"ms_ikhlas","k":"ikhlas","pos":["adj"],"forms":["keikhlasan"],"en":[{"def":"sincere","src":"enwikt"}],"syn":["lurus","amanah"],"pri":29}
 {"id":"ms_ikhtiar","k":"ikhtiar","pos":["noun"],"forms":["berikhtiar","mengikhtiarkan"],"en":[{"def":"effort; endeavour; initiative","src":"enwikt"}],"syn":["usaha","inisiatif"],"pri":20}
 {"id":"ms_ikhtiar_hidup","k":"ikhtiar hidup","pos":["noun"],"ms":[{"def":"Daya usaha yang dilakukan untuk meneruskan kelangsungan hidup","src":"mswikt"}],"en":[{"def":"survival","note":"Terjemahan","src":"mswikt"}],"pri":8}
 {"id":"ms_ikhtilaf","k":"ikhtilaf","pos":["noun"],"ms":[{"def":"Perbezaan faham/pendapat mengenai sesuatu perkara, selisih, beza.","src":"mswikt"}],"pri":6}
-{"id":"ms_ikhtisar","k":"ikhtisar","pos":["noun"],"en":[{"def":"summary, sum-up","src":"wn"},{"def":"abstract, outline, precis","src":"wn"},{"def":"recap, recapitulation","src":"wn"},{"def":"digest","src":"wn"}],"pri":13}
-{"id":"ms_ikhtisas","k":"ikhtisas","pos":["adj"],"en":[{"def":"professional","src":"wn"}],"pri":1}
+{"id":"ms_ikhtisar","k":"ikhtisar","pos":["noun"],"en":[{"def":"summary, sum-up","src":"wn"},{"def":"abstract, outline, precis","src":"wn"}],"pri":13}
+{"id":"ms_ikhtisas","k":"ikhtisas","pos":["adj"],"en":[{"def":"professional, specialist","src":"manual"}],"pri":1}
 {"id":"ms_ikhtiyat","k":"ikhtiyat","pos":["noun"],"en":[{"def":"a precaution or reminder","src":"enwikt"}],"pri":6}
-{"id":"ms_ikhwan","k":"ikhwan","pos":["noun"],"en":[{"def":"brother","src":"wn"},{"def":"mendicant, friar","src":"wn"},{"def":"friend","src":"wn"},{"def":"comrade","src":"wn"}],"syn":["saudara"],"pri":2}
+{"id":"ms_ikhwan","k":"ikhwan","pos":["noun"],"en":[{"def":"brothers, brethren","src":"manual"}],"pri":2}
 {"id":"ms_iklan","k":"iklan","pos":["noun"],"ipa":"[ik.län]","forms":["periklanan","beriklan","pengiklanan","iklankan","pengiklan","mengiklankan","diiklankan"],"ms":[{"def":"Bahan atau kenyataan yang diutarakan untuk memasyhurkan atau memasarkan suatu barang, perkhidmatan atau acara.","src":"mswikt"}],"en":[{"def":"advertisement (commercial solicitation)","src":"enwikt"}],"pri":36}
 {"id":"ms_iklan_acah","k":"iklan acah","pos":["noun"],"en":[{"def":"teaser","note":"preview of a product","src":"enwikt"}],"pri":8}
 {"id":"ms_iklankan","k":"iklankan","pos":["verb"],"ipa":"[i.klan]","root":"iklan","en":[{"def":"to advertise (provide information about a product, service, etc.)","tag":["transitive"],"src":"enwikt"}],"pri":8}
@@ -217,10 +215,10 @@
 {"id":"ms_ikut","k":"ikut","pos":["verb"],"ipa":"/ikʊt/","forms":["diikuti","mengikuti","pengikut","berikutnya","ikutan","berikut","mengikut","berikutan","ikut-ikut","ikut-ikutan","mengikutkan"],"comp":["ikut serta"],"en":[{"def":"to go along with, to follow, to accompany, to come after","src":"enwikt"},{"def":"to imitate, to emulate","src":"enwikt"},{"def":"to obey orders, advice, etc.; to adhere to teachings or a doctrine","src":"enwikt"},{"def":"to travel along a road","src":"enwikt"},{"def":"to follow, to accord with, to be in line with","src":"enwikt"},{"def":"to do something together","src":"enwikt"},{"def":"(of emotions) to experience feelings alongside others","src":"enwikt"}],"syn":["turut","iring","tiru","contohi","patuhi"],"pri":50}
 {"id":"ms_ikutan","k":"ikutan","pos":["noun"],"root":"ikut","ms":[{"def":"Benda yang diikuti.","src":"mswikt"}],"en":[{"def":"the act of following someone or something","src":"enwikt"}],"pri":24}
 {"id":"ms_ikut_arah_jam","k":"ikut arah jam","pos":["adv"],"en":[{"def":"clockwise","src":"enwikt"}],"pri":9}
-{"id":"ms_ikut-ikut","k":"ikut-ikut","pos":["verb"],"root":"ikut","en":[{"def":"to copy, imitate, simulate","src":"wn"}],"pri":1}
-{"id":"ms_ikut-ikutan","k":"ikut-ikutan","pos":["noun"],"root":"ikut","en":[{"def":"vogue","src":"wn"}],"syn":["fesyen","mode"],"pri":1}
+{"id":"ms_ikut-ikut","k":"ikut-ikut","pos":["verb"],"root":"ikut","en":[{"def":"to copy others, tag along","src":"manual"}],"pri":1}
+{"id":"ms_ikut-ikutan","k":"ikut-ikutan","pos":["adv"],"root":"ikut","en":[{"def":"just following others","src":"manual"}],"pri":1}
 {"id":"ms_ikut_resmi_padi","k":"ikut resmi padi","en":[{"def":"the more knowledgeable and prosperous one becomes, the more humble one should be","src":"enwikt"}],"pri":6}
-{"id":"ms_ikut_serta","k":"ikut serta","pos":["verb"],"en":[{"def":"to follow","src":"wn"},{"def":"to postdate","src":"wn"},{"def":"to fall out","src":"wn"}],"pri":10}
+{"id":"ms_ikut_serta","k":"ikut serta","pos":["verb"],"en":[{"def":"to take part, join in","src":"manual"}],"pri":10}
 {"id":"ms_ilah","k":"ilah","pos":["noun"],"ipa":"/ilah/","en":[{"def":"god (deity)","src":"enwikt"}],"syn":["tuhan","hiang","yang","yang-yang","dewa","dewi"],"pri":6}
 {"id":"ms_Ilahi","k":"Ilahi","pos":["adj","name"],"en":[{"def":"divine","src":"enwikt","pos":"adj"},{"def":"God","src":"enwikt","pos":"name"}],"pri":8}
 {"id":"ms_ilahi","k":"ilahi","pos":["adj","intj","name"],"en":[{"def":"alternative case form of Ilahi","of":"Ilahi","src":"enwikt","pos":"adj"}],"pri":4}
@@ -229,41 +227,41 @@
 {"id":"ms_ilham","k":"ilham","pos":["noun"],"forms":["diilhamkan","mengilhami","mengilhamkan","berilhamkan","pengilham"],"ms":[{"def":"Sesuatu yang mengerakkan hati untuk mencapai seuatu","src":"mswikt"}],"en":[{"def":"sign (from God's)","tag":["Islam"],"src":"enwikt"},{"def":"inspiration","src":"enwikt"}],"syn":["inspirasi"],"pri":24}
 {"id":"ms_illeisma","k":"illeisma","pos":["noun"],"en":[{"def":"illeism","note":"practice of (excessively) referring to oneself in the third person","src":"enwikt"}],"pri":8}
 {"id":"ms_ilmiah","k":"ilmiah","pos":["adj"],"ms":[{"def":"Berkaitan ilmu atau pendidikan.","src":"mswikt"}],"en":[{"def":"knowledgeable, learned, knowing","src":"wn"},{"def":"academic","src":"wn"},{"def":"scientific","src":"wn"}],"pri":20}
-{"id":"ms_ilmiawan","k":"ilmiawan","pos":["noun"],"en":[{"def":"scholar, bookman, student","src":"wn"}],"pri":1}
+{"id":"ms_ilmiawan","k":"ilmiawan","pos":["noun"],"en":[{"def":"scholar, scientist","src":"manual"}],"pri":1}
 {"id":"ms_ilmu","k":"ilmu","pos":["noun"],"forms":["keilmuan","berilmu","ilmuwan"],"ms":[{"def":"Pengetahuan atau maklumat tentang sesuatu.","src":"mswikt"},{"def":"Kajian berkenaan satu jenis (bidang) ilmu.","src":"mswikt"}],"en":[{"def":"knowledge, learning, science","src":"enwikt"}],"syn":["pengetahuan"],"pri":65}
 {"id":"ms_ilmu_alam","k":"ilmu alam","pos":["noun"],"ipa":"/ilmu alam/","ms":[{"def":"Geografi, pengetahuan mengenai keadaan alam dan benda-benda hidup (seperti keadaan bumi, iklim, penduduk dan perusahaannya).","src":"mswikt"}],"en":[{"def":"geography (study of physical structure and inhabitants of the Earth)","src":"enwikt"}],"syn":["geografi"],"pri":15}
 {"id":"ms_ilmu_bertempel","k":"ilmu bertempel","pos":["noun"],"ms":[{"def":"Ilmu hisab berkenaan kiraan dengan nilai yang tak diketahui yang diwakili dengan huruf dan simbol lain.","tag":["matematik"],"src":"mswikt"}],"syn":["aljabar","algebra"],"pri":6}
 {"id":"ms_ilmu_bertemper","k":"ilmu bertemper","pos":["noun"],"ms":[{"def":"Kesalahan ejaan bagi ilmu bertempel.","src":"mswikt"}],"pri":6}
 {"id":"ms_ilmu_bintang","k":"ilmu bintang","pos":["noun"],"ms":[{"def":"Ilmu berkenaan angkasa; astronomi.","src":"mswikt"},{"def":"Ilmu tilik atau ramal berdasarkan buruj atau bintang; astrologi.","src":"mswikt"}],"en":[{"def":"astronomy","src":"enwikt"}],"pri":12}
-{"id":"ms_ilmu_bumi","k":"ilmu bumi","pos":["noun"],"en":[{"def":"earth science","src":"wn"}],"pri":1}
+{"id":"ms_ilmu_bumi","k":"ilmu bumi","pos":["noun"],"en":[{"def":"geography","src":"manual"},{"def":"earth science","src":"manual"}],"pri":1}
 {"id":"ms_ilmu_falak","k":"ilmu falak","pos":["noun"],"ms":[{"def":"Ilmu sains berkenaan angkasa dan objek samawi; astronomi","src":"mswikt"}],"en":[{"def":"astronomy","note":"study of the physical universe beyond the Earth's atmosphere","src":"enwikt"}],"syn":["astronomi","perbintangan"],"pri":14}
-{"id":"ms_ilmu_ghaib","k":"ilmu ghaib","pos":["noun"],"en":[{"def":"magic, thaumaturgy","src":"wn"},{"def":"trick, legerdemain","src":"wn"},{"def":"occult, supernatural","src":"wn"}],"syn":["sihir","silap mata"],"pri":2}
-{"id":"ms_ilmu_hayat","k":"ilmu hayat","pos":["noun"],"en":[{"def":"biota, biology","src":"wn"}],"syn":["biologi","biota"],"pri":1}
+{"id":"ms_ilmu_ghaib","k":"ilmu ghaib","pos":["noun"],"en":[{"def":"occult knowledge, magic","src":"manual"}],"syn":["sihir","silap mata"],"pri":2}
+{"id":"ms_ilmu_hayat","k":"ilmu hayat","pos":["noun"],"en":[{"def":"biology","src":"manual"}],"syn":["biologi","biota"],"pri":1}
 {"id":"ms_ilmu_hisab","k":"ilmu hisab","pos":["noun"],"ms":[{"def":"Bidang ilmu mengenai hisab dan kiraan; matematik.","src":"mswikt"}],"en":[{"def":"mathematics","note":"field of study","src":"enwikt"}],"syn":["kira-kira","aritmetik"],"pri":14}
 {"id":"ms_ilmu_hitam","k":"ilmu hitam","pos":["noun"],"ms":[{"def":"Jenis ilmu sihir yang digunakan untuk mendatangkan bahaya atau malang kepada seseorang.","src":"mswikt"}],"pri":6}
 {"id":"ms_ilmu_insani","k":"ilmu insani","ms":[{"def":"Ilmu berkenaan manusia yang belum jadi.","src":"mswikt"}],"pri":6}
 {"id":"ms_ilmu_jiwa","k":"ilmu jiwa","pos":["noun"],"en":[{"def":"psychology","note":"study of the human mind","src":"enwikt"}],"pri":11}
 {"id":"ms_ilmu_kaji_cuaca","k":"ilmu kaji cuaca","pos":["noun"],"en":[{"def":"meteorology","src":"wn"}],"syn":["meteorologi"],"pri":1}
 {"id":"ms_ilmu_kebal","k":"ilmu kebal","pos":["noun"],"ms":[{"def":"Suatu ilmu mistik yang membolehkan seseorang kebal terhadap sakit atau cedera.","src":"mswikt"}],"pri":6}
-{"id":"ms_ilmu_kimia","k":"ilmu kimia","pos":["noun"],"en":[{"def":"chemistry, chemical science","src":"wn"},{"def":"alchemy, interpersonal chemistry","src":"wn"}],"pri":1}
-{"id":"ms_ilmu_mantik","k":"ilmu mantik","pos":["noun"],"en":[{"def":"logic","src":"wn"},{"def":"logical system, system of logic","src":"wn"}],"pri":1}
+{"id":"ms_ilmu_kimia","k":"ilmu kimia","pos":["noun"],"en":[{"def":"chemistry, chemical science","src":"wn"}],"pri":1}
+{"id":"ms_ilmu_mantik","k":"ilmu mantik","pos":["noun"],"en":[{"def":"logic","src":"wn"}],"pri":1}
 {"id":"ms_ilmu_masyarakat","k":"ilmu masyarakat","pos":["noun"],"en":[{"def":"sociology","tag":["uncommon"],"src":"enwikt"}],"syn":["sosiologi"],"pri":8}
 {"id":"ms_ilmu_nazari","k":"ilmu nazari","pos":["noun"],"ms":[{"def":"Jenis ilmu yang diperoleh melalui pemikiran; jenis ilmu berasaskan teori.","tag":["falsafah"],"src":"mswikt"}],"pri":6}
 {"id":"ms_ilmu_nujum","k":"ilmu nujum","pos":["noun"],"en":[{"def":"astrology","note":"star divination","src":"enwikt"}],"pri":8}
-{"id":"ms_ilmu_pendidikan","k":"ilmu pendidikan","pos":["noun"],"en":[{"def":"teaching, pedagogy, instruction","src":"wn"}],"pri":1}
-{"id":"ms_ilmu_pengetahuan","k":"ilmu pengetahuan","pos":["noun"],"en":[{"def":"cognition, knowledge, noesis","src":"wn"},{"def":"lore, traditional knowledge","src":"wn"},{"def":"scientific knowledge","src":"wn"}],"syn":["pengetahuan"],"pri":2}
-{"id":"ms_ilmu_politik","k":"ilmu politik","pos":["noun"],"en":[{"def":"politics, government, political science","src":"wn"}],"syn":["politik"],"pri":1}
+{"id":"ms_ilmu_pendidikan","k":"ilmu pendidikan","pos":["noun"],"en":[{"def":"education, pedagogy","src":"manual"}],"pri":1}
+{"id":"ms_ilmu_pengetahuan","k":"ilmu pengetahuan","pos":["noun"],"en":[{"def":"knowledge, learning, science","src":"manual"}],"syn":["pengetahuan"],"pri":2}
+{"id":"ms_ilmu_politik","k":"ilmu politik","pos":["noun"],"en":[{"def":"political science","src":"manual"}],"pri":1}
 {"id":"ms_ilmu_tabii","k":"ilmu tabii","pos":["noun"],"en":[{"def":"physics, natural philosophy","src":"wn"}],"syn":["fizik"],"pri":1}
 {"id":"ms_ilmu_tasyrih","k":"ilmu tasyrih","pos":["noun"],"alt":["ilmu tasrih"],"en":[{"def":"anatomy","src":"enwikt"}],"syn":["anatomi","kaji bina tubuh","kaji urai tubuh","ilmu urai"],"pri":6}
 {"id":"ms_ilmu_terapi","k":"ilmu terapi","pos":["noun"],"en":[{"def":"therapeutics","src":"wn"}],"syn":["terapeutik"],"pri":1}
 {"id":"ms_ilmu_trengkas","k":"ilmu trengkas","pos":["noun"],"en":[{"def":"shorthand, stenography, tachygraphy","src":"wn"}],"syn":["stenografi","trengkas"],"pri":1}
-{"id":"ms_ilmu_ukur","k":"ilmu ukur","pos":["noun"],"en":[{"def":"surveying","src":"wn"}],"pri":1}
+{"id":"ms_ilmu_ukur","k":"ilmu ukur","pos":["noun"],"en":[{"def":"geometry","src":"manual"}],"pri":1}
 {"id":"ms_ilmuwan","k":"ilmuwan","pos":["noun"],"root":"ilmu","ms":[{"def":"Orang yang memiliki darjat ilmu atau akademik yang tinggi.","src":"mswikt"}],"en":[{"def":"scientist","tag":["Indonesia"],"src":"enwikt"}],"syn":["ahli sains"],"pri":13}
 {"id":"ms_ilmu_yakin","k":"ilmu yakin","en":[{"def":"certainty gained through evidence and reasoning","src":"enwikt"}],"pri":6}
 {"id":"ms_Iloilo","k":"Iloilo","pos":["name"],"en":[{"def":"Iloilo","note":"province of the Philippines","src":"enwikt"}],"pri":6}
 {"id":"ms_iltizam","k":"iltizam","pos":["noun"],"en":[{"def":"commitment","note":"act or instance of committing, putting in charge, keeping, or trust","src":"enwikt"}],"syn":["komitmen","azam","janji"],"pri":10}
 {"id":"ms_ilusi","k":"ilusi","pos":["noun"],"en":[{"def":"illusion","note":"anything that seems to be something that it is not","src":"enwikt"}],"syn":["maya"],"pri":22}
-{"id":"ms_ilustrasi","k":"ilustrasi","pos":["noun","adj","verb"],"en":[{"def":"illustration","src":"wn","pos":"noun"},{"def":"picture, painting","src":"wn","pos":"noun"},{"def":"demonstrative, illustrative","src":"wn","pos":"adj"},{"def":"to plot, diagram","src":"wn","pos":"verb"}],"pri":11}
+{"id":"ms_ilustrasi","k":"ilustrasi","pos":["noun"],"en":[{"def":"illustration","src":"wn"}],"pri":11}
 {"id":"ms_ilustrator","k":"ilustrator","pos":["noun"],"ms":[{"def":"Orang yang bertanggungjawab melukis gambar atau rajah dalam sesuatu karya, terutamanya buku.","src":"mswikt"}],"en":[{"def":"illustrator","src":"wn"}],"syn":["pelukis","pengilustrasi"],"pri":7}
 {"id":"ms_Imadiyat","k":"Imadiyat","pos":["name"],"en":[{"def":"a male given name","src":"enwikt"},{"def":"a surname","src":"enwikt"}],"pri":5}
 {"id":"ms_imaginasi","k":"imaginasi","pos":["noun"],"ipa":"[i.ma.d͡ʒi.na.si, -ɡi.na.si]","forms":["imaginasikan","diimaginasikan","mengimaginasikan"],"en":[{"def":"imagination","src":"enwikt"}],"syn":["fantasi","khayalan"],"pri":23}
@@ -275,8 +273,8 @@
 {"id":"ms_imamat","k":"imamat","pos":["noun"],"en":[{"def":"imamate","note":"office or jurisdiction of an imam","src":"enwikt"}],"pri":8}
 {"id":"ms_iman","k":"iman","pos":["noun"],"forms":["beriman","keimanan","seiman"],"en":[{"def":"faith","src":"enwikt"}],"syn":["aqidah","iktikad","kepercayaan","keyakinan","pegangan"],"ant":["ateis","kafir","kufur","murtad"],"pri":27}
 {"id":"ms_imarah","k":"imarah","pos":["verb"],"forms":["mengimarahkan"],"en":[{"def":"to liven up a community centre (commonly a mosque or surau) with beneficial activities","src":"enwikt"}],"pri":6}
-{"id":"ms_imbal","k":"imbal","pos":["adj"],"en":[{"def":"partial","src":"wn"}],"syn":["sebahagian","berat sebelah","bantat"],"pri":1}
-{"id":"ms_imbalan","k":"imbalan","pos":["noun","verb"],"en":[{"def":"reward, wages, payoff","src":"wn","pos":"noun"},{"def":"compensation","src":"wn","pos":"noun"},{"def":"to reward, reinforce","src":"wn","pos":"verb"}],"syn":["mempertebal"],"pri":4}
+{"id":"ms_imbal","k":"imbal","pos":["adj"],"en":[{"def":"lopsided, unequal","src":"manual"}],"pri":1}
+{"id":"ms_imbalan","k":"imbalan","pos":["noun"],"en":[{"def":"reward, compensation, return","src":"manual"}],"pri":4}
 {"id":"ms_imbang","k":"imbang","pos":["verb"],"forms":["seimbang","keseimbangan","imbangan","menyeimbangkan","berseimbangan"],"ms":[{"def":"Menjadikan kedua-dua belah sesuatu memiliki nilai yang sama.","src":"mswikt"}],"en":[{"def":"to balance, poise","src":"wn"},{"def":"counterbalance, counterpoise, counterweight","src":"wn"},{"def":"balance, equilibrium","src":"wn"},{"def":"balanced","src":"wn"}],"pri":26}
 {"id":"ms_imbangan","k":"imbangan","pos":["noun"],"root":"imbang","ms":[{"def":"Keadaan atau perihal imbang.","src":"mswikt"},{"def":"Timbangan; perbuatan dan perihal imbang.","src":"mswikt"}],"en":[{"def":"balance","src":"wn"},{"def":"counterbalance, counterpoise, counterweight","src":"wn"},{"def":"equilibrium","src":"wn"}],"pri":22}
 {"id":"ms_imbangan_perdagangan","k":"imbangan perdagangan","pos":["noun"],"en":[{"def":"balance of trade","src":"enwikt"}],"pri":8}
@@ -295,17 +293,17 @@
 {"id":"ms_imigrasi","k":"imigrasi","pos":["noun"],"en":[{"def":"immigration","note":"the act of immigrating","src":"enwikt"}],"pri":9}
 {"id":"ms_imigresen","k":"imigresen","pos":["noun"],"alt":["imigresyen","imigreshen"],"en":[{"def":"immigration, the act of immigrating; the passing or coming into a country of which one is not native born for the purpose of permanent residence","src":"enwikt"},{"def":"border inspection","src":"enwikt"}],"ex":[{"ms":"Jabatan Imigresen","en":"Immigration Department","src":"enwikt"}],"pri":26}
 {"id":"ms_imigresyen","k":"imigresyen","pos":["noun"],"en":[{"def":"alternative form of imigresen","tag":["Malaysia"],"src":"enwikt","of":"imigresen"}],"pri":6}
-{"id":"ms_imitasi","k":"imitasi","pos":["noun"],"en":[{"def":"imitation","src":"wn"}],"syn":["lancung","tiruan","palsu"],"pri":1}
-{"id":"ms_imitatif","k":"imitatif","pos":["adj"],"en":[{"def":"imitative","src":"wn"},{"def":"echoic, onomatopoeical","src":"wn"},{"def":"counterfeit","src":"wn"}],"pri":2}
+{"id":"ms_imitasi","k":"imitasi","pos":["noun"],"en":[{"def":"imitation","tag":["Indonesian"],"src":"wn"}],"pri":1}
+{"id":"ms_imitatif","k":"imitatif","pos":["adj"],"en":[{"def":"imitative","src":"wn"}],"pri":2}
 {"id":"ms_impak","k":"impak","pos":["noun"],"ms":[{"def":"Kesan yang ketara","src":"mswikt"}],"en":[{"def":"impact (collision)","src":"enwikt"},{"def":"impact (strong influence or effect)","src":"enwikt"}],"syn":["dampak"],"pri":23}
 {"id":"ms_impala","k":"impala","pos":["noun"],"en":[{"def":"impala, Aepyceros melampus","src":"wn"}],"pri":1}
 {"id":"ms_impasto","k":"impasto","pos":["noun"],"en":[{"def":"impasto","src":"wn"}],"pri":1}
 {"id":"ms_impedans","k":"impedans","pos":["noun"],"ms":[{"def":"Sifat rintangan terhadap arus ulang-alik.","tag":["fizik"],"src":"mswikt"}],"en":[{"def":"resistance, impedance, resistivity","src":"wn"}],"pri":7}
 {"id":"ms_imperatif","k":"imperatif","pos":["noun","adj"],"ipa":"/imperatif/","ms":[{"def":"Mesti dipatuhi, penting, memerlukan perhatian segera.","src":"mswikt","pos":"noun"}],"en":[{"def":"imperative","src":"enwikt","pos":"adj"},{"def":"an imperative; the form of a verb that expresses a command","tag":["linguistics"],"src":"enwikt","pos":"noun"}],"syn":["perintah"],"pri":13}
-{"id":"ms_imperialis","k":"imperialis","pos":["adj","noun"],"en":[{"def":"imperialist, imperialistic","src":"wn","pos":"adj"},{"def":"imperialist","src":"wn","pos":"noun"}],"pri":1}
+{"id":"ms_imperialis","k":"imperialis","pos":["noun"],"en":[{"def":"imperialist","src":"wn"}],"pri":1}
 {"id":"ms_imperialisme","k":"imperialisme","pos":["noun"],"en":[{"def":"imperialism","src":"wn"}],"pri":2}
 {"id":"ms_imperialisme_baru","k":"imperialisme baru","pos":["noun"],"en":[{"def":"neoimperialism","note":"contemporary form of imperialism","src":"enwikt"}],"pri":8}
-{"id":"ms_impersonal","k":"impersonal","pos":["adj"],"en":[{"def":"impersonal","src":"wn"},{"def":"neutral","src":"wn"}],"pri":1}
+{"id":"ms_impersonal","k":"impersonal","pos":["adj"],"en":[{"def":"impersonal","src":"wn"}],"pri":1}
 {"id":"ms_impetigo","k":"impetigo","pos":["noun"],"en":[{"def":"impetigo","src":"wn"}],"pri":1}
 {"id":"ms_impi","k":"impi","pos":["verb"],"ipa":"/impi/","forms":["impian","mengimpi","mengimpikan","diimpi","diimpikan","impikan"],"en":[{"def":"to dream (to hope; to wish)","src":"enwikt"}],"syn":["mimpi"],"pri":13}
 {"id":"ms_impian","k":"impian","pos":["noun"],"root":"impi","en":[{"def":"dream","src":"enwikt"}],"pri":25}
@@ -314,15 +312,15 @@
 {"id":"ms_implementasi","k":"implementasi","pos":["noun"],"ipa":"/implementasi/","forms":["implementasikan","diimplementasikan","mengimplementasikan"],"en":[{"def":"implementation","src":"enwikt"}],"syn":["pelaksanaan"],"pri":7}
 {"id":"ms_implementasikan","k":"implementasikan","pos":["verb"],"ipa":"/implementasikan/","root":"implementasi","en":[{"def":"to implement","tag":["transitive"],"src":"enwikt"}],"syn":["laksanakan"],"pri":6}
 {"id":"ms_implikasi","k":"implikasi","pos":["noun"],"en":[{"def":"implication","note":"that which is implied, but not expressed","src":"enwikt"}],"syn":["penglibatan","pembabitan"],"pri":11}
-{"id":"ms_implisit","k":"implisit","pos":["adj"],"en":[{"def":"implicit, inexplicit","src":"wn"}],"syn":["tersembunyi","tersirat"],"pri":1}
+{"id":"ms_implisit","k":"implisit","pos":["adj"],"en":[{"def":"implicit, inexplicit","src":"wn"}],"syn":["tersirat"],"pri":1}
 {"id":"ms_import","k":"import","pos":["adj","noun","verb"],"forms":["pengimportan","pengimport","diimport","mengimport"],"alt":["impot"],"en":[{"def":"being imported","src":"enwikt","pos":"adj"},{"def":"the action or process of importing; importation, import","src":"enwikt","pos":"noun"},{"def":"to import","tag":["transitive"],"src":"enwikt","pos":"verb"}],"syn":["meminjam","mendatangkan","mengimport"],"ant":["eksport"],"ex":[{"ms":"beras import","en":"imported rice","src":"enwikt"},{"ms":"Import mengatasi eksport di negara ini.","en":"The import tops the export in this country.","src":"enwikt"},{"ms":"Produk ini telah diimport dari China.","en":"This product was imported from China.","src":"enwikt"}],"pri":32}
 {"id":"ms_impot","k":"impot","pos":["adj","noun","verb"],"en":[{"def":"dated form of import","tag":["pre-1972"],"src":"enwikt","of":"import","pos":"adj"}],"pri":2}
 {"id":"ms_impregnasi","k":"impregnasi","pos":["noun"],"en":[{"def":"impregnation","note":"fact or process of saturating with something","src":"enwikt"}],"pri":8}
 {"id":"ms_impresif","k":"impresif","pos":["adj"],"en":[{"def":"impressive","src":"wn"}],"syn":["menarik","mengagumkan","agung"],"pri":1}
 {"id":"ms_impresionis","k":"impresionis","pos":["noun"],"en":[{"def":"impressionist","note":"One who adheres to impressionism","src":"enwikt"}],"pri":8}
 {"id":"ms_improvisasi","k":"improvisasi","pos":["noun"],"en":[{"def":"extemporisation, extemporization, improvisation","src":"wn"}],"pri":1}
-{"id":"ms_impuls","k":"impuls","pos":["noun"],"en":[{"def":"drift, impetus, impulsion","src":"wn"},{"def":"impulse, nerve impulse, nervous impulse","src":"wn"},{"def":"momentum","src":"wn"},{"def":"pulse, pulsation","src":"wn"}],"pri":3}
-{"id":"ms_impulsif","k":"impulsif","pos":["adj"],"en":[{"def":"driving, impulsive","src":"wn"}],"pri":1}
+{"id":"ms_impuls","k":"impuls","pos":["noun"],"en":[{"def":"impulse, nerve impulse, nervous impulse","src":"wn"}],"pri":3}
+{"id":"ms_impulsif","k":"impulsif","pos":["adj"],"en":[{"def":"impulsive","src":"manual"}],"pri":1}
 {"id":"ms_imsak","k":"imsak","pos":["noun"],"en":[{"def":"the start of the daily fast on Ramadan, very early in the morning","tag":["Islam"],"src":"enwikt"}],"ant":["iftar"],"pri":6}
 {"id":"ms_imun","k":"imun","pos":["adj"],"en":[{"def":"immune","note":"exempt from inclusion","src":"enwikt"}],"syn":["kebal","lali","kalis"],"pri":29}
 {"id":"ms_imunisasi","k":"imunisasi","pos":["noun"],"en":[{"def":"immunisation, immunization","src":"wn"}],"syn":["pengimunan","pelalian"],"pri":1}
@@ -339,14 +337,14 @@
 {"id":"ms_inapan_pinggir","k":"inapan pinggir","pos":["noun"],"en":[{"def":"inn","note":"lodging","src":"enwikt"}],"pri":8}
 {"id":"ms_inap_desa","k":"inap desa","pos":["noun"],"en":[{"def":"homestay","src":"enwikt"}],"pri":8}
 {"id":"ms_inap-sarapan","k":"inap-sarapan","pos":["noun"],"en":[{"def":"bed and breakfast","note":"guesthouse providing breakfast","src":"enwikt"}],"pri":8}
-{"id":"ms_inca","k":"inca","pos":["adj"],"en":[{"def":"chaotic","src":"wn"}],"syn":["acak-acakan","berantakan","rusuh"],"pri":1}
+{"id":"ms_inca","k":"inca","pos":["adj"],"en":[{"def":"untidy, irregular","src":"manual"}],"pri":1}
 {"id":"ms_inci","k":"inci","pos":["noun"],"en":[{"def":"inch","note":"English unit of length and traditional equivalents","src":"enwikt"}],"pri":21}
 {"id":"ms_inci_persegi","k":"inci persegi","pos":["noun"],"en":[{"def":"square inch","note":"unit of area","src":"enwikt"}],"pri":8}
 {"id":"ms_incit","k":"incit","pos":["verb"],"ms":[{"def":"Pergi","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Nak beghincit kau daghi ghumah ini?.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_indah","k":"indah","pos":["adj"],"forms":["mengindahkan","keindahan","memperindah","diindahkan","diperindah","indahkan","pengindah","pengindahan","perindah","seindah","terindah","indah-indah","indahi"],"ms":[{"def":"Nampak baik dan elok berdasarkan pandangan dan pemikiran seseorang.","src":"mswikt"}],"en":[{"def":"beautiful, lovely, attractive, fine, precious","src":"enwikt"}],"ex":[{"ms":"indah permai","en":"very beautiful","src":"enwikt"}],"pri":50}
 {"id":"ms_indahkan","k":"indahkan","pos":["verb"],"root":"indah","en":[{"def":"to treat or regard as precious","src":"enwikt"}],"pri":6}
 {"id":"ms_indah_khabar_daripada_rupa","k":"indah khabar daripada rupa","pos":["phrase"],"en":[{"def":"more than meets the eye","tag":["idiomatic"],"src":"enwikt"}],"pri":9}
-{"id":"ms_indah_permai","k":"indah permai","pos":["adj"],"en":[{"def":"splendid, resplendent, splendiferous","src":"wn"}],"pri":1}
+{"id":"ms_indah_permai","k":"indah permai","pos":["adj"],"en":[{"def":"beautiful (of scenery)","src":"manual"}],"pri":1}
 {"id":"ms_indeks","k":"indeks","pos":["noun"],"en":[{"def":"index","note":"alphabetical listing of items","src":"enwikt"}],"pri":24}
 {"id":"ms_indeks_biasan","k":"indeks biasan","pos":["noun"],"ms":[{"def":"Satu angka tanpa dimensi yang menerangkan bagaimana cahaya, atau sebarang jenis radiasi yang lain, tersebar melalui medium tersebut.","src":"mswikt"}],"pri":6}
 {"id":"ms_indeks_harga","k":"indeks harga","pos":["noun"],"en":[{"def":"price index","note":"statistical estimate","src":"enwikt"}],"pri":8}
@@ -362,13 +360,13 @@
 {"id":"ms_India","k":"India","pos":["name"],"ms":[{"def":"Sebuah negara di Asia Selatan.","src":"mswikt"}],"en":[{"def":"India","note":"the country","src":"enwikt"},{"def":"Indian","note":"of India","src":"enwikt"}],"pri":30}
 {"id":"ms_Indianapolis","k":"Indianapolis","pos":["name"],"en":[{"def":"Indianapolis","note":"capital of the State of Indiana, USA","src":"enwikt"}],"pri":5}
 {"id":"ms_India_Selatan","k":"India Selatan","pos":["name"],"en":[{"def":"South India","note":"southern region of India","src":"enwikt"}],"pri":5}
-{"id":"ms_India_Timur","k":"India Timur","pos":["noun"],"en":[{"def":"East India, East Indies, Malay Archipelago","src":"wn"}],"syn":["Kepulauan Melayu"],"pri":0}
-{"id":"ms_indigo","k":"indigo","pos":["noun"],"en":[{"def":"indigo, anil, indigotin","src":"wn"}],"syn":["biru tua","nila"],"pri":1}
+{"id":"ms_India_Timur","k":"India Timur","pos":["noun"],"en":[{"def":"East Indies","src":"manual"},{"def":"East India","src":"manual"}],"pri":0}
+{"id":"ms_indigo","k":"indigo","pos":["noun"],"en":[{"def":"indigo, anil, indigotin","src":"wn"}],"syn":["nila"],"pri":1}
 {"id":"ms_indikator","k":"indikator","pos":["noun"],"ms":[{"def":"Penunjuk; perkara yang menunjukkan atau mengisyaratkan suatu perkara.","src":"mswikt"}],"pri":6}
 {"id":"ms_indikmen","k":"indikmen","pos":["noun"],"en":[{"def":"indictment","note":"criminal accusation","src":"enwikt"}],"pri":8}
 {"id":"ms_indium","k":"indium","pos":["noun"],"ipa":"[indiom]","en":[{"def":"indium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_individu","k":"individu","pos":["noun","adj"],"ms":[{"def":"Satu orang yang sendiri atau dalam satu kumpulan.","src":"mswikt","pos":"noun"},{"def":"Secara satu orang atau bersendirian.","src":"mswikt","pos":"adj"}],"en":[{"def":"individual (person considered alone)","src":"enwikt","pos":"noun"}],"syn":["grup"],"pri":46}
-{"id":"ms_individual","k":"individual","pos":["adj"],"en":[{"def":"single, individual","src":"wn"}],"syn":["berasingan","tersendiri","masing-masing"],"pri":1}
+{"id":"ms_individual","k":"individual","pos":["adj"],"en":[{"def":"single, individual","src":"wn"}],"syn":["masing-masing"],"pri":1}
 {"id":"ms_individualis","k":"individualis","pos":["noun"],"en":[{"def":"individualist","src":"enwikt"}],"pri":10}
 {"id":"ms_individualisme","k":"individualisme","pos":["noun"],"en":[{"def":"individualism","src":"enwikt"}],"pri":8}
 {"id":"ms_individualiti","k":"individualiti","pos":["noun"],"en":[{"def":"individuality (characteristic of being individual)","src":"enwikt"}],"syn":["keindividualan","keindividuan"],"pri":9}
@@ -400,17 +398,17 @@
 {"id":"ms_infak","k":"infak","pos":["noun"],"ms":[{"def":"Pemberian wang bagi tujuan kebajikan, lazimnya dalam konteks Islam.","tag":["Islam"],"src":"mswikt"}],"pri":12}
 {"id":"ms_infantri","k":"infantri","pos":["noun"],"en":[{"def":"infantry","note":"soldiers who fight on foot","src":"enwikt"}],"syn":["serdadu"],"pri":10}
 {"id":"ms_infaq","k":"infaq","pos":["noun"],"ms":[{"def":"Ejaan alternatif bagi infak.","of":"infak","src":"mswikt"}],"pri":2}
-{"id":"ms_infeksi","k":"infeksi","pos":["noun","verb"],"en":[{"def":"infection","src":"wn","pos":"noun"},{"def":"to foul, contaminate, pollute","src":"wn","pos":"verb"},{"def":"to infect, taint","src":"wn","pos":"verb"}],"syn":["mencemari","mengotori","mengotorkan","menulari","menjangkiti"],"pri":2}
+{"id":"ms_infeksi","k":"infeksi","pos":["noun"],"en":[{"def":"infection","src":"wn"}],"pri":2}
 {"id":"ms_inferens","k":"inferens","pos":["noun"],"en":[{"def":"inference","note":"act or process of inferring by deduction or induction","src":"enwikt"}],"pri":8}
-{"id":"ms_inferior","k":"inferior","pos":["adj"],"en":[{"def":"inferior","src":"wn"},{"def":"secondary, petty, lowly","src":"wn"}],"pri":2}
+{"id":"ms_inferior","k":"inferior","pos":["adj"],"en":[{"def":"inferior","src":"wn"}],"pri":2}
 {"id":"ms_infestasi","k":"infestasi","pos":["noun"],"en":[{"def":"infestation","src":"wn"}],"pri":1}
-{"id":"ms_infiltrasi","k":"infiltrasi","pos":["noun"],"en":[{"def":"infiltration","src":"wn"},{"def":"percolation","src":"wn"}],"pri":1}
+{"id":"ms_infiltrasi","k":"infiltrasi","pos":["noun"],"en":[{"def":"infiltration","src":"wn"}],"pri":1}
 {"id":"ms_infiniti","k":"infiniti","pos":["noun"],"en":[{"def":"infinity","note":"endlessness, unlimitedness, absence of end or limit","src":"enwikt"}],"syn":["kekekalan","akhirat","abadi"],"pri":11}
 {"id":"ms_infinitif","k":"infinitif","pos":["noun"],"en":[{"def":"infinitive","src":"wn"}],"pri":1}
-{"id":"ms_inflamasi","k":"inflamasi","pos":["noun"],"en":[{"def":"excitation, excitement, inflammation","src":"wn"}],"syn":["kegembiraan","keterujaan"],"pri":1}
+{"id":"ms_inflamasi","k":"inflamasi","pos":["noun"],"en":[{"def":"inflammation","src":"manual"}],"pri":1}
 {"id":"ms_inflasi","k":"inflasi","pos":["noun"],"ipa":"/inflasi/","forms":["hiperinflasi"],"comp":["inflasi harga","inflasi kronik","inflasi upah"],"ms":[{"def":"Keadaan kenaikan dalam harga umum barangan, perkhidmatan serta kos sara hidup dalam sesebuah ekonomi dari semasa ke semasa.","tag":["ekonomi"],"src":"mswikt"}],"en":[{"def":"inflation","tag":["economics"],"src":"enwikt"}],"syn":["penaikan"],"ant":["deflasi"],"pri":20}
 {"id":"ms_inflasi_hiper","k":"inflasi hiper","pos":["noun"],"en":[{"def":"hyperinflation","note":"economic inflation at a very high rate","src":"enwikt"}],"pri":8}
-{"id":"ms_infleksi","k":"infleksi","pos":["noun"],"en":[{"def":"inflection, inflexion","src":"wn"}],"syn":["fleksi"],"pri":1}
+{"id":"ms_infleksi","k":"infleksi","pos":["noun"],"en":[{"def":"inflection, inflexion","src":"wn"}],"pri":1}
 {"id":"ms_influenza","k":"influenza","pos":["noun"],"en":[{"def":"flu","note":"influenza","src":"enwikt"},{"def":"influenza","note":"an acute contagious disease of the upper airways and lungs","src":"enwikt"}],"syn":["flu","selesema"],"pri":10}
 {"id":"ms_infografik","k":"infografik","pos":["noun"],"en":[{"def":"infographic","note":"visual representation of information","src":"enwikt"}],"pri":8}
 {"id":"ms_informal","k":"informal","pos":["adj"],"ipa":"[in.fɔ(r).məl]","root":"formal","en":[{"def":"not formal; informal","src":"enwikt"}],"pri":24}
@@ -441,35 +439,34 @@
 {"id":"ms_inggeriskan","k":"inggeriskan","pos":["verb"],"root":"Inggeris","en":[{"def":"to translate into English; to Anglicize","src":"enwikt"}],"pri":8}
 {"id":"ms_Inggeris_Kuno","k":"Inggeris Kuno","pos":["name"],"en":[{"def":"Old English","note":"ancestor language of modern English","src":"enwikt"}],"pri":5}
 {"id":"ms_Inggeris_Saxon","k":"Inggeris Saxon","pos":["noun"],"en":[{"def":"Anglo-Saxon","src":"enwikt"}],"pri":9}
-{"id":"ms_Inggeris-Saxon","k":"Inggeris-Saxon","pos":["noun"],"en":[{"def":"Anglo-Saxon, Old English","src":"wn"}],"syn":["Bahasa Anglo-Saxon","Bahasa Inggeris Kuno","Bahasa Inggeris Tua"],"pri":0}
 {"id":"ms_Inggris","k":"Inggris","pos":["adj"],"en":[{"def":"English","note":"of or pertaining to England","src":"enwikt"}],"pri":14}
-{"id":"ms_Inggris_Raya","k":"Inggris Raya","pos":["noun"],"en":[{"def":"Britain, U.K., UK","src":"wn"}],"pri":0}
+{"id":"ms_Inggris_Raya","k":"Inggris Raya","pos":["noun"],"en":[{"def":"Great Britain","tag":["Indonesian"],"src":"manual"}],"pri":0}
 {"id":"ms_ingin","k":"ingin","pos":["verb","adv"],"forms":["keinginan","diingini","menginginkan","berkeinginan","teringin","mengingini"],"en":[{"def":"to want; to wish; to desire (to have a strong feeling of wanting to have or do something)","src":"enwikt","pos":"verb"},{"def":"wishing; desirous; eager","src":"enwikt","pos":"adv"}],"syn":["mahu","hendak"],"ex":[{"ms":"Saya ingin melancong ke luar negara.","en":"I want to travel abroad.","src":"enwikt"},{"ms":"Dia ingin membeli sebuah kereta baharu.","en":"He wishes to buy a new car.","src":"enwikt"},{"ms":"Rakyat sangat ingin melihat perubahan.","en":"The people are very eager to see change.","src":"enwikt"}],"pri":49}
-{"id":"ms_ingkar","k":"ingkar","pos":["noun"],"ms":[{"def":"Maksud","src":"mswikt"}],"en":[{"def":"to refuse, decline","src":"wn"},{"def":"to reject","src":"wn"},{"def":"noncompliant, defiant","src":"wn"},{"def":"disobedient","src":"wn"}],"syn":["menolak","mundur","menurun","melorot","menampik","menggeleng","menumang","menumangkan"],"pri":8}
+{"id":"ms_ingkar","k":"ingkar","pos":["noun"],"ms":[{"def":"Maksud","src":"mswikt"}],"en":[{"def":"to refuse, decline","src":"wn"},{"def":"to reject","src":"wn"},{"def":"noncompliant, defiant","src":"wn"},{"def":"disobedient","src":"wn"}],"syn":["menolak","mundur","menurun","melorot","menampik","menggeleng"],"pri":8}
 {"id":"ms_ingke","k":"ingke","pos":["adj"],"ms":[{"def":"Seronok sangat, terkinja-kinja","src":"mswikt"}],"ex":[{"ms":"Ingker aje deme nengok TV","src":"mswikt","s":0},{"ms":"Padehei takde ape pun tempat tu, orang aje riuh ingker bebenor","src":"mswikt","s":0}],"pri":12}
 {"id":"ms_ingker","k":"ingker","pos":["adj"],"ms":[{"def":"Ejaan lain bagi ingke","tag":["Perak"],"of":"ingke","src":"mswikt"}],"pri":7}
 {"id":"ms_ingos","k":"ingos","pos":["noun"],"ms":[{"def":"Ingus","tag":["Kapuas Hulu"],"src":"mswikt"}],"ex":[{"ms":"Ingos ya amper netes","src":"mswikt","s":0}],"pri":16}
 {"id":"ms_ingsun","k":"ingsun","pos":["pron"],"en":[{"def":"I, me, my","tag":["Javanese"],"src":"enwikt"},{"def":"we, us, our","tag":["Javanese"],"src":"enwikt"}],"pri":6}
-{"id":"ms_ingus","k":"ingus","pos":["noun"],"en":[{"def":"mucus, mucous secretion","src":"wn"},{"def":"snot","src":"wn"}],"pri":13}
+{"id":"ms_ingus","k":"ingus","pos":["noun"],"en":[{"def":"snot","src":"wn"}],"pri":13}
 {"id":"ms_ini","k":"ini","pos":["pron","det"],"alt":["ni"],"ms":[{"def":"Kata yang digunakan untuk menunjuk benda, tempat atau waktu yang dekat.","src":"mswikt","pos":"pron"},{"def":"Kini, sekarang.","src":"mswikt","pos":"pron"}],"en":[{"def":"this (the (thing) here)","src":"enwikt","pos":"det"},{"def":"this (known (thing) just mentioned)","src":"enwikt","pos":"det"},{"def":"this (known (thing) about to be mentioned)","src":"enwikt","pos":"det"},{"def":"this (known (thing) that the speaker does not think is known to the audience)","src":"enwikt","pos":"det"},{"def":"this (the thing, item, etc. being indicated)","src":"enwikt","pos":"pron"}],"ant":["itu"],"pri":81}
 {"id":"ms_ini_buku","k":"ini buku","pos":["phrase"],"en":[{"def":"this is a book","src":"enwikt"}],"pri":8}
 {"id":"ms_inisial","k":"inisial","pos":["noun"],"en":[{"def":"initial (first letters of a person's name as a unit)","src":"enwikt"}],"pri":8}
 {"id":"ms_inisiatif","k":"inisiatif","pos":["noun"],"en":[{"def":"initiative","src":"enwikt"}],"syn":["ikhtiar"],"pri":7}
 {"id":"ms_injak","k":"injak","pos":["noun"],"en":[{"def":"pedal","note":"lever operated by one’s foot","src":"enwikt"}],"pri":8}
-{"id":"ms_injak-injak","k":"injak-injak","pos":["noun"],"en":[{"def":"pedal, treadle, foot lever","src":"wn"}],"pri":1}
+{"id":"ms_injak-injak","k":"injak-injak","pos":["verb","noun"],"en":[{"def":"to trample on","src":"manual","pos":"verb"},{"def":"pedal","src":"manual","pos":"noun"}],"pri":1}
 {"id":"ms_injak_pemecut","k":"injak pemecut","pos":["noun"],"en":[{"def":"accelerator","note":"accelerator pedal","src":"enwikt"}],"pri":8}
 {"id":"ms_injap","k":"injap","pos":["noun"],"en":[{"def":"valve","src":"enwikt"}],"pri":18}
-{"id":"ms_injeksi","k":"injeksi","pos":["noun","verb"],"en":[{"def":"injection","src":"wn","pos":"noun"},{"def":"to inject","src":"wn","pos":"verb"}],"syn":["penyuntikan","suntikan"],"pri":7}
-{"id":"ms_injeksyen","k":"injeksyen","pos":["noun"],"en":[{"def":"injection","src":"wn"}],"syn":["injeksi","penyuntikan","suntikan"],"pri":1}
+{"id":"ms_injeksi","k":"injeksi","pos":["noun"],"en":[{"def":"injection","tag":["Indonesian"],"src":"wn"}],"syn":["penyuntikan","suntikan"],"pri":7}
+{"id":"ms_injeksyen","k":"injeksyen","pos":["noun"],"en":[{"def":"injection","src":"manual"}],"syn":["injeksi","penyuntikan","suntikan"],"pri":1}
 {"id":"ms_Injil","k":"Injil","pos":["name"],"en":[{"def":"Bible","note":"Christian holy book","src":"enwikt"}],"pri":6}
 {"id":"ms_injil","k":"injil","pos":["noun"],"en":[{"def":"gospel","note":"first section of New Testament","src":"enwikt"}],"pri":8}
-{"id":"ms_injili","k":"injili","pos":["noun"],"en":[{"def":"evangelicalism","src":"wn"}],"pri":1}
+{"id":"ms_injili","k":"injili","pos":["adj"],"en":[{"def":"evangelical","src":"manual"}],"pri":1}
 {"id":"ms_Injil_Yohanes","k":"Injil Yohanes","pos":["name"],"en":[{"def":"John","note":"fourth gospel","src":"enwikt"}],"pri":5}
 {"id":"ms_injin","k":"injin","pos":["noun"],"ms":[{"def":"Ibu.","src":"mswikt"},{"def":"Enjin.","tag":["arkaik"],"src":"mswikt"}],"syn":["emak","ibunda","ibu"],"pri":6}
-{"id":"ms_injunksi","k":"injunksi","pos":["noun"],"en":[{"def":"enjoining, enjoinment, injunction","src":"wn"}],"pri":1}
+{"id":"ms_injunksi","k":"injunksi","pos":["noun"],"en":[{"def":"injunction","src":"manual"}],"pri":1}
 {"id":"ms_inkamben","k":"inkamben","pos":["noun"],"en":[{"def":"incumbent","src":"enwikt"}],"pri":8}
 {"id":"ms_inklusif","k":"inklusif","pos":["adj"],"en":[{"def":"inclusive","note":"including (almost) everything within its scope","src":"enwikt"}],"pri":8}
-{"id":"ms_inkontinens","k":"inkontinens","pos":["noun"],"en":[{"def":"incontinence, incontinency","src":"wn"}],"syn":["beser"],"pri":1}
+{"id":"ms_inkontinens","k":"inkontinens","pos":["noun"],"en":[{"def":"incontinence, incontinency","src":"wn"}],"pri":1}
 {"id":"ms_inkubator","k":"inkubator","pos":["noun"],"en":[{"def":"brooder, incubator","src":"wn"}],"syn":["pengeram"],"pri":1}
 {"id":"ms_inkues","k":"inkues","pos":["noun"],"ms":[{"def":"Sebuah penyiasatan yang dibuat untuk menentukan punca kematian seseorang.","src":"mswikt"}],"en":[{"def":"inquest","note":"investigation into the cause of a death","src":"enwikt"}],"syn":["selidik","siasatan"],"pri":14}
 {"id":"ms_inkuilin","k":"inkuilin","pos":["noun"],"ipa":"[in.ku.wi.lin]","en":[{"def":"inquiline","tag":["biology"],"src":"enwikt"}],"pri":8}
@@ -494,27 +491,27 @@
 {"id":"ms_insektisid","k":"insektisid","pos":["noun"],"en":[{"def":"insecticide","note":"A substance used to kill insects","src":"enwikt"}],"pri":8}
 {"id":"ms_insektivor","k":"insektivor","pos":["adj"],"en":[{"def":"insectivorous","src":"wn"}],"pri":1}
 {"id":"ms_inseminasi","k":"inseminasi","pos":["noun"],"en":[{"def":"insemination","note":"introduction of sperm into a female's reproductive system","src":"enwikt"}],"syn":["permanian"],"pri":8}
-{"id":"ms_insentif","k":"insentif","pos":["noun"],"en":[{"def":"bonus, incentive","src":"wn"}],"syn":["bonus","imbuhan","tunjangan"],"pri":1}
-{"id":"ms_inses","k":"inses","pos":["adj"],"en":[{"def":"incestuous","src":"wn"}],"pri":1}
+{"id":"ms_insentif","k":"insentif","pos":["noun"],"en":[{"def":"incentive","src":"manual"}],"pri":1}
+{"id":"ms_inses","k":"inses","pos":["noun"],"en":[{"def":"incest","src":"manual"}],"pri":1}
 {"id":"ms_insiden","k":"insiden","pos":["noun"],"ipa":"[in.si.dən]","en":[{"def":"an incident","src":"enwikt"}],"syn":["kejadian","peristiwa"],"pri":20}
 {"id":"ms_insinyur","k":"insinyur","pos":["noun"],"ipa":"[ɪnˈsiɲʊr]","en":[{"def":"engineer, a person who is qualified or professionally engaged in any branch of engineering","tag":["Indonesia"],"src":"enwikt"}],"syn":["jurutera"],"pri":8}
 {"id":"ms_insisi","k":"insisi","pos":["noun"],"en":[{"def":"incision, surgical incision","src":"wn"}],"pri":1}
 {"id":"ms_insisor","k":"insisor","pos":["noun"],"en":[{"def":"incisor","src":"wn"}],"syn":["gigi seri","gigi kacip"],"pri":1}
-{"id":"ms_inskripsi","k":"inskripsi","pos":["noun"],"en":[{"def":"epigraphy","src":"wn"},{"def":"inscription, lettering","src":"wn"}],"pri":1}
+{"id":"ms_inskripsi","k":"inskripsi","pos":["noun"],"en":[{"def":"inscription, lettering","src":"wn"}],"pri":1}
 {"id":"ms_insolvensi","k":"insolvensi","pos":["noun"],"ipa":"/insolvənsi/","en":[{"def":"the state or condition of being insolvent; insolvency","tag":["finance"],"src":"enwikt"}],"syn":["ketakmampuan bayar"],"pri":8}
 {"id":"ms_insomnia","k":"insomnia","pos":["noun"],"en":[{"def":"insomnia","note":"sleeping disorder","src":"enwikt"}],"pri":8}
 {"id":"ms_inspeksi","k":"inspeksi","pos":["noun"],"en":[{"def":"inspection","note":"the act of examining something, often closely","src":"enwikt"}],"pri":8}
-{"id":"ms_inspektor","k":"inspektor","pos":["noun"],"en":[{"def":"inspector","src":"wn"},{"def":"examiner","src":"wn"}],"syn":["pemeriksa"],"pri":1}
+{"id":"ms_inspektor","k":"inspektor","pos":["noun"],"en":[{"def":"inspector","src":"wn"}],"syn":["pemeriksa"],"pri":1}
 {"id":"ms_inspirasi","k":"inspirasi","pos":["noun","verb"],"forms":["terinspirasi","berinspirasi","diinspirasi","menginspirasi"],"en":[{"def":"inspiration","src":"enwikt","pos":"noun"},{"def":"to inspire","src":"enwikt","pos":"verb"}],"syn":["ilham"],"pri":16}
 {"id":"ms_Insta","k":"Insta","pos":["name"],"ipa":"[in.sta]","en":[{"def":"clipping of Instagram","tag":["colloquial"],"src":"enwikt","of":"Instagram"}],"pri":4}
 {"id":"ms_Instagram","k":"Instagram","pos":["name"],"en":[{"def":"Instagram","note":"online photo-sharing service","src":"enwikt"}],"pri":12}
 {"id":"ms_instead_of","k":"instead of","pos":["conj"],"ms":[{"def":"Kata hubung yang menyatakan sesuatu yang sebaliknya","src":"mswikt"}],"pri":6}
 {"id":"ms_insting","k":"insting","pos":["noun"],"en":[{"def":"instinct","note":"natural or inherent impulse or behaviour","src":"enwikt"}],"pri":8}
-{"id":"ms_institusi","k":"institusi","pos":["noun"],"en":[{"def":"establishment, institution","src":"wn"},{"def":"club, lodge, society","src":"wn"}],"pri":25}
-{"id":"ms_institusi_pengajian_tinggi","k":"institusi pengajian tinggi","pos":["noun"],"en":[{"def":"institute","src":"wn"}],"syn":["institut"],"pri":1}
+{"id":"ms_institusi","k":"institusi","pos":["noun"],"en":[{"def":"establishment, institution","src":"wn"}],"pri":25}
+{"id":"ms_institusi_pengajian_tinggi","k":"institusi pengajian tinggi","pos":["noun"],"en":[{"def":"institution of higher learning","src":"manual"}],"pri":1}
 {"id":"ms_institut","k":"institut","pos":["noun"],"en":[{"def":"institute","src":"enwikt"},{"def":"an organization founded to promote a cause","src":"enwikt"},{"def":"an institution of learning; a college, especially for technical subjects","tag":["education"],"src":"enwikt"}],"syn":["maktab"],"pri":22}
 {"id":"ms_Institut_Teknologi_Massachusetts","k":"Institut Teknologi Massachusetts","pos":["noun"],"en":[{"def":"MIT, Massachusetts Institute of Technology","src":"wn"}],"pri":0}
-{"id":"ms_instruksi","k":"instruksi","pos":["noun"],"en":[{"def":"teaching, pedagogy, instruction","src":"wn"},{"def":"bid, command, bidding","src":"wn"},{"def":"directive","src":"wn"}],"pri":2}
+{"id":"ms_instruksi","k":"instruksi","pos":["noun"],"en":[{"def":"instruction, directive","tag":["Indonesian"],"src":"manual"}],"pri":2}
 {"id":"ms_instrumental","k":"instrumental","pos":["adj"],"en":[{"def":"instrumental","src":"wn"}],"pri":1}
 {"id":"ms_instrumentasi","k":"instrumentasi","pos":["noun"],"en":[{"def":"instrumentation","src":"wn"}],"pri":1}
 {"id":"ms_insulin","k":"insulin","pos":["noun"],"en":[{"def":"insulin","note":"polypeptide hormone","src":"enwikt"}],"pri":8}
@@ -532,21 +529,21 @@
 {"id":"ms_insyallah","k":"insyallah","pos":["phrase"],"en":[{"def":"alternative spelling of insya Allah","of":"insya Allah","src":"enwikt"}],"pri":2}
 {"id":"ms_Intan","k":"Intan","pos":["name"],"en":[{"def":"a female given name","src":"enwikt"}],"pri":18}
 {"id":"ms_intan","k":"intan","pos":["noun"],"ipa":"[in.tan]","forms":["berintan"],"ms":[{"def":"Sejenis permata amat keras yang terbit daripada karbon tulen.","src":"mswikt"}],"en":[{"def":"a diamond","src":"enwikt"},{"def":"a loved one","tag":["figurative"],"src":"enwikt"}],"syn":["almas","berlian","buah hati","kekasih"],"pri":36}
-{"id":"ms_intan_payung","k":"intan payung","pos":["noun"],"en":[{"def":"pet, favorite, favourite","src":"wn"}],"syn":["kesayangan","sayang","buah hati"],"pri":1}
+{"id":"ms_intan_payung","k":"intan payung","pos":["noun"],"en":[{"def":"darling, favourite child","src":"manual"}],"syn":["kesayangan","sayang","buah hati"],"pri":1}
 {"id":"ms_inteferens","k":"inteferens","pos":["noun"],"en":[{"def":"interference","note":"effect caused by the superposition of two systems of waves","src":"enwikt"}],"pri":8}
 {"id":"ms_integer","k":"integer","pos":["noun"],"en":[{"def":"integer, whole number","src":"wn"}],"pri":7}
 {"id":"ms_integhnat","k":"integhnat","pos":["noun"],"ms":[{"def":"Internet","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Lola betol intenghnat hari ni, tak biso nak nengok video.","src":"mswikt","s":0}],"pri":2}
 {"id":"ms_integral","k":"integral","pos":["noun"],"en":[{"def":"integral","src":"wn"}],"pri":1}
-{"id":"ms_integrasi","k":"integrasi","pos":["noun"],"en":[{"def":"assimilation","src":"wn"},{"def":"integration, desegregation, integrating","src":"wn"},{"def":"absorption","src":"wn"}],"syn":["penyerapan","asimilasi","perpaduan"],"pri":15}
+{"id":"ms_integrasi","k":"integrasi","pos":["noun"],"en":[{"def":"integration","src":"manual"}],"pri":15}
 {"id":"ms_integriti","k":"integriti","pos":["noun"],"en":[{"def":"integrity","src":"enwikt"},{"def":"steadfast adherence to a strict moral or ethical code","src":"enwikt"},{"def":"the state of being wholesome; unimpaired","src":"enwikt"}],"syn":["kejujuran","keutuhan"],"pri":9}
 {"id":"ms_intelek","k":"intelek","pos":["noun"],"en":[{"def":"intellect","note":"the faculty of knowing and reasoning; understanding","src":"enwikt"}],"syn":["cendekiawan"],"pri":9}
-{"id":"ms_intelektual","k":"intelektual","pos":["adj","noun"],"en":[{"def":"intellectual, rational, noetic","src":"wn","pos":"adj"},{"def":"cerebral","src":"wn","pos":"adj"},{"def":"intellectual, intellect","src":"wn","pos":"noun"}],"syn":["intelek","cendekiawan"],"pri":2}
+{"id":"ms_intelektual","k":"intelektual","pos":["noun","adj"],"en":[{"def":"intellectual","src":"manual","pos":"noun"},{"def":"intellectual","src":"manual","pos":"adj"}],"pri":2}
 {"id":"ms_intensif","k":"intensif","pos":["adj"],"forms":["mengintensifkan"],"en":[{"def":"intensive","src":"enwikt"}],"pri":14}
 {"id":"ms_intensif_buruh","k":"intensif buruh","pos":["adj"],"en":[{"def":"labor-intensive","note":"requiring a great deal of work","src":"enwikt"}],"pri":8}
 {"id":"ms_intensiti","k":"intensiti","pos":["noun"],"forms":["berintensiti"],"en":[{"def":"intensity","src":"enwikt"}],"syn":["keamatan"],"pri":8}
 {"id":"ms_inter-","k":"inter-","pos":["prefix"],"ms":[{"def":"Antara dua atau lebih perkara.","src":"mswikt"},{"def":"Hubungan bersama-sama dua atau lebih perkara.","src":"mswikt"}],"en":[{"def":"inter-","note":"among, between","src":"enwikt"}],"pri":14}
 {"id":"ms_interaksi","k":"interaksi","pos":["noun"],"ipa":"/intə(r)aksi/","forms":["berinteraksi"],"en":[{"def":"interaction","src":"enwikt"}],"syn":["saling tindak"],"pri":21}
-{"id":"ms_interaktif","k":"interaktif","pos":["adj"],"en":[{"def":"synergistic, interactive","src":"wn"},{"def":"interactional","src":"wn"}],"pri":7}
+{"id":"ms_interaktif","k":"interaktif","pos":["adj"],"en":[{"def":"interactive","src":"manual"}],"pri":7}
 {"id":"ms_interferometer","k":"interferometer","pos":["noun"],"en":[{"def":"interferometer","note":"instrument","src":"enwikt"}],"pri":8}
 {"id":"ms_interferon","k":"interferon","pos":["noun"],"en":[{"def":"interferon","src":"wn"}],"pri":1}
 {"id":"ms_interkom","k":"interkom","pos":["noun"],"ms":[{"def":"Sejenis alat komunikasi elektronik bagi kegunaan dalaman suatu bangunan.","src":"mswikt"}],"en":[{"def":"intercom, intercommunication system","src":"wn"}],"pri":7}
@@ -559,7 +556,7 @@
 {"id":"ms_internet","k":"internet","pos":["noun"],"en":[{"def":"internet","src":"enwikt"}],"pri":32}
 {"id":"ms_internet_kabel","k":"internet kabel","pos":["noun"],"en":[{"def":"cable internet","note":"internet connectivity received through coaxial cables","src":"enwikt"}],"pri":8}
 {"id":"ms_interneuron","k":"interneuron","pos":["noun"],"root":"neuron","ms":[{"def":"Sejenis sel saraf yang menghubungkan antara neuron deria dengan neuron motor.","tag":["sitologi"],"src":"mswikt"}],"pri":6}
-{"id":"ms_interpretasi","k":"interpretasi","pos":["noun","verb"],"en":[{"def":"interpretation, reading, version","src":"wn","pos":"noun"},{"def":"rendering, rendition","src":"wn","pos":"noun"},{"def":"to translate, interpret","src":"wn","pos":"verb"}],"syn":["tafsiran","ulasan"],"pri":3}
+{"id":"ms_interpretasi","k":"interpretasi","pos":["noun"],"en":[{"def":"interpretation, reading, version","src":"wn"}],"syn":["tafsiran"],"pri":3}
 {"id":"ms_interpretasi_serentak","k":"interpretasi serentak","pos":["noun"],"en":[{"def":"simultaneous interpreting","note":"type of oral translation","src":"enwikt"}],"pri":8}
 {"id":"ms_intertrigo","k":"intertrigo","pos":["noun"],"en":[{"def":"intertrigo","tag":["dermatology","disease"],"src":"enwikt"}],"pri":6}
 {"id":"ms_intervensi","k":"intervensi","pos":["noun"],"en":[{"def":"intervention","note":"medical procedure","src":"enwikt"}],"syn":["campur tangan"],"pri":8}
@@ -567,28 +564,28 @@
 {"id":"ms_inti","k":"inti","pos":["noun"],"forms":["berinti"],"ms":[{"def":"Isi yang terdapat dalam kuih.","src":"mswikt"},{"def":"Bahagian terpenting dalam sesuatu, pati, sari.","src":"mswikt"}],"en":[{"def":"kernel","note":"(computing) central part of many computer operating systems","src":"enwikt"}],"syn":["sari","pati"],"pri":33}
 {"id":"ms_intifadah","k":"intifadah","pos":["noun"],"en":[{"def":"intifada","src":"enwikt"}],"pri":8}
 {"id":"ms_intiha","k":"intiha","pos":["noun"],"ms":[{"def":"Pengakhiran, kesimpulan","src":"mswikt"}],"pri":6}
-{"id":"ms_intim","k":"intim","pos":["adj"],"en":[{"def":"intimate","src":"wn"},{"def":"familiar","src":"wn"}],"syn":["mesra"],"pri":2}
+{"id":"ms_intim","k":"intim","pos":["adj"],"en":[{"def":"intimate","src":"wn"}],"pri":2}
 {"id":"ms_intimidasi","k":"intimidasi","pos":["noun"],"en":[{"def":"intimidation, bullying","src":"wn"}],"syn":["gertak","buli"],"pri":1}
 {"id":"ms_intip","k":"intip","pos":["verb"],"forms":["pengintip","pengintipan","mengintip","diintip","intip-intip","intipan","intipi","intipkan","perintip","terintip"],"en":[{"def":"to guard, to keep watch on, to keep a lookout over","src":"enwikt"},{"def":"to spy (seeking information)","src":"enwikt"}],"syn":["risik"],"pri":14}
 {"id":"ms_intipati","k":"intipati","pos":["noun"],"en":[{"def":"essence","note":"inherent nature","src":"enwikt"}],"pri":14}
-{"id":"ms_inti_sari","k":"inti sari","pos":["noun"],"en":[{"def":"substance, core, sum","src":"wn"},{"def":"effect, burden, gist","src":"wn"}],"syn":["inti","sari","teras","pati"],"pri":2}
+{"id":"ms_inti_sari","k":"inti sari","pos":["noun"],"en":[{"def":"essence, gist","src":"manual"}],"syn":["teras","pati"],"pri":2}
 {"id":"ms_intolerans","k":"intolerans","pos":["noun"],"en":[{"def":"intolerance","note":"the state of being intolerant","src":"enwikt"}],"pri":8}
 {"id":"ms_intonasi","k":"intonasi","pos":["noun"],"en":[{"def":"intonation","src":"enwikt"}],"syn":["nada"],"pri":10}
 {"id":"ms_intramolekul","k":"intramolekul","pos":["adj"],"root":"molekul","ms":[{"def":"Sesama atom-atom dalam molekul yang sama.","tag":["kimia"],"src":"mswikt"}],"ant":["intermolekul"],"pri":6}
-{"id":"ms_intransitif","k":"intransitif","pos":["noun"],"en":[{"def":"intransitive, intransitive verb, intransitive verb form","src":"wn"}],"pri":1}
+{"id":"ms_intransitif","k":"intransitif","pos":["adj"],"en":[{"def":"intransitive","src":"manual"}],"pri":1}
 {"id":"ms_intravena","k":"intravena","pos":["adj"],"root":"vena","ms":[{"def":"Kaedah penyaluran ubat atau cecair ke dalam vena seseorang melalui suntikan jarum.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"endovenous, intravenous","src":"wn"}],"pri":7}
 {"id":"ms_intrinsik","k":"intrinsik","pos":["adj"],"en":[{"def":"intrinsic, intrinsical","src":"wn"}],"pri":1}
 {"id":"ms_introduce","k":"introduce","pos":["verb"],"ms":[{"def":"Memperkenalkan","src":"mswikt"}],"pri":6}
 {"id":"ms_introduksi","k":"introduksi","pos":["noun"],"en":[{"def":"introduction","note":"act or process of introducing","src":"enwikt"}],"pri":8}
 {"id":"ms_introspeksi","k":"introspeksi","pos":["noun"],"en":[{"def":"introspection, self-contemplation, self-examination","src":"wn"}],"pri":1}
-{"id":"ms_introversi","k":"introversi","pos":["noun"],"en":[{"def":"introversion, invagination","src":"wn"},{"def":"intussusception, infolding","src":"wn"}],"pri":1}
+{"id":"ms_introversi","k":"introversi","pos":["noun"],"en":[{"def":"introversion","src":"manual"}],"pri":1}
 {"id":"ms_intu","k":"intu","pos":["noun"],"ms":[{"def":"Maksud","src":"mswikt"}],"pri":6}
 {"id":"ms_intuisi","k":"intuisi","pos":["noun"],"en":[{"def":"intuition","note":"immediate cognition without the use of rational processes","src":"enwikt"}],"syn":["gerak hati","naluri","kata hati"],"pri":8}
-{"id":"ms_intuitif","k":"intuitif","pos":["adj"],"en":[{"def":"intuitive","src":"wn"},{"def":"nonrational, visceral","src":"wn"}],"pri":1}
+{"id":"ms_intuitif","k":"intuitif","pos":["adj"],"en":[{"def":"intuitive","src":"wn"}],"pri":1}
 {"id":"ms_invaginasi","k":"invaginasi","pos":["noun"],"ipa":"[in.va.ɡi.na.si]","en":[{"def":"invagination","tag":["medicine"],"src":"enwikt"}],"pri":6}
 {"id":"ms_invasi","k":"invasi","pos":["noun"],"en":[{"def":"invasion","note":"military action","src":"enwikt"}],"pri":8}
 {"id":"ms_inventori","k":"inventori","pos":["noun"],"en":[{"def":"inventory","note":"stock of an item on hand at a particular location or business","src":"enwikt"}],"pri":11}
-{"id":"ms_inversi","k":"inversi","pos":["noun"],"en":[{"def":"inversion","src":"wn"},{"def":"opposite, inverse","src":"wn"}],"pri":2}
+{"id":"ms_inversi","k":"inversi","pos":["noun"],"en":[{"def":"inversion","src":"wn"}],"pri":2}
 {"id":"ms_invertebrat","k":"invertebrat","pos":["noun"],"en":[{"def":"invertebrate","note":"animal without backbone","src":"enwikt"}],"pri":10}
 {"id":"ms_invest","k":"invest","pos":["verb"],"ms":[{"def":"Melabur","src":"mswikt"}],"pri":6}
 {"id":"ms_investasi","k":"investasi","pos":["noun"],"en":[{"def":"investment","src":"enwikt"}],"syn":["pelaburan","penanaman modal"],"pri":14}
@@ -613,27 +610,25 @@
 {"id":"ms_irama_Malaysia","k":"irama Malaysia","pos":["noun"],"ms":[{"def":"Sejenis genre muzik yang mengaplikasikan bunyian alat-alat muzik dan rentak lagu tradisional Malaysia.","tag":["Malaysia"],"src":"mswikt"}],"pri":4}
 {"id":"ms_Iran","k":"Iran","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Iran","src":"enwikt"}],"pri":18}
 {"id":"ms_Iraq","k":"Iraq","pos":["name"],"ms":[{"def":"Sebuah negara di Timur Tengah.","src":"mswikt"}],"en":[{"def":"Iraq","note":"country","src":"enwikt"}],"pri":9}
-{"id":"ms_iras-iras","k":"iras-iras","pos":["adj"],"en":[{"def":"like, similar, alike","src":"wn"}],"pri":1}
+{"id":"ms_iras-iras","k":"iras-iras","pos":["adj"],"en":[{"def":"rather like, resembling","src":"manual"}],"pri":1}
 {"id":"ms_Ireland","k":"Ireland","pos":["name"],"ms":[{"def":"Sebuah pulau di sebelah barat England.","src":"mswikt"},{"def":"Negara yang mentadbir sebahagian besar pulau.","src":"mswikt"}],"en":[{"def":"Irish","note":"pertaining to or originating from Ireland or the Irish people","src":"enwikt"},{"def":"Ireland","note":"island","src":"enwikt"}],"pri":11}
 {"id":"ms_Ireland_Utara","k":"Ireland Utara","pos":["name"],"en":[{"def":"Northern Ireland","src":"enwikt"}],"pri":6}
-{"id":"ms_Irian","k":"Irian","pos":["noun"],"en":[{"def":"New Guinea","src":"wn"}],"syn":["New Guinea","Pulau Irian"],"pri":0}
+{"id":"ms_Irian","k":"Irian","pos":["noun"],"en":[{"def":"New Guinea","src":"wn"}],"syn":["Pulau Irian"],"pri":0}
 {"id":"ms_iridium","k":"iridium","pos":["noun"],"ipa":"[iridiom]","en":[{"def":"iridium (chemical element)","src":"enwikt"}],"pri":8}
 {"id":"ms_irigasi","k":"irigasi","pos":["noun"],"en":[{"def":"irrigation","src":"wn"}],"syn":["pengairan"],"pri":1}
-{"id":"ms_iri_hati","k":"iri hati","pos":["verb","adv","adj"],"en":[{"def":"to envy, begrudge","src":"wn","pos":"verb"},{"def":"to covet","src":"wn","pos":"verb"},{"def":"covetously, enviously, jealously","src":"wn","pos":"adv"},{"def":"covetous, jealous, envious","src":"wn","pos":"adj"}],"pri":1}
+{"id":"ms_iri_hati","k":"iri hati","pos":["adj","verb"],"en":[{"def":"envious, jealous","src":"manual","pos":"adj"},{"def":"to envy","src":"manual","pos":"verb"}],"pri":1}
 {"id":"ms_iring","k":"iring","pos":["verb"],"forms":["mengiring","mengiringi","diiringi","pengiring","seiring","beriringan","iringan","iring-iringan","mengiringkan","pengiringan"],"comp":["iring-iringan"],"en":[{"def":"to accompany; to escort; to follow (to go somewhere with someone as a companion or guard)","src":"enwikt"}],"syn":["teman","serta","ikut"],"ex":[{"ms":"Perarakan itu diiringi oleh paluan kompang.","en":"The procession was accompanied by the beating of kompangs.","src":"enwikt"}],"pri":24}
 {"id":"ms_iringan","k":"iringan","pos":["noun"],"root":"iring","en":[{"def":"accompaniment","src":"enwikt"}],"syn":["tolong"],"pri":7}
-{"id":"ms_iring_gemiring","k":"iring gemiring","pos":["verb"],"en":[{"def":"to cry, scream, call","src":"wn"}],"pri":1}
 {"id":"ms_iring-iringan","k":"iring-iringan","pos":["noun"],"root":"iring","en":[{"def":"procession; convoy","src":"enwikt"}],"pri":6}
-{"id":"ms_iris","k":"iris","pos":["noun"],"forms":["keris"],"en":[{"def":"iris","src":"wn"},{"def":"slice","src":"wn"}],"pri":10}
+{"id":"ms_iris","k":"iris","pos":["verb","noun"],"forms":["keris"],"en":[{"def":"to slice thinly","src":"manual","pos":"verb"},{"def":"slice","src":"manual","pos":"noun"},{"def":"iris (of the eye)","src":"manual","pos":"noun"}],"pri":10}
 {"id":"ms_iritasi","k":"iritasi","pos":["noun"],"en":[{"def":"inflammation, irritation","tag":["medicine","physiology","pathology"],"src":"enwikt"}],"syn":["kerengsaan"],"pri":7}
 {"id":"ms_iritis","k":"iritis","pos":["noun"],"en":[{"def":"iritis","src":"wn"}],"pri":1}
-{"id":"ms_ironi","k":"ironi","pos":["noun"],"en":[{"def":"irony, sarcasm, satire","src":"wn"}],"pri":1}
+{"id":"ms_ironi","k":"ironi","pos":["noun"],"en":[{"def":"irony","src":"manual"}],"pri":1}
 {"id":"ms_-is","k":"-is","pos":["suffix"],"alt":["-ikal","-ik"],"en":[{"def":"-ical; -ic","src":"enwikt"},{"def":"-ist","src":"enwikt"},{"def":"-ese","src":"enwikt"}],"ex":[{"ms":"praktis","en":"practical","src":"enwikt"},{"ms":"gramatis","en":"grammatical","src":"enwikt"},{"ms":"anarkis","en":"anarchist","src":"enwikt"},{"ms":"sadis","en":"sadist","src":"enwikt"},{"ms":"Kantonis","en":"Cantonese","src":"enwikt"},{"ms":"Portugis","en":"Portuguese","src":"enwikt"}],"pri":8}
 {"id":"ms_Isa","k":"Isa","pos":["name"],"ipa":"[i.sə]","en":[{"def":"the prophet Jesus","tag":["Islam"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"syn":["Yesus"],"pri":16}
 {"id":"ms_isang","k":"isang","pos":["noun"],"en":[{"def":"alternative form of insang","of":"insang","src":"enwikt"}],"pri":2}
 {"id":"ms_isapkote","k":"isapkote","en":[{"def":"an expression of contempt","src":"enwikt"}],"pri":6}
 {"id":"ms_-isasi","k":"-isasi","pos":["suffix"],"en":[{"def":"-ization","src":"enwikt"}],"pri":8}
-{"id":"ms_Ischia,_Campania","k":"Ischia, Campania","pos":["noun"],"en":[{"def":"Ischia","src":"wn"}],"pri":0}
 {"id":"ms_isekai","k":"isekai","pos":["noun","verb"],"comp":["dunia isekai"],"en":[{"def":"alternative world","tag":["fandom slang","humorous"],"src":"enwikt","pos":"noun"},{"def":"to transport someone into an alternative world by killing them","tag":["fandom slang","transitive"],"src":"enwikt","pos":"verb"}],"pri":6}
 {"id":"ms_Isfahan","k":"Isfahan","pos":["name"],"en":[{"def":"Isfahan","note":"third largest city of Iran","src":"enwikt"}],"pri":5}
 {"id":"ms_Ishak","k":"Ishak","pos":["name"],"ipa":"[is.haʔ]","en":[{"def":"Isaac","tag":["Abrahamism"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":6}
@@ -647,7 +642,7 @@
 {"id":"ms_isim","k":"isim","pos":["noun"],"en":[{"def":"name (word or phrase indicating a particular person, place, class or thing)","src":"enwikt"},{"def":"noun","tag":["grammar","archaic"],"src":"enwikt"}],"syn":["nama","kata nama"],"pri":6}
 {"id":"ms_isi_padu","k":"isi padu","pos":["noun"],"ms":[{"def":"Jumlah ruang dalam suatu bekas atau bahan yang ditentukan berdasarkan panjang, lebar dan ketinggian objek.","src":"mswikt"}],"en":[{"def":"volume","src":"wn"},{"def":"bulk","src":"wn"},{"def":"book","src":"wn"}],"pri":10}
 {"id":"ms_isipadu","k":"isipadu","pos":["noun"],"en":[{"def":"volume","note":"three-dimensional measure of space","src":"enwikt"}],"pri":8}
-{"id":"ms_isi_perut","k":"isi perut","pos":["verb","noun"],"en":[{"def":"to eat","src":"wn","pos":"verb"},{"def":"entrails, innards, viscera","src":"wn","pos":"noun"}],"syn":["usus"],"pri":1}
+{"id":"ms_isi_perut","k":"isi perut","pos":["noun"],"en":[{"def":"entrails, intestines","src":"manual"}],"pri":1}
 {"id":"ms_isi_rumah","k":"isi rumah","pos":["noun"],"ms":[{"def":"Semua orang yang menetap di satu rumah sebagai satu unit atau kelompok.","src":"mswikt"}],"en":[{"def":"house","src":"wn"},{"def":"family, household, menage","src":"wn"}],"pri":7}
 {"id":"ms_Iskandar","k":"Iskandar","pos":["name"],"ipa":"[is.kan.da(r)]","en":[{"def":"Variant of the name Alexander","src":"enwikt"},{"def":"a male given name","src":"enwikt"}],"pri":5}
 {"id":"ms_Iskandariah","k":"Iskandariah","pos":["name"],"ms":[{"def":"Sebuah kota bersejarah di Mesir.","src":"mswikt"}],"en":[{"def":"Alexandria, a city in Egypt","src":"enwikt"},{"def":"Alexandria, a governorate in Egypt","src":"enwikt"}],"pri":11}
@@ -664,10 +659,10 @@
 {"id":"ms_-isma","k":"-isma","pos":["suffix"],"ipa":"/-iz.ma/","en":[{"def":"-ism","src":"enwikt"}],"ex":[{"ms":"organisma","en":"organism","src":"enwikt"}],"pri":6}
 {"id":"ms_Ismael","k":"Ismael","pos":["name"],"en":[{"def":"alternative form of Ismail","of":"Ismail","src":"enwikt"}],"pri":2}
 {"id":"ms_Ismail","k":"Ismail","pos":["name"],"ipa":"[is.ma.el]","alt":["Ismael","Mail"],"en":[{"def":"Ishmael","tag":["Christianity","Islam","Judaism"],"src":"enwikt"},{"def":"a male given name","src":"enwikt"},{"def":"a surname","src":"enwikt"}],"pri":6}
-{"id":"ms_Ismailiyah","k":"Ismailiyah","pos":["noun"],"en":[{"def":"Ismailism","src":"wn"},{"def":"Ismaili, Ismailian","src":"wn"}],"pri":1}
+{"id":"ms_Ismailiyah","k":"Ismailiyah","pos":["noun"],"en":[{"def":"Ismailism","src":"wn"}],"pri":1}
 {"id":"ms_-isme","k":"-isme","pos":["suffix"],"ms":[{"def":"Suatu akhiran yang menandakan pemahaman, pendapat atau kepercayaan tentang suatu perkara.","src":"mswikt"},{"def":"Suatu akhiran yang menandakan ideologi berkenaan suatu perkara.","src":"mswikt"},{"def":"Suatu akhiran yang menandakan suatu gerakan politik.","src":"mswikt"},{"def":"Suatu akhiran yang menandakan suatu sindrom atau penyakit.","tag":["perubatan"],"src":"mswikt"}],"en":[{"def":"-ism","src":"enwikt"},{"def":"-ysm","src":"enwikt"}],"ex":[{"ms":"nasionalisme","en":"nationalism","src":"enwikt"},{"ms":"kataklisme","en":"cataclysm","src":"enwikt"}],"pri":14}
 {"id":"ms_isme","k":"isme","pos":["noun"],"ipa":"[is.ma]","en":[{"def":"an ism","src":"enwikt"}],"pri":6}
-{"id":"ms_Isn","k":"Isn","pos":["noun"],"en":[{"def":"Mon, Monday","src":"wn"}],"syn":["Isnin","Senin","Senayan"],"pri":0}
+{"id":"ms_Isn","k":"Isn","pos":["noun"],"en":[{"def":"Mon, Monday (abbreviation)","src":"manual"}],"syn":["Isnin"],"pri":0}
 {"id":"ms_Isnin","k":"Isnin","pos":["name"],"ipa":"/isˈnin/","alt":["Senin","Senayan"],"ms":[{"def":"Hari antara hari Ahad dan Selasa.","src":"mswikt"}],"en":[{"def":"Monday (day of the week)","src":"enwikt"}],"syn":["Hari Satu"],"pri":21}
 {"id":"ms_iso-","k":"iso-","pos":["prefix"],"alt":["is-"],"ms":[{"def":"Awalan menandakan sifat sama.","src":"mswikt"}],"en":[{"def":"iso-","src":"enwikt"}],"pri":12}
 {"id":"ms_isobutana","k":"isobutana","pos":["noun"],"en":[{"def":"isobutane","note":"a hydrocarbon: C4H10","src":"enwikt"}],"pri":8}
@@ -684,7 +679,7 @@
 {"id":"ms_Israk","k":"Israk","pos":["name"],"ms":[{"def":"Bahagian pertama dalam peristiwa Israk Mikraj - perjalanan Nabi Muhammad SAW dari Masjid al-Haram di Makkah ke Masjid Aqsa di Palestin moden.","tag":["Islam"],"src":"mswikt"}],"pri":11}
 {"id":"ms_istana","k":"istana","pos":["noun"],"ipa":"[ɪsˈtana]","ms":[{"def":"Rumah bagi seorang raja atau ketua suatu entiti pemerintahan.","src":"mswikt"}],"en":[{"def":"palace, castle","src":"enwikt"}],"pri":40}
 {"id":"ms_Istana_Buckingham","k":"Istana Buckingham","pos":["name"],"en":[{"def":"Buckingham Palace","note":"the official London residence of the British monarch","src":"enwikt"}],"pri":6}
-{"id":"ms_istana_kota","k":"istana kota","pos":["noun"],"en":[{"def":"castle","src":"wn"}],"pri":1}
+{"id":"ms_istana_kota","k":"istana kota","pos":["noun"],"en":[{"def":"castle","src":"manual"}],"pri":1}
 {"id":"ms_Istana_Versailles","k":"Istana Versailles","pos":["noun"],"en":[{"def":"Versailles, Palace of Versailles","src":"wn"}],"pri":0}
 {"id":"ms_Istana_Westminster","k":"Istana Westminster","pos":["name"],"en":[{"def":"Palace of Westminster","note":"building in London housing the House of Commons and House of Lords","src":"enwikt"}],"pri":5}
 {"id":"ms_Istanbul","k":"Istanbul","pos":["name"],"en":[{"def":"Istanbul","note":"largest city of Turkey and last capital of the Ottoman Empire","src":"enwikt"}],"pri":5}
@@ -733,7 +728,7 @@
 {"id":"ms_itik_kecil","k":"itik kecil","pos":["noun"],"en":[{"def":"teal, any small freshwater ducks of the genus Anas","src":"enwikt"}],"pri":6}
 {"id":"ms_itik_kening_putih","k":"itik kening putih","pos":["noun"],"en":[{"def":"garganey, a small dabbling duck, Anas querquedula","src":"enwikt"}],"pri":6}
 {"id":"ms_itik_kumbang","k":"itik kumbang","pos":["noun"],"en":[{"def":"scoter, any species of northern sea ducks of the genus Melanitta","src":"enwikt"}],"pri":6}
-{"id":"ms_itik_manila","k":"itik manila","pos":["noun"],"en":[{"def":"Aix galericulata, mandarin duck","src":"wn"},{"def":"Cairina moschata, muscovy duck, musk duck","src":"wn"}],"pri":1}
+{"id":"ms_itik_manila","k":"itik manila","pos":["noun"],"en":[{"def":"Muscovy duck","src":"manual"}],"pri":1}
 {"id":"ms_itik_melewar","k":"itik melewar","pos":["noun"],"en":[{"def":"mallard, Anas platyrhynchos","src":"enwikt"}],"syn":["itik air","itik kapas"],"pri":6}
 {"id":"ms_itik_murai","k":"itik murai","pos":["noun"],"en":[{"def":"goldeneye, any seaducks of the genus Bucephala","src":"enwikt"}],"pri":6}
 {"id":"ms_itik_panggang","k":"itik panggang","en":[{"def":"roast duck","src":"enwikt"}],"pri":6}
@@ -760,7 +755,6 @@
 {"id":"ms_Ivory_Coast","k":"Ivory Coast","pos":["name"],"en":[{"def":"Côte d'Ivoire","note":"country","src":"enwikt"}],"pri":5}
 {"id":"ms_iya","k":"iya","pos":["intj"],"en":[{"def":"alternative form of ia","of":"ia","src":"enwikt"}],"pri":5}
 {"id":"ms_iyang_iyang","k":"iyang iyang","pos":["noun"],"ms":[{"def":"Sejenis serangga yang mengeluarkan bunyi nyaring dan berpanjangan daripada pepohonan","tag":["Siak"],"src":"mswikt"}],"ex":[{"ms":"Nyaring betul bunyi iyang iyang tu kek ateh pohon.","src":"mswikt","s":0}],"pri":2}
-{"id":"ms_izhar","k":"izhar","pos":["adj"],"en":[{"def":"well-defined","src":"wn"}],"syn":["curai"],"pri":1}
 {"id":"ms_izin","k":"izin","pos":["noun","verb"],"ipa":"[ˈizɪn]","forms":["keizinan","mengizinkan","pengizinan","berizin","perizinan","seizin","terizin"],"ms":[{"def":"Suatu persetujuan untuk membenarkan seseorang atau suatu benda melakukan suatu perbuatan.","src":"mswikt","pos":"noun"},{"def":"Memberikan izin kepada seseorang.","src":"mswikt","pos":"verb"}],"en":[{"def":"permission","tag":["law"],"src":"enwikt","pos":"noun"},{"def":"consent","tag":["medicine","pharmacy"],"src":"enwikt","pos":"noun"}],"pri":39}
 {"id":"ms_Izrail","k":"Izrail","pos":["name"],"en":[{"def":"Azrael, the angel of death","tag":["Islam"],"src":"enwikt"}],"ex":[{"ms":"Malaikat Izrail","en":"Angel Azrael","src":"enwikt"}],"pri":14}
 {"id":"ms_izzat","k":"izzat","pos":["noun"],"en":[{"def":"honor; distinction","src":"enwikt"}],"pri":7}
